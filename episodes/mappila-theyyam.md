@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Sacred Syncretism: The Muslim Deities of Kerala's Temple Grounds
 NARRATION: This is Mappila Theyyam. 7th century historical roots; modern practice ongoing.
-ON SCREEN: Hero video, first 10 seconds (foAWoX6db84)
+ON SCREEN: Hero video, first 10 seconds (Vi2ybrpmTnQ)
 ON SCREEN: Title card: Mappila Theyyam · India · 7th century historical roots; modern practice ongoing
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Banku offering, Namaz enactment.
-ON SCREEN: Hero video full screen, 30–45 s (foAWoX6db84)
+ON SCREEN: Hero video full screen, 30–45 s (Vi2ybrpmTnQ)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Solo ritual space within Hindu temple courtyards and tharavadu compounds
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -98,7 +98,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'foAWoX6db84', 'checked_by_vision_model': False, 'title': 'ഗുളികൻ ദൈവം | Gulikan Theyyam kannur kerala | Chavassery'}
+Hero video: {'youtube_id': 'Vi2ybrpmTnQ', 'checked_by_vision_model': False, 'title': 'ആരും പ്രതീക്ഷിക്കാത്ത  തിറ വീഡിയോ #trending ഭദ്രകാളി #theyyam #trending #vairal #latestnews..'}
 Images: 2 licensed — Sumalkv / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Ramesh Lalwani / Wikimedia Commons / CC BY 2.0 (CC BY 2.0)
 Footage: MISSING
 Motifs: Facial paint contrasting with traditional headgear, Performer reciting banku in front of temple shrine, Kamballur Kottayil Tharavadu complex, Pulingome Mosque during Uroos celebrations
@@ -108,7 +108,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 70 tutorial(s) of the ritual-sacred family studied · videos studied: 70
+Source: 71 tutorial(s) of the ritual-sacred family studied · videos studied: 71
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: deong-ttakki-deongtta-eolssu; uno dos; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop

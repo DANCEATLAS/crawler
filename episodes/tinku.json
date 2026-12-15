@@ -1,0 +1,382 @@
+{
+ "slug": "tinku",
+ "name": "Tinku",
+ "pack_version": "e2",
+ "built_at": "2026-12-15T07:52:15Z",
+ "researched_at": "2026-12-15T07:07:38Z",
+ "qc_score": 10.0,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An Andean cultural historian or a traditional dancer from Potosí.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Tinku",
+   "Tinkuy"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Tinku",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Encounter: Tinku",
+     "This is Tinku. Pre-Columbian origins; dance form 20th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (8wXNUmsl-kM)",
+     "Title card: Tinku · Bolivia · Pre-Columbian origins; dance form 20th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The tradition has pre-Incaic origins, with roots in the indigenous communities of northern Potosí and southern Oruro.",
+     "It is a ritual combat intended to offer blood to Pachamama for agricultural fertility."
+    ],
+    "on_screen": [
+     "Map: Bolivia · South America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Performed at festivals like the Fiesta de la Cruz in May and the Carnaval de Oruro.",
+     "It represents the Andean concept of encounter and, in its ritual form, serves as a sacrifice for the land.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is performed in a crouching stance, bending at the waist.",
+     "Dancers move in circles, following a heavy drum beat with rhythmic stamping and punching gestures that simulate the combat of the ritual.",
+     "Watch for Combat Stomp."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (8wXNUmsl-kM)",
+     "Captions name each signature move as it appears",
+     "Formation: Dancers move in circles."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Music features a loud, constant drum beat, accompanied by charangos, guitars, zampoñas (panpipes), and historically, julajula flutes.",
+     "Listen for the Drums, Charangos, Guitars, Zampoñas (panpipes).",
+     "A driving, percussive sound dominated by heavy drums, layered with the high-pitched, melodic interplay of panpipes and charangos."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: El Tinku — Víctor Jara; Canto libre — Víctor Jara (1993)",
+     "Waveform or rhythm-pattern graphic: Loud, constant, driving drum beat."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Men wear monteras (leather helmets) decorated with feathers, embroidered pants, and abarcas.",
+     "Women wear long embroidered skirts, colorful tops, and hats adorned with ribbons and feathers."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Practiced primarily in the northern Potosí and southern Oruro departments, with variations in the specific communities like the Laymes, Jukumanis, and Pampas.",
+     "Derived from pre-Incaic ritual combat traditions, with the dance form emerging as a distinct artistic expression in the 20th century."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore",
+    "needs": [
+     "notable_figures"
+    ]
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Tinku is sibling of Takanakuy: Another Andean ritual combat tradition."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "The ritual combat (Tinku) is a sacred, violent ceremony involving blood sacrifice to Pachamama; outsiders should respect the distinction between the ritual and the stylized dance."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Explore the transformation of a sacred Andean ritual of blood and earth into a vibrant, high-energy Bolivian dance.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Loud, constant, driving drum beat.",
+  "instruments": [
+   "Drums",
+   "Charangos",
+   "Guitars",
+   "Zampoñas (panpipes)",
+   "Julajulas"
+  ],
+  "vocal_style": null,
+  "musical_form": null,
+  "mood": [
+   "warlike",
+   "rhythmic",
+   "intense"
+  ],
+  "sound_description": "A driving, percussive sound dominated by heavy drums, layered with the high-pitched, melodic interplay of panpipes and charangos.",
+  "listen_before_composing": [
+   "El Tinku — Víctor Jara",
+   "Canto libre — Víctor Jara (1993)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Tinku (Bolivia). Rhythm pattern: Loud, constant, driving drum beat.. Instruments: Drums, Charangos, Guitars, Zampoñas (panpipes), Julajulas. Mood: warlike, rhythmic, intense. It should sound like this: A driving, percussive sound dominated by heavy drums, layered with the high-pitched, melodic interplay of panpipes and charangos. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "8wXNUmsl-kM",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Men wear monteras (leather helmets) decorated with feathers, embroidered pants, and abarcas. Women wear long embroidered skirts, colorful tops, and hats adorned with ribbons and feathers.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ABailarinas_de_tinku_2.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Bailarinas_de_tinku_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Bailarinas_de_tinku_2.jpg/1280px-Bailarinas_de_tinku_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Saidalefotografia / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABailarinas_de_tinku_2.jpg",
+    "description": "Bailarinas de tinku Saltando en la Calle #CarnavalBolivia"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "The montera helmet with feathers",
+   "The dusty highland landscape",
+   "Vibrant embroidered fabrics",
+   "The rhythmic stomp of abarcas"
+  ],
+  "costume_notes": "Men wear monteras (leather helmets) decorated with feathers, embroidered pants, and abarcas. Women wear long embroidered skirts, colorful tops, and hats adorned with ribbons and feathers.",
+  "setting_notes": "Performed at festivals like the Fiesta de la Cruz in May and the Carnaval de Oruro. It represents the Andean concept of encounter and, in its ritual form, serves as a sacrifice for the land.",
+  "map": {
+   "country": "Bolivia",
+   "region": "South America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "71 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 71,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "deong-ttakki-deongtta-eolssu",
+   "uno dos",
+   "1-2-3-4",
+   "call out strongly to your boys",
+   "count four times slap",
+   "show your muscles eyeball your foe",
+   "stretch one and two",
+   "lift three and four",
+   "shift your weight",
+   "tap body weight tap",
+   "keep it really basic",
+   "lift two three hop"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "notable figures",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Tinku",
+  "https://www.wikidata.org/wiki/Q3529199",
+  "https://es.wikipedia.org/wiki/Tinku",
+  "https://fr.wikipedia.org/wiki/Tinku",
+  "https://pt.wikipedia.org/wiki/Tinku",
+  "https://it.wikipedia.org/wiki/Tinku"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "c84d7d975c786e3012cf2b51ccf32ff12835b86b209fef186f4e3bbc1dc8356d",
+ "hero_checked": "pass"
+}

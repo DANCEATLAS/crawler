@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "danza-de-tijeras",
  "name": "Danza de Tijeras",
- "state": "listed",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "PE"
@@ -11,7 +11,10 @@
   "slug": "danza-de-tijeras",
   "name": "Danza de Tijeras",
   "country": "Peru",
+  "country_code": "PE",
+  "flag_emoji": "🇵🇪",
   "region": "Andes",
+  "family": "ritual-sacred",
   "era": "Pre-Hispanic (Chanka origin)",
   "tagline": "Peru’s acrobatic ritual scissors duel.",
   "profile": "The Danza de las tijeras (Quechua: Supaypa wasin tusuq) is a competitive ritual dance of Chanka origin from Peru’s south-central Andes. Each danzaq wields polished iron rods resembling scissors blades, forming a cuadrilla with violinist and harpist; two or more cuadrillas face off in an atipanakuy duel of step-dancing and acrobatics. Danzaq descend from tusuq laykas (pre-Hispanic priests) persecuted in the colony as \"supaypa waman\"; while costumed, dancers are barred from churches. UNESCO-inscribed 2010.",
@@ -21,7 +24,8 @@
    "supaypa wasin tusuq",
    "galas",
    "laijas",
-   "scissors dance"
+   "scissors dance",
+   "baile de tijera"
   ],
   "related": [
    "huaconada",
@@ -30,7 +34,11 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Danza_de_tijeras",
-   "https://ich.unesco.org/en/RL/scissors-dance-00391"
+   "https://ich.unesco.org/en/RL/scissors-dance-00391",
+   "https://www.wikidata.org/wiki/Q5221455",
+   "https://es.wikipedia.org/wiki/Danza_de_las_tijeras",
+   "https://fr.wikipedia.org/wiki/Danza_de_las_tijeras",
+   "https://pt.wikipedia.org/wiki/Dança_das_tesouras"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Danza_de_tijeras",
   "wikidata_qid": "Q5221455",
@@ -71,6 +79,29 @@
   },
   "tier": "content_ready",
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-15T07:21:01Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The Danza de Tijeras, also known as Supaypa Wasin Tusuq or 'the dancer in the devil's house,' is a profound ritualistic performance originating from the Chanka people of the south-central Peruvian Andes. Historically, the dancers are descendants of the tusuq laykas, pre-Hispanic priests and healers who were persecuted during the colonial era and forced to adapt their practices to the Catholic calendar. Today, the dance is a central feature of fiestas patronales in regions such as Ayacucho, Huancavelica, and Apurímac, where it serves as a bridge between Andean cosmology and Christian tradition. The dancers, or danzaq, are trained from childhood, often beginning their apprenticeship at age five, and are viewed as figures possessing both physical prowess and spiritual authority.\n\nThe core of the performance is the atipanakuy, a grueling competitive duel between two or more dancers. This contest is not merely a display of skill but a test of endurance that can span up to ten hours. Each dancer is supported by a dedicated orchestra consisting of a harpist and a violinist, whose music dictates the tempo and mood of the performance. The dancers carry two independent metal plates, roughly 25 cm in length, which they strike together in rhythm with the music. These blades, referred to as 'male' and 'female,' are central to the dancer's identity and are believed to possess a sacred resonance. The competition progresses through a series of stages, starting with a march and moving into increasingly complex acrobatic feats, including balancing acts, jumps, and, in extreme cases, tests of physical pain and blood.\n\nDespite its integration into Catholic festivities, the dance retains a distinct status. Dancers are often prohibited from entering churches while in their elaborate, mirror-adorned costumes, a remnant of colonial-era accusations that their abilities were derived from a pact with the devil—a misinterpretation of their devotion to Andean deities like the Apus. The performance follows a strict sequence: the 'Marcha' for greeting, the 'Ensayo' for the start of the duel, and the 'Tuku Mayor' or 'Prueba de sangre' for the most dangerous acrobatic and ritualistic displays. The dance is a vital source of community pride, with the knowledge passed down orally from master to student, ensuring the continuity of this complex, high-stakes cultural heritage.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Huancavelica%2C_baile_regional.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Huancavelica%2C_baile_regional.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1280,
+    "height": 960,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Gustavo Madico from Valencia, Spain / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHuancavelica%2C_baile_regional.jpg",
+    "description": "Una de las zonas mas pobres de Perú y Latinoamerica tiene sorprendentemente el record en bailes regionales, este las tijeras, hace pensar que estamos ante acrobatas mas que ante bailarines... Ironico pero hasta los de alli tienen que sudar mas para bailar.\nLicensing\n\nThis file is licensed under the Creative Commons Attribution 2.0 Generic license.\nYou are free:\nto share – to copy, distribute and t"
+   }
+  ],
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "The dance is a ritualistic act of communication with Andean spirits; dancers are prohibited from entering churches while in costume due to historical associations with the devil.",
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_weak",
   "hero_qc": {
    "verdict": "pass",
@@ -82,57 +113,138 @@
    "huayno"
   ]
  },
- "performances": [
-  {
-   "youtube_id": "2pTBayvt1Yw",
-   "url": "https://www.youtube.com/watch?v=2pTBayvt1Yw",
-   "analysed_on": "2026-11-26",
-   "observation": {
-    "setting": "indoor arena stage with large audience surrounding it under bright stage lights",
-    "dancers": "mixed group of male traditional dancers and male breakdancers",
-    "formation_and_space": "group performs on a circular stage, shifting between group formations and individual solos",
-    "posture": "upright during footwork, bending forward or dropping to the floor for floor work and acrobatics",
-    "footwork": "fast rhythmic stepping, kicks, and jumps alternating with breakdancing footwork like foot sweeps and freezes",
-    "arms_and_hands": "arms swing and extend for balance; dancers in traditional costume hold metal shears in their hands",
-    "hips_and_torso": "torso bends and twists during acrobatics and floor work",
-    "partnering": "none",
-    "levels_jumps_turns": "frequent level changes including standing, crouching, floor spins, back flips, headspins, and jumps",
-    "costume_and_props": "traditional dancers wear ornate colorful tunics, patterned trousers, hats, and hold large scissors/shears; breakdancers wear casual street clothes like t-shirts, jeans, and sneakers",
-    "cannot_infer": "exact footwork speed and weight distribution details are difficult to discern due to fast camera cuts and stage lighting glare",
-    "music_heard": {
-     "instruments": [
-      "electronic drums",
-      "synthesizers"
-     ],
-     "vocals": "none",
-     "tempo_feel": "fast",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 12,
-      "end_s": 16,
-      "what": "traditional dancers rapidly stepping in place while clicking shears in each hand"
-     },
-     {
-      "start_s": 51,
-      "end_s": 58,
-      "what": "breakdancer performing floor spins and freezes on the circular stage"
-     },
-     {
-      "start_s": 206,
-      "end_s": 218,
-      "what": "traditional dancer performing floor spins on their back while holding shears"
-     }
-    ]
+ "profile": {
+  "sections": {
+   "origins_and_history": "The dance originated with the Chanka people. During the colonial period, practitioners were labeled 'supaypa waman' (sons of the devil) and fled to high altitudes. They were eventually permitted to return on the condition that they perform for Catholic saints, leading to the current syncretic form. Evidence suggests the dance was widely practiced by 1600.",
+   "how_it_is_danced": "Dancers perform in a competitive format called atipanakuy. The movement involves rhythmic clashing of metal blades, intricate footwork (including dancing on one foot), and high-level acrobatics. The sequence progresses from simple marching to complex physical tests, including balancing on church towers and performing feats of endurance.",
+   "music_and_instruments": "The music is provided by a duo of a harpist and a violinist. The rhythm and melody change according to the stage of the dance, with major keys used during the day and minor keys at night. The central instrument is the pair of metal blades (scissors) held in the right hand.",
+   "costume_and_setting": "Dancers wear costumes decorated with gold stripes, sequins, and small mirrors. The setting is typically the town square or church grounds during agricultural and religious festivals. Dancers are traditionally forbidden from entering church interiors while wearing their performance attire.",
+   "occasions_and_meaning": "The dance is performed during the dry season, coinciding with key agricultural dates. It serves as a ritual of community representation, where the dancer acts as a hero for their village. It is also a spiritual act, with the dancer's movements believed to communicate with the Pachamama and other Andean spirits.",
+   "notable_figures": "José María Arguedas, a Peruvian writer, is credited with popularizing the term 'danzante de tijeras' and immortalizing the figure in his 1962 short story 'La agonía de Rasu Ñiti'.",
+   "regional_variants": "In Apurímac, the dance is known as Saqras; in Ayacucho, the performer is a danzaq; in Huancavelica, the performer is a Gala.",
+   "lineage": "The dancers descend from pre-Hispanic tusuq laykas (priests, fortune tellers, and healers)."
+  },
+  "claims": [
+   {
+    "text": "The Danza de las tijeras is a competitive ritual dance of Chanka origin from the south of the Andes, in Peru.",
+    "source": "https://en.wikipedia.org/wiki/Danza_de_tijeras"
    },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
+   {
+    "text": "UNESCO designated the Danza de las tijeras intangible cultural heritage in 2010.",
+    "source": "https://en.wikipedia.org/wiki/Danza_de_tijeras"
+   },
+   {
+    "text": "The competition, known as atipanakuy, can last up to ten hours.",
+    "source": "https://pt.wikipedia.org/wiki/Dança_das_tesouras"
+   },
+   {
+    "text": "Dancers are prohibited from entering churches in their costumes due to the belief that their skills are a result of a pact with the devil.",
+    "source": "https://pt.wikipedia.org/wiki/Dança_das_tesouras"
+   },
+   {
+    "text": "The dancers carry two independent metal plates, which they strike together in rhythm.",
+    "source": "https://en.wikipedia.org/wiki/Danza_de_tijeras"
+   },
+   {
+    "text": "The dance is performed during the dry season and coincides with important agricultural calendar phases.",
+    "source": "https://pt.wikipedia.org/wiki/Dança_das_tesouras"
    }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Huancavelica, baile regional.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Huancavelica%2C_baile_regional.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Huancavelica%2C_baile_regional.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1280,
+    "height": 960,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Gustavo Madico from Valencia, Spain",
+    "description": "Una de las zonas mas pobres de Perú y Latinoamerica tiene sorprendentemente el record en bailes regionales, este las tijeras, hace pensar que estamos ante acrobatas mas que ante bailarines... Ironico pero hasta los de alli tienen que sudar mas para bailar.\nLicensing\n\nThis file is licensed under the Creative Commons Attribution 2.0 Generic license.\nYou are free:\nto share – to copy, distribute and t",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHuancavelica%2C_baile_regional.jpg",
+    "attribution": "Gustavo Madico from Valencia, Spain / Wikimedia Commons / CC BY 2.0"
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [
+    "Andean harp",
+    "violin"
+   ],
+   "vocal_style": "not described in sources",
+   "musical_form": "Contrapuntal duel",
+   "mood_keywords": [
+    "ritualistic",
+    "intense",
+    "competitive"
+   ],
+   "reference_recordings": [],
+   "sound_description": "The music is driven by the melodic interplay of a harp and violin, shifting between major keys during the day and minor keys at night, punctuated by the rhythmic metallic clashing of the scissors."
+  },
+  "episode_brief": {
+   "title_hook": "The Scissors Duel",
+   "logline": "Witness the high-stakes, ten-hour endurance ritual of the Peruvian Andes.",
+   "beats": [
+    "Introduction to the danzaq and his sacred blades.",
+    "The arrival of the cuadrilla and the start of the atipanakuy.",
+    "The transition from daytime major-key melodies to nighttime minor-key intensity.",
+    "A demonstration of the 'Ensayo' and 'Tuku Mayor' acrobatic sequences.",
+    "The ritual significance of the blades and the Pachamama.",
+    "The final test of endurance and the declaration of the victor."
+   ],
+   "visual_motifs": [
+    "Polished metal blades",
+    "Mirror-adorned costumes",
+    "Andean mountain landscape"
+   ],
+   "music_cue": "Harp and violin duet, transitioning from a bright, major-key pasacalle to a tense, minor-key rhythmic pulse."
+  },
+  "connections": [
+   {
+    "name": "Huaconada",
+    "relation": "shares_region",
+    "note": "Both are UNESCO-recognized intangible cultural heritage traditions from Peru."
+   },
+   {
+    "name": "Huayno",
+    "relation": "shares_region",
+    "note": "A common musical genre of the Andean region."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "researched_at": "2026-12-15T07:21:01Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 6,
+  "of": 6,
+  "via": {
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
   }
- ],
- "fingerprint": "94942b505d1358bf",
- "updated": "2026-11-26"
+ },
+ "teaching_withheld": "The dance is a ritualistic act of communication with Andean spirits; dancers are prohibited from entering churches while in costume due to historical associations with the devil.",
+ "episodes": {
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 5,
+  "runtime_min": 9,
+  "polished": false,
+  "file": "episodes/danza-de-tijeras.json"
+ },
+ "fingerprint": "beb7abfce6dba55b",
+ "updated": "2026-12-15"
 }

@@ -1,0 +1,148 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex makeup application",
+          "Long, stationary periods"
+        ],
+        "counts": "Simplified 4-count rhythm.",
+        "duration_minutes": "15",
+        "game_version": "A 'freeze-frame' game based on the mie pose."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Sudden, explosive movements",
+          "Deep knee bends"
+        ],
+        "counts": "Simplified counts.",
+        "seated_version": "Focus on hand gestures and facial expressions (mie) while seated.",
+        "standing_version": "Simplified mie poses with support.",
+        "tempo_and_range": "Reduced tempo and range of motion."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Codified gestures; hands often held in specific positions to convey emotion or status.",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "Use of the hanamichi runway for dramatic entrances and exits.",
+      "hips_and_torso": "Controlled, deliberate movement; torso often held rigid during mie poses.",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "Highly stylized, often low-centered or rigid depending on the character type (aragoto vs. wagoto).",
+      "signature_moves": [
+        {
+          "description": "A characteristic, frozen pose held by the actor to establish character and heighten dramatic tension.",
+          "name": "Mie"
+        }
+      ],
+      "tempo_feel": "Varies from slow, deliberate movement to sudden, explosive action (mie).",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Shamisen"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "dramatic",
+        "stylized",
+        "intense"
+      ],
+      "musical_form": "Nagauta (long song) and accompaniment to dramatic action.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Rhythmic, often syncopated patterns driven by the shamisen.",
+      "sound_description": "The sound is defined by the percussive, sharp plucking of the shamisen and a highly controlled, rhythmic vocal style that emphasizes dramatic tension.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Monotone, stylized vocal delivery."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Mie: A dramatic, frozen pose used to emphasize a character's emotional state.",
+        "Hanamichi walk: A measured, stylized walk along the runway extending into the audience."
+      ],
+      "formation": "Proscenium stage with a hanamichi runway.",
+      "level_notes": "Advanced: requires years of training in specific lineage-based schools.",
+      "rhythm": "Rhythmic patterns dictated by the shamisen and vocal delivery."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "eb38a81446de87c111010e3669975a1b599109354d1f5d2e4d325bfe7451aef3",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific pedagogical methods used in traditional Kabuki schools for teaching movement? Evidence needed: Training manuals or interviews with current practitioners."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:kabuki-japan",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Kabuki",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "cdf30c226d978ed1",
+      "next_evidence": "Training manuals or interviews with current practitioners.",
+      "question": "What are the specific pedagogical methods used in traditional Kabuki schools for teaching movement?",
+      "source": "https://en.wikipedia.org/wiki/Kabuki",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current sources describe the history and aesthetics but lack the technical instruction details required for an interactive platform."
+    }
+  ],
+  "research_file": "research_results/kabuki-japan.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "kabuki-japan",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kabuki",
+    "https://www.wikidata.org/wiki/Q199701",
+    "https://es.wikipedia.org/wiki/Kabuki",
+    "https://fr.wikipedia.org/wiki/Kabuki",
+    "https://pt.wikipedia.org/wiki/Kabuki",
+    "https://de.wikipedia.org/wiki/Kabuki",
+    "https://ich.unesco.org/en/RL/00163",
+    "https://archive.org/details/ERIC_ED236712"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

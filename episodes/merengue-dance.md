@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-15 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed)
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An inviting, precise dance teacher emphasizing rhythmic accessibility, clear upper-body control, and joyful connection.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Danced Walk of the Dominican Republic
 NARRATION: This is Merengue (dance). 19th to 20th century.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (JVOjIzGaTdE)
 ON SCREEN: Title card: Merengue (dance) · Dominican Republic · 19th to 20th century
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: Merengue is structured as an accessible danced walk where partners ma
 NARRATION: The leader holds the follower's waist with their right hand while holding the follower's right hand with their left hand at the follower's eye level.
 NARRATION: Dancers keep their knees slightly bent left and right, causing the hips of both leader and follower to move in the same direction throughout the song.
 NARRATION: Watch for Danced walk, Pretzel turns.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (JVOjIzGaTdE)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Closed partner hold moving sideways or in small circles, expanding to open position for turns
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -329,7 +329,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Historically performed by acoustic groups in rural settings, merengue expanded into formal ballrooms and contemporary night clubs. Danced both in intimate community contexts in the Northern Cibao region and on polished dance floors worldwide, the setting dictates the style, ranging from personal acoustic performance spaces to modern nightlife venues.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'JVOjIzGaTdE', 'checked_by_vision_model': True, 'title': 'Bailando Merengue Mambo Callejero'}
 Images: 1 licensed — Garry Knight / Wikimedia Commons / CC BY-SA 2.0 (CC BY-SA 2.0)
 Footage: Image Dance, Salsa Merengue — https://archive.org/details/411Show-ImageDanceSalsaMerengue473
 Motifs: Close-up of knees bending to drive parallel hip movement, Eye-level handhold position in closed hold, Intricate twisting handholds during open turns, Traditional accordion and charrasca instruments being played

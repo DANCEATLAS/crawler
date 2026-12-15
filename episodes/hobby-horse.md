@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-15 · judge 9.1 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed reference footage; notable figures
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage; notable figures
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic folk historian and traditional processional dancer who emphasizes physical weight, frame control, and communal festivity.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Beasts of May and Midwinter: The Snapping Jaw of the Hobby Horse
 NARRATION: This is Hobby horse. attested from 14th century to present.
-ON SCREEN: Hero video, first 10 seconds (-z4gNr7mN3U)
+ON SCREEN: Hero video, first 10 seconds (yyD-qAvzxqk)
 ON SCREEN: Title card: Hobby horse · United Kingdom · attested from 14th century to present
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: The dance of the hobby horse varies according to frame construction a
 NARRATION: In the tourney horse format—such as the May Day 'Obby 'Oss of Padstow—the performer carries a circular framework tightly covered in black material with a head and snapping jaw protruding in front and a horsehair tail behind.
 NARRATION: Driven by a "Teaser" who waves a padded club, the 'Oss spins, lunges, and sways through the streets, occasionally swooping low to capture onlookers under its wide, knee-length skirt.
 NARRATION: Watch for Skirt Swoop, Jaw Snap.
-ON SCREEN: Hero video full screen, 30–45 s (-z4gNr7mN3U)
+ON SCREEN: Hero video full screen, 30–45 s (yyD-qAvzxqk)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Linear processional path down narrow town streets or door-to-door house entries
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -324,7 +324,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': '-z4gNr7mN3U', 'checked_by_vision_model': False, 'title': 'The Day I Became a NATIONAL HOBBY HORSE CHAMPION 🏆'}
+Hero video: {'youtube_id': 'yyD-qAvzxqk', 'checked_by_vision_model': True, 'title': 'Hobby horse dance'}
 Images: 8 licensed — Patricio Lorente / Wikimedia Commons / CC BY-SA 2.5 (CC BY-SA 2.5); Wamito / Wikimedia Commons / Public domain (Public domain); George Cruikshank (1792–1878) / Wikimedia Commons / Public domain (Public domain); anthrax5474 / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Gunawan Kartapranata / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: MISSING
 Motifs: Black fabric skirts whirling in narrow paved lanes, Wooden jaws snapping closed against bright ribbons, White Mari Lwyd sheet moving past doorstep lanterns, Teaser waving a padded club above moving crowds
@@ -336,7 +336,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 70 tutorial(s) of the ritual-sacred family studied · videos studied: 70
+Source: 71 tutorial(s) of the ritual-sacred family studied · videos studied: 71
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: deong-ttakki-deongtta-eolssu; uno dos; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop

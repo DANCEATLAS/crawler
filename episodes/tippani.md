@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-15 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; notable figures; lineage; two or more connections; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; notable figures; lineage; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An authoritative, respectful folk heritage educator highlighting labor traditions and community rhythm.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Rhythms of the Foundation: Gujarat's Tippani Dance
 NARRATION: This is Tippani. historical origin, continuing in present day.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (Z93FI4MHars)
 ON SCREEN: Title card: Tippani · India · historical origin, continuing in present day
 MUSIC: theme (30 s)
 
@@ -32,7 +32,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Garbo floor strike.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (Z93FI4MHars)
 ON SCREEN: Captions name each signature move as it appears
 MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: how_it_is_danced
@@ -289,7 +289,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The central prop is the tippani implement, consisting of two wooden sticks about 175 cm long joined by a wooden or iron block called a garbo at the lower end. Performance settings include traditional festivals and wedding celebrations.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'Z93FI4MHars', 'checked_by_vision_model': True, 'title': 'Gujarati Yatra : Tippani'}
 Images: 1 licensed — Augustus Binu/ facebook / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: MISSING
 Motifs: Parallel lines of 175 cm wooden sticks lifting and striking in unison., Close-ups of iron and wooden garbo blocks hitting the surface., Brass thali plates vibrating under percussion beaters.

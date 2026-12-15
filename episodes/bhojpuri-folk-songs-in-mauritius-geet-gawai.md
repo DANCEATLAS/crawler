@@ -2,7 +2,7 @@
 
 *Status: withheld-chapters · built 2026-12-15 · judge 9.55 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; signature moves; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; signature moves; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A warm cultural bearer or community practitioner guiding viewers through the traditional pre-wedding rituals of Mauritian Bhojpuri heritage.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Songs of Sacred Celebration: Mauritius's Geet-Gawai
 NARRATION: This is Bhojpuri folk songs in Mauritius, Geet-Gawai. 19th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (sW6tpJDASx8)
 ON SCREEN: Title card: Bhojpuri folk songs in Mauritius, Geet-Gawai · Mauritius · 19th century to present
 MUSIC: theme (30 s)
 
@@ -32,7 +32,7 @@ ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (sW6tpJDASx8)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Informal spatial layout centered around a sacred cloth arrangement, expanding into an open group space for participants.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -94,7 +94,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'sW6tpJDASx8', 'checked_by_vision_model': True, 'title': 'Geet Gawai - Indian Bhojpuri folk songs - by RKS Group Triolet - Mauritius'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Yellow turmeric, rice, grass, and coins arranged on a bright ceremonial cloth, The double-headed dholak drum being ritually blessed, Hands striking the chimta and tambourine amidst a seated circle of singers
@@ -104,7 +104,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 70 tutorial(s) of the ritual-sacred family studied · videos studied: 70
+Source: 71 tutorial(s) of the ritual-sacred family studied · videos studied: 71
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: deong-ttakki-deongtta-eolssu; uno dos; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop

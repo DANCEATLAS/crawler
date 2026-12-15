@@ -1,0 +1,863 @@
+{
+ "slug": "polonaise",
+ "name": "Polonaise",
+ "pack_version": "e2",
+ "built_at": "2026-12-15T07:52:14Z",
+ "researched_at": "2026-12-15T07:09:29Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A poised dance master with classical ballroom expertise and cultural knowledge of Polish traditions",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Polonaise",
+   "polonez",
+   "chodzony",
+   "la danse polonaise",
+   "polacca"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Polonaise",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Royal Procession That Survived Partitions",
+     "This is Polonaise. Roots in 16th-17th century chodzony; courtly form 17th-18th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (o3e1OH1BpjA)",
+     "Title card: Polonaise · Poland · Roots in 16th-17th century chodzony; courtly form 17th-18th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The polonaise originated as a peasant walking dance in Poland, recorded as early as the 15th century under names such as chodzony, chmielowy, pieszy, and wielki.",
+     "By the late 16th and 17th centuries, it was danced by the Szlachta nobility at weddings and court gatherings.",
+     "Through King Henry III of France, who was previously King of Poland, the dance entered French courts in the 17th century and became popular across European ballrooms under the name danse polonaise."
+    ],
+    "on_screen": [
+     "Map: Poland · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The polonaise is danced at major public events, New Year's balls, national celebrations, and weddings.",
+     "Today, it is inextricably linked with the studniówka, the high-school prom held approximately one hundred days before final exams.",
+     "UNESCO recognizes the tradition as a form of joint celebration that commemorates family and community moments, symbolizing cooperation, reconciliation, and equality.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is performed by pairs marching in a procession led by the first couple.",
+     "Participants walk arm-in-arm or holding hands, following a trajectory through the hall that includes figures such as promenades, alleys, parades, snails, and bridges where pairs raise joined hands for others to pass under.",
+     "The basic step involves a slight knee bend on the supporting leg while taking a step forward with the other.",
+     "Watch for Die Promenade, Die Fontaine / Bridge."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (o3e1OH1BpjA)",
+     "Captions name each signature move as it appears",
+     "Formation: Pairs marching in a procession following a trajectory proposed by the first pair, executing figures such as promenades, alleys, parades, snails, and fountains"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The polonaise is composed in a moderate 3/4 meter with a characteristic rhythm of an accented opening note followed by shorter subdivisions.",
+     "In classical music scores, the indication alla polacca denotes this specific character.",
+     "Listen for the Flauto piccolo, Flauto, Oboi, Clarinetti.",
+     "The pulse is 3/4 at about 92 beats a minute.",
+     "A majestic orchestral or keyboard texture in moderate triple meter anchored by an accented rhythmic opening and flowing processional pulse."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Polonaise No. 1 in A minor 'Pożegnanie Ojczyzny' — Michał Kleofas Ogiński; Polonaise in A-flat major, Op. 53 'Heroic' — Frédéric Chopin; Polonaises — Fryderyk Chopin, Samson François (1986)",
+     "Waveform or rhythm-pattern graphic: An accented opening note followed by shorter subdivisions and specific cadence patterns"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "During its peak in the noble courts, men wore the kontusz, a long coat with fur-lined sleeves secured by a decorated satin and silk belt known as a pas słucki, alongside high boots and feathered fur hats.",
+     "Women wore split-sleeved kontusz garments over long skirts, accompanied by jeweled headwear and boots.",
+     "Later periods saw military-influenced uniforms and sabres under Napoleon, while today participants typically wear regional folk costumes or formal evening attire for events like proms."
+    ],
+    "on_screen": [
+     "Image gallery: 4 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key historical figures include Michał Kleofas Ogiński, composer of the 1794 polonaise 'Pożegnanie Ojczyzny', and Frédéric Chopin, who composed twenty polonaises that established the romantic piano repertoire.",
+     "Princess Anna Maria of Saxony assembled a major historical collection of over 350 polonaise sheet music scores.",
+     "Regional variants include the traditional folk chodzony found in Mazovia, the northern Moravian starodavny sharing rhythmic and character traits, the Swedish semiquaver polska sharing common historical origins with early polonaises, and the regional polones performed at wedding receptions in Maluku and in the interior of Rio Grande do Sul in Brazil.",
+     "The polonaise developed from the 16th-century peasant chodzony walking dance into a 17th- and 18th-century courtly processional form."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Polonaise is sibling of Mazurka: One of Poland's five historic national dances in triple time.",
+     "Polonaise is sibling of Kujawiak: Listed alongside the polonaise as one of the national dances of Poland.",
+     "Polonaise is sibling of Krakowiak: Another of the five historic national dances of Poland.",
+     "Polonaise is variant of Polska: Shares a common origin and close rhythmic resemblance with the early polonaise."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Processional glide step starting with a slight knee bend on one leg while taking a step forward with the other",
+     "Promenade walk arm-in-arm with a partner following the lead pair's trajectory",
+     "Count it: 1-2-3, 2-2-3 (three counts a bar).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Step into the stately world of Poland's national polonaise, a processional dance of survival and celebration.",
+     "Sources: 9 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the basic processional posture and 3/4 walking step",
+   "level": "Level 1",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the basic processional posture and 3/4 walking step.",
+      "Level: Level 1. Difficulty of the dance overall: beginner.",
+      "Your instructor: A poised dance master with classical ballroom expertise and cultural knowledge of Polish traditions"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Stolze Haltung (proud posture) with a majestic and dignified bearing",
+      "Partners walk arm-in-arm or with joined hands, occasionally raising hands to create bridges"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4.",
+      "Rhythm pattern: An accented opening note followed by shorter subdivisions and specific cadence patterns.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 64 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Processional glide step starting with a slight knee bend on one leg while taking a step forward with the other",
+      "Step 2: Promenade walk arm-in-arm with a partner following the lead pair's trajectory",
+      "Footwork from the sources: The basic step involves bending one leg while taking a step forward with the other, followed by successive steps",
+      "Drill: Stand with proud posture and upright alignment"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Arch bridge formation where pairs raise joined hands for other participants to pass underneath",
+      "Drill: Practice the smooth 3/4 walking step with a subtle knee bend on the beat"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Maintain steady pacing in a single-file line"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Seated upper-body arm movements and gentle torso turns following the 3/4 meter · For children: A cheerful train procession game where children follow a leader through winding room patterns and overhead bridge tunnels"
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated upper-body arm movements and gentle torso turns following the 3/4 meter",
+      "For children: A cheerful train procession game where children follow a leader through winding room patterns and overhead bridge tunnels"
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 92 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the basic processional posture and 3/4 walking step.",
+      "The polonaise is danced at major public events, New Year's balls, national celebrations, and weddings.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute partner connections and promenade formations",
+   "level": "Level 2",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute partner connections and promenade formations.",
+      "Level: Level 2. Difficulty of the dance overall: beginner.",
+      "Your instructor: A poised dance master with classical ballroom expertise and cultural knowledge of Polish traditions"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Stolze Haltung (proud posture) with a majestic and dignified bearing",
+      "Partners walk arm-in-arm or with joined hands, occasionally raising hands to create bridges"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4.",
+      "Rhythm pattern: An accented opening note followed by shorter subdivisions and specific cadence patterns.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 64 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Processional glide step starting with a slight knee bend on one leg while taking a step forward with the other",
+      "Step 2: Promenade walk arm-in-arm with a partner following the lead pair's trajectory",
+      "Drill: Link arms with a partner while maintaining the glide step"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Arch bridge formation where pairs raise joined hands for other participants to pass underneath",
+      "Die Promenade: Couples march side by side in procession following the lead pair's path",
+      "Die Fontaine / Bridge: Pairs raise joined hands to create arches under which other participants pass",
+      "Drill: Practice stopping, turning toward partner, and bowing on cue"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Follow a designated leader in a winding floor pattern"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Seated upper-body arm movements and gentle torso turns following the 3/4 meter · For children: A cheerful train procession game where children follow a leader through winding room patterns and overhead bridge tunnels"
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated upper-body arm movements and gentle torso turns following the 3/4 meter",
+      "For children: A cheerful train procession game where children follow a leader through winding room patterns and overhead bridge tunnels"
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
+      "Full tempo, the whole sequence, twice. Formation: Pairs marching in a procession following a trajectory proposed by the first pair, executing figures such as promenades, alleys, parades, snails, and fountains"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 92 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute partner connections and promenade formations.",
+      "Key historical figures include Michał Kleofas Ogiński, composer of the 1794 polonaise 'Pożegnanie Ojczyzny', and Frédéric Chopin, who composed twenty polonaises that established the romantic piano repertoire.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Perform complex spatial figures including bridges and winding paths",
+   "level": "Level 3",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Perform complex spatial figures including bridges and winding paths.",
+      "Level: Level 3. Difficulty of the dance overall: beginner.",
+      "Your instructor: A poised dance master with classical ballroom expertise and cultural knowledge of Polish traditions"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Stolze Haltung (proud posture) with a majestic and dignified bearing",
+      "Partners walk arm-in-arm or with joined hands, occasionally raising hands to create bridges"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4.",
+      "Rhythm pattern: An accented opening note followed by shorter subdivisions and specific cadence patterns.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 64 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Promenade walk arm-in-arm with a partner following the lead pair's trajectory",
+      "Step 2: Arch bridge formation where pairs raise joined hands for other participants to pass underneath",
+      "Drill: Form overhead arches with joined hands while walking underneath"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Die Promenade: Couples march side by side in procession following the lead pair's path",
+      "Die Fontaine / Bridge: Pairs raise joined hands to create arches under which other participants pass",
+      "Drill: Execute serpentine 'snail' winding patterns in a group of pairs"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Lead a multi-pair procession through dynamic spatial turns"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Seated upper-body arm movements and gentle torso turns following the 3/4 meter · For children: A cheerful train procession game where children follow a leader through winding room patterns and overhead bridge tunnels"
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated upper-body arm movements and gentle torso turns following the 3/4 meter",
+      "For children: A cheerful train procession game where children follow a leader through winding room patterns and overhead bridge tunnels"
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
+      "Full tempo, the whole sequence, twice. Formation: Pairs marching in a procession following a trajectory proposed by the first pair, executing figures such as promenades, alleys, parades, snails, and fountains"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 92 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Perform complex spatial figures including bridges and winding paths.",
+      "The polonaise developed from the 16th-century peasant chodzony walking dance into a 17th- and 18th-century courtly processional form.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 92,
+  "meter": "3/4",
+  "rhythm_pattern": "An accented opening note followed by shorter subdivisions and specific cadence patterns",
+  "instruments": [
+   "Flauto piccolo",
+   "Flauto",
+   "Oboi",
+   "Clarinetti",
+   "Fagotti",
+   "Corni",
+   "Trombe",
+   "Tromboni"
+  ],
+  "vocal_style": null,
+  "musical_form": "ABA ternary form or suite movement with recurring thematic sections",
+  "mood": [
+   "majestic",
+   "stately",
+   "proud",
+   "joyful",
+   "moderate"
+  ],
+  "sound_description": "A majestic orchestral or keyboard texture in moderate triple meter anchored by an accented rhythmic opening and flowing processional pulse.",
+  "listen_before_composing": [
+   "Polonaise No. 1 in A minor 'Pożegnanie Ojczyzny' — Michał Kleofas Ogiński",
+   "Polonaise in A-flat major, Op. 53 'Heroic' — Frédéric Chopin",
+   "Polonaises — Fryderyk Chopin, Samson François (1986)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Polonaise (Poland). Meter 3/4. Tempo about 92 bpm. Rhythm pattern: An accented opening note followed by shorter subdivisions and specific cadence patterns. Instruments: Flauto piccolo, Flauto, Oboi, Clarinetti, Fagotti, Corni, Trombe, Tromboni. Form: ABA ternary form or suite movement with recurring thematic sections. Mood: majestic, stately, proud, joyful, moderate. It should sound like this: A majestic orchestral or keyboard texture in moderate triple meter anchored by an accented rhythmic opening and flowing processional pulse. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 64
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 92
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "o3e1OH1BpjA",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "During its peak in the noble courts, men wore the kontusz, a long coat with fur-lined sleeves secured by a decorated satin and silk belt known as a pas słucki, alongside high boots and feathered fur hats. Women wore split-sleeved kontusz garments over long skirts, accompanied by jeweled headwear and boots. Later periods saw military-influenced uniforms and sabres under Napoleon, while today participants typically wear regional folk costumes or formal evening attire for events like proms.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AKwiatkowski-chopin.jpg",
+    "https://commons.wikimedia.org/wiki/File%3APolonez_Pod_Go%C5%82ym_Niebem_-_Korneli_Szlegel.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AJan_Norblin-_Polonais.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Kwiatkowski-chopin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Kwiatkowski-chopin.jpg/1280px-Kwiatkowski-chopin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Teofil Kwiatkowski / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKwiatkowski-chopin.jpg",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Polonez_Pod_Go%C5%82ym_Niebem_-_Korneli_Szlegel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Polonez_Pod_Go%C5%82ym_Niebem_-_Korneli_Szlegel.jpg/1280px-Polonez_Pod_Go%C5%82ym_Niebem_-_Korneli_Szlegel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Korneli Szlegel / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APolonez_Pod_Go%C5%82ym_Niebem_-_Korneli_Szlegel.jpg",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Jan_Norblin-_Polonais.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Jan_Norblin-_Polonais.jpg/1280px-Jan_Norblin-_Polonais.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Jean-Pierre Norblin de La Gourdaine / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJan_Norblin-_Polonais.jpg",
+    "description": "Polonez"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Zbi%C3%B3r_najulubie%C5%84szych_polonez%C3%B3w.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Zbi%C3%B3r_najulubie%C5%84szych_polonez%C3%B3w.jpg/1280px-Zbi%C3%B3r_najulubie%C5%84szych_polonez%C3%B3w.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Hoesick, Ferdynand Wilhelm / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AZbi%C3%B3r_najulubie%C5%84szych_polonez%C3%B3w.jpg",
+    "description": "Nuty. Zbiór najulubieńszych polonezów, wyd. 1890\nPolonez kościuszkowski  ;  Pożegnanie ojczyzny ; Polonez pożegnalny ; Polonez F-dur ; Polonez G-dur"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Formal evening wear and historic student prom attire",
+   "Winding lines of pairs holding hands across a grand ballroom",
+   "Raised arms forming arched bridges for dancers to pass through",
+   "Dignified head bows between partners during pauses"
+  ],
+  "costume_notes": "During its peak in the noble courts, men wore the kontusz, a long coat with fur-lined sleeves secured by a decorated satin and silk belt known as a pas słucki, alongside high boots and feathered fur hats. Women wore split-sleeved kontusz garments over long skirts, accompanied by jeweled headwear and boots. Later periods saw military-influenced uniforms and sabres under Napoleon, while today participants typically wear regional folk costumes or formal evening attire for events like proms.",
+  "setting_notes": "The polonaise is danced at major public events, New Year's balls, national celebrations, and weddings. Today, it is inextricably linked with the studniówka, the high-school prom held approximately one hundred days before final exams. UNESCO recognizes the tradition as a form of joint celebration that commemorates family and community moments, symbolizing cooperation, reconciliation, and equality.",
+  "map": {
+   "country": "Poland",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "71 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 71,
+  "counting": "1-2-3, 2-2-3 (three counts a bar)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "deong-ttakki-deongtta-eolssu",
+   "uno dos",
+   "1-2-3-4",
+   "call out strongly to your boys",
+   "count four times slap",
+   "show your muscles eyeball your foe",
+   "stretch one and two",
+   "lift three and four",
+   "shift your weight",
+   "tap body weight tap",
+   "keep it really basic",
+   "lift two three hop"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "licensed reference footage",
+  "what to avoid / common mistakes"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Polonaise",
+  "https://www.wikidata.org/wiki/Q203478",
+  "https://es.wikipedia.org/wiki/Polonesa",
+  "https://fr.wikipedia.org/wiki/Polonaise_(danse)",
+  "https://pt.wikipedia.org/wiki/Polonesa",
+  "https://de.wikipedia.org/wiki/Polonaise",
+  "https://ich.unesco.org/en/RL/01982",
+  "https://archive.org/details/danceman201",
+  "https://archive.org/details/dansesnationales01napr"
+ ],
+ "claims_verified": 21,
+ "claims": 22,
+ "polished": false,
+ "input_fingerprint": "2401d71c760ef8123a05fd8d48bd4b2c6fe0544364e56c21db08d89c11252193",
+ "hero_checked": "pass"
+}

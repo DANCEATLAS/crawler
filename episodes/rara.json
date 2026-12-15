@@ -1,0 +1,392 @@
+{
+ "slug": "rara",
+ "name": "Rara",
+ "pack_version": "e2",
+ "built_at": "2026-12-15T07:52:14Z",
+ "researched_at": "2026-12-15T07:07:21Z",
+ "qc_score": 9.85,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A local Rara band leader or experienced dancer from Léogâne.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Rara",
+   "Gagá",
+   "Vodou taken on the road"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Rara",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Sound of the Revolution: Rara",
+     "This is Rara. Colonial roots (18th century) to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (b-9UDUUQiB8)",
+     "Title card: Rara · Haiti · Colonial roots (18th century) to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Rara likely developed during the period of colonial slavery in Saint-Domingue.",
+     "Enslaved people used the sound of their feet marching to church to communicate between chains, a practice that evolved into the rhythmic processions seen today.",
+     "After independence, the tradition continued as a celebration of victory and ancestral memory."
+    ],
+    "on_screen": [
+     "Map: Haiti · Caribbean",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Rara is performed from Ash Wednesday to Easter weekend.",
+     "It serves as a tribute to African ancestry, a form of political protest, and a religious practice often linked to Vodou.",
+     "It commemorates the slave revolutions that led to Haitian independence.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Performers march through the streets, often accompanied by twirlers using metal batons.",
+     "Dancers perform the 'gouyad,' characterized by joined hands behind the head, tilted chin, bent knees, and sensual, circular hip movements.",
+     "The energy of the dance increases when bands encounter other groups or spectators.",
+     "Watch for Gouyad."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (b-9UDUUQiB8)",
+     "Captions name each signature move as it appears",
+     "Formation: Linear street procession covering miles of distance."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The music centers on 'vaksin' (cylindrical bamboo trumpets) that produce a single tone and are struck rhythmically with a stick.",
+     "Other instruments include drums, maracas, güiras, metal bells, and 'konè' (conical trumpets made from recycled metal cans).",
+     "Listen for the vaksin (bamboo trumpets), drums, maracas, güiras.",
+     "A dense, percussive soundscape dominated by the hocketing of bamboo trumpets and the metallic clatter of recycled horns and scrapers, driven by a steady, energetic drum beat."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Repeating hocketed patterns played by vaksin trumpets."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Rara takes place in the streets, moving across miles of terrain over nearly 24-hour periods.",
+     "It is a public, outdoor performance that integrates the urban and rural landscape of Haiti."
+    ],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Manno Charlemagne, a folk singer and political figure who was forced into exile due to his music and later elected mayor of Port-au-Prince.",
+     "In the Dominican Republic, the tradition is known as 'gagá,' where it serves as a cultural homage to African ancestors and Haitian counterparts.",
+     "Rara is considered an Afro-Haitian tradition with potential Taino Amerindian influences, particularly in the use of güiros and maracas."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Rara is variant of Gagá: The Dominican Republic version of the Rara tradition."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Vodou is often implemented through the procession; outsiders should respect the religious nature of the 'work' performed by bands."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Follow the rhythmic, mobile tradition of Rara as it winds through the streets of Haiti from Ash Wednesday to Easter.",
+     "Sources: 5 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Repeating hocketed patterns played by vaksin trumpets.",
+  "instruments": [
+   "vaksin (bamboo trumpets)",
+   "drums",
+   "maracas",
+   "güiras",
+   "metal bells",
+   "konè (recycled metal trumpets)"
+  ],
+  "vocal_style": "Performed in Haitian Creole.",
+  "musical_form": "Processional music with repetitive, interlocking rhythmic layers.",
+  "mood": [
+   "energetic",
+   "commemorative",
+   "political",
+   "rhythmic"
+  ],
+  "sound_description": "A dense, percussive soundscape dominated by the hocketing of bamboo trumpets and the metallic clatter of recycled horns and scrapers, driven by a steady, energetic drum beat.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Rara (Haiti). Rhythm pattern: Repeating hocketed patterns played by vaksin trumpets.. Instruments: vaksin (bamboo trumpets), drums, maracas, güiras, metal bells, konè (recycled metal trumpets). Vocal style: Performed in Haitian Creole.. Form: Processional music with repetitive, interlocking rhythmic layers.. Mood: energetic, commemorative, political, rhythmic. It should sound like this: A dense, percussive soundscape dominated by the hocketing of bamboo trumpets and the metallic clatter of recycled horns and scrapers, driven by a steady, energetic drum beat. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "b-9UDUUQiB8",
+   "checked_by_vision_model": true,
+   "title": "Rara Nord-Ouest Haiti 2024"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Rara takes place in the streets, moving across miles of terrain over nearly 24-hour periods. It is a public, outdoor performance that integrates the urban and rural landscape of Haiti.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AGaga_en_San_Luis.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AVaksen.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Gaga_en_San_Luis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Gaga_en_San_Luis.jpg/1280px-Gaga_en_San_Luis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "LombinodrAlfonso Lomba / Wikimedia Commons / CC BY 3.0",
+    "license": "CC BY 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGaga_en_San_Luis.jpg",
+    "description": "Picture of \"Mayores\" dancing in a Gaga in San Luis, a rural community in Dominican Republic"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Vaksen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Vaksen.jpg/1280px-Vaksen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "LombinodrAlfonso Lomba / Wikimedia Commons / CC BY 3.0",
+    "license": "CC BY 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AVaksen.jpg",
+    "description": "Musician playing a Bamboo horn called Vaksen"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Bamboo trumpets (vaksin)",
+   "Recycled metal horns",
+   "Street processions at dusk",
+   "Baton twirling"
+  ],
+  "costume_notes": "Rara takes place in the streets, moving across miles of terrain over nearly 24-hour periods. It is a public, outdoor performance that integrates the urban and rural landscape of Haiti.",
+  "setting_notes": "Rara is performed from Ash Wednesday to Easter weekend. It serves as a tribute to African ancestry, a form of political protest, and a religious practice often linked to Vodou. It commemorates the slave revolutions that led to Haitian independence.",
+  "map": {
+   "country": "Haiti",
+   "region": "Caribbean",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "71 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 71,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "deong-ttakki-deongtta-eolssu",
+   "uno dos",
+   "1-2-3-4",
+   "call out strongly to your boys",
+   "count four times slap",
+   "show your muscles eyeball your foe",
+   "stretch one and two",
+   "lift three and four",
+   "shift your weight",
+   "tap body weight tap",
+   "keep it really basic",
+   "lift two three hop"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Rara_music",
+  "https://www.wikidata.org/wiki/Q3419744",
+  "https://fr.wikipedia.org/wiki/Rara",
+  "https://es.wikipedia.org/wiki/Rara_(música)",
+  "https://de.wikipedia.org/wiki/Rara_(Musik)"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "41a62598742ffe6ae84873d99afac2541a15a3257df28b21634d5c5af71813c9",
+ "hero_checked": "pass"
+}

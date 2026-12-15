@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "bomba-del-chota",
  "name": "Bomba del Chota",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "EC"
@@ -12,7 +12,9 @@
   "name": "Bomba del Chota",
   "country": "Ecuador",
   "country_code": "EC",
+  "flag_emoji": "🇪🇨",
   "region": "Chota Valley",
+  "family": "african-diaspora",
   "era": "Colonial origins (late 16th-c. African slave labor); consolidated 19th-20th c.",
   "tagline": "Afro-Ecuadorian drum, song and dance of the Chota Valley.",
   "profile": "Bomba del Chota is the Afro-Ecuadorian music-and-dance tradition of the Chota-Mira valley on the Imbabura/Carchi border, in communities such as Carpuela, El Juncal, Chalguayacu and La Concepcion (English Wikipedia). The word 'bomba' names the goatskin drum, the genre, and the dance. Couples dance with marked hip movement; women are known for dancing while balancing a bottle on the head (the 'baile de la botella'). Music is built on quatrain coplas with guitar, guiro, requinto and the bomba drum, and a related ensemble, the banda mocha, uses improvised instruments such as dried gourd horns and leaves (Spanish Wikipedia; All Around This World).",
@@ -20,7 +22,8 @@
   "aliases": [
    "Bomba",
    "Bomba afroecuatoriana",
-   "Bomba del Valle del Chota"
+   "Bomba del Valle del Chota",
+   "Bomba ecuatoriana"
   ],
   "related": [
    "Banda mocha",
@@ -29,7 +32,9 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Bomba_(Ecuador)",
-   "https://www.patrimoniocultural.gob.ec/la-bomba-es-parte-del-patrimonio-cultural-inmaterial-del-ecuador/"
+   "https://www.patrimoniocultural.gob.ec/la-bomba-es-parte-del-patrimonio-cultural-inmaterial-del-ecuador/",
+   "https://www.wikidata.org/wiki/Q4940448",
+   "https://es.wikipedia.org/wiki/Bomba_del_Chota"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Bomba_(Ecuador)",
   "wikidata_qid": "Q4940448",
@@ -42,6 +47,34 @@
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.85,
+  "last_researched_at": "2026-12-15T07:16:52Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Bomba del Chota represents the historical and cultural resilience of Afro-descendant communities in the Chota and Mira river valleys of northern Ecuador. Its origins are traced to the colonial period, when enslaved people of African descent—often arriving via the Caribbean or directly from Africa—were forced into labor in the region, then known as the Valle del Coangue. Over centuries, these communities developed a unique cultural synthesis, blending Bantu-influenced rhythmic structures with Spanish and indigenous melodic elements. The resulting tradition, known as 'Bomba,' serves as both a musical genre and a social practice that defines the identity of the Afro-Choteño people in communities such as Carpuela, El Juncal, Chalguayacu, and La Concepción.\n\nThe music is characterized by the use of the bomba drum, a goatskin instrument, alongside guitars, requintos, and guiros. A specialized, historically significant variant is the 'banda mocha,' an ensemble that emerged in the late 19th century. Lacking resources to purchase European-style instruments, local musicians created their own using dried gourd horns, leaves, machetes, and other found objects, producing a distinct, rhythmic sound that remains a hallmark of traditional Bomba. Modern iterations, known as 'Bomba coangue,' have integrated elements of salsa, cumbia, and reggaeton, expanding the genre's reach into urban centers like Quito and Ibarra.\n\nDance in the Bomba tradition is highly versatile, adapting to different social contexts. It is performed in three primary ways: as an intimate partner dance characterized by close proximity and hip movement; as a display of technical skill in two facing rows; or as a playful, train-like line formation. Women often incorporate the 'baile de la botella,' balancing bottles or baskets on their heads while dancing, demonstrating exceptional balance and mastery. The attire is typically light and colorful, suited to the warm climate of the Chota Valley, with women wearing pleated skirts and men in white shirts and trousers, often dancing barefoot. In 2020, the tradition was formally certified as part of Ecuador's Intangible Cultural Heritage, underscoring its role as a vital, living expression of Afro-Ecuadorian history and community life.",
+  "album_candidates": [
+   {
+    "title": "Latitud cero",
+    "artist": "Various",
+    "source": "https://es.wikipedia.org/wiki/Bomba_del_Chota",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Tamborbomba.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Tamborbomba.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1094,
+    "height": 822,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "attribution": "Donrembe / Wikimedia Commons / CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATamborbomba.png",
+    "description": "Bomba, tambor usado en el género musical homónimo."
+   }
+  ],
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -61,6 +94,206 @@
     "lesson_status": "candidate"
    }
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The tradition originated during the colonial era among enslaved Africans in the Valle del Coangue (now Chota Valley). It is a hybrid of African, indigenous, and Spanish influences, representing a survival of cultural identity despite the hardships of slavery. The 'banda mocha' format emerged in the late 19th century as a creative adaptation of European military bands using improvised instruments.",
+   "how_it_is_danced": "There are three primary forms: a close-contact partner dance with rhythmic hip movement; a competitive display of skill performed in two facing rows; and a playful 'train' formation where dancers follow the leader in a line. Women frequently dance with bottles or baskets balanced on their heads.",
+   "music_and_instruments": "The core instrument is the 'bomba' drum. Other instruments include guitars, requintos, and guiros. The 'banda mocha' variant uses improvised instruments including dried gourd horns, orange leaves, flutes, machetes, and bombos.",
+   "costume_and_setting": "Women wear large, colorful pleated skirts, petticoats, and light blouses, often accessorized with headscarves, ribbons, or combs. Men wear white long-sleeved shirts and white trousers. Dancers typically perform barefoot or in simple canvas shoes.",
+   "occasions_and_meaning": "Bomba is a central element of festivals and social gatherings in the Chota and Mira river valleys. It is a vital marker of Afro-Choteño identity and is performed in both traditional community settings and modern urban contexts like discothèques.",
+   "notable_figures": "Edgar Gonzalón, Zoila Espinoza Minda, Grupo Marabu, Poder Negro, Oro Negro, and Nery Padilla.",
+   "regional_variants": "Bomba tradicional (performed with banda mocha) and Bomba coangue (a modern fusion with genres like salsa and reggaeton).",
+   "lineage": "The tradition is linked to Bantu cultural roots brought via the Middle Passage and has evolved through contact with Spanish and indigenous cultures in the Ecuadorian Andes."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Maintain close proximity to partner (if dancing in pairs).",
+    "Engage in rhythmic hip movement.",
+    "Balance a bottle or basket on the head (advanced).",
+    "Follow the leader in a line formation (train style)."
+   ],
+   "rhythm": "Varies from light and danceable to fast-paced, percussion-heavy rhythms.",
+   "formation": "Pairs, two facing rows, or a single-file line.",
+   "level_notes": "not described in sources"
+  },
+  "claims": [
+   {
+    "text": "Bomba del Chota is an Afro-Ecuadorian music and dance form from the Chota Valley area of Ecuador.",
+    "source": "https://en.wikipedia.org/wiki/Bomba_(Ecuador)"
+   },
+   {
+    "text": "The tradition was declared Intangible Cultural Heritage of the country in 2020.",
+    "source": "https://es.wikipedia.org/wiki/Bomba_del_Chota"
+   },
+   {
+    "text": "The music is played with guitars, requintos, and the bomba drum.",
+    "source": "https://es.wikipedia.org/wiki/Bomba_del_Chota"
+   },
+   {
+    "text": "The banda mocha is a traditional instrumental group that uses improvised instruments.",
+    "source": "https://es.wikipedia.org/wiki/Bomba_del_Chota"
+   },
+   {
+    "text": "Women often dance while balancing a bottle on their heads.",
+    "source": "https://es.wikipedia.org/wiki/Bomba_del_Chota"
+   },
+   {
+    "text": "The dance is performed in three primary ways, including a partner dance, a row formation, and a line formation.",
+    "source": "https://es.wikipedia.org/wiki/Bomba_del_Chota"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Tamborbomba.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Tamborbomba.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Tamborbomba.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1094,
+    "height": 822,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Donrembe",
+    "description": "Bomba, tambor usado en el género musical homónimo.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATamborbomba.png",
+    "attribution": "Donrembe / Wikimedia Commons / CC0"
+   }
+  ],
+  "gaps": [
+   "Specific footwork counts and technical terminology are not described in the sources.",
+   "Detailed safety guidelines for dance movements are not described in the sources."
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [
+    "Bomba drum",
+    "Guitar",
+    "Requinto",
+    "Guiro",
+    "Dried gourd horns",
+    "Orange leaves"
+   ],
+   "vocal_style": "not described in sources",
+   "musical_form": "Quatrain coplas",
+   "mood_keywords": [
+    "festive",
+    "rhythmic",
+    "lively"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Latitud cero",
+     "artist": "Various"
+    },
+    {
+     "title": "El negrito de la salsa",
+     "artist": "Edgar Gonzalón"
+    }
+   ],
+   "sound_description": "A percussion-driven sound featuring the deep, resonant tone of the bomba drum, layered with the melodic strumming of guitars and the sharp, rhythmic scraping of the guiro."
+  },
+  "movement_profile": {
+   "posture": "Upright, especially when balancing objects on the head.",
+   "footwork": "not described in sources",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "Prominent, rhythmic hip movement is a signature of the partner dance.",
+   "formation_and_space": "Pairs, two facing rows, or a single-file line.",
+   "partnering": "Close contact, often dancing chest-to-chest or back-to-chest.",
+   "tempo_feel": "Varies from mid-tempo to very fast.",
+   "signature_moves": [
+    {
+     "name": "Baile de la botella",
+     "description": "Dancing while balancing a glass bottle or basket on the head."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Rhythm of the Chota Valley",
+   "logline": "Discover the Afro-Ecuadorian tradition of Bomba, where history is kept alive through the beat of the drum and the balance of a bottle.",
+   "beats": [
+    "Introduction to the Chota Valley landscape.",
+    "The history of the bomba drum and its Bantu roots.",
+    "Demonstration of the 'banda mocha' and its improvised instruments.",
+    "The three forms of dance: partner, row, and line.",
+    "A masterclass on the 'baile de la botella'.",
+    "Modern fusion: how Bomba is evolving today."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the basic rhythmic step in a line formation.",
+     "drills": [
+      "Rhythmic walking to the beat",
+      "Simple hip swaying",
+      "Following a leader in a line"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "The bomba drum",
+    "Pleated skirts in motion",
+    "Bottles balanced on heads",
+    "The Chota Valley river landscape"
+   ],
+   "instructor_persona": "An elder or experienced performer from a Chota Valley community.",
+   "music_cue": "Traditional Bomba rhythm featuring the bomba drum and guiro."
+  },
+  "connections": [
+   {
+    "name": "Banda mocha",
+    "relation": "variant",
+    "note": "A traditional instrumental ensemble using improvised instruments."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-15T07:16:52Z",
+  "qc_score": 9.85
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 14,
+  "of": 15,
+  "missing": [
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   }
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "arms": "performance",
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -231,6 +464,15 @@
    }
   }
  ],
- "fingerprint": "28a180e39ec48a1d",
- "updated": "2026-11-30"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 7,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/bomba-del-chota.json"
+ },
+ "fingerprint": "be81f644cdc9e19f",
+ "updated": "2026-12-15"
 }

@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 2,
-  "missing": 27
+  "one_witness": 7,
+  "missing": 22
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -30,7 +30,11 @@
    ]
   },
   "described": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "A sharp, rhythmic percussive sound produced by striking a slit drum or metal tin, providing a steady pulse for the dancers.",
+   "witnesses": [
+    "the dance's research"
+   ]
   }
  },
  "time": {
@@ -44,7 +48,11 @@
    "state": "missing"
   },
   "rhythm_cell": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "Steady percussive beat",
+   "witnesses": [
+    "the dance's research"
+   ]
   },
   "rhythm_as_a_grid": {
    "state": "missing"
@@ -58,10 +66,22 @@
  },
  "sound": {
   "instruments": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    "slit drum",
+    "metal tin"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
   },
   "voice": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "None (traditional); vocal commands by lead dancer only.",
+   "witnesses": [
+    "the dance's research"
+   ]
   },
   "key_and_mode": {
    "state": "missing"
@@ -75,7 +95,11 @@
  },
  "form": {
   "form": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "Percussive accompaniment",
+   "witnesses": [
+    "the dance's research"
+   ]
   },
   "length": {
    "state": "missing"
@@ -125,5 +149,5 @@
   "the_tradition_is_named": "Tonga, Tonga (from Wallis & Futuna)",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-12"
+ "updated": "2026-12-15"
 }

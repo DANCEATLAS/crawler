@@ -2,7 +2,7 @@
  "slug": "seungjeonmu",
  "name": "Seungjeonmu",
  "pack_version": "e2",
- "built_at": "2026-12-15T05:37:39Z",
+ "built_at": "2026-12-15T07:52:15Z",
  "researched_at": "2026-11-16T20:52:12Z",
  "qc_score": 8.95,
  "status": "withheld-chapters",
@@ -65,7 +65,7 @@
      "This is Seungjeonmu. 1st century BC – present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (Iv2Sv1_Tei4)",
      "Title card: Seungjeonmu · South Korea · 1st century BC – present"
     ],
     "music": "theme (30 s)"
@@ -108,7 +108,7 @@
      "Watch for Sword Twirling."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (Iv2Sv1_Tei4)",
      "Captions name each signature move as it appears",
      "Formation: Circular formation around a central drum"
     ],
@@ -262,7 +262,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "Iv2Sv1_Tei4",
+   "checked_by_vision_model": false,
+   "title": "한국의명인 승전무 엄옥자 [한국의명인을찾아서 02회] 한국방송통신대학교"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -297,8 +301,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "70 tutorial(s) of the ritual-sacred family studied",
-  "videos_studied": 70,
+  "source": "71 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 71,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -337,7 +341,7 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
+  "the hero video's vision check",
   "licensed images (3 needed)",
   "licensed reference footage"
  ],
@@ -348,6 +352,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "920ed5564023d87668f0ec6e1a66408dd7fcabe6ec041bdbf9dfb2f43d946d33",
- "hero_checked": null
+ "input_fingerprint": "79eeaca003e31e8cd503c7ad3f965b83bf521f19173bc1aa19b8a9f20b909025",
+ "hero_checked": "fail"
 }

@@ -35,6 +35,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Tango_Liso",
   "wikidata_qid": "Q131378736",
   "unesco": false,
+  "hero_video_youtube_id": "sh80JwnnC6s",
+  "video_stack": [
+   {
+    "youtube_id": "sh80JwnnC6s",
+    "role": "hero",
+    "title": "Evolution of tango liso",
+    "channel": "darkpolygon",
+    "hd": false
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -48,6 +58,15 @@
   "profile_long": "Tango Liso, or 'smooth tango,' represents a pivotal shift in the history of Argentine dance, marking the transition from the rowdy outskirts of Buenos Aires to the central dance halls of the city. Between 1905 and 1910, as tango moved into the 'arrabales' frequented by Italian immigrants, the dance underwent a process of simplification and refinement. These new dancers, often untrained and unfamiliar with the African-influenced rhythms of earlier tango, found the aggressive 'cortes y quebradas' (cuts and breaks) difficult to execute in the cramped, over-crowded environments of the city center. Consequently, the dance was stripped of its more suggestive and athletic elements, resulting in a style characterized by a general quality of 'fatigue' and more predictable figures.\n\nIn terms of movement, Tango Liso is defined by its verticality and contact with the floor. Unlike the earlier styles that featured 'taconeo' (heel-stamping) or high-energy kicks, Liso requires the feet to remain flush to the ground. The choreography emphasizes the 'caminada' (walking steps) and basic figures like 'ochos' (figure-eights) and 'molinetes.' The posture is strictly upright, with knees only slightly softened, and the couple remains offset to their right. This lack of 'ganchos' (hooks) and 'sacadas' (displacements) made the dance more democratic, allowing people who could not afford the time or physical demand of professional-level tango to participate in the social scene. Traditional 'tangueros' initially looked down on this style for its reduced improvisational range, yet its accessibility was exactly what fueled its spread.\n\nThe music of the era reflected this 'Italization' of the dance. For a brief period, instruments like the mandolin and accordion were introduced into primitive tango bands, softening the sound to match the smoother movements of the dancers. This shift in both music and movement proved highly palatable to European tastes. By the early 20th century, Tango Liso had reached Paris, where it was embraced by the cultured sectors of the Belle Époque. More than one hundred dance academies in Paris began teaching this Europeanized version, sparking a global 'tangomania.' This international success eventually elevated the status of tango back in Argentina, where the local elite finally accepted the dance as a legitimate cultural export.\n\nBeyond the dance floor, the culture of Tango Liso was deeply intertwined with the development of 'lunfardo,' an Italian-influenced slang that became the language of tango lyrics. This linguistic and rhythmic fusion helped define the identity of Buenos Aires. While Tango Liso eventually evolved into the more codified Ballroom Tango and the more intense Tango de Salon, its legacy remains in the foundational walking patterns and the social etiquette of the 'milonga.' It stands as the version of tango that bridged the gap between a marginalized street dance and a world-renowned art form, proving that simplification can lead to universal resonance.",
   "movie_ready": true,
   "tradition_status": "historical",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-15T07:36:32Z",
+   "soft_fail": [
+    "hd",
+    "camera_ok"
+   ]
+  },
   "related_slugs": [
    "argentine-tango",
    "finnish-tango"
@@ -253,16 +272,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    },
    {
     "key": "study_video",
@@ -278,11 +293,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 5,
+  "gaps": 4,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/tango-liso.json"
  },
- "fingerprint": "6564c4390cede057",
- "updated": "2026-12-06"
+ "fingerprint": "91a9227bd8fd6929",
+ "updated": "2026-12-15"
 }

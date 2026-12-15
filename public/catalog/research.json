@@ -3,28 +3,25 @@
  "what_this_is": "The reading list of the mentor's study. A finding is shown only when the words quoted for it were found in the source. Most studies are about learning movement in general, not dance. Read by a machine, not yet checked by a person.",
  "counts": {
   "topics": 112,
-  "read": 93,
-  "next": 2,
+  "read": 95,
+  "next": 0,
   "waiting": 0,
   "thin": 17,
   "no_sources": 0,
   "unanswered": 0,
   "owner_topics": 46,
-  "owner_read": 34,
-  "papers": 55,
-  "papers_shown": 55,
-  "findings_checked": 428,
+  "owner_read": 36,
+  "papers": 58,
+  "papers_shown": 58,
+  "findings_checked": 441,
   "searches": 58,
-  "searches_asked": 33
+  "searches_asked": 34
  },
  "a_night": {
   "topics": 6,
   "papers": 4
  },
- "next": [
-  "saying_the_cue_oneself",
-  "the_musical_phrase"
- ],
+ "next": [],
  "groups": [
   {
    "key": "ease",
@@ -1818,19 +1815,98 @@
     {
      "key": "saying_the_cue_oneself",
      "name": "saying the cue oneself",
-     "state": "next",
+     "state": "read",
      "tags": [
       "counts_and_rhythm",
       "self_check"
+     ],
+     "on": "2026-12-15",
+     "principle": "Using self-talk strategies, particularly instructional cues, can effectively facilitate the learning and performance of motor tasks.",
+     "for_the_teacher": [
+      "Teach students to use instructional self-talk, such as repeating specific movement cues to themselves while practicing.",
+      "Encourage students to use self-talk specifically when learning new or complex dance steps.",
+      "Provide training or guidance on how to create effective instructional cues rather than just motivational ones."
+     ],
+     "when_it_does_not_apply": "The effectiveness of self-talk for power-based tasks remains inconclusive due to a lack of empirical data.",
+     "findings": [
+      {
+       "finding": "Self-talk is an effective strategy for improving performance, especially for tasks that are new to the learner.",
+       "quote": "The results of this study establish the effectiveness of self-talk in sport, encourage the use of self-talk as a strategy to facilitate learning and enhance performance",
+       "source": "https://europepmc.org/article/MED/26167788"
+      },
+      {
+       "finding": "Instructional self-talk is particularly beneficial for tasks requiring fine motor control.",
+       "quote": "Instructional self-talk was more effective for fine tasks than was motivational self-talk; moreover, instructional self-talk was more effective for fine tasks rather than gross tasks.",
+       "source": "https://europepmc.org/article/MED/26167788"
+      },
+      {
+       "finding": "Training learners in how to use self-talk improves the effectiveness of the intervention.",
+       "quote": "Finally, interventions including self-talk training were more effective than those not including self-talk training.",
+       "source": "https://europepmc.org/article/MED/26167788"
+      },
+      {
+       "finding": "Self-talk is a recognized psychological intervention that can help individuals manage stress and improve performance.",
+       "quote": "Goal setting, positive self-talk, attribution theory, and relaxation or mental imagery are psychologic interventions that can help injured athletes cope with psychosocial stressors.",
+       "source": "https://europepmc.org/article/MED/18395654"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://europepmc.org/article/MED/26167788",
+       "title": "Self-Talk and Sports Performance: A Meta-Analysis",
+       "authors": "Hatzigeorgiadis A, Zourbanos N, Galanis E, Theodorakis Y.",
+       "year": "2011",
+       "journal": "Perspectives on psychological science : a journal of the Association for Psychological Science"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/18395654",
+       "title": "Psychologic stress related to injury and impact on sport performance",
+       "authors": "Nippert AH, Smith AM.",
+       "year": "2008",
+       "journal": "Physical medicine and rehabilitation clinics of North America"
+      }
      ]
     },
     {
      "key": "the_musical_phrase",
      "name": "the musical phrase",
-     "state": "next",
+     "state": "read",
      "tags": [
       "counts_and_rhythm",
       "chunking"
+     ],
+     "on": "2026-12-15",
+     "principle": "A musical phrase is a complete musical thought that functions as a distinct unit of rhythm and melody, ending in a point of arrival or repose.",
+     "for_the_teacher": [
+      "Help students identify the 'point of arrival' or cadence at the end of a musical phrase to guide their movement phrasing.",
+      "Encourage students to listen for the 'period of motion' within a phrase to understand how to sustain energy between downbeats.",
+      "Use the concept of musical phrases to help students organize their dance steps into complete, meaningful sequences."
+     ],
+     "when_it_does_not_apply": "The definition of a phrase is ambiguous and can vary in length, making it difficult to apply consistently across all types of music.",
+     "findings": [
+      {
+       "finding": "A musical phrase is a self-contained unit that conveys a complete musical thought.",
+       "quote": "a phrase is the smallest musical unit that conveys a more or less complete musical thought.",
+       "source": "https://en.wikipedia.org/wiki/Phrase_(music)"
+      },
+      {
+       "finding": "Phrases are defined by their structure, which includes an initial downbeat, a period of motion, and a final point of arrival.",
+       "quote": "Edward Cone analyses the \"typical musical phrase\" as consisting of an \"initial downbeat, a period of motion, and a point of arrival marked by a cadential downbeat\".",
+       "source": "https://en.wikipedia.org/wiki/Phrase_(music)"
+      },
+      {
+       "finding": "Understanding the rhythmic structure of phrases is essential for effective performance.",
+       "quote": "Discovering a work's phrase rhythm is a gateway to its understanding and to effective performance.",
+       "source": "https://en.wikipedia.org/wiki/Phrase_(music)"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Phrase_(music)",
+       "title": "Phrase (music)",
+       "authors": "Wikipedia contributors",
+       "journal": "Wikipedia"
+      }
      ]
     }
    ]
@@ -5150,6 +5226,129 @@
  ],
  "papers": [
   {
+   "key": "paper-med-33262716",
+   "title": "A Device for Children's Instrumental Creativity and Learning: An Overview of the MIROR Platform",
+   "on": "2026-12-15",
+   "tags": [
+    "repetition",
+    "play_and_variation"
+   ],
+   "authors": "Addessi AR.",
+   "year": "2020",
+   "journal": "Frontiers in psychology",
+   "url": "https://europepmc.org/article/MED/33262716",
+   "cited_by": 1,
+   "principle": "Learning and creativity are fostered through a reflexive interaction process that combines repetition with continuous variation.",
+   "for_the_teacher": [
+    "Encourage students to repeat a movement phrase and then immediately introduce a small variation to it.",
+    "Use a 'copy and change' approach where the student imitates a movement and then modifies it to explore creative possibilities."
+   ],
+   "findings": [
+    {
+     "finding": "The reflexive interaction paradigm relies on a mechanism where movements or musical phrases are both repeated and varied.",
+     "quote": "The main feature of reflexive interaction is the repetition-variation mechanism: something is repeated and varied during the interaction, through a continual process of imitation and variation.",
+     "source": "https://europepmc.org/article/MED/33262716"
+    },
+    {
+     "finding": "Reflexive interaction is an effective approach for supporting the development of both musical and motor creativity.",
+     "quote": "The hypothesis of the MIROR project was that reflexive interaction sustains and promotes the learning and creative expression processes of music and movement.",
+     "source": "https://europepmc.org/article/MED/33262716"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/33262716",
+     "title": "A Device for Children's Instrumental Creativity and Learning: An Overview of the MIROR Platform",
+     "authors": "Addessi AR.",
+     "year": "2020",
+     "journal": "Frontiers in psychology"
+    }
+   ]
+  },
+  {
+   "key": "paper-med-26233523",
+   "title": "Bodystorming: effects of collaboration and familiarity on improvising contemporary dance",
+   "on": "2026-12-15",
+   "tags": [
+    "play_and_variation",
+    "social_connection"
+   ],
+   "authors": "Stevens CJ, Leach J.",
+   "year": "2015",
+   "journal": "Cognitive processing",
+   "url": "https://europepmc.org/article/MED/26233523",
+   "cited_by": 2,
+   "principle": "Collaborating with others during improvisation can enhance creativity and generate more movement ideas than working alone.",
+   "for_the_teacher": [
+    "Encourage students to improvise in pairs to stimulate the generation of new movement ideas.",
+    "Incorporate collaborative improvisation exercises into the curriculum to increase student engagement and satisfaction."
+   ],
+   "when_it_does_not_apply": "The study focused on professional dancers; results might differ for beginners or non-professional populations.",
+   "findings": [
+    {
+     "finding": "Dancers report generating more movement ideas when working in pairs compared to working alone.",
+     "quote": "In both tasks, there was a tendency for self-report of a greater number of movement ideas expressed in familiar and unfamiliar pairs than alone.",
+     "source": "https://europepmc.org/article/MED/26233523"
+    },
+    {
+     "finding": "Collaborative improvisation can lead to higher task satisfaction and interest compared to solo practice.",
+     "quote": "In the non-expressive task, ratings of the task were higher in pairs (M = 3.02, SD 0.82) than in the solo (M = 2.67, SD 0.96) condition.",
+     "source": "https://europepmc.org/article/MED/26233523"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/26233523",
+     "title": "Bodystorming: effects of collaboration and familiarity on improvising contemporary dance",
+     "authors": "Stevens CJ, Leach J.",
+     "year": "2015",
+     "journal": "Cognitive processing"
+    }
+   ]
+  },
+  {
+   "key": "paper-med-29882858",
+   "title": "Sources of Embodied Creativity: Interactivity and Ideation in Contact Improvisation",
+   "on": "2026-12-15",
+   "tags": [
+    "play_and_variation",
+    "social_connection"
+   ],
+   "authors": "Kimmel M, Hristova D, Kussmaul K.",
+   "year": "2018",
+   "journal": "Behavioral sciences (Basel, Switzerland)",
+   "url": "https://europepmc.org/article/MED/29882858",
+   "cited_by": 25,
+   "principle": "Creative movement emerges through a continuous, interactive process of responding to momentary physical cues and shared momentum between partners.",
+   "for_the_teacher": [
+    "Encourage learners to practice responding to physical cues from a partner with a 'yes, and' mindset to build collaborative movement.",
+    "Teach students to identify and act upon 'micro-affordances' or small physical opportunities that arise during movement.",
+    "Focus on developing 'emergence management' skills, where learners guide collective dynamics rather than strictly following a pre-planned sequence."
+   ],
+   "when_it_does_not_apply": "This research focuses specifically on Contact Improvisation and emergent, partner-based movement, which may not apply to solo choreography or highly structured, rigid dance styles.",
+   "findings": [
+    {
+     "finding": "Dancers create movement by constantly responding to short-lived physical opportunities with either acceptance or redirection.",
+     "quote": "dancers produce a stream of momentary micro-intentions that say “yes, and”, or “no, but” to short-lived micro-affordances, which allows both individuals to skillfully continue, elaborate, tweak, or redirect",
+     "source": "https://europepmc.org/article/MED/29882858"
+    },
+    {
+     "finding": "Creative movement in partner-based dance often arises from interpersonal synergies rather than pre-planned choreography.",
+     "quote": "Most frequently, CI creativity occurs in tightly coupled behavior and is radically emergent. This means that interpersonal synergies emerge without anybody’s prior design or planned coordination.",
+     "source": "https://europepmc.org/article/MED/29882858"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/29882858",
+     "title": "Sources of Embodied Creativity: Interactivity and Ideation in Contact Improvisation",
+     "authors": "Kimmel M, Hristova D, Kussmaul K.",
+     "year": "2018",
+     "journal": "Behavioral sciences (Basel, Switzerland)"
+    }
+   ]
+  },
+  {
    "key": "paper-med-27216230",
    "title": "More than just dancing: experiences of people with Parkinson's disease in a therapeutic dance program",
    "on": "2026-12-15",
@@ -7493,6 +7692,6 @@
    ]
   }
  ],
- "fingerprint": "5ffe9e6599c2b860",
+ "fingerprint": "05cb96ae4506415a",
  "updated": "2026-12-15"
 }

@@ -5,15 +5,19 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 3,
+  "held": 6,
   "one_witness": 9,
-  "missing": 17
+  "missing": 14
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "held",
+   "value": "Sevillanas",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "a work's own title"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -170,10 +174,36 @@
    "state": "missing"
   },
   "performers": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "name": "Isabel Pantoja",
+     "musicbrainz": "730e5c7d-4d24-4a43-bc30-85c9ce41e35b",
+     "made_a_work_filed_under_the_style": true
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
   },
   "albums": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Niña Isabela",
+     "by": "Isabel Pantoja",
+     "year": "1977",
+     "wikidata": "Q28060499",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
   },
   "recordings": {
    "state": "missing"
@@ -260,5 +290,5 @@
   "the_tradition_is_named": "Spain, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-13"
+ "updated": "2026-12-15"
 }

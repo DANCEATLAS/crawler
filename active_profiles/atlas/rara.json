@@ -1,13 +1,68 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hands joined behind the head during the gouyad; baton-twirlers use metal batons.",
+      "difficulty": "intermediate",
+      "footwork": "Marching steps synchronized to the drum beat.",
+      "formation_and_space": "Linear street procession covering miles of distance.",
+      "hips_and_torso": "Hips roll in sensual circles during the gouyad.",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "Upright for marching, with knees bent for the gouyad.",
+      "signature_moves": [
+        {
+          "description": "A dance with hands joined behind the head, chin tilted, knees bent, and hips rolling in circles.",
+          "name": "Gouyad"
+        }
+      ],
+      "tempo_feel": "Energetic and persistent.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "vaksin (bamboo trumpets)",
+        "drums",
+        "maracas",
+        "güiras",
+        "metal bells",
+        "konè (recycled metal trumpets)"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "energetic",
+        "commemorative",
+        "political",
+        "rhythmic"
+      ],
+      "musical_form": "Processional music with repetitive, interlocking rhythmic layers.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Repeating hocketed patterns played by vaksin trumpets.",
+      "sound_description": "A dense, percussive soundscape dominated by the hocketing of bamboo trumpets and the metallic clatter of recycled horns and scrapers, driven by a steady, energetic drum beat.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Performed in Haitian Creole."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Marching rhythmically to the beat of the vaksin and drums.",
+        "Gouyad: Hands joined behind the head, chin tilted, knees bent, and hips rolling in circles."
+      ],
+      "formation": "Street procession, moving in a line or group formation.",
+      "level_notes": "Requires high stamina for long-distance marching and precise control of hip isolation for the gouyad.",
+      "rhythm": "Interlocking hocketed patterns played on bamboo trumpets."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "41889959dd8ecd6adf094f9442625aa82a098da68e863be63987363ea28df246",
+  "fingerprint": "f66a697dae82c9c80204d802aa24b5e5ff9a4784b0ad742a8390370603f389c8",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +70,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: what_to_avoid",
+      "music_structure: meter",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -46,7 +100,7 @@
   "music_options": [],
   "name": "Rara",
   "open_questions": [],
-  "research_file": null,
+  "research_file": "research_results/rara.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -56,7 +110,13 @@
     "session_modes": []
   },
   "slug": "rara",
-  "sources": [],
-  "state": "researching",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Rara_music",
+    "https://www.wikidata.org/wiki/Q3419744",
+    "https://fr.wikipedia.org/wiki/Rara",
+    "https://es.wikipedia.org/wiki/Rara_(música)",
+    "https://de.wikipedia.org/wiki/Rara_(Musik)"
+  ],
+  "state": "teaching_withheld",
   "video_evidence": []
 }

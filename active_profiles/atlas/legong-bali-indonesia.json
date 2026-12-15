@@ -1,0 +1,164 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "rigorous physical training schedules",
+          "complex dramatic pantomime plots",
+          "heavy headdresses"
+        ],
+        "counts": "Simple 4-count rhythms matching basic gamelan beats.",
+        "duration_minutes": "5",
+        "game_version": "Interactive mirror-matching game where children mimic the hand fan movements and eye expressions of a partner."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "balance",
+          "knees",
+          "spine",
+          "jumps"
+        ],
+        "counts": "Simplified 4-count or 8-count phrases matched to steady percussion.",
+        "seated_version": "Seated upper-body version focusing on wrist rotations, finger articulation, and seledet eye movements while sitting upright.",
+        "standing_version": "Supported standing version with a ballet barre or stable chair, utilizing a high stance and omitting deep knee bends.",
+        "tempo_and_range": "Reduced tempo to half-speed with a restricted range of motion for arms and neck."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Intricate, highly articulated finger movements combined with precise positioning of the hands and wrists, accompanied by the manipulation of colorful handheld fans.",
+      "difficulty": "advanced",
+      "footwork": "Complicated footwork closely tied to the percussive structure of the accompanying gamelan.",
+      "formation_and_space": "Three dancers interacting in a shared performance space; two legong dancers perform in synchronized mirror formation while the condong moves between supporting and character roles.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Synchronized mirror-image dancing between the two main legong performers; interaction with the condong as an attendant and later as an opposing character (raven).",
+      "posture": "Low, bent-knee stance with torso engaged and precise carriage of the upper body.",
+      "signature_moves": [
+        {
+          "description": "Rapid, darting eye movements used to convey emotional shifts and narrative punctuation.",
+          "name": "Seledet"
+        },
+        {
+          "description": "Identical, perfectly synchronized movements performed simultaneously by the two twin legong dancers.",
+          "name": "Mirror Technique"
+        }
+      ],
+      "tempo_feel": "Fast and lively for the condong introduction; intricate and tightly cued to percussive accents for the main dialogue.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "gendèr",
+        "saron",
+        "kempur",
+        "kemong",
+        "kajar",
+        "gamelan pelegongan",
+        "gamelan semar pagulingan"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "divine",
+        "lively",
+        "dramatic",
+        "percussive"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "An intricate percussive orchestration driven by multiple metallophones such as gendèr and saron, punctuated by hanging and smaller gongs (kempur, kemong, kajar) that match the rapid, micro-nuanced movements of the dancers.",
+      "tempo_bpm": "0",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Condong solo opening entrance",
+        "Presentation of fans by the condong to the legong dancers",
+        "Synchronized mirror-image choreography performed by the two legong dancers",
+        "Expressive pantomime sequences with hand fan manipulation",
+        "Avian character portrayal movements by the condong"
+      ],
+      "formation": "Triangular or linear spatial formation featuring a solo attendant (condong) and two paired dancers performing in mirror symmetry.",
+      "level_notes": "The dance places very high technical demands on performers, involving intricate finger articulation and rapid eye movements; the condong role is noted as one of the most difficult of all Balinese female dances.",
+      "rhythm": "not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "abffacd4f1701f9873e9dc7fd8780b104a49b9ca3b632b23c577a5ec373f2180",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How are the precise micro-movements of seledet (eye darts) and intricate finger articulations best captured via digital instruction without live master correction? Evidence needed: Detailed masterclass notation or specialized instructional footage focusing on close-up facial and hand mechanics."
+    ]
+  },
+  "id": "atlas:legong-bali-indonesia",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Legong",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "c2e95e12f9c19850",
+      "next_evidence": "Detailed masterclass notation or specialized instructional footage focusing on close-up facial and hand mechanics.",
+      "question": "How are the precise micro-movements of seledet (eye darts) and intricate finger articulations best captured via digital instruction without live master correction?",
+      "source": "https://en.wikipedia.org/wiki/Legong",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources emphasize that legong relies heavily on extremely subtle facial expressions and finger angles which are difficult to convey through standard wide-angle video recordings."
+    }
+  ],
+  "research_file": "research_results/legong-bali-indonesia.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "legong-bali-indonesia",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Legong",
+    "https://www.wikidata.org/wiki/Q1209720",
+    "https://es.wikipedia.org/wiki/Legong",
+    "https://fr.wikipedia.org/wiki/Legong",
+    "https://de.wikipedia.org/wiki/Legong_(Tanz)",
+    "https://it.wikipedia.org/wiki/Legong",
+    "https://archive.org/details/20131117program"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

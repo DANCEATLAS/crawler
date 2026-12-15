@@ -1,13 +1,78 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Cross-linked arms or holding a white handkerchief.",
+      "difficulty": "intermediate",
+      "footwork": "Two jump-steps forward and one jump-step backward.",
+      "formation_and_space": "Pairs dancing opposite or a single row following a male leader.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Constant hopping motion.",
+      "partnering": "Male leads and circles the female; female may twirl or embrace.",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "A hopping motion resembling a recoiling spring.",
+          "name": "Jump-step"
+        }
+      ],
+      "tempo_feel": "Energetic and bouncy.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "lyra",
+        "violin",
+        "laouto",
+        "mandolin",
+        "clarinet",
+        "drums"
+      ],
+      "meter": "7/8, 8/8, 2/4, 3/4",
+      "mood_keywords": [
+        "energetic",
+        "bouncy"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "A rhythmic, bouncy sound driven by strings and occasional percussion, characterized by technical instrumental flourishes and vocal accompaniment.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Vocally driven, often sung by women"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Two jump-steps forward",
+        "One jump-step backward"
+      ],
+      "formation": "Pairs or a single row following a leader",
+      "level_notes": "Requires agility and stamina; traditionally restricted to those 14 and older for girls and 16 and older for boys.",
+      "rhythm": "7/8, 8/8, 2/4, 3/4"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "5ec0669d3ba0435ad226b4c6bb47be4015686e3dc5183215e80241b22404098e",
+  "fingerprint": "dff8eabc2c36d4fe4d09a111bcbd77f4500149b4cbe05e023647f948f7c25123",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +80,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: posture, what_to_avoid",
+      "music_structure: rhythm_pattern",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -46,7 +110,7 @@
   "music_options": [],
   "name": "Sousta",
   "open_questions": [],
-  "research_file": null,
+  "research_file": "research_results/sousta.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +122,8 @@
   "slug": "sousta",
   "sources": [
     "https://en.wikipedia.org/wiki/Sousta",
-    "https://ijessr.com/uploads2022/ijessr_05_694.pdf"
+    "https://www.wikidata.org/wiki/Q7565251"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

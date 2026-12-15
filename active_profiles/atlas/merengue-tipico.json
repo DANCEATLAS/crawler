@@ -1,13 +1,78 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Couples.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Couples.",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "Fast, march-like.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "two-row diatonic button accordion",
+        "güira",
+        "tambora",
+        "electric bass",
+        "saxophone",
+        "congas"
+      ],
+      "meter": "2/4",
+      "mood_keywords": [
+        "fast",
+        "energetic",
+        "syncopated"
+      ],
+      "musical_form": "Includes a mambo section with repetitive riffs.",
+      "reference_recordings": [
+        {
+          "artist": "Agapito Pascual",
+          "title": "La Vieja y su Pipa"
+        }
+      ],
+      "rhythm_pattern": "Straight-ahead march-like rhythm (derecho) or syncopated (pambiche).",
+      "sound_description": "A high-energy, accordion-driven sound characterized by the metallic rasp of the güira, the deep thrum of the tambora, and driving bass lines.",
+      "tempo_bpm": "130–190",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "Couples.",
+      "level_notes": "not described in sources",
+      "rhythm": "2/4 meter with varying syncopation depending on the rhythm (derecho vs. pambiche)."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "d60662c241047bc0db26ffbc9a3f62ae788e2c1b4e4a2c0d43bcfadde1995e18",
+  "fingerprint": "b9e60634e33f6238902645c14cf529ad96098bf6b1a09dd850c6baf240245ac8",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +80,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture, what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific, repeatable footwork patterns for merengue derecho and pambiche? Evidence needed: Instructional dance manuals or ethnographic field notes on Dominican dance technique."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -44,9 +108,19 @@
     "Video model observations are candidates, not motion capture or expert verification."
   ],
   "music_options": [],
-  "name": "Merengue tipico",
-  "open_questions": [],
-  "research_file": null,
+  "name": "Merengue típico",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "46be234c55df2f6d",
+      "next_evidence": "Instructional dance manuals or ethnographic field notes on Dominican dance technique.",
+      "question": "What are the specific, repeatable footwork patterns for merengue derecho and pambiche?",
+      "source": "https://en.wikipedia.org/wiki/Merengue_t%C3%ADpico",
+      "status": "candidate_unreviewed",
+      "why_needed": "The movement profile is currently incomplete, preventing the creation of a usable lesson ladder."
+    }
+  ],
+  "research_file": "research_results/merengue-tipico.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +132,8 @@
   "slug": "merengue-tipico",
   "sources": [
     "https://en.wikipedia.org/wiki/Merengue_t%C3%ADpico",
-    "https://folkways.si.edu/la-india-canela/merengue-tipico-from-the-dominican-republic/caribbean-latin-world/music/album/smithsonian"
+    "https://www.wikidata.org/wiki/Q6819034",
+    "https://es.wikipedia.org/wiki/Merengue_típico"
   ],
   "state": "researching",
   "video_evidence": []

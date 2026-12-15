@@ -1,10 +1,10 @@
 {
  "slug": "taualuga",
- "qc_at": "2026-11-02T14:47:02Z",
+ "qc_at": "2026-12-15T07:27:27Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
- "qc_score": 9.35,
+ "qc_score": 8.95,
  "gates": [
   {
    "gate": "has_name",
@@ -19,32 +19,32 @@
   {
    "gate": "insight_len",
    "ok": true,
-   "detail": "130"
+   "detail": "139"
   },
   {
    "gate": "insight_concrete",
-   "ok": false,
-   "detail": "The name refers to the topmost rafter of a traditional house; just as that beam "
+   "ok": true,
+   "detail": "The name refers to the topmost rafter of a traditional house in Samoa; just as t"
   },
   {
    "gate": "profile_len",
    "ok": true,
-   "detail": "476"
+   "detail": "636"
   },
   {
    "gate": "profile_long_len",
    "ok": true,
-   "detail": "2115"
+   "detail": "2430"
   },
   {
    "gate": "sections_filled",
    "ok": true,
-   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,notable_figures,regional_variants,lineage"
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,regional_variants"
   },
   {
    "gate": "citations",
    "ok": true,
-   "detail": "5/5 rate=1.0"
+   "detail": "6/6 rate=1.0"
   },
   {
    "gate": "sources",
@@ -64,7 +64,7 @@
   {
    "gate": "banned_phrasing",
    "ok": true,
-   "detail": "testament to"
+   "detail": ""
   },
   {
    "gate": "ai_tells",
@@ -74,7 +74,7 @@
   {
    "gate": "no_repetition",
    "ok": true,
-   "detail": "3 paras"
+   "detail": "1 paras"
   },
   {
    "gate": "not_duplicate",
@@ -84,36 +84,37 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'sacred', 'ceremon', 'spirit', 'religious']"
+   "detail": "sacred=True cues=['ritual', 'sacred', 'ceremon', 'religious'] read=None"
   }
  ],
  "judge": {
   "accuracy": 9,
   "respect": 10,
-  "specificity": 10,
-  "teaching_value": 8,
+  "specificity": 9,
+  "teaching_value": 7,
   "is_a_dance": true,
   "factual_doubt": [],
   "harm_or_disrespect": [],
-  "duplicate_suspicion": "tau'olunga",
+  "duplicate_suspicion": null,
   "insight_ok": true,
   "album_doubt": [],
+  "adaptations_safe": true,
   "overall": 9,
   "verdict": "publish",
-  "notes": "An excellent, culturally sensitive profile. The distinction between the Taualuga and the Tongan tau'olunga is correctly noted. The teaching section is appropriately framed as a cultural practice rather than a generic fitness routine, respecting the social hierarchy inherent in the dance."
+  "notes": "The profile is highly accurate and respectful of the sacred nature of the Taualuga. It correctly identifies the dance's role in the Fa'amatai system and provides excellent cultural context. The lack of specific 'how-to' steps is appropriate given the sacred and advanced nature of the dance."
  },
- "judge_reused": true,
+ "judge_reused": false,
  "duplicate_of": null,
  "is_sacred": true,
+ "restriction": null,
  "reasons": [
-  "insight_concrete",
-  "judge_score=9.35",
+  "judge_score=8.95",
   "sacred"
  ],
  "citation": {
-  "claims": 5,
-  "supported": 5,
+  "claims": 6,
+  "supported": 6,
   "rate": 1.0
  },
- "researched_at": "2026-10-28T16:25:18Z"
+ "researched_at": "2026-12-15T07:17:37Z"
 }

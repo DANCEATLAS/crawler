@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "samba-de-gafieira",
  "name": "Samba de Gafieira",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BR"
@@ -12,7 +12,9 @@
   "name": "Samba de Gafieira",
   "country": "Brazil",
   "country_code": "BR",
+  "flag_emoji": "🇧🇷",
   "region": "South America",
+  "family": "ballroom-partner",
   "era": "1940s",
   "tagline": "Rio's elegant ballroom partner samba, the 'Brazilian tango'.",
   "profile": "Samba de Gafieira is a Brazilian ballroom partner dance (danca de salao) that emerged in 1940s Rio de Janeiro in working-class dance halls called gafieiras. Evolving from maxixe and later absorbing Argentine tango influence, it features the passo basico, saida lateral, leg adornments and (in performance) acrobatic figures. A unified teaching syllabus was agreed by Rio teachers in 2001 (English Wikipedia; Atomic Ballroom).",
@@ -29,7 +31,11 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Samba_de_Gafieira",
-   "https://atomicballroom.com/blog/2015/04/21/samba-de-gafieira-the-tango-of-brazil/"
+   "https://atomicballroom.com/blog/2015/04/21/samba-de-gafieira-the-tango-of-brazil/",
+   "https://www.wikidata.org/wiki/Q3470688",
+   "https://pt.wikipedia.org/wiki/Samba_de_gafieira",
+   "https://es.wikipedia.org/wiki/Samba_de_Gafieira",
+   "https://fr.wikipedia.org/wiki/Samba_de_gafieira"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Samba_de_Gafieira",
   "wikidata_qid": "Q3470688",
@@ -78,6 +84,13 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-15T07:07:56Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Samba de Gafieira, often referred to simply as Gafieira, is a partner dance that originated in the cabarets and dance halls of Rio de Janeiro, specifically in districts like Botafogo, Catete, and Centro. The term 'gafieira' itself refers to the dance halls frequented by the populace, which were once considered 'low dancing resorts' or 'honky-tonks.' The dance emerged in the 1940s, evolving from the earlier maxixe and later incorporating significant influences from Argentine tango, which contributed to its reputation as a 'Brazilian tango.'\n\nTechnically, the dance is characterized by the 'malandragem' attitude, where the male dancer acts as a protector and guide for his partner, ensuring she has space to shine while preventing other men from interrupting the pair. This involves a specific posture and a close or open embrace, with the leader often using one hand to guide the follower while the other remains free. The movement is precise, often involving a dissociation between the torso and the pelvis, similar to Argentine tango. \n\nIn 2001, a group of teachers in Rio de Janeiro established a unified syllabus to standardize teaching and competition. This syllabus is divided into three levels: Basic (Bronze), Intermediate (Silver), and Advanced (Gold). It explicitly excludes acrobatic elements where both feet leave the ground, reserving those for show versions of the dance. The dance is performed to various Brazilian rhythms, including samba, choro, bossa nova, and samba de breque. While it remains a living tradition in Brazil, it has also spread to North America, Europe, Japan, and Australia, where it continues to be taught in dance academies and performed in social settings.",
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -88,6 +101,227 @@
    "samba",
    "brazilian-zouk"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The style originated from samba dancing in cabarets and gafieiras, primarily in districts of Botafogo, Catete and Centro of Rio de Janeiro. The term gained recognition in 1940s.",
+   "how_it_is_danced": "Gafieira is usually a pair dance, danced in either open embrace, where lead and follow connect at arm's length, or close embrace, where the lead and follow connect chest-to-chest. It involves a 'malandragem' attitude where the man protects his partner, giving her space to exhibit herself.",
+   "music_and_instruments": "The music includes samba-choro, samba de breque, and samba sincopado. Orchestras traditionally composed of guitar, cavaquinho, flute, and pandeiro later integrated trombone, trumpet, bass, cymbals, and piano.",
+   "costume_and_setting": "Historically, the 'malandro' of Lapa wore a white suit, black and white or brown and white shoes, a striped shirt, and a Panama or straw hat. The dance is performed in 'gafieiras,' which are dance halls.",
+   "occasions_and_meaning": "The dance is a social activity performed in dance halls, with a strong emphasis on the leader's role in protecting the partner and interpreting the music.",
+   "notable_figures": "Key figures include Jaime Aroxa, Maria Antonieta, Carlinhos de Jesus, João Carlos Ramos, Jimmy de Oliveira, Marcello Chocolate, and Sheila Aquino.",
+   "regional_variants": "Cariocas affirm that the dance is performed differently in the north and south zones of Rio de Janeiro. Modern styles like 'Samba Funkeado' have emerged, focusing on breaks and R&B influences.",
+   "lineage": "The dance is a descendant of the maxixe and has been influenced by Argentine tango, lundu, polka, and xótis."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Passo Básico",
+    "Saída Lateral",
+    "Tirada ao lado",
+    "Cruzado",
+    "Gancho",
+    "Balanço",
+    "Caminhada",
+    "Esse",
+    "Giro da Dama",
+    "Puladinho"
+   ],
+   "rhythm": "Quick-quick-slow, quick-quick-slow over a 4 beat measure (1&2, 3&4).",
+   "formation": "Pair dance in open or close embrace.",
+   "level_notes": "Syllabus is divided into Nível Básico (Bronze), Nível Intermediário (Silver), and Nível Avançado (Gold)."
+  },
+  "claims": [
+   {
+    "text": "Samba de Gafieira originated in the cabarets and dance halls of Rio de Janeiro in the 1940s.",
+    "source": "https://en.wikipedia.org/wiki/Samba_de_Gafieira"
+   },
+   {
+    "text": "The dance is often compared to Argentine tango due to its style and influence.",
+    "source": "https://fr.wikipedia.org/wiki/Samba_de_gafieira"
+   },
+   {
+    "text": "A unified syllabus was established in 2001 to standardize teaching and competition.",
+    "source": "https://en.wikipedia.org/wiki/Samba_de_Gafieira"
+   },
+   {
+    "text": "The dance is characterized by the 'malandragem' attitude, where the man protects his partner.",
+    "source": "https://pt.wikipedia.org/wiki/Samba_de_gafieira"
+   },
+   {
+    "text": "The standard syllabus excludes acrobatic elements where both feet leave the ground.",
+    "source": "https://en.wikipedia.org/wiki/Samba_de_Gafieira"
+   },
+   {
+    "text": "The music of Samba de Gafieira includes samba, choro, and bossa nova, typically in a binary meter.",
+    "source": "https://fr.wikipedia.org/wiki/Samba_de_gafieira"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Specific senior and children adaptations are not described in sources.",
+   "Specific albums are not named in sources."
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "60-120",
+   "meter": "2/4 (binary)",
+   "rhythm_pattern": "Division of the first beat into two half-beats, with the second beat marked.",
+   "instruments": [
+    "guitar",
+    "cavaquinho",
+    "flute",
+    "pandeiro",
+    "trombone",
+    "trumpet",
+    "bass",
+    "cymbals",
+    "piano"
+   ],
+   "vocal_style": "not described in sources",
+   "musical_form": "Samba, choro, bossa nova, MPB.",
+   "mood_keywords": [
+    "elegant",
+    "dynamic",
+    "harmonious"
+   ],
+   "reference_recordings": [],
+   "sound_description": "A binary rhythm characterized by a 'tchik-tchik boum' sound, where the second beat is emphasized."
+  },
+  "movement_profile": {
+   "posture": "Precise posture to facilitate guiding and balance, with dissociation between the bust and the pelvis.",
+   "footwork": "Passo basico involves lateral movements that are almost in place; Saída Lateral involves a cross-body lead.",
+   "arms_and_hands": "Open embrace with arms at length or close embrace chest-to-chest.",
+   "hips_and_torso": "Dissociation between the bust and the pelvis is very present.",
+   "formation_and_space": "Pair dance, typically moving on a line.",
+   "partnering": "The man leads and protects the woman, allowing her to exhibit herself.",
+   "tempo_feel": "Dynamic and rhythmic.",
+   "signature_moves": [
+    {
+     "name": "Passo Básico",
+     "description": "A basic step with a quick-quick-slow rhythm."
+    },
+    {
+     "name": "Saída Lateral",
+     "description": "A lateral exit or cross-body lead used to enter or exit patterns."
+    },
+    {
+     "name": "Gancho",
+     "description": "A hook step."
+    }
+   ],
+   "levels_and_jumps": "Acrobatic elements where both feet are off the ground are excluded from the standard syllabus.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Acrobatic steps where both feet leave the ground are excluded from the standard syllabus."
+  },
+  "episode_brief": {
+   "title_hook": "The Brazilian Tango: Unlocking the Gafieira",
+   "logline": "Discover the elegant, protective, and rhythmic world of Rio's historic ballroom dance.",
+   "beats": [
+    "Introduction to the Gafieira dance halls of Rio.",
+    "The history of the 'malandro' and his protective style.",
+    "Learning the Passo Básico (Basic Step).",
+    "Understanding the Saída Lateral.",
+    "The importance of partner connection and musicality.",
+    "A demonstration of the three syllabus levels."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Bronze",
+     "goal": "Master the Passo Básico",
+     "drills": [
+      "Weight transfer",
+      "Rhythm counting",
+      "Partner connection"
+     ]
+    },
+    {
+     "level": "Silver",
+     "goal": "Execute the Saída Lateral",
+     "drills": [
+      "Cross-body lead",
+      "Foot placement",
+      "Leading/following cues"
+     ]
+    },
+    {
+     "level": "Gold",
+     "goal": "Advanced flow and musicality",
+     "drills": [
+      "Dissociation exercises",
+      "Complex turns",
+      "Rhythmic interpretation"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Striped shirts",
+    "Panama hats",
+    "Polished dance floors",
+    "Orchestra instruments"
+   ],
+   "instructor_persona": "A knowledgeable, elegant dancer from Rio de Janeiro with a focus on tradition and technique.",
+   "music_cue": "A classic samba-choro track with a clear 2/4 beat."
+  },
+  "connections": [
+   {
+    "name": "Maxixe",
+    "relation": "parent",
+    "note": "The dance evolved from the maxixe."
+   },
+   {
+    "name": "Argentine tango",
+    "relation": "influence",
+    "note": "Influenced the style and posture of the dance."
+   },
+   {
+    "name": "Samba de Roda",
+    "relation": "sibling",
+    "note": "Another form of Brazilian samba."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-15T07:07:56Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 13,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ],
+  "via": {
+   "study_video": "performance"
+  }
  },
  "performances": [
   {
@@ -142,6 +376,15 @@
    }
   }
  ],
- "fingerprint": "3894425acb3691ae",
- "updated": "2026-12-05"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 3,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/samba-de-gafieira.json"
+ },
+ "fingerprint": "22c25f49f6d6147d",
+ "updated": "2026-12-15"
 }

@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-15 · judge 9.6 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed reference footage; the how-it-is-danced section; the music & instruments section; notable figures; lineage
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed reference footage; the how-it-is-danced section; the music & instruments section; notable figures; lineage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A poised folk dancer from Madhya Pradesh familiar with Malwa wedding customs and balance techniques.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Balancing the Earthen Jar of Malwa
 NARRATION: This is Khada Nach.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (aD6pAZTuxOM)
 ON SCREEN: Title card: Khada Nach · India · not described in sources
 MUSIC: theme (30 s)
 
@@ -32,7 +32,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Matki balance.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (aD6pAZTuxOM)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Circular floor pattern traversed solo.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -291,7 +291,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Dancers wear sarees or lehangas decorated with numerous ornaments, paired with a veil covering the face. The setting includes weddings, birthday celebrations, and festive gatherings across the Malwa region.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'aD6pAZTuxOM', 'checked_by_vision_model': False, 'title': 'sarala khada nachna video'}
 Images: 3 licensed — Augustus Binu/ facebook / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Sumitsurai / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Suyash Dwivedi / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Terracotta matki pitcher balanced overhead, Draped veil concealing facial expressions, Embroidered saree and lehanga folds moving in a circle

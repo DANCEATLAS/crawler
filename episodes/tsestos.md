@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-15 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic, clear folk dance practitioner focused on communal alignment and rhythm.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Tight Belts and Fast Feet in Northern Thrace
 NARRATION: This is Tsestos. Traditional.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (JQJw_O5qI18)
 ON SCREEN: Title card: Tsestos · Greece · Traditional
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: Dancers form a line with the leader on the far right, holding the bel
 NARRATION: The dance is performed with the knees bent continuously, a stance that becomes particularly pronounced during the fast tsestos section.
 NARRATION: As the music speeds up into the tsestos section, the entire line either performs the fast steps together or a sub-group forms an inner belt-hold line toward the center.
 NARRATION: Watch for Zonaria hold, Inner belt-hold line.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (JQJw_O5qI18)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Line dance led from the right. Can form an inner belt-hold line towards the center, or feature coiling/uncoiling patterns.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -302,7 +302,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The dance relies on dancers wearing belts or sashes (zonaria) that allow adjacent performers to firmly grasp each other's waistlines. It is traditionally performed in village settings across Thrace.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'JQJw_O5qI18', 'checked_by_vision_model': True, 'title': 'Tsestos – Dora Stratou'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Hands firmly gripping fabric or leather belts (zonaria)., Low profile of deeply bent knees moving in unison., Line coiling towards the center and uncoiling.

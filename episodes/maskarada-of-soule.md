@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-15 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; two or more connections
+**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic Souletin dance master passionate about traditional Pyrenean culture and precision footwork.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Jump of the Horse-Man
 NARRATION: This is Maskarada of Soule. 19th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (PHrOjyQ-pJA)
 ON SCREEN: Title card: Maskarada of Soule · France · 19th century to present
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: The dances of the Maskarada are distinguished by extreme physical dex
 NARRATION: Dancers perform technical Basque steps including bakun, frisat, and entrexat.
 NARRATION: Movement is predominantly vertical and light-footed, featuring high leg extensions, crisp beats, and precise landings.
 NARRATION: Watch for Bakun, Frisat, Entrexat.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (PHrOjyQ-pJA)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Linear processional line changing to dynamic circle or open square spatial patterns
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -320,7 +320,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'PHrOjyQ-pJA', 'checked_by_vision_model': True, 'title': 'Mascarades souletines : la tradition du carnaval plus que jamais vivante au Pays basque'}
 Images: 2 licensed — Iñaki LL at en.wikipedia / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); https://www.flickr.com/people/dantzan/ / Wikimedia Commons / CC BY-SA 2.0 (CC BY-SA 2.0)
 Footage: MISSING
 Motifs: Feathers and trailing ribbons of Zamalzain's toque, Expanding wooden cat claw snapping in air, Red Napoleonic jackets against mountain landscapes, Soot-covered faces of the Beltzak

@@ -2,7 +2,7 @@
  "slug": "tsakonikos",
  "name": "Tsakonikos",
  "pack_version": "e2",
- "built_at": "2026-12-15T05:37:39Z",
+ "built_at": "2026-12-15T07:52:15Z",
  "researched_at": "2026-11-23T21:53:00Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -66,7 +66,7 @@
      "This is Tsakonikos. Traditional."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (O5uj6Y2l6Y0)",
      "Title card: Tsakonikos · Greece · Traditional"
     ],
     "music": "theme (30 s)"
@@ -110,7 +110,7 @@
      "Watch for Snail spiral winding."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (O5uj6Y2l6Y0)",
      "Captions name each signature move as it appears",
      "Formation: Open circle slowly winding inward upon itself to create a spiral, snail-shaped labyrinth design"
     ],
@@ -718,7 +718,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "O5uj6Y2l6Y0",
+   "checked_by_vision_model": true,
+   "title": "Τσακώνικος «Σήμερις βγήκα να χαρώ», Αρκαδία (Χοροστάσι, 2014)"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -792,7 +796,6 @@
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "notable figures",
@@ -805,6 +808,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "54d44edfb108375c220c4e876b29c552e602601c40dede0e0bfaa616aebe144b",
- "hero_checked": null
+ "input_fingerprint": "b3da2c6c03bd67215baa070a970c14ea4b385186561e71b56dd6340079daf47e",
+ "hero_checked": "pass"
 }

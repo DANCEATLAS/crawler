@@ -1,13 +1,95 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "high kicks",
+          "complex pirouettes",
+          "fast acceleration"
+        ],
+        "counts": "Simplified counts of 1, 2, 3 matching the basic waltz meter.",
+        "duration_minutes": "3",
+        "game_version": "A rhythm-copying game where children match the castanet clatter and simple toe steps in a circle before freezing on the final chord."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "balance",
+          "knees",
+          "spine",
+          "jumps"
+        ],
+        "counts": "Count in steady 3/4 time, using 1 bar for each simplified weight shift.",
+        "seated_version": "Perform the arm motions, skirt handling, and upper body bends while seated, maintaining the 3/4 rhythm with hand-held castanets.",
+        "standing_version": "Execute supported weight shifts and gentle toe steps without jumps or high kicks, holding onto a stable barre or chair.",
+        "tempo_and_range": "Reduced tempo to slow moderato with minimized range of motion in legs and torso."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Keep the arms in motion to R and L. in harmony with movements of legs and bendings, sometimes working skirt with both hands, sometimes one hand",
+      "difficulty": "intermediate",
+      "footwork": "Step R. to 4th, front, hop on R, at same time kick L. to 4th, front, up, high, 1 bar, L. down to 4th, and Pas Mar. ou toes three steps, 1 bar, R. pirouette, 1 bar, R. travise, 1 bar",
+      "formation_and_space": "Suitable for solo, duette, quartette or corps de ballet of eight or sixteen dancers",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Two leap pirouettes to R, four assemble jumps in place changing feet",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Travise to L, slow pas bourrée, quick pas bourrée, pirouette, and salutations.",
+          "name": "Step One (In Place)"
+        }
+      ],
+      "tempo_feel": "Beginnings in a slow movement that accelerates until ending in a lively whirl",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "guitar",
+        "castanets"
+      ],
+      "meter": "3/4 or 3/8",
+      "mood_keywords": [
+        "lively",
+        "brilliant",
+        "energetic"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [
+        {
+          "artist": "Johann Strauss I",
+          "title": "Cachucha-galopp"
+        },
+        {
+          "artist": "C. Czerny",
+          "title": "Rondoletto brillant sur La danse Espagnole, La Cachucha"
+        }
+      ],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "An Andalusian-rooted ternary rhythm driven by the sharp clatter of castanets, plucked guitar accompaniment, and an accelerating tempo that shifts from a moderate opening to a spirited finish.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "sometimes sung"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step R. to 4th, front, hop on R, at same time kick L. to 4th, front, up, high",
+        "L. down to 4th, and Pas Mar. on toes three steps",
+        "R. pirouette",
+        "R. travise"
+      ],
+      "formation": "Suitable for solo, duette, quartette or corps de ballet of eight or sixteen dancers",
+      "level_notes": "not described in sources",
+      "rhythm": "3/4 or 3/8 time"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "28688d048178c282519cf0d8059e8bc8bccbcfb815a893f3826255228960b79b",
+  "fingerprint": "9b11e5aa6793096829ce18a5ae792e3b746367d01f10f3e66723625b93782431",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +97,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: posture, what_to_avoid",
+      "music_structure: rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific castanet rhythms and striking patterns correspond to the 3/4 vs 3/8 ternary measures in 19th-century practice? Evidence needed: Detailed musical scores from 19th-century piano arrangements of La Cachucha."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +116,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How do modern reconstructions of Zorn's notation align with surviving visual footage of dancers like Margaret Barbieri? Evidence needed: Video analysis of Margaret Barbieri's performance excerpt."
     ]
   },
   "id": "atlas:cachucha",
@@ -45,8 +128,27 @@
   ],
   "music_options": [],
   "name": "Cachucha",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "862cac1ecf02d11b",
+      "next_evidence": "Video analysis of Margaret Barbieri's performance excerpt.",
+      "question": "How do modern reconstructions of Zorn's notation align with surviving visual footage of dancers like Margaret Barbieri?",
+      "source": "https://es.wikipedia.org/wiki/Cachucha_(danza)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To verify spatial pathways and stylistic nuances during rapid acceleration phases."
+    },
+    {
+      "domain": "research",
+      "id": "c709ba5a492fda6b",
+      "next_evidence": "Detailed musical scores from 19th-century piano arrangements of La Cachucha.",
+      "question": "What specific castanet rhythms and striking patterns correspond to the 3/4 vs 3/8 ternary measures in 19th-century practice?",
+      "source": "https://archive.org/details/hartley00590996",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure accurate rhythmic synchronization between footwork and percussion instruments."
+    }
+  ],
+  "research_file": "research_results/cachucha.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +160,14 @@
   "slug": "cachucha",
   "sources": [
     "https://en.wikipedia.org/wiki/Cachucha",
-    "Source: Cachucha on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Cachucha"
+    "https://www.wikidata.org/wiki/Q612561",
+    "https://es.wikipedia.org/wiki/Cachucha_(danza)",
+    "https://fr.wikipedia.org/wiki/Cachucha",
+    "https://pt.wikipedia.org/wiki/Cachucha",
+    "https://de.wikipedia.org/wiki/Cachucha",
+    "https://archive.org/details/danceman123",
+    "https://archive.org/details/hartley00590996",
+    "https://archive.org/details/b88357417"
   ],
   "state": "researching",
   "video_evidence": []

@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 2,
-  "one_witness": 12,
-  "missing": 15
+  "one_witness": 8,
+  "missing": 19
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -34,7 +34,7 @@
   },
   "described": {
    "state": "one witness",
-   "value": "Characterized by repetitive, rhythmic breakbeats that provide a consistent pulse for dancers to improvise over.",
+   "value": "A rhythmic musical interlude or break of a song looped over and over to extend the instrumental solo, accompanied by rap vocals.",
    "witnesses": [
     "the dance's research"
    ]
@@ -42,24 +42,10 @@
  },
  "time": {
   "tempo": {
-   "state": "one witness",
-   "value": "its music runs at 90-110 BPM (varies by style)",
-   "witnesses": [
-    "the dance's research"
-   ],
-   "beats_a_minute": [
-    90,
-    110
-   ],
-   "measured": [],
-   "say_otherwise": 0
+   "state": "missing"
   },
   "meter": {
-   "state": "one witness",
-   "value": "4/4",
-   "witnesses": [
-    "the dance's research"
-   ]
+   "state": "missing"
   },
   "counted": {
    "state": "held",
@@ -74,7 +60,7 @@
   },
   "rhythm_cell": {
    "state": "one witness",
-   "value": "Looping breakbeats",
+   "value": "break beat (rhythmic, musical interlude of a song that has been looped over and over again)",
    "witnesses": [
     "the dance's research"
    ]
@@ -134,20 +120,11 @@
  },
  "sound": {
   "instruments": {
-   "state": "one witness",
-   "value": [
-    "Turntables",
-    "Drum machines",
-    "Synthesizers"
-   ],
-   "witnesses": [
-    "the dance's research"
-   ],
-   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+   "state": "missing"
   },
   "voice": {
    "state": "one witness",
-   "value": "Rap/MCing",
+   "value": "MCing / rapping",
    "witnesses": [
     "the dance's research"
    ]
@@ -164,11 +141,7 @@
  },
  "form": {
   "form": {
-   "state": "one witness",
-   "value": "Loop-based instrumental breaks",
-   "witnesses": [
-    "the dance's research"
-   ]
+   "state": "missing"
   },
   "length": {
    "state": "missing"
@@ -241,5 +214,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-11"
+ "updated": "2026-12-15"
 }

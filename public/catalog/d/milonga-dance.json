@@ -31,6 +31,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Milonga_(dance)",
   "wikidata_qid": "Q6860415",
   "unesco": false,
+  "hero_video_youtube_id": "YFyTwSoAjyI",
+  "video_stack": [
+   {
+    "youtube_id": "YFyTwSoAjyI",
+    "role": "hero",
+    "title": "Yanina Quiñones and Neri Piliu – La milonga de Buenos Aires",
+    "channel": "030tango",
+    "hd": true
+   },
+   {
+    "youtube_id": "smF3IT3tMuo",
+    "role": "rendition",
+    "title": "Sabrina and Ruben Veliz – Milonga Para As Missões at FI Tango Porto 2023",
+    "channel": "030tango",
+    "hd": true
+   },
+   {
+    "youtube_id": "1VRj8m84Qls",
+    "role": "rendition",
+    "title": "2010 STF Grand Milonga 09 - Francisco Forquera y Carolina Bonaventura",
+    "channel": "Leo y Flor Tango",
+    "hd": false
+   },
+   {
+    "youtube_id": "q9OKFNtYxes",
+    "role": "rendition",
+    "title": "Hugo and Celina (Milonga), Valentango 2025 (1/2)",
+    "channel": "Greg G",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -68,6 +99,12 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-15T07:40:04Z",
+   "soft_fail": []
+  },
   "tutorials": [
    {
     "youtube_id": "E5HjwTNI3cI",
@@ -82,6 +119,17 @@
      "Good class thank you so much"
     ],
     "lesson_status": "in_review"
+   },
+   {
+    "youtube_id": "XmkYAIP2scI",
+    "title": "3 CONSEJOS PARA MEJORAR TU BAILE EN LAS MILONGAS -Online Tango Lessons 2019 - Clase 1 (Español)",
+    "channel": "Los Rosales Tango",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
    }
   ],
   "related_slugs": [
@@ -302,7 +350,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -312,10 +360,6 @@
    {
     "key": "arms",
     "label": "arms and hands"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    }
   ],
   "via": {
@@ -497,11 +541,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 6,
+  "gaps": 5,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/milonga-dance.json"
  },
- "fingerprint": "b88ac2a0119c9f6f",
+ "fingerprint": "bd116eff686e7bee",
  "updated": "2026-12-15"
 }

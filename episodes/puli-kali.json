@@ -2,7 +2,7 @@
  "slug": "puli-kali",
  "name": "Puli Kali",
  "pack_version": "e2",
- "built_at": "2026-12-15T05:37:39Z",
+ "built_at": "2026-12-15T07:52:14Z",
  "researched_at": "2026-12-15T03:58:11Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -67,7 +67,7 @@
      "This is Puli Kali. Late 18th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (kOfkFELsKlU)",
      "Title card: Puli Kali · India · Late 18th century to present"
     ],
     "music": "theme (30 s)"
@@ -113,7 +113,7 @@
      "Watch for Belly Shake, Tiger Stalk, Hunt Skirmish."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (kOfkFELsKlU)",
      "Captions name each signature move as it appears",
      "Formation: Large outdoor street procession that halts periodically for open circular mock-hunts."
     ],
@@ -729,7 +729,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "kOfkFELsKlU",
+   "checked_by_vision_model": true,
+   "title": "നമ്മൾ പുലിക്കളിക്ക് ഇറങ്ങിയപ്പോൾ  | Thrissur Pulikali My Dream | M4 Tech |"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -865,8 +869,7 @@
  "gaps": [
   "tempo (bpm)",
   "meter",
-  "a verified recording to listen to",
-  "a hero video"
+  "a verified recording to listen to"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Pulikali",
@@ -876,6 +879,6 @@
  "claims_verified": 12,
  "claims": 12,
  "polished": false,
- "input_fingerprint": "a9d691ca100eb1e3b9d4855cd07737d46f0ef912cec9ac7dc625a3de093b24c6",
- "hero_checked": null
+ "input_fingerprint": "97fc9a3ff60ea9be80045bf346956a79467588769195ddc6bc2864f808c8cf71",
+ "hero_checked": "pass"
 }

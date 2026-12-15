@@ -1,0 +1,432 @@
+{
+ "slug": "salpuri-korea",
+ "name": "Salpuri-chum",
+ "pack_version": "e2",
+ "built_at": "2026-12-15T07:52:15Z",
+ "researched_at": "2026-12-15T07:23:14Z",
+ "qc_score": 10.0,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A master practitioner or Living National Treasure transmitting authentic movement lineage with serene focus.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Salpuri-chum",
+   "Salpuri chum",
+   "Exorcism dance",
+   "Spiritual cleansing dance"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Salpuri-chum",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The White Scarf of Release: Inside Salpuri-chum",
+     "This is Salpuri-chum. Shamanic origins; refined as stage solo."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (-T6Q_QsgiFQ)",
+     "Title card: Salpuri-chum · South Korea · Shamanic origins; refined as stage solo"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Korean traditional dance originated in ancient shamanistic rituals thousands of years ago, with early practices tied to nature rites and spiritual cleansing.",
+     "During the Goryeo and Joseon dynasties, court patronage supported various performance arts, while folk dances remained anchored among local communities and shamans.",
+     "Salpuri emerged from shamanic exorcism and spirit-cleansing rites in Gyeonggi Province."
+    ],
+    "on_screen": [
+     "Map: South Korea · East Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Originally performed as part of shamanic rituals to cleanse misfortune, exorcise evil spirits, and heal the afflicted, salpuri translates literally as a spirit-cleansing or exorcism dance.",
+     "Today, it functions as a masterwork of traditional Korean expressive culture, embodying the complex emotional state of han—a profound mixture of sorrow and resilience—and offering a physical outlet for emotional catharsis.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Salpuri-chum is performed as a solo dance, traditionally by a woman dressed in a white hanbok holding a long billowing silk scarf of pure white.",
+     "The movement follows curvilinear paths where the legs and feet remain concealed beneath the flowing garments.",
+     "The dance begins almost imperceptibly with slow, contemplative movements, gradually building in intensity until the white silk scarf swirls, snaps, and traces dynamic patterns through the air.",
+     "Watch for White Scarf Swirl."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (-T6Q_QsgiFQ)",
+     "Captions name each signature move as it appears",
+     "Formation: Solo performance utilizing stage or ritual space with inward concentration and sweeping spatial arcs."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The dance is performed to traditional Korean music, which relies heavily on traditional drums, flutes, and other acoustic instruments.",
+     "The instrumental accompaniment provides a pulsing, flowing foundation that upholds the structural arc of the choreography.",
+     "Listen for the traditional drums, flutes.",
+     "Traditional Korean music featuring acoustic drums and flutes that uphold the unfolding structure of the dance, creating a flowing current of sound that mirrors the dancer's physical surges."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The performer wears a traditional white hanbok, a flowing Korean garment that entirely conceals the legs and feet.",
+     "The primary prop is a long billowing silk scarf of pure white, which serves as both an extension of the dancer's body and the central visual motif for cleansing and emotional release.",
+     "Performances take place in traditional settings, academic institutions, and modern theatrical stages dedicated to preserving Korean heritage arts."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Top practitioners of traditional Korean dance are designated as Living National Treasures and charged with passing their art down to students.",
+     "Kim Sook-ja is recognized as an official holder and master practitioner of salpuri originating in the shamanic rituals of Gyeonggi Province.",
+     "Salpuri has deep roots in the shamanic traditions of Gyeonggi Province, associated with mudang (shaman) ritual practices.",
+     "The lineage of salpuri is preserved through official holders designated as Living National Treasures, connecting modern performers directly to historical shamanic practitioners of Gyeonggi Province."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Salpuri-chum is sibling of Seungmu: Both are prominent Korean traditional solo dances with deep spiritual or ritual roots.",
+     "Salpuri-chum is variant of Buchaechum: Shares roots in ancient shamanic nature and ritual practices before evolving into a refined traditional art."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Originates from shamanic exorcism and spirit-cleansing rituals performed by mudang, requiring utmost respect for its sacred spiritual origins."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Explore the sacred shamanic origins and rigorous technique of South Korea's Important Intangible Cultural Heritage No. 97, where a single white silk scarf cleanses sorrow.",
+     "Sources: 5 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [
+   "traditional drums",
+   "flutes"
+  ],
+  "vocal_style": null,
+  "musical_form": null,
+  "mood": [
+   "somber",
+   "joyful",
+   "fluid",
+   "meditative",
+   "cathartic"
+  ],
+  "sound_description": "Traditional Korean music featuring acoustic drums and flutes that uphold the unfolding structure of the dance, creating a flowing current of sound that mirrors the dancer's physical surges.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Salpuri-chum (South Korea). Instruments: traditional drums, flutes. Mood: somber, joyful, fluid, meditative, cathartic. It should sound like this: Traditional Korean music featuring acoustic drums and flutes that uphold the unfolding structure of the dance, creating a flowing current of sound that mirrors the dancer's physical surges. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "-T6Q_QsgiFQ",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "The performer wears a traditional white hanbok, a flowing Korean garment that entirely conceals the legs and feet. The primary prop is a long billowing silk scarf of pure white, which serves as both an extension of the dancer's body and the central visual motif for cleansing and emotional release. Performances take place in traditional settings, academic institutions, and modern theatrical stages dedicated to preserving Korean heritage arts.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AKorean.Dance-Mask-Bride-Monk-01.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AKorean.Dance-Buchaechum-01.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AKorean.Dance-Muhee-01.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Korean.Dance-Mask-Bride-Monk-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Korean.Dance-Mask-Bride-Monk-01.jpg/1280px-Korean.Dance-Mask-Bride-Monk-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "originally by photoren / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKorean.Dance-Mask-Bride-Monk-01.jpg",
+    "description": "A Korean traditional dance"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Korean.Dance-Buchaechum-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Korean.Dance-Buchaechum-01.jpg/1280px-Korean.Dance-Buchaechum-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "originally by photoren / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKorean.Dance-Buchaechum-01.jpg",
+    "description": "Buchaechum, one of the Korean traditional dance for Royal court of Joseon Dynasty"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Korean.Dance-Muhee-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Korean.Dance-Muhee-01.jpg/1280px-Korean.Dance-Muhee-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "by m-louis / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKorean.Dance-Muhee-01.jpg",
+    "description": "Muhee (dancer) are dancing probably “Gain jeon mokdan” (가인전목단)[1], one of the royal court dances under the Joseon Dynasty."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Hyewon-Ssanggeum.daemu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Hyewon-Ssanggeum.daemu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Shin Yunbok or Hyewon, his pen name (1758- early 19c) / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHyewon-Ssanggeum.daemu.jpg",
+    "description": "“Dancing together holding with two swords” (translit. title:Ssanggeum daemu) from Hyewon pungsokdo held by Gansong Art Museum in Seoul, South Korea"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Korean.dance-Taepyeongmu-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Korean.dance-Taepyeongmu-01.jpg/1280px-Korean.dance-Taepyeongmu-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "by ddol-mang / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKorean.dance-Taepyeongmu-01.jpg",
+    "description": "Taepyeongmu (태평무), a Korean royal court dance"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Korean_dance-Jeju-Obbanggaksi_chum-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Korean_dance-Jeju-Obbanggaksi_chum-02.jpg/1280px-Korean_dance-Jeju-Obbanggaksi_chum-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "leigh cooper / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKorean_dance-Jeju-Obbanggaksi_chum-02.jpg",
+    "description": "2008년 2월 탐라국 입춘 굿 놀이 중 오방각시춤"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Korea-Gojong_Imin_Jinyeondobyeong-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Korea-Gojong_Imin_Jinyeondobyeong-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Unknown court painters / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKorea-Gojong_Imin_Jinyeondobyeong-02.jpg",
+    "description": "Mugo, drum dance depicted in the picture titled \"Gojong Imin Jinyeon Dobyeong\" (literally Painting screen folder illustrating the feast for Korean Emperor Gojong in Imin year (1902)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Korean_sword_dance-Jinju_geommu-09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Korean_sword_dance-Jinju_geommu-09.jpg/1280px-Korean_sword_dance-Jinju_geommu-09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "SJ Yang / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKorean_sword_dance-Jinju_geommu-09.jpg",
+    "description": "Korean sword dance-Jinju geommu"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Pure white silk scarf trailing through the air",
+   "Flowing white hanbok concealing footwork",
+   "Traditional Korean drums and flutes"
+  ],
+  "costume_notes": "The performer wears a traditional white hanbok, a flowing Korean garment that entirely conceals the legs and feet. The primary prop is a long billowing silk scarf of pure white, which serves as both an extension of the dancer's body and the central visual motif for cleansing and emotional release. Performances take place in traditional settings, academic institutions, and modern theatrical stages dedicated to preserving Korean heritage arts.",
+  "setting_notes": "Originally performed as part of shamanic rituals to cleanse misfortune, exorcise evil spirits, and heal the afflicted, salpuri translates literally as a spirit-cleansing or exorcism dance. Today, it functions as a masterwork of traditional Korean expressive culture, embodying the complex emotional state of han—a profound mixture of sorrow and resilience—and offering a physical outlet for emotional catharsis.",
+  "map": {
+   "country": "South Korea",
+   "region": "East Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "71 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 71,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "deong-ttakki-deongtta-eolssu",
+   "uno dos",
+   "1-2-3-4",
+   "call out strongly to your boys",
+   "count four times slap",
+   "show your muscles eyeball your foe",
+   "stretch one and two",
+   "lift three and four",
+   "shift your weight",
+   "tap body weight tap",
+   "keep it really basic",
+   "lift two three hop"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Korean_dance",
+  "https://www.wikidata.org/wiki/Q1073255",
+  "https://es.wikipedia.org/wiki/Danza_tradicional_coreana",
+  "https://fr.wikipedia.org/wiki/Danse_coréenne",
+  "https://it.wikipedia.org/wiki/Danza_in_Corea"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "184cbf08fe3fe5508c9dc335c6cb576fef795e6b7bae91300e19d390c3494734",
+ "hero_checked": "pass"
+}

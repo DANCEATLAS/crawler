@@ -1,13 +1,77 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Combat-oriented gestures.",
+      "difficulty": "intermediate",
+      "footwork": "Stylized gaits (chalis/topkas).",
+      "formation_and_space": "Performed in an open-air space (akhada).",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "Martial, low center of gravity.",
+      "signature_moves": [
+        {
+          "description": "Mock combat techniques.",
+          "name": "Khel"
+        },
+        {
+          "description": "Stylized gaits of birds and animals.",
+          "name": "Chalis/Topkas"
+        },
+        {
+          "description": "Movements based on the chores of village housewives.",
+          "name": "Uflis"
+        }
+      ],
+      "tempo_feel": "Energetic and rhythmic.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "mohuri",
+        "shehnai",
+        "dhol",
+        "dhumsa",
+        "kharka",
+        "chad-chadi"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "festive",
+        "rhythmic",
+        "martial"
+      ],
+      "musical_form": "Traditional folk melodies.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Dominated by reverberating drumbeats.",
+      "sound_description": "The music is characterized by the high-pitched, piercing sound of reed pipes (mohuri/shehnai) layered over the deep, resonant, and driving beats of large kettle drums (dhumsa) and cylindrical drums (dhol).",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Khel (mock combat movements)",
+        "Chalis (stylized bird/animal gaits)",
+        "Topkas (stylized bird/animal gaits)",
+        "Uflis (gestures based on village chores)"
+      ],
+      "formation": "Open space (akhada).",
+      "level_notes": "Requires training in martial techniques and stylized movement.",
+      "rhythm": "Rhythmic and percussive, driven by drum beats."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "3bd8ab05702771271f558b6d9617c84d4b0160e3765b51889c0df34748183a24",
+  "fingerprint": "95612f0e890309df5f05a650a4a4fdac11866255681ba29e31cac435598371de",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +79,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: what_to_avoid",
+      "music_structure: meter",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -46,7 +109,7 @@
   "music_options": [],
   "name": "Chhau",
   "open_questions": [],
-  "research_file": null,
+  "research_file": "research_results/chhau.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +120,15 @@
   },
   "slug": "chhau",
   "sources": [
-    "https://ich.unesco.org/en/RL/chhau-dance-00337",
-    "https://en.wikipedia.org/wiki/Chhau_dance"
+    "https://en.wikipedia.org/wiki/Chhau",
+    "https://www.wikidata.org/wiki/Q1071518",
+    "https://es.wikipedia.org/wiki/Danza_Chhau",
+    "https://fr.wikipedia.org/wiki/Chhau_(danse)",
+    "https://pt.wikipedia.org/wiki/Dança-a-Chhau",
+    "https://de.wikipedia.org/wiki/Chhau",
+    "https://ich.unesco.org/en/RL/00337",
+    "https://archive.org/details/celebrationoflif0000pani"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

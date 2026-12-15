@@ -335,7 +335,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 58 tutorial(s) of the african-diaspora family studied · videos studied: 58
+Source: 59 tutorial(s) of the african-diaspora family studied · videos studied: 59
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
 Cues: rock step; bend your knees; quick quick slow; 1-2-3; y cierra; y uno dos tres cuatro cinco seis siete ocho; side step; have fun; 5-6-7-8-hold; lets build it up; now put them together; bend the knees

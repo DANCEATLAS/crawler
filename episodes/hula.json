@@ -1,0 +1,437 @@
+{
+ "slug": "hula",
+ "name": "Hula",
+ "pack_version": "e2",
+ "built_at": "2026-12-15T07:52:14Z",
+ "researched_at": "2026-12-15T07:15:35Z",
+ "qc_score": 9.35,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A respectful, knowledgeable kumu hula who emphasizes the cultural and spiritual context of the dance.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Hula",
+   "Hula kahiko",
+   "Hula ʻauana",
+   "haa"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Hula",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Heartbeat of the Islands",
+     "This is Hula. Pre-contact to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (b8vqx7vH2rE)",
+     "Title card: Hula · United States · Pre-contact to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Developed by Native Hawaiians, hula was historically an oral tradition used to preserve genealogies and myths.",
+     "Following the 1820 arrival of missionaries and the 1830 public ban by Queen Kaʻahumanu, the dance was often practiced in secret.",
+     "A major revival occurred under King David Kalākaua in the late 19th century, and the 1970s Hawaiian Renaissance further solidified its role in modern cultural identity."
+    ],
+    "on_screen": [
+     "Map: United States · North America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Hula was performed for religious ceremonies at the heiau (temple), to honor chiefs, and for daily amusement.",
+     "Sacred performances required absolute precision, as errors were considered a sign of disrespect or a bad omen.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers perform in two positions: noho (seated) and luna (standing).",
+     "The movement vocabulary includes a library of steps such as the kāholo, kaʻo, kāwelu, hela, ʻuwehe, and ʻami.",
+     "Hand gestures are used to interpret the lyrics, while the lower body maintains a grounded posture, often with bent knees.",
+     "Watch for kāholo, ʻuwehe, ʻami."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (b8vqx7vH2rE)",
+     "Captions name each signature move as it appears"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Hula kahiko is accompanied by oli (chant) and instruments including the ipu (gourd drum), pahu (sharkskin drum), pūniu (knee drum), ʻiliʻili (lava stone castanets), ʻulīʻulī (rattles), pūʻili (bamboo sticks), and kālaʻau (rhythm sticks).",
+     "Hula ʻauana features melodic song with ukulele, guitar, steel guitar, and bass.",
+     "Listen for the ipu, pahu, pūniu, ʻiliʻili.",
+     "Kahiko is defined by the resonant, earthy thud of gourd and sharkskin drums paired with powerful, sustained chanting. ʻAuana is characterized by the bright, rhythmic strumming of the ukulele and the melodic, harmonic accompaniment of acoustic strings."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Kahiko uses non-metered chant or percussion-driven rhythms; ʻauana uses melodic song with Western-influenced harmonic structures."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Traditional regalia includes the pāʻū (skirt) and malo (loincloth), often made of tapa cloth.",
+     "Dancers adorn themselves with lei (garlands) made of forest materials, and kupeʻe (ornaments) for wrists and ankles.",
+     "These items are considered sacred and are often left as offerings to the goddess Laka."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "George Naope, Edith Kanakaʻole, King David Kalākaua, Kealiʻi Reichel, and Tiare Noelani Chang.",
+     "Styles include hula kahiko (traditional), hula ʻauana (modern), hula pahu, hula ʻālaʻapapa, hula kuʻi, and hula ʻōlapa.",
+     "Indigenous Hawaiian cultural tradition, related to other Polynesian dance forms like the Tahitian 'ote'a and the Māori haka, though unique to the Hawaiian Islands."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Hula is related of tamure: Polynesian dance form from Tahiti.",
+     "Hula is related of haka: Polynesian dance form from New Zealand."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Hula is a sacred Indigenous practice; dancers are often ritually secluded during training and items like lei are treated as offerings to the goddess Laka."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover the sacred language of Hula, where every gesture tells a story of nature, spirit, and history.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Kahiko uses non-metered chant or percussion-driven rhythms; ʻauana uses melodic song with Western-influenced harmonic structures.",
+  "instruments": [
+   "ipu",
+   "pahu",
+   "pūniu",
+   "ʻiliʻili",
+   "ʻulīʻulī",
+   "pūʻili",
+   "kālaʻau",
+   "ukulele"
+  ],
+  "vocal_style": "Oli (chant) with 43 distinct voice qualities; ʻauana uses melodic singing in a major scale.",
+  "musical_form": "Strophic text format, often separated into stanzas with rhythmic interludes.",
+  "mood": [
+   "solemn",
+   "sacred",
+   "frivolous",
+   "expressive"
+  ],
+  "sound_description": "Kahiko is defined by the resonant, earthy thud of gourd and sharkskin drums paired with powerful, sustained chanting. ʻAuana is characterized by the bright, rhythmic strumming of the ukulele and the melodic, harmonic accompaniment of acoustic strings.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Hula (United States). Rhythm pattern: Kahiko uses non-metered chant or percussion-driven rhythms; ʻauana uses melodic song with Western-influenced harmonic structures.. Instruments: ipu, pahu, pūniu, ʻiliʻili, ʻulīʻulī, pūʻili, kālaʻau, ukulele. Vocal style: Oli (chant) with 43 distinct voice qualities; ʻauana uses melodic singing in a major scale.. Form: Strophic text format, often separated into stanzas with rhythmic interludes.. Mood: solemn, sacred, frivolous, expressive. It should sound like this: Kahiko is defined by the resonant, earthy thud of gourd and sharkskin drums paired with powerful, sustained chanting. ʻAuana is characterized by the bright, rhythmic strumming of the ukulele and the melodic, harmonic accompaniment of acoustic strings. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "b8vqx7vH2rE",
+   "checked_by_vision_model": true,
+   "title": "He Mele No Lilo - Full Hula"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Traditional regalia includes the pāʻū (skirt) and malo (loincloth), often made of tapa cloth. Dancers adorn themselves with lei (garlands) made of forest materials, and kupeʻe (ornaments) for wrists and ankles. These items are considered sacred and are often left as offerings to the goddess Laka.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AKealii_Reichel_Hula_Halau_2005_01.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AHula_Kahiko_Hawaii_Volcanoes_National_Park_01.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AHula_Kahiko_Hawaii_Volcanoes_National_Park_02.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Kealii_Reichel_Hula_Halau_2005_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Kealii_Reichel_Hula_Halau_2005_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Charles Haynes / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKealii_Reichel_Hula_Halau_2005_01.jpg",
+    "description": "Keali'i Reichel and Hula Halau. Ninth Annual Kukahi Concert, February 12, 2005. Maui Arts &amp; Cultural Center"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Hula_Kahiko_Hawaii_Volcanoes_National_Park_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Hula_Kahiko_Hawaii_Volcanoes_National_Park_01.jpg/1280px-Hula_Kahiko_Hawaii_Volcanoes_National_Park_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Ron Ardis / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHula_Kahiko_Hawaii_Volcanoes_National_Park_01.jpg",
+    "description": "Havaijilaista hula-kulttuuria."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Hula_Kahiko_Hawaii_Volcanoes_National_Park_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Hula_Kahiko_Hawaii_Volcanoes_National_Park_02.jpg/1280px-Hula_Kahiko_Hawaii_Volcanoes_National_Park_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Ron Ardis / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHula_Kahiko_Hawaii_Volcanoes_National_Park_02.jpg",
+    "description": "Hula kahiko performance at the pa hula in Hawaii Volcanoes National Park"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Hula0081110.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/01/Hula0081110.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "This file was created by Thomas Tunsch. It is not in the public domain and use of this file outside of the licensing terms is a copyright violation.\nPlease credit authorship as follows:\n © CC BY-SA Thomas Tunsch / Hula0081110.jpg (Wikimedia Commons).\nSource attribution by linking to this file page (//commons.wikimedia.org/wiki/File:Hula0081110.jpg) is recommended.\n\nThe application Lizenzhinweisgenerator can help to reuse pictures from Wikipedia and the free media file repository easily and legally. / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHula0081110.jpg",
+    "description": "Tänzer mit ʻuliʻuli beim Hula kahiko, Merrie Monarch Festival 2003, Hilo, Hawaiʻi, USA; Pentax Z 20, Tamron Zoom AF/MF 3,8-5,6/28-200 mm aspherical"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Hula0080200.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Hula0080200.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "This file was created by Thomas Tunsch. It is not in the public domain and use of this file outside of the licensing terms is a copyright violation.\nPlease credit authorship as follows:\n © CC BY-SA Thomas Tunsch / Hula0080200.jpg (Wikimedia Commons).\nSource attribution by linking to this file page (//commons.wikimedia.org/wiki/File:Hula0080200.jpg) is recommended.\n\nThe application Lizenzhinweisgenerator can help to reuse pictures from Wikipedia and the free media file repository easily and legally. / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHula0080200.jpg",
+    "description": "Tänzerin beim Hula ʻauana im Wettbewerb \"Miss Aloha Hula\", Merrie Monarch Festival 2003, Hilo, Hawaiʻi, USA; Pentax Z 20, Tamron Zoom AF/MF 3,8-5,6/28-200 mm aspherical"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Old_Lahaina_Luau_2009-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Old_Lahaina_Luau_2009-07.jpg/1280px-Old_Lahaina_Luau_2009-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Luke H. Gordon from Greenwood Lake, NY, USA / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AOld_Lahaina_Luau_2009-07.jpg",
+    "description": "Dancers At the Old Lahaina Luau"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Hula_dancers%2C_photograph_by_J._J._Williams_%28PPWD-6-4.027%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Hula_dancers%2C_photograph_by_J._J._Williams_%28PPWD-6-4.027%29.jpg/1280px-Hula_dancers%2C_photograph_by_J._J._Williams_%28PPWD-6-4.027%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "J. J. Williams / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHula_dancers%2C_photograph_by_J._J._Williams_%28PPWD-6-4.027%29.jpg",
+    "description": "Hawaiian hula dancers photographed in J. J. Williams' photo studio."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Hula_Ad_on_the_U.S._Mainland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Hula_Ad_on_the_U.S._Mainland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "The Democratic Banner (newspaper), November 08, 1921 / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHula_Ad_on_the_U.S._Mainland.jpg",
+    "description": "What do people outside of Hawaii usually think about the Aloha State? Haunted tikis? The gorgeous, sunny beaches with sparkly water? Coconut trees? Pineapples? People drinking maitais at a tiki bar? Or sensual hula dancers in coconut bras and grass skirts?\nHula has been commercialized for entertainment and to promote tourism in Hawaii. In the 1800s and 1900s, the Hula 'Auana, the westernized hula,"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Lush Hawaiian forest landscapes",
+   "Close-ups of hands in motion",
+   "The texture of tapa cloth and lei",
+   "The resonance of the ipu drum"
+  ],
+  "costume_notes": "Traditional regalia includes the pāʻū (skirt) and malo (loincloth), often made of tapa cloth. Dancers adorn themselves with lei (garlands) made of forest materials, and kupeʻe (ornaments) for wrists and ankles. These items are considered sacred and are often left as offerings to the goddess Laka.",
+  "setting_notes": "Hula was performed for religious ceremonies at the heiau (temple), to honor chiefs, and for daily amusement. Sacred performances required absolute precision, as errors were considered a sign of disrespect or a bad omen.",
+  "map": {
+   "country": "United States",
+   "region": "North America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "71 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 71,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "deong-ttakki-deongtta-eolssu",
+   "uno dos",
+   "1-2-3-4",
+   "call out strongly to your boys",
+   "count four times slap",
+   "show your muscles eyeball your foe",
+   "stretch one and two",
+   "lift three and four",
+   "shift your weight",
+   "tap body weight tap",
+   "keep it really basic",
+   "lift two three hop"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Hula",
+  "https://www.wikidata.org/wiki/Q866636",
+  "https://es.wikipedia.org/wiki/Hula_(danza)",
+  "https://fr.wikipedia.org/wiki/Hula",
+  "https://pt.wikipedia.org/wiki/Hula",
+  "https://de.wikipedia.org/wiki/Hula_(Tanz)"
+ ],
+ "claims_verified": 5,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "1e181c3c311e1888a1d12b022e0a660c5ec29d6cc6bc6624879abb1bae197693",
+ "hero_checked": "pass"
+}

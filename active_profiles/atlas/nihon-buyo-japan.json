@@ -1,0 +1,146 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex theatrical makeup",
+          "Heavy costume layers"
+        ],
+        "counts": "Simplified 4-count patterns.",
+        "duration_minutes": "15",
+        "game_version": "Fan-handling games focusing on mimicry of daily actions."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "Deep knee bends",
+          "Rapid turns"
+        ],
+        "counts": "Simplified counts.",
+        "seated_version": "Focus on upper body gestures using the fan while seated on a chair.",
+        "standing_version": "Reduced range of motion, focusing on arm and fan movements without complex footwork.",
+        "tempo_and_range": "Slower tempo, limited range of motion."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Use of kimono sleeves and props like fans",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Stage or tatami mat",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "Controlled and refined",
+      "signature_moves": [
+        {
+          "description": "A style of acting imitating the movements of puppets",
+          "name": "Ningyō-buri"
+        }
+      ],
+      "tempo_feel": "Varies from slow (mai) to dynamic (odori)",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Shamisen"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "Refined",
+        "Theatrical",
+        "Narrative"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Narrative singing accompanied by the percussive, plucked strings of the shamisen.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Nagauta (narrative singing)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Mai: static, ritualistic circling movements",
+        "Odori: dynamic, rhythmic footwork",
+        "Furi: figurative gestures representing daily actions"
+      ],
+      "formation": "Solo or group, depending on the play",
+      "level_notes": "Requires mastery of prop handling (fan/umbrella) and specific role-based movement (onnagata or tachiyaku).",
+      "rhythm": "not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "6846f9c4ee77596feefa5df602a5dd4e2d112c899245f362c40a084142a268c9",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic patterns used in the shamisen accompaniment for the five major schools? Evidence needed: Musicological studies of nagauta and jiuta."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:nihon-buyo-japan",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Nihon Buyo",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "eb94ea35c323c235",
+      "next_evidence": "Musicological studies of nagauta and jiuta.",
+      "question": "What are the specific rhythmic patterns used in the shamisen accompaniment for the five major schools?",
+      "source": "https://en.wikipedia.org/wiki/Nihon-buy%C5%8D",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate musical guidance for learners."
+    }
+  ],
+  "research_file": "research_results/nihon-buyo-japan.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "nihon-buyo-japan",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Nihon-buy%C5%8D",
+    "https://www.wikidata.org/wiki/Q1303389",
+    "https://fr.wikipedia.org/wiki/Nihon-buyō",
+    "https://de.wikipedia.org/wiki/Nihon_Buyō"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

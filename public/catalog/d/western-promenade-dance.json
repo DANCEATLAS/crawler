@@ -33,6 +33,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Square_dance",
   "wikidata_qid": "Q7988520",
   "unesco": false,
+  "hero_video_youtube_id": "XFFW9sJkQBw",
+  "video_stack": [
+   {
+    "youtube_id": "XFFW9sJkQBw",
+    "role": "hero",
+    "title": "Glen Rose Texas Friday Dance",
+    "channel": "eeeaorg2",
+    "hd": false
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -103,6 +113,14 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_qc": {
+   "verdict": "fail",
+   "checked_at": "2026-12-15T07:37:41Z",
+   "soft_fail": [
+    "hd"
+   ]
+  },
   "related_slugs": [
    "traditional-square-dance",
    "quadrille",
@@ -391,6 +409,6 @@
   "polished": false,
   "file": "episodes/western-promenade-dance.json"
  },
- "fingerprint": "3665a5f8b1a942e5",
- "updated": "2026-12-05"
+ "fingerprint": "44e54093223cde65",
+ "updated": "2026-12-15"
 }

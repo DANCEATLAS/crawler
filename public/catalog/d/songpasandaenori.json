@@ -35,6 +35,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Songpasandae-nori",
   "wikidata_qid": "Q7561302",
   "unesco": true,
+  "hero_video_youtube_id": "cxBiM3hGHzU",
+  "video_stack": [
+   {
+    "youtube_id": "cxBiM3hGHzU",
+    "role": "hero",
+    "title": "[박물관문화향연] 2015.7.4 '송파산대놀이'",
+    "channel": "국립중앙박물관",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": true,
@@ -50,6 +60,14 @@
   "sacred_note": "Includes seomakgosa, an opening jesa sacrificial rite offering food, poured liquor, and prostrations to honor the dead, accompanied by protective amulets to ward off misfortune.",
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-15T07:38:39Z",
+   "soft_fail": [
+    "not_talking_head"
+   ]
+  },
   "related_slugs": [
    "talchum",
    "yangju-byeolsandae-nori"
@@ -177,13 +195,9 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 5,
   "of": 6,
   "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
@@ -195,11 +209,11 @@
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 9,
+  "gaps": 8,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/songpasandaenori.json"
  },
- "fingerprint": "8ba20081c6afdd7d",
- "updated": "2026-11-28"
+ "fingerprint": "24e41185ba1dfe6b",
+ "updated": "2026-12-15"
 }

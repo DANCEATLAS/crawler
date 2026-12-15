@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-15 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the costume & setting section; notable figures
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the costume & setting section; notable figures
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An authoritative yet warm Zambian cultural practitioner who emphasizes crisp drill coordination, vocal projection, and communal respect.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Ranks Around the Drums
 NARRATION: This is Kalela dance. Colonial era (20th century).
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (5Lin-oDewqs)
 ON SCREEN: Title card: Kalela dance · Zambia · Colonial era (20th century)
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: Kalela is performed in a dance drill formation where dancers organize
 NARRATION: The dancers step forwards and backwards in synchronized progression while singing along to the percussion.
 NARRATION: Lead dancers guide the lines and dance circular paths around the drums placed at the centre of the performance space.
 NARRATION: Watch for Forward-backward drill line step, Drum-orbit lead guide.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (5Lin-oDewqs)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Two or three parallel lines forming a drill rank moving forwards and backwards, circling centrally placed drums
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -307,7 +307,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': '5Lin-oDewqs', 'checked_by_vision_model': True, 'title': 'Kalela a Zambian traditional dance performed by Feira sec school.'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Ranks of parallel dancers moving forward and backward in unison, Three drums positioned at the exact centre of the dancing arena, Lead dancers tracing circular paths around the seated drummers
@@ -317,7 +317,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 58 tutorial(s) of the african-diaspora family studied · videos studied: 58
+Source: 59 tutorial(s) of the african-diaspora family studied · videos studied: 59
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
 Cues: rock step; bend your knees; quick quick slow; 1-2-3; y cierra; y uno dos tres cuatro cinco seis siete ocho; side step; have fun; 5-6-7-8-hold; lets build it up; now put them together; bend the knees

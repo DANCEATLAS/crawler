@@ -1,13 +1,82 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "0",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "A forward step onto the right foot, a closing step with the left foot, and a forward step onto the right foot.",
+      "formation_and_space": "Steps in approximately the same direction onto the same foot, with closing foot not going past the other foot.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "bright",
+        "brilliant",
+        "stirring",
+        "march"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [
+        {
+          "artist": "John Philip Sousa",
+          "title": "Washington Post March"
+        },
+        {
+          "artist": "Louis Conterno",
+          "title": "Red Clouds March Two Step"
+        },
+        {
+          "artist": "Nellie Beamish",
+          "title": "Thirteenth National Regiment March and Two Step"
+        }
+      ],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Forward step onto the right foot",
+        "Closing step with the left foot directly beside, obliquely beside, or crossed without passing the right foot",
+        "Forward step onto the right foot"
+      ],
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "1a8b8d4d8df8d32aea8c606ad99b001c004f06d722dfd7b3f0d27684aac132a5",
+  "fingerprint": "34ef4f528d0e09da8c9a1763903793a3529d4a52a62f6250323618dfee544672",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,8 +84,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
+      "movement: posture, what_to_avoid",
       "music_structure: meter, rhythm_pattern, sound_description",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
@@ -33,7 +101,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What archival or instructional video evidence demonstrates the exact foot placement and weight transfer of the 1889-era two-step? Evidence needed: Historical dance reconstruction footage or instructional manuals from the late 19th century."
     ]
   },
   "id": "atlas:two-step",
@@ -44,8 +113,18 @@
   ],
   "music_options": [],
   "name": "Two-step",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "fd9b5bf5f6376d85",
+      "next_evidence": "Historical dance reconstruction footage or instructional manuals from the late 19th century.",
+      "question": "What archival or instructional video evidence demonstrates the exact foot placement and weight transfer of the 1889-era two-step?",
+      "source": "https://en.wikipedia.org/wiki/Two-step_(dance_move)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Text descriptions specify foot sequencing but lack visual verification of spatial path and posture."
+    }
+  ],
+  "research_file": "research_results/two-step.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,7 +136,11 @@
   "slug": "two-step",
   "sources": [
     "https://en.wikipedia.org/wiki/Two-step_(dance_move)",
-    "Source: Two-step (dance move) on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Two-step_(dance_move)"
+    "https://www.wikidata.org/wiki/Q627497",
+    "https://it.wikipedia.org/wiki/Two-step_(danza)",
+    "https://archive.org/details/Dawncentury00Paul",
+    "https://archive.org/details/tripmoon00Bake",
+    "https://archive.org/details/CSM_00534"
   ],
   "state": "researching",
   "video_evidence": [

@@ -40,6 +40,30 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Ball_de_bastons",
   "wikidata_qid": "Q4851249",
   "unesco": false,
+  "hero_video_youtube_id": "7e8d-Fb5Dvs",
+  "video_stack": [
+   {
+    "youtube_id": "7e8d-Fb5Dvs",
+    "role": "hero",
+    "title": "Ball de bastons, el cant dels Maulets, colla bastonera Quico Sabaté de Sant Celoni",
+    "channel": "Visit Places",
+    "hd": true
+   },
+   {
+    "youtube_id": "O8mZoDaL4ao",
+    "role": "rendition",
+    "title": "スペインカタルーニャの伝統ダンス　Ball De Bastons 2015 Terrassa",
+    "channel": "スペインの暮らしチャンネル",
+    "hd": true
+   },
+   {
+    "youtube_id": "wuEjKvPYvAE",
+    "role": "rendition",
+    "title": "Ball de Bastons de l'Esbart Sta Tecla de Tarragona. Santa Tecla Tarragona (23-09-2017)",
+    "channel": "Xavier Pinillos Piñol",
+    "hd": false
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -121,6 +145,12 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-15T07:39:26Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "morris-dance",
    "calusari",
@@ -434,16 +464,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    },
    {
     "key": "study_video",
@@ -455,11 +481,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 2,
+  "gaps": 1,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/ball-de-bastons.json"
  },
- "fingerprint": "2b862b0bd022c1ea",
- "updated": "2026-12-08"
+ "fingerprint": "43cfd720552c2c9a",
+ "updated": "2026-12-15"
 }

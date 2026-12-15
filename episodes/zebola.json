@@ -2,7 +2,7 @@
  "slug": "zebola",
  "name": "Zebola",
  "pack_version": "e2",
- "built_at": "2026-12-15T05:37:39Z",
+ "built_at": "2026-12-15T07:52:15Z",
  "researched_at": "2026-11-05T18:29:03Z",
  "qc_score": 8.7,
  "status": "withheld-chapters",
@@ -65,7 +65,7 @@
      "This is Zebola. 20th century."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (d4nWXTMPVb8)",
      "Title card: Zebola · Democratic Republic of the Congo · 20th century"
     ],
     "music": "theme (30 s)"
@@ -104,7 +104,7 @@
     "duration_s": 75,
     "narration": [],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (d4nWXTMPVb8)",
      "Signature moves — MISSING",
      "Formation: Often involves joining choreographed dance formations on stage, sometimes leading the front dance line."
     ],
@@ -264,7 +264,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "d4nWXTMPVb8",
+   "checked_by_vision_model": true,
+   "title": "Zongo Kongo Dance upper body circles and hipsKongo, Music Zebola Les Tambours de Brazza"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -319,8 +323,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "58 tutorial(s) of the african-diaspora family studied",
-  "videos_studied": 58,
+  "source": "59 tutorial(s) of the african-diaspora family studied",
+  "videos_studied": 59,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -358,7 +362,6 @@
  "gaps": [
   "tempo (bpm)",
   "meter",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "the how-it-is-danced section",
@@ -373,6 +376,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "c05c4cba13a647efd17165c2302718fec9152831ab1658a2134ffe5b0e387f46",
- "hero_checked": null
+ "input_fingerprint": "093493422e57fa85047f360d811dc4c7b887909355d5c9dc1b1b22012063e6a0",
+ "hero_checked": "pass"
 }

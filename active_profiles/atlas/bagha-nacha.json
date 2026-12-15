@@ -1,13 +1,58 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "not described in sources",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "dhampa",
+        "changu",
+        "mohuri",
+        "nishan"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "ritual",
+        "devotional"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "The music is driven by the rhythmic beating of dhampa and changu drums, with mohuri and nishan used in specific ensemble contexts.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "f5d6bfbd55c8a3c45a565f9b939b5ba3d0631d13fe55611f6fc29a3d8d55e0f4",
+  "fingerprint": "6548e4e39f1de4df55ecb531629e1954a9c2612d763c8937d247efe48de1ac28",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +60,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
       "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific movement patterns or signature steps that define the 'tiger' character in Bagha Nacha? Evidence needed: Field observation or ethnographic dance documentation."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +90,18 @@
   ],
   "music_options": [],
   "name": "Bagha Nacha (Tiger dance)",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "a5ba901ca805b781",
+      "next_evidence": "Field observation or ethnographic dance documentation.",
+      "question": "What are the specific movement patterns or signature steps that define the 'tiger' character in Bagha Nacha?",
+      "source": "https://en.wikipedia.org/wiki/Bagha_Nacha",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current sources describe the preparation and context but lack technical movement descriptions for instruction."
+    }
+  ],
+  "research_file": "research_results/bagha-nacha.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +113,8 @@
   "slug": "bagha-nacha",
   "sources": [
     "https://en.wikipedia.org/wiki/Bagha_Nacha",
-    "https://www.hindu-blog.com/2024/05/bagha-nacha-tiger-dance-in-odisha.html"
+    "https://www.wikidata.org/wiki/Q4837111"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

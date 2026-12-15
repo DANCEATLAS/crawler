@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "merengue-dance",
  "name": "Merengue (dance)",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "DO"
@@ -31,6 +31,30 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Merengue_(dance)",
   "wikidata_qid": "Q4413211",
   "unesco": false,
+  "hero_video_youtube_id": "JVOjIzGaTdE",
+  "video_stack": [
+   {
+    "youtube_id": "JVOjIzGaTdE",
+    "role": "hero",
+    "title": "Bailando Merengue Mambo Callejero",
+    "channel": "Areíto Arts",
+    "hd": true
+   },
+   {
+    "youtube_id": "LRIpkHuCagw",
+    "role": "rendition",
+    "title": "Bailando merengue en Republica Dominicana -  Sabor a pueblo",
+    "channel": "Junior & Carolina",
+    "hd": true
+   },
+   {
+    "youtube_id": "emiSgXee2TY",
+    "role": "rendition",
+    "title": "Merengue!",
+    "channel": "Ritmo Y Sabor",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -56,7 +80,26 @@
    }
   ],
   "movie_ready": true,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-15T07:37:44Z",
+   "soft_fail": []
+  },
+  "tutorials": [
+   {
+    "youtube_id": "4GcP62qKWdY",
+    "title": "CÓMO BAILAR MERENGUE💃🕺 BIEN EXPLICADO PASO A PASO - CLASES DE RITMOS LATINOS #01",
+    "channel": "Viaje de Éxito - Clases de Salsa y Bachata",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ]
  },
  "profile": {
   "sections": {
@@ -282,14 +325,8 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
    "rhythm": "lesson",
@@ -490,11 +527,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 5,
+  "gaps": 4,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/merengue-dance.json"
  },
- "fingerprint": "d06df12e4a7c3bb8",
+ "fingerprint": "656d0bcd046c8768",
  "updated": "2026-12-15"
 }

@@ -2,7 +2,7 @@
 
 *Status: withheld-chapters · built 2026-12-15 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed reference footage; the how-it-is-danced section; the costume & setting section; notable figures; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; the how-it-is-danced section; the costume & setting section; notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A cultural practitioner of Meitei traditions.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Building a Home with Hands: The Yumsharol Jagoi
 NARRATION: This is Yumsharol Jagoi. Traditional.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (P64DTpdwZfE)
 ON SCREEN: Title card: Yumsharol Jagoi · India · Traditional
 MUSIC: theme (30 s)
 
@@ -31,7 +31,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Yumsharol Khutthek.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (P64DTpdwZfE)
 ON SCREEN: Captions name each signature move as it appears
 MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: how_it_is_danced
@@ -90,7 +90,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'P64DTpdwZfE', 'checked_by_vision_model': True, 'title': 'Yumsharol jagoi(30th august 2026)'}
 Images: 8 licensed — Kullachandra Singh, Ngariyambam / Wikimedia Commons / CC0 (CC0); Kullachandra Singh, Ngariyambam / Wikimedia Commons / CC0 (CC0); Kullachandra Singh, Ngariyambam / Wikimedia Commons / CC0 (CC0); Kullachandra Singh, Ngariyambam / Wikimedia Commons / CC0 (CC0); Kullachandra Singh, Ngariyambam / Wikimedia Commons / CC0 (CC0)
 Footage: MISSING
 Motifs: Traditional Meitei architecture, The pena instrument, Close-ups of hand gestures
@@ -100,7 +100,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 70 tutorial(s) of the ritual-sacred family studied · videos studied: 70
+Source: 71 tutorial(s) of the ritual-sacred family studied · videos studied: 71
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: deong-ttakki-deongtta-eolssu; uno dos; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop

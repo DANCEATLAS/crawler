@@ -1,13 +1,48 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "not described in sources",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "9bdb50ed65e5923b9b24d409fa866f5eeef593647d841b0da9e2d42e882f6ffa",
+  "fingerprint": "d75b96a636f34fd61d8168588764b0f2f9b8da2650c05fec6d096098669ea629",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +50,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
       "movement: footwork, posture, formation_and_space, what_to_avoid",
       "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific physical mechanics or 'signature' postures of the Gurdjieff movements? Evidence needed: Primary source instructional manuals or archival footage analysis."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +80,18 @@
   ],
   "music_options": [],
   "name": "Gurdjieff movements",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "8f8c43376ac0f33c",
+      "next_evidence": "Primary source instructional manuals or archival footage analysis.",
+      "question": "What are the specific physical mechanics or 'signature' postures of the Gurdjieff movements?",
+      "source": "https://en.wikipedia.org/wiki/Gurdjieff_movements",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current sources describe the movements as 'sacred dances' but provide no technical description of the movement vocabulary."
+    }
+  ],
+  "research_file": "research_results/gurdjieff-movements.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +103,8 @@
   "slug": "gurdjieff-movements",
   "sources": [
     "https://en.wikipedia.org/wiki/Gurdjieff_movements",
-    "https://www.gurdjieff.org.uk/gurdjieff-s-dances-and-movements"
+    "https://www.wikidata.org/wiki/Q5946696"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

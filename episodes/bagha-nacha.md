@@ -1,0 +1,119 @@
+# Bagha Nacha (Tiger dance) — episode pack
+
+*Status: withheld-chapters · built 2026-12-15 · judge 8.5 · 6/6 claims verified · narration assembled from the profile*
+
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; signature moves; two or more connections
+
+**Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
+**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+**Say it:** Bagha Nacha (Tiger dance), Baagh Naach, Bagh Naach, Tiger Dance, Bagha Nata
+
+## Episode 1 · Meet Bagha Nacha (Tiger dance) · 8 min
+
+### 1. Cold open (35 s) · `hook`
+NARRATION: In January 2025, over 40 male dancers performed Bagha Nacha at the Republic Day parade in New Delhi, accompanied by the sounds of mohuri and nishan.
+NARRATION: This is Bagha Nacha (Tiger dance). 18th century to present.
+ON SCREEN: Hero video, first 10 seconds (ueiZRVrdfMQ)
+ON SCREEN: Title card: Bagha Nacha (Tiger dance) · India · 18th century to present
+MUSIC: theme (30 s)
+
+### 2. Where and when (70 s) · `where`
+NARRATION: The dance originates from the Subarnapur and Ganjam districts of Odisha.
+NARRATION: It is traditionally performed in the month of Chaitra.
+NARRATION: It has been documented in cinema, notably in the 1989 film 'Bagh Bahadur' and the 2025 film 'Rangashoor'.
+ON SCREEN: Map: India · South Asia
+ON SCREEN: Image 1 with attribution
+MUSIC: underscore
+
+### 3. When it is danced (60 s) · `occasion`
+NARRATION: The dance is performed to appease the goddess Maa Budhi Thakurani and receive her blessings.
+NARRATION: It is a central feature of the Thakurani Jatra.
+NARRATION: Today it is a living tradition.
+ON SCREEN: Footage — MISSING (use images)
+MUSIC: underscore
+
+### 4. Watch it (75 s) · `watch`
+NARRATION: Performers undergo two to four weeks of training.
+NARRATION: The process involves extensive body painting to resemble a tiger, which takes three to four hours.
+NARRATION: Dancers wear garlands of katha champa flowers.
+ON SCREEN: Hero video full screen, 30–45 s (ueiZRVrdfMQ)
+ON SCREEN: Signature moves — MISSING
+MUSIC: diegetic (the video's own sound), underscore under narration
+NEEDS: signature_moves
+
+### 5. Listen (70 s) · `music`
+NARRATION: The music relies on the dhampa and changu drums.
+NARRATION: Four changus are required for the performance.
+NARRATION: Listen for the dhampa, changu, mohuri, nishan.
+NARRATION: The music is driven by the rhythmic beating of dhampa and changu drums, with mohuri and nishan used in specific ensemble contexts.
+ON SCREEN: Instrument names on screen as each is mentioned
+ON SCREEN: Verified recording — MISSING
+ON SCREEN: Waveform or rhythm-pattern graphic: 
+MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo, meter
+
+### 6. The costume and the setting (60 s) · `costume`
+NARRATION: Performers wear 'bagha vesh' (tiger attire), which consists of elaborate body paint.
+NARRATION: They are decorated with garlands of katha champa flowers.
+NARRATION: The performance takes place in public spaces, often as part of the Thakurani Jatra.
+ON SCREEN: Image gallery: 2 licensed images with attribution
+ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
+MUSIC: underscore
+NEEDS: images
+
+### 7. The people (60 s) · `people`
+NARRATION: Buddhadev Dasgupta (director of 'Bagh Bahadur') and Pratap Rout (director of 'Rangashoor').
+NARRATION: Similar forms exist in West Bengal and Andhra Pradesh, though each is unique in its performance style.
+NARRATION: A folk tradition of Odisha, distinct from classical dance forms.
+ON SCREEN: Names on screen as they are spoken
+ON SCREEN: Variant names as a small list
+MUSIC: underscore
+
+### 8. Family tree (40 s) · `family`
+NARRATION: Bagha Nacha (Tiger dance) is variant of Pulikali: A tiger dance from Keralam.
+ON SCREEN: Graph: the connections with their relation labels
+MUSIC: underscore
+NEEDS: connections
+
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: The dance is performed as a homage to the goddess Maa Budhi Thakurani to appease her and receive her blessings.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
+
+### 10. Until next time (25 s) · `close`
+NARRATION: Discover the ritual of Bagha Nacha, where dancers transform into tigers to honor the goddess Maa Budhi Thakurani.
+NARRATION: Sources: 2 references are listed with the profile.
+ON SCREEN: Credits: sources, image and footage licences, music provenance
+MUSIC: theme (20 s)
+
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
+
+## Music brief (original, copyright-free)
+
+Original instrumental composition in the musical world of Bagha Nacha (Tiger dance) (India). Instruments: dhampa, changu, mohuri, nishan. Mood: ritual, devotional. It should sound like this: The music is driven by the rhythmic beating of dhampa and changu drums, with mohuri and nishan used in specific ensemble contexts. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
+
+Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
+
+## Visual brief
+
+Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
+Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
+
+Hero video: {'youtube_id': 'ueiZRVrdfMQ', 'checked_by_vision_model': True, 'title': None}
+Images: 2 licensed — Augustus Binu/ facebook / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); SuhasiniPadhi / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
+Footage: MISSING
+Motifs: Tiger-striped body paint, Katha champa flower garlands, Dhampa drums, Haystacks for warming instruments
+Costume notes: Performers wear 'bagha vesh' (tiger attire), which consists of elaborate body paint. They are decorated with garlands of katha champa flowers. The performance takes place in public spaces, often as part of the Thakurani Jatra.
+
+Rules: Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen. No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe. Licensed images and footage are shown with their attribution and licence text.
+
+## Teaching formula
+
+Source: 71 tutorial(s) of the ritual-sacred family studied · videos studied: 71
+Counting: 
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
+Cues: deong-ttakki-deongtta-eolssu; uno dos; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop
+
+Sources (2): https://en.wikipedia.org/wiki/Bagha_Nacha; https://www.wikidata.org/wiki/Q4837111

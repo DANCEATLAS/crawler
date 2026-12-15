@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: When Spirits Speak: The Masked Ancestors of Yaeyama
 NARRATION: This is Angama. Edo period (1657) to present.
-ON SCREEN: Hero video, first 10 seconds (c9FvLiph3q4)
+ON SCREEN: Hero video, first 10 seconds (dR3thM8iLc0)
 ON SCREEN: Title card: Angama · Japan · Edo period (1657) to present
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: In rural communities and remote islands, Angama is performed outdoors
 NARRATION: Male and female dancers circle around the central group, moving to the rhythmic pulse of drums, gongs, flutes, and sanshin while clapping along with the beat.
 NARRATION: In the samurai communities of Ishigaki Island, the performance takes place indoors.
 NARRATION: Watch for Nenbutsu Hand Clap, Ushumai and Nmi Dialogue.
-ON SCREEN: Hero video full screen, 30–45 s (c9FvLiph3q4)
+ON SCREEN: Hero video full screen, 30–45 s (dR3thM8iLc0)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Circular formation surrounding musicians in open gardens (rural style) or indoor home arrangement facing spectators (samurai style)
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -104,7 +104,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'c9FvLiph3q4', 'checked_by_vision_model': False, 'title': 'Fusion Dance Performance of 3rd year(2014 Bach) BPT stds SME Angamaly'}
+Hero video: {'youtube_id': 'dR3thM8iLc0', 'checked_by_vision_model': False, 'title': 'Angama nalathu Pasuram-22 Margazhi Festival 2021 "Thirupavai Series" Natana Sangamam Dance'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Expressive wooden masks of Ushumai (old man) and Nmi (old woman), Traditional home altars illuminated during the Sōrin festival, Concentric circular movement of dancers in moonlit village gardens, Sanshin player leading a parading procession through village paths
@@ -114,7 +114,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 70 tutorial(s) of the ritual-sacred family studied · videos studied: 70
+Source: 71 tutorial(s) of the ritual-sacred family studied · videos studied: 71
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: deong-ttakki-deongtta-eolssu; uno dos; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop

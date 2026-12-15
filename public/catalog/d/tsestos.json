@@ -30,6 +30,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Zonaradiko",
   "wikidata_qid": "Q7849577",
   "unesco": false,
+  "hero_video_youtube_id": "JQJw_O5qI18",
+  "video_stack": [
+   {
+    "youtube_id": "JQJw_O5qI18",
+    "role": "hero",
+    "title": "Tsestos – Dora Stratou",
+    "channel": "Rince GoBragh",
+    "hd": true
+   },
+   {
+    "youtube_id": "VoAHzB0ILzI",
+    "role": "rendition",
+    "title": "Tsestos, Greece, Balkanitsa- Haifa Dance Group, Dec 2015",
+    "channel": "Aviella Angel",
+    "hd": true
+   },
+   {
+    "youtube_id": "xVLPa7-wHMU",
+    "role": "rendition",
+    "title": "Tsestos - to alonaki",
+    "channel": "thebeetle78",
+    "hd": false
+   },
+   {
+    "youtube_id": "3ZjeQTMCWGc",
+    "role": "rendition",
+    "title": "Tsestos, Greece, Balkanitsa-Haifa Dance Group, 16.1.2016",
+    "channel": "Aviella Angel",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -51,6 +82,12 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-15T07:37:24Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "zonaradiko"
   ]
@@ -243,7 +280,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -259,10 +296,6 @@
     "label": "the instruments and what the music sounds like"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    },
@@ -276,11 +309,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 7,
+  "gaps": 6,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/tsestos.json"
  },
- "fingerprint": "889ed34bb2988af4",
- "updated": "2026-11-24"
+ "fingerprint": "e2dab8966a81f5bb",
+ "updated": "2026-12-15"
 }

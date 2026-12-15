@@ -2,8 +2,8 @@
  "slug": "kailao",
  "name": "Kailao",
  "pack_version": "e2",
- "built_at": "2026-12-15T05:37:38Z",
- "researched_at": "2026-10-28T06:35:09Z",
+ "built_at": "2026-12-15T07:52:14Z",
+ "researched_at": "2026-12-15T07:24:39Z",
  "qc_score": 9.85,
  "status": "draft",
  "release_status": "not_validated",
@@ -45,13 +45,14 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes",
+   "persona": "A Tongan cultural practitioner",
    "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
   },
   "pronunciation": [
    "Kailao",
    "Sipi Tau",
-   "Sipi-tau"
+   "Sipi-tau",
+   "ka'loa"
   ]
  },
  "episode_1": {
@@ -62,7 +63,7 @@
     "title": "Cold open",
     "duration_s": 35,
     "narration": [
-     "Unlike most Tongan dances, the Kailao is performed in total silence except for a percussive beat, as speaking was historically viewed as a sign of weakness in battle.",
+     "Historically, Tongan warriors considered speaking a sign of weakness, which is why the traditional Kailao is performed in total silence, punctuated only by the rhythmic strike of a slit drum or metal tin.",
      "This is Kailao. 19th century to present."
     ],
     "on_screen": [
@@ -76,9 +77,9 @@
     "title": "Where and when",
     "duration_s": 70,
     "narration": [
-     "The Kailao originated on the island collectivity of Wallis and Futuna (specifically 'Uvea).",
-     "It was introduced to Tonga in the 19th century and rapidly adopted into Tongan ceremonial life.",
-     "Historically, Tongan warfare did not include pre-battle challenges, as talking was considered a sign of weakness; however, the imported 'Uvean style provided a structured way to display martial skill."
+     "The Kailao originated in Wallis and Futuna and was imported to Tonga during the 19th century.",
+     "Before this period, Tongan warfare lacked pre-battle dances or verbal challenges.",
+     "The dance was quickly annexed into Tongan culture and is now performed at public and private ceremonies."
     ],
     "on_screen": [
      "Map: Tonga · Oceania",
@@ -91,9 +92,8 @@
     "title": "When it is danced",
     "duration_s": 60,
     "narration": [
-     "The dance is used to display the dancers' discipline and skill with weapons.",
-     "It serves as a cultural challenge and a display of national pride.",
-     "The Sipi Tau variant is specifically used as a pre-game challenge to warn opponents and evoke Tongan identity.",
+     "The dance serves as a demonstration of the dancers' discipline, obedience, and skill with weapons.",
+     "It is a war dance that emulates the intensity of combat.",
      "Today it is a living tradition."
     ],
     "on_screen": [
@@ -106,31 +106,32 @@
     "title": "Watch it",
     "duration_s": 75,
     "narration": [
-     "Men perform the dance in a fierce manner that emulates fighting.",
-     "The lead dancer calls out the names of specific sequences and signals when to execute them.",
-     "Movements include mock combat between participants, rapid changes in formation, and technical tricks involving the pate kailao clubs."
+     "Men perform the dance wielding pate kailao (stylized clubs).",
+     "The movement is fierce and simulates combat.",
+     "A lead dancer dictates the sequences, calling out names and signaling transitions.",
+     "Watch for Mock combat, Pate kailao tricks."
     ],
     "on_screen": [
      "Hero video full screen, 30–45 s (Vwrq3xSbhAQ)",
-     "Signature moves — MISSING"
+     "Captions name each signature move as it appears",
+     "Formation: Group formation with changes directed by a leader"
     ],
-    "music": "diegetic (the video's own sound), underscore under narration",
-    "needs": [
-     "signature_moves"
-    ]
+    "music": "diegetic (the video's own sound), underscore under narration"
    },
    {
     "code": "music",
     "title": "Listen",
     "duration_s": 70,
     "narration": [
-     "The dance is accompanied by a beaten slit drum or a tin box which sets the tempo.",
-     "Uniquely for Tonga, the traditional kailao is performed without singing."
+     "The music is strictly percussive, traditionally provided by a slit drum or a metal tin box.",
+     "There is no singing in the traditional Kailao, though sung variants like the Sipi Tau exist in sporting contexts.",
+     "Listen for the slit drum, metal tin.",
+     "A sharp, rhythmic percussive sound produced by striking a slit drum or metal tin, providing a steady pulse for the dancers."
     ],
     "on_screen": [
      "Instrument names on screen as each is mentioned",
      "Verified recording — MISSING",
-     "Waveform or rhythm-pattern graphic: "
+     "Waveform or rhythm-pattern graphic: Steady percussive beat"
     ],
     "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
     "needs": [
@@ -143,9 +144,8 @@
     "title": "The costume and the setting",
     "duration_s": 60,
     "narration": [
-     "Dancers carry stylized clubs called pate kailao.",
-     "It is performed at both public and private ceremonies.",
-     "In a sporting context, such as rugby, it is performed on the field before the match begins."
+     "Dancers carry stylized wooden clubs known as pate kailao.",
+     "The dance is performed in public and private ceremonies."
     ],
     "on_screen": [
      "Image gallery: 5 licensed images with attribution",
@@ -158,10 +158,9 @@
     "title": "The people",
     "duration_s": 60,
     "narration": [
-     "King Tāufaʻāhau Tupou IV penned the Sipi Tau in 1994.",
-     "The 'Ikale Tahi (Tongan national rugby union team) are the most prominent modern practitioners.",
-     "A similar dance called the ka'loa exists in Rotuma, also derived from the 'Uvean original.",
-     "The dance is a direct import from 'Uvea (Wallis and Futuna) to Tonga."
+     "King Tāufaʻāhau Tupou IV (composer of the 1994 Sipi Tau).",
+     "The Rotuman dance 'ka'loa' is a related tradition derived from the same 'Uvean original.",
+     "Derived from the 'Uvean war dance tradition."
     ],
     "on_screen": [
      "Names on screen as they are spoken",
@@ -173,22 +172,22 @@
     "code": "family",
     "title": "Family tree",
     "duration_s": 40,
-    "narration": [],
-    "on_screen": [
-     "Connections — MISSING"
+    "narration": [
+     "Kailao is variant of ka'loa: A Rotuman dance derived from the same 'Uvean original.",
+     "Kailao is variant of Sipi Tau: A sung Tongan version of the Kailao used by rugby teams."
     ],
-    "music": "underscore",
-    "needs": [
-     "connections"
-    ]
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
    },
    {
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
     "narration": [
-     "Before we go, one step. Grip the pate kailao (stylized club) firmly",
-     "Listen for the lead dancer to call the sequence name",
+     "Before we go, one step. Mock combat movements",
+     "Formation changes",
      "Count it: .",
      "Chapter 1 takes it slowly from here."
     ],
@@ -203,7 +202,8 @@
     "title": "Until next time",
     "duration_s": 25,
     "narration": [
-     "Sources: 4 references are listed with the profile."
+     "Discover the discipline of the Kailao, where silence is a weapon and a wooden club tells the story of war.",
+     "Sources: 6 references are listed with the profile."
     ],
     "on_screen": [
      "Credits: sources, image and footage licences, music provenance"
@@ -217,17 +217,17 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "the first steps of Kailao",
-   "level": null,
+   "goal": "Master the basic percussive rhythm",
+   "level": "Beginner",
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: the first steps of Kailao.",
-      "Level: beginner. ",
-      "Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes"
+      "Chapter 1 — First steps. Today: Master the basic percussive rhythm.",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A Tongan cultural practitioner"
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -238,14 +238,14 @@
      "code": "body",
      "title": "Body and posture",
      "duration_s": 60,
-     "narration": [],
-     "on_screen": [
-      "Demonstration withheld until posture is sourced"
+     "narration": [
+      "Fierce and aggressive",
+      "Wielding pate kailao clubs"
      ],
-     "music": "silence",
-     "needs": [
-      "posture"
-     ]
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
     },
     {
      "code": "count",
@@ -253,6 +253,7 @@
      "duration_s": 60,
      "narration": [
       "Count: .",
+      "Rhythm pattern: Steady percussive beat.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -270,8 +271,9 @@
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Grip the pate kailao (stylized club) firmly",
-      "Step 2: Listen for the lead dancer to call the sequence name"
+      "Step 1: Mock combat movements",
+      "Step 2: Formation changes",
+      "Drill: Steady beat on a tin"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -286,8 +288,8 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Execute fierce, combat-emulating strikes with the club",
-      "Step 4: Shift formation in synchronization with the group"
+      "Step 3: Pate kailao club tricks",
+      "Drill: Coordinating movement with the beat"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -317,10 +319,14 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Perform club movements while seated · For children: Rhythm and coordination game with wooden sticks"
      ],
      "music": "silence",
-     "options": [],
+     "options": [
+      "Seated or supported option: Perform club movements while seated",
+      "For children: Rhythm and coordination game with wooden sticks"
+     ],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -345,8 +351,8 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: the first steps of Kailao.",
-      "The dance is used to display the dancers' discipline and skill with weapons.",
+      "You can now: Master the basic percussive rhythm.",
+      "The dance serves as a demonstration of the dancers' discipline, obedience, and skill with weapons.",
       "Next: Chapter 2."
      ],
      "on_screen": [
@@ -369,8 +375,8 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Kailao.",
-      "Level: intermediate. ",
-      "Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes"
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A Tongan cultural practitioner"
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -381,14 +387,14 @@
      "code": "body",
      "title": "Body and posture",
      "duration_s": 60,
-     "narration": [],
-     "on_screen": [
-      "Demonstration withheld until posture is sourced"
+     "narration": [
+      "Fierce and aggressive",
+      "Wielding pate kailao clubs"
      ],
-     "music": "silence",
-     "needs": [
-      "posture"
-     ]
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
     },
     {
      "code": "count",
@@ -396,6 +402,7 @@
      "duration_s": 60,
      "narration": [
       "Count: .",
+      "Rhythm pattern: Steady percussive beat.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -413,7 +420,8 @@
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Perform mock combat maneuvers against a partner if signaled"
+      "Step 1: Mock combat movements",
+      "Step 2: Formation changes"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -427,16 +435,18 @@
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [],
+     "narration": [
+      "Step 3: Pate kailao club tricks",
+      "Mock combat: Simulated fighting movements between dancers.",
+      "Pate kailao tricks: Technical maneuvers involving the stylized wooden clubs."
+     ],
      "on_screen": [
-      "Instructor front and back view; slow, then half tempo"
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3,
-     "needs": [
-      "signature moves"
-     ]
+     "repetitions": 3
     },
     {
      "code": "combine",
@@ -459,10 +469,14 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Perform club movements while seated · For children: Rhythm and coordination game with wooden sticks"
      ],
      "music": "silence",
-     "options": [],
+     "options": [
+      "Seated or supported option: Perform club movements while seated",
+      "For children: Rhythm and coordination game with wooden sticks"
+     ],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -474,7 +488,7 @@
      "duration_s": 120,
      "narration": [
       "Count-in: .",
-      "Full tempo, the whole sequence, twice."
+      "Full tempo, the whole sequence, twice. Formation: Group formation with changes directed by a leader"
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
@@ -488,7 +502,7 @@
      "duration_s": 40,
      "narration": [
       "You can now: the building the dance of Kailao.",
-      "King Tāufaʻāhau Tupou IV penned the Sipi Tau in 1994.",
+      "King Tāufaʻāhau Tupou IV (composer of the 1994 Sipi Tau).",
       "Next: Chapter 3."
      ],
      "on_screen": [
@@ -511,8 +525,8 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Kailao.",
-      "Level: advanced. ",
-      "Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes"
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A Tongan cultural practitioner"
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -523,14 +537,14 @@
      "code": "body",
      "title": "Body and posture",
      "duration_s": 60,
-     "narration": [],
-     "on_screen": [
-      "Demonstration withheld until posture is sourced"
+     "narration": [
+      "Fierce and aggressive",
+      "Wielding pate kailao clubs"
      ],
-     "music": "silence",
-     "needs": [
-      "posture"
-     ]
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
     },
     {
      "code": "count",
@@ -538,6 +552,7 @@
      "duration_s": 60,
      "narration": [
       "Count: .",
+      "Rhythm pattern: Steady percussive beat.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -555,8 +570,8 @@
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Shift formation in synchronization with the group",
-      "Step 2: Perform mock combat maneuvers against a partner if signaled"
+      "Step 1: Formation changes",
+      "Step 2: Pate kailao club tricks"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -570,16 +585,17 @@
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [],
+     "narration": [
+      "Mock combat: Simulated fighting movements between dancers.",
+      "Pate kailao tricks: Technical maneuvers involving the stylized wooden clubs."
+     ],
      "on_screen": [
-      "Instructor front and back view; slow, then half tempo"
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3,
-     "needs": [
-      "signature moves"
-     ]
+     "repetitions": 3
     },
     {
      "code": "combine",
@@ -602,10 +618,14 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Perform club movements while seated · For children: Rhythm and coordination game with wooden sticks"
      ],
      "music": "silence",
-     "options": [],
+     "options": [
+      "Seated or supported option: Perform club movements while seated",
+      "For children: Rhythm and coordination game with wooden sticks"
+     ],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -617,7 +637,7 @@
      "duration_s": 120,
      "narration": [
       "Count-in: .",
-      "Full tempo, the whole sequence, twice."
+      "Full tempo, the whole sequence, twice. Formation: Group formation with changes directed by a leader"
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
@@ -631,7 +651,7 @@
      "duration_s": 40,
      "narration": [
       "You can now: the dancing it fully of Kailao.",
-      "The dance is a direct import from 'Uvea (Wallis and Futuna) to Tonga.",
+      "Derived from the 'Uvean war dance tradition.",
       "You know the dance. Go and dance it with people."
      ],
      "on_screen": [
@@ -649,14 +669,21 @@
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
   "tempo_bpm": null,
   "meter": null,
-  "rhythm_pattern": null,
-  "instruments": [],
-  "vocal_style": null,
-  "musical_form": null,
-  "mood": [],
-  "sound_description": null,
+  "rhythm_pattern": "Steady percussive beat",
+  "instruments": [
+   "slit drum",
+   "metal tin"
+  ],
+  "vocal_style": "None (traditional); vocal commands by lead dancer only.",
+  "musical_form": "Percussive accompaniment",
+  "mood": [
+   "fierce",
+   "disciplined",
+   "combat-ready"
+  ],
+  "sound_description": "A sharp, rhythmic percussive sound produced by striking a slit drum or metal tin, providing a steady pulse for the dancers.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Kailao (Tonga). New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Kailao (Tonga). Rhythm pattern: Steady percussive beat. Instruments: slit drum, metal tin. Vocal style: None (traditional); vocal commands by lead dancer only.. Form: Percussive accompaniment. Mood: fierce, disciplined, combat-ready. It should sound like this: A sharp, rhythmic percussive sound produced by striking a slit drum or metal tin, providing a steady pulse for the dancers. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -698,7 +725,7 @@
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
    "restricted_attire": true,
-   "from_sources": "Dancers carry stylized clubs called pate kailao. It is performed at both public and private ceremonies. In a sporting context, such as rugby, it is performed on the field before the match begins.",
+   "from_sources": "Dancers carry stylized wooden clubs known as pate kailao. The dance is performed in public and private ceremonies.",
    "reference_images": [
     "https://commons.wikimedia.org/wiki/File%3A%E5%A4%A7%E6%B4%8B.png",
     "https://commons.wikimedia.org/wiki/File%3ASipi_Tau.jpg",
@@ -754,9 +781,13 @@
    }
   ],
   "footage": [],
-  "motifs": [],
-  "costume_notes": "Dancers carry stylized clubs called pate kailao. It is performed at both public and private ceremonies. In a sporting context, such as rugby, it is performed on the field before the match begins.",
-  "setting_notes": "The dance is used to display the dancers' discipline and skill with weapons. It serves as a cultural challenge and a display of national pride. The Sipi Tau variant is specifically used as a pre-game challenge to warn opponents and evoke Tongan identity.",
+  "motifs": [
+   "Stylized wooden clubs",
+   "Slit drum",
+   "Group formation"
+  ],
+  "costume_notes": "Dancers carry stylized wooden clubs known as pate kailao. The dance is performed in public and private ceremonies.",
+  "setting_notes": "The dance serves as a demonstration of the dancers' discipline, obedience, and skill with weapons. It is a war dance that emulates the intensity of combat.",
   "map": {
    "country": "Tonga",
    "region": "Oceania",
@@ -769,8 +800,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "70 tutorial(s) of the ritual-sacred family studied",
-  "videos_studied": 70,
+  "source": "71 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 71,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -808,23 +839,21 @@
  "gaps": [
   "tempo (bpm)",
   "meter",
-  "instruments",
   "a verified recording to listen to",
   "licensed reference footage",
-  "posture, arms and hands",
-  "signature moves",
-  "two or more connections",
   "what to avoid / common mistakes"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Kailao",
   "https://www.wikidata.org/wiki/Q2540967",
   "https://es.wikipedia.org/wiki/Kailao",
-  "https://fr.wikipedia.org/wiki/Kailao"
+  "https://fr.wikipedia.org/wiki/Kailao",
+  "https://pt.wikipedia.org/wiki/Kailao",
+  "https://it.wikipedia.org/wiki/Kailao"
  ],
- "claims_verified": 5,
- "claims": 5,
+ "claims_verified": 6,
+ "claims": 6,
  "polished": false,
- "input_fingerprint": "d92780871fbdcb02a182c56c5279acf406598dd8372ff15082a74678cbd57537",
+ "input_fingerprint": "1d2325ccd9eb7d12c411d4c105a9ff0839d331d294770a19cf8f24ae4672a096",
  "hero_checked": "pass"
 }

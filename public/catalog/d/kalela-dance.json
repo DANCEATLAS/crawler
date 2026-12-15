@@ -32,6 +32,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Fwemba",
   "wikidata_qid": "Q136955005",
   "unesco": true,
+  "hero_video_youtube_id": "5Lin-oDewqs",
+  "video_stack": [
+   {
+    "youtube_id": "5Lin-oDewqs",
+    "role": "hero",
+    "title": "Kalela a Zambian traditional dance performed by Feira sec school.",
+    "channel": "Musinje Films",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -46,6 +56,12 @@
   "ich_ref": "1698",
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_weak",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-15T07:34:18Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "malipenga"
   ]
@@ -256,7 +272,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 9,
   "of": 15,
   "missing": [
    {
@@ -276,10 +292,6 @@
     "label": "tempo, meter or the teacher's count"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    },
@@ -294,11 +306,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 8,
+  "gaps": 7,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/kalela-dance.json"
  },
- "fingerprint": "6208c66b3fb80677",
+ "fingerprint": "aac7d7cd1388f355",
  "updated": "2026-12-15"
 }

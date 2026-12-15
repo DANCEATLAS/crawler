@@ -1,6 +1,6 @@
 {
  "slug": "kailao",
- "qc_at": "2026-11-02T14:47:01Z",
+ "qc_at": "2026-12-15T07:27:18Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -14,42 +14,42 @@
   {
    "gate": "tagline_len",
    "ok": true,
-   "detail": "57"
+   "detail": "75"
   },
   {
    "gate": "insight_len",
    "ok": true,
-   "detail": "166"
+   "detail": "204"
   },
   {
    "gate": "insight_concrete",
    "ok": true,
-   "detail": "Unlike most Tongan dances, the Kailao is performed in total silence except for a"
+   "detail": "Historically, Tongan warriors considered speaking a sign of weakness, which is w"
   },
   {
    "gate": "profile_len",
    "ok": true,
-   "detail": "391"
+   "detail": "354"
   },
   {
    "gate": "profile_long_len",
    "ok": true,
-   "detail": "1791"
+   "detail": "1524"
   },
   {
    "gate": "sections_filled",
    "ok": true,
-   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,notable_figures,regional_variants,lineage"
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,occasions_and_meaning,regional_variants"
   },
   {
    "gate": "citations",
    "ok": true,
-   "detail": "5/5 rate=1.0"
+   "detail": "6/6 rate=1.0"
   },
   {
    "gate": "sources",
    "ok": true,
-   "detail": "4"
+   "detail": "6"
   },
   {
    "gate": "country",
@@ -74,7 +74,7 @@
   {
    "gate": "no_repetition",
    "ok": true,
-   "detail": "3 paras"
+   "detail": "1 paras"
   },
   {
    "gate": "not_duplicate",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=['ceremon']"
+   "detail": "sacred=False cues=['ceremon'] read=None"
   }
  ],
  "judge": {
@@ -98,20 +98,22 @@
   "duplicate_suspicion": null,
   "insight_ok": true,
   "album_doubt": [],
+  "adaptations_safe": true,
   "overall": 10,
   "verdict": "publish",
-  "notes": "The profile is exceptionally well-researched, historically accurate, and properly attributes the origins and cultural context of the Kailao and its modern Sipi Tau variant."
+  "notes": "Exceptional profile. All claims perfectly supported by evidence, high specificity, strong respectful tone, and valid structural formatting."
  },
- "judge_reused": true,
+ "judge_reused": false,
  "duplicate_of": null,
  "is_sacred": false,
+ "restriction": null,
  "reasons": [
   "judge_score=9.85"
  ],
  "citation": {
-  "claims": 5,
-  "supported": 5,
+  "claims": 6,
+  "supported": 6,
   "rate": 1.0
  },
- "researched_at": "2026-10-28T06:35:09Z"
+ "researched_at": "2026-12-15T07:24:39Z"
 }

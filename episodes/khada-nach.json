@@ -2,7 +2,7 @@
  "slug": "khada-nach",
  "name": "Khada Nach",
  "pack_version": "e2",
- "built_at": "2026-12-15T05:37:38Z",
+ "built_at": "2026-12-15T07:52:14Z",
  "researched_at": "2026-12-15T03:50:12Z",
  "qc_score": 9.6,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Khada Nach."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (aD6pAZTuxOM)",
      "Title card: Khada Nach · India · not described in sources"
     ],
     "music": "theme (30 s)"
@@ -104,7 +104,7 @@
      "Watch for Matki balance."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (aD6pAZTuxOM)",
      "Captions name each signature move as it appears",
      "Formation: Circular floor pattern traversed solo."
     ],
@@ -693,7 +693,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "aD6pAZTuxOM",
+   "checked_by_vision_model": false,
+   "title": "sarala khada nachna video"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -797,7 +801,7 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
+  "the hero video's vision check",
   "licensed reference footage",
   "the how-it-is-danced section",
   "the music & instruments section",
@@ -811,6 +815,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "525fec150975b527abc6611f1eeb7d8c623d4ecbc55dc39c04197222b458c14d",
- "hero_checked": null
+ "input_fingerprint": "889671018203d7f42525f51e5c449c2312f8dbade63ed5b8286fa588b8422cfd",
+ "hero_checked": "fail"
 }

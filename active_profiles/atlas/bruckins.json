@@ -1,18 +1,60 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "Not derivable yet",
+        "duration_minutes": "",
+        "game_version": "Not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "Not derivable yet",
+        "seated_version": "Not derivable yet",
+        "standing_version": "Not derivable yet",
+        "tempo_and_range": "Not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "Stately.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
     "teaching": {
       "basic_steps": [],
-      "formation": "Not described in sources",
-      "level_notes": "Technique not described in sources.",
-      "rhythm": "Not described in sources"
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "86492fb7b4ccbd7c2f654aabc6b391c89cfd41b2da88a4915b6291c08e74b0aa",
+  "fingerprint": "f8bf8ce720694e1617882cd3f79b7ff2eff97e995f3c6d5076e59192b9f1129b",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -22,7 +64,8 @@
     "research": [
       "movement: footwork, posture, formation_and_space, what_to_avoid",
       "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific musical instruments used in modern Bruckins performances? Evidence needed: Ethnographic field recordings or academic musicology papers on Jamaican Emancipation traditions."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -38,7 +81,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific footwork patterns that constitute the 'dipping-gliding' movement? Evidence needed: Video documentation of authentic performances or dance notation records."
     ]
   },
   "id": "atlas:bruckins",
@@ -49,7 +93,26 @@
   ],
   "music_options": [],
   "name": "Bruckins",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "08b81b2134513d35",
+      "next_evidence": "Ethnographic field recordings or academic musicology papers on Jamaican Emancipation traditions.",
+      "question": "What are the specific musical instruments used in modern Bruckins performances?",
+      "source": "https://en.wikipedia.org/wiki/Bruckins",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current sources only mention 'European and African elements' without naming instruments, which is insufficient for musical reconstruction."
+    },
+    {
+      "domain": "video",
+      "id": "8539fca79e6ede4e",
+      "next_evidence": "Video documentation of authentic performances or dance notation records.",
+      "question": "What are the specific footwork patterns that constitute the 'dipping-gliding' movement?",
+      "source": "https://en.wikipedia.org/wiki/Bruckins",
+      "status": "candidate_unreviewed",
+      "why_needed": "The description is qualitative; a choreographer needs specific counts and weight-transfer instructions to teach the movement."
+    }
+  ],
   "research_file": "research_results/bruckins.json",
   "runtime_active": false,
   "scope": {

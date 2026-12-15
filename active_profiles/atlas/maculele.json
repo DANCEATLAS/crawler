@@ -1,13 +1,84 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "machetes",
+          "intense combat simulation"
+        ],
+        "counts": "4-beat cycle",
+        "duration_minutes": "10-15 minutes",
+        "game_version": "Use rhythm sticks to play the 4-beat pattern as a group game"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "rapid balance shifts",
+          "machetes"
+        ],
+        "counts": "4-beat cycle",
+        "seated_version": "Perform the stick-striking pattern while seated in a circle",
+        "standing_version": "Perform without jumps or rapid footwork",
+        "tempo_and_range": "Reduced tempo"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Arms move rhythmically to strike sticks",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "Roda (circle)",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Pairs enter the circle to simulate combat",
+      "posture": "Athletic and alert",
+      "signature_moves": [
+        {
+          "description": "Striking partner's sticks on the fourth beat of the rhythm",
+          "name": "Mock combat"
+        }
+      ],
+      "tempo_feel": "Rhythmic and energetic",
+      "what_to_avoid": "Machetes should only be used by very experienced practitioners due to danger."
+    },
+    "music_profile": {
+      "instruments": [
+        "atabaque (Rum, Rumpi, Lê)",
+        "agogô",
+        "ganzá"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "percussive",
+        "rhythmic",
+        "combative"
+      ],
+      "musical_form": "Verses followed by a chorus",
+      "reference_recordings": [],
+      "rhythm_pattern": "Three beats of self-strike, one beat of partner-strike",
+      "sound_description": "A driving, percussive sound dominated by the deep resonance of atabaque drums, punctuated by the sharp, rhythmic clacking of wooden sticks.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Call-and-response"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Stand in a circle",
+        "Hold one stick in each hand",
+        "Strike own sticks together on beats 1, 2, and 3",
+        "Strike partner's right-hand stick on beat 4"
+      ],
+      "formation": "Roda (circle)",
+      "level_notes": "Beginners should focus on the four-beat rhythm with wooden sticks before attempting machetes.",
+      "rhythm": "4/4 time with a strong emphasis on the fourth beat"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "5391e1648481f17a96679c7bc4e0799444db1848a7468fbd3898b12189b2d94f",
+  "fingerprint": "74e107d0fdd02eb9d6fbd8bd1c20595ebb1d18b5ea207d0deec1271596637309",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +86,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific, standardized footwork patterns associated with the Maculelê rhythm beyond the stick-striking? Evidence needed: Instructional video analysis of traditional Bahian groups."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -44,9 +114,19 @@
     "Video model observations are candidates, not motion capture or expert verification."
   ],
   "music_options": [],
-  "name": "Maculele",
-  "open_questions": [],
-  "research_file": null,
+  "name": "Maculelê",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "b57aad46e7e807c1",
+      "next_evidence": "Instructional video analysis of traditional Bahian groups.",
+      "question": "Are there specific, standardized footwork patterns associated with the Maculelê rhythm beyond the stick-striking?",
+      "source": "https://pt.wikipedia.org/wiki/Maculelê",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current sources focus on stick movement, leaving the lower body movement undefined."
+    }
+  ],
+  "research_file": "research_results/maculele.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +137,12 @@
   },
   "slug": "maculele",
   "sources": [
-    "https://en.wikipedia.org/wiki/Maculel%C3%AA_(dance)",
-    "https://www.encyclopedia.com/"
+    "https://en.wikipedia.org/wiki/Maculel%C3%AA_(stick_dance)",
+    "https://www.wikidata.org/wiki/Q476719",
+    "https://pt.wikipedia.org/wiki/Maculelê",
+    "https://es.wikipedia.org/wiki/Maculelé",
+    "https://fr.wikipedia.org/wiki/Maculelê",
+    "https://de.wikipedia.org/wiki/Maculelê"
   ],
   "state": "researching",
   "video_evidence": []

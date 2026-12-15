@@ -2,7 +2,7 @@
  "slug": "western-promenade-dance",
  "name": "Western promenade dance",
  "pack_version": "e2",
- "built_at": "2026-12-15T05:37:39Z",
+ "built_at": "2026-12-15T07:52:15Z",
  "researched_at": "2026-11-23T22:07:56Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Western promenade dance. 17th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (XFFW9sJkQBw)",
      "Title card: Western promenade dance · United States · 17th century to present"
     ],
     "music": "theme (30 s)"
@@ -110,7 +110,7 @@
      "Watch for Allemande Left."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (XFFW9sJkQBw)",
      "Captions name each signature move as it appears",
      "Formation: Four couples arranged in a square set facing center; head couples opposite each other, side couples opposite each other."
     ],
@@ -721,7 +721,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "XFFW9sJkQBw",
+   "checked_by_vision_model": false,
+   "title": "Glen Rose Texas Friday Dance"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -841,7 +845,7 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
+  "the hero video's vision check",
   "licensed reference footage"
  ],
  "sources": [
@@ -851,6 +855,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "81d471ad2bf807247cf80c37abedf87e40f3807a8c644368a3f4ff4c1ac372f1",
- "hero_checked": null
+ "input_fingerprint": "6670542ac30973f32f7a55b832a8a64e4bb7e39733117f87850d1b100a2e187b",
+ "hero_checked": "fail"
 }

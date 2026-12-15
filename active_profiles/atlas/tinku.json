@@ -1,13 +1,73 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Arms are thrown out in punching gestures.",
+      "difficulty": "intermediate",
+      "footwork": "Jumping from one foot to the next followed by a hard stomp.",
+      "formation_and_space": "Dancers move in circles.",
+      "hips_and_torso": "Torso is bent forward in a crouched position.",
+      "levels_and_jumps": "Low level (crouched), includes jumps and stomps.",
+      "partnering": "not described in sources",
+      "posture": "Crouched stance, bending at the waist.",
+      "signature_moves": [
+        {
+          "description": "A jump from one foot to the other followed by a hard stomp and a forward punch.",
+          "name": "Combat Stomp"
+        }
+      ],
+      "tempo_feel": "Fast and energetic, following the heavy drum beat.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Drums",
+        "Charangos",
+        "Guitars",
+        "Zampoñas (panpipes)",
+        "Julajulas"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "warlike",
+        "rhythmic",
+        "intense"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [
+        {
+          "artist": "Víctor Jara",
+          "title": "El Tinku"
+        }
+      ],
+      "rhythm_pattern": "Loud, constant, driving drum beat.",
+      "sound_description": "A driving, percussive sound dominated by heavy drums, layered with the high-pitched, melodic interplay of panpipes and charangos.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Crouched stance with knees bent and torso leaning forward.",
+        "Rhythmic stamping with one foot followed by the other.",
+        "Punching gesture with arms thrown forward in time with the drum beat.",
+        "Circular movement pattern following the rhythm."
+      ],
+      "formation": "Dancers often move in circles.",
+      "level_notes": "Requires high physical stamina due to the constant crouching and jumping.",
+      "rhythm": "Heavy, constant drum beat with a warlike, driving tempo."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "7a353a8126101d6a52931af3b5ca7c1a160b49ab888b9cae64f34b1b853ed043",
+  "fingerprint": "b5c6daf612f281c7e6420850dc35ddc5720cb714725bf257792c734beff9c49c",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +75,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific regional variations in the 'Festive Tinku' dance steps between the different communities (Laymes, Jukumanis, Pampas)? Evidence needed: Ethnographic studies of regional Tinku dance troupes."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +105,18 @@
   ],
   "music_options": [],
   "name": "Tinku",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "5a7356a2286e7bad",
+      "next_evidence": "Ethnographic studies of regional Tinku dance troupes.",
+      "question": "Are there specific regional variations in the 'Festive Tinku' dance steps between the different communities (Laymes, Jukumanis, Pampas)?",
+      "source": "https://es.wikipedia.org/wiki/Tinku",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide a more precise and culturally nuanced teaching guide."
+    }
+  ],
+  "research_file": "research_results/tinku.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +127,13 @@
   },
   "slug": "tinku",
   "sources": [
-    "https://en.wikipedia.org/wiki/Tinku"
+    "https://en.wikipedia.org/wiki/Tinku",
+    "https://www.wikidata.org/wiki/Q3529199",
+    "https://es.wikipedia.org/wiki/Tinku",
+    "https://fr.wikipedia.org/wiki/Tinku",
+    "https://pt.wikipedia.org/wiki/Tinku",
+    "https://it.wikipedia.org/wiki/Tinku"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

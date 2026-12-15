@@ -2,7 +2,7 @@
  "slug": "tippani",
  "name": "Tippani",
  "pack_version": "e2",
- "built_at": "2026-12-15T05:37:39Z",
+ "built_at": "2026-12-15T07:52:15Z",
  "researched_at": "2026-12-15T04:02:46Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Tippani. historical origin, continuing in present day."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (Z93FI4MHars)",
      "Title card: Tippani · India · historical origin, continuing in present day"
     ],
     "music": "theme (30 s)"
@@ -104,7 +104,7 @@
      "Watch for Garbo floor strike."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (Z93FI4MHars)",
      "Captions name each signature move as it appears"
     ],
     "music": "diegetic (the video's own sound), underscore under narration",
@@ -704,7 +704,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "Z93FI4MHars",
+   "checked_by_vision_model": true,
+   "title": "Gujarati Yatra : Tippani"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -790,7 +794,6 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "the how-it-is-danced section",
@@ -807,6 +810,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "1d67d51119c2bf4a5418ef72ff5d71f018304581bfe05f1d5d68730237095dd6",
- "hero_checked": null
+ "input_fingerprint": "505d1623c50f08015ecf00f1fab31763a40473e69ed16d7ab3d6495a2920043b",
+ "hero_checked": "pass"
 }

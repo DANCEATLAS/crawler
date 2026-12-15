@@ -304,7 +304,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 36 tutorial(s) of the ballroom-partner family studied · videos studied: 36
+Source: 37 tutorial(s) of the ballroom-partner family studied · videos studied: 37
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
 Cues: slow slow quick quick; side step; side; side close side; side together side; triple step; heel heel ball ball flat; side together; gentlemen left lady right; step point step point; slow quick quick slow; rock step

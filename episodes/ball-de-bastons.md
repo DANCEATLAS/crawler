@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-15 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; a hero video
+**Gaps** (handed to the research queue): a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic Catalan bastoner captain, precise in rhythmic mechanics and proud of regional heritage.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Clash of Oaks: Catalonia's Medieval Stick Dance
 NARRATION: This is ball de bastons. 12th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (7e8d-Fb5Dvs)
 ON SCREEN: Title card: ball de bastons · Spain · 12th century to present
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: Dancers perform in double rows of 8 to 24 people, executing short cho
 NARRATION: Key figures include 'pasadas' (crossing paths while striking), 'bajocamas' (clashing sticks underneath a raised leg), high aerial jumps to strike sticks, and striking the ground.
 NARRATION: Role-specific mechanics divide dancers into 'derecheros' (who block strikes using their right arm) and 'izquierderos' (who strike using their left arm).
 NARRATION: Watch for pasada, bajocama, batacada.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (7e8d-Fb5Dvs)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Opposed double lines, inner/outer rotating circles ('cadena'), or four-person quadrangles ('cuadras').
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -322,7 +322,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': '7e8d-Fb5Dvs', 'checked_by_vision_model': True, 'title': 'Ball de bastons, el cant dels Maulets, colla bastonera Quico Sabaté de Sant Celoni'}
 Images: 6 licensed — No machine-readable author provided. 1997 assumed (based on copyright claims). / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Jordi Sabaté / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); Jordi Gili / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Jordi Gili / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Josep Domènech i Sàbat / Wikimedia Commons / Public domain (Public domain)
 Footage: File:Ball bastons.webm — https://upload.wikimedia.org/wikipedia/commons/8/89/Ball_bastons.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 Motifs: Red chest handkerchiefs and waist sashes against crisp white shirts, Close-up high-speed impact of oak bastons, Espadrilles stepping on stone plazas

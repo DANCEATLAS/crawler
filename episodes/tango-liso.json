@@ -2,7 +2,7 @@
  "slug": "tango-liso",
  "name": "Tango Liso",
  "pack_version": "e2",
- "built_at": "2026-12-15T05:37:39Z",
+ "built_at": "2026-12-15T07:52:15Z",
  "researched_at": "2026-11-23T22:29:43Z",
  "qc_score": 9.25,
  "status": "draft",
@@ -65,7 +65,7 @@
      "This is Tango Liso. 1905-1910."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (sh80JwnnC6s)",
      "Title card: Tango Liso · Argentina · 1905-1910"
     ],
     "music": "theme (30 s)"
@@ -110,7 +110,7 @@
      "Watch for Caminada, Ochos."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (sh80JwnnC6s)",
      "Captions name each signature move as it appears",
      "Formation: Couples remain offset to their right; movement is often rotary to accommodate crowded dance floors."
     ],
@@ -730,7 +730,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "sh80JwnnC6s",
+   "checked_by_vision_model": true,
+   "title": "Evolution of tango liso"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -766,8 +770,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "36 tutorial(s) of the ballroom-partner family studied",
-  "videos_studied": 36,
+  "source": "37 tutorial(s) of the ballroom-partner family studied",
+  "videos_studied": 37,
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -803,7 +807,6 @@
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage"
  ],
@@ -814,6 +817,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "0b58c1d5868b6bf612572c21a4671fd41aaa696181f137a705df64a9eb01ea55",
- "hero_checked": null
+ "input_fingerprint": "a784d3edd13c6fa89bb8667542bb6e6c56e260b855bac8c0007be6c2f154ce95",
+ "hero_checked": "pass"
 }

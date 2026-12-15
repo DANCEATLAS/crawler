@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-15 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** Clear, rhythmic, commanding, encouraging spatial awareness and quick recall.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Inside the Square: Precision, Calling, and Community
 NARRATION: This is Western promenade dance. 17th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (XFFW9sJkQBw)
 ON SCREEN: Title card: Western promenade dance · United States · 17th century to present
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: Eight dancers form four couples facing the middle of a square.
 NARRATION: Dancers act on cues delivered by a caller on stage.
 NARRATION: Calls take between 4 and 32 counts (steps).
 NARRATION: Watch for Allemande Left.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (XFFW9sJkQBw)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Four couples arranged in a square set facing center; head couples opposite each other, side couples opposite each other.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -312,7 +312,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Performed in dance halls, barns, and square dance clubs across over 30 countries. Dress codes vary by club and event style. The setup defaults to a four-couple square facing inwards.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'XFFW9sJkQBw', 'checked_by_vision_model': False, 'title': 'Glen Rose Texas Friday Dance'}
 Images: 5 licensed — Wikimedia Commons / Public domain (Public domain); Conrad Poirier / Wikimedia Commons / Public domain (Public domain); Nightflyer / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Johnscotaus / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Harrison Keely / Wikimedia Commons / CC BY 4.0 (CC BY 4.0)
 Footage: MISSING
 Motifs: Overhead camera shot of four-couple square formation., Close-up of caller on microphone directing dancers., Detail of forearm grip during Allemande Left.

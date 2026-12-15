@@ -36,6 +36,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Pulikali",
   "wikidata_qid": "Q3595695",
   "unesco": false,
+  "hero_video_youtube_id": "kOfkFELsKlU",
+  "video_stack": [
+   {
+    "youtube_id": "kOfkFELsKlU",
+    "role": "hero",
+    "title": "നമ്മൾ പുലിക്കളിക്ക് ഇറങ്ങിയപ്പോൾ  | Thrissur Pulikali My Dream | M4 Tech |",
+    "channel": "M4 Tech",
+    "hd": true
+   },
+   {
+    "youtube_id": "t3tjCaP8zEI",
+    "role": "rendition",
+    "title": "🐯 Pulikkali is Back! 🔥 Pulikali Thrissur| Tiger Dance 🔥 #kerala #onam #thrissur #pulikali",
+    "channel": "Trip Dude",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -117,6 +134,12 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_weak",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-15T07:35:12Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "bagha-nacha"
   ]
@@ -419,12 +442,24 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "File:Pulikkali - പുലിക്കളി.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Pulikkali_-_%E0%B4%AA%E0%B5%81%E0%B4%B2%E0%B4%BF%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%B3%E0%B4%BF.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Sahya Digital Conservation Foundation / Wikimedia Commons / CC BY-SA 4.0",
+    "description": "Pulikkali is a popular folk festival celebrated on the fourth day of Onam in Thrissur. There will be nearly 7 to 10 teams from the premises of the Thrissur city. The stripes and spots of the tiger or leopard are painted on the human body and played with a face mask of the same. The Pulikkali has its",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APulikkali_-_%E0%B4%AA%E0%B5%81%E0%B4%B2%E0%B4%BF%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%B3%E0%B4%BF.webm",
+    "source": "commons"
+   }
+  ],
   "researched_at": "2026-12-15T03:58:11Z",
   "qc_score": 9.85
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -434,10 +469,6 @@
    {
     "key": "rhythm",
     "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    },
    {
     "key": "study_video",
@@ -450,11 +481,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 4,
+  "gaps": 3,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/puli-kali.json"
  },
- "fingerprint": "5f9e4ce1ffb5ed3a",
+ "fingerprint": "dfb5f7c87e30cd21",
  "updated": "2026-12-15"
 }

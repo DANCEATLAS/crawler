@@ -1,13 +1,101 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "complex abdominal contractions",
+          "strenuous endurance pacing"
+        ],
+        "counts": "Simplified 4/4 or 2/4 counts.",
+        "duration_minutes": "3",
+        "game_version": "A rhythm-copying game mimicking arm and shoulder movements to brass music."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "balance",
+          "knees",
+          "spine",
+          "jumps"
+        ],
+        "counts": "Count in steady 2/4 or simplified 4/4 beats instead of complex asymmetric meters.",
+        "seated_version": "Perform arm, shoulder, and head movements while seated.",
+        "standing_version": "Perform small steps with stationary support, eliminating deep torso contractions.",
+        "tempo_and_range": "Reduced tempo and smaller range of motion for upper body isolations."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "mouvements des bras",
+      "difficulty": "intermediate",
+      "footwork": "petits pas",
+      "formation_and_space": "improvisée",
+      "hips_and_torso": "mouvements des hanches et des contractions du ventre",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "mouvements des épaules et de la tête",
+          "name": "Shoulder and head shakes"
+        },
+        {
+          "description": "contractions du ventre",
+          "name": "Stomach contractions"
+        }
+      ],
+      "tempo_feel": "alterne des moments lents et rapides",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "brass band instruments"
+      ],
+      "meter": "2/4, 7/8, 9/8, 4/4",
+      "mood_keywords": [
+        "slow and fast emotional alternation"
+      ],
+      "musical_form": "kyuchek / instrumental dance melody",
+      "reference_recordings": [
+        {
+          "artist": "traditional",
+          "title": "Jeni Jol"
+        },
+        {
+          "artist": "traditional",
+          "title": "Sa Sa"
+        },
+        {
+          "artist": "Tanec",
+          "title": "Kjupurlika"
+        }
+      ],
+      "rhythm_pattern": "beats divided 2-2-2-3 and 2-2-3-2 (gypsy 9), or 3-2-2 (7/8) and 3-3-2 (2/4)",
+      "sound_description": "Played by Romani brass bands with syncopated meters such as 9/8, 7/8, and 2/4, moving between slow and fast emotional passages.",
+      "tempo_bpm": "0",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "small steps",
+        "arm movements",
+        "shoulder movements",
+        "hip movements",
+        "head movements",
+        "stomach contractions"
+      ],
+      "formation": "solo or group gathering",
+      "level_notes": "not described in sources",
+      "rhythm": "2/4, 7/8, and 9/8 (divided 2-2-2-3 and 2-2-3-2)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "374311d94a119a41df723494c78074458a545050c633a957d62a48815091c11c",
+  "fingerprint": "fc4d8685fe27ff86c69be3739c943d02d6014bb610f6533f7634a08f807e1d48",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +103,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: posture, what_to_avoid",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -46,7 +132,7 @@
   "music_options": [],
   "name": "Čoček",
   "open_questions": [],
-  "research_file": null,
+  "research_file": "research_results/cocek.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +144,11 @@
   "slug": "cocek",
   "sources": [
     "https://en.wikipedia.org/wiki/%C4%8Co%C4%8Dek",
-    "https://muse.jhu.edu/pub/7/article/506125/summary",
-    "https://www.romarchive.eu/en/dance/italy-and-serbia-ivana-nikolic-collection/"
+    "https://www.wikidata.org/wiki/Q2748579",
+    "https://es.wikipedia.org/wiki/Čoček",
+    "https://fr.wikipedia.org/wiki/Čoček",
+    "https://pt.wikipedia.org/wiki/Čoček",
+    "https://de.wikipedia.org/wiki/Kjutschek"
   ],
   "state": "researching",
   "video_evidence": []

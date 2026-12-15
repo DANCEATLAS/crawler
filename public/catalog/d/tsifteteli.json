@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "tsifteteli",
  "name": "Tsifteteli",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GR"
@@ -12,7 +12,9 @@
   "name": "Tsifteteli",
   "country": "Greece",
   "country_code": "GR",
+  "flag_emoji": "🇬🇷",
   "region": "Europe",
+  "family": "folk-circle",
   "era": "Ottoman-era origin; entered the Greek mainland after the 1922 population exchange",
   "tagline": "The Greek 'belly dance' in 4/4, of Anatolian origin.",
   "profile": "A rhythm and dance of Anatolia and the Balkans, the Greek counterpart of Turkish ciftetelli (Turkish 'double-stringed,' from a violin technique). In Greece it functions as the Greek 'belly dance': a solo improvisational form with hip undulations, shoulder shimmies and sinuous arm movements, typically in 4/4 (also cited as 2/4). Performed informally at weddings, glentia and festivals, mostly initiated by women; also professionally in tavernas and bouzouki clubs. Accompanied by violin, bouzouki and percussion; common in rebetiko/laiko (English Wikipedia; Folkdance Footnotes).",
@@ -20,7 +22,8 @@
   "aliases": [
    "Ciftetelli (Turkish form)",
    "Tsifte-teli",
-   "Greek belly dance"
+   "Greek belly dance",
+   "Ciftetelli"
   ],
   "related": [
    "Zeibekiko",
@@ -29,7 +32,10 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Tsifteteli",
-   "https://folkdancefootnotes.org/dance/a-real-folk-dance-what-is-it/about/tsifteteli-ciftetelli-l-greek-turkish/"
+   "https://folkdancefootnotes.org/dance/a-real-folk-dance-what-is-it/about/tsifteteli-ciftetelli-l-greek-turkish/",
+   "https://www.wikidata.org/wiki/Q1422125",
+   "https://fr.wikipedia.org/wiki/Tsifteteli",
+   "https://de.wikipedia.org/wiki/Tsifteteli"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Tsifteteli",
   "wikidata_qid": "Q1422125",
@@ -64,6 +70,13 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.85,
+  "last_researched_at": "2026-12-15T07:11:12Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Tsifteteli, known in Turkish as Çiftetelli, is a dance and rhythmic tradition originating in the Ottoman Empire. The name derives from the Turkish words 'çifte' (double) and 'tel' (string), referencing a violin playing style or the use of a two-stringed long-neck lute. While some theories suggest a link to the ancient Greek Cordax, the dance as practiced today is primarily associated with the cultural synthesis of the Southeastern Mediterranean. Following the 1923 population exchange between Greece and Turkey, the dance became firmly established in Greek urban centers, becoming one of the most common dances alongside the Zeibekiko.\n\nHistorically, the dance flourished in the 'Café-Aman' culture of the late 19th and early 20th centuries, where musicians and dancers performed in tavernas for diverse urban audiences. Professionalization occurred as these venues transitioned from amateur family gatherings to established performance spaces. During this era, the music often featured a melancholic, slow-tempo style associated with the Smyrna-style Rebetiko, characterized by the use of violin, bouzouki, outi, and percussion instruments like the frame drum (defi) or cymbals (zilia).\n\nIn contemporary practice, tsifteteli is primarily an improvisational solo dance for women, though it is also performed as a non-contact dance by couples. It is defined by its lack of fixed steps or rigid choreography, focusing instead on fluid, sinuous movements of the hips, shoulders, and arms. While often associated with the broader category of oriental dance, it maintains a distinct identity within Greek folk music. The rhythm is typically in 8/4 or 2/4 time, providing a steady, even pulse that allows for individual expression. Today, it remains a staple of social celebrations, weddings, and professional entertainment in bouzouki clubs and tavernas across Greece and the wider region.",
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -75,6 +88,194 @@
    "hasapiko",
    "karsilamas"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The dance originated in the Ottoman Empire, with its name derived from the Turkish 'çifte telli' (double-stringed). It spread across the Balkans and became a significant part of Greek urban culture following the 1923 population exchange.",
+   "how_it_is_danced": "Tsifteteli is an improvisational solo or non-contact pair dance with no fixed steps. It features fluid hip undulations, shoulder shimmies, and sinuous arm movements.",
+   "music_and_instruments": "The music is typically in 8/4 or 2/4 time. Traditional instruments include the violin, bouzouki, outi (oud), kanonaki, and sandouri, accompanied by percussion like the defi or zilia.",
+   "costume_and_setting": "Historically associated with Café-Aman tavernas and urban entertainment venues. Modern settings include weddings, festivals, and professional bouzouki clubs.",
+   "occasions_and_meaning": "It functions as a social, celebratory, and professional dance form, often serving as a medium for individual expression during informal gatherings.",
+   "notable_figures": "Felix Hoerburger (researcher who documented 1960s performance styles).",
+   "regional_variants": "Turkish Çiftetelli (wedding music) and Greek Tsifteteli (associated with oriental dance).",
+   "lineage": "Ottoman folk music, Rebetiko, and Smyrna-style urban music."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Improvisational hip undulations",
+    "Shoulder shimmies",
+    "Sinuous arm movements"
+   ],
+   "rhythm": "8/4 or 2/4",
+   "formation": "Solo or non-contact pair",
+   "level_notes": "Improvisational; no fixed steps."
+  },
+  "claims": [
+   {
+    "text": "Tsifteteli is a rhythm and belly dance of Anatolia and the Balkans.",
+    "source": "https://en.wikipedia.org/wiki/Tsifteteli"
+   },
+   {
+    "text": "The name means 'double stringed' in Turkish, referring to violin playing styles.",
+    "source": "https://en.wikipedia.org/wiki/Tsifteteli"
+   },
+   {
+    "text": "The dance became popular in Greece following the 1923 population exchange.",
+    "source": "https://en.wikipedia.org/wiki/Tsifteteli"
+   },
+   {
+    "text": "Tsifteteli is an improvisational dance with no fixed steps.",
+    "source": "https://de.wikipedia.org/wiki/Tsifteteli"
+   },
+   {
+    "text": "In the 1960s, Felix Hoerburger observed a version of the dance performed by two men facing each other.",
+    "source": "https://de.wikipedia.org/wiki/Tsifteteli"
+   },
+   {
+    "text": "The dance is characterized by fluid hip movements.",
+    "source": "https://de.wikipedia.org/wiki/Tsifteteli"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Specific pedagogical exercises for teaching the improvisational style",
+   "Detailed breakdown of standard footwork patterns if they exist in specific regional variants",
+   "Safety guidelines for senior adaptations"
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "8/4 or 2/4",
+   "rhythm_pattern": "8/4 arranged as 3/3/2 eighth-notes followed by 2/2/2/xx or 2/2/x1/1x",
+   "instruments": [
+    "violin",
+    "bouzouki",
+    "outi",
+    "kanonaki",
+    "sandouri",
+    "defi",
+    "zilia"
+   ],
+   "vocal_style": "not described in sources",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "melancholic",
+    "sensual",
+    "celebratory"
+   ],
+   "reference_recordings": [],
+   "sound_description": "A rhythm characterized by even-metered pulses, often featuring a melancholic, slow-tempo style reminiscent of Smyrna-style Rebetiko."
+  },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "not described in sources",
+   "arms_and_hands": "sinuous arm movements",
+   "hips_and_torso": "fluid hip undulations and shoulder shimmies",
+   "formation_and_space": "solo or non-contact pair",
+   "partnering": "non-contact",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [
+    {
+     "name": "Hip undulation",
+     "description": "Fluid, snake-like movement of the hips."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "beginner",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Double-Stringed Rhythm",
+   "logline": "Explore the improvisational world of Tsifteteli, a dance that traveled from Ottoman tavernas to the heart of Greek social life.",
+   "beats": [
+    "Introduction to the 'double-stringed' etymology.",
+    "The historical context of the 1923 population exchange.",
+    "The atmosphere of the Café-Aman.",
+    "Demonstration of the 8/4 rhythm.",
+    "Improvisational movement: hips and shoulders.",
+    "The transition from professional taverna dance to social celebration."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Understand the 8/4 rhythm",
+     "drills": [
+      "Clapping the 3/3/2 pattern",
+      "Walking to the beat"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Violin strings",
+    "Taverna setting",
+    "Fluid fabric movement"
+   ],
+   "instructor_persona": "Cultural historian or traditional musician",
+   "music_cue": "Smyrna-style Rebetiko violin melody"
+  },
+  "connections": [
+   {
+    "name": "Zeibekiko",
+    "relation": "sibling",
+    "note": "Often performed alongside Tsifteteli in Greek urban culture."
+   },
+   {
+    "name": "Karsilamas",
+    "relation": "sibling",
+    "note": "Another dance of Anatolian origin common in Greek folk music."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-15T07:11:12Z",
+  "qc_score": 9.85
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "study_video": "performance"
+  }
  },
  "performances": [
   {
@@ -127,6 +328,15 @@
    }
   }
  ],
- "fingerprint": "c8ef767c6b13410d",
- "updated": "2026-12-06"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 5,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/tsifteteli.json"
+ },
+ "fingerprint": "93bc1649ead3b883",
+ "updated": "2026-12-15"
 }

@@ -1,8 +1,8 @@
 # Tropanka — episode pack
 
-*Status: draft · built 2026-11-26 · judge 9.35 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 9.35 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the music & instruments section; the costume & setting section; notable figures; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the music & instruments section; the costume & setting section; notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An encouraging and precise folk dance instructor emphasizing weight, rhythm, and earthy styling.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Stamping the Dobrudzha Earth: The Story of Tropanka
 NARRATION: This is Tropanka.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (TPMgWj1O4j0)
 ON SCREEN: Title card: Tropanka · Bulgaria · not described in sources
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ MUSIC: underscore
 NARRATION: Dancers form a line or arc, holding hands while facing inward toward the center.
 NARRATION: The movements feature a heavy, earthy posture, distinct foot stamps, and rhythmic pumping arm motions set to 2/4 meter music.
 NARRATION: Watch for Foot stamps, Pumping arm motions.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (TPMgWj1O4j0)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Line or arc formation, facing inward
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -310,7 +310,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'TPMgWj1O4j0', 'checked_by_vision_model': True, 'title': 'Tropanka (Bianca), Bulgarian folk dance'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Focus shots on heavy foot stamps making contact with the floor, Wide shots of the arc formation holding hands, Rhythmic close-ups of pumping arm motions

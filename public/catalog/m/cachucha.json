@@ -1,32 +1,40 @@
 {
  "contract": "da_music_card_v1",
- "slug": "bruckins",
- "name": "Bruckins",
+ "slug": "cachucha",
+ "name": "Cachucha",
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 1,
-  "missing": 28
+  "one_witness": 7,
+  "missing": 22
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
    "state": "missing",
-   "the_catalogues_were_asked": true
+   "the_catalogues_were_asked": false
   },
   "tradition": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "revived",
+   "witnesses": [
+    "the dance's research"
+   ]
   },
   "belongs_to": {
    "state": "one witness",
-   "value": "Jamaica, Portland",
+   "value": "Spain, Europe",
    "witnesses": [
     "the dance's research"
    ]
   },
   "described": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "An Andalusian-rooted ternary rhythm driven by the sharp clatter of castanets, plucked guitar accompaniment, and an accelerating tempo that shifts from a moderate opening to a spirited finish.",
+   "witnesses": [
+    "the dance's research"
+   ]
   }
  },
  "time": {
@@ -34,7 +42,11 @@
    "state": "missing"
   },
   "meter": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "3/4 or 3/8",
+   "witnesses": [
+    "the dance's research"
+   ]
   },
   "counted": {
    "state": "missing"
@@ -54,10 +66,22 @@
  },
  "sound": {
   "instruments": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    "guitar",
+    "castanets"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
   },
   "voice": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "sometimes sung",
+   "witnesses": [
+    "the dance's research"
+   ]
   },
   "key_and_mode": {
    "state": "missing"
@@ -88,7 +112,19 @@
    "state": "missing"
   },
   "recordings": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "title": "Cachucha Galopp (Rieu, Johann Strauss Orchester)",
+     "performer": "Johann Strauss I",
+     "musicbrainz": "a6bfb224-8488-40ec-a0ca-71edf8df6fb8",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found"
+   ]
   },
   "free_recordings": {
    "state": "missing",
@@ -118,8 +154,8 @@
   }
  },
  "care": {
-  "the_tradition_is_named": "Jamaica, Portland",
+  "the_tradition_is_named": "Spain, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-08"
+ "updated": "2026-12-15"
 }

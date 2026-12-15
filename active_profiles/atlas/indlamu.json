@@ -1,13 +1,79 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "High-impact stomping",
+          "Full-height leg lifts"
+        ],
+        "counts": "Simplified 4-count rhythm.",
+        "duration_minutes": "5 minutes",
+        "game_version": "A synchronization game where children mirror a partner's movements."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "High-impact stomping",
+          "Full-height leg lifts"
+        ],
+        "counts": "Simplified counts.",
+        "seated_version": "Perform the leg lift while seated, focusing on controlled movement.",
+        "standing_version": "Use a chair for balance while performing the leg lift.",
+        "tempo_and_range": "Reduced tempo and lower leg lift height."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "advanced",
+      "footwork": "Lifting one foot over the head and bringing it down sharply to land on the downbeat.",
+      "formation_and_space": "Typically two dancers performing in synchronization.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "High leg lift.",
+      "partnering": "Shadowing each other's moves.",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Lifting one foot over the head and bringing it down sharply to land on the downbeat.",
+          "name": "High-kick stomp"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "warrior",
+        "rhythmic",
+        "percussive"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "Loud, stamping rhythms (izigubhu).",
+      "sound_description": "The music is defined by loud, percussive stamping rhythms.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Lift one leg vertically above the head.",
+        "Bring the foot down sharply to the ground.",
+        "Land the foot squarely on the downbeat."
+      ],
+      "formation": "Typically performed by two dancers shadowing each other.",
+      "level_notes": "not described in sources",
+      "rhythm": "Loud, stamping rhythms (izigubhu)."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "0ee2aa7e1b041759bf01ea0234fad4e324e54651ebe6598ff863351501998267",
+  "fingerprint": "439fc3eacfc429ed49f87d1824667828fa51b85d13c26993fabdac19514c8303",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +81,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: posture, what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific musical instruments are used to produce the izigubhu rhythms? Evidence needed: Ethnomusicological field recordings or detailed cultural studies."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +111,18 @@
   ],
   "music_options": [],
   "name": "Indlamu",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "12cdecc864354df7",
+      "next_evidence": "Ethnomusicological field recordings or detailed cultural studies.",
+      "question": "What specific musical instruments are used to produce the izigubhu rhythms?",
+      "source": "https://de.wikipedia.org/wiki/Indlamu_(Tanz)",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources mention the rhythm but not the instrumentation."
+    }
+  ],
+  "research_file": "research_results/indlamu.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +134,8 @@
   "slug": "indlamu",
   "sources": [
     "https://en.wikipedia.org/wiki/Indlamu_(dance)",
-    "Source: Indlamu (dance) on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Indlamu_(dance)"
+    "https://www.wikidata.org/wiki/Q6025392",
+    "https://de.wikipedia.org/wiki/Indlamu_(Tanz)"
   ],
   "state": "researching",
   "video_evidence": []

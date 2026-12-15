@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-15 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; notable figures
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A seasoned Kalari master who emphasizes the martial precision behind every rhythmic movement.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Last Warriors of the Circle
 NARRATION: This is Thacholikali. Ancient origins; documented in modern era.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (Dy39qU5esB8)
 ON SCREEN: Title card: Thacholikali · India · Ancient origins; documented in modern era
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: Performers move in a circle, striking small sticks to keep rhythm.
 NARRATION: The choreography involves the circle expanding and contracting as the dance progresses.
 NARRATION: The footwork and body postures are taken directly from Kalarippayattu, requiring significant physical conditioning.
 NARRATION: Watch for Stick striking, Circle contraction.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (Dy39qU5esB8)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: A circle that expands and contracts
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -319,7 +319,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'Dy39qU5esB8', 'checked_by_vision_model': True, 'title': 'THACHOLIKALI തച്ചോളികളി'}
 Images: 2 licensed — Farisori / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Augustus Binu/ facebook / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: MISSING
 Motifs: Wooden sticks striking, Expanding and contracting circles, Sweat on the brows of performers, Traditional Malabar landscapes

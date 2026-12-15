@@ -1,0 +1,132 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Fluid, continuous extensions holding a long white silk scarf, transitioning from gentle swaying to sharp snaps and aerial swirls.",
+      "difficulty": "advanced",
+      "footwork": "Curvilinear paths with little short-term progression, moving with minimal visible foot action beneath traditional garments.",
+      "formation_and_space": "Solo performance utilizing stage or ritual space with inward concentration and sweeping spatial arcs.",
+      "hips_and_torso": "Controlled, subtle engagement conveying deep emotional expression and the release of han.",
+      "levels_and_jumps": "Mainly floor and standing levels; subtle vertical shifts without acrobatic jumps.",
+      "partnering": "Solo dance without partners.",
+      "posture": "Upright yet internally focused, with legs and feet entirely concealed by a billowing white hanbok.",
+      "signature_moves": [
+        {
+          "description": "Sweeping and snapping a long white silk scarf to symbolize the cleansing of misfortune and release of sorrow.",
+          "name": "White Scarf Swirl"
+        }
+      ],
+      "tempo_feel": "Begins almost imperceptibly slow and gradually builds into dynamic, expressive acceleration.",
+      "what_to_avoid": "withheld (sacred or restricted dance)"
+    },
+    "music_profile": {
+      "instruments": [
+        "traditional drums",
+        "flutes"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "somber",
+        "joyful",
+        "fluid",
+        "meditative",
+        "cathartic"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Traditional Korean music featuring acoustic drums and flutes that uphold the unfolding structure of the dance, creating a flowing current of sound that mirrors the dancer's physical surges.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Stand in stillness wearing a white hanbok, holding the long white silk scarf",
+        "Execute slow, nearly imperceptible stepping movements along curvilinear paths with concealed feet",
+        "Lift and sweep the white scarf in smooth, continuous arcs matching the traditional instrumental music",
+        "Accelerate tempo into dynamic, swirling motions where the scarf snaps and spirals to express emotional release"
+      ],
+      "formation": "Solo dancer",
+      "level_notes": "Considered one of the most technically demanding dances in the Korean repertoire due to the requirement of conveying extreme emotional depth through minimal, controlled movement.",
+      "rhythm": "Fluid meter governed by traditional Korean instrumental music with shifting tempos from slow meditative pulses to dynamic surges"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "40ba8a009da1e90452b3d5c3937ca24c650d4c1f4defe1e25c53eb8ffd6248f2",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific metric counts or rhythm cycles (such as jangdan) govern the musical accompaniment of Salpuri-chum according to ethnomusicological records? Evidence needed: Detailed musicological descriptions of Gyeonggi shamanic accompaniment."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:salpuri-korea",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Salpuri-chum",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "67aca8335daca626",
+      "next_evidence": "Detailed musicological descriptions of Gyeonggi shamanic accompaniment.",
+      "question": "What specific metric counts or rhythm cycles (such as jangdan) govern the musical accompaniment of Salpuri-chum according to ethnomusicological records?",
+      "source": "https://en.wikipedia.org/wiki/Korean_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "To enable precise rhythmic instruction for learners and composers."
+    }
+  ],
+  "research_file": "research_results/salpuri-korea.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "salpuri-korea",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Korean_dance",
+    "https://www.wikidata.org/wiki/Q1073255",
+    "https://es.wikipedia.org/wiki/Danza_tradicional_coreana",
+    "https://fr.wikipedia.org/wiki/Danse_coréenne",
+    "https://it.wikipedia.org/wiki/Danza_in_Corea"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

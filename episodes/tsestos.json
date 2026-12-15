@@ -2,7 +2,7 @@
  "slug": "tsestos",
  "name": "Tsestos",
  "pack_version": "e2",
- "built_at": "2026-12-15T05:37:39Z",
+ "built_at": "2026-12-15T07:52:15Z",
  "researched_at": "2026-11-23T21:53:20Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Tsestos. Traditional."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (JQJw_O5qI18)",
      "Title card: Tsestos · Greece · Traditional"
     ],
     "music": "theme (30 s)"
@@ -108,7 +108,7 @@
      "Watch for Zonaria hold, Inner belt-hold line."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (JQJw_O5qI18)",
      "Captions name each signature move as it appears",
      "Formation: Line dance led from the right. Can form an inner belt-hold line towards the center, or feature coiling/uncoiling patterns."
     ],
@@ -701,7 +701,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "JQJw_O5qI18",
+   "checked_by_vision_model": true,
+   "title": "Tsestos – Dora Stratou"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -777,7 +781,6 @@
   "meter",
   "instruments",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage"
  ],
@@ -788,6 +791,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "daca98b4d3a794910a2ddbe2bac6b57626939a26b0cc0558588e9f300f0c5df4",
- "hero_checked": null
+ "input_fingerprint": "3461836caa8749c3fcae6d2ac9509c5d3f73d9c4c962aae155f5ca987ae0ce64",
+ "hero_checked": "pass"
 }

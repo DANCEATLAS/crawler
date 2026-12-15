@@ -25,15 +25,15 @@
    "day": "2026-12-14"
   },
   {
-   "lines": 1100,
-   "by_hand": 461,
+   "lines": 1115,
+   "by_hand": 472,
    "by_the_machine": 11,
-   "questions": 346,
+   "questions": 369,
    "questions_by_the_machine": 31,
-   "ties": 725,
+   "ties": 766,
    "hold": 12,
-   "do_not_fit": 35,
-   "the_owner_said": 120,
+   "do_not_fit": 36,
+   "the_owner_said": 123,
    "day": "2026-12-15"
   }
  ],
@@ -653,7 +653,7 @@
   "A11.19": "unknown",
   "A11.18": "unknown",
   "N.stage.bootstrap": "unknown",
-  "N.stage.health": "nightly",
+  "N.stage.health": "partial",
   "N.stage.audit": "nightly",
   "N.stage.discover": "nightly",
   "N.stage.research": "partial",
@@ -806,8 +806,8 @@
   "T.topic.call_and_response": "partial",
   "T.topic.music_with_a_part_left_out": "nothing",
   "T.topic.music_taught_through_movement": "partial",
-  "T.topic.saying_the_cue_oneself": "nothing",
-  "T.topic.the_musical_phrase": "nothing",
+  "T.topic.saying_the_cue_oneself": "partial",
+  "T.topic.the_musical_phrase": "partial",
   "T.practice.chunking": "partial",
   "T.practice.praise_and_expectancy": "partial",
   "T.practice.reason_to_return": "partial",
@@ -1127,6 +1127,21 @@
   "T.hole.J25": "gap",
   "L.months.12": "gap",
   "N.open.42": "gap",
+  "P14": "partial",
+  "P14.1": "partial",
+  "P14.2": "nothing",
+  "P14.3": "nothing",
+  "P14.4": "nothing",
+  "P14.5": "unknown",
+  "X15.17": "paper",
+  "N.stage.fit": "partial",
+  "N.open.43": "gap",
+  "P.hole.J26": "gap",
+  "P14.6": "paper",
+  "X15.18": "paper",
+  "R18": "nothing",
+  "K12": "partial",
+  "N.stage.for_whom": "partial",
   "C1.m1": "unknown",
   "C1.m2": "unknown",
   "C1.m3": "unknown",
@@ -2546,6 +2561,132 @@
    "how": "new",
    "to": "unknown",
    "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-15",
+   "id": "N.stage.health",
+   "how": "worse",
+   "from": "nightly",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-15",
+   "id": "T.topic.saying_the_cue_oneself",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-15",
+   "id": "T.topic.the_musical_phrase",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-15",
+   "id": "P14",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-15",
+   "id": "P14.1",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-15",
+   "id": "P14.2",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-15",
+   "id": "P14.3",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-15",
+   "id": "P14.4",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-15",
+   "id": "P14.5",
+   "how": "new",
+   "to": "unknown",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-15",
+   "id": "X15.17",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-15",
+   "id": "N.stage.fit",
+   "how": "new",
+   "to": "partial",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-15",
+   "id": "N.open.43",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-15",
+   "id": "P.hole.J26",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-15",
+   "id": "P14.6",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-15",
+   "id": "X15.18",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-15",
+   "id": "R18",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-15",
+   "id": "K12",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-15",
+   "id": "N.stage.for_whom",
+   "how": "new",
+   "to": "partial",
+   "by": "what the machine counts"
   }
  ]
 }

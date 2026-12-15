@@ -1,13 +1,56 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "Circular formation",
+      "hips_and_torso": "Swaying motion",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Drums"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "sorrowful",
+        "lamenting",
+        "serious"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "Rhythmic themes performed by three drummers",
+      "sound_description": "The music is driven by three drummers providing rhythmic themes, accompanied by vocal call-and-response chanting.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Alternating call-and-response chanting"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Swaying circular movement"
+      ],
+      "formation": "Circular",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "758a7788c48da7f5071015db33a38a04bdfdaf0b306db385307cf73053092ee6",
+  "fingerprint": "4b319f036c52d98e095b66bda50a7b93bae1381ac6bdb59a589d7d3b516e00cf",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +58,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic patterns or meter (e.g., 3/4 time) used in the music? Evidence needed: Musicological studies of Garifuna dance rhythms."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +88,18 @@
   ],
   "music_options": [],
   "name": "Hunguhungu",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "b6c098c993de8c89",
+      "next_evidence": "Musicological studies of Garifuna dance rhythms.",
+      "question": "What are the specific rhythmic patterns or meter (e.g., 3/4 time) used in the music?",
+      "source": "https://en.wikipedia.org/wiki/Hunguhungu",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current sources mention rhythmic themes but do not specify the time signature or beat structure required for instruction."
+    }
+  ],
+  "research_file": "research_results/hunguhungu.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,9 +111,9 @@
   "slug": "hunguhungu",
   "sources": [
     "https://en.wikipedia.org/wiki/Hunguhungu",
-    "https://folkways.si.edu/traditional-music-of-the-garifuna-of-belize/american-indian-world/album/smithsonian",
-    "https://ich.unesco.org/en/RL/language-dance-and-music-of-the-garifuna-00001"
+    "https://www.wikidata.org/wiki/Q5943571",
+    "https://es.wikipedia.org/wiki/Hunguhungu"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

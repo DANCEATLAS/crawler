@@ -1,0 +1,172 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "over-exertion in long endurance circles",
+          "tugging too hard on arms during fast rotations"
+        ],
+        "counts": "1-2-3-4 step and close.",
+        "duration_minutes": "3",
+        "game_version": "A playful music-following circle game where children hold hands, walk four steps one way, and clap on the spot."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "fast spinning",
+          "rapid directional changes",
+          "deep knee bends"
+        ],
+        "counts": "4-count slow weight shift: right foot side-front (1), left foot close (2), right foot back (3), left foot close (4).",
+        "seated_version": "Perform the foot weight-shifts and upper body sways while seated in a stable chair, holding hands with neighbors if seated in a circle.",
+        "standing_version": "Stand in a stationary circle with hand support from a partner or railing, reducing step size and omitting fast rotations.",
+        "tempo_and_range": "Reduced tempo and smaller step range."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Holding hands or interlocking arms behind backs or on shoulders.",
+      "difficulty": "beginner",
+      "footwork": "Step forward toward the left with the right foot, follow with the left foot, bring the right foot back, followed by the left foot.",
+      "formation_and_space": "Circle, large spiral formation, or several concentric circles.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Communal holding of hands or interlocking arms; bride and groom raised on chairs holding a handkerchief between them.",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Stepping left with the right foot, following with the left, stepping back with the right, and following with the left while circling.",
+          "name": "Hora Circle Step"
+        },
+        {
+          "description": "Raising the bride and groom or honorees on individual chairs holding a handkerchief between them.",
+          "name": "Chair Raising"
+        }
+      ],
+      "tempo_feel": "fast and cheerful motion",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "cymbalom",
+        "accordion",
+        "violin",
+        "viola",
+        "double bass",
+        "saxophone",
+        "trumpet",
+        "pan pipes"
+      ],
+      "meter": "triple meter (3/8) leading into duple meter (freylekh or bulgar)",
+      "mood_keywords": [
+        "cheerful",
+        "fast",
+        "celebratory"
+      ],
+      "musical_form": "slow triple-meter horah leading into a faster and more upbeat duple meter",
+      "reference_recordings": [
+        {
+          "artist": "Traditional / Uriya Boskovitz",
+          "title": "Hora Agadati melody"
+        },
+        {
+          "artist": "Traditional",
+          "title": "Hava Nagila"
+        },
+        {
+          "artist": "Avi Toledano",
+          "title": "Hora"
+        }
+      ],
+      "rhythm_pattern": "slow, limping gait",
+      "sound_description": "A cheerful and fast-moving circle dance accompaniment featuring traditional European folk instruments like the accordion, violin, and cymbalom, occasionally opening with a slow, limping triple-meter gait before accelerating into upbeat duple meters.",
+      "tempo_bpm": "0",
+      "vocal_style": "participants singing the lyrics accompanied by musicians"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Form a circle holding hands or interlocking arms behind backs or on shoulders.",
+        "Step forward toward the left with the right foot.",
+        "Follow with the left foot.",
+        "Bring the right foot back.",
+        "Bring the left foot back to complete the sequence."
+      ],
+      "formation": "Circle, large spiral formation, or multiple concentric circles.",
+      "level_notes": "not described in sources",
+      "rhythm": "Fast and cheerful motion, or slow limping gait in triple meter (3/8) transitioning to upbeat duple meter in klezmer contexts."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "60952a5163c44b2a8ca4a1249ff036fac159968f8f9500834c3e3e992b407bff",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: posture, what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific archival footage or notation records verify the exact transition from Baruch Agadati's 1924 choreography to contemporary kibbutz circle variations? Evidence needed: Dance notation archives from the Israeli Dance Institute or early Ohel Theatre production records."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:hora-israeli",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Hora (Israeli folk dance)",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "d0968aeca1095e28",
+      "next_evidence": "Dance notation archives from the Israeli Dance Institute or early Ohel Theatre production records.",
+      "question": "What specific archival footage or notation records verify the exact transition from Baruch Agadati's 1924 choreography to contemporary kibbutz circle variations?",
+      "source": "https://en.wikipedia.org/wiki/Hora_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure digital teaching modules reflect precise historical variants across different decades of Israeli folk revival."
+    }
+  ],
+  "research_file": "research_results/hora-israeli.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "hora-israeli",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hora_(dance)",
+    "https://www.wikidata.org/wiki/Q653485",
+    "https://es.wikipedia.org/wiki/Hora_(baile)",
+    "https://fr.wikipedia.org/wiki/Hora_(danse)",
+    "https://de.wikipedia.org/wiki/Horo_(Tanz)"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

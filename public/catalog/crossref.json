@@ -2,37 +2,18 @@
  "contract": "da_crossref_v1",
  "what_this_is": "For each dance, statements compared across witnesses that do not depend on each other, by rule. counted: how teachers of different channels count the dance aloud (what they say, not the meter). tempo: how fast its music is, by the dance's research and by the measured tempo of recordings offered for it. held is true when at least two witnesses agree and outnumber those who say otherwise; say_otherwise names the dissent. One witness is not a conclusion.",
  "counts": {
-  "dances_whose_teachers_count_aloud": 376,
+  "dances_whose_teachers_count_aloud": 375,
   "counted_and_held_by_two_teachers": 94,
-  "counted_by_one_teacher_waiting_for_a_second": 264,
+  "counted_by_one_teacher_waiting_for_a_second": 263,
   "counted_and_the_teachers_do_not_agree": 18,
   "counted_held_with_a_teacher_who_says_otherwise": 7,
-  "dances_with_a_tempo_from_the_research_or_a_measure": 249,
-  "tempo_held_by_two_witnesses": 22,
-  "tempo_with_one_witness_waiting_for_a_second": 208,
-  "tempo_where_the_measure_says_otherwise": 19,
-  "tempo_where_the_research_span_is_too_wide_to_test": 26
+  "dances_with_a_tempo_from_the_research_or_a_measure": 251,
+  "tempo_held_by_two_witnesses": 21,
+  "tempo_with_one_witness_waiting_for_a_second": 210,
+  "tempo_where_the_measure_says_otherwise": 20,
+  "tempo_where_the_research_span_is_too_wide_to_test": 27
  },
  "dances": {
-  "abakua": {
-   "counted": {
-    "says": "teachers count it aloud to two, four or eight",
-    "count": 8,
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "witnesses": [
-     {
-      "teacher": "Charalambos Michael",
-      "lesson": "lHxFjsxnvkI",
-      "says": "1-2-3-4-5-6-7-8",
-      "count": 8
-     }
-    ],
-    "say_otherwise": []
-   },
-   "name": "Abakua"
-  },
   "acro-dance": {
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -5426,24 +5407,6 @@
     ],
     "say_otherwise": []
    },
-   "tempo": {
-    "says": "its music runs at 90-110 BPM (varies by style)",
-    "beats_a_minute": [
-     90,
-     110
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "90-110 BPM (varies by style)"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Hip Hop Dance"
   },
   "hip-hop-dance": {
@@ -8251,6 +8214,27 @@
    },
    "name": "Merengue (dance)"
   },
+  "merengue-tipico": {
+   "tempo": {
+    "says": "its music runs at 130–190",
+    "beats_a_minute": [
+     130,
+     190
+    ],
+    "witnesses": [
+     {
+      "who": "the dance's research",
+      "says": "130–190"
+     }
+    ],
+    "measured": [],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "say_otherwise": []
+   },
+   "name": "Merengue típico"
+  },
   "mexican-cumbia": {
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -9592,6 +9576,27 @@
    },
    "name": "Polka"
   },
+  "polonaise": {
+   "tempo": {
+    "says": "its music runs at 92",
+    "beats_a_minute": [
+     92,
+     92
+    ],
+    "witnesses": [
+     {
+      "who": "the dance's research",
+      "says": "92"
+     }
+    ],
+    "measured": [],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "say_otherwise": []
+   },
+   "name": "Polonaise"
+  },
   "pom-squad": {
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -10117,12 +10122,45 @@
      }
     ],
     "measured": [
-     89.0
+     89.0,
+     101.0,
+     105.0,
+     105.9,
+     110.0
     ],
     "held_by": 2,
-    "against": 0,
-    "held": true,
-    "say_otherwise": []
+    "against": 4,
+    "held": false,
+    "say_otherwise": [
+     {
+      "bpm": 105.9,
+      "performer": "J Balvin & Pitbull & Camila Cabello",
+      "title": "Hey Ma",
+      "recording": "e76e58b0-e185-4182-91d4-1b435746bc60",
+      "named_by": "catalogues"
+     },
+     {
+      "bpm": 105.0,
+      "performer": "Black Eyed Peas & Ozuna & J. Rey Soul",
+      "title": "MAMACITA",
+      "recording": "2444d061-91b9-4a09-94e0-6a9bb61283d0",
+      "named_by": "catalogues"
+     },
+     {
+      "bpm": 101.0,
+      "performer": "KAROL G & Nicki Minaj",
+      "title": "Tusa",
+      "recording": "5032af34-43ea-4c49-a906-f0b69b5805e2",
+      "named_by": "catalogues"
+     },
+     {
+      "bpm": 110.0,
+      "performer": "Ozuna",
+      "title": "Del mar",
+      "recording": "c67536b7-5d63-40d0-bc52-fdcb3e393c3f",
+      "named_by": "catalogues"
+     }
+    ]
    },
    "name": "Reggaeton"
   },
@@ -10621,6 +10659,28 @@
     "say_otherwise": []
    },
    "name": "Samba (ballroom dance)"
+  },
+  "samba-de-gafieira": {
+   "tempo": {
+    "says": "its music runs at 60-120",
+    "beats_a_minute": [
+     60,
+     120
+    ],
+    "witnesses": [
+     {
+      "who": "the dance's research",
+      "says": "60-120"
+     }
+    ],
+    "too_wide_for_a_measure_to_test": "the research gives a span whose top is about twice its bottom or more: every tempo lies in it at some reading, so it names several forms and a measure can neither confirm nor refuse it",
+    "measured": [],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "say_otherwise": []
+   },
+   "name": "Samba de Gafieira"
   },
   "sammi": {
    "counted": {

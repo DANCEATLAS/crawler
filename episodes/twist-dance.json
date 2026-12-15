@@ -2,7 +2,7 @@
  "slug": "twist-dance",
  "name": "Twist (dance)",
  "pack_version": "e2",
- "built_at": "2026-12-14T02:34:08Z",
+ "built_at": "2026-12-15T07:52:15Z",
  "researched_at": "2026-12-12T02:51:45Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Twist (dance). 1958–1960s."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (ofBp0Mvt3S8)",
      "Title card: Twist (dance) · United States · 1958–1960s"
     ],
     "music": "theme (30 s)"
@@ -109,7 +109,7 @@
      "Watch for Cigarette Grind, Towel Swivel, Single Leg Twist."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (ofBp0Mvt3S8)",
      "Captions name each signature move as it appears",
      "Formation: Stationary footprint requiring minimal floor space; performed solo, facing an unattached partner, or in crowds."
     ],
@@ -721,7 +721,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "ofBp0Mvt3S8",
+   "checked_by_vision_model": true,
+   "title": "RTSF 2019 – Stephen & Chanzie – Twisting The Night Away"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -796,7 +800,6 @@
   "steps_as_taught": []
  },
  "gaps": [
-  "a hero video",
   "licensed images (3 needed)"
  ],
  "sources": [
@@ -810,6 +813,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "8d96962ed9f85d041401169002d6e25781fdcd81dfb39747d28f06da4d7f8f81",
- "hero_checked": null
+ "input_fingerprint": "85f5cec2d8ef1754d4b1cc4697e5e537a8851012614f87e994042530bd2d7cbe",
+ "hero_checked": "pass"
 }

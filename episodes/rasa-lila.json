@@ -2,7 +2,7 @@
  "slug": "rasa-lila",
  "name": "Rasa lila",
  "pack_version": "e2",
- "built_at": "2026-12-15T05:37:39Z",
+ "built_at": "2026-12-15T07:52:14Z",
  "researched_at": "2026-12-15T03:59:34Z",
  "qc_score": 9.35,
  "status": "withheld-chapters",
@@ -68,7 +68,7 @@
      "This is Rasa lila. 15th century CE to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (fDh7Z_bpFhw)",
      "Title card: Rasa lila · India · 15th century CE to present"
     ],
     "music": "theme (30 s)"
@@ -113,7 +113,7 @@
      "Watch for Dandi striking, Abhinaya enactment."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (fDh7Z_bpFhw)",
      "Captions name each signature move as it appears",
      "Formation: Circular spatial path danced around central characters on circular outdoor stages"
     ],
@@ -269,7 +269,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "fDh7Z_bpFhw",
+   "checked_by_vision_model": true,
+   "title": "Raas HD"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -380,8 +384,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "70 tutorial(s) of the ritual-sacred family studied",
-  "videos_studied": 70,
+  "source": "71 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 71,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -419,8 +423,7 @@
  "gaps": [
   "tempo (bpm)",
   "meter",
-  "a verified recording to listen to",
-  "a hero video"
+  "a verified recording to listen to"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Raslila",
@@ -430,6 +433,6 @@
  "claims_verified": 10,
  "claims": 11,
  "polished": false,
- "input_fingerprint": "bbe6ef1bf0c48713651f16af2c0c9781827c899767bbbfe3d80dc4ea842ed04c",
- "hero_checked": null
+ "input_fingerprint": "d63bca936791d6ead9e274b72bea5c84b1617c00db3faaef4f21da285a97af7d",
+ "hero_checked": "pass"
 }

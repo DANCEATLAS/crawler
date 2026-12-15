@@ -30,6 +30,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Ali_A:y%C3%A9_L%C3%ADgang",
   "wikidata_qid": "Q4724588",
   "unesco": false,
+  "hero_video_youtube_id": "cioN5BKF5gQ",
+  "video_stack": [
+   {
+    "youtube_id": "cioN5BKF5gQ",
+    "role": "hero",
+    "title": "Gumrag Dance||Mising Dirbi Kebang||Talent Studio",
+    "channel": "Talent Studio",
+    "hd": true
+   },
+   {
+    "youtube_id": "u7vCVecpawE",
+    "role": "rendition",
+    "title": "GUMRAG: Mising Folk Dance ||Dhakuakhana Town Gumrag Team ||State Ali-A:yé-Lígang 2021 || Dhakuakhana",
+    "channel": "Bhabajit Pegu",
+    "hd": true
+   },
+   {
+    "youtube_id": "8ml_MdD5pJM",
+    "role": "rendition",
+    "title": "Mising Ligang Koneng Dance 🔥🔥🔥//Mising Gumrag Traditional Dance ❤❤// Rancho Official //2022",
+    "channel": "Rancho Official",
+    "hd": true
+   },
+   {
+    "youtube_id": "cz-TQ-2VedI",
+    "role": "rendition",
+    "title": "Gumrag Dance #at Missing youth fastival # jonai telam gumrag ope.",
+    "channel": "Utpol pegu Somkong",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -66,7 +97,13 @@
    }
   ],
   "movie_ready": false,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-15T07:33:53Z",
+   "soft_fail": []
+  }
  },
  "profile": {
   "sections": {
@@ -252,7 +289,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 7,
+  "have": 8,
   "of": 15,
   "missing": [
    {
@@ -280,10 +317,6 @@
     "label": "tempo, meter or the teacher's count"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
@@ -294,11 +327,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 11,
+  "gaps": 10,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/gumrag.json"
  },
- "fingerprint": "b261b3e1e5109d75",
+ "fingerprint": "9dd1756f005ea321",
  "updated": "2026-12-15"
 }

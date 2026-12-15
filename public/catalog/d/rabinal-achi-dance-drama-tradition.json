@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "rabinal-achi-dance-drama-tradition",
  "name": "Rabinal Achí dance drama tradition",
- "state": "teaching_withheld",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GT"
@@ -41,6 +41,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Rabinal_Ach%C3%AD",
   "wikidata_qid": "Q1896961",
   "unesco": true,
+  "hero_video_youtube_id": "FYiXwfBHbDY",
+  "video_stack": [
+   {
+    "youtube_id": "FYiXwfBHbDY",
+    "role": "hero",
+    "title": "Rabinal Achí - Xajooj Tun - „Trommeltanz\"",
+    "channel": "Guate mala",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": true,
@@ -81,6 +91,12 @@
   "sacred_note": "The dance is a sacred ancestral communion where performers wearing masks enter direct contact with the rajawales (spirits of deceased ancestors). Traditionally, performers undergo twenty days of spiritual preparation, request permission from Mayan deities through gifts and dance, and observe thirty days of sexual abstinence before and after performance. Outsiders must respect its sacred ritual character and community custody under local cofradías.",
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-15T07:35:22Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "baile-de-la-conquista"
   ]
@@ -228,25 +244,19 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
-  "of": 6,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ]
+  "have": 6,
+  "of": 6
  },
  "teaching_withheld": "The dance is a sacred ancestral communion where performers wearing masks enter direct contact with the rajawales (spirits of deceased ancestors). Traditionally, performers undergo twenty days of spiritual preparation, request permission from Mayan deities through gifts and dance, and observe thirty days of sexual abstinence before and after performance. Outsiders must respect its sacred ritual character and community custody under local cofradías.",
  "episodes": {
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 6,
+  "gaps": 5,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/rabinal-achi-dance-drama-tradition.json"
  },
- "fingerprint": "b853a4fe4f766880",
+ "fingerprint": "ef76cccd195238de",
  "updated": "2026-12-15"
 }

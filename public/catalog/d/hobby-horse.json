@@ -38,14 +38,21 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Hobby_horse",
   "wikidata_qid": "Q5874964",
   "unesco": false,
-  "hero_video_youtube_id": "-z4gNr7mN3U",
+  "hero_video_youtube_id": "yyD-qAvzxqk",
   "video_stack": [
    {
-    "youtube_id": "-z4gNr7mN3U",
+    "youtube_id": "yyD-qAvzxqk",
     "role": "hero",
-    "title": "The Day I Became a NATIONAL HOBBY HORSE CHAMPION 🏆",
-    "channel": "Average Rob",
-    "hd": true
+    "title": "Hobby horse dance",
+    "channel": "effgeeveeree",
+    "hd": false
+   },
+   {
+    "youtube_id": "DUppAKLHSZM",
+    "role": "rendition",
+    "title": "The Old Ravensthorpe Hobby Horse Dance",
+    "channel": "FiddlerNick",
+    "hd": false
    }
   ],
   "tier": "content_ready",
@@ -151,10 +158,10 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-08T00:36:35Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-15T07:32:17Z",
    "soft_fail": []
   },
   "related_slugs": [
@@ -462,16 +469,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    },
    {
     "key": "study_video",
@@ -484,11 +487,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 5,
+  "gaps": 4,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/hobby-horse.json"
  },
- "fingerprint": "4474f9268af382d8",
- "updated": "2026-12-08"
+ "fingerprint": "eb0ce018e90ab1f5",
+ "updated": "2026-12-15"
 }

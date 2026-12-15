@@ -1,13 +1,98 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Open embrace with arms at length or close embrace chest-to-chest.",
+      "difficulty": "intermediate",
+      "footwork": "Passo basico involves lateral movements that are almost in place; Saída Lateral involves a cross-body lead.",
+      "formation_and_space": "Pair dance, typically moving on a line.",
+      "hips_and_torso": "Dissociation between the bust and the pelvis is very present.",
+      "levels_and_jumps": "Acrobatic elements where both feet are off the ground are excluded from the standard syllabus.",
+      "partnering": "The man leads and protects the woman, allowing her to exhibit herself.",
+      "posture": "Precise posture to facilitate guiding and balance, with dissociation between the bust and the pelvis.",
+      "signature_moves": [
+        {
+          "description": "A basic step with a quick-quick-slow rhythm.",
+          "name": "Passo Básico"
+        },
+        {
+          "description": "A lateral exit or cross-body lead used to enter or exit patterns.",
+          "name": "Saída Lateral"
+        },
+        {
+          "description": "A hook step.",
+          "name": "Gancho"
+        }
+      ],
+      "tempo_feel": "Dynamic and rhythmic.",
+      "what_to_avoid": "Acrobatic steps where both feet leave the ground are excluded from the standard syllabus."
+    },
+    "music_profile": {
+      "instruments": [
+        "guitar",
+        "cavaquinho",
+        "flute",
+        "pandeiro",
+        "trombone",
+        "trumpet",
+        "bass",
+        "cymbals",
+        "piano"
+      ],
+      "meter": "2/4 (binary)",
+      "mood_keywords": [
+        "elegant",
+        "dynamic",
+        "harmonious"
+      ],
+      "musical_form": "Samba, choro, bossa nova, MPB.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Division of the first beat into two half-beats, with the second beat marked.",
+      "sound_description": "A binary rhythm characterized by a 'tchik-tchik boum' sound, where the second beat is emphasized.",
+      "tempo_bpm": "60-120",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Passo Básico",
+        "Saída Lateral",
+        "Tirada ao lado",
+        "Cruzado",
+        "Gancho",
+        "Balanço",
+        "Caminhada",
+        "Esse",
+        "Giro da Dama",
+        "Puladinho"
+      ],
+      "formation": "Pair dance in open or close embrace.",
+      "level_notes": "Syllabus is divided into Nível Básico (Bronze), Nível Intermediário (Silver), and Nível Avançado (Gold).",
+      "rhythm": "Quick-quick-slow, quick-quick-slow over a 4 beat measure (1&2, 3&4)."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "8c5c36132145e69a295a97366ff371a8ebf8699675baa735a9eeb11628a4952e",
+  "fingerprint": "be7f3d36a439c08d5310c17d6dc0c764676659238357d4813ddebbb01a4fd274",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +100,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific pedagogical methods for teaching the 'malandragem' attitude to non-Brazilian students? Evidence needed: Interviews with master teachers like Jaime Aroxa."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +128,18 @@
   ],
   "music_options": [],
   "name": "Samba de Gafieira",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "bee0d96391244758",
+      "next_evidence": "Interviews with master teachers like Jaime Aroxa.",
+      "question": "Are there specific pedagogical methods for teaching the 'malandragem' attitude to non-Brazilian students?",
+      "source": "https://fr.wikipedia.org/wiki/Samba_de_gafieira",
+      "status": "candidate_unreviewed",
+      "why_needed": "The 'malandragem' attitude is central to the dance's identity but is a cultural concept that may be difficult for outsiders to grasp."
+    }
+  ],
+  "research_file": "research_results/samba-de-gafieira.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +151,10 @@
   "slug": "samba-de-gafieira",
   "sources": [
     "https://en.wikipedia.org/wiki/Samba_de_Gafieira",
-    "https://atomicballroom.com/blog/2015/04/21/samba-de-gafieira-the-tango-of-brazil/"
+    "https://www.wikidata.org/wiki/Q3470688",
+    "https://pt.wikipedia.org/wiki/Samba_de_gafieira",
+    "https://es.wikipedia.org/wiki/Samba_de_Gafieira",
+    "https://fr.wikipedia.org/wiki/Samba_de_gafieira"
   ],
   "state": "researching",
   "video_evidence": []

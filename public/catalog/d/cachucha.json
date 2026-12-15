@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "cachucha",
  "name": "Cachucha",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ES"
@@ -11,10 +11,14 @@
   "slug": "cachucha",
   "name": "Cachucha",
   "country": "Spain",
+  "country_code": "ES",
+  "flag_emoji": "🇪🇸",
   "region": "Europe",
-  "tagline": "Spain — Spanish solo dance in 34 or 38 time, similar to the bolero",
-  "profile": "Cachucha is a Spanish solo dance in 34 or 38 time, similar to the bolero. Cachucha is danced to an Andalusian national song with castanet accompaniment.",
-  "insight": "Fanny Elssler (1810-1884, Vienna) popularized this dance when she introduced it to the public in the ballet from Rossini's opera La donna del lago in 1830s London, and cemented its fame in Jean Coralli's ballet Le Diable boiteux (1836, Vienna).",
+  "family": "classical-court",
+  "era": "19th century",
+  "tagline": "Spain — Spanish solo dance in 3/4 or 3/8 time, similar to the bolero",
+  "profile": "Cachucha is a 19th-century Spanish solo dance executed in 3/4 or 3/8 time, closely related to the bolero and originating in Andalusia or Cuba. Dancers perform it with castanets, heel stamping, and lively movements that start slow and accelerate. It gained international fame on European stages through performers like Fanny Elssler and was later adapted into classical ballets and opera choruses.",
+  "insight": "Fanny Elssler popularized the dance in 1836 Vienna through Jean Coralli's ballet Le Diable boiteux, securing its fame across European stages.",
   "related": [
    "Dance",
    "Dance notation",
@@ -22,7 +26,15 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Cachucha",
-   "Source: Cachucha on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Cachucha"
+   "Source: Cachucha on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Cachucha",
+   "https://www.wikidata.org/wiki/Q612561",
+   "https://es.wikipedia.org/wiki/Cachucha_(danza)",
+   "https://fr.wikipedia.org/wiki/Cachucha",
+   "https://pt.wikipedia.org/wiki/Cachucha",
+   "https://de.wikipedia.org/wiki/Cachucha",
+   "https://archive.org/details/danceman123",
+   "https://archive.org/details/hartley00590996",
+   "https://archive.org/details/b88357417"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Cachucha",
   "wikidata_qid": "Q612561",
@@ -37,15 +49,335 @@
     "viral_score": 0
    }
   ],
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "_albums": [
    {
     "title": "La cachucha / La perrita",
     "artist": "Los Picolisimos de Rubén Espadas"
    }
   ],
-  "_is_sacred": false
+  "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 9.7,
+  "last_researched_at": "2026-12-15T07:17:59Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Cachucha is a 19th-century Spanish solo dance executed in 3/4 or 3/8 time, closely related to the bolero and originating in Andalusia or Cuba. Dancers perform it with castanets, heel stamping, and lively movements that start slow and accelerate. It gained international fame on European stages through performers like Fanny Elssler and was later adapted into classical ballets and opera choruses.\n\nThe etymology of the word traces back to the Spanish term for a small boat, potentially deriving from a diminutive of cacho, shard or saucepan. Historical accounts place its origins in Cuba or the Andalusian gypsy milieu, particularly around Cádiz, before it entered the escuela bolera. Félix Máximo López first wrote it into Spanish opera in the late 18th century, but its major theatrical breakthrough occurred when Fanny Elssler and Pauline Duvernay performed it in London and Paris during the 1830s.\n\nThe dance's choreography requires precise footwork, pirouettes, and continuous arm movements that harmonize with the legs while working a skirt. Friedrich Albert Zorn documented Elssler's version in the 19th century, enabling later reconstructions by practitioners like Ann Hutchinson and Philippa Heale for the Royal Ballet. Beyond ballet stages, composers such as Johann Strauss I and Gilbert and Sullivan integrated its rhythm and character into galops and Savoy operas.\n\nPerformance practices historically involved a solo performer, though instruction manuals also accommodated duets, quartets, or larger corps de ballet arrangements. The musical accompaniment relies on guitars, castanets, and occasionally singing, moving through ternary meter with an energetic, accelerating tempo. Modern revivals draw directly from historical notation systems and 19th-century pedagogical texts.",
+  "album_candidates": [
+   {
+    "title": "The Cachucha Dance",
+    "artist": "Johann Strauss",
+    "source": "https://archive.org/details/hartley00590996",
+    "verified": false
+   },
+   {
+    "title": "Rondoletto brillant sur La danse Espagnole, La Cachucha",
+    "artist": "C. Czerny",
+    "source": "https://archive.org/details/hartley00590996",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Zorn_Cachucha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/21/Zorn_Cachucha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1276,
+    "height": 544,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "The original uploader was Huster at French Wikipedia. / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AZorn_Cachucha.jpg",
+    "description": "Collection privée"
+   }
+  ],
+  "publish_gate": "publish",
+  "movie_ready": true,
+  "tradition_status": "revived"
  },
- "fingerprint": "2556d2986ef4c83d",
- "updated": "2026-11-21"
+ "profile": {
+  "sections": {
+   "origins_and_history": "The Cachucha was created in Cuba though it is now considered a Spanish dance. La cachucha es una danza española del siglo XIX, que se acompaña con guitarra y castañuelas. Es una variante andaluza del bolero. La cachucha fue escrita por primera vez para la ópera española en tres actos El disparate o La obra de los locos de Félix Máximo López (1742-1821), primer organista de la Real Capilla. Probablement issue du milieu gitan de Cadix, elle devint, vers 1830, la plus célèbre des danses espagnoles et entra à l'escuela bolera. Fanny Elssler (1810-1884, Vienna) popularized this dance when she introduced it to the public in the ballet from Rossini's opera La donna del lago in 1830s London, and cemented its fame in Jean Coralli's ballet Le Diable boiteux (1836, Vienna).",
+   "how_it_is_danced": "A Spanish Dance, with Castinette acompaniment, in 3-3 Tempo. Spanish Waltz in Moderato. Suitable for solo, duette, quartette or corps de ballet of eight or sixteen dancers. Keep the arms in motion to R and L. ia harmony with movements of legs and bendings, sometimes working skirt with both hands, sometimes one hand, etc. Friedrich Albert Zorn donna une description de la cachucha d'Elssler 50 ans plus tard, permettant à plusieurs chorégraphes, dont Pierre Lacotte, de la reconstituer au XXe siècle.",
+   "music_and_instruments": "La cachucha es una danza española del siglo XIX, que se acompaña con guitarra y castañuelas. A cachucha era uma dança sapateada espanhola de compasso ternário. Por extensão o mesmo nome era dado à música que acompanhava essa dança. Der Tanz wird üblicherweise durch rhythmisches Schlagen der Kastagnetten und Stampfen der Absätze begleitet.",
+   "costume_and_setting": "not described in sources",
+   "occasions_and_meaning": "Gilbert and Sullivan set the dance for the entire company in Act 2 of the Savoy Opera The Gondoliers as the chorus sings Dance a Cachucha. La cachucha inaugura la vogue des danses de caractère dans le ballet européen du XIXe siècle. En Portugal foi popular a cantiga Maria Cachucha no séc. XIX, uma adaptação da cachucha espanhola.",
+   "notable_figures": "Fanny Elssler (1810-1884, Vienna) popularized this dance when she introduced it to the public in the ballet from Rossini's opera La donna del lago in 1830s London, and cemented its fame in Jean Coralli's ballet Le Diable boiteux (1836, Vienna). Friedrich Albert Zorn donna une description de la cachucha d'Elssler 50 ans plus tard, permettant à plusieurs chorégraphes, dont Pierre Lacotte, de la reconstituer au XXe siècle.",
+   "regional_variants": "Originária de Cuba mas relacionada com o fandango, era dançada principalmente na região da Andaluzia. Es una variante andaluza del bolero. En Portugal foi popular a cantiga Maria Cachucha no séc. XIX, uma adaptação da cachucha espanhola.",
+   "lineage": "A Spanish dance, similar to the bolero, related to the fandango, and incorporated into 19th-century European ballet and operetta."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Step R. to 4th, front, hop on R, at same time kick L. to 4th, front, up, high",
+    "L. down to 4th, and Pas Mar. on toes three steps",
+    "R. pirouette",
+    "R. travise"
+   ],
+   "rhythm": "3/4 or 3/8 time",
+   "formation": "Suitable for solo, duette, quartette or corps de ballet of eight or sixteen dancers",
+   "level_notes": "not described in sources"
+  },
+  "claims": [
+   {
+    "text": "Cachucha is a Spanish solo dance in 34 or 38 time, similar to the bolero.",
+    "source": "https://en.wikipedia.org/wiki/Cachucha"
+   },
+   {
+    "text": "Cachucha is danced to an Andalusian national song with castanet accompaniment.",
+    "source": "https://en.wikipedia.org/wiki/Cachucha"
+   },
+   {
+    "text": "Fanny Elssler popularized this dance when she introduced it to the public in the ballet from Rossini's opera La donna del lago in 1830s London, and cemented its fame in Jean Coralli's ballet Le Diable boiteux (1836, Vienna).",
+    "source": "https://en.wikipedia.org/wiki/Cachucha"
+   },
+   {
+    "text": "La cachucha es una danza española del siglo XIX, que se acompaña con guitarra y castañuelas. Es una variante andaluza del bolero.",
+    "source": "https://es.wikipedia.org/wiki/Cachucha_(danza)"
+   },
+   {
+    "text": "La cachucha fue escrita por primera vez para la ópera española en tres actos El disparate o La obra de los locos de Félix Máximo López (1742-1821), primer organista de la Real Capilla.",
+    "source": "https://es.wikipedia.org/wiki/Cachucha_(danza)"
+   },
+   {
+    "text": "La cachucha est une danse espagnole du XIXe siècle, exécutée en solo par un homme ou une femme, sur un rythme 3/8, accompagnée à la guitare et aux castagnettes, parfois chantée.",
+    "source": "https://fr.wikipedia.org/wiki/Cachucha"
+   },
+   {
+    "text": "Probablement issue du milieu gitan de Cadix, elle devint, vers 1830, la plus célèbre des danses espagnoles et entra à l'escuela bolera.",
+    "source": "https://fr.wikipedia.org/wiki/Cachucha"
+   },
+   {
+    "text": "Friedrich Albert Zorn donna une description de la cachucha d'Elssler 50 ans plus tard, permettant à plusieurs chorégraphes, dont Pierre Lacotte, de la reconstituer au XXe siècle.",
+    "source": "https://fr.wikipedia.org/wiki/Cachucha"
+   },
+   {
+    "text": "A cachucha era uma dança sapateada espanhola de compasso ternário.",
+    "source": "https://pt.wikipedia.org/wiki/Cachucha"
+   },
+   {
+    "text": "Originária de Cuba mas relacionada com o fandango, era dançada principalmente na região da Andaluzia.",
+    "source": "https://pt.wikipedia.org/wiki/Cachucha"
+   },
+   {
+    "text": "Die Cachucha ist ein spanischer (andalusischer) Solotanz im 3/4- bzw. 3/8-Takt, der dem Bolero ähnelt.",
+    "source": "https://de.wikipedia.org/wiki/Cachucha"
+   },
+   {
+    "text": "Due to this description, the cachucha was reconstructed in 1967 by Ann Hutchinson and Philippa Heale for the Ballet-for-All group of the Royal Ballet and adopted in 1969 by the Vienna State Opera.",
+    "source": "https://de.wikipedia.org/wiki/Cachucha"
+   },
+   {
+    "text": "A Spanish Dance, with Castinette acompaniment, in 3-3 Tempo. Spanish Waltz in Moderato. Suitable for solo, duette, quartette or corps de ballet of eight or sixteen dancers.",
+    "source": "https://archive.org/details/danceman123"
+   },
+   {
+    "text": "Step R. to 4th, front, (1), hop on R,at same time kick L. to 4th, front, up, high, (2, 3), 1 bar, L, down to 4th, and Pas Mar. ou toes three steps, 1 bar, R. pirouette, 1 bar, R. travise, 1 bar",
+    "source": "https://archive.org/details/danceman123"
+   },
+   {
+    "text": "Keep the arms in motion to R and L. ia harmony with movements of legs and bendings, sometimes working skirt with both hands, sometimes one hand, etc.",
+    "source": "https://archive.org/details/danceman123"
+   }
+  ],
+  "citation": {
+   "claims": 15,
+   "supported": 15,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Zorn Cachucha.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Zorn_Cachucha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/21/Zorn_Cachucha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1276,
+    "height": 544,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "The original uploader was Huster at French Wikipedia.",
+    "description": "Collection privée",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AZorn_Cachucha.jpg",
+    "attribution": "The original uploader was Huster at French Wikipedia. / Wikimedia Commons / CC BY-SA 3.0"
+   }
+  ],
+  "gaps": [
+   "Costume details and specific clothing materials are not described in sources.",
+   "Exact musical tempo in BPM and precise internal musical form are not described in sources."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "3/4 or 3/8",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [
+    "guitar",
+    "castanets"
+   ],
+   "vocal_style": "sometimes sung",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "lively",
+    "brilliant",
+    "energetic"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Cachucha-galopp",
+     "artist": "Johann Strauss I"
+    },
+    {
+     "title": "Rondoletto brillant sur La danse Espagnole, La Cachucha",
+     "artist": "C. Czerny"
+    }
+   ],
+   "sound_description": "An Andalusian-rooted ternary rhythm driven by the sharp clatter of castanets, plucked guitar accompaniment, and an accelerating tempo that shifts from a moderate opening to a spirited finish."
+  },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "Step R. to 4th, front, hop on R, at same time kick L. to 4th, front, up, high, 1 bar, L. down to 4th, and Pas Mar. ou toes three steps, 1 bar, R. pirouette, 1 bar, R. travise, 1 bar",
+   "arms_and_hands": "Keep the arms in motion to R and L. in harmony with movements of legs and bendings, sometimes working skirt with both hands, sometimes one hand",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Suitable for solo, duette, quartette or corps de ballet of eight or sixteen dancers",
+   "partnering": "not described in sources",
+   "tempo_feel": "Beginnings in a slow movement that accelerates until ending in a lively whirl",
+   "signature_moves": [
+    {
+     "name": "Step One (In Place)",
+     "description": "Travise to L, slow pas bourrée, quick pas bourrée, pirouette, and salutations."
+    }
+   ],
+   "levels_and_jumps": "Two leap pirouettes to R, four assemble jumps in place changing feet",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The 19th-Century Sensation That Swept European Stages",
+   "logline": "Discover how a lively Andalusian castanet dance conquered Parisian ballet houses and Victorian opera stages.",
+   "beats": [
+    "Introduction of the Cachucha's roots in Andalusia and Cuba.",
+    "The etymological connection to small boats and historical mentions by Félix Máximo López.",
+    "Fanny Elssler's legendary 1836 performance in Le Diable boiteux.",
+    "Musical adaptations by Johann Strauss I and Gilbert and Sullivan.",
+    "Technical breakdown of basic footwork and castanet accompaniment from historical notation."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Level 1",
+     "goal": "Master basic footwork and weight shifts",
+     "drills": [
+      "Step to 4th front with hop and kick",
+      "Pas mar on toes for three steps"
+     ]
+    },
+    {
+     "level": "Level 2",
+     "goal": "Integrate arm and skirt movements",
+     "drills": [
+      "Keep arms in motion in harmony with leg bends",
+      "Alternate working skirt with one and both hands"
+     ]
+    },
+    {
+     "level": "Level 3",
+     "goal": "Combine pirouettes and travel steps",
+     "drills": [
+      "Execute R. pirouette and R. travise",
+      "Practice transitioning from slow to quick bourrée steps"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Castanets striking in close-up rhythm",
+    "Archival lithographs of Fanny Elssler in costume",
+    "Dancers executing skirt movements in 3/4 time"
+   ],
+   "instructor_persona": "A meticulous historical dance reconstruction specialist with a background in 19th-century ballet notation.",
+   "music_cue": "An upbeat ternary guitar and castanet introduction shifting into a moderato Spanish waltz."
+  },
+  "connections": [
+   {
+    "name": "El Bolero",
+    "relation": "variant",
+    "note": "Cachucha is described as an Andalusian variant of the bolero."
+   },
+   {
+    "name": "El Fandango",
+    "relation": "sibling",
+    "note": "Both dances share regional roots and 19th-century theatrical popularity in Spain."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "revived",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the arm motions, skirt handling, and upper body bends while seated, maintaining the 3/4 rhythm with hand-held castanets.",
+    "standing_version": "Execute supported weight shifts and gentle toe steps without jumps or high kicks, holding onto a stable barre or chair.",
+    "tempo_and_range": "Reduced tempo to slow moderato with minimized range of motion in legs and torso.",
+    "counts": "Count in steady 3/4 time, using 1 bar for each simplified weight shift.",
+    "avoid": [
+     "balance",
+     "knees",
+     "spine",
+     "jumps"
+    ]
+   },
+   "children": {
+    "game_version": "A rhythm-copying game where children match the castanet clatter and simple toe steps in a circle before freezing on the final chord.",
+    "duration_minutes": "3",
+    "counts": "Simplified counts of 1, 2, 3 matching the basic waltz meter.",
+    "avoid": [
+     "high kicks",
+     "complex pirouettes",
+     "fast acceleration"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-15T07:17:59Z",
+  "qc_score": 9.7
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 8,
+  "of": 15,
+  "missing": [
+   {
+    "key": "story",
+    "label": "origins, meaning and occasions, dress and setting — written from sources"
+   },
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "posture",
+    "label": "posture"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
+   }
+  ]
+ },
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 7,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/cachucha.json"
+ },
+ "fingerprint": "90754ec684f00e8b",
+ "updated": "2026-12-15"
 }

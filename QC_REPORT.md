@@ -1,5 +1,5 @@
 # QC review queue
-_Generated 2026-12-15T05:45:10Z_
+_Generated 2026-12-15T07:54:40Z_
 
 | slug | gate | score | reasons | duplicate of |
 |---|---|---|---|---|
@@ -452,10 +452,25 @@ _Generated 2026-12-15T05:45:10Z_
 | zimbabwe | retire |  | judge: country — This is a sovereign nation, not a dance. |
 | zuvedra | retire |  | judge: group_or_company — Lithuanian dancesport formation dance team. |
 
-## Screened out before research: dance moves, steps, figures (215) — not Atlas entries; to rescue one, set its status back to "queued" in pipeline_state/candidates.json
+## Screened out before research: dance moves, steps, figures (230) — not Atlas entries; to rescue one, set its status back to "queued" in pipeline_state/candidates.json
 
 | candidate | why |
 |---|---|
+| hide-painting-of-the-sun-dance-cotsiogo | not a dance: a painting of a ritual |
+| singeli-music-of-tanzania | not a dance: music genre of Tanzania |
+| boreendo-bhorindo-ancient-dying-folk-musical-instrument-its | not a dance: ancient dying folk musical instrument |
+| the-practice-of-modern-dance-in-germany | not a dance: general topic about dance |
+| l-g-ana-a-maltese-folksong-tradition | not a dance: Maltese folksong tradition |
+| dances-and-expressions-associated-with-the-corpus-christi-fe | not a dance: overview of Corpus Christi dances |
+| rickshaws-and-rickshaw-painting-in-dhaka | not a dance: Rickshaws and their artistic decoration |
+| heritage-of-dede-qorqud-korkyt-ata-dede-korkut-epic-culture | not a dance: epic culture, folk tales, music |
+| lad-s-dances-in-romania | not a dance: overview of dances in Romania |
+| quan-ho-bac-ninh-folk-songs | not a dance: Vietnamese folk singing style |
+| albanian-folk-iso-polyphony | not a dance: a traditional music genre |
+| strategy-for-safeguarding-traditional-crafts-the-bearers-of | not a dance: a programme for safeguarding crafts |
+| safeguarding-of-the-folk-music-heritage-by-the-kodaly-concep | not a dance: educational music philosophy |
+| festival-of-folklore-in-koprivshtitsa-a-system-of-practices | not a dance: a system of heritage practices |
+| dikopelo-folk-music-of-bakgatla-ba-kgafela-in-kgatleng-distr | not a dance: folk music of Bakgatla ba Kgafela |
 | folk-long-song-performance-technique-of-limbe-performances-c | not a dance: a performance technique |
 | al-jertiq-practices-rituals-and-expressions-for-preservation | not a dance: practices, rituals and expressions |
 | rai-popular-folk-song-of-algeria | not a dance: popular folk song of Algeria |
@@ -648,21 +663,6 @@ A step on |
 | zapin-api | dance move/step/figure: Indonesian traditional dance |
 | shimmy | dance move/step/figure: type of dance |
 | orange-justice | dance move/step/figure: Dance move |
-| griddy | dance move/step/figure: break dance move |
-| trump-dance | dance move/step/figure: viral dance move attributed to Donald Trump |
-| ayesha-pole-move | dance move/step/figure: pole dance manoeuvre |
-| yemenite-step | dance move/step/figure: folkdance movement |
-| texas-tommy | dance move/step/figure: dance move |
-| swingout | dance move/step/figure: dance move of Lindy Hop |
-| promenade | dance move/step/figure: ballet movement |
-| the-worm | dance move/step/figure: dance move |
-| impetus | dance move/step/figure: ballroom dance step |
-| sway | dance move/step/figure: dance move; ballroom dancing technique |
-| v6 | dance move/step/figure: dance move |
-| telemark | dance move/step/figure: Ballroom dance move |
-| nip-up | dance move/step/figure: acrobatic move |
-| rock-step | dance move/step/figure: dance move |
-| slutdrop | dance move/step/figure: type of dance |
 
 ## Possible duplicates found in discovery
 
@@ -708,3 +708,17 @@ A step on |
 | khon-masked-dance-drama-in-thailand | khon-thailand | 1.0 |
 | dabkeh-traditional-dance-in-palestine | dabke | 1.0 |
 | yalli-kochari-tenzere-traditional-group-dances-of-nakhchivan | yalli | 1.0 |
+| taskiwin-martial-dance-of-the-western-high-atlas | taskiwin | 1.0 |
+| mudiyettu-ritual-theatre-and-dance-drama-of-kerala | mudiyettu-india | 1.0 |
+| nijemo-kolo-silent-circle-dance-of-the-dalmatian-hinterland | nijemo-kolo | 1.0 |
+| huaconada-ritual-dance-of-mito | huaconada | 1.0 |
+| kolo-traditional-folk-dance | croatian-dances | 1.0 |
+| nora-dance-drama-in-southern-thailand | menora-dance | 1.0 |
+| august-15th-dekapentavgoustos-festivities-in-two-highland-co | tranos-choros | 1.0 |
+| polonaise-traditional-polish-dance | polonaise | 1.0 |
+| cuarteto-music-dance-and-lyrics-in-the-city-of-cordoba-argen | cuarteto | 1.0 |
+| mongol-biyelgee-mongolian-traditional-folk-dance | mongol-biyelgee | 1.0 |
+| isukuti-dance-of-isukha-and-idakho-communities-of-western-ke | isukuti | 1.0 |
+| semba-music-and-dance-in-angola | semba | 1.0 |
+| veerabhadra-dance | veerabhadra | 1.0 |
+| sattriya-dance | sattriya | 1.0 |

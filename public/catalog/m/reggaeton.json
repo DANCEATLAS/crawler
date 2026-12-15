@@ -5,15 +5,19 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 1,
-  "one_witness": 15,
-  "missing": 13
+  "held": 9,
+  "one_witness": 11,
+  "missing": 9
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "held",
+   "value": "Reggaeton",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "performers whom MusicBrainz users tag with it"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -39,7 +43,7 @@
  },
  "time": {
   "tempo": {
-   "state": "held",
+   "state": "one witness",
    "value": "its music runs at 90",
    "witnesses": [
     "the dance's research",
@@ -50,9 +54,13 @@
     90
    ],
    "measured": [
-    89.0
+    89.0,
+    101.0,
+    105.0,
+    105.9,
+    110.0
    ],
-   "say_otherwise": 0
+   "say_otherwise": 4
   },
   "meter": {
    "state": "one witness",
@@ -101,13 +109,17 @@
    ]
   },
   "beat_grids": {
-   "state": "one witness",
-   "value": 1,
+   "state": "held",
+   "value": 5,
    "witnesses": [
-    "a measure of the sound of 1 recordings by 1 performers (AcousticBrainz)"
+    "a measure of the sound of 5 recordings by 5 performers (AcousticBrainz)"
    ],
    "recordings": [
-    "1109d8da-ce4a-4739-9414-242dc3e9b81c"
+    "1109d8da-ce4a-4739-9414-242dc3e9b81c",
+    "e76e58b0-e185-4182-91d4-1b435746bc60",
+    "2444d061-91b9-4a09-94e0-6a9bb61283d0",
+    "5032af34-43ea-4c49-a906-f0b69b5805e2",
+    "c67536b7-5d63-40d0-bc52-fdcb3e393c3f"
    ]
   }
  },
@@ -134,16 +146,19 @@
    ]
   },
   "key_and_mode": {
-   "state": "one witness",
+   "state": "held",
    "value": {
-    "major": 1,
+    "major": 5,
     "minor": 0,
     "keys": {
-     "D major": 1
+     "D major": 2,
+     "F major": 1,
+     "A# major": 1,
+     "F# major": 1
     }
    },
    "witnesses": [
-    "a measure of the sound of 1 recordings (AcousticBrainz)"
+    "a measure of the sound of 5 recordings (AcousticBrainz)"
    ]
   },
   "harmony": {
@@ -162,29 +177,437 @@
    ]
   },
   "length": {
-   "state": "one witness",
+   "state": "held",
    "value": {
-    "shortest": 227,
-    "middle": 227,
-    "longest": 227
+    "shortest": 194,
+    "middle": 206,
+    "longest": 249
    },
    "witnesses": [
-    "the length of 1 real recordings"
+    "the length of 5 real recordings"
    ]
   }
  },
  "canon": {
   "songs": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Taki Taki",
+     "by": "Ozuna",
+     "year": "2018",
+     "wikidata": "Q56670992",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Dame Tu Cosita",
+     "by": "El Chombo",
+     "year": "2018",
+     "wikidata": "Q53758969",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Hey Ma",
+     "by": "J Balvin",
+     "year": "2017",
+     "wikidata": "Q29384026",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Baila Conmigo",
+     "by": "Rauw Alejandro",
+     "year": "2021",
+     "wikidata": "Q105102434",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Gasolina",
+     "by": "Daddy Yankee",
+     "year": "2004",
+     "wikidata": "Q1049620",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "TQG",
+     "by": "Karol G",
+     "year": "2023",
+     "wikidata": "Q116880617",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Mamacita",
+     "by": "Ozuna",
+     "year": "2020",
+     "wikidata": "Q92934460",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Sin Pijama",
+     "by": "Becky G",
+     "year": "2018",
+     "wikidata": "Q53758975",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Tusa",
+     "by": "Karol G",
+     "year": "2019",
+     "wikidata": "Q76359437",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Clandestino",
+     "by": "Maluma",
+     "year": "2018",
+     "wikidata": "Q54876906",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Del Mar",
+     "by": "Ozuna",
+     "year": "2020",
+     "wikidata": "Q100935969",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Felices los 4",
+     "by": "Maluma",
+     "year": "2017",
+     "wikidata": "Q29636726",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "La bicicleta",
+     "by": "Carlos Vives",
+     "year": "2016",
+     "wikidata": "Q24550836",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Mamiii",
+     "by": "Becky G",
+     "year": "2022",
+     "wikidata": "Q110948957",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Criminal",
+     "by": "Natti Natasha",
+     "year": "2017",
+     "wikidata": "Q44257863",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Impacto",
+     "by": "Daddy Yankee",
+     "year": "2007",
+     "wikidata": "Q2129305",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "La Noche de Anoche",
+     "by": "Rosalía",
+     "year": "2020",
+     "wikidata": "Q105571807",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Machika",
+     "by": "J Balvin",
+     "year": "2018",
+     "wikidata": "Q47523811",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Moscow Mule",
+     "by": "Bad Bunny",
+     "year": "2022",
+     "wikidata": "Q112056138",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Papi chulo...",
+     "by": "Lorna",
+     "year": "2003",
+     "wikidata": "Q2776270",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Shaky Shaky",
+     "by": "Daddy Yankee",
+     "year": "2016",
+     "wikidata": "Q27468681",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Te Felecito",
+     "by": "Rauw Alejandro",
+     "year": "2022",
+     "wikidata": "Q111681229",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Cambia El Paso",
+     "by": "Rauw Alejandro",
+     "year": "2021",
+     "wikidata": "Q107416433",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Envolver",
+     "by": "Anitta",
+     "year": "2021",
+     "wikidata": "Q109564257",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Te Guste",
+     "by": "Bad Bunny",
+     "year": "2018",
+     "wikidata": "Q58410470",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
   },
   "performers": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "name": "Daddy Yankee",
+     "musicbrainz": "2f522f5c-111c-4ce8-8bd0-d82e97c227ad",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "J Balvin",
+     "musicbrainz": "5bdeb32d-56a5-4b6d-a768-264101fa0a0a",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Bad Bunny",
+     "musicbrainz": "89aa5ecb-59ad-46f5-b3eb-2d424e941f19",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Maluma",
+     "musicbrainz": "e8979f75-9110-4df8-ac70-898898d080d1",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Nicky Jam",
+     "musicbrainz": "c458e9dc-e0d5-45ea-9e83-f9d0395f030d",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Zion & Lennox",
+     "musicbrainz": "a06afacd-7894-442e-95ba-49366b2b3e02",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "KAROL G",
+     "musicbrainz": "de22adae-f8ac-414f-b653-b0162611bd60",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Ozuna",
+     "musicbrainz": "f2651b63-a44d-4d1d-ba64-d981d971ecd1",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Yandel",
+     "musicbrainz": "3d291f48-a8be-4113-baad-c73618a7897d",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Anuel AA",
+     "musicbrainz": "87a75fc3-59e7-4598-925c-8e230bce5db9",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Farruko",
+     "musicbrainz": "d2b3524f-67e8-45ef-bfc1-693cac525135",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Wisin & Yandel",
+     "musicbrainz": "3deeb747-c228-4d33-9892-f0aa081783c3",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Anitta",
+     "musicbrainz": "d606b860-cc03-4959-a3fd-3a24bccf2560",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Carlos Vives",
+     "musicbrainz": "ac367c2e-7783-41e5-a184-131da6b0c166",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Lorna",
+     "musicbrainz": "a82012e4-bd1b-4eea-9d52-059c36a5049b",
+     "made_a_work_filed_under_the_style": true
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
   },
   "albums": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "YHLQMDLG",
+     "by": "Bad Bunny",
+     "year": "2020",
+     "wikidata": "Q86654080",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Oasis",
+     "by": "J Balvin",
+     "year": "2019",
+     "wikidata": "Q65052059",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Barrio Fino",
+     "by": "Daddy Yankee",
+     "year": "2004",
+     "wikidata": "Q1647674",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Barrio Fino en Directo",
+     "by": "Daddy Yankee",
+     "year": "2005",
+     "wikidata": "Q3635201",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Mañana Será Bonito",
+     "by": "Karol G",
+     "year": "2023",
+     "wikidata": "Q116449029",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "La Revolución",
+     "by": "Wisin & Yandel",
+     "year": "2009",
+     "wikidata": "Q841668",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Energia",
+     "by": "J Balvin",
+     "year": "2016",
+     "wikidata": "Q25934857",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Vibras",
+     "by": "J Balvin",
+     "year": "2018",
+     "wikidata": "Q50678345",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Un Verano Sin Ti",
+     "by": "Bad Bunny",
+     "year": "2022",
+     "wikidata": "Q111819051",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Motomami",
+     "by": "Rosalía",
+     "year": "2022",
+     "wikidata": "Q109409686",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
   },
   "recordings": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
      "title": "Gasolina",
@@ -206,10 +629,88 @@
      "musicbrainz": "1109d8da-ce4a-4739-9414-242dc3e9b81c",
      "named_by": "the dance's research",
      "the_name_stands_in_a_checked_source": false
+    },
+    {
+     "title": "Taki Taki",
+     "performer": "DJ Snake & Selena Gomez & Ozuna & Cardi B",
+     "musicbrainz": "721459c8-7a38-4a82-bd03-99bf34e2d291",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Dame tu cosita",
+     "performer": "El Chombo",
+     "musicbrainz": "13099e29-a3dd-40a0-b4f0-af3f9f00afa0",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Hey Ma",
+     "performer": "J Balvin & Pitbull & Camila Cabello",
+     "musicbrainz": "e76e58b0-e185-4182-91d4-1b435746bc60",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Baila conmigo",
+     "performer": "Selena Gomez & Rauw Alejandro",
+     "musicbrainz": "f863a203-8238-48a8-bce6-1078234c5dd2",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "TQG",
+     "performer": "KAROL G & Shakira",
+     "musicbrainz": "31586003-9935-439d-bbe9-41029504a60b",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "MAMACITA",
+     "performer": "Black Eyed Peas & Ozuna & J. Rey Soul",
+     "musicbrainz": "2444d061-91b9-4a09-94e0-6a9bb61283d0",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Sin Pijama",
+     "performer": "Becky G & Natti Natasha",
+     "musicbrainz": "42c3a5fa-e03d-4d94-b40e-6b74edce6f03",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Tusa",
+     "performer": "KAROL G & Nicki Minaj",
+     "musicbrainz": "5032af34-43ea-4c49-a906-f0b69b5805e2",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Clandestino",
+     "performer": "Shakira & Maluma",
+     "musicbrainz": "5452201e-5112-49e3-9f35-06a52efbe05f",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Del mar",
+     "performer": "Ozuna",
+     "musicbrainz": "c67536b7-5d63-40d0-bc52-fdcb3e393c3f",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Felices los 4",
+     "performer": "Maluma",
+     "musicbrainz": "1ef3f607-cab8-459d-b77d-9d5d0045fb52",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
     }
    ],
    "witnesses": [
-    "MusicBrainz, where each was found"
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
    ]
   },
   "free_recordings": {
@@ -230,9 +731,10 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "one witness",
+   "state": "held",
    "value": [
-    "its tempo lies in the span the style holds"
+    "major or minor as the style's recordings are",
+    "its length is that of real pieces"
    ],
    "witnesses": [
     "what this card holds twice"
@@ -249,5 +751,5 @@
   "the_tradition_is_named": "Puerto Rico, Caribbean",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-15"
 }

@@ -2,25 +2,18 @@
   "candidate_material": {
     "adaptations": {
       "children": {
-        "avoid": [
-          "Complex acrobatics",
-          "Aggressive battle posturing"
-        ],
-        "counts": "Simple 1-2-3-4 counts.",
-        "duration_minutes": "15-20 minutes.",
-        "game_version": "Freeze dance using hip-hop music."
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "0",
+        "game_version": "not derivable yet"
       },
       "derived": true,
       "seniors": {
-        "avoid": [
-          "Floor work",
-          "Acrobatic moves",
-          "High-impact jumps"
-        ],
-        "counts": "Simplified 4-count patterns.",
-        "seated_version": "Focus on arm locks, points, and upper body rhythm while seated.",
-        "standing_version": "Reduced range of motion, focus on weight shifts without floor work.",
-        "tempo_and_range": "Slower tempo, limited range for joints."
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
       }
     },
     "interaction_profile": {
@@ -30,65 +23,62 @@
       "social_formats": []
     },
     "movement_profile": {
-      "arms_and_hands": "Locks, points, and geometric tutting shapes.",
+      "arms_and_hands": "Used for freezes (stylish poses on hands) and power moves.",
       "difficulty": "intermediate",
-      "footwork": "Toprock (standing), gliding, and intricate floor-based steps.",
-      "formation_and_space": "Cypher (circular) or Apache Line (opposing lines).",
-      "hips_and_torso": "Fluid movement in popping; controlled tension in locking.",
-      "levels_and_jumps": "Includes floor-level downrock and standing toprock.",
-      "partnering": "Not described in sources as a primary feature; mostly solo or crew-based.",
-      "posture": "Grounded, knees slightly bent, core engaged.",
+      "footwork": "Toprock (standing up) and downrock (hands and feet on the floor).",
+      "formation_and_space": "Cypher (circular shaped dance space formed by spectators) or Apache Line (competing crews face each other).",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Includes upright standing movements, floor-oriented downrock, and acrobatic power moves.",
+      "partnering": "not described in sources",
+      "posture": "Upright for toprock; hands and feet on the floor for downrock.",
       "signature_moves": [
         {
-          "description": "A sudden pause or freeze in movement.",
-          "name": "The Lock"
+          "description": "Footwork-oriented steps performed while standing up.",
+          "name": "Toprock"
         },
         {
-          "description": "Quick contraction and relaxation of muscles.",
-          "name": "The Pop"
+          "description": "Footwork performed with both hands and feet on the floor.",
+          "name": "Downrock"
+        },
+        {
+          "description": "Stylish poses done on your hands.",
+          "name": "Freezes"
+        },
+        {
+          "description": "Complex and impressive acrobatic moves.",
+          "name": "Power moves"
         }
       ],
-      "tempo_feel": "Syncopated and responsive to the beat.",
+      "tempo_feel": "not described in sources",
       "what_to_avoid": "not described in sources"
     },
     "music_profile": {
-      "instruments": [
-        "Turntables",
-        "Drum machines",
-        "Synthesizers"
-      ],
-      "meter": "4/4",
+      "instruments": [],
+      "meter": "not described in sources",
       "mood_keywords": [
         "energetic",
-        "rhythmic",
-        "improvisational"
+        "rhythmic"
       ],
-      "musical_form": "Loop-based instrumental breaks",
-      "reference_recordings": [
-        {
-          "artist": "Various",
-          "title": "Wildstyle Soundtrack"
-        }
-      ],
-      "rhythm_pattern": "Looping breakbeats",
-      "sound_description": "Characterized by repetitive, rhythmic breakbeats that provide a consistent pulse for dancers to improvise over.",
-      "tempo_bpm": "90-110 BPM (varies by style)",
-      "vocal_style": "Rap/MCing"
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "break beat (rhythmic, musical interlude of a song that has been looped over and over again)",
+      "sound_description": "A rhythmic musical interlude or break of a song looped over and over to extend the instrumental solo, accompanied by rap vocals.",
+      "tempo_bpm": "0",
+      "vocal_style": "MCing / rapping"
     },
     "teaching": {
       "basic_steps": [
-        "Toprock: Standing footwork used to open a performance.",
-        "The Lock: A sudden pause or freeze in movement.",
-        "The Pop: A quick contraction and relaxation of muscles.",
-        "Downrock: Footwork performed with hands and feet on the floor."
+        "{'movement': 'Toprock', 'description': 'Footwork-oriented steps performed while standing up.'}",
+        "{'movement': 'Downrock', 'description': 'Footwork performed with both hands and feet on the floor.'}",
+        "{'movement': 'Freezes', 'description': 'Stylish poses done on your hands.'}"
       ],
-      "formation": "Cypher (circular) or Apache Line (facing crews).",
-      "level_notes": "Beginners should focus on basic toprock and rhythm before attempting floor-oriented moves.",
-      "rhythm": "4/4 time, emphasizing the breakbeat."
+      "formation": "Cypher or Apache Line",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "6b681b57e14d324af16b357036cc871635e97d03b9c702a46c75a368c937f04c",
+  "fingerprint": "a263830c12b1d15e56c8752e1c00ca9fd56d1800d75f464f6d6b1dbb5f3d9462",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -97,6 +87,7 @@
     ],
     "research": [
       "movement: what_to_avoid",
+      "music_structure: meter",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites",
       "Investigate: What are the specific safety guidelines for teaching floor-based 'downrock' to beginners? Evidence needed: Clinical or pedagogical guidelines for street dance instruction."
     ],
@@ -125,12 +116,12 @@
   "open_questions": [
     {
       "domain": "research",
-      "id": "82ac24059f14a8ee",
+      "id": "598d90aea4fabdec",
       "next_evidence": "Clinical or pedagogical guidelines for street dance instruction.",
       "question": "What are the specific safety guidelines for teaching floor-based 'downrock' to beginners?",
       "source": "https://en.wikipedia.org/wiki/Hip-hop_dance",
       "status": "candidate_unreviewed",
-      "why_needed": "To ensure injury prevention in a dance style that involves significant floor contact."
+      "why_needed": "Needed to ensure safe physical instruction for students learning floor work without joint or wrist injury."
     }
   ],
   "research_file": "research_results/hip-hop.json",
@@ -149,10 +140,7 @@
     "https://es.wikipedia.org/wiki/Hip-hop_(baile)",
     "https://fr.wikipedia.org/wiki/Danse_hip-hop",
     "https://pt.wikipedia.org/wiki/Dança_hip-hop",
-    "https://it.wikipedia.org/wiki/Danza_hip_hop",
-    "https://archive.org/details/muzik019_december_1996",
-    "https://archive.org/details/muzik014_july_1996",
-    "https://archive.org/details/muzik017_october_1996"
+    "https://it.wikipedia.org/wiki/Danza_hip_hop"
   ],
   "state": "researching",
   "video_evidence": [

@@ -2,7 +2,7 @@
 
 *Status: withheld-chapters · built 2026-12-15 · judge 9.7 · 10/10 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; notable figures
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An experienced temple artiste from northern Tamil Nadu who balances physical rigor with spiritual devotion and precise percussive clarity.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Rattles of the Goddess: The Ring Dancers of Tamil Nadu
 NARRATION: This is Kai silambattam. Ancient origin.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (3cyb1wAaXQY)
 ON SCREEN: Title card: Kai silambattam · India · Ancient origin
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: The dance is executed in pairs of even numbers, typically ranging fro
 NARRATION: Female dancers wearing ankle-bells hold a silambu in each hand, shaking and rattling the hollow metal ring in rhythmic synchronisation while moving.
 NARRATION: Male dancers also perform the dance during festive events.
 NARRATION: Watch for Silambu rattling.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (3cyb1wAaXQY)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Even-numbered pairs ranging from two to eight dancers
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -101,7 +101,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': '3cyb1wAaXQY', 'checked_by_vision_model': True, 'title': 'Traditional Folk Dance | Kai Silambattam | கைச்சிலம்பாட்டம் | Pambai Isai | Folk Music | OPAW'}
 Images: 1 licensed — Balamurugan Srinivasan / Wikimedia Commons / CC BY 2.0 (CC BY 2.0)
 Footage: MISSING
 Motifs: Hollow tubular metal rings gleaming in temple lamp light, Pambai drum heads vibrating under mallets, Ankle-bells ringing in dust near temple thresholds, Pairs of dancers facing each other in mirrored symmetry
@@ -111,7 +111,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 70 tutorial(s) of the ritual-sacred family studied · videos studied: 70
+Source: 71 tutorial(s) of the ritual-sacred family studied · videos studied: 71
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: deong-ttakki-deongtta-eolssu; uno dos; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop

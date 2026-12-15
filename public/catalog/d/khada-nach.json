@@ -30,6 +30,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Matki_dance",
   "wikidata_qid": "Q6787644",
   "unesco": false,
+  "hero_video_youtube_id": "aD6pAZTuxOM",
+  "video_stack": [
+   {
+    "youtube_id": "aD6pAZTuxOM",
+    "role": "hero",
+    "title": "sarala khada nachna video",
+    "channel": "Naman Dhan",
+    "hd": false
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -78,6 +88,15 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_qc": {
+   "verdict": "fail",
+   "checked_at": "2026-12-15T07:34:48Z",
+   "soft_fail": [
+    "hd",
+    "camera_ok"
+   ]
+  },
   "related_slugs": [
    "matki-dance"
   ]
@@ -341,6 +360,6 @@
   "polished": false,
   "file": "episodes/khada-nach.json"
  },
- "fingerprint": "14424effe15ff285",
+ "fingerprint": "7dc082203f1e4a64",
  "updated": "2026-12-15"
 }

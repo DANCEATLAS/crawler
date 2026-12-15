@@ -1,13 +1,90 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Pairs, two facing rows, or a single-file line.",
+      "hips_and_torso": "Prominent, rhythmic hip movement is a signature of the partner dance.",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Close contact, often dancing chest-to-chest or back-to-chest.",
+      "posture": "Upright, especially when balancing objects on the head.",
+      "signature_moves": [
+        {
+          "description": "Dancing while balancing a glass bottle or basket on the head.",
+          "name": "Baile de la botella"
+        }
+      ],
+      "tempo_feel": "Varies from mid-tempo to very fast.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Bomba drum",
+        "Guitar",
+        "Requinto",
+        "Guiro",
+        "Dried gourd horns",
+        "Orange leaves"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "festive",
+        "rhythmic",
+        "lively"
+      ],
+      "musical_form": "Quatrain coplas",
+      "reference_recordings": [
+        {
+          "artist": "Various",
+          "title": "Latitud cero"
+        },
+        {
+          "artist": "Edgar Gonzalón",
+          "title": "El negrito de la salsa"
+        }
+      ],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "A percussion-driven sound featuring the deep, resonant tone of the bomba drum, layered with the melodic strumming of guitars and the sharp, rhythmic scraping of the guiro.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Maintain close proximity to partner (if dancing in pairs).",
+        "Engage in rhythmic hip movement.",
+        "Balance a bottle or basket on the head (advanced).",
+        "Follow the leader in a line formation (train style)."
+      ],
+      "formation": "Pairs, two facing rows, or a single-file line.",
+      "level_notes": "not described in sources",
+      "rhythm": "Varies from light and danceable to fast-paced, percussion-heavy rhythms."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "7c862ad2fb806b03aa33e4cf090f2e22d1c937a6ee718b80361025647adfc7b2",
+  "fingerprint": "cdc7691adf7f558955dcfbaa36dd68cd6c4768552e54f90ff6607f4ba1fd1099",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +92,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: footwork, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -46,7 +122,7 @@
   "music_options": [],
   "name": "Bomba del Chota",
   "open_questions": [],
-  "research_file": null,
+  "research_file": "research_results/bomba-del-chota.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +134,8 @@
   "slug": "bomba-del-chota",
   "sources": [
     "https://en.wikipedia.org/wiki/Bomba_(Ecuador)",
-    "https://www.patrimoniocultural.gob.ec/la-bomba-es-parte-del-patrimonio-cultural-inmaterial-del-ecuador/"
+    "https://www.wikidata.org/wiki/Q4940448",
+    "https://es.wikipedia.org/wiki/Bomba_del_Chota"
   ],
   "state": "researching",
   "video_evidence": [

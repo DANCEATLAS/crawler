@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Sound of the Andes: Kantu
 NARRATION: This is Kantu. Pre-Columbian to present.
-ON SCREEN: Hero video, first 10 seconds (_XeLLajwXbI)
+ON SCREEN: Hero video, first 10 seconds (cjegIxk3UTw)
 ON SCREEN: Title card: Kantu · Bolivia, Peru · Pre-Columbian to present
 MUSIC: theme (30 s)
 
@@ -32,7 +32,7 @@ ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-ON SCREEN: Hero video full screen, 30–45 s (_XeLLajwXbI)
+ON SCREEN: Hero video full screen, 30–45 s (cjegIxk3UTw)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Circle dance with optional pairs inside or outside the circle.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -93,7 +93,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': '_XeLLajwXbI', 'checked_by_vision_model': False, 'title': 'SIFA BY TUKU KANTU FT SCAR MKADINALI - TIKTOK DANCE CHALLENGE 🔥🔥🎥'}
+Hero video: {'youtube_id': 'cjegIxk3UTw', 'checked_by_vision_model': False, 'title': 'Tuku Kantu - Adios Bye Bye (Fan Compilation Video)'}
 Images: 2 licensed — Saidalefotografia / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Saidalefotografia / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Andean highlands landscape, Siku panpipes, Circular dance patterns
@@ -103,7 +103,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 70 tutorial(s) of the ritual-sacred family studied · videos studied: 70
+Source: 71 tutorial(s) of the ritual-sacred family studied · videos studied: 71
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: deong-ttakki-deongtta-eolssu; uno dos; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop

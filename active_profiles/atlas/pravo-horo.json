@@ -1,13 +1,92 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex ornamentations"
+        ],
+        "counts": "Simplified to 4 counts.",
+        "duration_minutes": "5",
+        "game_version": "A follow-the-leader line game using the basic step."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumping",
+          "Deep knee bends",
+          "Rapid directional changes"
+        ],
+        "counts": "Simplified to 4 counts.",
+        "seated_version": "Perform the arm movements and upper body sway while seated.",
+        "standing_version": "Perform the steps with support from a chair, focusing on small weight shifts.",
+        "tempo_and_range": "Reduced tempo, minimal knee flexion."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hand hold (W-position) or belt hold (na lesa).",
+      "difficulty": "beginner",
+      "footwork": "Quick-quick-slow-slow pattern with sliding motions on the first two steps.",
+      "formation_and_space": "Concentric curving lines moving toward the center and back out while traveling to the right.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Collective line movement; leader and tail dancer may use handkerchiefs.",
+      "posture": "Earthy and heavy, with knees always slightly bent and flexing with each step.",
+      "signature_moves": [
+        {
+          "description": "A small stamp added by the foot before steps on beats 1 and 2.",
+          "name": "Stamp"
+        },
+        {
+          "description": "Scooting both heels forward while weight is shared on both feet.",
+          "name": "Chug"
+        }
+      ],
+      "tempo_feel": "Steady, potentially hypnotic over long durations.",
+      "what_to_avoid": "Avoid locking knees; maintain constant flexion."
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "2/4 or 6/8",
+      "mood_keywords": [
+        "hypnotic",
+        "steady",
+        "earthy"
+      ],
+      "musical_form": "Often 4- or 8-takt units",
+      "reference_recordings": [],
+      "rhythm_pattern": "Quick-quick-slow-slow (3 measures)",
+      "sound_description": "Music often uses triplets in 6/8 time, with a 2/4 meter used for singing portions. The melody often follows a 4-beat structure that conflicts with the 3-beat dance step, creating a characteristic rhythmic tension.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step R foot forward and slightly diagonally R",
+        "Step L foot next to R",
+        "Step R foot forward and slightly diagonally R",
+        "Pause",
+        "Step L foot forward and slightly diagonally to R",
+        "Turn slightly L to face center",
+        "Step R foot straight back",
+        "Step L foot next to R",
+        "Step R foot straight back",
+        "Pause",
+        "Step L foot back and slightly to L",
+        "Pause"
+      ],
+      "formation": "Concentric curving lines facing center",
+      "level_notes": "Beginner-friendly, but requires consistent knee flexion and group coordination.",
+      "rhythm": "2/4 or 6/8 (counted as 3+3)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "191252d7cb2eacb7dc5275bee62b818a2d2d2d60423bfabf9e4e9b52249ef02f",
+  "fingerprint": "995216d9f93cee31d8edd3c2fe7d94394d73f26236131f0273b7d466d70bd12a",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +94,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific traditional instruments used in the musical accompaniment of Pravo Horo? Evidence needed: Ethnographic studies of Bulgarian folk music."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +122,18 @@
   ],
   "music_options": [],
   "name": "Pravo Horo",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "91fe021b71c8c48a",
+      "next_evidence": "Ethnographic studies of Bulgarian folk music.",
+      "question": "What are the specific traditional instruments used in the musical accompaniment of Pravo Horo?",
+      "source": "https://de.wikipedia.org/wiki/Pravo_Horo",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide a complete music profile for practitioners."
+    }
+  ],
+  "research_file": "research_results/pravo-horo.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +145,8 @@
   "slug": "pravo-horo",
   "sources": [
     "https://en.wikipedia.org/wiki/Pravo",
-    "https://eliznik.org.uk/traditions-in-bulgaria/traditional-bulgarian-dancing/regional-dance-styles/"
+    "https://www.wikidata.org/wiki/Q2108049",
+    "https://de.wikipedia.org/wiki/Pravo_Horo"
   ],
   "state": "researching",
   "video_evidence": []

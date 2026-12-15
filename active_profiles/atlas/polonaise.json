@@ -1,23 +1,114 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "complex courtly bowing protocols",
+          "extended continuous walking without rest"
+        ],
+        "counts": "Simplified 1-2-3 walking counts",
+        "duration_minutes": "3",
+        "game_version": "A cheerful train procession game where children follow a leader through winding room patterns and overhead bridge tunnels"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "deep knee bends",
+          "rapid turns",
+          "loss of balance during partner promenades"
+        ],
+        "counts": "Counted in steady 3/4 meter matching the moderate walking pulse",
+        "seated_version": "Seated upper-body arm movements and gentle torso turns following the 3/4 meter",
+        "standing_version": "Supported walking step holding onto a stable barre or partner without knee bends",
+        "tempo_and_range": "Reduced tempo and shortened spatial range with elimination of rapid direction changes"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Partners walk arm-in-arm or with joined hands, occasionally raising hands to create bridges",
+      "difficulty": "beginner",
+      "footwork": "The basic step involves bending one leg while taking a step forward with the other, followed by successive steps",
+      "formation_and_space": "Pairs marching in a procession following a trajectory proposed by the first pair, executing figures such as promenades, alleys, parades, snails, and fountains",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Upright standing posture with smooth floor-level gliding steps and no jumps",
+      "partnering": "Couples march together side by side, stopping to look at each other and bow periodically",
+      "posture": "Stolze Haltung (proud posture) with a majestic and dignified bearing",
+      "signature_moves": [
+        {
+          "description": "Couples march side by side in procession following the lead pair's path",
+          "name": "Die Promenade"
+        },
+        {
+          "description": "Pairs raise joined hands to create arches under which other participants pass",
+          "name": "Die Fontaine / Bridge"
+        }
+      ],
+      "tempo_feel": "A somewhat accelerated and flowing andante in moderate tempo",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Flauto piccolo",
+        "Flauto",
+        "Oboi",
+        "Clarinetti",
+        "Fagotti",
+        "Corni",
+        "Trombe",
+        "Tromboni",
+        "Strings"
+      ],
+      "meter": "3/4",
+      "mood_keywords": [
+        "majestic",
+        "stately",
+        "proud",
+        "joyful",
+        "moderate"
+      ],
+      "musical_form": "ABA ternary form or suite movement with recurring thematic sections",
+      "reference_recordings": [
+        {
+          "artist": "Michał Kleofas Ogiński",
+          "title": "Polonaise No. 1 in A minor 'Pożegnanie Ojczyzny'"
+        },
+        {
+          "artist": "Frédéric Chopin",
+          "title": "Polonaise in A-flat major, Op. 53 'Heroic'"
+        }
+      ],
+      "rhythm_pattern": "An accented opening note followed by shorter subdivisions and specific cadence patterns",
+      "sound_description": "A majestic orchestral or keyboard texture in moderate triple meter anchored by an accented rhythmic opening and flowing processional pulse.",
+      "tempo_bpm": "92",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Processional glide step starting with a slight knee bend on one leg while taking a step forward with the other",
+        "Promenade walk arm-in-arm with a partner following the lead pair's trajectory",
+        "Arch bridge formation where pairs raise joined hands for other participants to pass underneath"
+      ],
+      "formation": "Pairs marching in a procession or circle following a trajectory proposed by the first pair",
+      "level_notes": "Participants with no prior experience can observe others and join in on the dance due to its moderate tempo",
+      "rhythm": "Moderate 3/4 meter with characteristic rhythm featuring an accented opening note followed by shorter subdivisions"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "7f65cdf6446b3ab25bedc6dba9e310f4476ea5c73cc065e61ccefaa5d6c8c8ef",
+  "fingerprint": "fae6ccca4fefc0bf0e9211031a545ee6247980b6e93b3a64651cb32c54ad9a9d",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
       "Human BDF consent/matching, moderation and measured session synchronization",
-      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+      "Tested camera/split-screen delivery; AR remains an optional future adapter",
+      "Investigate: What sensor tolerances are required to accurately track the 3/4 gliding step and plié timing in interactive learning modules? Evidence needed: Biomechanical sensor validation tests for slow processional triple-meter dance steps."
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: what_to_avoid",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +125,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How do modern high school students transition spatial formations during studniówka polonaise choreography without collision? Evidence needed: Multi-angle video recordings of student studniówka polonaise processions."
     ]
   },
   "id": "atlas:polonaise",
@@ -45,8 +137,27 @@
   ],
   "music_options": [],
   "name": "Polonaise",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "01a68b7a706a1b30",
+      "next_evidence": "Multi-angle video recordings of student studniówka polonaise processions.",
+      "question": "How do modern high school students transition spatial formations during studniówka polonaise choreography without collision?",
+      "source": "https://en.wikipedia.org/wiki/Polonaise",
+      "status": "candidate_unreviewed",
+      "why_needed": "Video analysis of modern school proms would clarify spatial coordination cues between the lead pair and trailing participants."
+    },
+    {
+      "domain": "platform",
+      "id": "885fbba773553f71",
+      "next_evidence": "Biomechanical sensor validation tests for slow processional triple-meter dance steps.",
+      "question": "What sensor tolerances are required to accurately track the 3/4 gliding step and plié timing in interactive learning modules?",
+      "source": "https://ich.unesco.org/en/RL/01982",
+      "status": "candidate_unreviewed",
+      "why_needed": "Interactive posture and step feedback requires precise joint angle thresholds for the knee bend on beat one."
+    }
+  ],
+  "research_file": "research_results/polonaise.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,7 +168,15 @@
   },
   "slug": "polonaise",
   "sources": [
-    "https://en.wikipedia.org/wiki/Polonaise"
+    "https://en.wikipedia.org/wiki/Polonaise",
+    "https://www.wikidata.org/wiki/Q203478",
+    "https://es.wikipedia.org/wiki/Polonesa",
+    "https://fr.wikipedia.org/wiki/Polonaise_(danse)",
+    "https://pt.wikipedia.org/wiki/Polonesa",
+    "https://de.wikipedia.org/wiki/Polonaise",
+    "https://ich.unesco.org/en/RL/01982",
+    "https://archive.org/details/danceman201",
+    "https://archive.org/details/dansesnationales01napr"
   ],
   "state": "researching",
   "video_evidence": []

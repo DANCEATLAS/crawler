@@ -2,7 +2,7 @@
 
 *Status: withheld-chapters · built 2026-12-15 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; the how-it-is-danced section; the music & instruments section
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the how-it-is-danced section; the music & instruments section
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An experienced practitioner and scholar of Braj devotional theater, patient and spiritually focused.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Dance of Four Billion Years
 NARRATION: This is Raslila. Early 15th century CE.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (_MJU_3ImuBA)
 ON SCREEN: Title card: Raslila · India · Early 15th century CE
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Dandi striking.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (_MJU_3ImuBA)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Circular spatial path danced around central deities or performers on circular outdoor stages
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -100,7 +100,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': '_MJU_3ImuBA', 'checked_by_vision_model': True, 'title': 'RASLEELA🦚 - || Heet Samani & Manasi Karani '}
 Images: 6 licensed — Unknown authorUnknown author / Wikimedia Commons / Public domain (Public domain); https://www.flickr.com/photos/matsukin/ / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); AngMoKio / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Digantatalukdar / Wikimedia Commons / CC BY 4.0 (CC BY 4.0); Digantatalukdar / Wikimedia Commons / CC0 (CC0)
 Footage: Ballet on Mahabharata, Ramayana and Raslila and Sitar recital — https://archive.org/details/dni.ncaa.ICCR-130-VHS; Glimpses of Rasalila by Vraja-Vrindavan Artists — https://archive.org/details/dni.ncaa.IGNCA-1749-VHS
 Motifs: Circular outdoor pavilions surrounded by oil lamps, Mughal-style court crowns, flowing robes, and flute props, Pairs of polished dandi sticks crossing in rhythm
@@ -110,7 +110,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 70 tutorial(s) of the ritual-sacred family studied · videos studied: 70
+Source: 71 tutorial(s) of the ritual-sacred family studied · videos studied: 71
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: deong-ttakki-deongtta-eolssu; uno dos; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop

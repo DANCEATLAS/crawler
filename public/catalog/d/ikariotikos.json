@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "ikariotikos",
  "name": "Ikariotikos",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GR"
@@ -14,9 +14,9 @@
   "country_code": "GR",
   "region": "Ikaria",
   "era": "Traditional island dance; popularized nationally via a 1975 song by Giorgos Konitopoulos",
-  "tagline": "The fast island chain dance of Ikaria.",
-  "profile": "A traditional chain folk dance and accompanying song from the island of Ikaria in the NE Aegean. Danced in an open circle/line, men and women holding hands (older form, crossed palms) or by the shoulders. Structured in parts: slow walking steps (akin to Sta Tria), then steps resembling the Issios of Kalymnos, then fast steps with full leg-and-body mobility; duple 2/4 rhythm. Historically sung, then accompanied by Cretan/island lyra, the Ikarian tsampouna (bagpipe), and violin with laouto/mandolin; today also guitar, bouzouki and accordion. Danced at weddings, baptisms and religious festivals (English Wikipedia; ResearchGate ethnographic study).",
-  "insight": "Some specialists hold that the original Ikariotikos was slow and the fast popular version is effectively a Ballos; its modern fame owes much to Giorgos Konitopoulos's song 'My love in Ikaria,' notably performed by Yiannis Parios (English Wikipedia).",
+  "tagline": "A traditional chain dance from the Aegean island of Ikaria.",
+  "profile": "Ikariotikos is a traditional dance and song originating from the island of Ikaria in the North Eastern Aegean Sea. It is characterized by regional variations and a three-part structure that evolves from slow, walking steps to rapid, full-body mobility. The dance is a staple of Ikarian community life, performed at weddings, baptisms, and religious festivals to the sound of traditional instruments like the violin and tsampouna.",
+  "insight": "While the traditional Ikariotikos is a slow, measured dance, the version popularized by Yiannis Parios in 1982 is performed at a significantly faster tempo that has become the standard for many outside the island.",
   "aliases": [
    "Kariotikos",
    "'Kariotikos",
@@ -34,13 +34,32 @@
   "updated_at": "2026-06-08",
   "sources": [
    "https://en.wikipedia.org/wiki/Ikariotikos",
-   "https://www.researchgate.net/publication/297563819"
+   "https://www.researchgate.net/publication/297563819",
+   "https://www.wikidata.org/wiki/Q3561187"
   ],
   "unesco": false,
   "_is_sacred": false,
   "lat": 37.61,
   "lng": 26.17,
+  "flag_emoji": "🇬🇷",
+  "family": "folk-circle",
   "hero_video_youtube_id": "cBRDHBBuukY",
+  "research_gate": "publish",
+  "qc_score": 9.45,
+  "last_researched_at": "2026-12-15T07:14:11Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The Ikariotikos, also known as the Kariotikos by local residents, is a foundational dance of the Ikarian cultural identity. It is not a single, static choreography but a living tradition where each village maintains its own distinct version. The dance is deeply embedded in the social fabric of the island, serving as a primary form of entertainment during life-cycle events such as weddings and baptisms, as well as during religious festivals held throughout the year. \n\nMusically, the dance is traditionally accompanied by a suite of instruments including the violin, laouto, tsampouna (tsampounofilaka), and the politiki lyra. While traditional versions are played at a measured, slow pace, the dance gained widespread popularity outside of Ikaria through the 1982 recording of 'My love in Ikaria' by Yiannis Parios. This version, composed by Giorgos Konitopoulos, is performed at a significantly faster tempo than the traditional island form, leading to a divergence in performance styles between the diaspora and the island itself. \n\nThe dance is structured in three distinct phases. The first phase consists of slow, walking steps reminiscent of the Sta Tria. The second phase transitions into steps similar to the Issios of Kalymnos. The final phase accelerates into quick, agile movements requiring mobility in both the legs and the torso. A typical sequence begins with a small kick of the left foot, followed by a back step, a light hip movement, and two steps to the right. Because the dance is so central to the island's culture, it is often preceded by 'Ampelokoutsoura,' another traditional Ikarian dance that serves as a variation of the Ikariotikos with its own unique positioning and footwork.",
+  "album_candidates": [
+   {
+    "title": "My love in Ikaria",
+    "artist": "Yiannis Parios",
+    "source": "https://en.wikipedia.org/wiki/Ikariotikos",
+    "verified": false
+   }
+  ],
+  "tier": "content_ready",
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -50,6 +69,201 @@
   "related_slugs": [
    "ballos"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The dance originates from the island of Ikaria in the North Eastern Aegean Sea. Locals refer to the dance as Kariotikos. It is a traditional form that has evolved into various village-specific versions over time.",
+   "how_it_is_danced": "The dance is performed in three parts. It begins with slow walking steps, transitions to steps similar to the Issios of Kalymnos, and concludes with fast steps involving full leg and body mobility. Basic footwork includes a small kick with the left foot, a back step, a light hip movement, and two steps to the right.",
+   "music_and_instruments": "Traditional music for the dance features the violin, laouto, tsampouna (tsampounofilaka), and politiki lyra. Common traditional songs associated with the dance include 'Rachiotikos' and 'Sympethera'.",
+   "costume_and_setting": "The dance is performed at community gatherings including baptisms, weddings, parties, and religious festivals throughout the year.",
+   "occasions_and_meaning": "Music and dance are primary forms of entertainment in Ikaria, serving as a social glue for community celebrations and religious observances.",
+   "notable_figures": "Giorgos Konitopoulos (composer of 'My love in Ikaria') and Yiannis Parios (performer of the 1982 version).",
+   "regional_variants": "Each village in Ikaria has its own version of the dance. 'Ampelokoutsoura' is a related traditional dance from Ikaria that acts as a variation of the Ikariotikos.",
+   "lineage": "The dance is a subclass of Greek folk dance."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Small kick with the left foot",
+    "Back step",
+    "Light hip movement",
+    "Two steps to the right"
+   ],
+   "rhythm": "not described in sources",
+   "formation": "not described in sources",
+   "level_notes": "The dance progresses from slow walking to fast, mobile steps."
+  },
+  "claims": [
+   {
+    "text": "Ikariotikos is a traditional dance and song originating in Ikaria.",
+    "source": "https://en.wikipedia.org/wiki/Ikariotikos"
+   },
+   {
+    "text": "The song 'My love in Ikaria' performed by Yiannis Parios in 1982 is associated with the dance outside of Ikaria.",
+    "source": "https://en.wikipedia.org/wiki/Ikariotikos"
+   },
+   {
+    "text": "The dance typically begins with a small kick, a back step, a hip movement, and two steps to the right.",
+    "source": "https://en.wikipedia.org/wiki/Ikariotikos"
+   },
+   {
+    "text": "The dance is structured in three parts, progressing from slow walking to fast mobility.",
+    "source": "https://en.wikipedia.org/wiki/Ikariotikos"
+   },
+   {
+    "text": "Traditional instruments include the violin, laouto, tsampouna, and politiki lyra.",
+    "source": "https://en.wikipedia.org/wiki/Ikariotikos"
+   },
+   {
+    "text": "Ikarians host various community events throughout the year where the dance is performed.",
+    "source": "https://en.wikipedia.org/wiki/Ikariotikos"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Specific tempo (BPM) for traditional vs. modern versions.",
+   "Detailed arm and hand positioning.",
+   "Specific formation requirements (e.g., hand-holding style details).",
+   "Safety guidelines or specific movements to avoid."
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [
+    "violin",
+    "laouto",
+    "tsampouna",
+    "politiki lyra"
+   ],
+   "vocal_style": "not described in sources",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "festive",
+    "traditional"
+   ],
+   "reference_recordings": [
+    {
+     "title": "My love in Ikaria",
+     "artist": "Yiannis Parios"
+    }
+   ],
+   "sound_description": "Traditional Aegean folk sound featuring string and wind instruments, ranging from slow, steady walking rhythms to fast, energetic tempos."
+  },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "Small kick with the left foot, followed by a back step and a light hip movement, with two steps to the right.",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "Light hip movement and mobility in the body during the final phase.",
+   "formation_and_space": "not described in sources",
+   "partnering": "not described in sources",
+   "tempo_feel": "Starts slow and transitions to a quick pace.",
+   "signature_moves": [],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Rhythm of Ikaria",
+   "logline": "Explore the three-part evolution of the Ikariotikos, from its slow, traditional roots to its fast-paced modern fame.",
+   "beats": [
+    "Introduction to the island of Ikaria and its dance culture.",
+    "The traditional, slow-paced version of the Ikariotikos.",
+    "The role of the violin and tsampouna in the music.",
+    "The transition to the fast-paced version popularized by Yiannis Parios.",
+    "Breakdown of the three-part structural evolution.",
+    "Community context: weddings and religious festivals.",
+    "Village-specific variations and the role of Ampelokoutsoura."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the basic step sequence.",
+     "drills": [
+      "Small left foot kick",
+      "Back step transition",
+      "Hip movement coordination",
+      "Two-step right movement"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Aegean coastline",
+    "Traditional violin and tsampouna",
+    "Community festival circle"
+   ],
+   "instructor_persona": "An Ikarian local familiar with village-specific variations.",
+   "music_cue": "Traditional Ikarian violin melody."
+  },
+  "connections": [
+   {
+    "name": "Ampelokoutsoura",
+    "relation": "variant",
+    "note": "A traditional Ikarian dance that serves as a variation of the Ikariotikos."
+   },
+   {
+    "name": "Sta Tria",
+    "relation": "shares_music",
+    "note": "The first part of the Ikariotikos uses slow walking steps similar to this dance."
+   },
+   {
+    "name": "Issios of Kalymnos",
+    "relation": "shares_music",
+    "note": "The second part of the Ikariotikos uses steps similar to this dance."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-15T07:14:11Z",
+  "qc_score": 9.45
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
  },
  "performances": [
   {
@@ -103,6 +317,15 @@
    }
   }
  ],
- "fingerprint": "c9acfd3d761ab795",
- "updated": "2026-11-28"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 7,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/ikariotikos.json"
+ },
+ "fingerprint": "0991d508f535b478",
+ "updated": "2026-12-15"
 }

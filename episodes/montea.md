@@ -1,8 +1,8 @@
 # Montea — episode pack
 
-*Status: draft · built 2026-12-02 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A grounded Seychellois cultural keeper who emphasizes emotional weight, posture, and the respect of non-contact partnering.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Fire, Goatskin, and the Rhythm of Defiance
 NARRATION: This is Montea. 18th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (zvUlt-Z4Ft0)
 ON SCREEN: Title card: Montea · Seychelles · 18th century to present
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: The dance takes place around an open fire, starting at a moderate tem
 NARRATION: Dancers maintain an upright upper torso while executing foot stamps and rolling their hips.
 NARRATION: Female dancers rhythmically move their skirts.
 NARRATION: Watch for Roulant des hanches, Frappant du pied, Mouvement de jupes.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (zvUlt-Z4Ft0)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Circular gathering centered around a bonfire
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -319,7 +319,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The setting is outdoors centered around a bonfire, historically set in forests at night away from plantations. Female dancers wear long skirts which are actively manipulated and moved during the choreography.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'zvUlt-Z4Ft0', 'checked_by_vision_model': True, 'title': 'Seychelles students learn the Moutya, to revive the traditional dance'}
 Images: 1 licensed — Gerard Larose, Seychelles Tourism Board / Wikimedia Commons / CC BY 4.0 (CC BY 4.0)
 Footage: MISSING
 Motifs: Sparks rising from an outdoor bonfire into the dark forest canopy, Taut dried goatskin pressed briefly near orange embers to tune, Flared skirts rustling just inches away from a dancing partner

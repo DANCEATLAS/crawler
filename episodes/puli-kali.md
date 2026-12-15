@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-15 · judge 9.85 · 12/12 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An experienced sangam lead dancer from Thrissur who balances fierce theatrical characterisation with disciplined community pride.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Stripes, Bells, and the Roar of Thrissur
 NARRATION: This is Puli Kali. Late 18th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (kOfkFELsKlU)
 ON SCREEN: Title card: Puli Kali · India · Late 18th century to present
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: Performers dance through urban streets in processional formation, mov
 NARRATION: The central movement involves dancers bouncing, stalking, and rhythmically shaking their bellies so that the painted tiger faces on their abdomens ripple and appear animated.
 NARRATION: Performers adopt feline body language, imitating prowling beasts, preying on simulated animals, and dodging or clashing with actors dressed as hunters.
 NARRATION: Watch for Belly Shake, Tiger Stalk, Hunt Skirmish.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (kOfkFELsKlU)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Large outdoor street procession that halts periodically for open circular mock-hunts.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -319,7 +319,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'kOfkFELsKlU', 'checked_by_vision_model': True, 'title': 'നമ്മൾ പുലിക്കളിക്ക് ഇറങ്ങിയപ്പോൾ  | Thrissur Pulikali My Dream | M4 Tech |'}
 Images: 6 licensed — Adarsh Padmanabhan / Wikimedia Commons / CC BY 3.0 (CC BY 3.0); Manojk at Malayalam Wikipedia / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Rameshng / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Midhun Subhash / Wikimedia Commons / CC0 (CC0); Ramesh Lalwani / Wikimedia Commons / CC BY 2.0 (CC BY 2.0)
 Footage: File:Pulikkali - പുലിക്കളി.webm — https://upload.wikimedia.org/wikipedia/commons/6/6c/Pulikkali_-_%E0%B4%AA%E0%B5%81%E0%B4%B2%E0%B4%BF%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%B3%E0%B4%BF.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 Motifs: Glossy yellow and black paint drying under morning fans, Heavy leather belts loaded with jingling brass bells, Rippling painted tiger eyes on expanding and contracting bellies, Procession floats surrounded by waving crowds along Swaraj Round

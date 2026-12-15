@@ -1,0 +1,377 @@
+{
+ "slug": "danza-de-tijeras",
+ "name": "Danza de Tijeras",
+ "pack_version": "e2",
+ "built_at": "2026-12-15T07:52:14Z",
+ "researched_at": "2026-12-15T07:21:01Z",
+ "qc_score": 10.0,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A master danzaq or cultural historian from the Ayacucho region.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Danza de Tijeras",
+   "danza de las tijeras",
+   "supaypa wasin tusuq",
+   "galas",
+   "laijas"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Danza de Tijeras",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The atipanakuy competition can last up to ten hours, where dancers test their limits through acrobatics and endurance while wielding two metal blades that represent a pact with Andean spirits.",
+     "This is Danza de Tijeras. Pre-Hispanic to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (2pTBayvt1Yw)",
+     "Title card: Danza de Tijeras · Peru · Pre-Hispanic to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The dance originated with the Chanka people.",
+     "During the colonial period, practitioners were labeled 'supaypa waman' (sons of the devil) and fled to high altitudes.",
+     "They were eventually permitted to return on the condition that they perform for Catholic saints, leading to the current syncretic form."
+    ],
+    "on_screen": [
+     "Map: Peru · South America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The dance is performed during the dry season, coinciding with key agricultural dates.",
+     "It serves as a ritual of community representation, where the dancer acts as a hero for their village.",
+     "It is also a spiritual act, with the dancer's movements believed to communicate with the Pachamama and other Andean spirits.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers perform in a competitive format called atipanakuy.",
+     "The movement involves rhythmic clashing of metal blades, intricate footwork (including dancing on one foot), and high-level acrobatics.",
+     "The sequence progresses from simple marching to complex physical tests, including balancing on church towers and performing feats of endurance.",
+     "Watch for Atipanakuy."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (2pTBayvt1Yw)",
+     "Captions name each signature move as it appears",
+     "Formation: Competitive duel in open spaces like town squares."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The music is provided by a duo of a harpist and a violinist.",
+     "The rhythm and melody change according to the stage of the dance, with major keys used during the day and minor keys at night.",
+     "Listen for the Andean harp, violin.",
+     "The music is driven by the melodic interplay of a harp and violin, shifting between major keys during the day and minor keys at night, punctuated by the rhythmic metallic clashing of the scissors."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Dancers wear costumes decorated with gold stripes, sequins, and small mirrors.",
+     "The setting is typically the town square or church grounds during agricultural and religious festivals.",
+     "Dancers are traditionally forbidden from entering church interiors while wearing their performance attire."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "José María Arguedas, a Peruvian writer, is credited with popularizing the term 'danzante de tijeras' and immortalizing the figure in his 1962 short story 'La agonía de Rasu Ñiti'.",
+     "In Apurímac, the dance is known as Saqras; in Ayacucho, the performer is a danzaq; in Huancavelica, the performer is a Gala.",
+     "The dancers descend from pre-Hispanic tusuq laykas (priests, fortune tellers, and healers)."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Danza de Tijeras is shares region of Huaconada: Both are UNESCO-recognized intangible cultural heritage traditions from Peru.",
+     "Danza de Tijeras is shares region of Huayno: A common musical genre of the Andean region."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "The dance is a ritualistic act of communication with Andean spirits; dancers are prohibited from entering churches while in costume due to historical associations with the devil."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Witness the high-stakes, ten-hour endurance ritual of the Peruvian Andes.",
+     "Sources: 5 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [
+   "Andean harp",
+   "violin"
+  ],
+  "vocal_style": null,
+  "musical_form": null,
+  "mood": [
+   "ritualistic",
+   "intense",
+   "competitive"
+  ],
+  "sound_description": "The music is driven by the melodic interplay of a harp and violin, shifting between major keys during the day and minor keys at night, punctuated by the rhythmic metallic clashing of the scissors.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Danza de Tijeras (Peru). Instruments: Andean harp, violin. Mood: ritualistic, intense, competitive. It should sound like this: The music is driven by the melodic interplay of a harp and violin, shifting between major keys during the day and minor keys at night, punctuated by the rhythmic metallic clashing of the scissors. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "2pTBayvt1Yw",
+   "checked_by_vision_model": true,
+   "title": "Danza de tijera vs  Breakdance"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Dancers wear costumes decorated with gold stripes, sequins, and small mirrors. The setting is typically the town square or church grounds during agricultural and religious festivals. Dancers are traditionally forbidden from entering church interiors while wearing their performance attire.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AHuancavelica%2C_baile_regional.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Huancavelica%2C_baile_regional.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Huancavelica%2C_baile_regional.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Gustavo Madico from Valencia, Spain / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHuancavelica%2C_baile_regional.jpg",
+    "description": "Una de las zonas mas pobres de Perú y Latinoamerica tiene sorprendentemente el record en bailes regionales, este las tijeras, hace pensar que estamos ante acrobatas mas que ante bailarines... Ironico pero hasta los de alli tienen que sudar mas para bailar.\nLicensing\n\nThis file is licensed under the Creative Commons Attribution 2.0 Generic license.\nYou are free:\nto share – to copy, distribute and t"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Polished metal blades",
+   "Mirror-adorned costumes",
+   "Andean mountain landscape"
+  ],
+  "costume_notes": "Dancers wear costumes decorated with gold stripes, sequins, and small mirrors. The setting is typically the town square or church grounds during agricultural and religious festivals. Dancers are traditionally forbidden from entering church interiors while wearing their performance attire.",
+  "setting_notes": "The dance is performed during the dry season, coinciding with key agricultural dates. It serves as a ritual of community representation, where the dancer acts as a hero for their village. It is also a spiritual act, with the dancer's movements believed to communicate with the Pachamama and other Andean spirits.",
+  "map": {
+   "country": "Peru",
+   "region": "South America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "71 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 71,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "deong-ttakki-deongtta-eolssu",
+   "uno dos",
+   "1-2-3-4",
+   "call out strongly to your boys",
+   "count four times slap",
+   "show your muscles eyeball your foe",
+   "stretch one and two",
+   "lift three and four",
+   "shift your weight",
+   "tap body weight tap",
+   "keep it really basic",
+   "lift two three hop"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Danza_de_tijeras",
+  "https://www.wikidata.org/wiki/Q5221455",
+  "https://es.wikipedia.org/wiki/Danza_de_las_tijeras",
+  "https://fr.wikipedia.org/wiki/Danza_de_las_tijeras",
+  "https://pt.wikipedia.org/wiki/Dança_das_tesouras"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "c8f7d8461c5fe095fbd3c22fe2abb7a2b64ed4e252964472b5a3a681c9cc588b",
+ "hero_checked": "pass"
+}

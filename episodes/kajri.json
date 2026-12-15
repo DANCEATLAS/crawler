@@ -2,7 +2,7 @@
  "slug": "kajri",
  "name": "Kajri",
  "pack_version": "e2",
- "built_at": "2026-12-15T05:37:38Z",
+ "built_at": "2026-12-15T07:52:14Z",
  "researched_at": "2026-12-15T03:46:42Z",
  "qc_score": 8.95,
  "status": "draft",
@@ -65,7 +65,7 @@
      "This is Kajri. 19th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (O3OlOa5kSdM)",
      "Title card: Kajri · India · 19th century to present"
     ],
     "music": "theme (30 s)"
@@ -106,7 +106,7 @@
     "duration_s": 75,
     "narration": [],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (O3OlOa5kSdM)",
      "Signature moves — MISSING"
     ],
     "music": "diegetic (the video's own sound), underscore under narration",
@@ -693,7 +693,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "O3OlOa5kSdM",
+   "checked_by_vision_model": true,
+   "title": "#Kajri group dance  (कजरी समूह नृत्य ) this is a folk dance of up and Bihar, #choreo by Manish sir"
+  },
   "wardrobe": {
    "policy": "neutral dress: the sources do not describe the costume yet",
    "dress_the_narrator": false,
@@ -781,7 +785,6 @@
   "meter",
   "instruments",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "posture, arms and hands",
@@ -800,6 +803,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "202e81a7c115192fb70534226693ec47936c5cd3ac329d5e579f4e2b5b1ed989",
- "hero_checked": null
+ "input_fingerprint": "a3443ce47cde90df584dc8e5ecd7cb0e29fe1b2a4fb86f514ac32b6206860188",
+ "hero_checked": "pass"
 }

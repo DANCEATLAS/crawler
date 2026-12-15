@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-15 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; the costume & setting section; notable figures; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; the costume & setting section; notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An encouraging cultural tradition bearer sharing the communal spring rituals of the Mising folk community.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Sowing Seeds in the Assam Valley: The Gumrag Dance
 NARRATION: This is Gumrag. Traditional / Present-day.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (cioN5BKF5gQ)
 ON SCREEN: Title card: Gumrag · India · Traditional / Present-day
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Gumraag Soman.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (cioN5BKF5gQ)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Circle formation starting in private house courtyards and progressing outward toward village fields and rivers.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -287,7 +287,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'cioN5BKF5gQ', 'checked_by_vision_model': True, 'title': 'Gumrag Dance||Mising Dirbi Kebang||Talent Studio'}
 Images: 2 licensed — Nayan j Nath / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Nayan j Nath / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Earthen courtyards outside traditional Mising rural homes., Musicians playing the dhul and gungang mouth instrument., Green Ahu paddy fields bordering riverways in Assam.

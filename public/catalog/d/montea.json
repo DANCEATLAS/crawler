@@ -37,6 +37,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Montea",
   "wikidata_qid": "Q11693803",
   "unesco": true,
+  "hero_video_youtube_id": "zvUlt-Z4Ft0",
+  "video_stack": [
+   {
+    "youtube_id": "zvUlt-Z4Ft0",
+    "role": "hero",
+    "title": "Seychelles students learn the Moutya, to revive the traditional dance",
+    "channel": "CGTN Africa",
+    "hd": true
+   },
+   {
+    "youtube_id": "WlrQZFm6IlI",
+    "role": "rendition",
+    "title": "Ajin montea first dance program",
+    "channel": "VINOD K.S",
+    "hd": false
+   },
+   {
+    "youtube_id": "4fFYdkGRQnE",
+    "role": "rendition",
+    "title": "Seychelles Moutya #creolelanguage #dance #festival",
+    "channel": "Travel and Visit",
+    "hd": true
+   },
+   {
+    "youtube_id": "yaQTc0-A-h8",
+    "role": "rendition",
+    "title": "Creole Evening at Cap Lazare on Mahé | Moutya Dance, Culture & Cuisine",
+    "channel": "Seyvillas, your Seychelles expert",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -63,6 +94,12 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-15T07:38:09Z",
+   "soft_fail": []
+  },
   "tutorials": [
    {
     "youtube_id": "zvUlt-Z4Ft0",
@@ -308,16 +345,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    }
   ],
   "via": {
@@ -414,11 +447,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 6,
+  "gaps": 5,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/montea.json"
  },
- "fingerprint": "8f71364c2b6110ca",
- "updated": "2026-12-02"
+ "fingerprint": "b74a2da43e433e24",
+ "updated": "2026-12-15"
 }

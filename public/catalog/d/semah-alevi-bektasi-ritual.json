@@ -37,6 +37,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Sama_(Sufism)",
   "wikidata_qid": "Q1437738",
   "unesco": true,
+  "hero_video_youtube_id": "e2zsCoNnfg8",
+  "video_stack": [
+   {
+    "youtube_id": "e2zsCoNnfg8",
+    "role": "hero",
+    "title": "Semah, Alevi-Bektaşi ritual",
+    "channel": "UNESCO",
+    "hd": false
+   },
+   {
+    "youtube_id": "QhqOraR2Az8",
+    "role": "rendition",
+    "title": "Uygur Semahı / The Traditional Uyghur Whirling (Sama) Dance",
+    "channel": "Kutalmis Bayraktar",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": true,
@@ -110,6 +127,14 @@
   "sacred_note": "Semah is a sacred ritual service within the Alevi-Bektaşi Cem ceremony. Outsiders should observe with respect and follow local guidance regarding participation and photography.",
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-15T07:36:24Z",
+   "soft_fail": [
+    "hd"
+   ]
+  },
   "related_slugs": [
    "sufi-whirling"
   ]
@@ -281,16 +306,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 5,
   "of": 6,
   "missing": [
    {
     "key": "story",
     "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    }
   ]
  },
@@ -299,11 +320,11 @@
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 7,
+  "gaps": 6,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/semah-alevi-bektasi-ritual.json"
  },
- "fingerprint": "0ae82e2dd5b3633e",
- "updated": "2026-11-24"
+ "fingerprint": "094f4c1600293fb5",
+ "updated": "2026-12-15"
 }

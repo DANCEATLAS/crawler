@@ -1,6 +1,6 @@
 {
  "youtube_id": "auc7f1OPRr0",
- "version": 1,
+ "version": 2,
  "title": "Meet the coach who taught Austin Butler how to dance like Elvis",
  "channel": "TODAY",
  "seconds": 254,
@@ -8,96 +8,12 @@
   {
    "start": 0,
    "end": 254,
-   "status": "read",
-   "reader": "gemini-3.5-flash-lite",
-   "proposed": 6,
-   "outside_the_stretch": 0,
-   "limits": "The stretch does not show detailed full-body warmups or exercises used prior to character work.",
-   "checker": "gemini-3.1-flash-lite",
-   "not_said": 0,
-   "said_otherwise": 0,
+   "status": "no reader",
    "on": "2026-12-15"
   }
  ],
- "moves": [
-  {
-   "t": "1:02",
-   "who": "Polly Bennett",
-   "kind": "studying_the_mover",
-   "says": "The coach explores where the subject is from, upbringing, internal habits, and what they had for free to understand stage presence.",
-   "cue": "",
-   "case": "Elvis",
-   "reader": "gemini-3.5-flash-lite",
-   "checker": "gemini-3.1-flash-lite",
-   "stretch": 0
-  },
-  {
-   "t": "2:04",
-   "who": "Polly Bennett",
-   "kind": "other",
-   "says": "Walking across the room scuffing feet is used to get into the specific character's strut.",
-   "cue": "scuffing your feet",
-   "case": "Bohemian Rhapsody",
-   "reader": "gemini-3.5-flash-lite",
-   "checker": "gemini-3.1-flash-lite",
-   "stretch": 0
-  },
-  {
-   "t": "2:30",
-   "who": "Polly Bennett",
-   "kind": "image_or_cue",
-   "says": "Performers are told to keep their eyes away because crowds are always looking at them.",
-   "cue": "keep your eyes away",
-   "case": "The Crown",
-   "reader": "gemini-3.5-flash-lite",
-   "checker": "gemini-3.1-flash-lite",
-   "stretch": 0
-  },
-  {
-   "t": "2:37",
-   "who": "Polly Bennett",
-   "kind": "where_it_starts",
-   "says": "Signature movement initiates from the knees rather than the hips.",
-   "cue": "",
-   "case": "Elvis",
-   "reader": "gemini-3.5-flash-lite",
-   "checker": "gemini-3.1-flash-lite",
-   "stretch": 0
-  },
-  {
-   "t": "2:46",
-   "who": "Polly Bennett",
-   "kind": "image_or_cue",
-   "says": "To prompt the stance, the coach tells the performer to take their feet apart and turn their knees in.",
-   "cue": "turning your knees in",
-   "case": "Elvis",
-   "reader": "gemini-3.5-flash-lite",
-   "checker": "gemini-3.1-flash-lite",
-   "stretch": 0
-  },
-  {
-   "t": "2:50",
-   "who": "Polly Bennett",
-   "kind": "image_or_cue",
-   "says": "An image of a mosquito on the back of the leg helps the performer adjust their stance.",
-   "cue": "little mosquito on the back of your leg",
-   "case": "Elvis",
-   "reader": "gemini-3.5-flash-lite",
-   "checker": "gemini-3.1-flash-lite",
-   "stretch": 0
-  }
- ],
- "tries": {},
- "read_to": 254,
- "speakers": [
-  {
-   "name": "Polly Bennett",
-   "role": "movement coach"
-  },
-  {
-   "name": "Austin Butler",
-   "role": "actor"
-  }
- ],
- "people_of_the_craft": []
+ "moves": [],
+ "tries": {
+  "0": 0
+ }
 }

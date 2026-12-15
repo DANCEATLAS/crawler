@@ -33,6 +33,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Seungjeonmu",
   "wikidata_qid": "Q7457048",
   "unesco": false,
+  "hero_video_youtube_id": "Iv2Sv1_Tei4",
+  "video_stack": [
+   {
+    "youtube_id": "Iv2Sv1_Tei4",
+    "role": "hero",
+    "title": "한국의명인 승전무 엄옥자 [한국의명인을찾아서 02회] 한국방송통신대학교",
+    "channel": "방송대 지식+",
+    "hd": false
+   },
+   {
+    "youtube_id": "b3l1hWCe5qU",
+    "role": "rendition",
+    "title": "승전무",
+    "channel": "국제무형유산영상페스티벌",
+    "hd": false
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": true,
@@ -48,6 +65,15 @@
   "sacred_note": "As a ritual dance intended to invoke victory and honor historical figures, it should be approached with solemnity and respect for its cultural and memorial significance.",
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_qc": {
+   "verdict": "fail",
+   "checked_at": "2026-12-15T07:38:31Z",
+   "soft_fail": [
+    "hd",
+    "not_talking_head"
+   ]
+  },
   "related_slugs": [
    "mugo",
    "geommu"
@@ -181,6 +207,6 @@
   "polished": false,
   "file": "episodes/seungjeonmu.json"
  },
- "fingerprint": "33f56388ba89b91b",
- "updated": "2026-11-25"
+ "fingerprint": "e742ac3a23e23589",
+ "updated": "2026-12-15"
 }

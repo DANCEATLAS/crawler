@@ -1,13 +1,81 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "sinuous arm movements",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "solo or non-contact pair",
+      "hips_and_torso": "fluid hip undulations and shoulder shimmies",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "non-contact",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Fluid, snake-like movement of the hips.",
+          "name": "Hip undulation"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "violin",
+        "bouzouki",
+        "outi",
+        "kanonaki",
+        "sandouri",
+        "defi",
+        "zilia"
+      ],
+      "meter": "8/4 or 2/4",
+      "mood_keywords": [
+        "melancholic",
+        "sensual",
+        "celebratory"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "8/4 arranged as 3/3/2 eighth-notes followed by 2/2/2/xx or 2/2/x1/1x",
+      "sound_description": "A rhythm characterized by even-metered pulses, often featuring a melancholic, slow-tempo style reminiscent of Smyrna-style Rebetiko.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Improvisational hip undulations",
+        "Shoulder shimmies",
+        "Sinuous arm movements"
+      ],
+      "formation": "Solo or non-contact pair",
+      "level_notes": "Improvisational; no fixed steps.",
+      "rhythm": "8/4 or 2/4"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "532181e5755751b6d42b76c56e07a4f4762ca1d927f18740914153272df23aa0",
+  "fingerprint": "7d82b585a0a99ac4871acb3539bda94d061078474eac03b106b63bc037079934",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +83,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: footwork, posture, what_to_avoid",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -46,7 +112,7 @@
   "music_options": [],
   "name": "Tsifteteli",
   "open_questions": [],
-  "research_file": null,
+  "research_file": "research_results/tsifteteli.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +124,9 @@
   "slug": "tsifteteli",
   "sources": [
     "https://en.wikipedia.org/wiki/Tsifteteli",
-    "https://folkdancefootnotes.org/dance/a-real-folk-dance-what-is-it/about/tsifteteli-ciftetelli-l-greek-turkish/"
+    "https://www.wikidata.org/wiki/Q1422125",
+    "https://fr.wikipedia.org/wiki/Tsifteteli",
+    "https://de.wikipedia.org/wiki/Tsifteteli"
   ],
   "state": "researching",
   "video_evidence": []

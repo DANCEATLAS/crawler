@@ -1,18 +1,20 @@
 {
  "contract": "da_dance_v1",
  "slug": "merengue-tipico",
- "name": "Merengue tipico",
- "state": "listed",
+ "name": "Merengue típico",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "DO"
  ],
  "card": {
   "slug": "merengue-tipico",
-  "name": "Merengue tipico",
+  "name": "Merengue típico",
   "country": "Dominican Republic",
   "country_code": "DO",
+  "flag_emoji": "🇩🇴",
   "region": "Caribbean",
+  "family": "folk-circle",
   "era": "Oldest style of merengue; dates to the 1840s-1850s",
   "tagline": "The oldest, accordion-led Cibao style of merengue.",
   "profile": "Merengue tipico (also merengue cibaeno, colloquially perico ripiao) is the oldest surviving style of merengue, originating in the rural Cibao around Santiago in the mid-19th century. Early ensembles used strings, but two-row diatonic button accordions replaced them when Germans arrived in the 1880s via the tobacco trade, joined by guira, tambora and (historically) the marimba box bass, later electric bass, saxophone and congas. It is fast (2/4), with rhythms including merengue derecho and pambiche, and a climactic improvisational jaleo/mambo section - the 'country music' of the DR (English Wikipedia; Smithsonian Folkways).",
@@ -30,7 +32,9 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Merengue_t%C3%ADpico",
-   "https://folkways.si.edu/la-india-canela/merengue-tipico-from-the-dominican-republic/caribbean-latin-world/music/album/smithsonian"
+   "https://folkways.si.edu/la-india-canela/merengue-tipico-from-the-dominican-republic/caribbean-latin-world/music/album/smithsonian",
+   "https://www.wikidata.org/wiki/Q6819034",
+   "https://es.wikipedia.org/wiki/Merengue_típico"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Merengue_t%C3%ADpico",
   "wikidata_qid": "Q6819034",
@@ -46,6 +50,34 @@
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.4,
+  "last_researched_at": "2026-12-15T07:12:46Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Merengue típico is the foundational style of Dominican merengue, with origins tracing back to the 1850s in the rural city of Navarrete, located in the northern Cibao valley. Early iterations of the music relied on stringed instruments, but the arrival of German traders in the 1880s introduced the two-row diatonic button accordion, which quickly became the genre's primary melodic voice. Historically, the ensemble included the marímbula, a bass lamellophone, which was later replaced by the electric bass in the 1970s and 1980s. The music is traditionally supported by the güira, a metal scraper, and the tambora, a double-headed drum.\n\nThroughout the early 20th century, the music faced significant social resistance; moralists labeled it 'lascivious' and attempted to ban the dance. Despite this, the music persisted, eventually gaining national status under the regime of Rafael Trujillo, who utilized accordionists during his political campaigns. Following Trujillo's assassination, the genre underwent rapid evolution. Musicians like Tatico Henríquez and El Ciego de Nagua pushed the tempo and technical complexity, while the 1990s saw the introduction of 'merengue con mambo'—a style popularized by Agapito Pascual that features hard-driving, repetitive riffs from the accordion and saxophone.\n\nToday, the genre is a vibrant, evolving tradition. The tempo, which historically ranged between 130 and 140 beats per minute, is frequently accelerated to between 160 and 190 beats per minute in contemporary performances. The dance itself encompasses several distinct rhythmic feels, including the straight-ahead merengue derecho and the more syncopated, complex pambiche, which is said to have emerged during the American occupation of the Dominican Republic between 1916 and 1924. While the paseo—a slow, introductory promenade—was once a standard part of the dance, it is now largely reserved for folkloric presentations. The tradition continues to thrive through a new generation of artists who blend the classic accordion sound with modern influences like reggaeton and rap, ensuring its relevance in both the Dominican Republic and the global diaspora.",
+  "album_candidates": [
+   {
+    "title": "La Vieja y su Pipa",
+    "artist": "Agapito Pascual",
+    "source": "https://en.wikipedia.org/wiki/Merengue_t%C3%ADpico",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Dominican_Republic_Merengue_Music.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Dominican_Republic_Merengue_Music.jpg/1280px-Dominican_Republic_Merengue_Music.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2288,
+    "height": 1712,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "https://www.flickr.com/photos/ken_mayer/ / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADominican_Republic_Merengue_Music.jpg",
+    "description": "Dominican Republic merengue tipico band. Merengue music in Santiago de los Caballeros."
+   }
+  ],
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_weak",
   "hero_qc": {
    "verdict": "pass",
@@ -59,6 +91,198 @@
    "pambiche",
    "pripri"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The genre emerged in the 1850s in the Cibao region. Originally played with strings, it adopted the German accordion in the 1880s. It was once considered immoral and associated with bordellos, but became a national symbol under the Trujillo regime.",
+   "how_it_is_danced": "The dance involves couples moving to fast, march-like rhythms. It includes the merengue derecho (straight) and the more syncopated pambiche. Technique not described in sources.",
+   "music_and_instruments": "The core ensemble includes a two-row diatonic button accordion, güira (metal scraper), and tambora (drum). Modern ensembles add electric bass, saxophone, congas, and sometimes timbales or a foot-pedal bass drum.",
+   "costume_and_setting": "not described in sources",
+   "occasions_and_meaning": "Once a rural, informal dance, it is now a staple of Dominican social life and a significant cultural export in the United States. It is performed in both casual and formal settings.",
+   "notable_figures": "Nico Lora, Tatico Henríquez, El Ciego de Nagua, Agapito Pascual, El Prodigio, Geovanny Polanco, and Rafaelito Román.",
+   "regional_variants": "The primary variant is 'merengue con mambo', which emphasizes heavy, repetitive riffs. Pambiche is a distinct, syncopated rhythmic variant.",
+   "lineage": "It is the oldest style of merengue, predating the orchestral merengue styles."
+  },
+  "teaching": {
+   "basic_steps": [
+    "not described in sources"
+   ],
+   "rhythm": "2/4 meter with varying syncopation depending on the rhythm (derecho vs. pambiche).",
+   "formation": "Couples.",
+   "level_notes": "not described in sources"
+  },
+  "claims": [
+   {
+    "text": "Merengue típico is the oldest style of merengue still performed today, with origins dating back to the 1850s.",
+    "source": "https://en.wikipedia.org/wiki/Merengue_t%C3%ADpico"
+   },
+   {
+    "text": "The genre originated in the rural city of Navarrete in the Cibao region.",
+    "source": "https://en.wikipedia.org/wiki/Merengue_t%C3%ADpico"
+   },
+   {
+    "text": "German traders introduced the two-row diatonic button accordion to the island in the 1880s.",
+    "source": "https://en.wikipedia.org/wiki/Merengue_t%C3%ADpico"
+   },
+   {
+    "text": "The name 'perico ripiao' is said to have originated from a bordello in Santiago.",
+    "source": "https://en.wikipedia.org/wiki/Merengue_t%C3%ADpico"
+   },
+   {
+    "text": "Rafael Trujillo ensured that merengue was embraced as a national music.",
+    "source": "https://en.wikipedia.org/wiki/Merengue_t%C3%ADpico"
+   },
+   {
+    "text": "The tempo of the music has increased from 130–140 bpm to 160–190 bpm in modern times.",
+    "source": "https://en.wikipedia.org/wiki/Merengue_t%C3%ADpico"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Dominican Republic Merengue Music.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Dominican_Republic_Merengue_Music.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Dominican_Republic_Merengue_Music.jpg/1280px-Dominican_Republic_Merengue_Music.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2288,
+    "height": 1712,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "https://www.flickr.com/photos/ken_mayer/",
+    "description": "Dominican Republic merengue tipico band. Merengue music in Santiago de los Caballeros.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADominican_Republic_Merengue_Music.jpg",
+    "attribution": "https://www.flickr.com/photos/ken_mayer/ / Wikimedia Commons / CC BY 2.0"
+   }
+  ],
+  "gaps": [
+   "Specific dance steps and footwork patterns are not described in the sources.",
+   "Specific pedagogical methods for teaching the dance are not described.",
+   "Costume and setting details are not described."
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "130–190",
+   "meter": "2/4",
+   "rhythm_pattern": "Straight-ahead march-like rhythm (derecho) or syncopated (pambiche).",
+   "instruments": [
+    "two-row diatonic button accordion",
+    "güira",
+    "tambora",
+    "electric bass",
+    "saxophone",
+    "congas"
+   ],
+   "vocal_style": "not described in sources",
+   "musical_form": "Includes a mambo section with repetitive riffs.",
+   "mood_keywords": [
+    "fast",
+    "energetic",
+    "syncopated"
+   ],
+   "reference_recordings": [
+    {
+     "title": "La Vieja y su Pipa",
+     "artist": "Agapito Pascual"
+    }
+   ],
+   "sound_description": "A high-energy, accordion-driven sound characterized by the metallic rasp of the güira, the deep thrum of the tambora, and driving bass lines."
+  },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "not described in sources",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Couples.",
+   "partnering": "Couples.",
+   "tempo_feel": "Fast, march-like.",
+   "signature_moves": [],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Ripped Parrot: The Story of Merengue Típico",
+   "logline": "Discover the rural, accordion-led roots of the Dominican Republic's most enduring dance.",
+   "beats": [
+    "Introduction to the Cibao valley and the origins of the accordion in the 1880s.",
+    "The transition from string instruments to the modern típico ensemble.",
+    "The social history of the dance, from 'immoral' bordello music to national symbol.",
+    "The evolution of rhythm: comparing merengue derecho and the syncopated pambiche.",
+    "The 1980s shift: how migration to New York transformed the sound.",
+    "The 'mambo' revolution of the 1990s and the modern, high-tempo style."
+   ],
+   "lesson_ladder": [],
+   "visual_motifs": [
+    "Two-row diatonic button accordion",
+    "Metal güira scraper",
+    "Tambora drum",
+    "Cibao valley landscape"
+   ],
+   "instructor_persona": "A local musician from the Cibao region.",
+   "music_cue": "A classic perico ripiao track featuring a prominent accordion lead."
+  },
+  "connections": [
+   {
+    "name": "merengue (de orquesta)",
+    "relation": "sibling",
+    "note": "The orchestral, modernized version of the genre."
+   },
+   {
+    "name": "pambiche",
+    "relation": "variant",
+    "note": "A syncopated rhythmic style of merengue típico."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-15T07:12:46Z",
+  "qc_score": 9.4
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   }
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "study_video": "performance"
+  }
  },
  "performances": [
   {
@@ -111,6 +335,15 @@
    }
   }
  ],
- "fingerprint": "e0cb02236fed3e4a",
- "updated": "2026-11-30"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 9,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/merengue-tipico.json"
+ },
+ "fingerprint": "31756af1527c00e1",
+ "updated": "2026-12-15"
 }

@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-15 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A refined but accessible dance historian who emphasizes elegance and social etiquette.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Dance That Conquered Paris
 NARRATION: This is Tango Liso. 1905-1910.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (sh80JwnnC6s)
 ON SCREEN: Title card: Tango Liso · Argentina · 1905-1910
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: The dance is characterized by a smooth, simplified choreography that 
 NARRATION: Dancers maintain a vertical torso and keep their feet flush to the ground, avoiding the heel-stamping of earlier styles.
 NARRATION: The movement involves a cycle between close and open embrace, with the couple remaining offset to their right.
 NARRATION: Watch for Caminada, Ochos.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (sh80JwnnC6s)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Couples remain offset to their right; movement is often rotary to accommodate crowded dance floors.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -330,7 +330,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The dance was born in the 'arrabales' (outskirt districts) and moved into small, centrally located dance halls in Buenos Aires. These settings were often over-crowded, which dictated the compact, rotary nature of the dance. The atmosphere was more 'genteel' than the earlier rowdy settings, reflecting the aspirations of the Italian immigrant clientele who frequented these academies.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'sh80JwnnC6s', 'checked_by_vision_model': True, 'title': 'Evolution of tango liso'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Cramped, dimly lit dance halls, Feet gliding smoothly across a wooden floor, The contrast between vertical posture and the 'fatigued' movement style, Vintage Parisian dance academy posters
@@ -340,7 +340,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 36 tutorial(s) of the ballroom-partner family studied · videos studied: 36
+Source: 37 tutorial(s) of the ballroom-partner family studied · videos studied: 37
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
 Cues: slow slow quick quick; side step; side; side close side; side together side; triple step; heel heel ball ball flat; side together; gentlemen left lady right; step point step point; slow quick quick slow; rock step

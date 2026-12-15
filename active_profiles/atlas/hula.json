@@ -1,13 +1,85 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Fluid gestures representing nature (swaying trees, waves) and emotions.",
+      "difficulty": "intermediate",
+      "footwork": "Basic library includes kāholo, kaʻo, kāwelu, hela, ʻuwehe, and ʻami.",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "Hip movements are central to the dance, often coordinated with footwork.",
+      "levels_and_jumps": "Performed in noho (seated) or luna (standing) positions.",
+      "partnering": "not described in sources",
+      "posture": "Grounded, often with bent knees (ʻai haʻa).",
+      "signature_moves": [
+        {
+          "description": "A basic step in the hula library.",
+          "name": "kāholo"
+        },
+        {
+          "description": "A basic step in the hula library.",
+          "name": "ʻuwehe"
+        },
+        {
+          "description": "A basic step in the hula library.",
+          "name": "ʻami"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "Errors in sacred hula are considered disrespectful and unlucky."
+    },
+    "music_profile": {
+      "instruments": [
+        "ipu",
+        "pahu",
+        "pūniu",
+        "ʻiliʻili",
+        "ʻulīʻulī",
+        "pūʻili",
+        "kālaʻau",
+        "ukulele",
+        "guitar",
+        "steel guitar",
+        "bass"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "solemn",
+        "sacred",
+        "frivolous",
+        "expressive"
+      ],
+      "musical_form": "Strophic text format, often separated into stanzas with rhythmic interludes.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Kahiko uses non-metered chant or percussion-driven rhythms; ʻauana uses melodic song with Western-influenced harmonic structures.",
+      "sound_description": "Kahiko is defined by the resonant, earthy thud of gourd and sharkskin drums paired with powerful, sustained chanting. ʻAuana is characterized by the bright, rhythmic strumming of the ukulele and the melodic, harmonic accompaniment of acoustic strings.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Oli (chant) with 43 distinct voice qualities; ʻauana uses melodic singing in a major scale."
+    },
+    "teaching": {
+      "basic_steps": [
+        "kāholo",
+        "kaʻo",
+        "kāwelu",
+        "hela",
+        "ʻuwehe",
+        "ʻami"
+      ],
+      "formation": "Usually performed in a hālau (school) setting, often in groups.",
+      "level_notes": "Beginners start by learning basic footwork and hand gestures under the guidance of a kumu hula.",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "8740ce9042036332be1957db03ca7d2dafd699d23ce493f3a4725a84461fc023",
+  "fingerprint": "b126b45c8406eca78bdf136ffe67344c6ad8965a85d82e18b2b21ef1ef2bd4d4",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +87,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: formation_and_space",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific, standardized counts for the basic hula steps like kāholo and ʻuwehe? Evidence needed: Instructional manuals from established hālau."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +117,18 @@
   ],
   "music_options": [],
   "name": "Hula",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "bcd73a24a3e6bf2c",
+      "next_evidence": "Instructional manuals from established hālau.",
+      "question": "What are the specific, standardized counts for the basic hula steps like kāholo and ʻuwehe?",
+      "source": "https://en.wikipedia.org/wiki/Hula",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate technical instruction for learners."
+    }
+  ],
+  "research_file": "research_results/hula.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +140,12 @@
   "slug": "hula",
   "sources": [
     "https://en.wikipedia.org/wiki/Hula",
-    "https://kaimi.org/education/the-hula/"
+    "https://www.wikidata.org/wiki/Q866636",
+    "https://es.wikipedia.org/wiki/Hula_(danza)",
+    "https://fr.wikipedia.org/wiki/Hula",
+    "https://pt.wikipedia.org/wiki/Hula",
+    "https://de.wikipedia.org/wiki/Hula_(Tanz)"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

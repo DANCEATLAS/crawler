@@ -39,6 +39,30 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Twist_(dance)",
   "wikidata_qid": "Q387916",
   "unesco": false,
+  "hero_video_youtube_id": "ofBp0Mvt3S8",
+  "video_stack": [
+   {
+    "youtube_id": "ofBp0Mvt3S8",
+    "role": "hero",
+    "title": "RTSF 2019 – Stephen & Chanzie – Twisting The Night Away",
+    "channel": "RockThatSwing",
+    "hd": true
+   },
+   {
+    "youtube_id": "-FeA82Ql-Jo",
+    "role": "rendition",
+    "title": "Alex and Neil Jive to 'Let's Twist Again' - Week 8 | BBC Strictly 2019",
+    "channel": "BBC Strictly Come Dancing",
+    "hd": true
+   },
+   {
+    "youtube_id": "ETX03Zjtarc",
+    "role": "rendition",
+    "title": "Dance Demonstration of The Twist (1961)",
+    "channel": "vintage video clips",
+    "hd": false
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -87,6 +111,12 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-15T07:38:53Z",
+   "soft_fail": []
+  },
   "tutorials": [
    {
     "youtube_id": "XGGm3QK0OWQ",
@@ -402,16 +432,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    }
   ],
   "via": {
@@ -472,11 +498,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 2,
+  "gaps": 1,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/twist-dance.json"
  },
- "fingerprint": "ddae227aa8fbb4db",
- "updated": "2026-12-14"
+ "fingerprint": "adfc8511c0446653",
+ "updated": "2026-12-15"
 }

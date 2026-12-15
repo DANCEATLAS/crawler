@@ -1,13 +1,97 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "complex ornamental steps"
+        ],
+        "counts": "Simple 1-2-3 walking rhythm.",
+        "duration_minutes": "3",
+        "game_version": "Follow-the-leader circle game mimicking the 'swaying grain'."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "deep knee bends",
+          "rapid turns"
+        ],
+        "counts": "Simplified 1-2-3 counts.",
+        "seated_version": "Perform arm movements and torso rotations while seated.",
+        "standing_version": "Use a chair for balance while practicing the triple-meter step.",
+        "tempo_and_range": "Reduced tempo to emphasize the lyrical nature."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Extended diagonally down to the sides or placed on the front part of the hip with straight wrists.",
+      "difficulty": "beginner",
+      "footwork": "Small, flat steps; toes placed on the floor first before the rest of the foot.",
+      "formation_and_space": "Couples whirling along a circle.",
+      "hips_and_torso": "Upright and steady.",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Close and open positions; man leads, woman adapts to his steps.",
+      "posture": "Head and torso uplifted, shoulders down, knees relaxed.",
+      "signature_moves": [
+        {
+          "description": "Turns to the left.",
+          "name": "Ksebka"
+        },
+        {
+          "description": "Turns to the right.",
+          "name": "Odsibka"
+        }
+      ],
+      "tempo_feel": "Smooth, flowing, and rubato.",
+      "what_to_avoid": "Do not repeat ornamental steps too many times in a sixteen-measure phrase."
+    },
+    "music_profile": {
+      "instruments": [
+        "violin",
+        "basy",
+        "clarinet",
+        "bębenek",
+        "dudy"
+      ],
+      "meter": "Triple meter",
+      "mood_keywords": [
+        "sentimental",
+        "melancholic",
+        "lyrical"
+      ],
+      "musical_form": "Two mazur symmetrical four-measure phrases",
+      "reference_recordings": [
+        {
+          "artist": "Fryderyk Chopin",
+          "title": "Mazurka in A minor, Op. 68 No. 2"
+        },
+        {
+          "artist": "Henryk Wieniawski",
+          "title": "Kujawiak in A minor"
+        }
+      ],
+      "rhythm_pattern": "Mazurka rhythm with rubato",
+      "sound_description": "A minor-key, triple-meter melody featuring plaintive minor thirds and a flexible, rubato tempo that creates a sense of unending suspense.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Walk gracefully in a triple-meter rhythm on slightly bent knees.",
+        "Place toes on the floor first before the rest of the foot.",
+        "Rotate in a circle with a partner using smooth, flowing turns."
+      ],
+      "formation": "Couples moving in a circle.",
+      "level_notes": "Focus on maintaining an upright torso and relaxed shoulders while keeping knees slightly bent.",
+      "rhythm": "Triple meter with rubato tempo."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "da8b623a38a67e1a14d913d5e6863c2e08deae2b7a2a074246049e80bf15b022",
+  "fingerprint": "d9f7ca4e57f74609f4c1cdd4222d0e9ece94f64745a7e7871645a8801fc9dd98",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +99,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific pedagogical methods for teaching the 'rubato' feel to beginners? Evidence needed: Instructional manuals for Polish folk dance."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +127,18 @@
   ],
   "music_options": [],
   "name": "Kujawiak",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "8f0022628c60b13a",
+      "next_evidence": "Instructional manuals for Polish folk dance.",
+      "question": "What are the specific pedagogical methods for teaching the 'rubato' feel to beginners?",
+      "source": "https://en.wikipedia.org/wiki/Kujawiak",
+      "status": "candidate_unreviewed",
+      "why_needed": "The rubato is essential to the dance's character, but difficult to teach without specific exercises."
+    }
+  ],
+  "research_file": "research_results/kujawiak.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -56,7 +148,11 @@
     "session_modes": []
   },
   "slug": "kujawiak",
-  "sources": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kujawiak",
+    "https://www.wikidata.org/wiki/Q2360319",
+    "https://it.wikipedia.org/wiki/Kujawiak"
+  ],
   "state": "researching",
   "video_evidence": []
 }

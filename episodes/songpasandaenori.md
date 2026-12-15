@@ -2,7 +2,7 @@
 
 *Status: withheld-chapters · built 2026-12-15 · judge 9.85 · 9/9 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; the music & instruments section; notable figures
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; the music & instruments section; notable figures
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An elder master from the Seoul Nori Madang preservation group, carrying the dignity of community ritual and sharp comic stagecraft.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Masks of the Marketplace
 NARRATION: This is Songpasandaenori. 19th century.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (cxBiM3hGHzU)
 ON SCREEN: Title card: Songpasandaenori · South Korea · 19th century
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Sangjwachumnori entrance, Aesadangbuknori.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (cxBiM3hGHzU)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Circular town procession following the yeonggi flag, moving to a circular open-air madang stage
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -99,7 +99,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'cxBiM3hGHzU', 'checked_by_vision_model': True, 'title': "[박물관문화향연] 2015.7.4 '송파산대놀이'"}
 Images: 0 licensed
 Footage: MISSING
 Motifs: The painted expressions of the 33 masks laid in sequence on the altar table, The flapping yeonggi flag leading costumed actors through crowds, Poured ceremonial bowls of alcohol during the seomakgosa rite, The open circle of the Seoul Nori Madang arena by the water

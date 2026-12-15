@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-15 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A knowledgeable Montevidean tango historian and milonguero guide.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Afro-Montevidean Roots of Tango
 NARRATION: This is Uruguayan tango. Late 19th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (l2OvrR5myFQ)
 ON SCREEN: Title card: Uruguayan tango · Uruguay · Late 19th century to present
 MUSIC: theme (30 s)
 
@@ -32,7 +32,7 @@ ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (l2OvrR5myFQ)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Partnered social dance, originating in public halls and warehouses.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -283,7 +283,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Historic dance venues included public warehouses such as the San Felipe Academy in Montevideo. Today, performance and practice occur in cultural sites, public plazas like the Torre Telecomunicaciones, and specialized venues such as the Tango Museum of Montevideo located inside Palacio Salvo.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'l2OvrR5myFQ', 'checked_by_vision_model': True, 'title': 'La Cumparsita, el tango uruguayo que conquistó al mundo 🎶.'}
 Images: 1 licensed — Coquimbo58 / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Palacio Salvo exterior and interior museum space, Historic Montevideo harbor and warehouse landscapes, Sheet music and archival records of Gerardo Matos Rodríguez
@@ -293,7 +293,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 36 tutorial(s) of the ballroom-partner family studied · videos studied: 36
+Source: 37 tutorial(s) of the ballroom-partner family studied · videos studied: 37
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
 Cues: slow slow quick quick; side step; side; side close side; side together side; triple step; heel heel ball ball flat; side together; gentlemen left lady right; step point step point; slow quick quick slow; rock step

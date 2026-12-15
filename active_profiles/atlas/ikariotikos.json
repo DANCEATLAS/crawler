@@ -1,13 +1,78 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "Small kick with the left foot, followed by a back step and a light hip movement, with two steps to the right.",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "Light hip movement and mobility in the body during the final phase.",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "Starts slow and transitions to a quick pace.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "violin",
+        "laouto",
+        "tsampouna",
+        "politiki lyra"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "festive",
+        "traditional"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [
+        {
+          "artist": "Yiannis Parios",
+          "title": "My love in Ikaria"
+        }
+      ],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Traditional Aegean folk sound featuring string and wind instruments, ranging from slow, steady walking rhythms to fast, energetic tempos.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Small kick with the left foot",
+        "Back step",
+        "Light hip movement",
+        "Two steps to the right"
+      ],
+      "formation": "not described in sources",
+      "level_notes": "The dance progresses from slow walking to fast, mobile steps.",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "7a65956f610b7e603d31ae335de8d9c593456f4a48241ae417c8405e53c06efe",
+  "fingerprint": "e372664efc65647621f8358aca7edc7d2211a64bc31975ac109f597a0cd2fbda",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +80,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: posture, formation_and_space, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -46,7 +110,7 @@
   "music_options": [],
   "name": "Ikariotikos",
   "open_questions": [],
-  "research_file": null,
+  "research_file": "research_results/ikariotikos.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +122,7 @@
   "slug": "ikariotikos",
   "sources": [
     "https://en.wikipedia.org/wiki/Ikariotikos",
-    "https://www.researchgate.net/publication/297563819"
+    "https://www.wikidata.org/wiki/Q3561187"
   ],
   "state": "researching",
   "video_evidence": []

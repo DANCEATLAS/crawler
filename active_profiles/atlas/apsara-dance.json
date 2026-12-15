@@ -1,13 +1,64 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "Not derivable yet",
+        "duration_minutes": "Not derivable yet",
+        "game_version": "Not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "Not derivable yet",
+        "seated_version": "Not derivable yet",
+        "standing_version": "Not derivable yet",
+        "tempo_and_range": "Not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Graceful, sinuous gestures.",
+      "difficulty": "not described in sources",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Pinpeat orchestra"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "3c8d4e8e3e312d5f7513ea6ddb70c757491a4e8a74a7304dd96795ce58a75da6",
+  "fingerprint": "e4fa6f73e9f1da511dcdadda23b26674f5a9bf694314dfcd7bfba6d1411d6494",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +66,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
       "movement: footwork, posture, formation_and_space, what_to_avoid",
       "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific counts or rhythmic cycles used in the 'Deum Chheung' song? Evidence needed: Musicological study of the Pinpeat orchestra."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +96,18 @@
   ],
   "music_options": [],
   "name": "Apsara Dance",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "987357fa53f07bee",
+      "next_evidence": "Musicological study of the Pinpeat orchestra.",
+      "question": "What are the specific counts or rhythmic cycles used in the 'Deum Chheung' song?",
+      "source": "https://en.wikipedia.org/wiki/Apsara_Dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Needed for accurate musical reconstruction and teaching."
+    }
+  ],
+  "research_file": "research_results/apsara-dance.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +118,9 @@
   },
   "slug": "apsara-dance",
   "sources": [
-    "https://en.wikipedia.org/wiki/Royal_Ballet_of_Cambodia",
-    "https://ich.unesco.org/en/RL/royal-ballet-of-cambodia-00060"
+    "https://en.wikipedia.org/wiki/Apsara_Dance",
+    "https://www.wikidata.org/wiki/Q7340705"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

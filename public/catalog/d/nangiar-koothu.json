@@ -34,6 +34,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Nangiar_koothu",
   "wikidata_qid": "Q6963515",
   "unesco": false,
+  "hero_video_youtube_id": "Kac3KELlXyk",
+  "video_stack": [
+   {
+    "youtube_id": "Kac3KELlXyk",
+    "role": "hero",
+    "title": "Usha Nangiar  Nangiar koothu performance in Geethopadesam story",
+    "channel": "asianetnews",
+    "hd": false
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": true,
@@ -106,6 +116,12 @@
   "sacred_note": "Traditionally performed in temple contexts; performers and audience should observe the decorum appropriate to a sacred Sanskrit drama tradition.",
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-15T07:38:14Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "chakyar-koothu"
   ]
@@ -280,16 +296,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 5,
   "of": 6,
   "missing": [
    {
     "key": "story",
     "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    }
   ]
  },
@@ -298,11 +310,11 @@
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 8,
+  "gaps": 7,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/nangiar-koothu.json"
  },
- "fingerprint": "fdea1e524a548f3c",
- "updated": "2026-12-14"
+ "fingerprint": "8f96cb64004393cc",
+ "updated": "2026-12-15"
 }

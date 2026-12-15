@@ -33,6 +33,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Yumsharol_Jagoi",
   "wikidata_qid": "Q135092634",
   "unesco": false,
+  "hero_video_youtube_id": "P64DTpdwZfE",
+  "video_stack": [
+   {
+    "youtube_id": "P64DTpdwZfE",
+    "role": "hero",
+    "title": "Yumsharol jagoi(30th august 2026)",
+    "channel": "Bidyaluxmi Kshetrimayum",
+    "hd": true
+   },
+   {
+    "youtube_id": "l85ymxpH7e8",
+    "role": "rendition",
+    "title": "Yumsharol Jagoi (ULESCO)",
+    "channel": "nicky sairem",
+    "hd": false
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": true,
@@ -138,6 +155,12 @@
   "sacred_note": "The dance is an important part of the Lai Haraoba festival, which celebrates Meitei gods and the creation of the world.",
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-15T07:39:09Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "khamba-thoibi-jagoi"
   ]
@@ -345,16 +368,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 5,
   "of": 6,
   "missing": [
    {
     "key": "story",
     "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    }
   ]
  },
@@ -363,11 +382,11 @@
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 9,
+  "gaps": 8,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/yumsharol-jagoi.json"
  },
- "fingerprint": "07100ec0a4f5481d",
- "updated": "2026-11-21"
+ "fingerprint": "793cdaa8e5c3c054",
+ "updated": "2026-12-15"
 }

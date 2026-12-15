@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "dasakathia",
  "name": "Dasakathia",
- "state": "teaching_withheld",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -33,13 +33,34 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Dasakathia",
   "wikidata_qid": "Q15724280",
   "unesco": false,
-  "hero_video_youtube_id": "k9k4cKkwaTc",
+  "hero_video_youtube_id": "FpdBGAmJzDg",
   "video_stack": [
    {
-    "youtube_id": "k9k4cKkwaTc",
+    "youtube_id": "FpdBGAmJzDg",
     "role": "hero",
-    "title": "DASAKATHIA || ବିଷୟ- ରତ୍ନାବତୀ ବିବାହ || December 10, 2019 || MBCTv",
-    "channel": "MBC TV",
+    "title": "sekhar ...sudam ...dasakathia  .Phulta .ganjam",
+    "channel": "beat busters dance crew ",
+    "hd": true
+   },
+   {
+    "youtube_id": "aBKyl-Cg6nU",
+    "role": "rendition",
+    "title": "Dasakathia Performance Traditional Odisha Art and Music form",
+    "channel": "India Amazing",
+    "hd": true
+   },
+   {
+    "youtube_id": "Rt3Rhx-F-tA",
+    "role": "rendition",
+    "title": "odia Dasakathia nurtya | Odisha sankruti",
+    "channel": "New Smart India",
+    "hd": true
+   },
+   {
+    "youtube_id": "atZV78coFPg",
+    "role": "rendition",
+    "title": "TITIGAON DASAKATHIA NATCHA GHANEAI NUAGADA TO SURANGI 🙏🙏🙏🙏🙏",
+    "channel": "sanjaya kumar sahu",
     "hd": true
    }
   ],
@@ -93,10 +114,10 @@
   "sacred_note": "Performers describe themselves as devotees of Lord Shiva and the performance often begins with or centers on religious ballads dedicated to him.",
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_small",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-14T03:22:23Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-15T07:31:43Z",
    "soft_fail": []
   },
   "related_slugs": [
@@ -254,25 +275,19 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
-  "of": 6,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ]
+  "have": 6,
+  "of": 6
  },
  "teaching_withheld": "Performers describe themselves as devotees of Lord Shiva and the performance often begins with or centers on religious ballads dedicated to him.",
  "episodes": {
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 5,
+  "gaps": 4,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/dasakathia.json"
  },
- "fingerprint": "646ec026cd98ea2b",
- "updated": "2026-12-14"
+ "fingerprint": "c460590d018218ce",
+ "updated": "2026-12-15"
 }

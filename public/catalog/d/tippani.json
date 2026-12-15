@@ -26,6 +26,30 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Tippani",
   "wikidata_qid": "Q7808860",
   "unesco": false,
+  "hero_video_youtube_id": "Z93FI4MHars",
+  "video_stack": [
+   {
+    "youtube_id": "Z93FI4MHars",
+    "role": "hero",
+    "title": "Gujarati Yatra : Tippani",
+    "channel": "karandepankaj",
+    "hd": true
+   },
+   {
+    "youtube_id": "_VDciQxlM5I",
+    "role": "rendition",
+    "title": "Tippani Dance",
+    "channel": "Nrutyam Universal Performing Art",
+    "hd": true
+   },
+   {
+    "youtube_id": "kj7t6TkJb0E",
+    "role": "rendition",
+    "title": "Tippani Dance - Tarnetar ne re....mele gyata",
+    "channel": "Nritya Arpan Dance School - USA",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -51,7 +75,13 @@
    }
   ],
   "movie_ready": false,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-15T07:36:08Z",
+   "soft_fail": []
+  }
  },
  "profile": {
   "sections": {
@@ -243,7 +273,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 7,
+  "have": 8,
   "of": 15,
   "missing": [
    {
@@ -271,10 +301,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
@@ -284,11 +310,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 12,
+  "gaps": 11,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/tippani.json"
  },
- "fingerprint": "1f4612d90cb7951f",
+ "fingerprint": "437aa49cd3e4cb70",
  "updated": "2026-12-15"
 }

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "hula",
  "name": "Hula",
- "state": "listed",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "US"
@@ -12,7 +12,9 @@
   "name": "Hula",
   "country": "Hawaii",
   "country_code": "US",
+  "flag_emoji": "🇺🇸",
   "region": "Pacific",
+  "family": "ritual-sacred",
   "era": "Ancient/pre-contact origins; revived under King Kalakaua (1874-1891)",
   "tagline": "Sacred Hawaiian dance of chant, gesture and storytelling",
   "profile": "Hula is the traditional dance of Native Hawaiians, integrating chanted poetry (mele/oli), rhythmic movement and a vocabulary of hand gestures that depict nature, emotions and narrative (Wikipedia). Many hula are religious performances dedicated to deities; dancers learning sacred hula were ritually secluded under the protection of Laka, goddess of hula, in a halau (Wikipedia). American Protestant missionaries arriving in 1820 denounced and nearly suppressed hula; King David Kalakaua revived it in the late 19th century (New World Encyclopedia). Forms range from ancient hula kahiko to modern hula auana.",
@@ -20,7 +22,10 @@
   "aliases": [
    "Hawaiian hula",
    "Hula dance",
-   "Ai kahiko"
+   "Ai kahiko",
+   "Hula kahiko",
+   "Hula ʻauana",
+   "haa"
   ],
   "related": [
    "Hula kahiko",
@@ -30,7 +35,12 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Hula",
-   "https://kaimi.org/education/the-hula/"
+   "https://kaimi.org/education/the-hula/",
+   "https://www.wikidata.org/wiki/Q866636",
+   "https://es.wikipedia.org/wiki/Hula_(danza)",
+   "https://fr.wikipedia.org/wiki/Hula",
+   "https://pt.wikipedia.org/wiki/Hula",
+   "https://de.wikipedia.org/wiki/Hula_(Tanz)"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Hula",
   "wikidata_qid": "Q866636",
@@ -137,73 +147,348 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.35,
+  "last_researched_at": "2026-12-15T07:15:35Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Hula is a foundational cultural practice of the Native Hawaiian people, originating in the Hawaiian Islands. It serves as a visual language, where the dancer dramatizes the poetic text of a chant (oli) or song (mele). The dance is categorized into two main styles: hula kahiko, the ancient form performed before Western contact, and hula ʻauana, the modern form that emerged in the 19th and 20th centuries under Western influence. Hula kahiko is characterized by its austere, sacred nature, often performed in honor of chiefs or deities, and accompanied by traditional percussion such as the pahu (sharkskin drum) and ipu (gourd drum). In contrast, hula ʻauana utilizes melodic song and Western-influenced instruments like the ukulele, guitar, and double bass. The practice is deeply rooted in the hālau (hula school), where students learn under the guidance of a kumu hula (teacher). The dance is not merely entertainment; it is a complex system of storytelling where hand gestures represent elements of nature—such as the swaying of a tree or the movement of waves—and emotions like yearning or fondness. Historically, the practice faced suppression during the 19th century due to missionary influence and colonial policies, but it was revitalized under the patronage of King David Kalākaua and experienced a significant resurgence during the Hawaiian Renaissance of the 1970s. Today, it remains a vital, living tradition that connects practitioners to their genealogy and spiritual heritage.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Kealii_Reichel_Hula_Halau_2005_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Kealii_Reichel_Hula_Halau_2005_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1024,
+    "height": 683,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "Charles Haynes / Wikimedia Commons / CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKealii_Reichel_Hula_Halau_2005_01.jpg",
+    "description": "Keali'i Reichel and Hula Halau. Ninth Annual Kukahi Concert, February 12, 2005. Maui Arts &amp; Cultural Center"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Hula_Kahiko_Hawaii_Volcanoes_National_Park_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Hula_Kahiko_Hawaii_Volcanoes_National_Park_01.jpg/1280px-Hula_Kahiko_Hawaii_Volcanoes_National_Park_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1851,
+    "height": 1335,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "Ron Ardis / Wikimedia Commons / CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHula_Kahiko_Hawaii_Volcanoes_National_Park_01.jpg",
+    "description": "Havaijilaista hula-kulttuuria."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Hula_Kahiko_Hawaii_Volcanoes_National_Park_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Hula_Kahiko_Hawaii_Volcanoes_National_Park_02.jpg/1280px-Hula_Kahiko_Hawaii_Volcanoes_National_Park_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1834,
+    "height": 1222,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "Ron Ardis / Wikimedia Commons / CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHula_Kahiko_Hawaii_Volcanoes_National_Park_02.jpg",
+    "description": "Hula kahiko performance at the pa hula in Hawaii Volcanoes National Park"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Hula0081110.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/01/Hula0081110.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1024,
+    "height": 1536,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "This file was created by Thomas Tunsch. It is not in the public domain and use of this file outside of the licensing terms is a copyright violation.\nPlease credit authorship as follows:\n © CC BY-SA Thomas Tunsch / Hula0081110.jpg (Wikimedia Commons).\nSource attribution by linking to this file page (//commons.wikimedia.org/wiki/File:Hula0081110.jpg) is recommended.\n\nThe application Lizenzhinweisgenerator can help to reuse pictures from Wikipedia and the free media file repository easily and legally. / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHula0081110.jpg",
+    "description": "Tänzer mit ʻuliʻuli beim Hula kahiko, Merrie Monarch Festival 2003, Hilo, Hawaiʻi, USA; Pentax Z 20, Tamron Zoom AF/MF 3,8-5,6/28-200 mm aspherical"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Hula0080200.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Hula0080200.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1024,
+    "height": 1536,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "This file was created by Thomas Tunsch. It is not in the public domain and use of this file outside of the licensing terms is a copyright violation.\nPlease credit authorship as follows:\n © CC BY-SA Thomas Tunsch / Hula0080200.jpg (Wikimedia Commons).\nSource attribution by linking to this file page (//commons.wikimedia.org/wiki/File:Hula0080200.jpg) is recommended.\n\nThe application Lizenzhinweisgenerator can help to reuse pictures from Wikipedia and the free media file repository easily and legally. / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHula0080200.jpg",
+    "description": "Tänzerin beim Hula ʻauana im Wettbewerb \"Miss Aloha Hula\", Merrie Monarch Festival 2003, Hilo, Hawaiʻi, USA; Pentax Z 20, Tamron Zoom AF/MF 3,8-5,6/28-200 mm aspherical"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Old_Lahaina_Luau_2009-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Old_Lahaina_Luau_2009-07.jpg/1280px-Old_Lahaina_Luau_2009-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3008,
+    "height": 2000,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Luke H. Gordon from Greenwood Lake, NY, USA / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AOld_Lahaina_Luau_2009-07.jpg",
+    "description": "Dancers At the Old Lahaina Luau"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Hula_dancers%2C_photograph_by_J._J._Williams_%28PPWD-6-4.027%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Hula_dancers%2C_photograph_by_J._J._Williams_%28PPWD-6-4.027%29.jpg/1280px-Hula_dancers%2C_photograph_by_J._J._Williams_%28PPWD-6-4.027%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4800,
+    "height": 3148,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "J. J. Williams / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHula_dancers%2C_photograph_by_J._J._Williams_%28PPWD-6-4.027%29.jpg",
+    "description": "Hawaiian hula dancers photographed in J. J. Williams' photo studio."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Hula_Ad_on_the_U.S._Mainland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Hula_Ad_on_the_U.S._Mainland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 645,
+    "height": 1398,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "The Democratic Banner (newspaper), November 08, 1921 / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHula_Ad_on_the_U.S._Mainland.jpg",
+    "description": "What do people outside of Hawaii usually think about the Aloha State? Haunted tikis? The gorgeous, sunny beaches with sparkly water? Coconut trees? Pineapples? People drinking maitais at a tiki bar? Or sensual hula dancers in coconut bras and grass skirts?\nHula has been commercialized for entertainment and to promote tourism in Hawaii. In the 1800s and 1900s, the Hula 'Auana, the westernized hula,"
+   }
+  ],
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "Hula is a sacred Indigenous practice; dancers are often ritually secluded during training and items like lei are treated as offerings to the goddess Laka.",
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-11-08T17:22:35Z",
    "soft_fail": []
-  },
-  "related_slugs": [
-   "hula-kahiko",
-   "hula-auana"
-  ]
- },
- "performances": [
-  {
-   "youtube_id": "b8vqx7vH2rE",
-   "url": "https://www.youtube.com/watch?v=b8vqx7vH2rE",
-   "analysed_on": "2026-11-28",
-   "observation": {
-    "setting": "outdoors on a grassy lawn surrounded by trees and foliage",
-    "dancers": "two dancers, one man and one woman",
-    "formation_and_space": "side-by-side facing forward, moving slightly together in place",
-    "posture": "knees slightly bent, upright torso, weight shifting smoothly",
-    "footwork": "stepping from side to side with alternating weight transfers, following the tempo of the music",
-    "arms_and_hands": "arms extended and moving fluidly with expressive hand gestures depicting elements of the song",
-    "hips_and_torso": "gentle hip sways accompanying the step weight changes",
-    "partnering": "no direct physical contact between the dancers",
-    "levels_jumps_turns": "low to medium level with slight variations in knee bend depth; no jumps or fast turns",
-    "costume_and_props": "woman wears a red layered ruffled skirt with a yellow sash and leaf head wreath; man is shirtless with black pants, red waist sash, and leaf head and wrist wreaths",
-    "cannot_infer": "exact foot placement details and precise weight distribution are obscured by low-resolution and distance",
-    "music_heard": {
-     "instruments": [
-      "percussion",
-      "ukulele"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 7,
-      "end_s": 14,
-      "what": "dancers step to the side and sweep their arms overhead in a flowing motion"
-     },
-     {
-      "start_s": 20,
-      "end_s": 26,
-      "what": "arms raise diagonally upward with graceful hand movements while stepping in place"
-     },
-     {
-      "start_s": 35,
-      "end_s": 40,
-      "what": "both dancers cross arms above heads then open them wide outward"
-     },
-     {
-      "start_s": 56,
-      "end_s": 63,
-      "what": "synchronized side-to-side stepping combined with sweeping arm gestures"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
   }
- ],
- "fingerprint": "fe5374fa3eae44e5",
- "updated": "2026-11-28"
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Developed by Native Hawaiians, hula was historically an oral tradition used to preserve genealogies and myths. Following the 1820 arrival of missionaries and the 1830 public ban by Queen Kaʻahumanu, the dance was often practiced in secret. A major revival occurred under King David Kalākaua in the late 19th century, and the 1970s Hawaiian Renaissance further solidified its role in modern cultural identity.",
+   "how_it_is_danced": "Dancers perform in two positions: noho (seated) and luna (standing). The movement vocabulary includes a library of steps such as the kāholo, kaʻo, kāwelu, hela, ʻuwehe, and ʻami. Hand gestures are used to interpret the lyrics, while the lower body maintains a grounded posture, often with bent knees.",
+   "music_and_instruments": "Hula kahiko is accompanied by oli (chant) and instruments including the ipu (gourd drum), pahu (sharkskin drum), pūniu (knee drum), ʻiliʻili (lava stone castanets), ʻulīʻulī (rattles), pūʻili (bamboo sticks), and kālaʻau (rhythm sticks). Hula ʻauana features melodic song with ukulele, guitar, steel guitar, and bass.",
+   "costume_and_setting": "Traditional regalia includes the pāʻū (skirt) and malo (loincloth), often made of tapa cloth. Dancers adorn themselves with lei (garlands) made of forest materials, and kupeʻe (ornaments) for wrists and ankles. These items are considered sacred and are often left as offerings to the goddess Laka.",
+   "occasions_and_meaning": "Hula was performed for religious ceremonies at the heiau (temple), to honor chiefs, and for daily amusement. Sacred performances required absolute precision, as errors were considered a sign of disrespect or a bad omen.",
+   "notable_figures": "George Naope, Edith Kanakaʻole, King David Kalākaua, Kealiʻi Reichel, and Tiare Noelani Chang.",
+   "regional_variants": "Styles include hula kahiko (traditional), hula ʻauana (modern), hula pahu, hula ʻālaʻapapa, hula kuʻi, and hula ʻōlapa.",
+   "lineage": "Indigenous Hawaiian cultural tradition, related to other Polynesian dance forms like the Tahitian 'ote'a and the Māori haka, though unique to the Hawaiian Islands."
+  },
+  "claims": [
+   {
+    "text": "Hula is a Native Hawaiian dance form that dramatizes or portrays the words of the mele in a visual dance form.",
+    "source": "https://en.wikipedia.org/wiki/Hula"
+   },
+   {
+    "text": "There are two main categories of hula: hula ʻauana and hula kahiko.",
+    "source": "https://en.wikipedia.org/wiki/Hula"
+   },
+   {
+    "text": "Hula kahiko is the ancient style performed before Western contact, accompanied by chant and traditional instruments.",
+    "source": "https://en.wikipedia.org/wiki/Hula"
+   },
+   {
+    "text": "Hula ʻauana evolved under Western influence in the 19th and 20th centuries and is accompanied by song and Western instruments.",
+    "source": "https://en.wikipedia.org/wiki/Hula"
+   },
+   {
+    "text": "King David Kalākaua described hula as the language of the heart.",
+    "source": "https://de.wikipedia.org/wiki/Hula_(Tanz)"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 5,
+   "rate": 0.833
+  },
+  "images": [
+   {
+    "title": "File:Kealii Reichel Hula Halau 2005 01.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Kealii_Reichel_Hula_Halau_2005_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Kealii_Reichel_Hula_Halau_2005_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1024,
+    "height": 683,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Charles Haynes",
+    "description": "Keali'i Reichel and Hula Halau. Ninth Annual Kukahi Concert, February 12, 2005. Maui Arts &amp; Cultural Center",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKealii_Reichel_Hula_Halau_2005_01.jpg",
+    "attribution": "Charles Haynes / Wikimedia Commons / CC BY-SA 2.0"
+   },
+   {
+    "title": "File:Hula Kahiko Hawaii Volcanoes National Park 01.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Hula_Kahiko_Hawaii_Volcanoes_National_Park_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Hula_Kahiko_Hawaii_Volcanoes_National_Park_01.jpg/1280px-Hula_Kahiko_Hawaii_Volcanoes_National_Park_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1851,
+    "height": 1335,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Ron Ardis",
+    "description": "Havaijilaista hula-kulttuuria.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHula_Kahiko_Hawaii_Volcanoes_National_Park_01.jpg",
+    "attribution": "Ron Ardis / Wikimedia Commons / CC BY-SA 2.0"
+   },
+   {
+    "title": "File:Hula Kahiko Hawaii Volcanoes National Park 02.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Hula_Kahiko_Hawaii_Volcanoes_National_Park_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Hula_Kahiko_Hawaii_Volcanoes_National_Park_02.jpg/1280px-Hula_Kahiko_Hawaii_Volcanoes_National_Park_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1834,
+    "height": 1222,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Ron Ardis",
+    "description": "Hula kahiko performance at the pa hula in Hawaii Volcanoes National Park",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHula_Kahiko_Hawaii_Volcanoes_National_Park_02.jpg",
+    "attribution": "Ron Ardis / Wikimedia Commons / CC BY-SA 2.0"
+   },
+   {
+    "title": "File:Hula0081110.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Hula0081110.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/01/Hula0081110.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1024,
+    "height": 1536,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "This file was created by Thomas Tunsch. It is not in the public domain and use of this file outside of the licensing terms is a copyright violation.\nPlease credit authorship as follows:\n © CC BY-SA Th",
+    "description": "Tänzer mit ʻuliʻuli beim Hula kahiko, Merrie Monarch Festival 2003, Hilo, Hawaiʻi, USA; Pentax Z 20, Tamron Zoom AF/MF 3,8-5,6/28-200 mm aspherical",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHula0081110.jpg",
+    "attribution": "This file was created by Thomas Tunsch. It is not in the public domain and use of this file outside of the licensing terms is a copyright violation.\nPlease credit authorship as follows:\n © CC BY-SA Thomas Tunsch / Hula0081110.jpg (Wikimedia Commons).\nSource attribution by linking to this file page (//commons.wikimedia.org/wiki/File:Hula0081110.jpg) is recommended.\n\nThe application Lizenzhinweisgenerator can help to reuse pictures from Wikipedia and the free media file repository easily and legally. / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Hula0080200.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Hula0080200.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Hula0080200.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1024,
+    "height": 1536,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "This file was created by Thomas Tunsch. It is not in the public domain and use of this file outside of the licensing terms is a copyright violation.\nPlease credit authorship as follows:\n © CC BY-SA Th",
+    "description": "Tänzerin beim Hula ʻauana im Wettbewerb \"Miss Aloha Hula\", Merrie Monarch Festival 2003, Hilo, Hawaiʻi, USA; Pentax Z 20, Tamron Zoom AF/MF 3,8-5,6/28-200 mm aspherical",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHula0080200.jpg",
+    "attribution": "This file was created by Thomas Tunsch. It is not in the public domain and use of this file outside of the licensing terms is a copyright violation.\nPlease credit authorship as follows:\n © CC BY-SA Thomas Tunsch / Hula0080200.jpg (Wikimedia Commons).\nSource attribution by linking to this file page (//commons.wikimedia.org/wiki/File:Hula0080200.jpg) is recommended.\n\nThe application Lizenzhinweisgenerator can help to reuse pictures from Wikipedia and the free media file repository easily and legally. / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Old Lahaina Luau 2009-07.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Old_Lahaina_Luau_2009-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Old_Lahaina_Luau_2009-07.jpg/1280px-Old_Lahaina_Luau_2009-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3008,
+    "height": 2000,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Luke H. Gordon from Greenwood Lake, NY, USA",
+    "description": "Dancers At the Old Lahaina Luau",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AOld_Lahaina_Luau_2009-07.jpg",
+    "attribution": "Luke H. Gordon from Greenwood Lake, NY, USA / Wikimedia Commons / CC BY 2.0"
+   },
+   {
+    "title": "File:Hula dancers, photograph by J. J. Williams (PPWD-6-4.027).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Hula_dancers%2C_photograph_by_J._J._Williams_%28PPWD-6-4.027%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Hula_dancers%2C_photograph_by_J._J._Williams_%28PPWD-6-4.027%29.jpg/1280px-Hula_dancers%2C_photograph_by_J._J._Williams_%28PPWD-6-4.027%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4800,
+    "height": 3148,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "J. J. Williams",
+    "description": "Hawaiian hula dancers photographed in J. J. Williams' photo studio.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHula_dancers%2C_photograph_by_J._J._Williams_%28PPWD-6-4.027%29.jpg",
+    "attribution": "J. J. Williams / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Hula Ad on the U.S. Mainland.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Hula_Ad_on_the_U.S._Mainland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Hula_Ad_on_the_U.S._Mainland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 645,
+    "height": 1398,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "The Democratic Banner (newspaper), November 08, 1921",
+    "description": "What do people outside of Hawaii usually think about the Aloha State? Haunted tikis? The gorgeous, sunny beaches with sparkly water? Coconut trees? Pineapples? People drinking maitais at a tiki bar? Or sensual hula dancers in coconut bras and grass skirts?\nHula has been commercialized for entertainment and to promote tourism in Hawaii. In the 1800s and 1900s, the Hula 'Auana, the westernized hula,",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHula_Ad_on_the_U.S._Mainland.jpg",
+    "attribution": "The Democratic Banner (newspaper), November 08, 1921 / Wikimedia Commons / Public domain"
+   }
+  ],
+  "gaps": [
+   "Specific tempo numbers for dance steps.",
+   "Detailed spatial path descriptions for group choreography.",
+   "Standardized counts for all basic steps."
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "Kahiko uses non-metered chant or percussion-driven rhythms; ʻauana uses melodic song with Western-influenced harmonic structures.",
+   "instruments": [
+    "ipu",
+    "pahu",
+    "pūniu",
+    "ʻiliʻili",
+    "ʻulīʻulī",
+    "pūʻili",
+    "kālaʻau",
+    "ukulele",
+    "guitar",
+    "steel guitar",
+    "bass"
+   ],
+   "vocal_style": "Oli (chant) with 43 distinct voice qualities; ʻauana uses melodic singing in a major scale.",
+   "musical_form": "Strophic text format, often separated into stanzas with rhythmic interludes.",
+   "mood_keywords": [
+    "solemn",
+    "sacred",
+    "frivolous",
+    "expressive"
+   ],
+   "reference_recordings": [],
+   "sound_description": "Kahiko is defined by the resonant, earthy thud of gourd and sharkskin drums paired with powerful, sustained chanting. ʻAuana is characterized by the bright, rhythmic strumming of the ukulele and the melodic, harmonic accompaniment of acoustic strings."
+  },
+  "episode_brief": {
+   "title_hook": "The Heartbeat of the Islands",
+   "logline": "Discover the sacred language of Hula, where every gesture tells a story of nature, spirit, and history.",
+   "beats": [
+    "Introduction to the hālau and the role of the kumu hula.",
+    "The distinction between the ancient kahiko and modern ʻauana styles.",
+    "Demonstration of basic hand gestures representing nature.",
+    "The significance of the pahu drum and traditional implements.",
+    "The spiritual connection to the goddess Laka.",
+    "A look at the Merrie Monarch Festival as a center of revival.",
+    "Closing reflection on hula as a living, breathing language."
+   ],
+   "visual_motifs": [
+    "Lush Hawaiian forest landscapes",
+    "Close-ups of hands in motion",
+    "The texture of tapa cloth and lei",
+    "The resonance of the ipu drum"
+   ],
+   "music_cue": "The deep, rhythmic beat of a pahu drum transitioning into a melodic ukulele melody."
+  },
+  "connections": [
+   {
+    "name": "tamure",
+    "relation": "related",
+    "note": "Polynesian dance form from Tahiti."
+   },
+   {
+    "name": "haka",
+    "relation": "related",
+    "note": "Polynesian dance form from New Zealand."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "researched_at": "2026-12-15T07:15:35Z",
+  "qc_score": 9.35
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 6,
+  "of": 6,
+  "via": {
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
+ },
+ "teaching_withheld": "Hula is a sacred Indigenous practice; dancers are often ritually secluded during training and items like lei are treated as offerings to the goddess Laka.",
+ "episodes": {
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 4,
+  "runtime_min": 9,
+  "polished": false,
+  "file": "episodes/hula.json"
+ },
+ "fingerprint": "cda7edc6054178a1",
+ "updated": "2026-12-15"
 }

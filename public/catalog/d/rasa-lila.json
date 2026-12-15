@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "rasa-lila",
  "name": "Rasa lila",
- "state": "teaching_withheld",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -41,6 +41,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Raslila",
   "wikidata_qid": "Q2121790",
   "unesco": false,
+  "hero_video_youtube_id": "fDh7Z_bpFhw",
+  "video_stack": [
+   {
+    "youtube_id": "fDh7Z_bpFhw",
+    "role": "hero",
+    "title": "Raas HD",
+    "channel": "Abhinava Dance Company",
+    "hd": true
+   },
+   {
+    "youtube_id": "8xw0cLlAWKY",
+    "role": "rendition",
+    "title": "Varaja Vipine - Rasa Lila Dance Drama - New Braj 2026",
+    "channel": "Rasa Varshini School of Dance and Devotional Arts",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": true,
@@ -124,6 +141,12 @@
   "sacred_note": "Rasa lila represents the highest realm of divine love (Suddha-bhakti) in Vaishnavism, portraying Krishna's spiritual dalliance with Radha and the gopis. In traditional communities, leading parts represent divine deities and require ritual sanctity (puja).",
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-15T07:35:26Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "kathak",
    "manipuri",
@@ -339,30 +362,56 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "footage": [
+   {
+    "title": "The Dancing Feet",
+    "url": "https://archive.org/details/dli.MoI.films.098",
+    "year": 1962,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "This film brings to the screen the indigenous folk forms of dancing belonging to different regions of this vast country. The famous Rasa Lila and Garba dances of Gujarat, the sword dance of Kulu, the traditional Velakali dance of Kerala, the Manipuri dance in eastern India and some of the folk dance",
+    "source": "archive"
+   },
+   {
+    "title": "Ballet on Mahabharata, Ramayana and Raslila and Sitar recital",
+    "url": "https://archive.org/details/dni.ncaa.ICCR-130-VHS",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Administrative Source Indian Council for Cultural Relations, Delhi ( ICCR ) Identifier 130 Title Ballet on Mahabharata, Ramayana & Raslila and Sitar recital Alternative ICCR-130-VHS Medium Video Home System ExtentOriginal 02:46:06 Temporal Cultural Programme Rights Indian Council for Cultural Relati",
+    "source": "archive"
+   },
+   {
+    "title": "Glimpses of Rasalila by Vraja-Vrindavan Artists",
+    "url": "https://archive.org/details/dni.ncaa.IGNCA-1749-VHS",
+    "year": 1994,
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Internet Archive",
+    "description": "Administrative Source Indira Gandhi National Centre for the Arts, Delhi ( IGNCA ) Identifier 1749 Title Glimpses of Rasalila by Vraja-Vrindavan Artists Alternative IGNCA-1749-VHS Medium Video Home System; National (NV-E180SPX) ExtentOriginal 02:32:21 Temporal Documentation Created 05.01.1994 Rights ",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-15T03:59:34Z",
   "qc_score": 9.35
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
-  "of": 6,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ]
+  "have": 6,
+  "of": 6
  },
  "teaching_withheld": "Rasa lila represents the highest realm of divine love (Suddha-bhakti) in Vaishnavism, portraying Krishna's spiritual dalliance with Radha and the gopis. In traditional communities, leading parts represent divine deities and require ritual sanctity (puja).",
  "episodes": {
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 4,
+  "gaps": 3,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/rasa-lila.json"
  },
- "fingerprint": "459574c16d5b950a",
+ "fingerprint": "2e2fffea07a0d3c0",
  "updated": "2026-12-15"
 }

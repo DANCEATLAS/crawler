@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Sentinels of the Sunset
 NARRATION: This is Turkey Dance. Ancient to present.
-ON SCREEN: Hero video, first 10 seconds (Sljh3CTXZ7M)
+ON SCREEN: Hero video, first 10 seconds (UkdfBvUr4Zc)
 ON SCREEN: Title card: Turkey Dance · United States · Ancient to present
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: The dance progresses through several phases.
 NARRATION: Women move in a circular formation, which in the past centered on a pole.
 NARRATION: In the third phase, dancers cluster around the male drummers in the center.
 NARRATION: Watch for Turkey Mimicry.
-ON SCREEN: Hero video full screen, 30–45 s (Sljh3CTXZ7M)
+ON SCREEN: Hero video full screen, 30–45 s (UkdfBvUr4Zc)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Starts as a circle (formerly around a pole), moves to a central cluster around drummers
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -103,7 +103,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'Sljh3CTXZ7M', 'checked_by_vision_model': False, 'title': 'The Turkey Dance #short'}
+Hero video: {'youtube_id': 'UkdfBvUr4Zc', 'checked_by_vision_model': False, 'title': 'Monica Does The Turkey Dance'}
 Images: 1 licensed — Uyvsdi / Wikimedia Commons / Public domain (Public domain)
 Footage: MISSING
 Motifs: The dush-toh headpiece with flowing ribbons, The setting sun, Wild turkeys in a forest, The ceremonial Spanish cane
@@ -113,7 +113,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 70 tutorial(s) of the ritual-sacred family studied · videos studied: 70
+Source: 71 tutorial(s) of the ritual-sacred family studied · videos studied: 71
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: deong-ttakki-deongtta-eolssu; uno dos; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop

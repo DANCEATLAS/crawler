@@ -1,0 +1,124 @@
+{
+ "slug": "hexentanz",
+ "qc_at": "2026-12-15T07:27:57Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "reject",
+ "qc_score": 8.2,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Hexentanz"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "81"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "223"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "In 1926, Mary Wigman transformed her 1914 solo into a mask-wearing, percussion-d"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "542"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "1795"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,notable_figures,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "5/6 rate=0.833"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "4"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Germany"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "Europe"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "1 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=[] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 8,
+  "respect": 9,
+  "specificity": 9,
+  "teaching_value": 6,
+  "is_a_dance": false,
+  "factual_doubt": [
+   "The profile claims E. A. MacDowell composed the piano piece, but the composer is Edward MacDowell (E. A. is incorrect).",
+   "The profile claims the 1934 version was sponsored by the Ministry of Public Enlightenment and Propaganda, which is a historical inference not explicitly supported by the provided evidence claims."
+  ],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 7,
+  "verdict": "review",
+  "notes": "The subject is a specific choreography by a named artist, not a general dance tradition, making it technically ineligible as a 'dance' entry under the provided criteria. The composer's name is incorrectly abbreviated as E. A. MacDowell instead of Edward MacDowell."
+ },
+ "judge_reused": false,
+ "duplicate_of": null,
+ "is_sacred": false,
+ "restriction": null,
+ "reasons": [
+  "judge_score=8.2",
+  "doubts=2",
+  "not_a_dance"
+ ],
+ "citation": {
+  "claims": 6,
+  "supported": 5,
+  "rate": 0.833
+ },
+ "researched_at": "2026-12-15T07:02:32Z"
+}

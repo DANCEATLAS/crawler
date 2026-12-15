@@ -34,6 +34,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Kolkali",
   "wikidata_qid": "Q3595225",
   "unesco": false,
+  "hero_video_youtube_id": "Dy39qU5esB8",
+  "video_stack": [
+   {
+    "youtube_id": "Dy39qU5esB8",
+    "role": "hero",
+    "title": "THACHOLIKALI തച്ചോളികളി",
+    "channel": "Sreenadam Sreeragam",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -71,6 +81,14 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-15T07:36:49Z",
+   "soft_fail": [
+    "camera_ok"
+   ]
+  },
   "related_slugs": [
    "kolkali",
    "kathakali",
@@ -310,7 +328,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -322,10 +340,6 @@
     "label": "tempo, meter or the teacher's count"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
@@ -335,11 +349,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 7,
+  "gaps": 6,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/thacholikali.json"
  },
- "fingerprint": "0f918a9d5c3fa059",
- "updated": "2026-11-27"
+ "fingerprint": "93f79fa3bd37e0c8",
+ "updated": "2026-12-15"
 }

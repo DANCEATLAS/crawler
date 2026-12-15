@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "sousta",
  "name": "Sousta",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GR"
@@ -12,15 +12,18 @@
   "name": "Sousta",
   "country": "Greece",
   "country_code": "GR",
+  "flag_emoji": "🇬🇷",
   "region": "Crete/Dodecanese",
+  "family": "folk-circle",
   "era": "Ancient roots (linked to the Pyrrhic war-dance tradition); name from Venetian 'sousta' (carriage spring)",
-  "tagline": "Cretan/Dodecanese couples courtship dance with hopping steps.",
-  "profile": "A Greek folk dance performed at weddings as courtship between partners; prominent in Crete, the Dodecanese and the broader Aegean, and described as second only to the syrtos in commonness. A three-step dance with a 'hopping' bounce - two jump-steps forward, one back - with crossed-over linked hands symbolizing unity. Carries symbolism of romance and marriage; historically a socialisation rite among village youth. Music typically on Cretan or Pontian lyra (or violin), laouto, and mandolin/askomandoura. Named from the Venetian word for a carriage spring, reflecting its bouncy motion (English Wikipedia; IJESSR).",
-  "insight": "The sousta exists in many officially documented island variants (Crete, Rhodes, Halki, Leros, Kalymnos, Karpathos, Kos, Tilos, Samos, Symi); on Rhodes alone scholars record distinct village forms in a peer-reviewed IJESSR study.",
+  "tagline": "A Greek courtship dance featuring a signature hopping, spring-like step.",
+  "profile": "Sousta is a traditional Greek folk dance primarily associated with the Dodecanese Islands and Crete, historically serving as a vital courtship and socialisation ritual for village youth. Characterized by a bouncy, hopping three-step pattern, the dance emphasizes the interplay between male lead and female privacy, often performed at weddings. While its popularity has waned compared to the national Syrtos, it remains a documented cultural practice across numerous Aegean islands.",
+  "insight": "The dance's name derives from the Venetian word for a carriage spring, reflecting the energetic, bouncy motion of its signature three-step sequence.",
   "aliases": [
    "Sousta",
    "Cretan sousta",
-   "Cypriot sousta"
+   "Cypriot sousta",
+   "Patima"
   ],
   "related": [
    "Pentozali",
@@ -30,7 +33,8 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Sousta",
-   "https://ijessr.com/uploads2022/ijessr_05_694.pdf"
+   "https://ijessr.com/uploads2022/ijessr_05_694.pdf",
+   "https://www.wikidata.org/wiki/Q7565251"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Sousta",
   "wikidata_qid": "Q7565251",
@@ -38,10 +42,30 @@
   "hero_video_youtube_id": "6RQnZyypGUs",
   "lat": 35.37,
   "lng": 24.47,
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 8.5,
+  "last_researched_at": "2026-12-15T07:12:30Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The Sousta is a Greek folk dance that functions as a courtship ritual, traditionally performed at weddings to facilitate socialisation among village youth. Its name, derived from the Venetian word for a carriage spring, describes the energetic, bouncy motion of the dancers. Historically, the dance allowed young men and women to interact in a controlled environment, as socialisation outside of such events was restricted. The dance is deeply rooted in the Aegean, with significant variations found across Crete and the Dodecanese islands, including Rhodes, Leros, and Kalymnos.\n\nAt the center of the dance is a three-step sequence involving two forward jump-steps and one backward jump. Dancers typically link arms in a cross-pattern, which serves as a visual symbol of unity and religious connection. In the couple's version, the male leads the dance, circling the female to uphold her privacy and honour, while the female may twirl or embrace her partner. The use of a white handkerchief is common, acting as a symbol of purity between the partners.\n\nMusic for the Sousta is traditionally provided by a combination of lyra, violin, laouto, and mandolin, with occasional accompaniment from clarinets and drums. The rhythm is complex, utilizing meters such as 7/8, 8/8, 2/4, and 3/4. Instrumentalists often display their skill through technical finger-style and bowing, sometimes performing behind their heads or holding instruments aloft. In some instances, the dance is performed with vocal accompaniment alone.\n\nSocially, the Sousta served as a public verification of courtship. During the performance, spectators might offer money to a bowl, which was then donated to the local Church to fund public events and clergy salaries. While the dance was once a staple of village life, its frequency has declined in the late twentieth and twenty-first centuries, as the Syrtos has become the dominant national dance. Despite this, the Sousta remains a significant cultural marker of the Dodecanese and Aegean regions, reflecting a history of fertility rites, maritime imagery, and war-dance traditions.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Dancerspatmos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Dancerspatmos.jpg/1280px-Dancerspatmos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2637,
+    "height": 2461,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "psyberartist / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADancerspatmos.jpg",
+    "description": "Folk dancers, Patmos island"
+   }
+  ],
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -56,6 +80,211 @@
    "ballos",
    "pyrrhichios"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The Sousta traces its origins to Ancient Greece, specifically Crete, where it was linked to the fertility of nature and the appeasement of the earth goddess Rea. It is historically connected to the Pyrrhic war dance, serving as a method for training agility and stamina, with dancers forming a human shield during combat.",
+   "how_it_is_danced": "The dance is performed as a three-step sequence: two jump-steps forward and one jump-step backward. Dancers link arms in a cross-pattern or hold a white handkerchief. The male leads, circling the female to protect her identity, while the female may twirl or embrace the male.",
+   "music_and_instruments": "Common instruments include the lyra, violin, laouto, mandolin, clarinet, and drums. The musical meter varies, including 7/8, 8/8, 2/4, and 3/4. Songs are often vocally driven, with instrumentalists demonstrating technical skill through bowing and finger-style techniques.",
+   "costume_and_setting": "Traditionally performed at weddings, particularly on Sundays. Spectators contribute money to a bowl for the Church, and instrumentalists may be offered alcohol like Ouzo during the performance.",
+   "occasions_and_meaning": "The dance functions as a courtship ritual and a socialisation process for youth. It emphasizes gender roles, with the male lead protecting the female's privacy and the female representing the family and home life.",
+   "notable_figures": "not described in sources",
+   "regional_variants": "Officially acknowledged versions exist in Crete, Rhodes, Halki, Leros, Kalymnos, Karpathos, Kos, Tilos, Samos, and Symi. Adapted versions are also documented in Thrace and Macedonia.",
+   "lineage": "Ancient Greek fertility and war dances (Pyrrichios)."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Two jump-steps forward",
+    "One jump-step backward"
+   ],
+   "rhythm": "7/8, 8/8, 2/4, 3/4",
+   "formation": "Pairs or a single row following a leader",
+   "level_notes": "Requires agility and stamina; traditionally restricted to those 14 and older for girls and 16 and older for boys."
+  },
+  "claims": [
+   {
+    "text": "The Sousta is a Greek folk dance, performed at weddings as an activity of courtship between husband and wife.",
+    "source": "https://en.wikipedia.org/wiki/Sousta"
+   },
+   {
+    "text": "The dance originated from ancient Greece, in the island of Crete.",
+    "source": "https://en.wikipedia.org/wiki/Sousta"
+   },
+   {
+    "text": "The most common version of the Sousta is a three step dance with each dancers' hands linked.",
+    "source": "https://en.wikipedia.org/wiki/Sousta"
+   },
+   {
+    "text": "The jump-steps performed in the Sousta resemble a recoiling spring after compression, of which the dance has its name.",
+    "source": "https://en.wikipedia.org/wiki/Sousta"
+   },
+   {
+    "text": "The music to the Sousta dance is most commonly played using a lyre, violin, lauoto, and mandolin.",
+    "source": "https://en.wikipedia.org/wiki/Sousta"
+   },
+   {
+    "text": "The Sousta exists with differing variations throughout Greece and the wider Balkans, with officially acknowledged versions ranging from Crete to various Dodecanese islands.",
+    "source": "https://en.wikipedia.org/wiki/Sousta"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Dancerspatmos.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Dancerspatmos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Dancerspatmos.jpg/1280px-Dancerspatmos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2637,
+    "height": 2461,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "psyberartist",
+    "description": "Folk dancers, Patmos island",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADancerspatmos.jpg",
+    "attribution": "psyberartist / Wikimedia Commons / CC BY 2.0"
+   }
+  ],
+  "gaps": [
+   "Specific tempo (BPM) not provided in sources.",
+   "Detailed posture and torso mechanics not described in sources.",
+   "Specific senior/children adaptations not derivable from sources.",
+   "Notable figures not mentioned in sources."
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "7/8, 8/8, 2/4, 3/4",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [
+    "lyra",
+    "violin",
+    "laouto",
+    "mandolin",
+    "clarinet",
+    "drums"
+   ],
+   "vocal_style": "Vocally driven, often sung by women",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "energetic",
+    "bouncy"
+   ],
+   "reference_recordings": [],
+   "sound_description": "A rhythmic, bouncy sound driven by strings and occasional percussion, characterized by technical instrumental flourishes and vocal accompaniment."
+  },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "Two jump-steps forward and one jump-step backward.",
+   "arms_and_hands": "Cross-linked arms or holding a white handkerchief.",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Pairs dancing opposite or a single row following a male leader.",
+   "partnering": "Male leads and circles the female; female may twirl or embrace.",
+   "tempo_feel": "Energetic and bouncy.",
+   "signature_moves": [
+    {
+     "name": "Jump-step",
+     "description": "A hopping motion resembling a recoiling spring."
+    }
+   ],
+   "levels_and_jumps": "Constant hopping motion.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Spring of the Aegean",
+   "logline": "Discover the Sousta, a traditional Greek courtship dance that mimics the bounce of a spring.",
+   "beats": [
+    "Introduction to the Sousta's origins in Ancient Crete.",
+    "Explanation of the dance as a courtship and socialisation ritual.",
+    "Demonstration of the basic three-step hopping sequence.",
+    "Analysis of the cross-linked arm formation.",
+    "Discussion of the role of the male lead and female privacy.",
+    "Overview of the musical instruments and rhythmic meters.",
+    "Closing on the dance's legacy in the Dodecanese islands."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the three-step hopping pattern",
+     "drills": [
+      "Practice two small hops forward",
+      "Practice one small hop backward",
+      "Combine into a continuous rhythm"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "White handkerchiefs",
+    "Cross-linked arms",
+    "Traditional lyra"
+   ],
+   "instructor_persona": "A local village dance expert from the Dodecanese.",
+   "music_cue": "Traditional Sousta melody featuring lyra and laouto."
+  },
+  "connections": [
+   {
+    "name": "Syrtos",
+    "relation": "sibling",
+    "note": "The most common Greek folk dance, often compared to the Sousta."
+   },
+   {
+    "name": "Pyrrichios",
+    "relation": "parent",
+    "note": "Ancient war dance tradition linked to the Sousta's origins."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-15T07:12:30Z",
+  "qc_score": 8.5
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 11,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   }
+  ],
+  "via": {
+   "posture": "performance",
+   "study_video": "performance"
+  },
+  "ritual_context": true
  },
  "performances": [
   {
@@ -98,6 +327,15 @@
    }
   }
  ],
- "fingerprint": "d09fc980fa56d57a",
- "updated": "2026-12-06"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 7,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/sousta.json"
+ },
+ "fingerprint": "383e88810f91ac43",
+ "updated": "2026-12-15"
 }

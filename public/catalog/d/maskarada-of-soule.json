@@ -36,6 +36,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Maskarada_(carnival_of_Soule)",
   "wikidata_qid": "Q6783397",
   "unesco": false,
+  "hero_video_youtube_id": "PHrOjyQ-pJA",
+  "video_stack": [
+   {
+    "youtube_id": "PHrOjyQ-pJA",
+    "role": "hero",
+    "title": "Mascarades souletines : la tradition du carnaval plus que jamais vivante au Pays basque",
+    "channel": "France TV - ICI Nouvelle-Aquitaine",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -73,6 +83,12 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-15T07:39:55Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "basque-folk-dance"
   ]
@@ -291,16 +307,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    },
    {
     "key": "study_video",
@@ -313,11 +325,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 5,
+  "gaps": 4,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/maskarada-of-soule.json"
  },
- "fingerprint": "8cfb96845bd8aabf",
- "updated": "2026-12-01"
+ "fingerprint": "3ba41fa46473f3c8",
+ "updated": "2026-12-15"
 }

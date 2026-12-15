@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "gavotte",
  "name": "Gavotte",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "FR"
@@ -12,7 +12,9 @@
   "name": "Gavotte",
   "country": "France",
   "country_code": "FR",
+  "flag_emoji": "🇫🇷",
   "region": "Brittany",
+  "family": "folk-circle",
   "era": "Attested 16th c.; court favorite under Louis XIV; Breton folk form attested late 18th c.",
   "tagline": "French dance - both a Breton folk dance and a Baroque court dance.",
   "profile": "The gavotte is a French dance in 4/4 or 2/2 of moderate tempo, taking its name from the Gavot people of the Pays de Gap (Dauphine), per one tradition; another holds the name is generic, most likely originating in Lower Brittany (Wikipedia). As a Renaissance/Baroque dance it derived from the double branle, became popular at the court of Louis XIV (Lully, Rameau, Bach), and sits among the optional galanteries of the suite, typically with a half-bar upbeat. The Breton gavotte (gavotte bretonne / dans tro) is a major family of chain and round dances of Lower Brittany with many terroir variants - gavotte de l'Aven, gavotte des montagnes, dans fisel, gavotte glazik - danced in fest-noz to biniou-and-bombarde or kan-ha-diskan singing (Wikipedia; Wikipedia FR).",
@@ -20,7 +22,8 @@
   "aliases": [
    "gavot",
    "gavotta",
-   "dans tro (Breton)"
+   "dans tro (Breton)",
+   "dans tro"
   ],
   "related": [
    "bourree",
@@ -29,7 +32,15 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Gavotte",
-   "https://www.britannica.com/art/gavotte"
+   "https://www.britannica.com/art/gavotte",
+   "https://www.wikidata.org/wiki/Q215742",
+   "https://fr.wikipedia.org/wiki/Gavotte_(danse)",
+   "https://es.wikipedia.org/wiki/Gavota",
+   "https://de.wikipedia.org/wiki/Gavotte",
+   "https://it.wikipedia.org/wiki/Gavotta",
+   "https://archive.org/details/danceman056",
+   "https://archive.org/details/danceman085",
+   "https://archive.org/details/danceindexunse_17"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Gavotte",
   "wikidata_qid": "Q215742",
@@ -51,6 +62,46 @@
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.85,
+  "last_researched_at": "2026-12-15T07:11:52Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The gavotte originated as a folk dance in the Pays de Gap region of Dauphiné, France, where its name was applied to the local inhabitants, the 'Gavots.' By the late 16th century, it was documented by Thoinot Arbeau as a sequence of double branles, characterized by small springs and figures borrowed from the galliard. This Renaissance form was danced in lines or circles, often involving kissing or the presentation of flowers, and was performed to duple-time music. As it transitioned into the Baroque era, the gavotte became a staple of the French court under Louis XIV, where composers like Lully and Rameau refined it into a stately, binary-form dance. In this courtly context, it was frequently paired with the minuet, providing a lifted, elegant contrast to the minuet's shuffling steps. The Baroque gavotte is musically defined by its 2/2 or 4/4 meter and its characteristic half-bar upbeat, though some earlier versions began on the downbeat. It became a standard optional movement in the instrumental suite, often following the sarabande. In the 19th century, the gavotte saw a theatrical revival, with composers like Gossec and Prokofiev incorporating it into their works, and dancers like Auguste Vestris defining its performance style. Simultaneously, in Lower Brittany, the term 'gavotte' became the vernacular name for a large family of traditional chain and round dances, known in Breton as 'dans tro.' These Breton gavottes, such as the gavotte de l'Aven or gavotte des montagnes, remain a living tradition, performed at fest-noz gatherings to the accompaniment of biniou and bombarde or kan-ha-diskan singing. These folk forms are distinct from the courtly gavotte, representing a separate evolution of regional French dance culture that has persisted into the 21st century.",
+  "albums": [
+   {
+    "title": "Les Pièces de Clavecin",
+    "artist": "Jean‐Philippe Rameau",
+    "year": null,
+    "mbid": "481b8828-07bb-3b33-b13c-fbf62ac9bd22",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/481b8828-07bb-3b33-b13c-fbf62ac9bd22",
+    "type": null,
+    "source": "https://fr.wikipedia.org/wiki/Gavotte_(danse)",
+    "verified": true
+   }
+  ],
+  "album_candidates": [
+   {
+    "title": "Partita No. 3 in E Major",
+    "artist": "J.S. Bach",
+    "source": "https://en.wikipedia.org/wiki/Gavotte",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Gavotte_de_Vestris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/09/Gavotte_de_Vestris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1000,
+    "height": 836,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Huster / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGavotte_de_Vestris.jpg",
+    "description": "Gavotte de Vestris"
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -65,6 +116,242 @@
    "an-dro"
   ]
  },
- "fingerprint": "0b478f9db1ac1a8f",
- "updated": "2026-12-08"
+ "profile": {
+  "sections": {
+   "origins_and_history": "Attested in the 16th century as a branle-based folk dance, the gavotte evolved into a courtly Baroque suite dance under Louis XIV. It later experienced a 19th-century theatrical revival and persists today as a family of traditional Breton folk dances.",
+   "how_it_is_danced": "Courtly gavottes involve stately, lifted steps performed by pairs. Breton gavottes are performed in chains or rounds, with participants holding pinkies or arms, moving in ellipses or circles that accelerate with the music.",
+   "music_and_instruments": "Baroque gavottes are typically in 2/2 or 4/4 time, featuring a half-bar upbeat and binary form. Breton gavottes utilize traditional instruments like the biniou (bagpipe) and bombarde (shawm), or vocal kan-ha-diskan.",
+   "costume_and_setting": "Baroque courtly gavottes were performed in formal period attire. Breton gavottes are danced at weddings and fest-noz, often in traditional regional dress.",
+   "occasions_and_meaning": "Historically a courtly ballroom dance, the gavotte is now a central feature of Breton social life, particularly at weddings and community festivals.",
+   "notable_figures": "Jean-Baptiste Lully, Jean-Philippe Rameau, Johann Sebastian Bach, Auguste Vestris, Anna Pavlova.",
+   "regional_variants": "Gavotte de l'Aven, gavotte des montagnes, dans fisel, gavotte glazik, gavotte kernevodez.",
+   "lineage": "16th-c. branle suite -> Baroque courtly suite -> 19th-c. theatrical revival; separate Breton folk lineage (dans tro)."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Contretemps: A hop on the supporting foot while extending the other leg.",
+    "Assemblé: A jump from one or two feet landing in a closed position.",
+    "Pas de gavotte: A combination of a contretemps followed by an assemblé."
+   ],
+   "rhythm": "2/2 or 4/4 with a half-bar upbeat.",
+   "formation": "Courtly: pairs facing; Breton: chain or round.",
+   "level_notes": "Beginner: focus on the half-bar upbeat; Intermediate: mastering the contretemps-assemblé sequence."
+  },
+  "claims": [
+   {
+    "text": "The gavotte takes its name from the Gavot people of the Pays de Gap.",
+    "source": "https://en.wikipedia.org/wiki/Gavotte"
+   },
+   {
+    "text": "The Baroque gavotte is typically in 2/2 or 4/4 time with a half-bar upbeat.",
+    "source": "https://de.wikipedia.org/wiki/Gavotte"
+   },
+   {
+    "text": "The Breton gavotte is a family of chain and round dances.",
+    "source": "https://fr.wikipedia.org/wiki/Gavotte_(danse)"
+   },
+   {
+    "text": "The 16th-century gavotte was a sequence of double branles.",
+    "source": "https://de.wikipedia.org/wiki/Gavotte"
+   },
+   {
+    "text": "The gavotte became popular at the court of Louis XIV.",
+    "source": "https://en.wikipedia.org/wiki/Gavotte"
+   },
+   {
+    "text": "Breton gavottes are performed at weddings.",
+    "source": "https://fr.wikipedia.org/wiki/Gavotte_(danse)"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "albums": [
+   {
+    "title": "Les Pièces de Clavecin",
+    "artist": "Jean‐Philippe Rameau",
+    "year": null,
+    "mbid": "481b8828-07bb-3b33-b13c-fbf62ac9bd22",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/481b8828-07bb-3b33-b13c-fbf62ac9bd22",
+    "type": null,
+    "source": "https://fr.wikipedia.org/wiki/Gavotte_(danse)",
+    "verified": true
+   }
+  ],
+  "images": [
+   {
+    "title": "File:Gavotte de Vestris.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Gavotte_de_Vestris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/09/Gavotte_de_Vestris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1000,
+    "height": 836,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Huster",
+    "description": "Gavotte de Vestris",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGavotte_de_Vestris.jpg",
+    "attribution": "Huster / Wikimedia Commons / Public domain"
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "Moderate",
+   "meter": "2/2 or 4/4",
+   "rhythm_pattern": "Half-bar upbeat (anacrusis) followed by steady, non-syncopated notes.",
+   "instruments": [
+    "Harpsichord",
+    "Strings",
+    "Biniou",
+    "Bombarde"
+   ],
+   "vocal_style": "Kan-ha-diskan (Breton folk)",
+   "musical_form": "Binary (A-B)",
+   "mood_keywords": [
+    "stately",
+    "graceful",
+    "lively"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Gavotte Variée",
+     "artist": "Jean-Philippe Rameau"
+    },
+    {
+     "title": "Partita No. 3 in E Major",
+     "artist": "J.S. Bach"
+    }
+   ],
+   "sound_description": "A steady, moderate-tempo dance music characterized by a distinct half-measure upbeat and a binary structure. It avoids syncopation, maintaining a clear, lifted rhythm."
+  },
+  "movement_profile": {
+   "posture": "Upright and elegant for courtly forms; relaxed and grounded for Breton folk forms.",
+   "footwork": "Contretemps (hop and extension) and assemblé (jump to closed position).",
+   "arms_and_hands": "Courtly: held gracefully; Breton: linked pinkies or arms in a chain.",
+   "hips_and_torso": "Stable and upright.",
+   "formation_and_space": "Courtly: pairs; Breton: large chain or round moving in ellipses.",
+   "partnering": "Courtly: vis-à-vis; Breton: linked chain.",
+   "tempo_feel": "Moderate and lifted.",
+   "signature_moves": [
+    {
+     "name": "Contretemps de gavotte",
+     "description": "A hop on the supporting foot with an extension of the other leg followed by forward steps."
+    }
+   ],
+   "levels_and_jumps": "Small springs and jumps (caprioles in early forms).",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Syncopation in the Baroque style; losing the chain connection in Breton styles."
+  },
+  "episode_brief": {
+   "title_hook": "The Gavotte: From Alpine Peasants to Royal Courts",
+   "logline": "Discover the dual history of a dance that moved from French mountain villages to the height of Baroque fashion.",
+   "beats": [
+    "Introduction to the Gavots of the Pays de Gap.",
+    "The Renaissance branle origins.",
+    "The Baroque courtly refinement under Louis XIV.",
+    "The Breton 'dans tro' folk tradition.",
+    "19th-century theatrical revival.",
+    "Modern fest-noz practice."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Understand the half-bar upbeat.",
+     "drills": [
+      "Clapping the upbeat.",
+      "Walking to the rhythm."
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Execute the pas de gavotte.",
+     "drills": [
+      "Practicing the contretemps hop.",
+      "Linking the assemblé."
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Baroque court ballroom",
+    "Breton fest-noz chain",
+    "17th-century notation"
+   ],
+   "instructor_persona": "A dance historian specializing in French Baroque and Breton folk traditions.",
+   "music_cue": "Rameau's Gavotte Variée."
+  },
+  "connections": [
+   {
+    "name": "Bourrée",
+    "relation": "sibling",
+    "note": "Often compared to the gavotte but differs in tempo and upbeat structure."
+   },
+   {
+    "name": "Rigaudon",
+    "relation": "sibling",
+    "note": "Similar moderate tempo and courtly context."
+   },
+   {
+    "name": "Branle",
+    "relation": "parent",
+    "note": "The 16th-century gavotte was a sequence of double branles."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform arm movements and rhythmic tapping to the 2/2 beat.",
+    "standing_version": "Simplified step-touch sequences without jumps.",
+    "tempo_and_range": "Reduced tempo; minimal vertical movement.",
+    "counts": "Simplified 4-count patterns.",
+    "avoid": [
+     "Jumps",
+     "Rapid balance changes"
+    ]
+   },
+   "children": {
+    "game_version": "Follow-the-leader chain dance.",
+    "duration_minutes": "3",
+    "counts": "Basic 1-2-3-4 walking rhythm.",
+    "avoid": [
+     "Complex Baroque footwork"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-15T07:11:52Z",
+  "qc_score": 9.85
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
+   }
+  ]
+ },
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 3,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/gavotte.json"
+ },
+ "fingerprint": "7281366c0d49d5a6",
+ "updated": "2026-12-15"
 }

@@ -1,13 +1,65 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "0",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "trumpets"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "military",
+        "march"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "0",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Performed in a location called a boma",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "031a198fdf86140fd1c5057775cc5985af988fbd7bdabe7ab73860846d81a744",
+  "fingerprint": "61e772b6608ea23d4b128c07a963325e9d48c1f299388632209dc0888b763f68",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +67,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
       "movement: footwork, posture, formation_and_space, what_to_avoid",
       "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific musical instruments accompany the malipenga trumpets in a traditional band? Evidence needed: Ethnomusicological studies detailing the instrumentation and rhythmic structure of Malawian malipenga or mganda bands."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +86,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact physical footwork patterns and upper body postures used during a Malipenga performance inside a boma? Evidence needed: Fieldwork documentation or ethnographic film footage capturing contemporary Malipenga performances in Malawi."
     ]
   },
   "id": "atlas:malipenga",
@@ -45,8 +98,27 @@
   ],
   "music_options": [],
   "name": "Malipenga",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "6a653cd882bc3919",
+      "next_evidence": "Fieldwork documentation or ethnographic film footage capturing contemporary Malipenga performances in Malawi.",
+      "question": "What are the exact physical footwork patterns and upper body postures used during a Malipenga performance inside a boma?",
+      "source": "https://en.wikipedia.org/wiki/Malipenga",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current sources lack movement-level descriptions, preventing the creation of actionable teaching steps or movement profiles."
+    },
+    {
+      "domain": "research",
+      "id": "39d2b7757d0af926",
+      "next_evidence": "Ethnomusicological studies detailing the instrumentation and rhythmic structure of Malawian malipenga or mganda bands.",
+      "question": "What specific musical instruments accompany the malipenga trumpets in a traditional band?",
+      "source": "https://en.wikipedia.org/wiki/Malipenga",
+      "status": "candidate_unreviewed",
+      "why_needed": "Music profile instrumentation is limited to trumpets, requiring more detailed ensemble composition data for complete music recreation."
+    }
+  ],
+  "research_file": "research_results/malipenga.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +130,7 @@
   "slug": "malipenga",
   "sources": [
     "https://en.wikipedia.org/wiki/Malipenga",
-    "Source: Malipenga on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Malipenga"
+    "https://www.wikidata.org/wiki/Q105320881"
   ],
   "state": "researching",
   "video_evidence": []

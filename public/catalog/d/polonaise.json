@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "polonaise",
  "name": "Polonaise",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "PL"
@@ -11,7 +11,10 @@
   "slug": "polonaise",
   "name": "Polonaise",
   "country": "Poland",
+  "country_code": "PL",
+  "flag_emoji": "🇵🇱",
   "region": "Eastern Europe",
+  "family": "ritual-sacred",
   "era": "16th century Polish court · National opening dance",
   "tagline": "Poland's national processional dance — every Polish formal ball opens with the dignified 3/4 polonaise, the dance of nobility for 500 years.",
   "profile": "The polonaise is a dance originating in Poland, and one of the five Polish national dances in 34 time. The original Polish-language name of the dance is chodzony , denoting a walking dance. The polonaise dance influenced European ballrooms, folk music and European classical music. The polonaise has a rhythm quite close to that of the Swedish semiquaver or sixteenth-note polska, and the two dances share a common origin.",
@@ -21,7 +24,11 @@
    "Polish Polonaise",
    "Chopin Polonaise",
    "Polski",
-   "Walking Dance"
+   "Walking Dance",
+   "chodzony",
+   "la danse polonaise",
+   "polacca",
+   "polonesa"
   ],
   "related": [
    "mazurka",
@@ -31,10 +38,19 @@
    "hopak"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Polonaise"
+   "https://en.wikipedia.org/wiki/Polonaise",
+   "https://www.wikidata.org/wiki/Q203478",
+   "https://es.wikipedia.org/wiki/Polonesa",
+   "https://fr.wikipedia.org/wiki/Polonaise_(danse)",
+   "https://pt.wikipedia.org/wiki/Polonesa",
+   "https://de.wikipedia.org/wiki/Polonaise",
+   "https://ich.unesco.org/en/RL/01982",
+   "https://archive.org/details/danceman201",
+   "https://archive.org/details/dansesnationales01napr"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Polonaise",
-  "unesco": false,
+  "wikidata_qid": "Q203478",
+  "unesco": true,
   "hero_video_youtube_id": "o3e1OH1BpjA",
   "image_significance": {
    "schema_version": "imgsig-v1",
@@ -67,6 +83,79 @@
    }
   ],
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-15T07:09:29Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The polonaise, known in Polish as the polonez and historically as the chodzony, is a processional couple dance rooted in Poland. Recorded as early as the 15th century, the dance began as a peasant walking dance performed at village weddings and under various local names such as chomielowy, pieszy, or wielki. By the late 16th and early 17th centuries, it had gained popularity among the lower nobility of the szlachta and eventually entered aristocratic courts, acquiring an instrumental form designed to showcase lavish homes and social status. Outside Poland, it was introduced to French courts in the 17th century under King Henry III of France, who had previously been the elected King of Poland, leading to the widespread use of the French term polonaise.\n\nThe basic movement and spatial trajectory of the polonaise are governed by a lead pair who dictate the path for a few to even several hundreds of participating pairs. Tutors in the 19th century categorized the polonaise as an ungebundene (free) dance where the floor path is not rigidly fixed by a short repeating phrase, even though the music follows a strict meter. The foundational figures include the promenade, alleys, parades, the snail, and fountains, executed in a moderate tempo with majestic posture. Dancers take gliding steps while bending the knee slightly on the supporting leg, creating an impression of proud, flowing movement. Partners hold hands or walk arm-in-arm, periodically stopping to bow to one another or forming bridges by raising joined hands for other participants to pass underneath.\n\nMusically, the polonaise is written in a moderate 3/4 meter with a characteristic rhythm featuring an accented opening note followed by shorter subdivisions, often ending with specific rhythmic cadence figures. The genre left a profound mark on European classical music, inspiring stylized concert pieces, suites, and opera interludes by composers such as Johann Sebastian Bach, George Frideric Handel, Ludwig van Beethoven, Carl Maria von Weber, and most famously Frédéric Chopin, whose 20 polonaises set the romantic standard for the form. Beyond European art music, the polonaise tradition spread globally through migration and cultural exchange, appearing in wedding receptions in Maluku as a loosely defined country dance and remaining actively danced in southern Brazil by communities of German descent.\n\nIn contemporary Poland, the polonaise holds a prominent cultural and social role as the mandatory opening dance at the studniówka, the traditional prom held roughly one hundred days before high-school exit exams. It is also danced at weddings, New Year's celebrations, and state events. In December 2023, traditional Polish polonaise dancing was inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity, recognized as a form of joint celebration that commemorates family and community milestones while symbolizing cooperation, reconciliation, and equality across generations.",
+  "albums": [
+   {
+    "title": "Polonaises",
+    "artist": "Fryderyk Chopin, Samson François",
+    "year": "1986",
+    "mbid": "413067be-80c0-4914-9566-859af0d9a339",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/413067be-80c0-4914-9566-859af0d9a339",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Polonaise",
+    "verified": true
+   }
+  ],
+  "album_candidates": [
+   {
+    "title": "Danses nationales pour orchestre",
+    "artist": "H. Räter (Comp.)",
+    "source": "https://archive.org/details/dansesnationales01napr",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Kwiatkowski-chopin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Kwiatkowski-chopin.jpg/1280px-Kwiatkowski-chopin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2362,
+    "height": 1097,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Teofil Kwiatkowski / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKwiatkowski-chopin.jpg",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Polonez_Pod_Go%C5%82ym_Niebem_-_Korneli_Szlegel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Polonez_Pod_Go%C5%82ym_Niebem_-_Korneli_Szlegel.jpg/1280px-Polonez_Pod_Go%C5%82ym_Niebem_-_Korneli_Szlegel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2196,
+    "height": 1704,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Korneli Szlegel / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APolonez_Pod_Go%C5%82ym_Niebem_-_Korneli_Szlegel.jpg",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Jan_Norblin-_Polonais.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Jan_Norblin-_Polonais.jpg/1280px-Jan_Norblin-_Polonais.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2040,
+    "height": 3345,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Jean-Pierre Norblin de La Gourdaine / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJan_Norblin-_Polonais.jpg",
+    "description": "Polonez"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Zbi%C3%B3r_najulubie%C5%84szych_polonez%C3%B3w.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Zbi%C3%B3r_najulubie%C5%84szych_polonez%C3%B3w.jpg/1280px-Zbi%C3%B3r_najulubie%C5%84szych_polonez%C3%B3w.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3343,
+    "height": 4158,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Hoesick, Ferdynand Wilhelm / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AZbi%C3%B3r_najulubie%C5%84szych_polonez%C3%B3w.jpg",
+    "description": "Nuty. Zbiór najulubieńszych polonezów, wyd. 1890\nPolonez kościuszkowski  ;  Pożegnanie ojczyzny ; Polonez pożegnalny ; Polonez F-dur ; Polonez G-dur"
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -78,6 +167,362 @@
    "hora",
    "hopak"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The polonaise originated as a peasant walking dance in Poland, recorded as early as the 15th century under names such as chodzony, chmielowy, pieszy, and wielki. By the late 16th and 17th centuries, it was danced by the Szlachta nobility at weddings and court gatherings. Through King Henry III of France, who was previously King of Poland, the dance entered French courts in the 17th century and became popular across European ballrooms under the name danse polonaise. During the partitions of Poland between 1772 and 1918, composers like Michał Kleofas Ogiński used the polonaise to express patriotic longing and national survival.",
+   "how_it_is_danced": "The dance is performed by pairs marching in a procession led by the first couple. Participants walk arm-in-arm or holding hands, following a trajectory through the hall that includes figures such as promenades, alleys, parades, snails, and bridges where pairs raise joined hands for others to pass under. The basic step involves a slight knee bend on the supporting leg while taking a step forward with the other. The tempo is moderate, allowing participants of all experience levels to join.",
+   "music_and_instruments": "The polonaise is composed in a moderate 3/4 meter with a characteristic rhythm of an accented opening note followed by shorter subdivisions. In classical music scores, the indication alla polacca denotes this specific character. Historically, it was performed by court orchestras, solo keyboard instruments, and folk ensembles. Key historical collections include Princess Anna Maria of Saxony's compilation of over 350 polonaise sheet music examples.",
+   "costume_and_setting": "During its peak in the noble courts, men wore the kontusz, a long coat with fur-lined sleeves secured by a decorated satin and silk belt known as a pas słucki, alongside high boots and feathered fur hats. Women wore split-sleeved kontusz garments over long skirts, accompanied by jeweled headwear and boots. Later periods saw military-influenced uniforms and sabres under Napoleon, while today participants typically wear regional folk costumes or formal evening attire for events like proms.",
+   "occasions_and_meaning": "The polonaise is danced at major public events, New Year's balls, national celebrations, and weddings. Today, it is inextricably linked with the studniówka, the high-school prom held approximately one hundred days before final exams. UNESCO recognizes the tradition as a form of joint celebration that commemorates family and community moments, symbolizing cooperation, reconciliation, and equality.",
+   "notable_figures": "Key historical figures include Michał Kleofas Ogiński, composer of the 1794 polonaise 'Pożegnanie Ojczyzny', and Frédéric Chopin, who composed twenty polonaises that established the romantic piano repertoire. Princess Anna Maria of Saxony assembled a major historical collection of over 350 polonaise sheet music scores. Maria Szymanowska served as a vital piano pioneer preceding Chopin in the genre.",
+   "regional_variants": "Regional variants include the traditional folk chodzony found in Mazovia, the northern Moravian starodavny sharing rhythmic and character traits, the Swedish semiquaver polska sharing common historical origins with early polonaises, and the regional polones performed at wedding receptions in Maluku and in the interior of Rio Grande do Sul in Brazil.",
+   "lineage": "The polonaise developed from the 16th-century peasant chodzony walking dance into a 17th- and 18th-century courtly processional form. It shares roots with the Swedish polska and influenced various 18th- and 19th-century European classical dance movements and salon forms."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Processional glide step starting with a slight knee bend on one leg while taking a step forward with the other",
+    "Promenade walk arm-in-arm with a partner following the lead pair's trajectory",
+    "Arch bridge formation where pairs raise joined hands for other participants to pass underneath"
+   ],
+   "rhythm": "Moderate 3/4 meter with characteristic rhythm featuring an accented opening note followed by shorter subdivisions",
+   "formation": "Pairs marching in a procession or circle following a trajectory proposed by the first pair",
+   "level_notes": "Participants with no prior experience can observe others and join in on the dance due to its moderate tempo"
+  },
+  "claims": [
+   {
+    "text": "The polonaise is a dance originating in Poland, and one of the five Polish national dances in 34 time.",
+    "source": "https://en.wikipedia.org/wiki/Polonaise"
+   },
+   {
+    "text": "The original Polish-language name of the dance is chodzony, denoting a walking dance.",
+    "source": "https://en.wikipedia.org/wiki/Polonaise"
+   },
+   {
+    "text": "It is the opening dance in major events, at New Year's balls, on national days as well as other parties.",
+    "source": "https://en.wikipedia.org/wiki/Polonaise"
+   },
+   {
+    "text": "The polonaise is always the first dance at a studniówka, the Polish equivalent of the senior prom that occurs approximately 100 days before exams.",
+    "source": "https://en.wikipedia.org/wiki/Polonaise"
+   },
+   {
+    "text": "In 2023, the dance was included on the UNESCO Intangible Cultural Heritage Lists being recognized as a form of joint celebration.",
+    "source": "https://en.wikipedia.org/wiki/Polonaise"
+   },
+   {
+    "text": "John Philip Sousa wrote the Presidential Polonaise in 1886 after a suggestion from then-President Chester A. Arthur.",
+    "source": "https://en.wikipedia.org/wiki/Polonaise"
+   },
+   {
+    "text": "Polonaise originated as a peasant dance known under various names like chodzony or wielki, recorded as early as the 15th century.",
+    "source": "https://en.wikipedia.org/wiki/Polonaise"
+   },
+   {
+    "text": "La polonesa es una forma musical consistente en un movimiento de marcha moderada y ritmo ternario.",
+    "source": "https://es.wikipedia.org/wiki/Polonesa"
+   },
+   {
+    "text": "En su origen en el siglo XVI era una marcha solemne que daba principio y fin a una fiesta realizada en casa de una familia de la nobleza.",
+    "source": "https://es.wikipedia.org/wiki/Polonesa"
+   },
+   {
+    "text": "La polonaise fait partie des danses de Pologne dites nationales, avec le kujawiak, le krakowiak, l'oberek et le mazur.",
+    "source": "https://fr.wikipedia.org/wiki/Polonaise_(danse)"
+   },
+   {
+    "text": "La polonaise, danse polonaise traditionnelle est inscrite sur la liste représentative du patrimoine culturel immatériel de l'humanité par l'UNESCO.",
+    "source": "https://fr.wikipedia.org/wiki/Polonaise_(danse)"
+   },
+   {
+    "text": "A polonesa é uma dança bastante difundida nas festas de carnaval e ainda hoje é muito praticada no interior do Rio Grande do Sul, Brasil.",
+    "source": "https://pt.wikipedia.org/wiki/Polonesa"
+   },
+   {
+    "text": "Die Polonaise ist ein polnischer Nationaltanz, bei dem Tanzpaare im Reigen und moderaten Tempo nach bestimmten Figuren würdevoll schreiten.",
+    "source": "https://de.wikipedia.org/wiki/Polonaise"
+   },
+   {
+    "text": "Der Tanz entstand Ende des 16. und Anfang des 17. Jahrhunderts als Prozessionstanz auf den Groß- und Kleinadelhöfen der Szlachta.",
+    "source": "https://de.wikipedia.org/wiki/Polonaise"
+   },
+   {
+    "text": "Der Name Polonaise entstand erst um 1730, als der Tanz sich durch Heinrich III. zunÃ¤chst in Frankreich verbreitete.",
+    "source": "https://de.wikipedia.org/wiki/Polonaise"
+   },
+   {
+    "text": "Zu den bekanntesten zählen Viererreihe, Kreise, Serpentinen und Tunnel (Brücke).",
+    "source": "https://de.wikipedia.org/wiki/Polonaise"
+   },
+   {
+    "text": "Der Tanzschritt beginnt mit einer leichten Kniebeugung plié eines Beins, das zweite Bein wird dafür anschließend gestreckt, es folgen zwei Schritte nacheinander.",
+    "source": "https://de.wikipedia.org/wiki/Polonaise"
+   },
+   {
+    "text": "The polonaise is a joyful Polish group dance, which can be enacted by a few to even several hundreds of pairs marching in procession.",
+    "source": "https://ich.unesco.org/en/RL/01982"
+   },
+   {
+    "text": "The basic step involves bending one leg while taking a step forward with the other.",
+    "source": "https://ich.unesco.org/en/RL/01982"
+   },
+   {
+    "text": "During the dance, the pairs perform various figures, such as raising joined hands to create bridges under which other participants can pass.",
+    "source": "https://ich.unesco.org/en/RL/01982"
+   },
+   {
+    "text": "As the tempo of the polonaise is moderate, participants with no prior experience can observe others and join in on the dance.",
+    "source": "https://ich.unesco.org/en/RL/01982"
+   }
+  ],
+  "citation": {
+   "claims": 22,
+   "supported": 21,
+   "rate": 0.955
+  },
+  "albums": [
+   {
+    "title": "Polonaises",
+    "artist": "Fryderyk Chopin, Samson François",
+    "year": "1986",
+    "mbid": "413067be-80c0-4914-9566-859af0d9a339",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/413067be-80c0-4914-9566-859af0d9a339",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Polonaise",
+    "verified": true
+   }
+  ],
+  "images": [
+   {
+    "title": "File:Kwiatkowski-chopin.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Kwiatkowski-chopin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Kwiatkowski-chopin.jpg/1280px-Kwiatkowski-chopin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2362,
+    "height": 1097,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Teofil Kwiatkowski",
+    "description": "",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKwiatkowski-chopin.jpg",
+    "attribution": "Teofil Kwiatkowski / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Polonez Pod Gołym Niebem - Korneli Szlegel.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Polonez_Pod_Go%C5%82ym_Niebem_-_Korneli_Szlegel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Polonez_Pod_Go%C5%82ym_Niebem_-_Korneli_Szlegel.jpg/1280px-Polonez_Pod_Go%C5%82ym_Niebem_-_Korneli_Szlegel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2196,
+    "height": 1704,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Korneli Szlegel",
+    "description": "",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APolonez_Pod_Go%C5%82ym_Niebem_-_Korneli_Szlegel.jpg",
+    "attribution": "Korneli Szlegel / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Jan Norblin- Polonais.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Jan_Norblin-_Polonais.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Jan_Norblin-_Polonais.jpg/1280px-Jan_Norblin-_Polonais.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2040,
+    "height": 3345,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Jean-Pierre Norblin de La Gourdaine",
+    "description": "Polonez",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJan_Norblin-_Polonais.jpg",
+    "attribution": "Jean-Pierre Norblin de La Gourdaine / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Zbiór najulubieńszych polonezów.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Zbi%C3%B3r_najulubie%C5%84szych_polonez%C3%B3w.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Zbi%C3%B3r_najulubie%C5%84szych_polonez%C3%B3w.jpg/1280px-Zbi%C3%B3r_najulubie%C5%84szych_polonez%C3%B3w.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3343,
+    "height": 4158,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Hoesick, Ferdynand Wilhelm",
+    "description": "Nuty. Zbiór najulubieńszych polonezów, wyd. 1890\nPolonez kościuszkowski  ;  Pożegnanie ojczyzny ; Polonez pożegnalny ; Polonez F-dur ; Polonez G-dur",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AZbi%C3%B3r_najulubie%C5%84szych_polonez%C3%B3w.jpg",
+    "attribution": "Hoesick, Ferdynand Wilhelm / Wikimedia Commons / Public domain"
+   }
+  ],
+  "confidence": 0.98,
+  "music_profile": {
+   "tempo_bpm": "92",
+   "meter": "3/4",
+   "rhythm_pattern": "An accented opening note followed by shorter subdivisions and specific cadence patterns",
+   "instruments": [
+    "Flauto piccolo",
+    "Flauto",
+    "Oboi",
+    "Clarinetti",
+    "Fagotti",
+    "Corni",
+    "Trombe",
+    "Tromboni",
+    "Strings"
+   ],
+   "vocal_style": "not described in sources",
+   "musical_form": "ABA ternary form or suite movement with recurring thematic sections",
+   "mood_keywords": [
+    "majestic",
+    "stately",
+    "proud",
+    "joyful",
+    "moderate"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Polonaise No. 1 in A minor 'Pożegnanie Ojczyzny'",
+     "artist": "Michał Kleofas Ogiński"
+    },
+    {
+     "title": "Polonaise in A-flat major, Op. 53 'Heroic'",
+     "artist": "Frédéric Chopin"
+    }
+   ],
+   "sound_description": "A majestic orchestral or keyboard texture in moderate triple meter anchored by an accented rhythmic opening and flowing processional pulse."
+  },
+  "movement_profile": {
+   "posture": "Stolze Haltung (proud posture) with a majestic and dignified bearing",
+   "footwork": "The basic step involves bending one leg while taking a step forward with the other, followed by successive steps",
+   "arms_and_hands": "Partners walk arm-in-arm or with joined hands, occasionally raising hands to create bridges",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Pairs marching in a procession following a trajectory proposed by the first pair, executing figures such as promenades, alleys, parades, snails, and fountains",
+   "partnering": "Couples march together side by side, stopping to look at each other and bow periodically",
+   "tempo_feel": "A somewhat accelerated and flowing andante in moderate tempo",
+   "signature_moves": [
+    {
+     "name": "Die Promenade",
+     "description": "Couples march side by side in procession following the lead pair's path"
+    },
+    {
+     "name": "Die Fontaine / Bridge",
+     "description": "Pairs raise joined hands to create arches under which other participants pass"
+    }
+   ],
+   "levels_and_jumps": "Upright standing posture with smooth floor-level gliding steps and no jumps",
+   "difficulty": "beginner",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Royal Procession That Survived Partitions",
+   "logline": "Step into the stately world of Poland's national polonaise, a processional dance of survival and celebration.",
+   "beats": [
+    "Introduction to the studniówka high-school prom opening where students line up in pairs.",
+    "Historical roots in the 15th-century peasant chodzony walking dance.",
+    "Transformation into a French and European court promenade under royal patronage.",
+    "The defiant 1794 composition of Michał Kleofas Ogiński during Poland's partitions.",
+    "Breakdown of the basic step: slight knee bend and gliding forward step in 3/4 time.",
+    "Execution of spatial figures including processions, alleys, and overhead hand bridges.",
+    "UNESCO recognition of the tradition as a symbol of cooperation and equality."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Level 1",
+     "goal": "Master the basic processional posture and 3/4 walking step",
+     "drills": [
+      "Stand with proud posture and upright alignment",
+      "Practice the smooth 3/4 walking step with a subtle knee bend on the beat",
+      "Maintain steady pacing in a single-file line"
+     ]
+    },
+    {
+     "level": "Level 2",
+     "goal": "Execute partner connections and promenade formations",
+     "drills": [
+      "Link arms with a partner while maintaining the glide step",
+      "Practice stopping, turning toward partner, and bowing on cue",
+      "Follow a designated leader in a winding floor pattern"
+     ]
+    },
+    {
+     "level": "Level 3",
+     "goal": "Perform complex spatial figures including bridges and winding paths",
+     "drills": [
+      "Form overhead arches with joined hands while walking underneath",
+      "Execute serpentine 'snail' winding patterns in a group of pairs",
+      "Lead a multi-pair procession through dynamic spatial turns"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Formal evening wear and historic student prom attire",
+    "Winding lines of pairs holding hands across a grand ballroom",
+    "Raised arms forming arched bridges for dancers to pass through",
+    "Dignified head bows between partners during pauses"
+   ],
+   "instructor_persona": "A poised dance master with classical ballroom expertise and cultural knowledge of Polish traditions",
+   "music_cue": "Moderate 3/4 orchestral strings playing an opening rhythmic polonaise flourish at 92 BPM"
+  },
+  "connections": [
+   {
+    "name": "Mazurka",
+    "relation": "sibling",
+    "note": "One of Poland's five historic national dances in triple time."
+   },
+   {
+    "name": "Kujawiak",
+    "relation": "sibling",
+    "note": "Listed alongside the polonaise as one of the national dances of Poland."
+   },
+   {
+    "name": "Krakowiak",
+    "relation": "sibling",
+    "note": "Another of the five historic national dances of Poland."
+   },
+   {
+    "name": "Polska",
+    "relation": "variant",
+    "note": "Shares a common origin and close rhythmic resemblance with the early polonaise."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Seated upper-body arm movements and gentle torso turns following the 3/4 meter",
+    "standing_version": "Supported walking step holding onto a stable barre or partner without knee bends",
+    "tempo_and_range": "Reduced tempo and shortened spatial range with elimination of rapid direction changes",
+    "counts": "Counted in steady 3/4 meter matching the moderate walking pulse",
+    "avoid": [
+     "deep knee bends",
+     "rapid turns",
+     "loss of balance during partner promenades"
+    ]
+   },
+   "children": {
+    "game_version": "A cheerful train procession game where children follow a leader through winding room patterns and overhead bridge tunnels",
+    "duration_minutes": "3",
+    "counts": "Simplified 1-2-3 walking counts",
+    "avoid": [
+     "complex courtly bowing protocols",
+     "extended continuous walking without rest"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-15T07:09:29Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 13,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   }
+  ],
+  "via": {
+   "study_video": "performance"
+  }
  },
  "performances": [
   {
@@ -127,6 +572,15 @@
    }
   }
  ],
- "fingerprint": "309e984777ed7f32",
- "updated": "2026-12-05"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 2,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/polonaise.json"
+ },
+ "fingerprint": "2c0251a383802c81",
+ "updated": "2026-12-15"
 }

@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Peasant Dance of Bergamo
 NARRATION: This is Bergamask. 16th-19th century.
-ON SCREEN: Hero video, first 10 seconds (qiCBXpp-Xcs)
+ON SCREEN: Hero video, first 10 seconds (k67xnz6EA_g)
 ON SCREEN: Title card: Bergamask · Italy · 16th-19th century
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ MUSIC: underscore
 NARRATION: The dance was performed in a circular formation by couples.
 NARRATION: Men moved forward while women moved backward until the melody shifted, at which point couples would embrace and turn before restarting the cycle.
 NARRATION: Watch for Circular progression.
-ON SCREEN: Hero video full screen, 30–45 s (qiCBXpp-Xcs)
+ON SCREEN: Hero video full screen, 30–45 s (k67xnz6EA_g)
 ON SCREEN: Captions name each signature move as it appears
 MUSIC: diegetic (the video's own sound), underscore under narration
 
@@ -311,7 +311,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Associated with rustic settings and the commedia dell'arte, the dance was performed by peasants and later adapted for theatrical and courtly instrumental settings.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'qiCBXpp-Xcs', 'checked_by_vision_model': False, 'title': 'Marco Uccellini | Aria sopra la Bergamasca'}
+Hero video: {'youtube_id': 'k67xnz6EA_g', 'checked_by_vision_model': False, 'title': 'bergamasca sheeps ( bergamasca koyunu)'}
 Images: 2 licensed — Peter Paul Rubens / Wikimedia Commons / Public domain (Public domain); Mario Uccelini / Wikimedia Commons / Public domain (Public domain)
 Footage: MISSING
 Motifs: 16th-century lute tablature, Circular dance patterns, Italian village landscapes

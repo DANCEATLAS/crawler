@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "pravo-horo",
  "name": "Pravo Horo",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BG"
@@ -12,7 +12,9 @@
   "name": "Pravo Horo",
   "country": "Bulgaria",
   "country_code": "BG",
+  "flag_emoji": "🇧🇬",
   "region": "national",
+  "family": "folk-circle",
   "era": "Traditional; Thracian origin",
   "tagline": "Bulgaria's most basic 'straight' national line dance.",
   "profile": "The 'straight/right' horo, a simple village line dance in 2/4 or 6/8 (counted 3+3) with a three-measure pattern (quick-quick-slow-slow). Dancers form concentric curving lines facing in, using a hand hold or belt hold (na lesa); the basic step dives toward the center and travels counter-clockwise. Regional styles vary - smooth in Thrace, sharp with lifted knees in the Shop region, earthy in Dobrudzha (where it is called Opas). Considered the national dance of Bulgaria (English Wikipedia; Eliznik).",
@@ -20,7 +22,8 @@
   "aliases": [
    "Pravo trakijsko horo",
    "Zonaradiko (Greek)",
-   "Право хоро"
+   "Право хоро",
+   "Zonaradiko"
   ],
   "related": [
    "Dunavsko horo",
@@ -29,7 +32,9 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Pravo",
-   "https://eliznik.org.uk/traditions-in-bulgaria/traditional-bulgarian-dancing/regional-dance-styles/"
+   "https://eliznik.org.uk/traditions-in-bulgaria/traditional-bulgarian-dancing/regional-dance-styles/",
+   "https://www.wikidata.org/wiki/Q2108049",
+   "https://de.wikipedia.org/wiki/Pravo_Horo"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Pravo",
   "wikidata_qid": "Q2108049",
@@ -42,6 +47,13 @@
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.25,
+  "last_researched_at": "2026-12-15T07:10:32Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Pravo Horo, derived from the Bulgarian words for 'straight' (pravo) and 'circle dance' (horo), is widely considered the national dance of Bulgaria. Its name distinguishes it from the many asymmetrical or 'uneven' rhythms common in Balkan folk music, as it adheres to a steady 2/4 or 6/8 meter. The dance is a staple of social life, performed at weddings, feast days, and community gatherings where musicians are present. Its structure is inherently communal, consisting of one or more concentric, curving lines of dancers facing the center. Participants connect either by holding hands in a 'W' position or by grasping the belts or sashes of their neighbors, a hold known as 'na lesa'. The movement is characterized by a heavy, earthy quality, with knees kept slightly bent and flexing with each step. The basic pattern follows a three-measure sequence of quick-quick-slow-slow, which often results in a rhythmic tension against the 4-beat musical phrases. As the line moves toward the right, the dancers collectively step toward the center and back out, creating a hypnotic, undulating motion that can persist for hours in village settings. While the basic step is consistent, regional variations are common; some dancers incorporate stamps, chugs, or triplets to ornament the movement. In Greece, a version of this dance is known as Zonaradiko. The dance is not merely a performance but a living social tradition, with the leader and tail dancer often holding handkerchiefs to signal the flow of the line. The interplay between the dancers' steps and the instrumental music, which often alternates between 2/4 singing sections and 6/8 instrumental sections, creates a dynamic, evolving experience that remains central to Bulgarian cultural identity.",
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -52,6 +64,194 @@
    "dunavsko-horo",
    "lesnoto"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The dance originates from the Thracian region of Bulgaria. The name 'pravo' refers to the even-numbered rhythm, contrasting with the complex, uneven meters like 5/8 or 7/8 found in other regional dances.",
+   "how_it_is_danced": "Dancers form lines facing the center, using either a hand hold or a belt hold. The movement involves a three-measure pattern of quick-quick-slow-slow, with the line traveling to the right. Knees remain slightly bent throughout.",
+   "music_and_instruments": "Music is typically in 2/4 or 6/8 time. Instrumental portions often use triplets, creating a tension between the 3-beat dance structure and the 4-beat musical structure.",
+   "costume_and_setting": "Performed at weddings, feast days, and official occasions. Leaders may carry handkerchiefs.",
+   "occasions_and_meaning": "A social dance for celebrations; it is considered the national dance of Bulgaria, Albania, and North Macedonia.",
+   "notable_figures": "not described in sources",
+   "regional_variants": "Variations exist across Bulgaria and the Balkans, including the Greek Zonaradiko. Some regions intersperse the basic step with local variations.",
+   "lineage": "Related to the Faroese ballad step and various line dances across Europe and the Middle East."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Step R foot forward and slightly diagonally R",
+    "Step L foot next to R",
+    "Step R foot forward and slightly diagonally R",
+    "Pause",
+    "Step L foot forward and slightly diagonally to R",
+    "Turn slightly L to face center",
+    "Step R foot straight back",
+    "Step L foot next to R",
+    "Step R foot straight back",
+    "Pause",
+    "Step L foot back and slightly to L",
+    "Pause"
+   ],
+   "rhythm": "2/4 or 6/8 (counted as 3+3)",
+   "formation": "Concentric curving lines facing center",
+   "level_notes": "Beginner-friendly, but requires consistent knee flexion and group coordination."
+  },
+  "claims": [
+   {
+    "text": "Pravo Horo is a simple folk dance from Bulgaria that is done throughout the Balkan countries.",
+    "source": "https://en.wikipedia.org/wiki/Pravo"
+   },
+   {
+    "text": "The dance is a staple of weddings, feast days, and other celebrations.",
+    "source": "https://en.wikipedia.org/wiki/Pravo"
+   },
+   {
+    "text": "The dance is performed in concentric curving lines with dancers facing the center.",
+    "source": "https://en.wikipedia.org/wiki/Pravo"
+   },
+   {
+    "text": "The styling is heavy and earthy with knees slightly bent.",
+    "source": "https://en.wikipedia.org/wiki/Pravo"
+   },
+   {
+    "text": "The name refers to the even-numbered rhythm (2/4).",
+    "source": "https://de.wikipedia.org/wiki/Pravo_Horo"
+   },
+   {
+    "text": "The dance is a living tradition performed at all types of family and official occasions.",
+    "source": "https://de.wikipedia.org/wiki/Pravo_Horo"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Specific musical instruments used in traditional ensembles are not explicitly named in the sources.",
+   "Historical timeline of the dance's development is limited to 'Thracian origin'.",
+   "No specific notable figures or choreographers are identified."
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "",
+   "meter": "2/4 or 6/8",
+   "rhythm_pattern": "Quick-quick-slow-slow (3 measures)",
+   "instruments": [],
+   "vocal_style": "not described in sources",
+   "musical_form": "Often 4- or 8-takt units",
+   "mood_keywords": [
+    "hypnotic",
+    "steady",
+    "earthy"
+   ],
+   "reference_recordings": [],
+   "sound_description": "Music often uses triplets in 6/8 time, with a 2/4 meter used for singing portions. The melody often follows a 4-beat structure that conflicts with the 3-beat dance step, creating a characteristic rhythmic tension."
+  },
+  "movement_profile": {
+   "posture": "Earthy and heavy, with knees always slightly bent and flexing with each step.",
+   "footwork": "Quick-quick-slow-slow pattern with sliding motions on the first two steps.",
+   "arms_and_hands": "Hand hold (W-position) or belt hold (na lesa).",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Concentric curving lines moving toward the center and back out while traveling to the right.",
+   "partnering": "Collective line movement; leader and tail dancer may use handkerchiefs.",
+   "tempo_feel": "Steady, potentially hypnotic over long durations.",
+   "signature_moves": [
+    {
+     "name": "Stamp",
+     "description": "A small stamp added by the foot before steps on beats 1 and 2."
+    },
+    {
+     "name": "Chug",
+     "description": "Scooting both heels forward while weight is shared on both feet."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "beginner",
+   "what_to_avoid": "Avoid locking knees; maintain constant flexion."
+  },
+  "episode_brief": {
+   "title_hook": "The Straight Dance of the Balkans",
+   "logline": "Discover the hypnotic, communal rhythm of Pravo Horo, the dance that connects the Balkans.",
+   "beats": [
+    "Introduction to the 'straight' rhythm in a village setting.",
+    "Demonstration of the basic quick-quick-slow-slow step.",
+    "Explanation of the 'na lesa' belt hold.",
+    "The role of the leader and the handkerchief.",
+    "Regional variations and the transition from 2/4 to 6/8 music.",
+    "The hypnotic effect of the 30-minute dance cycle."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the basic step pattern",
+     "drills": [
+      "Practice the quick-quick-slow-slow rhythm in place",
+      "Add the forward/backward step progression",
+      "Focus on knee flexion"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Concentric circles of dancers",
+    "Handkerchiefs held by the line leader",
+    "Close-up of feet on the ground to show the sliding motion"
+   ],
+   "instructor_persona": "A local folk dance practitioner from a Bulgarian village.",
+   "music_cue": "Traditional instrumental ensemble featuring 6/8 triplet rhythm."
+  },
+  "connections": [
+   {
+    "name": "Zonaradiko",
+    "relation": "variant",
+    "note": "The Greek name for the same dance."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the arm movements and upper body sway while seated.",
+    "standing_version": "Perform the steps with support from a chair, focusing on small weight shifts.",
+    "tempo_and_range": "Reduced tempo, minimal knee flexion.",
+    "counts": "Simplified to 4 counts.",
+    "avoid": [
+     "Jumping",
+     "Deep knee bends",
+     "Rapid directional changes"
+    ]
+   },
+   "children": {
+    "game_version": "A follow-the-leader line game using the basic step.",
+    "duration_minutes": "5",
+    "counts": "Simplified to 4 counts.",
+    "avoid": [
+     "Complex ornamentations"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-15T07:10:32Z",
+  "qc_score": 9.25
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 13,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ],
+  "via": {
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
  "performances": [
   {
@@ -104,6 +304,15 @@
    }
   }
  ],
- "fingerprint": "68d2cf8765daceba",
- "updated": "2026-12-05"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 7,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/pravo-horo.json"
+ },
+ "fingerprint": "caef494e958101a8",
+ "updated": "2026-12-15"
 }

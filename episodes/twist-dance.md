@@ -1,8 +1,8 @@
 # Twist (dance) — episode pack
 
-*Status: draft · built 2026-12-14 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a hero video; licensed images (3 needed)
+**Gaps** (handed to the research queue): licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic early-1960s studio host who breaks down dance mechanics using plain, vivid physical analogies.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: When the Dance Floor Let Go
 NARRATION: This is Twist (dance). 1958–1960s.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (ofBp0Mvt3S8)
 ON SCREEN: Title card: Twist (dance) · United States · 1958–1960s
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ MUSIC: underscore
 NARRATION: Dancers stand with feet approximately shoulder-width apart, either squared or with one foot slightly advanced in a prizefighter position.
 NARRATION: With knees slightly bent and elbows crooked, the hips, torso, and legs rotate rhythmically on the balls of the feet as a single unit while arms counter-balance the motion.
 NARRATION: Watch for Cigarette Grind, Towel Swivel, Single Leg Twist.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (ofBp0Mvt3S8)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Stationary footprint requiring minimal floor space; performed solo, facing an unattached partner, or in crowds.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -324,7 +324,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Initially danced in teenage living rooms, dance halls, and television soundstages like American Bandstand, the dance quickly conquered nightlife venues such as New York's Peppermint Lounge on West 45th Street. Danced in casual youth apparel or upscale eveningwear, the dance required minimal floor space, enabling crowded ballroom and nightclub floors to accommodate hundreds of dancers simultaneously without collision.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'ofBp0Mvt3S8', 'checked_by_vision_model': True, 'title': 'RTSF 2019 – Stephen & Chanzie – Twisting The Night Away'}
 Images: 1 licensed — Hochneder, Christa / Wikimedia Commons / CC BY-SA 3.0 de (CC BY-SA 3.0 de)
 Footage: Brian Henderson's Bandstand - 2 December 1961 — https://archive.org/details/brian-hendersons-bandstand-2-december-1961
 Motifs: Close-up of leather shoes grinding against a polished wooden dance floor., Vintage television studio cameras tracking dancers on American Bandstand., Velvet ropes and flashing neon outside New York's packed Peppermint Lounge.

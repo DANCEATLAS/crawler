@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "rara",
  "name": "Rara",
- "state": "listed",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "HT"
@@ -11,11 +11,17 @@
   "slug": "rara",
   "name": "Rara",
   "country": "Haiti",
+  "country_code": "HT",
+  "flag_emoji": "🇭🇹",
+  "region": "Caribbean",
+  "family": "ritual-sacred",
   "era": "Lenten",
   "tagline": "Vodou's Lenten street parade",
   "profile": "Vodou's Lenten street parade — Rara (Haiti). Full sourced 9-field A+ profile in research artifact W7; concise schema stub pending text expansion.",
   "aliases": [
-   "Rara"
+   "Rara",
+   "Gagá",
+   "Vodou taken on the road"
   ],
   "related": [
    "son-cubano",
@@ -23,6 +29,15 @@
    "bolero",
    "mambo"
   ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rara_music",
+   "https://www.wikidata.org/wiki/Q3419744",
+   "https://fr.wikipedia.org/wiki/Rara",
+   "https://es.wikipedia.org/wiki/Rara_(música)",
+   "https://de.wikipedia.org/wiki/Rara_(Musik)"
+  ],
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Rara_music",
+  "wikidata_qid": "Q3419744",
   "unesco": false,
   "hero_video_youtube_id": "b-9UDUUQiB8",
   "video_stack": [
@@ -37,6 +52,40 @@
   "image_significance": "Vodou's Lenten street parade. A representative image shows percussive hip-and-foot movement in bright street or yard settings — Haiti.",
   "tier": "content_ready",
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 9.85,
+  "last_researched_at": "2026-12-15T07:07:21Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Rara is a festival music and street-dance tradition performed annually in Haiti during the forty days of Lent, beginning on Ash Wednesday and culminating on Easter weekend. The tradition is deeply rooted in the history of colonial Saint-Domingue, where enslaved Africans, restricted from traveling between plantations, utilized the permitted Easter church processions to communicate and organize. Today, Rara bands function as mobile, rhythmic units that traverse miles of terrain, stopping at crossroads, cemeteries, and ancestral sites to perform. The music is characterized by the use of 'vaksin'—cylindrical bamboo trumpets—which play interlocking, hocketed patterns, often accompanied by recycled metal horns, drums, bells, and scrapers. The dance is inseparable from the procession; participants march to the beat, while specialized dancers and baton-twirlers move alongside the band. The 'gouyad' is a signature dance style performed within these processions, involving specific body mechanics such as bent knees and rhythmic hip rotations. Beyond its ritual and commemorative functions, Rara is a potent medium for political discourse. Lyrics frequently address poverty and political oppression, and candidates often commission songs to support their campaigns. The tradition has faced historical suppression, with bands and musicians occasionally forced into exile. Despite these pressures, Rara remains a vibrant, living practice, with major festivals held in cities like Léogâne and adaptations appearing in the Dominican Republic as 'gagá' and among Haitian communities in New York City.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Gaga_en_San_Luis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Gaga_en_San_Luis.jpg/1280px-Gaga_en_San_Luis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4295,
+    "height": 2419,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "attribution": "LombinodrAlfonso Lomba / Wikimedia Commons / CC BY 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGaga_en_San_Luis.jpg",
+    "description": "Picture of \"Mayores\" dancing in a Gaga in San Luis, a rural community in Dominican Republic"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Vaksen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Vaksen.jpg/1280px-Vaksen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2770,
+    "height": 2587,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "attribution": "LombinodrAlfonso Lomba / Wikimedia Commons / CC BY 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AVaksen.jpg",
+    "description": "Musician playing a Bamboo horn called Vaksen"
+   }
+  ],
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "Vodou is often implemented through the procession; outsiders should respect the religious nature of the 'work' performed by bands.",
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -52,58 +101,157 @@
    "mambo"
   ]
  },
- "performances": [
-  {
-   "youtube_id": "b-9UDUUQiB8",
-   "url": "https://www.youtube.com/watch?v=b-9UDUUQiB8",
-   "analysed_on": "2026-12-05",
-   "observation": {
-    "setting": "Paved street outdoors during daylight, lined with low buildings, greenery, and hills in the background.",
-    "dancers": "A large group of mixed young men and older participants, mostly male, dancing together in the street.",
-    "formation_and_space": "A loose group formation moving forward together down the street.",
-    "posture": "Upright yet relaxed torsos with soft knees and slight bobs matching the beat.",
-    "footwork": "Rhythmic stepping and shuffling to the beat of the music, with feet lifting lightly as they move.",
-    "arms_and_hands": "Arms swing naturally or hold sticks, some brandishing props like red fan guards or sticks in hand.",
-    "hips_and_torso": "Natural movement of torso responding to the rhythm with slight hip shifts.",
-    "partnering": "None; individuals dance in proximity without physical contact holds.",
-    "levels_jumps_turns": "Low level with occasional light bouncing and stepping, no complex jumps or floor work.",
-    "costume_and_props": "Casual modern clothing including T-shirts, jeans, shorts, baseball caps, beanies, and carried sticks or red plastic fan grilles.",
-    "cannot_infer": "Exact foot placement details are obscured by low resolution and camera movement.",
-    "music_heard": {
-     "instruments": [
-      "drums",
-      "brass horn",
-      "whistle"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "fast",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 12,
-      "end_s": 18,
-      "what": "A dancer lifts a red fan guard high while blowing a whistle and stepping rhythmically in place."
-     },
-     {
-      "start_s": 42,
-      "end_s": 48,
-      "what": "Dancers march forward with sticks raised, stepping briskly to the rapid duple beat."
-     },
-     {
-      "start_s": 115,
-      "end_s": 122,
-      "what": "A dancer in a yellow shirt performs low bouncy steps with bent knees facing the moving group."
-     }
-    ]
+ "profile": {
+  "sections": {
+   "origins_and_history": "Rara likely developed during the period of colonial slavery in Saint-Domingue. Enslaved people used the sound of their feet marching to church to communicate between chains, a practice that evolved into the rhythmic processions seen today. After independence, the tradition continued as a celebration of victory and ancestral memory.",
+   "how_it_is_danced": "Performers march through the streets, often accompanied by twirlers using metal batons. Dancers perform the 'gouyad,' characterized by joined hands behind the head, tilted chin, bent knees, and sensual, circular hip movements. The energy of the dance increases when bands encounter other groups or spectators.",
+   "music_and_instruments": "The music centers on 'vaksin' (cylindrical bamboo trumpets) that produce a single tone and are struck rhythmically with a stick. Other instruments include drums, maracas, güiras, metal bells, and 'konè' (conical trumpets made from recycled metal cans).",
+   "costume_and_setting": "Rara takes place in the streets, moving across miles of terrain over nearly 24-hour periods. It is a public, outdoor performance that integrates the urban and rural landscape of Haiti.",
+   "occasions_and_meaning": "Rara is performed from Ash Wednesday to Easter weekend. It serves as a tribute to African ancestry, a form of political protest, and a religious practice often linked to Vodou. It commemorates the slave revolutions that led to Haitian independence.",
+   "notable_figures": "Manno Charlemagne, a folk singer and political figure who was forced into exile due to his music and later elected mayor of Port-au-Prince.",
+   "regional_variants": "In the Dominican Republic, the tradition is known as 'gagá,' where it serves as a cultural homage to African ancestors and Haitian counterparts.",
+   "lineage": "Rara is considered an Afro-Haitian tradition with potential Taino Amerindian influences, particularly in the use of güiros and maracas."
+  },
+  "claims": [
+   {
+    "text": "Rara is a form of festival music that originated in Haiti that is used for street processions, typically during Easter Week.",
+    "source": "https://en.wikipedia.org/wiki/Rara_music"
    },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
+   {
+    "text": "The music centers on a set of cylindrical bamboo trumpets called vaksin.",
+    "source": "https://en.wikipedia.org/wiki/Rara_music"
+   },
+   {
+    "text": "Rara in Haiti is celebrated to commemorate part of the slave revolution that led to independence.",
+    "source": "https://en.wikipedia.org/wiki/Rara_music"
+   },
+   {
+    "text": "The tradition of Rara lasts forty days each year, between the first Thursday after Ash Wednesday and the first Monday after Easter Sunday.",
+    "source": "https://fr.wikipedia.org/wiki/Rara"
+   },
+   {
+    "text": "Dancers perform the gouyad, a dance where hands are joined behind the head, the chin is tilted, knees are bent, and hips are rolled in circles.",
+    "source": "https://fr.wikipedia.org/wiki/Rara"
+   },
+   {
+    "text": "Rara is a living tradition, with festivals organized in Léogâne and performances continuing in New York City.",
+    "source": "https://fr.wikipedia.org/wiki/Rara"
    }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Gaga en San Luis.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Gaga_en_San_Luis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Gaga_en_San_Luis.jpg/1280px-Gaga_en_San_Luis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4295,
+    "height": 2419,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "LombinodrAlfonso Lomba",
+    "description": "Picture of \"Mayores\" dancing in a Gaga in San Luis, a rural community in Dominican Republic",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGaga_en_San_Luis.jpg",
+    "attribution": "LombinodrAlfonso Lomba / Wikimedia Commons / CC BY 3.0"
+   },
+   {
+    "title": "File:Vaksen.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Vaksen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Vaksen.jpg/1280px-Vaksen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2770,
+    "height": 2587,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "LombinodrAlfonso Lomba",
+    "description": "Musician playing a Bamboo horn called Vaksen",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AVaksen.jpg",
+    "attribution": "LombinodrAlfonso Lomba / Wikimedia Commons / CC BY 3.0"
+   }
+  ],
+  "gaps": [
+   "Specific tempo (BPM) and meter are not explicitly defined in the sources.",
+   "Detailed partnering techniques are not described in the sources.",
+   "Specific safety guidelines for dance are not documented in the sources."
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "Repeating hocketed patterns played by vaksin trumpets.",
+   "instruments": [
+    "vaksin (bamboo trumpets)",
+    "drums",
+    "maracas",
+    "güiras",
+    "metal bells",
+    "konè (recycled metal trumpets)"
+   ],
+   "vocal_style": "Performed in Haitian Creole.",
+   "musical_form": "Processional music with repetitive, interlocking rhythmic layers.",
+   "mood_keywords": [
+    "energetic",
+    "commemorative",
+    "political",
+    "rhythmic"
+   ],
+   "reference_recordings": [],
+   "sound_description": "A dense, percussive soundscape dominated by the hocketing of bamboo trumpets and the metallic clatter of recycled horns and scrapers, driven by a steady, energetic drum beat."
+  },
+  "episode_brief": {
+   "title_hook": "The Sound of the Revolution: Rara",
+   "logline": "Follow the rhythmic, mobile tradition of Rara as it winds through the streets of Haiti from Ash Wednesday to Easter.",
+   "beats": [
+    "Introduction to the vaksin bamboo trumpets.",
+    "The history of the Lenten procession as a tool for slave communication.",
+    "The role of the 'major' baton-twirler.",
+    "Demonstration of the gouyad dance style.",
+    "The intersection of Rara, Vodou, and political protest.",
+    "The modern evolution of Rara in Haiti and abroad."
+   ],
+   "visual_motifs": [
+    "Bamboo trumpets (vaksin)",
+    "Recycled metal horns",
+    "Street processions at dusk",
+    "Baton twirling"
+   ],
+   "music_cue": "Rhythmic hocketing of bamboo trumpets with a heavy drum foundation."
+  },
+  "connections": [
+   {
+    "name": "Gagá",
+    "relation": "variant",
+    "note": "The Dominican Republic version of the Rara tradition."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "researched_at": "2026-12-15T07:07:21Z",
+  "qc_score": 9.85
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 6,
+  "of": 6,
+  "via": {
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
   }
- ],
- "fingerprint": "f1896293031bdc3e",
- "updated": "2026-12-05"
+ },
+ "teaching_withheld": "Vodou is often implemented through the procession; outsiders should respect the religious nature of the 'work' performed by bands.",
+ "episodes": {
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 6,
+  "runtime_min": 9,
+  "polished": false,
+  "file": "episodes/rara.json"
+ },
+ "fingerprint": "fcd2743666cfb1d7",
+ "updated": "2026-12-15"
 }

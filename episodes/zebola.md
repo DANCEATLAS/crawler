@@ -2,7 +2,7 @@
 
 *Status: withheld-chapters · built 2026-12-15 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a hero video; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; signature moves; the costume & setting section
+**Gaps** (handed to the research queue): tempo (bpm); meter; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; signature moves; the costume & setting section
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A music historian or a veteran Congolese musician.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Voice of the Sebene
 NARRATION: This is Zebola. 20th century.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (d4nWXTMPVb8)
 ON SCREEN: Title card: Zebola · Democratic Republic of the Congo · 20th century
 MUSIC: theme (30 s)
 
@@ -32,7 +32,7 @@ ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (d4nWXTMPVb8)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Often involves joining choreographed dance formations on stage, sometimes leading the front dance line.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -95,7 +95,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'd4nWXTMPVb8', 'checked_by_vision_model': True, 'title': 'Zongo Kongo Dance upper body circles and hipsKongo, Music Zebola Les Tambours de Brazza'}
 Images: 2 licensed — Kongo96 / Wikimedia Commons / CC BY 4.0 (CC BY 4.0); OZRT - Office Zaïrois de Radio Télévision / Wikimedia Commons / Public domain (Public domain)
 Footage: MISSING
 Motifs: Maracas, Microphone, Urban street scenes of Kinshasa
@@ -105,7 +105,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 58 tutorial(s) of the african-diaspora family studied · videos studied: 58
+Source: 59 tutorial(s) of the african-diaspora family studied · videos studied: 59
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
 Cues: rock step; bend your knees; quick quick slow; 1-2-3; y cierra; y uno dos tres cuatro cinco seis siete ocho; side step; have fun; 5-6-7-8-hold; lets build it up; now put them together; bend the knees

@@ -2,7 +2,7 @@
 
 *Status: withheld-chapters · built 2026-12-15 · judge 9.45 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed reference footage; the costume & setting section; notable figures; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage; the costume & setting section; notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A knowledgeable member of the Alevi community or a cultural historian.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Crane's Path: Understanding Semah
 NARRATION: This is Semah, Alevi-Bektaşi ritual. 10th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (e2zsCoNnfg8)
 ON SCREEN: Title card: Semah, Alevi-Bektaşi ritual · Turkey · 10th century to present
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: Dancers move in circular paths and rotate around their own axes.
 NARRATION: The right hand is held palm-up, and the left hand is held palm-down.
 NARRATION: Movements alternate between slow and fast, often imitating the flight of a crane.
 NARRATION: Watch for Turnalar semahı.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (e2zsCoNnfg8)
 ON SCREEN: Captions name each signature move as it appears
 MUSIC: diegetic (the video's own sound), underscore under narration
 
@@ -99,7 +99,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'e2zsCoNnfg8', 'checked_by_vision_model': True, 'title': 'Semah, Alevi-Bektaşi ritual'}
 Images: 5 licensed — myself / Wikimedia Commons / Public domain (Public domain); Jamie Price / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); Calligraphy by Muhammad-i Azhar / Wikimedia Commons / Public domain (Public domain); Hidayetgoktas / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Unknown artistUnknown artist / Wikimedia Commons / Public domain (Public domain)
 Footage: MISSING
 Motifs: Circular movement patterns, The saz instrument, Crane imagery
@@ -109,7 +109,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 70 tutorial(s) of the ritual-sacred family studied · videos studied: 70
+Source: 71 tutorial(s) of the ritual-sacred family studied · videos studied: 71
 Counting: count the Aksak bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: deong-ttakki-deongtta-eolssu; uno dos; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop

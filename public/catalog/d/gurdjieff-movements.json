@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "gurdjieff-movements",
  "name": "Gurdjieff movements",
- "state": "listed",
+ "state": "not_published",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "CN"
@@ -39,6 +39,13 @@
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "reject",
+  "qc_score": 8.15,
+  "last_researched_at": "2026-12-15T07:20:47Z",
+  "pipeline_version": "v3.3",
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "The movements are described as 'sacred dances' used for self-observation and self-study.",
   "hero_source": "crawler:crowd_wisdom_weak",
   "hero_qc": {
    "verdict": "pass",
@@ -49,56 +56,27 @@
    "sufi-whirling"
   ]
  },
- "performances": [
-  {
-   "youtube_id": "hF6Hlbu-1FI",
-   "url": "https://www.youtube.com/watch?v=hF6Hlbu-1FI",
-   "analysed_on": "2026-11-27",
-   "observation": {
-    "setting": "A wood-floored auditorium or stage with red curtains and wooden acoustic wall panels.",
-    "dancers": "A mixed group of about 20 adults, including both men and women, dressed in uniform attire.",
-    "formation_and_space": "Arranged in a V-shape or wedge formation facing forward, standing in place without traveling.",
-    "posture": "Upright torso, straight back, weight balanced evenly on both feet with slightly soft or straight knees.",
-    "footwork": "Subtle stepping or weight shifts in place that cannot be seen in detail due to long robes and low camera angles; feet appear to step side-to-side or remain stationary on the beat.",
-    "arms_and_hands": "Arms move in synchronized sequences: held at sides, extended forward horizontally, raised overhead with palms facing forward, or bent at elbows with hands near shoulders.",
-    "hips_and_torso": "Hips and torso remain mostly upright and still, focused on precise arm and hand positioning.",
-    "partnering": "None; dancers move independently in unison.",
-    "levels_jumps_turns": "No jumps, floor work, or turns; dancers remain standing at one level throughout.",
-    "costume_and_props": "Matching long dark red robes with light beige or grey sashes, light beige trousers, and dark shoes.",
-    "cannot_infer": "Exact footwork details and weight transfers are obscured by long robes and stationary camera angles.",
-    "music_heard": {
-     "instruments": [
-      "piano"
-     ],
-     "vocals": "none",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 51,
-      "end_s": 65,
-      "what": "Dancers shift weight gently from side to side in place while keeping arms down at their sides."
-     },
-     {
-      "start_s": 122,
-      "end_s": 147,
-      "what": "Dancers raise arms forward, then upward and overhead with palms facing out in unison."
-     },
-     {
-      "start_s": 198,
-      "end_s": 224,
-      "what": "Dancers alternate extending arms straight forward and raising them vertically in a rhythmic sequence."
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
+ "readiness": {
+  "standard": "AR-1",
+  "have": 5,
+  "of": 6,
+  "missing": [
+   {
+    "key": "published",
+    "label": "passed every quality gate and the independent judge"
    }
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
   }
- ],
- "fingerprint": "f4fca5ac227dee26",
- "updated": "2026-11-27"
+ },
+ "teaching_withheld": "The movements are described as 'sacred dances' used for self-observation and self-study.",
+ "fingerprint": "f1af7de93250c658",
+ "updated": "2026-12-15"
 }

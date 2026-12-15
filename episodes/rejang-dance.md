@@ -2,7 +2,7 @@
 
 *Status: withheld-chapters · built 2026-12-15 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed reference footage; signature moves; the music & instruments section; notable figures
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed reference footage; signature moves; the music & instruments section; notable figures
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A Balinese temple elder or community guardian explaining the devotional mindset of ngayah.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Offering of Ngayah
 NARRATION: This is Rejang dance.
-ON SCREEN: Hero video, first 10 seconds (GjV3VxHoHKg)
+ON SCREEN: Hero video, first 10 seconds (4Q_QWcIDVnY)
 ON SCREEN: Title card: Rejang dance · Indonesia · not described in sources
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ MUSIC: underscore
 NARRATION: The dance takes the form of a harmonious procession.
 NARRATION: Participants undergo no prior formal training, believing that the spirit of ngayah guides their bodies to move in complete unison.
 NARRATION: Girls as young as two or three years old join the communal line, moving together under shared devotion.
-ON SCREEN: Hero video full screen, 30–45 s (GjV3VxHoHKg)
+ON SCREEN: Hero video full screen, 30–45 s (4Q_QWcIDVnY)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Procession through temple grounds and the village hall of Bale Agung.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -97,7 +97,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'GjV3VxHoHKg', 'checked_by_vision_model': False, 'title': '"Tari Rejang Dewa" - Amazing Traditional Balinese Dance'}
+Hero video: {'youtube_id': '4Q_QWcIDVnY', 'checked_by_vision_model': True, 'title': "BALINESE'S WONDERFUL CULTURE - THE HOLY REJANG DANCE #BaliGoLiveCulture"}
 Images: 6 licensed — Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); EGimaging / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Haridi123 / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Goverment of Jakarta Special Capital Region / Wikimedia Commons / Public domain (Public domain); Ferry pepenk / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Bale Agung communal hall architecture, Temple courtyards of Klungkung and Karangasem, Young toddlers walking in communal temple processions

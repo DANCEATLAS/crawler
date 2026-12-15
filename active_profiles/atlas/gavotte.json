@@ -1,13 +1,92 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex Baroque footwork"
+        ],
+        "counts": "Basic 1-2-3-4 walking rhythm.",
+        "duration_minutes": "3",
+        "game_version": "Follow-the-leader chain dance."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "Rapid balance changes"
+        ],
+        "counts": "Simplified 4-count patterns.",
+        "seated_version": "Perform arm movements and rhythmic tapping to the 2/2 beat.",
+        "standing_version": "Simplified step-touch sequences without jumps.",
+        "tempo_and_range": "Reduced tempo; minimal vertical movement."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Courtly: held gracefully; Breton: linked pinkies or arms in a chain.",
+      "difficulty": "intermediate",
+      "footwork": "Contretemps (hop and extension) and assemblé (jump to closed position).",
+      "formation_and_space": "Courtly: pairs; Breton: large chain or round moving in ellipses.",
+      "hips_and_torso": "Stable and upright.",
+      "levels_and_jumps": "Small springs and jumps (caprioles in early forms).",
+      "partnering": "Courtly: vis-à-vis; Breton: linked chain.",
+      "posture": "Upright and elegant for courtly forms; relaxed and grounded for Breton folk forms.",
+      "signature_moves": [
+        {
+          "description": "A hop on the supporting foot with an extension of the other leg followed by forward steps.",
+          "name": "Contretemps de gavotte"
+        }
+      ],
+      "tempo_feel": "Moderate and lifted.",
+      "what_to_avoid": "Syncopation in the Baroque style; losing the chain connection in Breton styles."
+    },
+    "music_profile": {
+      "instruments": [
+        "Harpsichord",
+        "Strings",
+        "Biniou",
+        "Bombarde"
+      ],
+      "meter": "2/2 or 4/4",
+      "mood_keywords": [
+        "stately",
+        "graceful",
+        "lively"
+      ],
+      "musical_form": "Binary (A-B)",
+      "reference_recordings": [
+        {
+          "artist": "Jean-Philippe Rameau",
+          "title": "Gavotte Variée"
+        },
+        {
+          "artist": "J.S. Bach",
+          "title": "Partita No. 3 in E Major"
+        }
+      ],
+      "rhythm_pattern": "Half-bar upbeat (anacrusis) followed by steady, non-syncopated notes.",
+      "sound_description": "A steady, moderate-tempo dance music characterized by a distinct half-measure upbeat and a binary structure. It avoids syncopation, maintaining a clear, lifted rhythm.",
+      "tempo_bpm": "Moderate",
+      "vocal_style": "Kan-ha-diskan (Breton folk)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Contretemps: A hop on the supporting foot while extending the other leg.",
+        "Assemblé: A jump from one or two feet landing in a closed position.",
+        "Pas de gavotte: A combination of a contretemps followed by an assemblé."
+      ],
+      "formation": "Courtly: pairs facing; Breton: chain or round.",
+      "level_notes": "Beginner: focus on the half-bar upbeat; Intermediate: mastering the contretemps-assemblé sequence.",
+      "rhythm": "2/2 or 4/4 with a half-bar upbeat."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "430017b12becd8d661db299a2926e9d433ca58d342fcc9b53ec6ce6d40e64fbb",
+  "fingerprint": "7906f35880fe898aa4b8e02a6132118193a81be0cf7df1ff231a7873f1281ce0",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +94,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific regional variations of the Breton gavotte that require distinct teaching methodologies for beginners? Evidence needed: Consultation with Breton dance instructors or regional ethnography archives."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +122,18 @@
   ],
   "music_options": [],
   "name": "Gavotte",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "35e2f0b38334074c",
+      "next_evidence": "Consultation with Breton dance instructors or regional ethnography archives.",
+      "question": "Are there specific regional variations of the Breton gavotte that require distinct teaching methodologies for beginners?",
+      "source": "https://fr.wikipedia.org/wiki/Gavotte_(danse)",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources mention many variants (Aven, montagnes, fisel) but do not detail the specific pedagogical differences."
+    }
+  ],
+  "research_file": "research_results/gavotte.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +145,14 @@
   "slug": "gavotte",
   "sources": [
     "https://en.wikipedia.org/wiki/Gavotte",
-    "https://www.britannica.com/art/gavotte"
+    "https://www.wikidata.org/wiki/Q215742",
+    "https://fr.wikipedia.org/wiki/Gavotte_(danse)",
+    "https://es.wikipedia.org/wiki/Gavota",
+    "https://de.wikipedia.org/wiki/Gavotte",
+    "https://it.wikipedia.org/wiki/Gavotta",
+    "https://archive.org/details/danceman056",
+    "https://archive.org/details/danceman085",
+    "https://archive.org/details/danceindexunse_17"
   ],
   "state": "researching",
   "video_evidence": []

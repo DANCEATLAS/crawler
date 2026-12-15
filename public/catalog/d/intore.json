@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "intore",
  "name": "Intore",
- "state": "not_published",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "RW"
@@ -11,10 +11,27 @@
   "slug": "intore",
   "name": "Intore",
   "country": "Rwanda",
+  "country_code": "RW",
+  "flag_emoji": "🇷🇼",
   "region": "Rwanda",
+  "family": "ritual-sacred",
   "era": "pre-colonial (prominent by 19th c.)",
-  "profile": "Rwanda’s iconic warrior dance (\"the chosen ones\"), historically performed by elite trained men of the Tutsi military for the Mwami; dancers wear sisal-fibre manes and ankle bells and carry spears, performing vigorous leaps. Royal/martial origin = ethnographic record.",
-  "unesco": false,
+  "tagline": "The Dance of Heroes: a Rwandan warrior tradition of elite training and rhythmic power.",
+  "profile": "Intore is a traditional Rwandan warrior dance performed by men, characterized by vigorous leaps, the use of spears and shields, and rhythmic drum accompaniment. Historically, it served as a military training exercise for elite youth within the Itorero institution. Today, it remains a central cultural expression of victory and power, performed at weddings, national events, and festivals.",
+  "insight": "Intore dancers mimic battle with an invisible adversary, their movements rooted in the 'Itorero' institution where young men were once trained in governance, poetry, and martial arts to serve the Mwami.",
+  "aliases": [
+   "Dance of Heroes"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Intore",
+   "https://www.wikidata.org/wiki/Q22039472",
+   "https://es.wikipedia.org/wiki/Intore",
+   "https://fr.wikipedia.org/wiki/Intore",
+   "https://ich.unesco.org/en/RL/02129"
+  ],
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Intore",
+  "wikidata_qid": "Q22039472",
+  "unesco": true,
   "hero_video_youtube_id": "C1bIp_W_4LM",
   "image_significance": {
    "schema_version": 1,
@@ -22,12 +39,30 @@
    "captions": [],
    "curated_at": null
   },
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "_is_sacred": false,
-  "research_gate": "review",
-  "qc_score": 8.95,
-  "last_researched_at": "2026-10-30T17:38:14Z",
+  "research_gate": "publish",
+  "qc_score": 9.35,
+  "last_researched_at": "2026-12-15T07:24:15Z",
   "pipeline_version": "v3.3",
+  "profile_long": "Intore, known as the 'Dance of Heroes,' is a traditional performance art originating from the Great Lakes region of Africa, primarily Rwanda and Burundi. The term derives from the Kinyarwanda words 'gutora' (to take) or 'gutorana' (to choose), identifying the dancers as 'the best' or 'the chosen.' Historically, the dance was not merely a performance but a component of the Itorero, an elite institution where young men were trained in martial arts, poetry, governance, and self-control to serve the Mwami or local chiefs. This practice is believed to have been established in the early 16th century under King Kigeli I Mukobanya. \n\nBefore the colonial era, Intore dancers were active warriors. The dance served as a simulation of combat, incorporating movements such as spear-throwing, high jumping (gusimbuka), and defensive maneuvers. With the arrival of colonial administrations, the military function of the Itorero diminished, and the dance transitioned into a cultural performance. By the 1950s, the popularity of the dance had waned in many regions, surviving primarily in the royal courts of Nyanza and Shyogwe. In 1974, the National Ballet of Rwanda (Urukerereza) was established to preserve and promote the tradition. \n\nToday, the dance is performed by troupes at weddings, national events, and harvest festivals. Dancers are arranged in lines, mimicking the formation of warriors on a battlefield. They engage with an invisible adversary, leaping and wielding replicas of traditional weapons. The performance is accompanied by an ensemble of seven to nine drums, which provide a strong, rhythmic foundation, often supplemented by melodic interludes from the lulunga (an eight-stringed harp) or small wind instruments. The aesthetic of the dance has evolved; while early dancers wore skins and amulets, modern performers often wear vibrant beaded sashes and elaborate headdresses made of plant fibers like sisal or banana leaves. In 2024, the Intore dance was inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity, recognizing its role in promoting social cohesion and Rwandan identity.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Rwanda_IntoreDancers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Rwanda_IntoreDancers.jpg/1280px-Rwanda_IntoreDancers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1512,
+    "height": 1671,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "configmanager from Greenbelt, MD / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARwanda_IntoreDancers.jpg",
+    "description": "Orphaned young men learn traditional Rwandan dance in Gasogi village near Kigali Rwanda."
+   }
+  ],
+  "publish_gate": "publish",
+  "ich_ref": "2129",
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -35,19 +70,160 @@
    "soft_fail": []
   }
  },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The dance originated in the 16th century as part of the Itorero military training institution. It was formalized when King Kigeli I Mukobanya requested chiefs to send their sons to the royal court for education in martial arts, poetry, and governance. The practice faced decline during the colonial period but was revitalized through the National Ballet of Rwanda in 1974.",
+   "how_it_is_danced": "Dancers perform in lines representing battlefield ranks. Movements include vigorous leaps, defensive shielding, and spear-wielding gestures. Dancers mimic combat against an invisible enemy. Training involves learning specific steps alongside moral and cultural values.",
+   "music_and_instruments": "The dance is accompanied by an ensemble of seven to nine drums providing hypnotic, strong rhythms. Melodic elements are provided by the lulunga, an eight-stringed harp-like instrument, and occasionally small wind instruments.",
+   "costume_and_setting": "Performers wear a long, mane-like headdress (umugana) made of sisal or banana fibers, a beaded sash, and a loincloth (inkindi) made of serval or leopard skin. They carry a wooden shield (ingabo) with geometric patterns in the left hand and a spear (icumu) in the right.",
+   "occasions_and_meaning": "Intore is an expression of victory and power. It is performed at weddings, national celebrations, harvest festivals, and to welcome distinguished guests. It serves as a tool for social cohesion and the transmission of cultural identity.",
+   "notable_figures": "The National Ballet of Rwanda (Urukerereza) is the primary institution for the dance. Filmmaker Eric Kabera featured the dance in his 2014 documentary 'Intore'.",
+   "regional_variants": "While primarily associated with Rwanda, the dance is also performed in Burundi, sharing similar warrior-themed roots and drum-based accompaniment.",
+   "lineage": "The dance is a direct descendant of the pre-colonial Itorero military training system."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Leaping with spear and shield",
+    "Defensive shielding movements",
+    "Spear-wielding gestures"
+   ],
+   "rhythm": "Strong, hypnotic drum-led rhythm",
+   "formation": "Lines representing ranks of warriors",
+   "level_notes": "not described in sources"
+  },
+  "claims": [
+   {
+    "text": "Intore is a traditional dance performed by men in Rwanda and Burundi.",
+    "source": "https://en.wikipedia.org/wiki/Intore"
+   },
+   {
+    "text": "The dance was historically a military training exercise for elite youth in the Itorero institution.",
+    "source": "https://es.wikipedia.org/wiki/Intore"
+   },
+   {
+    "text": "The name Intore derives from Kinyarwanda words meaning 'the chosen' or 'the best'.",
+    "source": "https://fr.wikipedia.org/wiki/Intore"
+   },
+   {
+    "text": "Dancers use replicas of weapons, including spears and shields.",
+    "source": "https://en.wikipedia.org/wiki/Intore"
+   },
+   {
+    "text": "The dance is accompanied by a drum ensemble of seven to nine drums.",
+    "source": "https://en.wikipedia.org/wiki/Intore"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 5,
+   "rate": 0.833
+  },
+  "images": [
+   {
+    "title": "File:Rwanda IntoreDancers.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Rwanda_IntoreDancers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Rwanda_IntoreDancers.jpg/1280px-Rwanda_IntoreDancers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1512,
+    "height": 1671,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "configmanager from Greenbelt, MD",
+    "description": "Orphaned young men learn traditional Rwandan dance in Gasogi village near Kigali Rwanda.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARwanda_IntoreDancers.jpg",
+    "attribution": "configmanager from Greenbelt, MD / Wikimedia Commons / CC BY 2.0"
+   }
+  ],
+  "gaps": [
+   "Specific tempo (BPM) and meter are not provided in the sources.",
+   "Specific partnering techniques are not described.",
+   "Names of specific musical recordings are not provided.",
+   "Detailed footwork counts are not described in sources."
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "strong, almost hypnotic set of rhythms",
+   "instruments": [
+    "drums (seven to nine)",
+    "lulunga (eight-stringed harp)",
+    "small wind instruments"
+   ],
+   "vocal_style": "songs and poems of triumph and strength",
+   "musical_form": "drum ensemble with melodic interludes",
+   "mood_keywords": [
+    "powerful",
+    "triumphant",
+    "hypnotic"
+   ],
+   "reference_recordings": [],
+   "sound_description": "A powerful, rhythmic foundation provided by a large drum ensemble, punctuated by the melodic, harp-like tones of the lulunga and occasional wind instrument flourishes."
+  },
+  "movement_profile": {
+   "posture": "upright, warrior-like",
+   "footwork": "not described in sources",
+   "arms_and_hands": "wielding spear in right hand, shield in left",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "lines representing ranks of warriors",
+   "partnering": "not described in sources",
+   "tempo_feel": "vigorous",
+   "signature_moves": [
+    {
+     "name": "Gusimbuka",
+     "description": "A form of spectacular high jumping."
+    }
+   ],
+   "levels_and_jumps": "vigorous leaps",
+   "difficulty": "not described in sources",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Dance of Heroes: Rwanda's Warrior Legacy",
+   "logline": "Explore the history and power of the Intore, a dance that transformed from a military training exercise into a symbol of national identity.",
+   "beats": [
+    "Introduction to the Itorero institution and its role in training elite youth.",
+    "The historical context of the 16th-century royal court.",
+    "Visual breakdown of the warrior costume and symbolic weapons.",
+    "The role of the drum ensemble in creating the hypnotic rhythm.",
+    "Modern-day performance and the role of the National Ballet of Rwanda.",
+    "The significance of the 2024 UNESCO inscription."
+   ],
+   "lesson_ladder": [],
+   "visual_motifs": [
+    "The umugana mane",
+    "Geometric shields",
+    "Synchronized drum lines"
+   ],
+   "instructor_persona": "A member of a traditional Rwandan dance troupe",
+   "music_cue": "Rhythmic drum ensemble"
+  },
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-15T07:24:15Z",
+  "qc_score": 9.35
+ },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 13,
   "of": 15,
   "missing": [
-   {
-    "key": "published",
-    "label": "passed every quality gate and the independent judge"
-   },
-   {
-    "key": "status",
-    "label": "known to be living, revived or historical"
-   },
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
@@ -58,6 +234,7 @@
    }
   ],
   "via": {
+   "posture": "performance",
    "signature_moves": "performance",
    "rhythm": "performance",
    "study_video": "performance"
@@ -114,6 +291,15 @@
    }
   }
  ],
- "fingerprint": "59df8dec93fc4d4d",
- "updated": "2026-11-22"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 7,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/intore.json"
+ },
+ "fingerprint": "6135c8c70dd08ed8",
+ "updated": "2026-12-15"
 }

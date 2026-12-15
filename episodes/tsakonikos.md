@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-15 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; notable figures; lineage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; lineage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An authoritative Peloponnesian folk dancer passionate about Arcadian music and mythology.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Into the Minotaur's Labyrinth: The Winding Steps of Tsakonia
 NARRATION: This is Tsakonikos. Traditional.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (O5uj6Y2l6Y0)
 ON SCREEN: Title card: Tsakonikos · Greece · Traditional
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: The dance takes place in an open circle, executed to an asymmetrical 
 NARRATION: Dancers link arms closely in an elbow hold called 'angaze' (αγκαζέ), maintaining their hands held up high.
 NARRATION: The movement path follows a slow, continuous winding progression: the leader guides the head of the circle inward so that the open line winds upon itself into a tight, snail-shaped spiral before reversing or uncoiling the pattern.
 NARRATION: Watch for Snail spiral winding.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (O5uj6Y2l6Y0)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Open circle slowly winding inward upon itself to create a spiral, snail-shaped labyrinth design
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -317,7 +317,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: In traditional village settings like Ayios Andreas, the dance is executed outdoors during communal gatherings and festival celebrations. Dancers wear traditional regional Greek attire, historically featuring white shirts ('aspra poukamisa') that are specifically mentioned within the song texts linked to the performance. The high elbow-hold arm positioning ensures that dancers maintain a unified physical structure while navigating the winding path.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'O5uj6Y2l6Y0', 'checked_by_vision_model': True, 'title': 'Τσακώνικος «Σήμερις βγήκα να χαρώ», Αρκαδία (Χοροστάσι, 2014)'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: High-angle shot of the tight snail-shaped spiral line., Close-up of linked elbows in high angaze grip., Traditional Tsakonian village scenery in Arcadia.

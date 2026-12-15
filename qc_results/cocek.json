@@ -1,0 +1,127 @@
+{
+ "slug": "cocek",
+ "qc_at": "2026-12-15T07:29:40Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "review",
+ "qc_score": 7.75,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Čoček"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "72"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "179"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "Emerging from Ottoman military bands in the early 19th century, čoček became a s"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "660"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "1770"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,notable_figures,regional_variants,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": false,
+   "detail": "4/7 rate=0.571"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Balkans"
+  },
+  {
+   "gate": "region",
+   "ok": false,
+   "detail": "Balkans"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "3 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=['ceremon'] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 7,
+  "respect": 9,
+  "specificity": 8,
+  "teaching_value": 7,
+  "is_a_dance": true,
+  "factual_doubt": [
+   "The profile contains French and Portuguese text in the sections and evidence claims that are not translated or verified against the English source material provided.",
+   "The claim that it is 'traditionally danced by women from North Macedonia and Kosovo' is too narrow, as it is also a significant tradition in Serbia and Bulgaria."
+  ],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": "Kyuchek",
+  "insight_ok": true,
+  "album_doubt": [
+   "Time Out"
+  ],
+  "adaptations_safe": true,
+  "overall": 7,
+  "verdict": "review",
+  "notes": "The profile is informative but suffers from inconsistent language usage (mixing French and English) and some unsupported claims regarding the exclusivity of the dance to specific regions. The album 'Time Out' is a jazz record, not a central recording of the dance tradition."
+ },
+ "judge_reused": false,
+ "duplicate_of": null,
+ "is_sacred": false,
+ "restriction": null,
+ "reasons": [
+  "citations",
+  "region",
+  "judge_score=7.75",
+  "doubts=2"
+ ],
+ "citation": {
+  "claims": 7,
+  "supported": 4,
+  "rate": 0.571
+ },
+ "researched_at": "2026-12-15T07:17:21Z"
+}

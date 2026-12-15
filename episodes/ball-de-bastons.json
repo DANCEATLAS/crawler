@@ -2,7 +2,7 @@
  "slug": "ball-de-bastons",
  "name": "ball de bastons",
  "pack_version": "e2",
- "built_at": "2026-12-15T05:37:37Z",
+ "built_at": "2026-12-15T07:52:14Z",
  "researched_at": "2026-11-16T06:40:46Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -68,7 +68,7 @@
      "This is ball de bastons. 12th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (7e8d-Fb5Dvs)",
      "Title card: ball de bastons · Spain · 12th century to present"
     ],
     "music": "theme (30 s)"
@@ -113,7 +113,7 @@
      "Watch for pasada, bajocama, batacada."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (7e8d-Fb5Dvs)",
      "Captions name each signature move as it appears",
      "Formation: Opposed double lines, inner/outer rotating circles ('cadena'), or four-person quadrangles ('cuadras')."
     ],
@@ -716,7 +716,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "7e8d-Fb5Dvs",
+   "checked_by_vision_model": true,
+   "title": "Ball de bastons, el cant dels Maulets, colla bastonera Quico Sabaté de Sant Celoni"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -849,8 +853,7 @@
   "steps_as_taught": []
  },
  "gaps": [
-  "a verified recording to listen to",
-  "a hero video"
+  "a verified recording to listen to"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Ball_de_bastons",
@@ -861,6 +864,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "32278e4ae7b6c9d8953a46231555ce6f120daeb3064191baff3bbf42338d30a1",
- "hero_checked": null
+ "input_fingerprint": "a7be0d3cea2a4b42602e631d71404f2faee7dcb0b75ae2c9a2e06e5cf9ccb167",
+ "hero_checked": "pass"
 }

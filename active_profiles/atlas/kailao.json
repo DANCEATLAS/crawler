@@ -1,24 +1,85 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "aggressive combat contact"
+        ],
+        "counts": "Simplified 4-count rhythm",
+        "duration_minutes": "2-3 minutes",
+        "game_version": "Rhythm and coordination game with wooden sticks"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "high-impact jumps",
+          "rapid balance shifts"
+        ],
+        "counts": "Simplified counts",
+        "seated_version": "Perform club movements while seated",
+        "standing_version": "Reduced intensity movements",
+        "tempo_and_range": "Slower tempo"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Wielding pate kailao clubs",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Group formation with changes directed by a leader",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Mock combat between dancers",
+      "posture": "Fierce and aggressive",
+      "signature_moves": [
+        {
+          "description": "Simulated fighting movements between dancers.",
+          "name": "Mock combat"
+        },
+        {
+          "description": "Technical maneuvers involving the stylized wooden clubs.",
+          "name": "Pate kailao tricks"
+        }
+      ],
+      "tempo_feel": "Combat-ready tempo",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "slit drum",
+        "metal tin"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "fierce",
+        "disciplined",
+        "combat-ready"
+      ],
+      "musical_form": "Percussive accompaniment",
+      "reference_recordings": [],
+      "rhythm_pattern": "Steady percussive beat",
+      "sound_description": "A sharp, rhythmic percussive sound produced by striking a slit drum or metal tin, providing a steady pulse for the dancers.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "None (traditional); vocal commands by lead dancer only."
+    },
     "teaching": {
       "basic_steps": [
-        "Grip the pate kailao (stylized club) firmly",
-        "Listen for the lead dancer to call the sequence name",
-        "Execute fierce, combat-emulating strikes with the club",
-        "Shift formation in synchronization with the group",
-        "Perform mock combat maneuvers against a partner if signaled"
+        "Mock combat movements",
+        "Formation changes",
+        "Pate kailao club tricks"
       ],
-      "formation": "Group formation that changes based on the leader's calls",
-      "level_notes": "Requires high physical stamina and precise synchronization with the leader's vocal cues.",
-      "rhythm": "Set by a beaten slit drum or tin box; no melodic singing"
+      "formation": "Group formation with a lead dancer.",
+      "level_notes": "Requires high discipline and coordination with the lead dancer's vocal cues.",
+      "rhythm": "Steady percussive beat set by a slit drum or metal tin."
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "8574a6541a5e260f6dcd8ea6cc1521c96765dc9739ad918ef91f2f5a651cab27",
+  "fingerprint": "c6de7cfdbdb806e6fcae7877428b40744ad203bdd6996f6d2e60c9a08b37bc9b",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -26,9 +87,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific names of the movement sequences called by the leader? Evidence needed: Ethnographic documentation of Tongan dance rehearsals."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -55,7 +117,17 @@
   ],
   "music_options": [],
   "name": "Kailao",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "4dd344ca128982da",
+      "next_evidence": "Ethnographic documentation of Tongan dance rehearsals.",
+      "question": "What are the specific names of the movement sequences called by the leader?",
+      "source": "https://en.wikipedia.org/wiki/Kailao",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate instructional content for the 'lead dancer' role."
+    }
+  ],
   "research_file": "research_results/kailao.json",
   "runtime_active": false,
   "scope": {
@@ -70,7 +142,9 @@
     "https://en.wikipedia.org/wiki/Kailao",
     "https://www.wikidata.org/wiki/Q2540967",
     "https://es.wikipedia.org/wiki/Kailao",
-    "https://fr.wikipedia.org/wiki/Kailao"
+    "https://fr.wikipedia.org/wiki/Kailao",
+    "https://pt.wikipedia.org/wiki/Kailao",
+    "https://it.wikipedia.org/wiki/Kailao"
   ],
   "state": "researching",
   "video_evidence": []

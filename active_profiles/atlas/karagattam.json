@@ -1,0 +1,130 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Various movements while balancing the pot",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "Upright to maintain balance of the pot",
+      "signature_moves": [
+        {
+          "description": "Balancing a clay or metal pot on the head while moving",
+          "name": "Pot balancing"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "nadaswaram",
+        "thavil"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "devotional",
+        "joyful"
+      ],
+      "musical_form": "Carnatic music, specifically the Amrithavarshini ragam",
+      "reference_recordings": [
+        {
+          "artist": "Ilayaraja",
+          "title": "Maanguyilae Poonguyile"
+        }
+      ],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Traditional Carnatic instrumentation featuring the nadaswaram and thavil, often utilizing the Amrithavarshini ragam to invoke rain.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Balancing a pot on the head",
+        "Executing body movements while maintaining balance"
+      ],
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "5204a7253d98c483075fb855975a0cca28833f85e2aabde60bfff84006d8a05a",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, formation_and_space, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic cycles (tala) used in traditional Karagattam performances? Evidence needed: Musicological studies of Tamil folk percussion."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:karagattam",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Karagattam",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "1a03522b0b36b4df",
+      "next_evidence": "Musicological studies of Tamil folk percussion.",
+      "question": "What are the specific rhythmic cycles (tala) used in traditional Karagattam performances?",
+      "source": "https://en.wikipedia.org/wiki/Karakattam",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate musical guidance for practitioners."
+    }
+  ],
+  "research_file": "research_results/karagattam.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "karagattam",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Karakattam",
+    "https://www.wikidata.org/wiki/Q2226132",
+    "https://fr.wikipedia.org/wiki/Karakattam"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

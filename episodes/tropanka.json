@@ -2,7 +2,7 @@
  "slug": "tropanka",
  "name": "Tropanka",
  "pack_version": "e2",
- "built_at": "2026-11-26T21:10:15Z",
+ "built_at": "2026-12-15T07:52:15Z",
  "researched_at": "2026-11-23T21:50:09Z",
  "qc_score": 9.35,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Tropanka."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (TPMgWj1O4j0)",
      "Title card: Tropanka · Bulgaria · not described in sources"
     ],
     "music": "theme (30 s)"
@@ -106,7 +106,7 @@
      "Watch for Foot stamps, Pumping arm motions."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (TPMgWj1O4j0)",
      "Captions name each signature move as it appears",
      "Formation: Line or arc formation, facing inward"
     ],
@@ -707,7 +707,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "TPMgWj1O4j0",
+   "checked_by_vision_model": true,
+   "title": "Tropanka (Bianca), Bulgarian folk dance"
+  },
   "wardrobe": {
    "policy": "neutral dress: the sources do not describe the costume yet",
    "dress_the_narrator": false,
@@ -775,7 +779,6 @@
   "tempo (bpm)",
   "instruments",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "the music & instruments section",
@@ -790,6 +793,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "e3e190db6df97093427c98e6ba6ac64e71c66e251bc55d789084ded418d12f7e",
- "hero_checked": null
+ "input_fingerprint": "649a73824b35004fd5ef49d36d16d3a0669d7aeb116dd58d0de6dd026f54d745",
+ "hero_checked": "pass"
 }

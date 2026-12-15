@@ -2,7 +2,7 @@
  "slug": "gumrag",
  "name": "Gumrag",
  "pack_version": "e2",
- "built_at": "2026-12-15T05:37:38Z",
+ "built_at": "2026-12-15T07:52:14Z",
  "researched_at": "2026-12-15T03:43:08Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -66,7 +66,7 @@
      "This is Gumrag. Traditional / Present-day."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (cioN5BKF5gQ)",
      "Title card: Gumrag · India · Traditional / Present-day"
     ],
     "music": "theme (30 s)"
@@ -109,7 +109,7 @@
      "Watch for Gumraag Soman."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (cioN5BKF5gQ)",
      "Captions name each signature move as it appears",
      "Formation: Circle formation starting in private house courtyards and progressing outward toward village fields and rivers."
     ],
@@ -699,7 +699,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "cioN5BKF5gQ",
+   "checked_by_vision_model": true,
+   "title": "Gumrag Dance||Mising Dirbi Kebang||Talent Studio"
+  },
   "wardrobe": {
    "policy": "neutral dress: the sources do not describe the costume yet",
    "dress_the_narrator": false,
@@ -794,7 +798,6 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "posture, arms and hands",
@@ -810,6 +813,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "f131c1914443874ff481f686f899a5bd487ef64c04eaabfb418e9102e0051574",
- "hero_checked": null
+ "input_fingerprint": "b17ea618bf43970caee626cb60186c42430db8d511ccc62b588ace71253ed75f",
+ "hero_checked": "pass"
 }

@@ -33026,11 +33026,39 @@
   "via": [
    "unesco:1256"
   ],
-  "status": "queued",
+  "status": "duplicate_of",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "taskiwin-martial-dance-of-the-western-high-atlas",
   "country_code": "MA",
-  "region": "Africa"
+  "region": "Africa",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:50:52Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Taskiwin, martial dance of the western High Atlas",
+     "names": [
+      "Taskiwin"
+     ],
+     "what": "martial dance of High Atlas",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Taskiwin, martial dance of the western High Atlas",
+     "names": [
+      "Taskiwin"
+     ],
+     "what": "martial dance of the western High Atlas",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "duplicate_of": "taskiwin",
+  "score": 1.0
  },
  "dikopelo-folk-music-of-bakgatla-ba-kgafela-in-kgatleng-distr": {
   "name": "Dikopelo folk music of Bakgatla ba Kgafela in Kgatleng District",
@@ -33040,11 +33068,35 @@
   "via": [
    "unesco:1290"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "dikopelo-folk-music-of-bakgatla-ba-kgafela-in-kgatleng-distr",
   "country_code": "BW",
-  "region": "Africa"
+  "region": "Africa",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:50:57Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Dikopelo folk music of Bakgatla ba Kgafela in Kgatleng District",
+     "names": [],
+     "what": "folk music of Bakgatla ba Kgafela",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Dikopelo folk music of Bakgatla ba Kgafela in Kgatleng District",
+     "names": [],
+     "what": "folk music of Bakgatla ba Kgafela",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: folk music of Bakgatla ba Kgafela",
+  "screened_at": "2026-12-15T06:51:00Z"
  },
  "mwazindika-spiritual-dance-of-the-daida-community-of-kenya": {
   "name": "Mwazindika spiritual dance of the Daida community of Kenya",
@@ -33054,11 +33106,38 @@
   "via": [
    "unesco:2297"
   ],
-  "status": "queued",
+  "status": "no_sources",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "mwazindika-spiritual-dance-of-the-daida-community-of-kenya",
   "country_code": "KE",
-  "region": "Africa"
+  "region": "Africa",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:51:00Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Mwazindika spiritual dance of the Daida community of Kenya",
+     "names": [
+      "Mwazindika"
+     ],
+     "what": "spiritual dance of Daida community",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Mwazindika spiritual dance of the Daida community of Kenya",
+     "names": [
+      "Mwazindika"
+     ],
+     "what": "spiritual dance of the Daida community",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "researched_at": "2026-12-15T06:54:36Z"
  },
  "festival-of-folklore-in-koprivshtitsa-a-system-of-practices": {
   "name": "Festival of folklore in Koprivshtitsa: a system of practices for heritage presentation and transmission",
@@ -33068,11 +33147,35 @@
   "via": [
    "unesco:970"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "festival-of-folklore-in-koprivshtitsa-a-system-of-practices",
   "country_code": "BG",
-  "region": "Europe"
+  "region": "Europe",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:51:07Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Festival of folklore in Koprivshtitsa: a system of practices for heritage presentation and transmission",
+     "names": [],
+     "what": "a system of heritage practices",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "a system of practices for heritage presentation and transmission",
+     "names": [],
+     "what": "a system of practices",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: a system of heritage practices",
+  "screened_at": "2026-12-15T06:51:15Z"
  },
  "safeguarding-of-the-folk-music-heritage-by-the-kodaly-concep": {
   "name": "Safeguarding of the folk music heritage by the Kodály concept",
@@ -33082,11 +33185,35 @@
   "via": [
    "unesco:1177"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "safeguarding-of-the-folk-music-heritage-by-the-kodaly-concep",
   "country_code": "HU",
-  "region": "Europe"
+  "region": "Europe",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:51:15Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Safeguarding of the folk music heritage by the Kodály concept",
+     "names": [],
+     "what": "educational music philosophy",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "THE NAME: Safeguarding of the folk music heritage by the Kodály concept",
+     "names": [],
+     "what": "General topic about music",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: educational music philosophy",
+  "screened_at": "2026-12-15T06:51:19Z"
  },
  "strategy-for-safeguarding-traditional-crafts-the-bearers-of": {
   "name": "Strategy for safeguarding traditional crafts: The Bearers of Folk Craft Tradition programme",
@@ -33096,11 +33223,35 @@
   "via": [
    "unesco:1468"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "strategy-for-safeguarding-traditional-crafts-the-bearers-of",
   "country_code": "CZ",
-  "region": "Europe"
+  "region": "Europe",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:51:19Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Strategy for safeguarding traditional crafts: The Bearers of Folk Craft Tradition programme",
+     "names": [],
+     "what": "a programme for safeguarding crafts",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Strategy for safeguarding traditional crafts: The Bearers of Folk Craft Tradition programme",
+     "names": [],
+     "what": "a heritage safeguarding programme",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: a programme for safeguarding crafts",
+  "screened_at": "2026-12-15T06:51:24Z"
  },
  "language-dance-and-music-of-the-garifuna": {
   "name": "Language, dance and music of the Garifuna",
@@ -33110,11 +33261,34 @@
   "via": [
    "unesco:1"
   ],
-  "status": "queued",
+  "status": "researched",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "language-dance-and-music-of-the-garifuna",
   "country_code": "BZ",
-  "region": "Central America"
+  "region": "Central America",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:51:24Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Language, dance and music of the Garifuna",
+     "names": [],
+     "what": "overview of Garifuna culture",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "unclear",
+     "quote": "Language, dance and music of the Garifuna",
+     "names": [],
+     "what": "General topic about culture",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "unclear",
+   "tries": 0
+  },
+  "researched_at": "2026-12-15T06:54:37Z"
  },
  "slovacko-verbunk-recruit-dances": {
   "name": "Slovácko Verbuňk, recruit dances",
@@ -33124,11 +33298,40 @@
   "via": [
    "unesco:147"
   ],
-  "status": "queued",
+  "status": "researched",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "slovacko-verbunk-recruit-dances",
   "country_code": "CZ",
-  "region": "Europe"
+  "region": "Europe",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:51:28Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Slovácko Verbuňk, recruit dances",
+     "names": [
+      "Slovácko Verbuňk",
+      "recruit dances"
+     ],
+     "what": "Improvisational male folk dance",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Slovácko Verbuňk, recruit dances",
+     "names": [
+      "Slovácko Verbuňk",
+      "recruit dances"
+     ],
+     "what": "recruit dances",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "researched_at": "2026-12-15T06:55:22Z"
  },
  "albanian-folk-iso-polyphony": {
   "name": "Albanian folk iso-polyphony",
@@ -33138,11 +33341,35 @@
   "via": [
    "unesco:155"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "albanian-folk-iso-polyphony",
   "country_code": "AL",
-  "region": "Europe"
+  "region": "Europe",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:51:41Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "albanian folk iso-polyphony",
+     "names": [],
+     "what": "a traditional music genre",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Albanian folk iso-polyphony",
+     "names": [],
+     "what": "music genre",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: a traditional music genre",
+  "screened_at": "2026-12-15T06:51:45Z"
  },
  "quan-ho-bac-ninh-folk-songs": {
   "name": "Quan Họ Bắc Ninh folk songs",
@@ -33152,11 +33379,35 @@
   "via": [
    "unesco:183"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "quan-ho-bac-ninh-folk-songs",
   "country_code": "VN",
-  "region": "Southeast Asia"
+  "region": "Southeast Asia",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:51:45Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Quan Họ Bắc Ninh folk songs",
+     "names": [],
+     "what": "Vietnamese folk singing style",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Quan Họ Bắc Ninh folk songs",
+     "names": [],
+     "what": "folk songs",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: Vietnamese folk singing style",
+  "screened_at": "2026-12-15T06:51:49Z"
  },
  "akiu-no-taue-odori": {
   "name": "Akiu no Taue Odori",
@@ -33166,11 +33417,29 @@
   "via": [
    "unesco:273"
   ],
-  "status": "queued",
+  "status": "researched",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "akiu-no-taue-odori",
   "country_code": "JP",
-  "region": "East Asia"
+  "region": "East Asia",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:51:49Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "",
+     "names": [
+      "Akiu no Taue Odori"
+     ],
+     "what": "Japanese rice planting dance",
+     "model": "gemini-3.1-flash-lite"
+    }
+   ],
+   "verdict": "unclear",
+   "tries": 0
+  },
+  "researched_at": "2026-12-15T06:55:54Z"
  },
  "katta-ashula": {
   "name": "Katta Ashula",
@@ -33180,11 +33449,29 @@
   "via": [
    "unesco:288"
   ],
-  "status": "queued",
+  "status": "no_sources",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "katta-ashula",
   "country_code": "UZ",
-  "region": "Central Asia"
+  "region": "Central Asia",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:51:51Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "",
+     "names": [
+      "Katta Ashula"
+     ],
+     "what": "Uzbek folk dance",
+     "model": "gemini-3.1-flash-lite"
+    }
+   ],
+   "verdict": "unclear",
+   "tries": 0
+  },
+  "researched_at": "2026-12-15T07:01:31Z"
  },
  "mudiyettu-ritual-theatre-and-dance-drama-of-kerala": {
   "name": "Mudiyettu, ritual theatre and dance drama of Kerala",
@@ -33194,11 +33481,39 @@
   "via": [
    "unesco:345"
   ],
-  "status": "queued",
+  "status": "duplicate_of",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "mudiyettu-ritual-theatre-and-dance-drama-of-kerala",
   "country_code": "IN",
-  "region": "South Asia"
+  "region": "South Asia",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:51:55Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Mudiyettu, ritual theatre and dance drama of Kerala",
+     "names": [
+      "Mudiyettu"
+     ],
+     "what": "ritual theatre and dance drama",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Mudiyettu, ritual theatre and dance drama of Kerala",
+     "names": [
+      "Mudiyettu"
+     ],
+     "what": "ritual theatre and dance drama",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "duplicate_of": "mudiyettu-india",
+  "score": 1.0
  },
  "nijemo-kolo-silent-circle-dance-of-the-dalmatian-hinterland": {
   "name": "Nijemo Kolo, silent circle dance of the Dalmatian hinterland",
@@ -33208,11 +33523,39 @@
   "via": [
    "unesco:359"
   ],
-  "status": "queued",
+  "status": "duplicate_of",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "nijemo-kolo-silent-circle-dance-of-the-dalmatian-hinterland",
   "country_code": "HR",
-  "region": "Europe"
+  "region": "Europe",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:52:00Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Nijemo Kolo, silent circle dance of the Dalmatian hinterland",
+     "names": [
+      "Nijemo Kolo"
+     ],
+     "what": "silent circle dance",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "silent circle dance of the Dalmatian hinterland",
+     "names": [
+      "Nijemo Kolo"
+     ],
+     "what": "silent circle dance",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "duplicate_of": "nijemo-kolo",
+  "score": 1.0
  },
  "al-bar-ah-music-and-dance-of-oman-dhofari-valleys": {
   "name": "Al-Bar’ah, music and dance of Oman Dhofari valleys",
@@ -33222,11 +33565,38 @@
   "via": [
    "unesco:372"
   ],
-  "status": "queued",
+  "status": "no_sources",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "al-bar-ah-music-and-dance-of-oman-dhofari-valleys",
   "country_code": "OM",
-  "region": "Middle East"
+  "region": "Middle East",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:52:06Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Al-Bar’ah, music and dance of Oman Dhofari valleys",
+     "names": [
+      "Al-Bar’ah"
+     ],
+     "what": "music and dance of Oman",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Al-Bar’ah, music and dance of Oman Dhofari valleys",
+     "names": [
+      "Al-Bar’ah"
+     ],
+     "what": "music and dance of Oman",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "researched_at": "2026-12-15T07:01:32Z"
  },
  "huaconada-ritual-dance-of-mito": {
   "name": "Huaconada, ritual dance of Mito",
@@ -33236,11 +33606,39 @@
   "via": [
    "unesco:390"
   ],
-  "status": "queued",
+  "status": "duplicate_of",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "huaconada-ritual-dance-of-mito",
   "country_code": "PE",
-  "region": "South America"
+  "region": "South America",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:52:10Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Huaconada, ritual dance of Mito",
+     "names": [
+      "Huaconada"
+     ],
+     "what": "ritual dance of Mito",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Huaconada, ritual dance of Mito",
+     "names": [
+      "Huaconada"
+     ],
+     "what": "ritual dance of Mito",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "duplicate_of": "huaconada",
+  "score": 1.0
  },
  "kolo-traditional-folk-dance": {
   "name": "Kolo, traditional folk dance",
@@ -33250,11 +33648,39 @@
   "via": [
    "unesco:1270"
   ],
-  "status": "queued",
+  "status": "duplicate_of",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "kolo-traditional-folk-dance",
   "country_code": "RS",
-  "region": "Europe"
+  "region": "Europe",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:52:13Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Kolo, traditional folk dance",
+     "names": [
+      "Kolo"
+     ],
+     "what": "traditional folk dance",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Kolo, traditional folk dance",
+     "names": [
+      "Kolo"
+     ],
+     "what": "traditional folk dance",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "duplicate_of": "croatian-dances",
+  "score": 1.0
  },
  "lad-s-dances-in-romania": {
   "name": "Lad’s dances in Romania",
@@ -33264,11 +33690,35 @@
   "via": [
    "unesco:1092"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "lad-s-dances-in-romania",
   "country_code": "RO",
-  "region": "Europe"
+  "region": "Europe",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:52:17Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Lad’s dances in Romania",
+     "names": [],
+     "what": "overview of dances in Romania",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "THE NAME: Lad’s dances in Romania",
+     "names": [],
+     "what": "overview of the dances of a place",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: overview of dances in Romania",
+  "screened_at": "2026-12-15T06:52:21Z"
  },
  "heritage-of-dede-qorqud-korkyt-ata-dede-korkut-epic-culture": {
   "name": "Heritage of Dede Qorqud/Korkyt Ata/Dede Korkut, epic culture, folk tales and music",
@@ -33278,11 +33728,35 @@
   "via": [
    "unesco:1399"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "heritage-of-dede-qorqud-korkyt-ata-dede-korkut-epic-culture",
   "country_code": "AZ",
-  "region": "Middle East"
+  "region": "Middle East",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:52:21Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Heritage of Dede Qorqud/Korkyt Ata/Dede Korkut, epic culture, folk tales and music",
+     "names": [],
+     "what": "epic culture, folk tales, music",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Heritage of Dede Qorqud/Korkyt Ata/Dede Korkut, epic culture, folk tales and music",
+     "names": [],
+     "what": "epic culture, folk tales and music",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: epic culture, folk tales, music",
+  "screened_at": "2026-12-15T06:52:28Z"
  },
  "art-of-xoe-dance-of-the-tai-people-in-viet-nam": {
   "name": "Art of Xòe dance of the Tai people in Viet Nam",
@@ -33292,11 +33766,38 @@
   "via": [
    "unesco:1575"
   ],
-  "status": "queued",
+  "status": "no_sources",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "art-of-xoe-dance-of-the-tai-people-in-viet-nam",
   "country_code": "VN",
-  "region": "Southeast Asia"
+  "region": "Southeast Asia",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:52:28Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Art of Xòe dance of the Tai people in Viet Nam",
+     "names": [
+      "Xòe"
+     ],
+     "what": "A dance of the Tai people",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Art of Xòe dance of the Tai people in Viet Nam",
+     "names": [
+      "Xòe dance"
+     ],
+     "what": "traditional dance of Tai people",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "researched_at": "2026-12-15T07:01:33Z"
  },
  "nora-dance-drama-in-southern-thailand": {
   "name": "Nora, dance drama in southern Thailand",
@@ -33306,11 +33807,39 @@
   "via": [
    "unesco:1587"
   ],
-  "status": "queued",
+  "status": "duplicate_of",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "nora-dance-drama-in-southern-thailand",
   "country_code": "TH",
-  "region": "Southeast Asia"
+  "region": "Southeast Asia",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:52:32Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Nora, dance drama in southern Thailand",
+     "names": [
+      "Nora"
+     ],
+     "what": "dance drama in southern Thailand",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Nora, dance drama in southern Thailand",
+     "names": [
+      "Nora"
+     ],
+     "what": "a dance drama",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "duplicate_of": "menora-dance",
+  "score": 1.0
  },
  "rickshaws-and-rickshaw-painting-in-dhaka": {
   "name": "Rickshaws and rickshaw painting in Dhaka",
@@ -33320,11 +33849,35 @@
   "via": [
    "unesco:1589"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "rickshaws-and-rickshaw-painting-in-dhaka",
   "country_code": "BD",
-  "region": "South Asia"
+  "region": "South Asia",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:52:42Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Rickshaws and rickshaw painting in Dhaka",
+     "names": [],
+     "what": "Rickshaws and their artistic decoration",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "THE NAME: Rickshaws and rickshaw painting in Dhaka",
+     "names": [],
+     "what": "Rickshaws and rickshaw painting",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: Rickshaws and their artistic decoration",
+  "screened_at": "2026-12-15T06:52:49Z"
  },
  "dances-and-expressions-associated-with-the-corpus-christi-fe": {
   "name": "Dances and expressions associated with the Corpus Christi Festivity",
@@ -33334,11 +33887,35 @@
   "via": [
    "unesco:1612"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "dances-and-expressions-associated-with-the-corpus-christi-fe",
   "country_code": "PA",
-  "region": "Central America"
+  "region": "Central America",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:52:49Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Dances and expressions associated with the Corpus Christi Festivity",
+     "names": [],
+     "what": "overview of Corpus Christi dances",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Dances and expressions associated with the Corpus Christi Festivity",
+     "names": [],
+     "what": "festival or holiday",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: overview of Corpus Christi dances",
+  "screened_at": "2026-12-15T06:52:53Z"
  },
  "l-g-ana-a-maltese-folksong-tradition": {
   "name": "L-Għana, a Maltese folksong tradition",
@@ -33348,11 +33925,35 @@
   "via": [
    "unesco:1681"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "l-g-ana-a-maltese-folksong-tradition",
   "country_code": "MT",
-  "region": "Europe"
+  "region": "Europe",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:52:53Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "L-Għana, a Maltese folksong tradition",
+     "names": [],
+     "what": "Maltese folksong tradition",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "L-Għana, a Maltese folksong tradition",
+     "names": [],
+     "what": "a Maltese folksong tradition",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: Maltese folksong tradition",
+  "screened_at": "2026-12-15T06:52:57Z"
  },
  "august-15th-dekapentavgoustos-festivities-in-two-highland-co": {
   "name": "August 15th (Dekapentavgoustos) festivities in two Highland Communities of Northern Greece: Tranos Choros (Grand Dance) in Vlasti and Syrrako Festival",
@@ -33362,11 +33963,41 @@
   "via": [
    "unesco:1726"
   ],
-  "status": "queued",
+  "status": "duplicate_of",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "august-15th-dekapentavgoustos-festivities-in-two-highland-co",
   "country_code": "GR",
-  "region": "Europe"
+  "region": "Europe",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:52:57Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Tranos Choros (Grand Dance) in Vlasti and Syrrako Festival",
+     "names": [
+      "Tranos Choros",
+      "Grand Dance"
+     ],
+     "what": "A traditional Greek dance",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Tranos Choros (Grand Dance) in Vlasti",
+     "names": [
+      "Tranos Choros",
+      "Grand Dance"
+     ],
+     "what": "Traditional Greek grand dance",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "duplicate_of": "tranos-choros",
+  "score": 1.0
  },
  "the-practice-of-modern-dance-in-germany": {
   "name": "The practice of Modern Dance in Germany",
@@ -33376,11 +34007,35 @@
   "via": [
    "unesco:1858"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "the-practice-of-modern-dance-in-germany",
   "country_code": "DE",
-  "region": "Europe"
+  "region": "Europe",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:53:03Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "The practice of Modern Dance in Germany",
+     "names": [],
+     "what": "general topic about dance",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "The practice of Modern Dance in Germany",
+     "names": [],
+     "what": "a general topic about dance",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: general topic about dance",
+  "screened_at": "2026-12-15T06:53:08Z"
  },
  "csardas-dance-tradition": {
   "name": "Csárdás dance tradition",
@@ -33394,7 +34049,33 @@
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "csardas-dance-tradition",
   "country_code": "HU",
-  "region": "Europe"
+  "region": "Europe",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:53:08Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Csárdás dance tradition",
+     "names": [
+      "Csárdás"
+     ],
+     "what": "Hungarian folk dance",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Csárdás dance tradition",
+     "names": [],
+     "what": "a dance tradition",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "unclear",
+   "tries": 0
+  },
+  "attempts": 1,
+  "researched_at": "2026-12-15T07:01:34Z"
  },
  "polonaise-traditional-polish-dance": {
   "name": "Polonaise, traditional Polish dance",
@@ -33404,11 +34085,39 @@
   "via": [
    "unesco:1982"
   ],
-  "status": "queued",
+  "status": "duplicate_of",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "polonaise-traditional-polish-dance",
   "country_code": "PL",
-  "region": "Europe"
+  "region": "Europe",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:53:10Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Polonaise, traditional Polish dance",
+     "names": [
+      "Polonaise"
+     ],
+     "what": "traditional Polish dance",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Polonaise, traditional Polish dance",
+     "names": [
+      "Polonaise"
+     ],
+     "what": "Traditional Polish dance",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "duplicate_of": "polonaise",
+  "score": 1.0
  },
  "cuarteto-music-dance-and-lyrics-in-the-city-of-cordoba-argen": {
   "name": "Cuarteto: music, dance and lyrics in the city of Córdoba, Argentina",
@@ -33418,11 +34127,39 @@
   "via": [
    "unesco:2243"
   ],
-  "status": "queued",
+  "status": "duplicate_of",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "cuarteto-music-dance-and-lyrics-in-the-city-of-cordoba-argen",
   "country_code": "AR",
-  "region": "South America"
+  "region": "South America",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:53:15Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Cuarteto: music, dance and lyrics in the city of Córdoba, Argentina",
+     "names": [
+      "Cuarteto"
+     ],
+     "what": "music, dance and lyrics",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Cuarteto: music, dance and lyrics in the city of Córdoba, Argentina",
+     "names": [
+      "Cuarteto"
+     ],
+     "what": "music, dance and lyrics",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "duplicate_of": "cuarteto",
+  "score": 1.0
  },
  "mongol-biyelgee-mongolian-traditional-folk-dance": {
   "name": "Mongol Biyelgee, Mongolian traditional folk dance",
@@ -33432,11 +34169,39 @@
   "via": [
    "unesco:311"
   ],
-  "status": "queued",
+  "status": "duplicate_of",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "mongol-biyelgee-mongolian-traditional-folk-dance",
   "country_code": "MN",
-  "region": "East Asia"
+  "region": "East Asia",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:53:23Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Mongol Biyelgee, Mongolian traditional folk dance",
+     "names": [
+      "Mongol Biyelgee"
+     ],
+     "what": "Mongolian traditional folk dance",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Mongol Biyelgee, Mongolian traditional folk dance",
+     "names": [
+      "Mongol Biyelgee"
+     ],
+     "what": "Mongolian traditional folk dance",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "duplicate_of": "mongol-biyelgee",
+  "score": 1.0
  },
  "isukuti-dance-of-isukha-and-idakho-communities-of-western-ke": {
   "name": "Isukuti dance of Isukha and Idakho communities of Western Kenya",
@@ -33446,11 +34211,39 @@
   "via": [
    "unesco:981"
   ],
-  "status": "queued",
+  "status": "duplicate_of",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "isukuti-dance-of-isukha-and-idakho-communities-of-western-ke",
   "country_code": "KE",
-  "region": "Africa"
+  "region": "Africa",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:53:27Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Isukuti dance of Isukha and Idakho communities of Western Kenya",
+     "names": [
+      "Isukuti"
+     ],
+     "what": "traditional dance of Western Kenya",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Isukuti dance of Isukha and Idakho communities of Western Kenya",
+     "names": [
+      "Isukuti"
+     ],
+     "what": "traditional dance of western kenya",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "duplicate_of": "isukuti",
+  "score": 1.0
  },
  "seperu-folkdance-and-associated-practices": {
   "name": "Seperu folkdance and associated practices",
@@ -33460,11 +34253,38 @@
   "via": [
    "unesco:1502"
   ],
-  "status": "queued",
+  "status": "no_sources",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "seperu-folkdance-and-associated-practices",
   "country_code": "BW",
-  "region": "Africa"
+  "region": "Africa",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:53:31Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Seperu folkdance and associated practices",
+     "names": [
+      "Seperu"
+     ],
+     "what": "folkdance and associated practices",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Seperu folkdance and associated practices",
+     "names": [
+      "Seperu"
+     ],
+     "what": "folkdance and associated practices",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "researched_at": "2026-12-15T07:01:54Z"
  },
  "boreendo-bhorindo-ancient-dying-folk-musical-instrument-its": {
   "name": "Boreendo, Bhorindo: ancient dying folk musical instrument, its melodies, knowledge, and skills",
@@ -33474,11 +34294,35 @@
   "via": [
    "unesco:2328"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "boreendo-bhorindo-ancient-dying-folk-musical-instrument-its",
   "country_code": "PK",
-  "region": "South Asia"
+  "region": "South Asia",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:53:35Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "ancient dying folk musical instrument, its melodies, knowledge, and skills",
+     "names": [],
+     "what": "ancient dying folk musical instrument",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Boreendo, Bhorindo: ancient dying folk musical instrument, its melodies, knowledge, and skills",
+     "names": [],
+     "what": "ancient dying folk musical instrument",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: ancient dying folk musical instrument",
+  "screened_at": "2026-12-15T06:53:37Z"
  },
  "algorithm-march": {
   "name": "Algorithm March",
@@ -33520,11 +34364,35 @@
   "via": [
    "unesco:2424"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-12-03T11:44:14Z",
   "slug": "singeli-music-of-tanzania",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:53:37Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Singeli music of Tanzania",
+     "names": [],
+     "what": "music genre of Tanzania",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Singeli music of Tanzania",
+     "names": [],
+     "what": "Tanzanian music genre",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: music genre of Tanzania",
+  "screened_at": "2026-12-15T06:53:44Z"
  },
  "kiebe-kiebe-an-initiatory-dance-of-congo-brazzaville": {
   "name": "Kiebe-Kiebe, an initiatory dance of Congo-Brazzaville",
@@ -33534,11 +34402,38 @@
   "via": [
    "unesco:2453"
   ],
-  "status": "queued",
+  "status": "no_sources",
   "found_at": "2026-12-03T11:44:14Z",
   "slug": "kiebe-kiebe-an-initiatory-dance-of-congo-brazzaville",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:53:44Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Kiebe-Kiebe, an initiatory dance of Congo-Brazzaville",
+     "names": [
+      "Kiebe-Kiebe"
+     ],
+     "what": "an initiatory dance of Congo-Brazzaville",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Kiebe-Kiebe, an initiatory dance of Congo-Brazzaville",
+     "names": [
+      "Kiebe-Kiebe"
+     ],
+     "what": "initiatory dance of Congo-Brazzaville",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "researched_at": "2026-12-15T07:01:55Z"
  },
  "semba-music-and-dance-in-angola": {
   "name": "Semba: music and dance in Angola",
@@ -33548,11 +34443,39 @@
   "via": [
    "unesco:2420"
   ],
-  "status": "queued",
+  "status": "duplicate_of",
   "found_at": "2026-12-03T11:44:14Z",
   "slug": "semba-music-and-dance-in-angola",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:53:47Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Semba: music and dance in Angola",
+     "names": [
+      "Semba"
+     ],
+     "what": "music and dance in Angola",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Semba: music and dance in Angola",
+     "names": [
+      "Semba"
+     ],
+     "what": "Angolan music and dance",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "duplicate_of": "semba",
+  "score": 1.0
  },
  "siyomboka-dance-of-the-lozi-people-of-barotseland-in-zambia": {
   "name": "Siyomboka dance of the Lozi people of Barotseland in Zambia",
@@ -33562,11 +34485,38 @@
   "via": [
    "unesco:1963"
   ],
-  "status": "queued",
+  "status": "no_sources",
   "found_at": "2026-12-03T11:44:14Z",
   "slug": "siyomboka-dance-of-the-lozi-people-of-barotseland-in-zambia",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:53:53Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Siyomboka dance of the Lozi people of Barotseland in Zambia",
+     "names": [
+      "Siyomboka"
+     ],
+     "what": "dance of the Lozi people",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Siyomboka dance of the Lozi people of Barotseland in Zambia",
+     "names": [
+      "Siyomboka"
+     ],
+     "what": "Traditional dance of the Lozi people",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "researched_at": "2026-12-15T07:01:56Z"
  },
  "the-jota-a-traditional-music-and-dance-genre": {
   "name": "The Jota, a traditional music and dance genre",
@@ -33576,11 +34526,38 @@
   "via": [
    "unesco:2238"
   ],
-  "status": "queued",
+  "status": "no_sources",
   "found_at": "2026-12-03T11:44:14Z",
   "slug": "the-jota-a-traditional-music-and-dance-genre",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:53:58Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "The Jota, a traditional music and dance genre",
+     "names": [
+      "Jota"
+     ],
+     "what": "traditional music and dance genre",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "The Jota, a traditional music and dance genre",
+     "names": [
+      "The Jota"
+     ],
+     "what": "Traditional music and dance genre",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "researched_at": "2026-12-15T07:01:58Z"
  },
  "lorke": {
   "name": "Lorke",
@@ -33670,11 +34647,35 @@
   "via": [
    "cat:Native American ritual dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-12-05T18:08:21Z",
   "slug": "hide-painting-of-the-sun-dance-cotsiogo",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:54:08Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Hide Painting of the Sun Dance, created by Cotsiogo (c.1866-1912) also known as Cadzi Cody was a stylized representation of a sacred ritual of the sun dance.",
+     "names": [],
+     "what": "a painting of a ritual",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Hide Painting of the Sun Dance, created by Cotsiogo (c.1866-1912) also known as Cadzi Cody was a stylized representation of a sacred ritual of the sun dance.",
+     "names": [],
+     "what": "a painted artwork depicting a ritual",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: a painting of a ritual",
+  "screened_at": "2026-12-15T06:54:11Z"
  },
  "veerabhadra-dance": {
   "name": "Veerabhadra (dance)",
@@ -33684,11 +34685,39 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "duplicate_of",
   "found_at": "2026-12-06T17:59:15Z",
   "slug": "veerabhadra-dance",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:54:11Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Veerabhadra is a traditional ritual dance form performed annually in Goa, India.",
+     "names": [
+      "Veerabhadra"
+     ],
+     "what": "traditional ritual dance form",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Veerabhadra is a traditional ritual dance form performed annually in Goa, India.",
+     "names": [
+      "Veerabhadra"
+     ],
+     "what": "traditional ritual dance form",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "duplicate_of": "veerabhadra",
+  "score": 1.0
  },
  "mbalax": {
   "name": "mbalax",
@@ -33718,7 +34747,37 @@
   "found_at": "2026-12-08T21:27:05Z",
   "slug": "kinnari-and-kinnara-dance",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:54:16Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Kinnari and Kinnara dance, also known as Fon Nok Kingkara, is a traditional performing art associated with the Shan people of Myanmar and Shan communities in northern Thailand.",
+     "names": [
+      "Kinnari and Kinnara dance",
+      "Fon Nok Kingkara"
+     ],
+     "what": "Traditional Shan performing art",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Kinnari and Kinnara dance, also known as Fon Nok Kingkara, is a traditional performing art associated with the Shan people",
+     "names": [
+      "Kinnari and Kinnara dance",
+      "Fon Nok Kingkara"
+     ],
+     "what": "Traditional performing art of the Shan",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "attempts": 1,
+  "researched_at": "2026-12-15T07:01:59Z"
  },
  "hexentanz": {
   "name": "Hexentanz",
@@ -33728,10 +34787,83 @@
   "via": [
    "cat:European dances"
   ],
-  "status": "queued",
+  "status": "researched",
   "found_at": "2026-12-10T00:11:41Z",
   "slug": "hexentanz",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:54:20Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Hexentanz (Witch Dance) is a dance choreographed by the German expressionist dancer Mary Wigman.",
+     "names": [
+      "Hexentanz",
+      "Witch Dance"
+     ],
+     "what": "choreographed solo and group dance",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Hexentanz (Witch Dance) is a dance choreographed by the German expressionist dancer Mary Wigman.",
+     "names": [
+      "Hexentanz",
+      "Witch Dance"
+     ],
+     "what": "a choreographed dance",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "researched_at": "2026-12-15T07:02:32Z"
+ },
+ "sattriya-dance": {
+  "name": "Sattriya dance",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Sattriya_dance",
+  "wikidata_qid": null,
+  "country": null,
+  "via": [
+   "list:List of dances"
+  ],
+  "status": "duplicate_of",
+  "found_at": "2026-12-15T06:48:07Z",
+  "slug": "sattriya-dance",
+  "country_code": null,
+  "region": null,
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T06:54:25Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Sattriya, or Sattriya Nritya, is a major Indian classical dance.",
+     "names": [
+      "Sattriya",
+      "Sattriya Nritya"
+     ],
+     "what": "major Indian classical dance",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Sattriya, or Sattriya Nritya, is a major Indian classical dance.",
+     "names": [
+      "Sattriya",
+      "Sattriya Nritya"
+     ],
+     "what": "Major Indian classical dance",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "duplicate_of": "sattriya",
+  "score": 1.0
  }
 }

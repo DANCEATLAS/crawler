@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Beat that Whispered to the World
 NARRATION: This is Bossa Nova. Late 1950s to mid-1960s.
-ON SCREEN: Hero video, first 10 seconds (avItdlh2Bac)
+ON SCREEN: Hero video, first 10 seconds (mstoVRRhGd4)
 ON SCREEN: Title card: Bossa Nova · Brazil · Late 1950s to mid-1960s
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: The dance is performed with 'soft' knees to facilitate a sideways swa
 NARRATION: It features approximately ten simple step patterns, including a basic 8-beat sequence: step forward, tap, step back, step together, then repeat with the opposite foot.
 NARRATION: It can be danced solo or as a pair.
 NARRATION: Watch for Bossa Nova Sway, The Belly Wave.
-ON SCREEN: Hero video full screen, 30–45 s (avItdlh2Bac)
+ON SCREEN: Hero video full screen, 30–45 s (mstoVRRhGd4)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Can be danced solo or in pairs; generally stays in a small footprint (box step).
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -330,7 +330,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Historically associated with the beach culture and urban apartments of Rio's South Zone (Copacabana and Ipanema). The setting is intimate—nightclubs, small apartments, or quiet lounges—rather than large dance halls. There is no specific traditional costume, as it reflected the modern, casual-chic fashion of the 1950s and 60s Brazilian middle class.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'avItdlh2Bac', 'checked_by_vision_model': False, 'title': 'Soul Bossa Nova - Recital 2025'}
+Hero video: {'youtube_id': 'mstoVRRhGd4', 'checked_by_vision_model': False, 'title': 'Bossa Nova Dance School (Greece)@9th Salsa Spring Festival 2018, Greece'}
 Images: 1 licensed — Kotivalo / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: Ed's Little Bossa — https://archive.org/details/eds-little-bossa
 Motifs: Nylon guitar strings vibrating in close-up, Black and white footage of Ipanema beach in 1960, The 'Alley of the Bottles' (Beco das Garrafas) neon signs, Shadows of dancers swaying against an apartment wall

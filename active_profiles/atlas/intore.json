@@ -1,57 +1,77 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
     "movement_profile": {
-      "arms_and_hands": "Right hand holds a spear; left hand holds a shield.",
-      "difficulty": "advanced",
-      "footwork": "Vigorous, rhythmic steps and leaps.",
-      "formation_and_space": "Lines representing battlefield ranks.",
-      "hips_and_torso": "Dynamic and agile.",
-      "levels_and_jumps": "Includes high jumps (gusimbuka).",
-      "partnering": "Not described in sources.",
-      "posture": "Upright, alert, and warrior-like.",
+      "arms_and_hands": "wielding spear in right hand, shield in left",
+      "difficulty": "not described in sources",
+      "footwork": "not described in sources",
+      "formation_and_space": "lines representing ranks of warriors",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "vigorous leaps",
+      "partnering": "not described in sources",
+      "posture": "upright, warrior-like",
       "signature_moves": [
         {
-          "description": "A spectacular form of high jump.",
+          "description": "A form of spectacular high jumping.",
           "name": "Gusimbuka"
         }
       ],
-      "tempo_feel": "Energetic and brisk.",
-      "what_to_avoid": "Not described in sources."
+      "tempo_feel": "vigorous",
+      "what_to_avoid": "not described in sources"
     },
     "music_profile": {
       "instruments": [
-        "drums (7-9)",
+        "drums (seven to nine)",
         "lulunga (eight-stringed harp)",
-        "wind instruments"
+        "small wind instruments"
       ],
       "meter": "not described in sources",
       "mood_keywords": [
-        "triumphant",
         "powerful",
+        "triumphant",
         "hypnotic"
       ],
-      "musical_form": "Drum-led ensemble with melodic interludes.",
+      "musical_form": "drum ensemble with melodic interludes",
       "reference_recordings": [],
-      "rhythm_pattern": "Strong, hypnotic, and steady set of rhythms.",
-      "sound_description": "A powerful, percussive soundscape dominated by a large drum ensemble, punctuated by the melodic, plucked strings of the lulunga and rhythmic vocalizations.",
+      "rhythm_pattern": "strong, almost hypnotic set of rhythms",
+      "sound_description": "A powerful, rhythmic foundation provided by a large drum ensemble, punctuated by the melodic, harp-like tones of the lulunga and occasional wind instrument flourishes.",
       "tempo_bpm": "not described in sources",
-      "vocal_style": "Chants and poems of triumph and strength."
+      "vocal_style": "songs and poems of triumph and strength"
     },
     "teaching": {
       "basic_steps": [
-        "Formation in lines representing battlefield ranks.",
-        "Rhythmic leaping to simulate combat.",
-        "Coordinated movement of the spear and shield."
+        "Leaping with spear and shield",
+        "Defensive shielding movements",
+        "Spear-wielding gestures"
       ],
-      "formation": "Lines representing military ranks.",
-      "level_notes": "Requires high physical fitness and coordination.",
-      "rhythm": "Strong, hypnotic, and steady drum-led rhythms."
+      "formation": "Lines representing ranks of warriors",
+      "level_notes": "not described in sources",
+      "rhythm": "Strong, hypnotic drum-led rhythm"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "801277bc4a65cf67e8df2c92e623599e74dbd103d97f85984b76ef56bb6995ae",
+  "fingerprint": "a644dc8ca7cb0aa5454612626327556c5af068deaa683bbe807e800108b3a4de",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -59,9 +79,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "movement: what_to_avoid",
+      "movement: footwork, what_to_avoid",
       "music_structure: meter",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic patterns or time signatures used in Intore drum ensembles? Evidence needed: Ethnomusicological study of Rwandan drum patterns."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -88,7 +109,17 @@
   ],
   "music_options": [],
   "name": "Intore",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "b9ef25f477dc3d39",
+      "next_evidence": "Ethnomusicological study of Rwandan drum patterns.",
+      "question": "What are the specific rhythmic patterns or time signatures used in Intore drum ensembles?",
+      "source": "https://en.wikipedia.org/wiki/Intore",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate musical guidance for practitioners."
+    }
+  ],
   "research_file": "research_results/intore.json",
   "runtime_active": false,
   "scope": {

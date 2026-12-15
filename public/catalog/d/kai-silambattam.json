@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "kai-silambattam",
  "name": "Kai silambattam",
- "state": "teaching_withheld",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -33,6 +33,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Kai_silambattam",
   "wikidata_qid": "Q12986518",
   "unesco": false,
+  "hero_video_youtube_id": "3cyb1wAaXQY",
+  "video_stack": [
+   {
+    "youtube_id": "3cyb1wAaXQY",
+    "role": "hero",
+    "title": "Traditional Folk Dance | Kai Silambattam | கைச்சிலம்பாட்டம் | Pambai Isai | Folk Music | OPAW",
+    "channel": "Ordinary people around the world",
+    "hd": true
+   },
+   {
+    "youtube_id": "VL4NyyqdQSg",
+    "role": "rendition",
+    "title": "Traditional Folk Dance | Kai Silambattam | கைச்சிலம்பாட்டம் | Pambai Isai | Folk Music | OPAW | 4K",
+    "channel": "Ordinary people around the world",
+    "hd": true
+   },
+   {
+    "youtube_id": "tNzpJSqkii8",
+    "role": "rendition",
+    "title": "Kai Silambattam |கைச்சிலம்பாட்டம் | Folk Art | Kattiyakkaran",
+    "channel": "Kattiyakkaran",
+    "hd": true
+   },
+   {
+    "youtube_id": "prddIZ1G6Ow",
+    "role": "rendition",
+    "title": "Kai silambattam, Tamilnadu, India",
+    "channel": "DakshinaChitra Museum",
+    "hd": false
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": true,
@@ -61,6 +92,12 @@
   "sacred_note": "Performed primarily as temple veneration and worship of Hindu deities such as Durga and Kali during festivals including Navaratri and Thaipusam; outsiders should observe ritual boundaries and temple decorum during sacred rites.",
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-15T07:34:01Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "kavadi-aattam"
   ]
@@ -204,25 +241,19 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
-  "of": 6,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ]
+  "have": 6,
+  "of": 6
  },
  "teaching_withheld": "Performed primarily as temple veneration and worship of Hindu deities such as Durga and Kali during festivals including Navaratri and Thaipusam; outsiders should observe ritual boundaries and temple decorum during sacred rites.",
  "episodes": {
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 7,
+  "gaps": 6,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/kai-silambattam.json"
  },
- "fingerprint": "c007513f92a65fb4",
+ "fingerprint": "14f8ca06c4f53fa2",
  "updated": "2026-12-15"
 }

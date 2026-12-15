@@ -29,6 +29,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Tropanka",
   "wikidata_qid": "Q7845608",
   "unesco": false,
+  "hero_video_youtube_id": "TPMgWj1O4j0",
+  "video_stack": [
+   {
+    "youtube_id": "TPMgWj1O4j0",
+    "role": "hero",
+    "title": "Tropanka (Bianca), Bulgarian folk dance",
+    "channel": "dunavfolk",
+    "hd": true
+   },
+   {
+    "youtube_id": "_1hYj1uAFAE",
+    "role": "rendition",
+    "title": "Tropanka iz Dobrudja: History/Demo/Dance",
+    "channel": "NJ Dance Vids",
+    "hd": false
+   },
+   {
+    "youtube_id": "6eOFuPNkbyk",
+    "role": "rendition",
+    "title": "Tropanka",
+    "channel": "Ton Stam",
+    "hd": true
+   },
+   {
+    "youtube_id": "nTqoWLa213w",
+    "role": "rendition",
+    "title": "Tropanka From Dobric, Bulgaria, Balkanitsa with Yehuda Ben Harush, Aug 2016",
+    "channel": "Aviella Angel",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -42,6 +73,12 @@
   "profile_long": "Tropanka is a tradition from the region of Dobrudzha in northeastern Bulgaria. It stands out in Balkan traditional dance for its distinctly heavy, earthy styling, combined with sharp foot stamps and expressive pumping arm motions. Dancers face inward while arranged in an open line or arc, holding hands as they execute the steps to music in a 2/4 meter.\n\nHistorically, Tropanka was performed exclusively by men, reflecting the physical power and grounded aesthetics of male dancing traditions in the Dobrudzha region. Over time, performance contexts broadened, and today it is widely danced in mixed-gender lines. Numerous local variations exist across different villages in northeastern Bulgaria, each preserving unique nuances in footwork and movement dynamics.\n\nBeyond its regional roots, Tropanka has spread internationally within folk dance communities and physical education curricula for children. Its energetic rhythms, accessible line formation, and characteristic arm and foot actions continue to make it a popular standard in Bulgarian folk dance repertoire worldwide.",
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-15T07:37:05Z",
+   "soft_fail": []
+  },
   "tutorials": [
    {
     "youtube_id": "O_xNBl3Hk5I",
@@ -235,7 +272,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -253,10 +290,6 @@
    {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    },
    {
     "key": "picture",
@@ -390,11 +423,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 10,
+  "gaps": 9,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/tropanka.json"
  },
- "fingerprint": "65982bbf30e39fec",
- "updated": "2026-11-26"
+ "fingerprint": "f433252847813582",
+ "updated": "2026-12-15"
 }

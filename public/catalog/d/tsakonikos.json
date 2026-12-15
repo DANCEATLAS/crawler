@@ -35,6 +35,30 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Tsakonikos",
   "wikidata_qid": "Q7849335",
   "unesco": false,
+  "hero_video_youtube_id": "O5uj6Y2l6Y0",
+  "video_stack": [
+   {
+    "youtube_id": "O5uj6Y2l6Y0",
+    "role": "hero",
+    "title": "Τσακώνικος «Σήμερις βγήκα να χαρώ», Αρκαδία (Χοροστάσι, 2014)",
+    "channel": "xorostasi",
+    "hd": true
+   },
+   {
+    "youtube_id": "tltelAEZy3s",
+    "role": "rendition",
+    "title": "Τσακώνικος Χορός",
+    "channel": "Tsakonian AR treasure hunt game ",
+    "hd": true
+   },
+   {
+    "youtube_id": "BD8ShykuMiw",
+    "role": "rendition",
+    "title": "Σήμερις βγήκα να χαρώ | Τσακώνικος",
+    "channel": "Γιάννης Φ.",
+    "hd": false
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -48,6 +72,14 @@
   "profile_long": "### Origins and History\nThe Tsakonikos originates from Tsakonia, a mountainous region situated largely within Arcadia in the Peloponnese peninsula of Greece. According to local legend, the winding pattern of the dance is connected to ancient mythology, specifically referencing the Crane dance (Geranos) performed by Theseus after escaping the Labyrinth of King Minos, or Apollo's slaying of the Python at Delphi. Historically danced across various Tsakonian towns and villages, the step patterns remain remarkably consistent throughout the region.\n\n### How It Is Danced\nThe dance takes place in an open circle, executed to an asymmetrical 5/4 meter broken into a 3+2 count structure. Dancers link arms closely in an elbow hold called 'angaze' (αγκαζέ), maintaining their hands held up high. The movement path follows a slow, continuous winding progression: the leader guides the head of the circle inward so that the open line winds upon itself into a tight, snail-shaped spiral before reversing or uncoiling the pattern. Both men and women participate together in this mixed-circle formation.\n\n### Music and Instruments\nMusic for the Tsakonikos is built upon a signature 5/4 time signature (3+2 grouping). Traditional performances rely on Greek folk instruments and vocal song accompaniment. The two most prominent traditional songs accompanying the dance are 'Sou ipa mana kale mana' and 'Kinisan ta tsamopoula'. The lyric structure of 'Kinisan ta tsamopoula' features narrative verses punctuated by vocal 'aman aman' interjections, telling the story of Tsakonian youths caught in a gentle rain while traveling to meet local women.\n\n### Costume and Setting\nIn traditional village settings like Ayios Andreas, the dance is executed outdoors during communal gatherings and festival celebrations. Dancers wear traditional regional Greek attire, historically featuring white shirts ('aspra poukamisa') that are specifically mentioned within the song texts linked to the performance. The high elbow-hold arm positioning ensures that dancers maintain a unified physical structure while navigating the winding path.\n\n### Occasions and Meaning\nThe Tsakonikos serves as both a communal celebration and a cultural identifier for the Tsakonian-speaking community of the Peloponnese. The symbolic winding of the serpentine line carries associations with survival, navigation through complex paths, and historical mythology surrounding the ancient Cretan Labyrinth.",
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-15T07:37:07Z",
+   "soft_fail": [
+    "camera_ok"
+   ]
+  },
   "related_slugs": [
    "tsamiko",
    "sirtaki",
@@ -242,7 +274,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 10,
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -252,10 +284,6 @@
    {
     "key": "signature_moves",
     "label": "two or more signature moves"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    },
    {
     "key": "study_video",
@@ -271,11 +299,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 7,
+  "gaps": 6,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/tsakonikos.json"
  },
- "fingerprint": "742ff203f034ed3f",
- "updated": "2026-11-24"
+ "fingerprint": "c571525051efe671",
+ "updated": "2026-12-15"
 }

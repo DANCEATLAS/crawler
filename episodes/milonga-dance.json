@@ -2,7 +2,7 @@
  "slug": "milonga-dance",
  "name": "Milonga (dance)",
  "pack_version": "e2",
- "built_at": "2026-12-15T05:37:38Z",
+ "built_at": "2026-12-15T07:52:14Z",
  "researched_at": "2026-12-03T11:46:32Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Milonga (dance). 19th century."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (YFyTwSoAjyI)",
      "Title card: Milonga (dance) · Argentina · 19th century"
     ],
     "music": "theme (30 s)"
@@ -109,7 +109,7 @@
      "Watch for Quebradas, Cortes."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (YFyTwSoAjyI)",
      "Captions name each signature move as it appears",
      "Formation: Danced together in a more compact space without needing to run fast"
     ],
@@ -726,7 +726,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "YFyTwSoAjyI",
+   "checked_by_vision_model": true,
+   "title": "Yanina Quiñones and Neri Piliu – La milonga de Buenos Aires"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -825,7 +829,6 @@
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "teaching steps written out"
@@ -838,6 +841,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "d26f0e4a4f64dbd565cc32e098247d46b947a0450dd35d07eb516513970710ba",
- "hero_checked": null
+ "input_fingerprint": "3352920d9933da0257a0716307a85894bdfa2380622dccde782a3123040455f8",
+ "hero_checked": "pass"
 }

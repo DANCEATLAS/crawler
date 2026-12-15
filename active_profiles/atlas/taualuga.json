@@ -1,24 +1,62 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "subtle hand and facial gestures with graceful refinement",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "Solo performance where singers sit in rows or concentric semicircles around the dance area, accompanied by aiuli performers dancing alongside and behind",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Solo performance with contrasting aiuli or fa'aluma performers dancing alongside and behind the soloist",
+      "posture": "stately poise of the dancer's movements and postures",
+      "signature_moves": [
+        {
+          "description": "Exhibition of skill, dexterity, grace, and coordination involving the brandishing, twirling, and throwing of a nifo'oti or anava club.",
+          "name": "Ailao"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "slit gong",
+        "rolled mats"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "festive",
+        "ceremonial",
+        "grand"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "choral music"
+    },
     "teaching": {
       "basic_steps": [
-        "Anoint the body with scented coconut oil for a cosmetic sheen",
-        "Perform the 'ailao' (optional) by twirling a nifo'oti to show dexterity",
-        "Adopt a stately, upright posture with a calm facial expression",
-        "Execute fluid, subtle hand gestures and wrist rotations",
-        "Maintain slow, controlled footwork while remaining the focal point of the 'aiuli' accompaniment"
+        "not described in sources"
       ],
-      "formation": "Soloist in the center, surrounded by seated singers and spontaneous 'aiuli' dancers",
-      "level_notes": "Requires high social standing or specific cultural role; focus is on grace and poise rather than athletic difficulty.",
-      "rhythm": "Accompanied by choral singing and rhythmic beating of rolled mats or slit gongs"
+      "formation": "Solo performance accompanied by singers sitting in rows or concentric semicircles, with aiuli performers alongside and behind.",
+      "level_notes": "The taupou was raised from youth in the arts of hospitality, cultural rituals, chiefly protocol, and the intricacies of the fine arts of dancing.",
+      "rhythm": "not described in sources"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "6765d6544d1af203fc9337da4240a489f094a2e62b17ff0d33cc46dd37db7d57",
+  "fingerprint": "6c61c6364ac7cbce297bf42dc0a4d746b40dac557f5eab297ee938737ef5be10",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -26,7 +64,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
+      "movement: footwork, what_to_avoid",
       "music_structure: meter, rhythm_pattern, sound_description",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
@@ -40,11 +78,13 @@
       "Declare languages, audiences, session modes and territories covered by review"
     ],
     "rights": [
-      "Two musically reviewed choices with composition AND recording rights for intended uses"
+      "Two musically reviewed choices with composition AND recording rights for intended uses",
+      "Investigate: Are there specific protocols or restrictions regarding the digital instruction of this sacred Samoan dance to outside learners? Evidence needed: Consultation guidelines from Samoan cultural authorities or village fono protocols."
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific archival footage or field recordings demonstrate authentic hand and arm trajectories for the Taualuga? Evidence needed: Curated ethnographic video collections or interviews with master cultural practitioners."
     ]
   },
   "id": "atlas:taualuga",
@@ -55,7 +95,26 @@
   ],
   "music_options": [],
   "name": "Taualuga",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "4bf40081f00dcddf",
+      "next_evidence": "Curated ethnographic video collections or interviews with master cultural practitioners.",
+      "question": "What specific archival footage or field recordings demonstrate authentic hand and arm trajectories for the Taualuga?",
+      "source": "https://en.wikipedia.org/wiki/Taualuga",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement profiles lack detailed descriptions of footwork and arm paths from the current text sources."
+    },
+    {
+      "domain": "rights",
+      "id": "c9d0de745ba9b5df",
+      "next_evidence": "Consultation guidelines from Samoan cultural authorities or village fono protocols.",
+      "question": "Are there specific protocols or restrictions regarding the digital instruction of this sacred Samoan dance to outside learners?",
+      "source": "https://en.wikipedia.org/wiki/Taualuga",
+      "status": "candidate_unreviewed",
+      "why_needed": "The dance is explicitly noted as sacred in the source text, requiring ethical boundaries for interactive platforms."
+    }
+  ],
   "research_file": "research_results/taualuga.json",
   "runtime_active": false,
   "scope": {

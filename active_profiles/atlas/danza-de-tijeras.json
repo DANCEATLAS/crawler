@@ -1,13 +1,64 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Right hand holds and rhythmically clashes the metal blades; left hand is used for balance and gesture.",
+      "difficulty": "advanced",
+      "footwork": "Includes dancing on one foot and intricate zapateos (foot-stomping).",
+      "formation_and_space": "Competitive duel in open spaces like town squares.",
+      "hips_and_torso": "Engaged for stability during acrobatic jumps and balancing.",
+      "levels_and_jumps": "Includes high-level acrobatics, jumps, and balancing acts.",
+      "partnering": "not described in sources",
+      "posture": "Upright, focused, and balanced for high-intensity movement.",
+      "signature_moves": [
+        {
+          "description": "A competitive duel of endurance and skill between two dancers.",
+          "name": "Atipanakuy"
+        }
+      ],
+      "tempo_feel": "Progressively increasing in intensity and risk.",
+      "what_to_avoid": "Avoid entering churches while in costume; avoid losing the scissors from the hand, which is considered a great humiliation."
+    },
+    "music_profile": {
+      "instruments": [
+        "Andean harp",
+        "violin"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "ritualistic",
+        "intense",
+        "competitive"
+      ],
+      "musical_form": "Contrapuntal duel",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "The music is driven by the melodic interplay of a harp and violin, shifting between major keys during the day and minor keys at night, punctuated by the rhythmic metallic clashing of the scissors.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Marcha: walking on tiptoes while greeting the audience.",
+        "Zapateo: rhythmic foot-stomping.",
+        "Clashing: rhythmic striking of the metal blades."
+      ],
+      "formation": "Competitive duel (atipanakuy) between two or more dancers, each with their own orchestra.",
+      "level_notes": "Advanced; requires extreme physical conditioning, balance, and endurance.",
+      "rhythm": "Variable; dictated by the harp and violin accompaniment."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "e12f10330e9cf3cf6c6b40895234056ca590a905e5f54e1cd77566b941bf6621",
+  "fingerprint": "605643d0652b56e8d28336007d79bc49fc415b9a102e69c49d0ce4bd059bb8c6",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +66,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic patterns used by the harp and violin to signal the transition between dance stages? Evidence needed: Musicological analysis of regional field recordings."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +95,18 @@
   ],
   "music_options": [],
   "name": "Danza de Tijeras",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "6ee5b4704ffd8fed",
+      "next_evidence": "Musicological analysis of regional field recordings.",
+      "question": "What are the specific rhythmic patterns used by the harp and violin to signal the transition between dance stages?",
+      "source": "https://en.wikipedia.org/wiki/Danza_de_tijeras",
+      "status": "candidate_unreviewed",
+      "why_needed": "To allow for accurate musical recreation and teaching of the dance's progression."
+    }
+  ],
+  "research_file": "research_results/danza-de-tijeras.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +118,11 @@
   "slug": "danza-de-tijeras",
   "sources": [
     "https://en.wikipedia.org/wiki/Danza_de_tijeras",
-    "https://ich.unesco.org/en/RL/scissors-dance-00391"
+    "https://www.wikidata.org/wiki/Q5221455",
+    "https://es.wikipedia.org/wiki/Danza_de_las_tijeras",
+    "https://fr.wikipedia.org/wiki/Danza_de_las_tijeras",
+    "https://pt.wikipedia.org/wiki/Dança_das_tesouras"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

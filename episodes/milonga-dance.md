@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-15 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; teaching steps written out
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A precise, historically grounded dance historian and tango instructor focusing on rustic phrasing and relaxation.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Fast, Rustic Roots of Milonga
 NARRATION: This is Milonga (dance). 19th century.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (YFyTwSoAjyI)
 ON SCREEN: Title card: Milonga (dance) · Argentina · 19th century
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: Milonga incorporates basic Argentine tango elements with greater bodi
 NARRATION: It is divided into styles such as milonga lisa (stepping on every beat) and milonga con traspié (using double-time weight changes).
 NARRATION: Movement includes syncopated rhythms across 8 counts, candombe-derived quebradas (jerky contortions), ironical tiny steps or jumps, and cortes (suggestive pauses).
 NARRATION: Watch for Quebradas, Cortes.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (YFyTwSoAjyI)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Danced together in a more compact space without needing to run fast
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -324,7 +324,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Historically danced in lower-class establishments in Buenos Aires, low-life clubs around markets, cart-driver wakes, and later in Parisian dinner clubs, English tourist spots, Atlantic City boardwalks, and train cars.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'YFyTwSoAjyI', 'checked_by_vision_model': True, 'title': 'Yanina Quiñones and Neri Piliu – La milonga de Buenos Aires'}
 Images: 2 licensed — Gobierno de la Ciudad de Buenos Aires from Ciudad Autónoma de Buenos Aires, Argentina / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); Mfrerich / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: 19th-century Buenos Aires market clubs, Guitars and paper-comb musicians, Parisian dinner clubs of 1910, Dancers executing quick foot-crosses and traspiés
