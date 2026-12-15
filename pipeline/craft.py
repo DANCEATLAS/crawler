@@ -33,7 +33,10 @@ from collections import Counter, OrderedDict
 from .near import save_if_changed
 
 CONTRACT = "da_craft_v1"
-VERSION = 1
+VERSION = 2                          # 15 December 2026, after the first real run was read by eye against the talk's own captions (see IMPLEMENTATION_LEDGER.md):
+                                     # the checker now sees whom a statement is about; a statement that is true of another stretch is set among them;
+                                     # a person of the craft is only one the talk itself calls so. Readings of version 1 are made again
+FAR = 1200                           # seconds between two stretches of one talk before a statement of one may be set, as a control, among those of the other
 TOPIC = "movement-directors"         # where the mentor's research keeps the talks it found (teaching.MOVEMENT_TALKS)
 STRETCH = 600                        # seconds of a talk read in one question
 CUE_WORDS = 12
@@ -76,18 +79,19 @@ Write down what THIS STRETCH says about HOW MOVEMENT IS TAUGHT. Each thing said 
 - "cue": if a few words or an image were given to a performer to bring a movement about, those few words (at most %d); else "".
 - "case": the performer, the role, the film, the play or the dance it was about, if named; else "".
 - At most %d moves: the most concrete ones.
-Also list "speakers" (each name with a role: movement director, movement coach, choreographer, actor, director, host, other) and "people_of_the_craft": other movement directors, movement coaches, choreographers or teachers of movement whom the speakers name.
+Also list "speakers" (each name with a role: movement director, movement coach, choreographer, actor, director, host, other) and "people_of_the_craft": only people whom the talk itself calls a movement director, a movement coach, a choreographer or a teacher of movement, each with those words. Never an actor, a film director, a writer or a singer.
 
 THE KINDS:
 %s
 
-Answer in JSON only: {"about_the_craft": true or false, "speakers": [{"name": "", "role": ""}], "moves": [{"t": "", "who": "", "kind": "", "says": "", "cue": "", "case": ""}], "people_of_the_craft": [""], "limits": "what this stretch does not show, in one sentence"}""" % (
+Answer in JSON only: {"about_the_craft": true or false, "speakers": [{"name": "", "role": ""}], "moves": [{"t": "", "who": "", "kind": "", "says": "", "cue": "", "case": ""}], "people_of_the_craft": [{"name": "", "called": "movement director"}], "limits": "what this stretch does not show, in one sentence"}""" % (
     CUE_WORDS, MOVES_A_STRETCH, "\n".join("- %s: %s" % kv for kv in KINDS.items()))
 
 CHECK = """You are watching one stretch of a talk in which a movement director or a movement coach speaks about the work. Someone wrote down things they believe are said in this stretch. Some may be wrong, and at least one is. For each numbered statement say whether the stretch says it, near the minute given.
 - "said": the stretch says this, in substance, by any speaker.
 - "not said": the stretch does not say this, or says the opposite.
-- "otherwise": the stretch says something close, and the statement gets an important part wrong.
+- "otherwise": the stretch says something close, and the statement gets an important part wrong: what is done, what it is for, or whom or which work it is about.
+A statement may be true of the speaker, or said in another part of the same talk or in another talk, and still not be said in THIS stretch: then it is "not said".
 Judge only by this stretch of the video, never by what you know of the speakers or the craft.
 Answer in JSON only: {"verdicts": [{"n": 1, "verdict": "said"}]}"""
 
@@ -271,13 +275,26 @@ def moves_of(answer, start, end):
     return out[:MOVES_A_STRETCH], outside
 
 
-def the_false_one(yid, start, moves):
-    """One statement no talk of the craft makes, set among the moves at a place the checker cannot guess."""
-    h = int(hashlib.sha1(("%s|%s" % (yid, start)).encode("utf-8")).hexdigest(), 16)
-    return {"t": moves[h % len(moves)]["t"] if moves else clock(start), "who": "", "kind": "practice", "says": FALSE[h % len(FALSE)], "cue": "", "case": ""}, h % (len(moves) + 1)
+def with_the_controls(yid, start, moves, elsewhere=(), tries=0):
+    """The moves with the controls set among them at places the checker cannot guess. A control is a statement this stretch
+    does not make: one that no talk of the craft makes, and, when the readings hold one, a statement kept from ANOTHER stretch
+    (a checker that asks itself only whether a statement sounds like the craft says yes to that one). Seen on 15 December:
+    the first checker found all sixteen statements of four stretches and refused the invented one each time, which shows that
+    it does not say yes to everything and nothing more. A control carries "control": what it is. Another try, another control."""
+    h = int(hashlib.sha1(("%s|%s|%s" % (yid, start, tries)).encode("utf-8")).hexdigest(), 16)
+    at = lambda n: moves[(h // n) % len(moves)]["t"] if moves else clock(start)
+    controls = [{"t": at(1), "says": FALSE[h % len(FALSE)], "cue": "", "case": "", "control": "invented"}]
+    pool = [m for m in elsewhere if m.get("says") and all(m["says"] != x["says"] for x in moves)]
+    if pool:
+        e = pool[(h // 11) % len(pool)]
+        controls.append({"t": at(5), "says": e["says"], "cue": e.get("cue") or "", "case": e.get("case") or "", "control": "said elsewhere"})
+    listed = list(moves)
+    for n, c in enumerate(controls):
+        listed.insert((h // (3 + 4 * n)) % (len(listed) + 1), c)
+    return listed
 
 
-def read_stretch(llm, yid, talk, start, end):
+def read_stretch(llm, yid, talk, start, end, elsewhere=(), tries=0):
     """One stretch read by one model and checked by a different one. Two questions at most.
     -> {"start", "end", "status", "reader", "checker", "proposed", "kept": [...], ...}; status 'read' moves the talk on."""
     ask = dict(strong=False, temperature=0.1, max_tokens=3000, video_url="https://www.youtube.com/watch?v=%s" % yid, video_seconds=end - start, video_start=start)
@@ -293,16 +310,17 @@ def read_stretch(llm, yid, talk, start, end):
     moves, outside = moves_of(answer, start, end)
     out.update(reader=reader, proposed=len(moves), outside_the_stretch=outside, kept=[], limits=" ".join(str(answer.get("limits") or "").split())[:240],
                speakers=[{"name": a_name(s.get("name")), "role": str(s.get("role") or "").strip().lower()[:40]} for s in answer.get("speakers") or [] if isinstance(s, dict) and a_name(s.get("name"))][:8],
-               people_of_the_craft=[a_name(n) for n in answer.get("people_of_the_craft") or [] if a_name(n)][:12])
+               people_of_the_craft=[a_name(n.get("name")) for n in answer.get("people_of_the_craft") or []
+                                    if isinstance(n, dict) and a_name(n.get("name")) and any(r in str(n.get("called") or "").lower() for r in CRAFT_ROLES)][:12])
     if not moves:
         out["status"] = "read"                               # the stretch says nothing about how movement is taught: nothing to check
         return out
     if not llm.askable(video=True, avoid=writers + [reader]):
         out["status"] = "no second reader"
         return out
-    false, at = the_false_one(yid, start, moves)
-    listed = moves[:at] + [false] + moves[at:]
-    statements = "\n".join("%d. [%s] %s%s" % (n, m["t"], m["says"], (" (the cue given: %s)" % m["cue"]) if m["cue"] else "") for n, m in enumerate(listed, 1))
+    listed = with_the_controls(yid, start, moves, elsewhere, tries)
+    statements = "\n".join("%d. [%s] %s%s%s" % (n, m["t"], m["says"], (" (the cue given: %s)" % m["cue"]) if m["cue"] else "", (" (about: %s)" % m["case"]) if m["case"] else "")
+                           for n, m in enumerate(listed, 1))
     out["questions"] = 2
     verdicts = llm.json(CHECK, where + "\n\nTHE STATEMENTS:\n" + statements, avoid=writers + [reader], **ask)
     checker = getattr(llm, "last_model", None)
@@ -314,16 +332,14 @@ def read_stretch(llm, yid, talk, start, end):
         if isinstance(v, dict) and str(v.get("n")).isdigit():
             said[int(v["n"])] = str(v.get("verdict") or "").strip().lower()
     out["checker"] = checker
-    if said.get(at + 1) == "said" or len(said) < len(listed):  # yes to the false one, or statements left unanswered: this checker's word is worth nothing tonight
-        out["status"] = "the checker failed the control" if said.get(at + 1) == "said" else "the checker did not answer every statement"
+    fooled = [m["control"] for n, m in enumerate(listed, 1) if m.get("control") and said.get(n) == "said"]
+    out["controls"] = [m["control"] for m in listed if m.get("control")]
+    if fooled or len(said) < len(listed):                    # yes to a control, or statements left unanswered: this checker's word is worth nothing tonight
+        out["status"] = ("the checker failed the control: " + ", ".join(fooled)) if fooled else "the checker did not answer every statement"
         return out
-    for n, m in enumerate(listed, 1):
-        if n == at + 1:
-            continue
-        if said.get(n) == "said":
-            out["kept"].append(dict(m, reader=reader, checker=checker))
-    out.update(status="read", not_said=sum(1 for n, m in enumerate(listed, 1) if n != at + 1 and said.get(n) == "not said"),
-               said_otherwise=sum(1 for n, m in enumerate(listed, 1) if n != at + 1 and said.get(n) == "otherwise"))
+    real = [(n, m) for n, m in enumerate(listed, 1) if not m.get("control")]
+    out["kept"] = [dict(m, reader=reader, checker=checker) for n, m in real if said.get(n) == "said"]
+    out.update(status="read", not_said=sum(1 for n, m in real if said.get(n) == "not said"), said_otherwise=sum(1 for n, m in real if said.get(n) == "otherwise"))
     return out
 
 
@@ -337,8 +353,9 @@ def order(store, readings):
     return [yid for yid, _ in sorted(waiting, key=key)]
 
 
-def read_a_talk(llm, yid, talk, rec, budget, day, rep):
-    """Read stretches of one talk until the budget of questions is spent or the talk ends. -> questions asked."""
+def read_a_talk(llm, yid, talk, rec, budget, day, rep, others=()):
+    """Read stretches of one talk until the budget of questions is spent or the talk ends. -> questions asked.
+    others: statements kept from other talks, from which a control is taken."""
     asked = 0
     rec.setdefault("stretches", [])
     rec.setdefault("moves", [])
@@ -348,7 +365,8 @@ def read_a_talk(llm, yid, talk, rec, budget, day, rep):
         end = min(talk["seconds"], start + STRETCH)
         if talk["seconds"] - end < 60:                       # a last minute is read with the stretch before it
             end = talk["seconds"]
-        got = read_stretch(llm, yid, talk, start, end)
+        far = [m for m in rec["moves"] if abs(int(m.get("stretch", 0)) - start) >= FAR]
+        got = read_stretch(llm, yid, talk, start, end, list(others) + far, int(rec["tries"].get(str(start)) or 0))
         asked += got.pop("questions", 1)
         got["on"] = day
         rep.inc("stretches_asked")
@@ -362,16 +380,17 @@ def read_a_talk(llm, yid, talk, rec, budget, day, rep):
                         have.append(x)
             rep.inc("stretches_read")
             rep.inc("moves_proposed", got.get("proposed", 0))
-            rep.inc("moves_kept", len(got.get("kept") or []))
+            rep.inc("moves_kept_tonight", len(got.get("kept") or []))
             rep.inc("moves_the_checker_did_not_find", got.get("not_said", 0) + got.get("said_otherwise", 0))
             rec["stretches"].append({k: v for k, v in got.items() if k not in ("kept", "speakers", "people_of_the_craft")})
         else:
             rep.inc("stretches_not_read")
-            if got["status"] == "the checker failed the control":
+            if got["status"].startswith("the checker failed the control"):
                 rep.inc("control_failed")
-            tries = int(rec["tries"].get(str(start)) or 0) + 1
+            # a night on which nobody could be asked is not a try: the stretch waits. A try is a reading that a checker could not stand behind
+            tries = int(rec["tries"].get(str(start)) or 0) + (1 if got["status"].startswith("the checker") else 0)
             rec["tries"][str(start)] = tries
-            rec["stretches"].append({k: v for k, v in got.items() if k not in ("kept", "speakers", "people_of_the_craft")})
+            rec["stretches"] = rec["stretches"][-60:] + [{k: v for k, v in got.items() if k not in ("kept", "speakers", "people_of_the_craft")}]
             if tries >= TRIES:                               # left behind, and said: the talk goes on from the next stretch
                 rec["read_to"] = end
                 rec.setdefault("left_unread", []).append([start, end])
@@ -450,7 +469,8 @@ def run(root=".", llm=None, search=None, look_up=None):
                 break
             rec = readings.get(yid) or {"youtube_id": yid, "version": VERSION}
             rec.update(title=store["talks"][yid].get("title"), channel=store["talks"][yid].get("channel"), seconds=store["talks"][yid]["seconds"])
-            asked += read_a_talk(llm, yid, store["talks"][yid], rec, budget - asked, day, rep)
+            others = [m for other, r in readings.items() if other != yid for m in r.get("moves") or []]
+            asked += read_a_talk(llm, yid, store["talks"][yid], rec, budget - asked, day, rep, others)
             readings[yid] = rec
             jsave(_p(root, "pedagogy", "craft", "%s.json" % yid), rec)
     elif budget:

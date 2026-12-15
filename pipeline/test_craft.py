@@ -17,7 +17,8 @@ MOVES = [{"t": "1:10", "who": "Polly Bennett", "kind": "exact_and_free", "says":
          {"t": "2:00", "who": "x", "kind": "a kind nobody listed", "says": "A move of a kind that is not one of the kinds asked for at all.", "cue": "", "case": ""},
          {"t": "4:00", "who": "Shelley Maxwell", "kind": "the_reason", "says": "She says the band moved little because the rooms were small and the suits were tight.", "cue": "", "case": "a band"}]
 ANSWER = {"about_the_craft": True, "moves": MOVES, "speakers": [{"name": "Polly Bennett", "role": "Movement Director"}, {"name": "Shelley Maxwell", "role": "movement director"}, {"name": "the host", "role": "host"}],
-          "people_of_the_craft": ["Ellen Kane", "someone"], "limits": "No exercise is shown."}
+          "people_of_the_craft": [{"name": "Ellen Kane", "called": "choreographer and movement director"}, {"name": "Barry Keoghan", "called": "actor"}, "someone"], "limits": "No exercise is shown."}
+ELSEWHERE = [{"says": "In another talk she says the first week is spent only on how the character walks into a room.", "cue": "walk in", "case": "another film"}]
 
 
 def honest(not_said=()):
@@ -60,12 +61,29 @@ class Reading(unittest.TestCase):
         self.assertEqual([(m["kind"], m["t"], m["who"]) for m in got["kept"]], [("exact_and_free", "1:10", "Polly Bennett"), ("image_or_cue", "3:00", "Polly Bennett")])
         self.assertEqual(len(got["kept"][1]["cue"].split()), K.CUE_WORDS)                                # a cue is a few words, never the talk's sentences
         self.assertEqual([(a[0], a[1], a[2], a[3]) for a in llm.asked], [("read", ("flash-of-the-writer",), 0, 600), ("check", ("flash-of-the-writer", "lite-a"), 0, 600)])
-        self.assertEqual(([s["name"] for s in got["speakers"]], got["people_of_the_craft"]), (["Polly Bennett", "Shelley Maxwell"], ["Ellen Kane"]))
+        self.assertEqual(([s["name"] for s in got["speakers"]], got["people_of_the_craft"], got["controls"]), (["Polly Bennett", "Shelley Maxwell"], ["Ellen Kane"], ["invented"]))       # an actor the talk names is no person of the craft
+
+    def test_the_checker_is_shown_whom_a_statement_is_about_and_a_statement_from_another_stretch_is_set_among_them(self):
+        seen = []
+        def careful(user, kw):
+            seen.append(user)
+            return honest(not_said=("In another talk",))(user, kw)
+        got = K.read_stretch(Watchers(check=careful), "HERS0000001", dict(HERS, seconds=900), 0, 600, ELSEWHERE)
+        self.assertEqual((got["status"], got["controls"], len(got["kept"])), ("read", ["invented", "said elsewhere"], 3))
+        self.assertIn("(about: a film)", seen[0])
+        self.assertIn("(the cue given: walk in) (about: another film)", seen[0])
+        fooled = K.read_stretch(Watchers(), "HERS0000001", dict(HERS, seconds=900), 0, 600, ELSEWHERE)       # this checker refuses only what is invented: it says yes to what was said elsewhere
+        self.assertEqual((fooled["status"], fooled["kept"]), ("the checker failed the control: said elsewhere", []))
+        again = [K.with_the_controls("HERS0000001", 0, K.moves_of(ANSWER, 0, 600)[0], ELSEWHERE, tries) for tries in (0, 1, 2)]
+        self.assertTrue(all(sum(1 for m in l if m.get("control")) == 2 and len(l) == 5 for l in again))
+        self.assertGreater(len({tuple(m.get("control") for m in l) + (next(m["says"] for m in l if m.get("control") == "invented"),) for l in again}), 1)       # another try, another control or another place
+        same = K.with_the_controls("HERS0000001", 0, K.moves_of(ANSWER, 0, 600)[0], [{"says": MOVES[0]["says"]}])
+        self.assertEqual([m["control"] for m in same if m.get("control")], ["invented"])                 # a statement the reader itself proposed is no control
 
     def test_a_checker_that_says_yes_to_the_false_statement_keeps_nothing(self):
         yes = lambda user, kw: {"verdicts": [{"n": n, "verdict": "said"} for n in range(1, 9)]}
         got = K.read_stretch(Watchers(check=yes), "HERS0000001", dict(HERS, seconds=900), 0, 600)
-        self.assertEqual((got["status"], got["kept"]), ("the checker failed the control", []))
+        self.assertEqual((got["status"], got["kept"]), ("the checker failed the control: invented", []))
         short = lambda user, kw: {"verdicts": [{"n": 1, "verdict": "said"}]}
         self.assertEqual(K.read_stretch(Watchers(check=short), "HERS0000001", dict(HERS, seconds=900), 0, 600)["status"], "the checker did not answer every statement")
         self.assertEqual(K.read_stretch(Watchers(names=("lite-a",)), "HERS0000001", dict(HERS, seconds=900), 0, 600)["status"], "no second reader")       # one model alone keeps nothing
@@ -114,6 +132,12 @@ class Night(Base):
         with open(os.path.join(root, "pedagogy", "craft", "PANEL000001.json"), encoding="utf-8") as fh:
             kept = json.load(fh)
         self.assertEqual((kept["read_to"], kept["left_unread"], kept["moves"]), (600, [[0, 600]], []))
+        root = self.folder(**{"pedagogy/foundation_lessons.json": {"topics": {"movement-directors": {"lessons": [PANEL]}}}})
+        for n in range(K.TRIES + 2):                                                                     # nights on which only one model can be asked are not tries: the stretch waits
+            self.night(root, Watchers(names=("lite-a",)), budget="8")
+        with open(os.path.join(root, "pedagogy", "craft", "PANEL000001.json"), encoding="utf-8") as fh:
+            waits = json.load(fh)
+        self.assertEqual((waits.get("read_to", 0), waits.get("left_unread"), waits["tries"]), (0, None, {"0": 0}))
 
     def test_the_people_the_talks_name_grow_the_search(self):
         readings = {"A": {"speakers": [{"name": "Polly Bennett", "role": "movement director"}, {"name": "Shelley Maxwell", "role": "movement director"}, {"name": "An Actor", "role": "actor"}], "people_of_the_craft": ["Ellen Kane"]},
