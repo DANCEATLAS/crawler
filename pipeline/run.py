@@ -29,7 +29,7 @@ def _env_int(k, d):
     except Exception:
         return d
 
-DAILY = ["bootstrap", "health", "audit", "discover", "research", "qc", "hero_qc", "build", "teaching", "craft", "pedagogy", "footage", "pictures", "canon", "music", "free_music", "tempo", "episodes", "translate", "activation", "readiness", "door", "near", "survival", "films", "moves", "crossref", "teaching_music", "music_orders", "person", "bundle", "experience", "redteam", "returns", "watch", "checklist_work", "checklist", "sync", "report"]
+DAILY = ["bootstrap", "health", "audit", "discover", "research", "qc", "hero_qc", "build", "teaching", "craft", "pedagogy", "footage", "pictures", "canon", "music", "free_music", "tempo", "episodes", "translate", "activation", "readiness", "door", "near", "survival", "films", "moves", "crossref", "teaching_music", "music_orders", "person", "fit", "bundle", "experience", "redteam", "returns", "watch", "checklist_work", "checklist", "sync", "report"]
 
 
 def stages_of(stage):
@@ -129,6 +129,8 @@ def main(argv=None):
                 from . import person; results[st] = person.run()
             elif st == "redteam":          # 13 December 2026: one chair a night before one part of the vision, asked by two free models what nobody has named; candidates, never believed unjudged
                 from . import redteam; results[st] = redteam.run()
+            elif st == "fit":              # 15 December 2026: what the mentor's research holds, cut by who the learner is: where they are, what they wish, what they need, what they can do. No model
+                from . import fit; results[st] = fit.run()
             elif st == "craft":            # 14 December 2026: what movement directors say about how movement is taught, read from their talks by questions made for such a talk; a second model checks every move
                 from . import craft; results[st] = craft.run()
             elif st == "returns":          # 14 December 2026: what each automation gave back for what it spent, by rule from the records; a stage that ran is not a stage that gave something
