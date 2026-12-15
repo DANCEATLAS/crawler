@@ -804,5 +804,19 @@ The owner, 11:12: the answers were fixed on one talk of one teacher; he does not
 
 **The list.** P14 to P14.5, the lean X15.17, W121 to W123, message 143; rule 14 says how an answer opens; open item 43, hole J26.
 
-**Not done.** Lessons made for a kind of person are not searched for. The placing is by words. The stage has not run on the service.
+**Not done.** The placing is by words. The stage has not run on the service. (This section first said that lessons made for a kind of person are not searched for. That was false; see the next section.)
+
+## 15 December 2026, later: the lessons made for a kind of person
+
+**A false sentence.** Pull request 87 said, in six files, that lessons made for a kind of person were never searched for. The cut had been built from what the research writes out (`pedagogy/bdf_system.json`), and the stage that finds the lessons was not read. `teaching.FOUNDATIONS` has held seven such topics since November: first steps, a party, arriving at ease, confidence, remembering, children, older beginners; two searches each, in English; 73 lessons kept, 43 of which say in their own title whom they are for and are lessons; 34 of those read for how they teach. The sentence was taken out of the stage, the list, the ledger and the vulnerabilities; lean X15.18 says how it came about.
+
+**Built.**
+- `teaching.FOR_PEOPLE`: 20 topics (13 new), each with the kinds of person as `fit.py` names them, the words a lesson's own title must hold, and its searches: 93, in up to twelve languages. `discover_people` takes `PERSON_SEARCHES` (6) a night in its own turn, each kind's first search before any kind's second, beside the three ordinary searches. A video is kept when its title says whom it is for and learners praise it. The new topics are named in `FOUNDATIONS` with no searches there, so the ordinary turn and its counters are as they were.
+- `pipeline/for_whom.py`, stage `for_whom` after `craft`: the lessons whose title says whom they are for are read with the reader of `craft.py` (which now takes another reading's questions, kinds and controls): ten minutes, one model; a second model is shown the statements with an invented one and one kept from a lesson made for ANOTHER kind of person. Ten kinds of statement (who it is for, first words, because of who they are, safety, pace and rest, when it is hard, their choice, about them, what they come for). The kind of person least read goes first, ten minutes of a lesson a turn, thirty minutes of a lesson at most. `FOR_WHOM_BUDGET` 24.
+- `pipeline/fit.py`: each kind of person now carries the lessons made for them (kept, title says so, read), what `for_whom` kept, and what the mentor's research read in the same lessons (how the lesson goes, the first words, what is offered when a thing is hard, what their learners write). A video the research found to be no lesson is nobody's lesson.
+- The list: P14 and P14.1 corrected, P14.6, X15.18, a line under R (what the research holds about why a learner comes back: nothing gathers it) and under K (how a lesson joins its learners: 18 of 300 lessons), a tie that does not fit (T1 and P14).
+
+**Measured, for the budgets.** Nights of 11 to 14 December: the teaching stage took 4 to 9 of its 40 minutes; the night asked about 135 questions of the models that watch video. Not measured: what the searches bring, how long the lessons are.
+
+**Not done.** Nothing has run on the service. Nothing joins the kinds a person is. What is said outside such lessons is placed by words.
 
