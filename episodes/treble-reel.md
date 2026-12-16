@@ -120,7 +120,7 @@ NARRATION: Step 1: Upright vertical posture with arms straight down at sides.
 NARRATION: Step 2: Treble strike: rapid double tap on the ball of the hard shoe toe.
 NARRATION: Footwork from the sources: Percussive tapping, trebles on toe tips, heel strikes, hard shoe clicks.
 NARRATION: Drill: Practice toe taps keeping arms stationary
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 7-2-3-and-8-2-3 · repetitions: 3
@@ -143,8 +143,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Excessive arm movement, torso swaying, or falling behind the steady 2/2 pulse.
-NARRATION: Teachers of this dance warn against: knees going out instead of staying together and turned out
 NARRATION: Teachers of this dance warn against: dropping heels and creating extra sounds that muddy the rhythm
+NARRATION: Teachers of this dance warn against: knees going out instead of staying together and turned out
+NARRATION: Teachers of this dance warn against: not pulling up enough
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform toe and heel rhythm beats seated upright in a chair to the 2/2 reel pulse. · For children: 'Rhythm Mimic': Kids imitate simple 4-beat percussive patterns stamped out by the instructor.
 MUSIC: silence
@@ -193,7 +194,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Upright vertical posture with arms straight down at sides.
 NARRATION: Step 2: Treble strike: rapid double tap on the ball of the hard shoe toe.
 NARRATION: Drill: Treble step-stamp patterns at 90 BPM
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 7-2-3-and-8-2-3 · repetitions: 3
@@ -218,8 +219,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Excessive arm movement, torso swaying, or falling behind the steady 2/2 pulse.
-NARRATION: Teachers of this dance warn against: knees going out instead of staying together and turned out
 NARRATION: Teachers of this dance warn against: dropping heels and creating extra sounds that muddy the rhythm
+NARRATION: Teachers of this dance warn against: knees going out instead of staying together and turned out
+NARRATION: Teachers of this dance warn against: not pulling up enough
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform toe and heel rhythm beats seated upright in a chair to the 2/2 reel pulse. · For children: 'Rhythm Mimic': Kids imitate simple 4-beat percussive patterns stamped out by the instructor.
 MUSIC: silence
@@ -267,7 +269,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Stamp or heel click down on the main beat of the bar.
 NARRATION: Step 2: Travelling step keeping weight centered over balls of feet.
 NARRATION: Drill: Fast travelling treble sequences
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 7-2-3-and-8-2-3 · repetitions: 3
@@ -290,8 +292,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Excessive arm movement, torso swaying, or falling behind the steady 2/2 pulse.
-NARRATION: Teachers of this dance warn against: knees going out instead of staying together and turned out
 NARRATION: Teachers of this dance warn against: dropping heels and creating extra sounds that muddy the rhythm
+NARRATION: Teachers of this dance warn against: knees going out instead of staying together and turned out
+NARRATION: Teachers of this dance warn against: not pulling up enough
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform toe and heel rhythm beats seated upright in a chair to the 2/2 reel pulse. · For children: 'Rhythm Mimic': Kids imitate simple 4-beat percussive patterns stamped out by the instructor.
 MUSIC: silence
@@ -335,10 +338,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 3 tutorial(s) of this dance studied · videos studied: 3
+Source: 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 7-2-3-and-8-2-3
-Demonstration: views used by most teachers: back, front; tempo progression: slow → full
-Cues: 7-2-3 and 8-2-3; treble hop back; treble step in; let's try this all together; bang; step; treble; hop back
-Common mistakes the studied teachers name: knees going out instead of staying together and turned out; dropping heels and creating extra sounds that muddy the rhythm
+Demonstration: views used by most teachers: back, front; tempo progression: slow → full; repetitions per step: about 2
+Cues: bang; step; treble; hop back; 7-2-3 and 8-2-3; treble hop back; treble step in; let's try this all together; bang step; bang step treble hop toe heel down; down treble switch treble up; down treble treble step in
+Common mistakes the studied teachers name: dropping heels and creating extra sounds that muddy the rhythm; knees going out instead of staying together and turned out; not pulling up enough
 
 Sources (6): https://en.wikipedia.org/wiki/Reel_(dance); https://www.wikidata.org/wiki/Q118120; https://es.wikipedia.org/wiki/Reel; https://fr.wikipedia.org/wiki/Reel; https://de.wikipedia.org/wiki/Reel; https://it.wikipedia.org/wiki/Reel

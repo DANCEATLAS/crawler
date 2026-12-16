@@ -330,9 +330,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 60 tutorial(s) of the classical-court family studied · videos studied: 60
+Source: 67 tutorial(s) of the classical-court family studied · videos studied: 67
 Counting: count the Flexible Carnatic meters (often 4/4 or 8/4 slow cycles) bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: shoulders down; sindhet; one two; 1 2 3 start; grab some space; start with a nice tandu devant; rise onto the ball of the foot; straighten both legs; slide the right foot along; come down into first position; left foot forward; left foot back
+Cues: shoulders down; sindhet; one two; neutralize your pelvis; shoulders are dropped; squeeze your abs; keep your eyes locked; 1 2 3 4; boure; pas coup; c'est ici qu'on se spare; push over the shoe
 
 Sources (6): https://en.wikipedia.org/wiki/Mohiniyattam; https://www.wikidata.org/wiki/Q940868; https://es.wikipedia.org/wiki/Mohiniyattam; https://fr.wikipedia.org/wiki/Mohiniattam; https://pt.wikipedia.org/wiki/Mohiniyattam; https://de.wikipedia.org/wiki/Mohiniyattam

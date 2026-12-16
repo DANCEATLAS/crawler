@@ -298,9 +298,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 339 tutorial(s) of the folk-circle family studied · videos studied: 339
+Source: 364 tutorial(s) of the folk-circle family studied · videos studied: 364
 Counting: count the duple meter bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; let's go; step kick step kick; putar; hop back; un dos tres; 1 2 3 4 5 6; step together step
+Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; 1 2 3 4 5 6; step kick step kick; hop back; un dos tres; let's go; putar; adentro
 
 Sources (6): https://en.wikipedia.org/wiki/Tambourin; https://www.wikidata.org/wiki/Q19754610; https://fr.wikipedia.org/wiki/Tambourin_provençal; https://archive.org/details/b10024086; https://archive.org/details/birch_122up; https://archive.org/details/classicromanticp01unse

@@ -1,0 +1,817 @@
+{
+ "slug": "borrowdale-dance",
+ "name": "Borrowdale dance",
+ "pack_version": "e2",
+ "built_at": "2026-12-16T22:32:05Z",
+ "researched_at": "2026-12-16T19:52:15Z",
+ "qc_score": 9.7,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An energetic Harare-based sungura stage performer emphasizing rhythm, agility, and playful mimicry.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Borrowdale dance",
+   "dance of horses"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Borrowdale dance",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Stride of the Thoroughbred",
+     "This is Borrowdale dance. Late 20th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (dYYjNH_TQyg)",
+     "Title card: Borrowdale dance · Zimbabwe · Late 20th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The Borrowdale dance originated in Zimbabwe, taking its name directly from the Borrowdale horse-racing track located in the Borrowdale suburb of Harare.",
+     "Known alternatively as the dance of horses, it developed as performers and social dancers translated the distinctive gaits and excitement of thoroughbred racing into modern urban dance culture.",
+     "The style was popularized nationwide through the stage performances of musicians from the Khiama Boyz, including Alick Macheso, Madzibaba Nicholas Zakaria, and System Tazvida."
+    ],
+    "on_screen": [
+     "Map: Zimbabwe · Africa",
+     "Image — MISSING"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Performed primarily at live musical concerts, social celebrations, and dance halls, the Borrowdale dance embodies urban popular culture and humor, capturing the spectacle, speed, and kinetic thrill of horse racing in a celebratory social format.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is executed with fancy footwork combined with galloping body movements intended to mimic racing horses.",
+     "Performers shift weight rapidly between their feet, executing fast stepping and skipping patterns while maintaining a continuous surging motion that mirrors the forward propulsion and rhythmic strides of thoroughbreds on a track.",
+     "Watch for Galloping horse motion."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (dYYjNH_TQyg)",
+     "Captions name each signature move as it appears"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Music associated with the Borrowdale dance is driven by Zimbabwean sungura guitar arrangements, popularized by ensembles such as the Khiama Boyz.",
+     "Fast electric guitars, driving bass lines, drum kits, and hi-hat patterns provide the rapid tempo and galloping pulse required to sustain the footwork.",
+     "Listen for the Electric lead guitar, Electric bass guitar, Drum kit.",
+     "The pulse is 4/4.",
+     "Bright, interlocking electric guitars over a swift, propulsive bassline and energetic drum beats, driving a perpetual, galloping rhythm."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Rapid galloping pulse characteristic of Zimbabwean sungura guitar music"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The dance developed primarily within urban social venues, live concert stages, and music halls in Harare and other Zimbabwean urban centers, danced in contemporary casual or stage attire appropriate for high-energy social gatherings."
+    ],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key figures who popularized the dance include members of the Zimbabwean band Khiama Boyz: bassist and bandleader Alick Macheso, vocalist and musician Madzibaba Nicholas Zakaria, and singer-songwriter System Tazvida.",
+     "Developed as an urban dance form within modern Zimbabwean popular music, sharing cultural space with contemporary guitar-based social dance styles such as sungura."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Borrowdale dance is variant of Sungura dance: Borrowdale dance functions as an iconic movement style within the sungura musical tradition."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "From Harare's premier racetrack to the sungura concert halls, explore how Zimbabwean musicians transformed horse racing into an iconic urban dance.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Internalize the basic galloping pulse and weight shift",
+   "level": "Level 1: Foundational Cadence",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Internalize the basic galloping pulse and weight shift.",
+      "Level: Level 1: Foundational Cadence. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic Harare-based sungura stage performer emphasizing rhythm, agility, and playful mimicry."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Slight forward torso lean emulating a galloping posture",
+      "Galloping body movements"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Rapid galloping pulse characteristic of Zimbabwean sungura guitar music.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Footwork from the sources: Fancy footwork and galloping steps simulating horse racing strides",
+      "Drill: Alternate foot tapping to a galloping count"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Drill: Low-impact weight transfers forward and back"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Synchronized bounce to sungura guitar tempos"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Perform rhythmic heel-toe taps from a seated position to replicate the horse stride cadence without bearing full weight. · For children: Pony race game where dancers mimic racehorses galloping along marked lanes to the music."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform rhythmic heel-toe taps from a seated position to replicate the horse stride cadence without bearing full weight.",
+      "For children: Pony race game where dancers mimic racehorses galloping along marked lanes to the music."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Internalize the basic galloping pulse and weight shift.",
+      "Performed primarily at live musical concerts, social celebrations, and dance halls, the Borrowdale dance embodies urban popular culture and humor, capturing the spectacle, speed, and kinetic thrill of horse racing in a celebratory social format.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute the signature galloping body motion with coordinated footwork",
+   "level": "Level 2: The Gallop Step",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute the signature galloping body motion with coordinated footwork.",
+      "Level: Level 2: The Gallop Step. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic Harare-based sungura stage performer emphasizing rhythm, agility, and playful mimicry."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Slight forward torso lean emulating a galloping posture",
+      "Galloping body movements"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Rapid galloping pulse characteristic of Zimbabwean sungura guitar music.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Drill: Forward traveling gallop drill"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Galloping horse motion: Rapid bounding and stepping movements mimicking the stride of a racing horse.",
+      "Drill: Quick-step horse mimicry drill"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Tempo elevation drills matching bass progressions"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Perform rhythmic heel-toe taps from a seated position to replicate the horse stride cadence without bearing full weight. · For children: Pony race game where dancers mimic racehorses galloping along marked lanes to the music."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform rhythmic heel-toe taps from a seated position to replicate the horse stride cadence without bearing full weight.",
+      "For children: Pony race game where dancers mimic racehorses galloping along marked lanes to the music."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute the signature galloping body motion with coordinated footwork.",
+      "Key figures who popularized the dance include members of the Zimbabwean band Khiama Boyz: bassist and bandleader Alick Macheso, vocalist and musician Madzibaba Nicholas Zakaria, and singer-songwriter System Tazvida.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Integrate fancy footwork flourishes and speed variations",
+   "level": "Level 3: Stage Expression",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Integrate fancy footwork flourishes and speed variations.",
+      "Level: Level 3: Stage Expression. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic Harare-based sungura stage performer emphasizing rhythm, agility, and playful mimicry."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Slight forward torso lean emulating a galloping posture",
+      "Galloping body movements"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Rapid galloping pulse characteristic of Zimbabwean sungura guitar music.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Drill: Fancy directional footwork transitions"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Galloping horse motion: Rapid bounding and stepping movements mimicking the stride of a racing horse.",
+      "Drill: Sprint accelerations to peak rhythm breaks"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Freeform solo improvisation in the Khiama Boyz performance style"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Perform rhythmic heel-toe taps from a seated position to replicate the horse stride cadence without bearing full weight. · For children: Pony race game where dancers mimic racehorses galloping along marked lanes to the music."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform rhythmic heel-toe taps from a seated position to replicate the horse stride cadence without bearing full weight.",
+      "For children: Pony race game where dancers mimic racehorses galloping along marked lanes to the music."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Integrate fancy footwork flourishes and speed variations.",
+      "Developed as an urban dance form within modern Zimbabwean popular music, sharing cultural space with contemporary guitar-based social dance styles such as sungura.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "4/4",
+  "rhythm_pattern": "Rapid galloping pulse characteristic of Zimbabwean sungura guitar music",
+  "instruments": [
+   "Electric lead guitar",
+   "Electric bass guitar",
+   "Drum kit"
+  ],
+  "vocal_style": "High-energy sungura vocal lines and stage calls",
+  "musical_form": "Cyclic sungura groove building in tempo and instrumental complexity",
+  "mood": [
+   "energetic",
+   "galloping",
+   "fast-paced",
+   "exuberant"
+  ],
+  "sound_description": "Bright, interlocking electric guitars over a swift, propulsive bassline and energetic drum beats, driving a perpetual, galloping rhythm.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Borrowdale dance (Zimbabwe). Meter 4/4. Rhythm pattern: Rapid galloping pulse characteristic of Zimbabwean sungura guitar music. Instruments: Electric lead guitar, Electric bass guitar, Drum kit. Vocal style: High-energy sungura vocal lines and stage calls. Form: Cyclic sungura groove building in tempo and instrumental complexity. Mood: energetic, galloping, fast-paced, exuberant. It should sound like this: Bright, interlocking electric guitars over a swift, propulsive bassline and energetic drum beats, driving a perpetual, galloping rhythm. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "dYYjNH_TQyg",
+   "checked_by_vision_model": false,
+   "title": "Borrowdale dance"
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "The dance developed primarily within urban social venues, live concert stages, and music halls in Harare and other Zimbabwean urban centers, danced in contemporary casual or stage attire appropriate for high-energy social gatherings.",
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [],
+  "motifs": [
+   "Harare racecourse turf and railings",
+   "Guitars and energetic stage performance",
+   "Dust kicking up from swift footwork"
+  ],
+  "costume_notes": "The dance developed primarily within urban social venues, live concert stages, and music halls in Harare and other Zimbabwean urban centers, danced in contemporary casual or stage attire appropriate for high-energy social gatherings.",
+  "setting_notes": "Performed primarily at live musical concerts, social celebrations, and dance halls, the Borrowdale dance embodies urban popular culture and humor, capturing the spectacle, speed, and kinetic thrill of horse racing in a celebratory social format.",
+  "map": {
+   "country": "Zimbabwe",
+   "region": "Africa",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "196 tutorial(s) of the street-urban family studied",
+  "videos_studied": 196,
+  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, side, back",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "one two three four",
+   "5-6-7-8",
+   "cross",
+   "hit",
+   "bend your knees",
+   "let's go",
+   "right left right",
+   "1-2-3-4",
+   "drop",
+   "here we go",
+   "kick",
+   "four steps to the right"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "layering",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "the hero video's vision check",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "two or more connections",
+  "teaching steps written out",
+  "what to avoid / common mistakes"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Borrowdale_dance",
+  "https://www.wikidata.org/wiki/Q4946623"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "21a56fde3f7324cea568b262a250619fc5c30090a67faa2ca234044e6035d1e2",
+ "hero_checked": null
+}

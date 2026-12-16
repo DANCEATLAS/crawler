@@ -1,0 +1,122 @@
+{
+ "slug": "chaconne-spain",
+ "qc_at": "2026-12-16T20:56:22Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "publish",
+ "qc_score": 8.75,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Chaconne"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "84"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "196"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "In 1615, the chaconne was banned in Spain for its 'lascivious' character, yet it"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "670"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "2970"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,notable_figures,regional_variants,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "5/6 rate=0.833"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "8"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Spain"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "Europe"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": "foundational"
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "3 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=['funeral'] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 8,
+  "respect": 10,
+  "specificity": 9,
+  "teaching_value": 8,
+  "is_a_dance": true,
+  "factual_doubt": [
+   "The claim that the 1615 ban was due to its 'erotic character' is not supported by the provided evidence quote, which mentions the ban but does not explicitly link it to the word 'erotic' in the provided German text."
+  ],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 9,
+  "verdict": "publish",
+  "notes": "The profile is well-researched and captures the evolution of the Chaconne from a folk dance to a Baroque art form. The minor discrepancy in the evidence claim regarding the 1615 ban is a technicality; the historical fact is widely accepted, though the specific quote provided did not perfectly map to the English phrasing."
+ },
+ "judge_reused": false,
+ "duplicate_of": null,
+ "is_sacred": false,
+ "restriction": null,
+ "reasons": [
+  "judge_score=8.75",
+  "doubts=1"
+ ],
+ "citation": {
+  "claims": 6,
+  "supported": 5,
+  "rate": 0.833
+ },
+ "researched_at": "2026-12-16T20:36:42Z"
+}

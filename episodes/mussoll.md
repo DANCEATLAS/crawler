@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-16 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A village elder from the Christian Kshatriya community of Chandor
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Pestles of Chandor
 NARRATION: This is Mussoll. 14th century.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (zuennBV916o)
 ON SCREEN: Title card: Mussoll · India · 14th century
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: Dancers form two rows and march to a specific beat, later forming a c
 NARRATION: A lead dancer holds a leash attached to a participant in a bear costume.
 NARRATION: The routine includes a symbolic sweeping of the ground by a Devadasi girl.
 NARRATION: Watch for Pounding.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (zuennBV916o)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Two rows transitioning into a circle in front of temples, churches, and house yards
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -307,7 +307,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Performers wear a dhoti, long-sleeved shirt, black jacket, and a turban (pagdi). The dance occurs in front of the village church and in the yards of local houses, accompanied by torchbearers called divtekars.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'zuennBV916o', 'checked_by_vision_model': True, 'title': 'Mussal Khel | Mussoll Nach | Pestel Dance | Folk Dances of Goa | Folk Music of Goa | Goan Folk Dance'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: The internal bells of the pestle, The bear costume, The earthen ghumot drum, The sweeping gesture of the Devadasi
@@ -317,9 +317,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 339 tutorial(s) of the folk-circle family studied · videos studied: 339
+Source: 364 tutorial(s) of the folk-circle family studied · videos studied: 364
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; let's go; step kick step kick; putar; hop back; un dos tres; 1 2 3 4 5 6; step together step
+Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; 1 2 3 4 5 6; step kick step kick; hop back; un dos tres; let's go; putar; adentro
 
 Sources (2): https://en.wikipedia.org/wiki/Mussoll; https://www.wikidata.org/wiki/Q6943146

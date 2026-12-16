@@ -329,6 +329,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: satu dua tiga empat lima enam tujuh delapan; 1-2-3; tutup; putar; wave; right foot open left foot close; open close open clap
+Cues: right foot open left foot close; open close open clap; satu dua tiga empat lima enam tujuh delapan; 1-2-3; tutup; putar; wave
 
 Sources (4): https://en.wikipedia.org/wiki/Poco-poco; https://www.wikidata.org/wiki/Q3392977; https://fr.wikipedia.org/wiki/Poco-poco; https://pt.wikipedia.org/wiki/Poco-poco

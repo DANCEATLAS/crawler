@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "zapateado-spain",
  "name": "Zapateado (Spain)",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ES"
@@ -34,6 +34,30 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Zapateado_(Spain)",
   "wikidata_qid": "Q15623112",
   "unesco": false,
+  "hero_video_youtube_id": "ChUJ2nPVPfY",
+  "video_stack": [
+   {
+    "youtube_id": "ChUJ2nPVPfY",
+    "role": "hero",
+    "title": "ZAPATEADO DE SARASATE. Homenaje a Antonio Ruiz Soler. Ballet Nacional de España",
+    "channel": "Ballet Nacional de España",
+    "hd": true
+   },
+   {
+    "youtube_id": "0AiiXuuKxzQ",
+    "role": "rendition",
+    "title": "5to Aniversario CTDF UANL -\"Sólo Veracruz es bello\" El Zapateado\" (7-Nov-2015)",
+    "channel": "SoniaReyna",
+    "hd": true
+   },
+   {
+    "youtube_id": "QeZUcbeuKv0",
+    "role": "rendition",
+    "title": "EL ZAPATEADO / #jarocho /Ballet Folklórico Uv /Xalapa 2019 #EvaVarona #PeriodismoCultural",
+    "channel": "Eva Varona",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -91,11 +115,28 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-16T21:03:24Z",
+   "soft_fail": []
+  },
   "tutorials": [
    {
     "youtube_id": "MNhax1i24Wg",
     "title": "COMO BAILAR EL ZAPATEADO | HUAPANGO 💃 (DESDE CERO) ✅",
     "channel": "Baila Facilito",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "FlphNPEp1Nk",
+    "title": "Tabla de zapateado - Iniciación - TUTORIALES FLAMENCO",
+    "channel": "Estudio Flamenco Sevilla",
     "level": "general",
     "pos": 0,
     "neg": 0,
@@ -329,24 +370,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
+   "posture": "performance",
+   "arms": "performance",
    "signature_moves": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
@@ -568,15 +597,76 @@
    }
   }
  ],
+ "performances": [
+  {
+   "youtube_id": "ChUJ2nPVPfY",
+   "url": "https://www.youtube.com/watch?v=ChUJ2nPVPfY",
+   "analysed_on": "2026-12-16",
+   "observation": {
+    "setting": "stage with dark background and overhead spotlight",
+    "dancers": "one male solo dancer, plus two musicians (one playing piano, one playing violin) visible in the background",
+    "formation_and_space": "soloist dancing centered in a circular spotlight on stage",
+    "posture": "upright erect torso, slightly arched back, knees bent during footwork",
+    "footwork": "rapid percussive heel and toe taps (taconeado) synchronized with musical accents, shifting weight dynamically",
+    "arms_and_hands": "arms moving expressively with rounded elbows, hands framing the face or extending outward, fingers fluttering",
+    "hips_and_torso": "erect torso with subtle lateral bends and turns, stable hips",
+    "partnering": "none",
+    "levels_jumps_turns": "standing level with occasional small leaps and turns on spot",
+    "costume_and_props": "brown velvet jacket, patterned gold vest, white ruffled shirt, brown trousers, and brown hard-soled shoes",
+    "cannot_infer": "exact microscopic foot placement and weight-shift details are obscured in quick cuts",
+    "music_heard": {
+     "instruments": [
+      "piano",
+      "violin"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "compound"
+    },
+    "signature_moments": [
+     {
+      "start_s": 12,
+      "end_s": 18,
+      "what": "rapid heel tapping crescendo while raising one arm in an arc overhead"
+     },
+     {
+      "start_s": 41,
+      "end_s": 49,
+      "what": "complex rapid footwork sequence travelling in a small circle while snapping fingers"
+     },
+     {
+      "start_s": 111,
+      "end_s": 120,
+      "what": "sharp alternating heel stamps with torso held proud and hands on waist"
+     },
+     {
+      "start_s": 195,
+      "end_s": 204,
+      "what": "fast rhythmic foot tapping pattern executed while turning in place"
+     },
+     {
+      "start_s": 236,
+      "end_s": 243,
+      "what": "sudden freeze in spotlight with arms open wide following a burst of rapid taps"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 6,
+  "gaps": 5,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/zapateado-spain.json"
  },
- "fingerprint": "566930556e810899",
+ "fingerprint": "cb5846fdbb79c3ae",
  "updated": "2026-12-16"
 }

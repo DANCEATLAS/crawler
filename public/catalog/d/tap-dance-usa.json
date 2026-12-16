@@ -762,6 +762,169 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "N5c5buh5YJk",
+   "url": "https://www.youtube.com/watch?v=N5c5buh5YJk",
+   "title": "How to TAP DANCE - Learning the 'Time Step'",
+   "channel": "Taptopia",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "8-and-1-2-and-3-and-4-and-5-6-and-7-and",
+   "parts": [
+    {
+     "t": "0:02",
+     "seconds": 2,
+     "segment": "intro",
+     "note": "Teacher introduces himself and the topic of the video."
+    },
+    {
+     "t": "0:18",
+     "seconds": 18,
+     "segment": "context",
+     "note": "Brief history and importance of the time step."
+    },
+    {
+     "t": "1:02",
+     "seconds": 62,
+     "segment": "breakdown",
+     "note": "Breakdown of the shuffle and flap steps."
+    },
+    {
+     "t": "2:11",
+     "seconds": 131,
+     "segment": "breakdown",
+     "note": "Breakdown of the single time step."
+    },
+    {
+     "t": "3:46",
+     "seconds": 226,
+     "segment": "mistakes",
+     "note": "Discussion of common mistakes regarding weight placement."
+    },
+    {
+     "t": "6:11",
+     "seconds": 371,
+     "segment": "breakdown",
+     "note": "Explanation of double and triple time steps."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Shuffle",
+     "counts": "1-2",
+     "description": "Brush forward and brush back."
+    },
+    {
+     "name": "Flap",
+     "counts": "1-2",
+     "description": "Brush forward and ball dig."
+    },
+    {
+     "name": "Single Time Step",
+     "counts": "8-and-1-2-and-3-and-4-and-5-6-and-7-and",
+     "description": "A combination of shuffle, hop, step, flap, and step."
+    },
+    {
+     "name": "Double Time Step",
+     "counts": "8-and-1-and-2-and-3-and-4-and-5-and-6-and-7-and",
+     "description": "A variation of the single time step with an extra brush step."
+    },
+    {
+     "name": "Triple Time Step",
+     "counts": "8-and-1-and-a-2-and-3-and-4-and-5-and-a-6-and-7-and",
+     "description": "A variation of the double time step with an extra shuffle."
+    }
+   ],
+   "cues": [
+    "Keep the ankle relaxed",
+    "Weight stays on the supporting leg",
+    "Weight pushes forward onto the ball-dig",
+    "Keep the heels off the ground"
+   ],
+   "images": [
+    "Shoes are the instrument",
+    "Tap toolbox"
+   ],
+   "common_mistakes": [
+    "Mixing up the shuffle and the flap",
+    "Incorrect weight placement"
+   ],
+   "safety": [
+    "Rest your hand on the back of a chair for support"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions with a focus on technical precision and weight placement. He uses a combination of verbal explanations, visual demonstrations, and on-screen text to reinforce the learning process.",
+   "distinctive_method": "The teacher uses on-screen text to display the counts and steps simultaneously with the demonstration, which helps in visualizing the rhythm and the movement.",
+   "what_works": [
+    "Clear on-screen text for counts and steps",
+    "Slow-motion demonstrations",
+    "Focus on weight placement"
+   ],
+   "what_hinders": [
+    "Fast-paced transitions between steps"
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "Teacher introduces himself while sitting on the floor.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 48,
+     "end_s": 52,
+     "topic": "movement",
+     "observation": "Teacher demonstrates a shuffle step.",
+     "viewpoint": "side",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 113,
+     "end_s": 116,
+     "topic": "movement",
+     "observation": "Teacher demonstrates a brush forward and brush back.",
+     "viewpoint": "side",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 137,
+     "end_s": 143,
+     "topic": "movement",
+     "observation": "Teacher demonstrates a flap step.",
+     "viewpoint": "side",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 222,
+     "end_s": 225,
+     "topic": "movement",
+     "observation": "Teacher demonstrates a shuffle on the right foot.",
+     "viewpoint": "side",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 234,
+     "end_s": 237,
+     "topic": "movement",
+     "observation": "Teacher demonstrates a flap on the left foot.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -839,6 +1002,6 @@
   "polished": false,
   "file": "episodes/tap-dance-usa.json"
  },
- "fingerprint": "d95663a006eb050f",
- "updated": "2026-12-02"
+ "fingerprint": "5d62293a19be51fa",
+ "updated": "2026-12-16"
 }

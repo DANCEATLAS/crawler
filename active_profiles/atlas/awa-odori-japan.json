@@ -1,0 +1,131 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Men: arms above shoulders, hands drawing triangles. Women: graceful, reaching toward the sky.",
+      "difficulty": "intermediate",
+      "footwork": "Alternating steps, toes touching first, crossing over the opposite leg.",
+      "formation_and_space": "Ren groups parading in streets.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Men perform low crouches; acrobatic dancers perform cartwheels and somersaults.",
+      "partnering": "not described in sources",
+      "posture": "Men: low crouch, knees out. Women: upright, poised on geta.",
+      "signature_moves": [
+        {
+          "description": "A kite dance featuring an acrobatic dancer darting and performing somersaults.",
+          "name": "Yakko Odori"
+        }
+      ],
+      "tempo_feel": "Frenzied (zomeki) at night, restrained (nagashi) during the day.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "shamisen",
+        "taiko",
+        "shinobue",
+        "kane"
+      ],
+      "meter": "2/4 (two-beat rhythm)",
+      "mood_keywords": [
+        "exuberant",
+        "rhythmic",
+        "anarchic"
+      ],
+      "musical_form": "Awa Yoshikono folk song.",
+      "reference_recordings": [],
+      "rhythm_pattern": "zomeki",
+      "sound_description": "A rhythmic, high-energy ensemble sound featuring the percussive strike of the kane gong, the deep resonance of taiko drums, the melodic lines of the shamisen, and the piercing tone of the shinobue flute.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Call and response (hayashi kotoba) and chanting."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step forward with the right foot, touching the ground with the toes first.",
+        "Cross the right foot over the left leg.",
+        "Repeat the movement with the left foot and left arm."
+      ],
+      "formation": "Ren (groups) parading in lines.",
+      "level_notes": "Men's style requires a low crouch; women's style requires balance on geta sandals.",
+      "rhythm": "Two-beat zomeki rhythm."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "485d4181c105e2f73fb773078dbea764a4548d4eb4e2cdb02f5e992d8d0f318e",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific musical notation or rhythmic pulse counts for the 'zomeki' rhythm? Evidence needed: Musicological analysis of Awa Odori recordings."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:awa-odori-japan",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Awa Odori",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "74668aafc7a1c950",
+      "next_evidence": "Musicological analysis of Awa Odori recordings.",
+      "question": "What are the specific musical notation or rhythmic pulse counts for the 'zomeki' rhythm?",
+      "source": "https://en.wikipedia.org/wiki/Awa_Dance_Festival",
+      "status": "candidate_unreviewed",
+      "why_needed": "To allow for accurate musical recreation and teaching."
+    }
+  ],
+  "research_file": "research_results/awa-odori-japan.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "awa-odori-japan",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Awa_Dance_Festival",
+    "https://www.wikidata.org/wiki/Q1185363",
+    "https://es.wikipedia.org/wiki/Awa_Odori",
+    "https://fr.wikipedia.org/wiki/Awa-odori",
+    "https://de.wikipedia.org/wiki/Awa_Odori",
+    "https://it.wikipedia.org/wiki/Awa_Odori"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

@@ -131,6 +131,17 @@
      "Thank you so much for this great video. I sent it to other women and we learned it separately online and were able to perform at a festival this weekend togethe"
     ],
     "lesson_status": "in_review"
+   },
+   {
+    "youtube_id": "YSdMnMcGL3c",
+    "title": "Hora Medura - IFD Israeli folk dancing for beginners",
+    "channel": "Gadi Bitton - גדי ביטון",
+    "level": "beginner",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.25,
+    "evidence": [],
+    "lesson_status": "candidate"
    }
   ],
   "related_slugs": [
@@ -426,6 +437,143 @@
  },
  "lessons": [
   {
+   "youtube_id": "XxfeoqP1XOI",
+   "url": "https://www.youtube.com/watch?v=XxfeoqP1XOI",
+   "title": "Hora Nirkoda - IFD Israeli folk dancing for beginners",
+   "channel": "Gadi Bitton - גדי ביטון",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "intro",
+     "note": "The teacher introduces the dance name."
+    },
+    {
+     "t": "0:10",
+     "seconds": 10,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates the basic step and arm movements."
+    },
+    {
+     "t": "0:23",
+     "seconds": 23,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the step-hop sequence."
+    },
+    {
+     "t": "0:39",
+     "seconds": 39,
+     "segment": "breakdown",
+     "note": "The teacher explains the change in direction and the open-cross step."
+    },
+    {
+     "t": "0:48",
+     "seconds": 48,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates the sway and stamp sequence."
+    },
+    {
+     "t": "1:10",
+     "seconds": 70,
+     "segment": "music_practice",
+     "note": "The teacher performs the full dance with music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic step",
+     "counts": "1-2-3-4",
+     "description": "Step to the left with the right foot, then left, then back with the right, then left."
+    },
+    {
+     "name": "Step-hop",
+     "counts": "1-2-3-4",
+     "description": "Step and hop on the right foot, then step and hop on the left."
+    },
+    {
+     "name": "Open-cross",
+     "counts": "1-2-3-4",
+     "description": "Step open to the side, cross the other foot over, and repeat."
+    },
+    {
+     "name": "Sway and stamp",
+     "counts": "1-2-3-4",
+     "description": "Sway side to side, then perform a stamp sequence."
+    }
+   ],
+   "cues": [
+    "step hop step hop",
+    "open cross open cross",
+    "sway and sway",
+    "stamp two three four"
+   ],
+   "teacher_style": "The teacher provides clear, concise verbal instructions while demonstrating the steps himself. He maintains a steady, encouraging tone and focuses on breaking down the movements into manageable segments.",
+   "distinctive_method": "The teacher uses a 'mime' technique, where he describes the arm movements as 'mime' while demonstrating them.",
+   "what_works": [
+    "The teacher breaks the dance into distinct, logical segments.",
+    "The teacher uses consistent counting throughout the lesson."
+   ],
+   "what_hinders": [
+    "The lack of back-view demonstrations makes it harder to follow the footwork."
+   ],
+   "evidence": [
+    {
+     "start_s": 10,
+     "end_s": 22,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the basic step while facing the camera.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 23,
+     "end_s": 38,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the step-hop sequence.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 39,
+     "end_s": 47,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the open-cross step.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 48,
+     "end_s": 56,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the sway and stamp sequence.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 110,
+     "end_s": 150,
+     "topic": "movement",
+     "observation": "The teacher performs the full dance sequence to music.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "YSdMnMcGL3c",
    "url": "https://www.youtube.com/watch?v=YSdMnMcGL3c",
    "title": "Hora Medura - IFD Israeli folk dancing for beginners",
@@ -532,6 +680,6 @@
   "polished": false,
   "file": "episodes/hora-israeli.json"
  },
- "fingerprint": "03d90d4552650e55",
+ "fingerprint": "b81ad54be06d7b5f",
  "updated": "2026-12-16"
 }

@@ -1,23 +1,94 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex shehnayi melodies that might be hard to track",
+          "Over-extended sessions"
+        ],
+        "counts": "High-energy 1-2-3-4 counts.",
+        "duration_minutes": "3",
+        "game_version": "A 'follow the leader' game where children mimic the snaps and claps of the person in the center of the circle."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "Rapid half-turns",
+          "Sudden changes in direction"
+        ],
+        "counts": "Simple 1-2-3-4 count for clapping and snapping.",
+        "seated_version": "Perform the finger clicking and hand clapping while seated in a circle, moving the torso slightly to the rhythm.",
+        "standing_version": "Walk in a slow circle using the finger clicks, omitting the jumps and half-turns to maintain balance.",
+        "tempo_and_range": "Reduce the tempo of the dhol and keep arm movements below shoulder height."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Clicking fingers and clapping hands",
+      "difficulty": "beginner",
+      "footwork": "Includes jumps and half-turns",
+      "formation_and_space": "Performed in circles, pairs, or groups",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Includes jumps",
+      "partnering": "Can be performed in pairs",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Dancers snap their fingers rhythmically while moving.",
+          "name": "Finger Clicking"
+        },
+        {
+          "description": "A 180-degree turn executed during the circular progression.",
+          "name": "Half-Turn"
+        }
+      ],
+      "tempo_feel": "Celebratory and energetic",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "dhol",
+        "shehnayi"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "celebratory",
+        "victorious",
+        "joyful"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [
+        {
+          "artist": "Noor Jehan",
+          "title": "Luddi hay jamalo"
+        }
+      ],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "The sound is dominated by the deep, resonant beat of the dhol drum and the high-pitched, festive melodies of the shehnayi, often accompanied by communal singing of the 'Jamalo' refrain.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Often includes the song 'Luddi hay jamalo'"
+    },
     "teaching": {
       "basic_steps": [
-        "Finger clicking",
-        "Hand clapping",
-        "Jumps",
-        "Half-turns"
+        "Form a circle with other participants",
+        "Step rhythmically while clicking fingers",
+        "Clap hands in coordination with the dhol beat",
+        "Execute a half-turn while maintaining the rhythm",
+        "Perform a small jump to emphasize the victory"
       ],
       "formation": "Circles, pairs, or groups",
-      "level_notes": "Performed by all ages of men and women.",
-      "rhythm": "Not specified in sources"
+      "level_notes": "Accessible to all ages; focus on the coordination of finger clicking and stepping.",
+      "rhythm": "Driven by the dhol; typically a steady, upbeat folk rhythm"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "aeb33162a74910efa416aecd2c519205def84ab68d3c09f8035921426fc7e714",
+  "fingerprint": "8d8db53caf509b02c10492f3f90cba990334e853704b988a9073fee94ba4b8b4",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -25,9 +96,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: posture, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there gender-specific variations in the finger-clicking or jumping heights? Evidence needed: https://en.wikipedia.org/wiki/Luddi"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -42,7 +114,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What is the specific sequence of the 'half-turn' in relation to the dhol's beat? Evidence needed: https://en.wikipedia.org/wiki/Luddi"
     ]
   },
   "id": "atlas:luddi",
@@ -53,7 +126,26 @@
   ],
   "music_options": [],
   "name": "Luddi",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "4790783b9ddbff07",
+      "next_evidence": "https://en.wikipedia.org/wiki/Luddi",
+      "question": "What is the specific sequence of the 'half-turn' in relation to the dhol's beat?",
+      "source": "https://en.wikipedia.org/wiki/Luddi",
+      "status": "candidate_unreviewed",
+      "why_needed": "To teach the dance accurately, the timing of the turn relative to the percussion must be known."
+    },
+    {
+      "domain": "research",
+      "id": "a0dd7047e873bf79",
+      "next_evidence": "https://en.wikipedia.org/wiki/Luddi",
+      "question": "Are there gender-specific variations in the finger-clicking or jumping heights?",
+      "source": "https://en.wikipedia.org/wiki/Luddi",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source mentions both men and women perform it, but does not specify if their movements differ."
+    }
+  ],
   "research_file": "research_results/luddi.json",
   "runtime_active": false,
   "scope": {

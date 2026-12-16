@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-16 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An authoritative, rhythmic flamenco artist emphasizing crisp timing, foot control, and acoustic clarity.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Thunder of Andalusian Heels
 NARRATION: This is Zapateado (Spain). 16th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (ChUJ2nPVPfY)
 ON SCREEN: Title card: Zapateado (Spain) · Spain · 16th century to present
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: The dance is executed in lively movement to demonstrate the agility a
 NARRATION: In flamenco, the dancer and guitarists work together in unison, building from simple foot taps and bell-like guitar tones to rapid and complex steps over a repeated melodic theme.
 NARRATION: The movement features gracious tapping that accents the percussive effect of the footwear against the floor.
 NARRATION: Watch for Taconeado.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (ChUJ2nPVPfY)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Solo or featured percussive performance directly aligned with musicians.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -79,7 +79,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Taconeado (heel tapping against the floor)
 NARRATION: Simple foot taps matching clear guitar tones
-NARRATION: Count it: 1-2-3 / 7-and-1.
+NARRATION: Count it: 1-2-3.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -106,7 +106,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3 / 7-and-1. The meter is 6/8.
+NARRATION: Count: 1-2-3. The meter is 6/8.
 NARRATION: Rhythm pattern: Lively movement marked on two beats, with the second beat strongly stressed..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,14 +122,14 @@ NARRATION: Drill: Tap rhythm on floor marking two primary beats in 6/8
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 7-and-1 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Rapid percussive heel-toe accents on stressed second beats
 NARRATION: Drill: Emphasise heavy heel strike on beat two
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 7-and-1 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -140,14 +140,14 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: losing the rhythm or accent order
 NARRATION: Teachers of this dance warn against: bouncing the upper body instead of keeping movement from the waist down
 NARRATION: Teachers of this dance warn against: shifting weight incorrectly on strike sequences
+NARRATION: Teachers of this dance warn against: losing the rhythm or accent order
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3 / 7-and-1.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -176,7 +176,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3 / 7-and-1. The meter is 6/8.
+NARRATION: Count: 1-2-3. The meter is 6/8.
 NARRATION: Rhythm pattern: Lively movement marked on two beats, with the second beat strongly stressed..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -191,7 +191,7 @@ NARRATION: Drill: Alternate heel and toe taps building rhythmic density
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 7-and-1 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Rapid percussive heel-toe accents on stressed second beats
@@ -200,7 +200,7 @@ NARRATION: Drill: Perform simple repeated melodic footwork combinations
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 7-and-1 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -211,14 +211,14 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: losing the rhythm or accent order
 NARRATION: Teachers of this dance warn against: bouncing the upper body instead of keeping movement from the waist down
 NARRATION: Teachers of this dance warn against: shifting weight incorrectly on strike sequences
+NARRATION: Teachers of this dance warn against: losing the rhythm or accent order
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3 / 7-and-1.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo or featured percussive performance directly aligned with musicians.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -247,7 +247,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3 / 7-and-1. The meter is 6/8.
+NARRATION: Count: 1-2-3. The meter is 6/8.
 NARRATION: Rhythm pattern: Lively movement marked on two beats, with the second beat strongly stressed..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -262,7 +262,7 @@ NARRATION: Drill: High-speed taconeado accenting syncopated guitar phrases
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 7-and-1 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Taconeado: Rapid percussive heel tapping demonstrating foot agility.
@@ -270,7 +270,7 @@ NARRATION: Drill: Dynamic volume control from soft toe taps to thunderous heel s
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 7-and-1 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -281,14 +281,14 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: losing the rhythm or accent order
 NARRATION: Teachers of this dance warn against: bouncing the upper body instead of keeping movement from the waist down
 NARRATION: Teachers of this dance warn against: shifting weight incorrectly on strike sequences
+NARRATION: Teachers of this dance warn against: losing the rhythm or accent order
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3 / 7-and-1.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo or featured percussive performance directly aligned with musicians.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -317,7 +317,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The dance relies on rigid footwear capable of creating clear percussive sound (taconeado). Dancers wear hard-soled shoes (zapatos) designed to accent footwork impacts against wooden staging, accentuating the rhythmic dialogue between the dancer's feet and the musical accompaniment.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'ChUJ2nPVPfY', 'checked_by_vision_model': True, 'title': 'ZAPATEADO DE SARASATE. Homenaje a Antonio Ruiz Soler. Ballet Nacional de España'}
 Images: 2 licensed — Frederic Mialhe / Wikimedia Commons / Public domain (Public domain); Frederic Mialhe / Wikimedia Commons / Public domain (Public domain)
 Footage: MISSING
 Motifs: Wooden tap boards catching light, High-speed close-ups of shoe heels striking floor, Guitar strings vibrating alongside tapping feet
@@ -328,9 +328,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3 / 7-and-1
-Demonstration: views used by most teachers: back, front, side; tempo progression: slow → full
-Cues: fuerte; pisa; un dos tres; hay que pisar con todo el pie; trabajar de cintura para abajo; planta tacn y tacn
-Common mistakes the studied teachers name: losing the rhythm or accent order; bouncing the upper body instead of keeping movement from the waist down; shifting weight incorrectly on strike sequences
+Counting: 1-2-3
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
+Cues: hay que pisar con todo el pie; trabajar de cintura para abajo; planta tacn y tacn; fuerte; pisa; un dos tres
+Common mistakes the studied teachers name: bouncing the upper body instead of keeping movement from the waist down; shifting weight incorrectly on strike sequences; losing the rhythm or accent order
 
 Sources (5): https://en.wikipedia.org/wiki/Zapateado_(Spain); https://www.wikidata.org/wiki/Q15623112; https://es.wikipedia.org/wiki/Zapateado_(España); https://fr.wikipedia.org/wiki/Zapateado; https://it.wikipedia.org/wiki/Zapateado

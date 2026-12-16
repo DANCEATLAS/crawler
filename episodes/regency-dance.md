@@ -1,6 +1,6 @@
 # Regency dance — episode pack
 
-*Status: draft · built 2026-12-01 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed reference footage
 
@@ -80,7 +80,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Marching in procession
 NARRATION: Skipping steps
-NARRATION: Count it: 5-6-ready-go / 5-6-7-8.
+NARRATION: Count it: 1-2-3-4.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +108,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-ready-go / 5-6-7-8. The meter is 2/4 or 3/4 depending on the specific dance.
+NARRATION: Count: 1-2-3-4. The meter is 2/4 or 3/4 depending on the specific dance.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -123,7 +123,7 @@ NARRATION: Drill: Bouncy posture check up on the balls of the feet.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-ready-go / 5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Setting (fancy footwork in place)
@@ -131,7 +131,7 @@ NARRATION: Step 4: Heying (interlacing through lines)
 NARRATION: Drill: Basic skipping in progression line.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 5-6-ready-go / 5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -151,7 +151,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Execute upper body hand connections, moulinet arm stars, and rhythmic foot tapping while seated. · For children: Follow-the-leader longways progression game where top dancers invent simple skipping patterns. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-ready-go / 5-6-7-8.
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -181,7 +181,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-ready-go / 5-6-7-8. The meter is 2/4 or 3/4 depending on the specific dance.
+NARRATION: Count: 1-2-3-4. The meter is 2/4 or 3/4 depending on the specific dance.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -194,7 +194,7 @@ NARRATION: Drill: Stationary setting footwork practice.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-ready-go / 5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Setting: Fancy steps danced in place during reels or country dances.
@@ -203,7 +203,7 @@ NARRATION: Drill: Three-person interlacing hey movement path.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-ready-go / 5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -223,7 +223,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Execute upper body hand connections, moulinet arm stars, and rhythmic foot tapping while seated. · For children: Follow-the-leader longways progression game where top dancers invent simple skipping patterns. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-ready-go / 5-6-7-8.
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Longways facing lines, square sets, or linear reels
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -253,7 +253,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-ready-go / 5-6-7-8. The meter is 2/4 or 3/4 depending on the specific dance.
+NARRATION: Count: 1-2-3-4. The meter is 2/4 or 3/4 depending on the specific dance.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -267,7 +267,7 @@ NARRATION: Drill: 3/4 elevated ball-of-foot waltz movement with upper body postu
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-ready-go / 5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Moulinet: A right-hand or left-hand star figure performed in square cotillion sets.
@@ -275,7 +275,7 @@ NARRATION: Drill: 2/4 leap-glide-close sauteuse leap drill.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-ready-go / 5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -295,7 +295,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Execute upper body hand connections, moulinet arm stars, and rhythmic foot tapping while seated. · For children: Follow-the-leader longways progression game where top dancers invent simple skipping patterns. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-ready-go / 5-6-7-8.
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Longways facing lines, square sets, or linear reels
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -333,9 +333,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 5-6-ready-go / 5-6-7-8
+Counting: 1-2-3-4
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
-Cues: shoulders back stomach is tucked in; chass chass chass; jet assembl; 4 steps left; 4 steps back to center; 4 steps right; 4 circle; 4 steps forward; 4 steps backward
+Cues: 4 steps left; 4 steps back to center; 4 steps right; 4 circle; 4 steps forward; 4 steps backward; shoulders back stomach is tucked in; chass chass chass; jet assembl
 Common mistakes the studied teachers name: slouching which does not show off your beautiful dress; ladies sticking their hand out to turn instead of the gentleman offering
 
 Sources (2): https://en.wikipedia.org/wiki/Regency_dance; https://www.wikidata.org/wiki/Q7308026

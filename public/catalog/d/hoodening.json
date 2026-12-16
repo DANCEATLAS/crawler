@@ -386,23 +386,64 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "Db_U3zYVT2Y",
+   "url": "https://www.youtube.com/watch?v=Db_U3zYVT2Y",
+   "analysed_on": "2026-12-16",
+   "observation": {
+    "setting": "Indoors in a community hall or room with wooden floors, chairs, and tables where people are seated as an audience.",
+    "dancers": "Four adult men performing specific roles: one playing an accordion, one dressed as Mollie in a red dress and white headscarf, one as the horse under a black cloth, and one as the jockey in a top hat and tailcoat.",
+    "formation_and_space": "Dancers move around an open wooden floor area, interacting in pairs and solos while the musician stands to the side.",
+    "posture": "Upright posture with slight bending when moving or interacting with the horse.",
+    "footwork": "Walking steps, prancing steps, and heavy steps matching the rhythm of the accordion music; precise weight transfers not fully visible due to wide clothing and low frame rate.",
+    "arms_and_hands": "Arms swing naturally, use props such as a whip or brush, and operate the horse head's snapping jaw.",
+    "hips_and_torso": "Minimal torso isolation; occasional bowing or bending forward.",
+    "partnering": "Non-contact character interaction between the jockey, Mollie, and the hobby horse.",
+    "levels_jumps_turns": "Walking at normal standing level with occasional playful prancing of the horse figure.",
+    "costume_and_props": "Hobby horse under a black cloth with a wooden head and snapping jaw, top hat and tailcoat for the jockey, red patterned dress and white headscarf for Mollie, accordion for the musician.",
+    "cannot_infer": "Exact footwork details are obscured by long garments and the loose fit of the horse costume.",
+    "music_heard": {
+     "instruments": [
+      "accordion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 102,
+      "end_s": 106,
+      "what": "The hobby horse enters the center of the room prancing forward under a dark cloth while its wooden jaw snaps shut."
+     },
+     {
+      "start_s": 230,
+      "end_s": 244,
+      "what": "The hobby horse performs stepping movements in place, lifting its feet while the accordion plays a traditional tune."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -412,6 +453,6 @@
   "polished": false,
   "file": "episodes/hoodening.json"
  },
- "fingerprint": "c5f62a89d049817c",
+ "fingerprint": "24eda691071c6896",
  "updated": "2026-12-16"
 }

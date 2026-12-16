@@ -1,0 +1,126 @@
+{
+ "slug": "baiao",
+ "qc_at": "2026-12-16T20:56:14Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "review",
+ "qc_score": 7.05,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Baiao"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "106"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "202"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "Luiz Gonzaga’s 1946 success with 'Baiao' replaced a bolero fad in Brazil, turnin"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "509"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "3361"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,music_and_instruments,occasions_and_meaning,notable_figures,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": false,
+   "detail": "2/6 rate=0.333"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Brazil"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "South America"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": false,
+   "detail": "foundational,testament to"
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "4 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=[] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 6,
+  "respect": 10,
+  "specificity": 8,
+  "teaching_value": 3,
+  "is_a_dance": true,
+  "factual_doubt": [
+   "The claim that Baiao originated as a variant of the lundu in Bahia is not supported by the provided evidence.",
+   "The claim that Luiz Gonzaga modified the form with influences from samba and Cuban congas is not supported by the provided evidence.",
+   "The claim that the genre was neglected by the urban upper class due to its rural identity is not explicitly supported by the provided evidence."
+  ],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 6,
+  "verdict": "review",
+  "notes": "The profile provides excellent historical and musical context but fails to describe the dance movement itself, which is a critical omission for a dance entry. Several claims in the 'sections' and 'profile' are not supported by the provided evidence snippets, requiring verification against authoritative sources."
+ },
+ "judge_reused": false,
+ "duplicate_of": null,
+ "is_sacred": false,
+ "restriction": null,
+ "reasons": [
+  "citations",
+  "banned_phrasing",
+  "judge_score=7.05",
+  "doubts=3"
+ ],
+ "citation": {
+  "claims": 6,
+  "supported": 2,
+  "rate": 0.333
+ },
+ "researched_at": "2026-12-16T20:34:01Z"
+}

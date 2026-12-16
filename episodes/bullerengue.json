@@ -2,7 +2,7 @@
  "slug": "bullerengue",
  "name": "Bullerengue",
  "pack_version": "e2",
- "built_at": "2026-12-11T04:48:50Z",
+ "built_at": "2026-12-16T22:32:05Z",
  "researched_at": "2026-12-11T03:35:46Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -326,7 +326,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Avoid excessive torso swaying or disconnected arm movements; the dance must remain grounded."
+      "Avoid excessive torso swaying or disconnected arm movements; the dance must remain grounded.",
+      "Teachers of this dance warn against: la falda nunca se toma de la punta"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -474,7 +475,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Avoid excessive torso swaying or disconnected arm movements; the dance must remain grounded."
+      "Avoid excessive torso swaying or disconnected arm movements; the dance must remain grounded.",
+      "Teachers of this dance warn against: la falda nunca se toma de la punta"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -623,7 +625,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Avoid excessive torso swaying or disconnected arm movements; the dance must remain grounded."
+      "Avoid excessive torso swaying or disconnected arm movements; the dance must remain grounded.",
+      "Teachers of this dance warn against: la falda nunca se toma de la punta"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -782,12 +785,12 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front",
+   "views used by most teachers: front, side",
    "tempo progression: slow → full",
    "repetitions per step: about 8"
   ],
@@ -796,13 +799,26 @@
    "inicia atrs",
    "hacemos ocho crculos"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "la falda nunca se toma de la punta"
+  ],
   "segment_order": [
    "intro",
    "breakdown",
+   "context",
    "music_practice"
   ],
   "steps_as_taught": [
+   {
+    "name": "Movimiento de cintura",
+    "counts": "",
+    "description": "Se marca la cintura en el puesto muy lento y en forma circular"
+   },
+   {
+    "name": "Movimiento de los pies",
+    "counts": "",
+    "description": "Se comienza a avanzar con los pies a ras del suelo manteniendo el balance"
+   },
    {
     "name": "círculos con la cadera",
     "counts": "8 counts",
@@ -839,6 +855,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "dd85077d41c0702523e6457a712befbc3108276d1623d40117bf0503346d0cae",
+ "input_fingerprint": "859278ab07ecf4426147dcec432b9c88b55156fa8eee716ba0c0210041166124",
  "hero_checked": "pass"
 }

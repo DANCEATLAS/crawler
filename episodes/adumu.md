@@ -1,6 +1,6 @@
 # Adumu — episode pack
 
-*Status: draft · built 2026-12-16 · judge 9.6 · 6/6 claims verified · narration polished by the model and verified*
+*Status: draft · built 2026-12-16 · judge 9.6 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; notable figures
 
@@ -11,7 +11,7 @@
 ## Episode 1 · Meet Adumu · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: The Warriors Who Touch the Sky.
+NARRATION: The Warriors Who Touch the Sky
 NARRATION: This is Adumu. Traditional.
 ON SCREEN: Hero video, first 10 seconds (SzTyn3qxi8s)
 ON SCREEN: Title card: Adumu · Kenya and Tanzania · Traditional
@@ -53,7 +53,7 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 NEEDS: tempo, meter
 
 ### 6. The costume and the setting (60 s) · `costume`
-NARRATION: Participants wear traditional shukas wrapped in a specific way.
+NARRATION: Participants wear traditional shukas (colorful cloths, often red) wrapped in a specific way.
 NARRATION: They are adorned with beaded jewelry, including necklaces and earrings made of beads and cowrie shells.
 NARRATION: Warriors also carry spears and shields during the performance.
 ON SCREEN: Image gallery: 2 licensed images with attribution
@@ -76,8 +76,8 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Form a circle with other participants.
-NARRATION: Stand with feet close together, weight on the balls of the feet.
+NARRATION: Before we go, one step. Form a circle with other participants
+NARRATION: Stand with feet close together, weight on the balls of the feet
 NARRATION: Count it: .
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
@@ -116,18 +116,18 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Form a circle with other participants.
-NARRATION: Step 2: Stand with feet close together, weight on the balls of the feet.
+NARRATION: Step 1: Form a circle with other participants
+NARRATION: Step 2: Stand with feet close together, weight on the balls of the feet
 NARRATION: Footwork from the sources: Vertical jumping from the balls of the feet; heels should not touch the ground.
-NARRATION: Drill: Practice standing on the balls of the feet with a straight spine.
+NARRATION: Drill: Practice standing on the balls of the feet with a straight spine
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Keep the torso and legs rigid and upright.
-NARRATION: Step 4: Spring vertically into the air using the calves.
-NARRATION: Drill: Tensing the core and legs while maintaining steady breathing.
+NARRATION: Step 3: Keep the torso and legs rigid and upright
+NARRATION: Step 4: Spring vertically into the air using the calves
+NARRATION: Drill: Tensing the core and legs while maintaining steady breathing
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -187,16 +187,16 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Land softly on the balls of the feet without letting heels touch the ground.
-NARRATION: Step 2: Maintain a straight posture throughout the flight and landing.
-NARRATION: Drill: Small, repetitive vertical hops without letting heels touch the floor.
+NARRATION: Step 1: Land softly on the balls of the feet without letting heels touch the ground
+NARRATION: Step 2: Maintain a straight posture throughout the flight and landing
+NARRATION: Drill: Small, repetitive vertical hops without letting heels touch the floor
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Vertical Leap: A high, straight-bodied jump performed from a standing start.
-NARRATION: Drill: Maintaining a straight line from head to toe during the hop.
+NARRATION: Drill: Maintaining a straight line from head to toe during the hop
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -256,16 +256,16 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Land softly on the balls of the feet without letting heels touch the ground.
-NARRATION: Step 2: Maintain a straight posture throughout the flight and landing.
-NARRATION: Drill: Explosive vertical jumps from a standing start.
+NARRATION: Step 1: Land softly on the balls of the feet without letting heels touch the ground
+NARRATION: Step 2: Maintain a straight posture throughout the flight and landing
+NARRATION: Drill: Explosive vertical jumps from a standing start
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Vertical Leap: A high, straight-bodied jump performed from a standing start.
-NARRATION: Drill: Landing silently and immediately preparing for the next leap.
+NARRATION: Drill: Landing silently and immediately preparing for the next leap
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -323,9 +323,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 339 tutorial(s) of the folk-circle family studied · videos studied: 339
+Source: 364 tutorial(s) of the folk-circle family studied · videos studied: 364
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; let's go; step kick step kick; putar; hop back; un dos tres; 1 2 3 4 5 6; step together step
+Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; 1 2 3 4 5 6; step kick step kick; hop back; un dos tres; let's go; putar; adentro
 
 Sources (6): https://en.wikipedia.org/wiki/Adumu; https://www.wikidata.org/wiki/Q64144927; https://es.wikipedia.org/wiki/Adumu; https://fr.wikipedia.org/wiki/Adumu; https://de.wikipedia.org/wiki/Adumu; https://it.wikipedia.org/wiki/Adumu

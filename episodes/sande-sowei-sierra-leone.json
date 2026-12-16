@@ -1,0 +1,394 @@
+{
+ "slug": "sande-sowei-sierra-leone",
+ "name": "Sande (Sowei) masked dance",
+ "pack_version": "e2",
+ "built_at": "2026-12-16T22:32:06Z",
+ "researched_at": "2026-12-16T19:44:52Z",
+ "qc_score": 10.0,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A cultural historian contextualizing Mende ritual society arts and female leadership traditions.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Sande (Sowei) masked dance",
+   "Sowei masquerade",
+   "Ndoli jowei",
+   "Sowo"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Sande (Sowei) masked dance",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Black Helmet of the Dancing Sowei",
+     "This is Sande (Sowei) masked dance. Traditional to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (HBeH9KhQPww)",
+     "Title card: Sande (Sowei) masked dance · Sierra Leone · Traditional to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Masquerade traditions in Mende culture are rooted in the medicine societies (hale) that organize civic and moral authority in Sierra Leone.",
+     "The Sande society is the historical women's institution overseeing female moral instruction, coming-of-age transitions, and legal norms.",
+     "The sowei helmet mask, worn by the dancing official known as ndoli jowei, has long served to personify the guardian spirit (ngafa) of the Sande medicine, making esoteric power visible to the uninitiated public during vital community occasions."
+    ],
+    "on_screen": [
+     "Map: Sierra Leone · Africa",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The sowei masquerade appears during fixed occasions on the annual ritual and secular calendar, including the final coming-of-age ceremonies of girls completing Sande initiation, funerals of society officials, and the installations of chiefs.",
+     "The performance asserts the authority of Sande medicine (hale), evokes ritualized gestures of respect and tribute from onlookers, and presents the community's ideals of feminine beauty, composure, and social cooperation.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Watch for Spiritual embodiment."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (HBeH9KhQPww)",
+     "Captions name each signature move as it appears",
+     "Formation: Solo masked performance within a public arena, drawing the community into a common circle of observation and tribute."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration",
+    "needs": [
+     "how_it_is_danced"
+    ]
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "music_and_instruments",
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The masquerader wears a carved wooden helmet mask characterized by lustrous blackness, downcast eyes, a closed mouth, and exquisitely rendered hairstyles.",
+     "The mask sits above a deep raffia body covering.",
+     "In contrast to the black mask and raffia, Sande officials wear white garments, and initiates or ritual objects are daubed with hojo, a white kaolin clay representing purity, protection, and the jurisdiction of Sande law."
+    ],
+    "on_screen": [
+     "Image gallery: 4 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "The performance centers on the ndoli jowei, the expert dancer of the Sande society who wears the sowei mask and instructs young girls in dance during their initiation encampment.",
+     "The masks themselves are typically carved by skilled male artisans honored with the title Sowo Gande, recognized for introducing fresh variations within classical stylistic boundaries.",
+     "The sowei masquerade is standard across Mende society in Sierra Leone.",
+     "The Sande sowei tradition forms a distinct lineage within the sacred sodalities (hale) of the Mende."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Sande (Sowei) masked dance is sibling of Gbini: The most powerful Poro society masker among the Mende, wearing leopard skin and appearing at paramount chief ceremonies.",
+     "Sande (Sowei) masked dance is sibling of Goboi: A major Poro medicine society masker sharing the public ritual arena with Sande maskers.",
+     "Sande (Sowei) masked dance is variant of Gonde: A female clownish masker that performs satire and humor, contrasting the sacred authority of the sowei."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "The sowei mask embodies the guardian spirit (ngafa) and sacred medicine (hale) of the women's Sande society. The mask and masquerade are restricted to initiated Sande members and designated officials, notably the ndoli jowei."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "In the towns of Sierra Leone, an expert female dancer steps into the lustrous black helmet mask of Sande, embodying a sacred spirit in the only all-women masking tradition in Africa.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [],
+  "vocal_style": null,
+  "musical_form": null,
+  "mood": [
+   "sacred",
+   "solemn",
+   "reverent",
+   "authoritative"
+  ],
+  "sound_description": null,
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Sande (Sowei) masked dance (Sierra Leone). Mood: sacred, solemn, reverent, authoritative. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "HBeH9KhQPww",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "The masquerader wears a carved wooden helmet mask characterized by lustrous blackness, downcast eyes, a closed mouth, and exquisitely rendered hairstyles. The mask sits above a deep raffia body covering. In contrast to the black mask and raffia, Sande officials wear white garments, and initiates or ritual objects are daubed with hojo, a white kaolin clay representing purity, protection, and the jurisdiction of Sande law. Performances take place in open community settings during public rituals.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ABrooklyn_Museum_1992.135.1_Helmet_Mask_Zogbe_for_Sande_Society_%282%29.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ABrooklyn_Museum_69.39.2_Helmet_Mask_ndoli_jowei_for_Sande_Society.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ABrooklyn_Museum_74.64_Helmet_Mask_ndoli_jowei_for_Sande_Society.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Brooklyn_Museum_1992.135.1_Helmet_Mask_Zogbe_for_Sande_Society_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/06/Brooklyn_Museum_1992.135.1_Helmet_Mask_Zogbe_for_Sande_Society_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / CC BY 3.0",
+    "license": "CC BY 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABrooklyn_Museum_1992.135.1_Helmet_Mask_Zogbe_for_Sande_Society_%282%29.jpg",
+    "description": "Wooden helmet mask framed by intricate coiffure. Bulbous forehead projects as a ridge over facial features: eyes as 2 incised slits (one slightly higher than the other); blocklike nose, wider at base than at top; mouth as a lightly incised depression in area of chin which swells outward; ears at sides as inverted c-forms with a raised ridge. Coiffure; series of six ridged lobes of hair-resembling "
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Brooklyn_Museum_69.39.2_Helmet_Mask_ndoli_jowei_for_Sande_Society.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Brooklyn_Museum_69.39.2_Helmet_Mask_ndoli_jowei_for_Sande_Society.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / CC BY 3.0",
+    "license": "CC BY 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABrooklyn_Museum_69.39.2_Helmet_Mask_ndoli_jowei_for_Sande_Society.jpg",
+    "description": "The ceremonies of the Sande society are the only occasions in Africa in which women customarily wear wooden masks. Masks like this one represent the society's guardian spirit at public events such as funerals or the installations of chiefs.The features of the mask illustrate the group's ideal of feminine beauty, with a broad, high forehead, small narrow eyes, and an elaborate coiffure. The elegant"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Brooklyn_Museum_74.64_Helmet_Mask_ndoli_jowei_for_Sande_Society.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Brooklyn_Museum_74.64_Helmet_Mask_ndoli_jowei_for_Sande_Society.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / CC BY 3.0",
+    "license": "CC BY 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABrooklyn_Museum_74.64_Helmet_Mask_ndoli_jowei_for_Sande_Society.jpg",
+    "description": "Wooden helmet mask of a human head. Its neck is enlarged with rolls of fat. There are holes around the base for attachments. The eyes are coffee bean in shape with slits through their centers. Four verticle scarification marks appear under each eye. The elaborate headress consists of eight flap-like forms secured at the center with a band.The headdress is topped by a mushroom-like ornament with fr"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Brooklyn_Museum_2004.77.1_Gbini_Mask.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Brooklyn_Museum_2004.77.1_Gbini_Mask.jpg/1280px-Brooklyn_Museum_2004.77.1_Gbini_Mask.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Brooklyn Museum / Wikimedia Commons / CC BY 3.0",
+    "license": "CC BY 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABrooklyn_Museum_2004.77.1_Gbini_Mask.jpg",
+    "description": "Culture: Mende\nMedium: Wood, leopard skin, sheepskin, antelope skin, raffia fiber, cotton cloth, cotton string, cowry shells\nDates: early 20th century\n\nDimensions: Height: 17 in. (43.2 cm) Crown of headdress: 6 x 11 x 15 in. (15.2 x 27.9 x 38.1 cm)"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Lustrous black polished wood carved into elaborate female coiffures",
+   "Stark white hojo (kaolin clay) applied to skin and ritual items",
+   "Cascading black raffia veiling the dancer's body",
+   "Downcast carved eyes and closed mouth expressing spiritual concentration"
+  ],
+  "costume_notes": "The masquerader wears a carved wooden helmet mask characterized by lustrous blackness, downcast eyes, a closed mouth, and exquisitely rendered hairstyles. The mask sits above a deep raffia body covering. In contrast to the black mask and raffia, Sande officials wear white garments, and initiates or ritual objects are daubed with hojo, a white kaolin clay representing purity, protection, and the jurisdiction of Sande law. Performances take place in open community settings during public rituals.",
+  "setting_notes": "The sowei masquerade appears during fixed occasions on the annual ritual and secular calendar, including the final coming-of-age ceremonies of girls completing Sande initiation, funerals of society officials, and the installations of chiefs. The performance asserts the authority of Sande medicine (hale), evokes ritualized gestures of respect and tribute from onlookers, and presents the community's ideals of feminine beauty, composure, and social cooperation.",
+  "map": {
+   "country": "Sierra Leone",
+   "region": "Africa",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "84 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 84,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "uno dos",
+   "1-2-3-4",
+   "deong-ttakki-deongtta-eolssu",
+   "1 is a tap 2 is body weight",
+   "king king king",
+   "one two three",
+   "acel aryo",
+   "wot wot",
+   "kaki bentuk v",
+   "bahu sama siku sejajar",
+   "siku ditarik ke belakang"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "instruments",
+  "a verified recording to listen to",
+  "licensed reference footage",
+  "the how-it-is-danced section",
+  "the music & instruments section"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Masquerade_in_Mende_culture",
+  "https://www.wikidata.org/wiki/Q17110044"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "04338b5adb12099369e1f00fbb8aad7a893d6f1cee038d969cef06b57b3dc74f",
+ "hero_checked": "pass"
+}

@@ -309,7 +309,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front, back; tempo progression: full
+Demonstration: views used by most teachers: back, front; tempo progression: full
 Cues: satu dua tiga empat
 
 Sources (2): https://en.wikipedia.org/wiki/Ngajat; https://www.wikidata.org/wiki/Q24937166

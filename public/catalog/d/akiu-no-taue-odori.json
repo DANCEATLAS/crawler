@@ -283,7 +283,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 10,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -291,24 +291,63 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "xQQ-gDRcBf8",
+   "url": "https://www.youtube.com/watch?v=xQQ-gDRcBf8",
+   "analysed_on": "2026-12-16",
+   "observation": {
+    "setting": "A stage in a theater, during a public performance.",
+    "dancers": "A group of ten female dancers and a few male dancers.",
+    "formation_and_space": "The female dancers are arranged in two rows, moving in unison.",
+    "posture": "The dancers maintain a slightly bent posture, with knees slightly flexed.",
+    "footwork": "The dancers perform rhythmic steps, but the specific footwork is difficult to discern due to the camera angle and distance.",
+    "arms_and_hands": "The dancers hold fans or bells, which they wave and move in rhythmic patterns.",
+    "hips_and_torso": "The dancers' torsos are slightly bent, and they perform rhythmic movements that mimic the act of planting rice.",
+    "partnering": "There is no direct physical contact between the dancers.",
+    "levels_jumps_turns": "The dancers perform rhythmic movements, including bending and rising, but no jumps or complex turns are visible.",
+    "costume_and_props": "The female dancers wear colorful kimonos and elaborate floral headdresses. They hold fans or bells.",
+    "cannot_infer": "The specific footwork and the details of the male dancers' movements are difficult to discern due to the camera angle and distance.",
+    "music_heard": {
+     "instruments": [
+      "flute",
+      "drum"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 135,
+      "end_s": 145,
+      "what": "The dancers perform a series of movements that mimic the act of planting rice, bending and rising in unison while holding fans."
+     },
+     {
+      "start_s": 211,
+      "end_s": 220,
+      "what": "The dancers wave their folding fans in rhythmic patterns, expressing the rice planting reaching its peak."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -318,6 +357,6 @@
   "polished": false,
   "file": "episodes/akiu-no-taue-odori.json"
  },
- "fingerprint": "a964a84da8c556cf",
+ "fingerprint": "c9d2413620c0ab2f",
  "updated": "2026-12-16"
 }

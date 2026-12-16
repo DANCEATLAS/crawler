@@ -1,0 +1,175 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Glass bottles (use plastic)",
+          "Over-extension during contortions"
+        ],
+        "counts": "1-2-3-4 fast small steps",
+        "duration_minutes": "15",
+        "game_version": "The 'Bottle Balance Challenge' where kids practice walking on soft feet while balancing a small plastic cup on their heads."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Deep crouching",
+          "Head balancing acrobatics",
+          "Sudden level changes"
+        ],
+        "counts": "4-beat gentle stepping cycle",
+        "seated_version": "Perform waist rotations and upper body fluid isolations while seated in a sturdy chair, tapping feet to the bottle rhythm.",
+        "standing_version": "Execute gentle small steps in place near a wall or barre for balance, focusing on soft waist movement without crouching.",
+        "tempo_and_range": "Slower tempo, avoiding deep knee bends or extreme rotations."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Small close walking step with hip rotation",
+          "source": "https://fr.wikipedia.org/wiki/Assiko"
+        },
+        {
+          "description": "Head balance crouch technique",
+          "source": "https://fr.wikipedia.org/wiki/Assiko"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Solo dancers performing within a group or festival setting",
+          "source": "https://en.wikipedia.org/wiki/Assiko"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Used for balance, contortions, and supporting objects balanced on the head",
+      "difficulty": "intermediate",
+      "footwork": "Successive small close steps and lop-sided walks performed barefoot",
+      "formation_and_space": "Stage or open floor area with smooth level changes between standing and crouching",
+      "hips_and_torso": "Supple waist rotation with continuous pelvic swaying",
+      "levels_and_jumps": "Frequent level shifts from high standing posture down to low crouching and floor contortions; no major jumps noted.",
+      "partnering": "Solo performance within group settings or stage demonstrations",
+      "posture": "Upright yet flexible torso allowing fluid pelvic isolation and balance",
+      "signature_moves": [
+        {
+          "description": "Lowering into a full crouch while balancing a glass bottle on the head.",
+          "name": "Bottle balance crouch"
+        },
+        {
+          "description": "Rapid small close steps that give the visual illusion of floating across the ground.",
+          "name": "Lop-sided floating step"
+        }
+      ],
+      "tempo_feel": "Fast, buoyant, and floating",
+      "what_to_avoid": "Avoid stiffening the lower back or waist, which prevents natural hip rotation."
+    },
+    "music_profile": {
+      "instruments": [
+        "Acoustic guitar",
+        "Glass bottle",
+        "Metal knives and forks",
+        "Traditional percussion",
+        "Double bass",
+        "Drums",
+        "Brass"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "lively",
+        "pulsating",
+        "festive",
+        "exhilarating"
+      ],
+      "musical_form": "Up-tempo extended strophic song structure driven by repeating rhythmic cycles",
+      "reference_recordings": [
+        {
+          "artist": "Jean Bikoko Aladin",
+          "title": "Assiko tracks"
+        }
+      ],
+      "rhythm_pattern": "Pulsating fast-tempo stroke pattern played with cutlery on a glass bottle over acoustic guitar strumming",
+      "sound_description": "A driving acoustic African palm-wine style defined by rhythmic acoustic guitar picking and the distinct metallic ringing of forks and knives tapping out fast cadences on an empty glass bottle.",
+      "tempo_bpm": "120",
+      "vocal_style": "Lead singer with call-and-response or melodic accompaniment"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Small close walks executed with low-impact foot placement while maintaining soft knees",
+        "Lop-sided walk shifting weight laterally from side to side",
+        "Supple waist and hip rotation while stepping",
+        "Level change from tall standing into a deep crouch",
+        "Head balance exercise maintaining upright spine with object overhead"
+      ],
+      "formation": "Solo, paired, or group festival stage performance",
+      "level_notes": "Beginners focus on the rapid small steps and hip rotation before attempting deep crouching levels or balancing objects.",
+      "rhythm": "Up-tempo pulsating rhythm driven by bottle-and-cutlery strike and acoustic guitar"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "50e77514aa8f12a79208eed5c215545b0a68dc8b15a44e7c0f21008c36cb563e",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "interaction: feedback_rules, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact hand placement markers and foot angles during the Assiko crouching transition? Evidence needed: High-definition video breakdown of traditional Bassa Assiko dancers."
+    ]
+  },
+  "id": "atlas:assiko-cameroon",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Assiko",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "cca9943dc6a44cf1",
+      "next_evidence": "High-definition video breakdown of traditional Bassa Assiko dancers.",
+      "question": "What are the exact hand placement markers and foot angles during the Assiko crouching transition?",
+      "source": "https://fr.wikipedia.org/wiki/Assiko",
+      "status": "candidate_unreviewed",
+      "why_needed": "Needed to construct accurate 3D motion models for digital instruction."
+    }
+  ],
+  "research_file": "research_results/assiko-cameroon.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "assiko-cameroon",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Assiko",
+    "https://www.wikidata.org/wiki/Q2867170",
+    "https://fr.wikipedia.org/wiki/Assiko"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

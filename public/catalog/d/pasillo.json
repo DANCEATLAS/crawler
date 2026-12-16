@@ -242,13 +242,9 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 7,
+  "have": 12,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "posture",
     "label": "posture"
@@ -258,37 +254,211 @@
     "label": "formation and use of space"
    },
    {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
+  "via": {
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
+   "lesson_plan": "lesson",
+   "mistakes": "lesson",
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "p2Af4_KVWqI",
+   "url": "https://www.youtube.com/watch?v=p2Af4_KVWqI",
+   "title": "Tutorial para bailar Pasillo - Paso a Paso",
+   "channel": "Edison Anchundia (Danza Patrimonial)",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:16",
+     "seconds": 16,
+     "segment": "intro",
+     "note": "The teacher introduces himself and the dance."
+    },
+    {
+     "t": "0:48",
+     "seconds": 48,
+     "segment": "breakdown",
+     "note": "The teacher explains the basic steps of the Pasillo."
+    },
+    {
+     "t": "1:06",
+     "seconds": 66,
+     "segment": "slow_practice",
+     "note": "The teacher demonstrates the basic march step."
+    },
+    {
+     "t": "1:41",
+     "seconds": 101,
+     "segment": "slow_practice",
+     "note": "The teacher demonstrates the forward and backward steps."
+    },
+    {
+     "t": "2:30",
+     "seconds": 150,
+     "segment": "breakdown",
+     "note": "The teacher explains the 'paseillo' step."
+    },
+    {
+     "t": "3:35",
+     "seconds": 215,
+     "segment": "breakdown",
+     "note": "The teacher explains the 'triple bajo lateral' step."
+    },
+    {
+     "t": "4:26",
+     "seconds": 266,
+     "segment": "breakdown",
+     "note": "The teacher explains the 'triple bajo lateral con halón' step."
+    },
+    {
+     "t": "5:35",
+     "seconds": 335,
+     "segment": "breakdown",
+     "note": "The teacher explains the 'triple bajo cruzado atrás' step."
+    },
+    {
+     "t": "6:38",
+     "seconds": 398,
+     "segment": "breakdown",
+     "note": "The teacher explains the 'triple bajo cruzado delante' step."
+    },
+    {
+     "t": "7:26",
+     "seconds": 446,
+     "segment": "breakdown",
+     "note": "The teacher explains the 'combinación de zapateados' step."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Marcha simple",
+     "counts": "1-2-3",
+     "description": "A basic march step in three counts."
+    },
+    {
+     "name": "Paseillo",
+     "counts": "1-2-3-4",
+     "description": "A step involving a turn to the right and left in a figure-eight pattern."
+    },
+    {
+     "name": "Triple bajo lateral",
+     "counts": "1-2-3",
+     "description": "A triple step performed laterally."
+    },
+    {
+     "name": "Triple bajo lateral con halón",
+     "counts": "1-2",
+     "description": "A triple lateral step with a pull."
+    },
+    {
+     "name": "Triple bajo cruzado atrás",
+     "counts": "1-2-3",
+     "description": "A triple lateral step with a cross behind."
+    },
+    {
+     "name": "Triple bajo cruzado delante",
+     "counts": "1-2-3",
+     "description": "A triple lateral step with a cross in front."
+    }
+   ],
+   "cues": [
+    "Pasitos pequeños",
+    "Pasos ligeros",
+    "Adelante y atrás",
+    "De lado a lado"
+   ],
+   "images": [
+    "En forma de ocho",
+    "Como su nombre lo dice"
+   ],
+   "common_mistakes": [
+    "No sentar todo el pie"
+   ],
+   "safety": [
+    "Mantener el cuerpo arriba"
+   ],
+   "teacher_style": "The teacher is energetic and encouraging, frequently using his own body to demonstrate the steps. He breaks down complex movements into simple, manageable parts and provides clear, rhythmic guidance.",
+   "distinctive_method": "The teacher uses a 'triple' step variation for almost all the steps, which is a unique way to teach the Pasillo.",
+   "what_works": [
+    "The teacher breaks down the steps clearly and repeats them multiple times.",
+    "The teacher uses a consistent counting scheme."
+   ],
+   "what_hinders": [
+    "The video is only in Spanish, which may be a barrier for non-Spanish speakers."
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The couple performs a continuous turning movement in a closed hold.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 106,
+     "end_s": 114,
+     "topic": "teaching",
+     "observation": "The teacher demonstrates the basic march step while counting aloud.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 242,
+     "end_s": 252,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'paseillo' step in a figure-eight pattern.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 343,
+     "end_s": 352,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'triple bajo lateral' step.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 442,
+     "end_s": 454,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'triple bajo lateral con halón' step.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 7,
+  "gaps": 6,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/pasillo.json"
  },
- "fingerprint": "3f12f1031b9b25e9",
- "updated": "2026-12-15"
+ "fingerprint": "d09b9a76bbac9602",
+ "updated": "2026-12-16"
 }

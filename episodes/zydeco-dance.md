@@ -319,9 +319,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 40 tutorial(s) of the ballroom-partner family studied · videos studied: 40
+Source: 44 tutorial(s) of the ballroom-partner family studied · videos studied: 44
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: slow slow quick quick; side; side close side; side together side; triple step; side step; one beat per step; five six seven and; push with the palm; use your right arm; slightly activate the arm; rock replace side together side
+Cues: side close side; slow slow quick quick; 1 2 3; side; triple step; side step; side together side; 1-2-3; man starts with right foot forward; lady starts with left foot back; one beat per step; five six seven and
 
 Sources (2): https://en.wikipedia.org/wiki/Zydeco_(dance); https://www.wikidata.org/wiki/Q8075739

@@ -1,6 +1,6 @@
 # Belly dance — episode pack
 
-*Status: draft · built 2026-12-11 · judge 9.65 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 9.65 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): the hero video's vision check
 
@@ -145,8 +145,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Overextending the lower back; moving the shoulders during hip isolations
 NARRATION: Teachers of this dance warn against: bouncing in space
-NARRATION: Teachers of this dance warn against: bending forward instead of keeping posture
-NARRATION: Teachers of this dance warn against: arching pelvis too far under or back
+NARRATION: Teachers of this dance warn against: chest gets lifted during shoulder rolls
+NARRATION: Teachers of this dance warn against: overengaging glute muscles
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on upper body isolations: chest slides, shoulder rolls, and snake arms while seated. · For children: Follow-the-leader focusing on 'animal' movements (snake arms, camel walk).
 MUSIC: silence
@@ -220,8 +220,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Overextending the lower back; moving the shoulders during hip isolations
 NARRATION: Teachers of this dance warn against: bouncing in space
-NARRATION: Teachers of this dance warn against: bending forward instead of keeping posture
-NARRATION: Teachers of this dance warn against: arching pelvis too far under or back
+NARRATION: Teachers of this dance warn against: chest gets lifted during shoulder rolls
+NARRATION: Teachers of this dance warn against: overengaging glute muscles
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on upper body isolations: chest slides, shoulder rolls, and snake arms while seated. · For children: Follow-the-leader focusing on 'animal' movements (snake arms, camel walk).
 MUSIC: silence
@@ -293,8 +293,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Overextending the lower back; moving the shoulders during hip isolations
 NARRATION: Teachers of this dance warn against: bouncing in space
-NARRATION: Teachers of this dance warn against: bending forward instead of keeping posture
-NARRATION: Teachers of this dance warn against: arching pelvis too far under or back
+NARRATION: Teachers of this dance warn against: chest gets lifted during shoulder rolls
+NARRATION: Teachers of this dance warn against: overengaging glute muscles
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on upper body isolations: chest slides, shoulder rolls, and snake arms while seated. · For children: Follow-the-leader focusing on 'animal' movements (snake arms, camel walk).
 MUSIC: silence
@@ -343,7 +343,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: the teacher does not use a formal counting scheme, but rathe
 Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: keep the knees slightly bent; chest lifted lower abs in; push the hip up and release; keep that belly up; bend the knees; shoulders back; stretch; shoulders up push back and drop down; tailbone tucked under; tailbone down pelvic floor up; chest lift and drop; chest glide side to side
-Common mistakes the studied teachers name: bouncing in space; bending forward instead of keeping posture; arching pelvis too far under or back; slanted side-to-side movement instead of pulling; chest gets lifted during shoulder rolls; overengaging glute muscles; knees pointing outwards or dropping inwards; moving shoulders or hips during chest lifts; moving shoulders during chest glides
+Cues: keep the knees slightly bent; chest lifted lower abs in; push the hip up and release; shoulders up push back and drop down; tailbone tucked under; tailbone down pelvic floor up; chest lift and drop; chest glide side to side; keep that belly up; bend the knees; shoulders back; stretch
+Common mistakes the studied teachers name: bouncing in space; chest gets lifted during shoulder rolls; overengaging glute muscles; knees pointing outwards or dropping inwards; moving shoulders or hips during chest lifts; moving shoulders during chest glides; bending forward instead of keeping posture; arching pelvis too far under or back; slanted side-to-side movement instead of pulling
 
 Sources (6): https://en.wikipedia.org/wiki/Belly_dance; https://www.wikidata.org/wiki/Q182863; https://es.wikipedia.org/wiki/Danza_del_vientre; https://fr.wikipedia.org/wiki/Danse_orientale; https://pt.wikipedia.org/wiki/Dança_do_ventre; https://de.wikipedia.org/wiki/Orientalischer_Tanz

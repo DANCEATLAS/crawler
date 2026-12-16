@@ -74,7 +74,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Mai: static, ritualistic circling movements
 NARRATION: Odori: dynamic, rhythmic footwork
-NARRATION: Count it: .
+NARRATION: Count it: none used.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -102,7 +102,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: none used.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -113,15 +113,17 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Mai: static, ritualistic circling movements
 NARRATION: Step 2: Odori: dynamic, rhythmic footwork
 NARRATION: Drill: Opening and closing the fan
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: none used · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Furi: figurative gestures representing daily actions
 NARRATION: Drill: Using the fan to gesture
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: none used · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -133,6 +135,7 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: none mentioned
 NARRATION: Teachers of this dance warn against: 背中が猫背にならないように
 NARRATION: Teachers of this dance warn against: このようなお辞儀にならないように
 ON SCREEN: Side-by-side: source-supported correction
@@ -141,7 +144,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Focus on upper body gestures using the fan while seated on a chair. · For children: Fan-handling games focusing on mimicry of daily actions. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: none used.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -171,7 +174,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: none used.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -181,9 +184,10 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Mai: static, ritualistic circling movements
 NARRATION: Step 2: Odori: dynamic, rhythmic footwork
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: none used · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Furi: figurative gestures representing daily actions
@@ -191,6 +195,7 @@ NARRATION: Ningyō-buri: A style of acting imitating the movements of puppets
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: none used · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -201,6 +206,7 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: none mentioned
 NARRATION: Teachers of this dance warn against: 背中が猫背にならないように
 NARRATION: Teachers of this dance warn against: このようなお辞儀にならないように
 ON SCREEN: Side-by-side: source-supported correction
@@ -209,7 +215,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Focus on upper body gestures using the fan while seated on a chair. · For children: Fan-handling games focusing on mimicry of daily actions. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: none used.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -239,7 +245,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: none used.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -249,15 +255,17 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Odori: dynamic, rhythmic footwork
 NARRATION: Step 2: Furi: figurative gestures representing daily actions
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: none used · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Ningyō-buri: A style of acting imitating the movements of puppets
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: none used · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -268,6 +276,7 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: none mentioned
 NARRATION: Teachers of this dance warn against: 背中が猫背にならないように
 NARRATION: Teachers of this dance warn against: このようなお辞儀にならないように
 ON SCREEN: Side-by-side: source-supported correction
@@ -276,7 +285,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Focus on upper body gestures using the fan while seated on a chair. · For children: Fan-handling games focusing on mimicry of daily actions. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: none used.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -313,10 +322,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 
-Demonstration: views used by most teachers: front, side; tempo progression: slow
-Cues: say the count before the move; name the body part, then the direction; one correction at a time
-Common mistakes the studied teachers name: 背中が猫背にならないように; このようなお辞儀にならないように
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: none used
+Demonstration: views used by most teachers: front, side; tempo progression: slow; repetitions per step: about 2
+Cues: right foot half step back; right knee down; align both knees; fix the hem; left hand holds obi; right hand pulls fan; place in front; form a triangle with hands
+Common mistakes the studied teachers name: none mentioned; 背中が猫背にならないように; このようなお辞儀にならないように
 
 Sources (4): https://en.wikipedia.org/wiki/Nihon-buy%C5%8D; https://www.wikidata.org/wiki/Q1303389; https://fr.wikipedia.org/wiki/Nihon-buyō; https://de.wikipedia.org/wiki/Nihon_Buyō

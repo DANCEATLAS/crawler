@@ -7,25 +7,24 @@
  "is": {
   "country": "Spain",
   "region": "Europe",
-  "family": "folk-circle",
+  "family": "ritual-sacred",
   "era": "19th century",
   "tradition": "living"
  },
  "open_with": [
   "The solemn, foundational pillar of Flamenco, rooted in Andalusian solitude.",
   "Often called the 'mother of palos,' the Soleá is a paradox: it is a slow, heavy dance of intimate pain that demands the performer find their center while being thrown into the sea.",
-  "Explore the Soleá, the 'mother of palos' that defines the soul of flamenco."
+  "Discover the heavy, rhythmic heart of Andalusian dance through the Soleá."
  ],
  "core": {
   "basic_steps": [
-   "Master the 12-beat compás rhythm.",
-   "Practice expressive arm movements.",
-   "Execute basic zapateado footwork patterns.",
-   "Coordinate torso movement with the rhythm."
+   "Zapateado: Rhythmic heel-striking to mark the compás.",
+   "Braceo: Fluid, expressive arm and hand movements.",
+   "Desplante: A challenging, serious pose used to punctuate the dance."
   ],
-  "rhythm": "12-beat compás with specific accents on beats 3, 6, 8, 10, 12.",
+  "rhythm": "12-beat compás with accents on 3, 6, 8, 10, 12.",
   "meter": "12-beat compás",
-  "tempo": "Not described in sources",
+  "tempo": "not described in sources",
   "counted_steps_from_lessons": [
    {
     "name": "Rib cage lift",
@@ -33,23 +32,23 @@
     "from_lesson": "LQcX7FgRvyM"
    },
    {
-    "name": "Marking",
-    "counts": "12-1-2-3-4-5-6",
+    "name": "Goddess pose",
+    "counts": "12-1-2-3",
     "from_lesson": "LQcX7FgRvyM"
    }
   ],
-  "avoid": "Not described in sources"
+  "avoid": "Avoid superficial or overly festive movements; maintain emotional gravity."
  },
  "teach": {
   "what_goes_wrong": [
-   "Lifting the shoulders while lifting the rib cage",
+   "Lifting shoulders while breathing",
    "Bending over while opening the rib cage"
   ],
   "what_teachers_say": [
-   "Keep those abs pulled in",
-   "Engage all the muscles",
    "Keep those shoulders down",
-   "Control, control"
+   "Keep those abs pulled in",
+   "Make it count",
+   "Engage all the muscles"
   ],
   "pictures_teachers_use": [
    "Pulling a bra strap in the front up",
@@ -57,17 +56,26 @@
    "Dancing through syrup"
   ],
   "care": [
-   "If your body starts to hurt, especially your lower back, stop."
+   "If your body starts to hurt, especially your lower back, stop and work on stretching your back and engaging your abs."
   ],
   "from": "the lessons studied for this dance, as a machine read them"
  },
  "show": [
   {
+   "what": "demo",
+   "youtube_id": "LQcX7FgRvyM",
+   "start": 267,
+   "end": 307,
+   "note": "Demonstration of the full sequence with music.",
+   "from": "the lesson study",
+   "part_ends": 405
+  },
+  {
    "what": "breakdown",
    "youtube_id": "LQcX7FgRvyM",
    "start": 43,
    "end": 83,
-   "note": "The teacher explains the rib cage movement and how to lift it without lifting the shoulders.",
+   "note": "Breakdown of rib cage movement and upper body technique.",
    "from": "the lesson study",
    "part_ends": 90
   },
@@ -76,16 +84,16 @@
    "youtube_id": "LQcX7FgRvyM",
    "start": 90,
    "end": 130,
-   "note": "The teacher guides the student through the rib cage movement on both sides.",
+   "note": "Slow practice of the upper body movements.",
    "from": "the lesson study",
    "part_ends": 157
   },
   {
    "what": "practice",
    "youtube_id": "LQcX7FgRvyM",
-   "start": 267,
-   "end": 307,
-   "note": "The teacher performs the movements to music.",
+   "start": 405,
+   "end": 445,
+   "note": "Practice of the sequence with music.",
    "from": "the lesson study"
   }
  ],
@@ -99,9 +107,9 @@
     "level": "intermediate",
     "published": "2017-10-27",
     "minutes": 21,
-    "counting": "12-1-2-3 / 12-1-2-3-4-5-6",
-    "works": "Clear, step-by-step breakdown of complex movements",
-    "hinders": "The fast pace of the music practice might be challenging for some",
+    "counting": "12-1-2-3-4-5-6-7-8-9-10",
+    "works": "Clear verbal explanations of body mechanics",
+    "hinders": "The complexity of the movements might be difficult for beginners",
     "learners": {
      "comments_read": 25,
      "say_they_are_stuck": 1,
@@ -119,9 +127,10 @@
  },
  "next": {
   "entry": {
-   "score": 40,
+   "score": 50,
    "because": [
     "its profile says of its difficulty: advanced",
+    "no partner is needed",
     "a lesson was found",
     "its steps are on record with counts",
     "its page holds everything on the starting line"
@@ -135,8 +144,8 @@
     "ready": false,
     "why": [
      "they share music",
-     "same country",
-     "shared instruments: voice"
+     "siblings: they grew from one root",
+     "same country"
     ]
    },
    {
@@ -146,12 +155,12 @@
     "why": [
      "siblings: they grew from one root",
      "same country",
-     "shared instruments: guitar"
+     "same family of dances"
     ]
    },
    {
-    "slug": "el-vito",
-    "name": "El vito",
+    "slug": "farruca",
+    "name": "Farruca",
     "ready": false,
     "why": [
      "same country",
@@ -160,31 +169,31 @@
     ]
    },
    {
-    "slug": "taranto-flamenco-spain",
-    "name": "Taranto",
+    "slug": "tsyganochka",
+    "name": "Tsyganochka",
     "ready": false,
     "why": [
-     "same country",
-     "same family of dances",
-     "shared instruments: guitar"
+     "same region",
+     "shared instruments: guitar",
+     "both danced alone"
     ]
    },
    {
-    "slug": "zambra",
-    "name": "Zambra",
+    "slug": "cachucha",
+    "name": "Cachucha",
     "ready": false,
     "why": [
      "same country",
-     "same family of dances",
-     "shared instruments: guitar"
+     "shared instruments: guitar",
+     "both danced alone"
     ]
    }
   ]
  },
  "care": {
   "taught": true,
-  "where_it_belongs": "Traditionally performed in cafés cantantes, festivals, and tablaos. It conveys intimate pain, solemnity, and sometimes irony.",
-  "seated_version": null,
+  "where_it_belongs": "The Soleá is a serious, solemn form intended to convey intimate pain and sententious reflection. It is performed in professional flamenco settings, including tablaos and festivals, and is considered a test of a performer's ability to balance tradition with cre",
+  "seated_version": "Seated zapateado using heels and toes, focusing on arm movements.",
   "seated_version_is": "proposed by the writer of the profile from the dance's description; no teacher's lesson and no published source stands behind it; not to be offered as advice"
  },
  "held": {

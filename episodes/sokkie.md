@@ -141,9 +141,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid footwear that slips on slick floors if dancing in socks.
-NARRATION: Teachers of this dance warn against: using your left arm to do the leading work
-NARRATION: Teachers of this dance warn against: extending too much and losing grip
 NARRATION: Teachers of this dance warn against: indicating too late to the follower about grabbing the hand
+NARRATION: Teachers of this dance warn against: yanking partner around and dislocating shoulders
+NARRATION: Teachers of this dance warn against: doing the move too fast too soon
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated rhythm clapping and upper body lead-follow arm movements matching duple or triple music timing. · For children: Sock hop freeze dance where partners perform two-step until music stops.
 MUSIC: silence
@@ -215,9 +215,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid footwear that slips on slick floors if dancing in socks.
-NARRATION: Teachers of this dance warn against: using your left arm to do the leading work
-NARRATION: Teachers of this dance warn against: extending too much and losing grip
 NARRATION: Teachers of this dance warn against: indicating too late to the follower about grabbing the hand
+NARRATION: Teachers of this dance warn against: yanking partner around and dislocating shoulders
+NARRATION: Teachers of this dance warn against: doing the move too fast too soon
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated rhythm clapping and upper body lead-follow arm movements matching duple or triple music timing. · For children: Sock hop freeze dance where partners perform two-step until music stops.
 MUSIC: silence
@@ -288,9 +288,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid footwear that slips on slick floors if dancing in socks.
-NARRATION: Teachers of this dance warn against: using your left arm to do the leading work
-NARRATION: Teachers of this dance warn against: extending too much and losing grip
 NARRATION: Teachers of this dance warn against: indicating too late to the follower about grabbing the hand
+NARRATION: Teachers of this dance warn against: yanking partner around and dislocating shoulders
+NARRATION: Teachers of this dance warn against: doing the move too fast too soon
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated rhythm clapping and upper body lead-follow arm movements matching duple or triple music timing. · For children: Sock hop freeze dance where partners perform two-step until music stops.
 MUSIC: silence
@@ -339,7 +339,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: push with the palm; use your right arm; slightly activate the arm; send her out; hand behind my back; step across; lift left arm; weight on my toes; keep your feet on the ground; natural sway; keep shuffling; push your partner out
-Common mistakes the studied teachers name: using your left arm to do the leading work; extending too much and losing grip; indicating too late to the follower about grabbing the hand; yanking partner around and dislocating shoulders; doing the move too fast too soon; finishing with an uncontrolled dip; walking instead of shuffling; shifting shoulders back and forth or up and down; follower is too floppy and has to catch up with her arm; partner is too stiff with a stiff arm; partner feels like yanking each other
+Cues: send her out; hand behind my back; step across; lift left arm; keep shuffling; push your partner out; send your partner out; keep maintaining that same rhythm; weight on my toes; keep your feet on the ground; natural sway; push with the palm
+Common mistakes the studied teachers name: indicating too late to the follower about grabbing the hand; yanking partner around and dislocating shoulders; doing the move too fast too soon; finishing with an uncontrolled dip; follower is too floppy and has to catch up with her arm; partner is too stiff with a stiff arm; partner feels like yanking each other; walking instead of shuffling; shifting shoulders back and forth or up and down; using your left arm to do the leading work; extending too much and losing grip
 
 Sources (2): https://en.wikipedia.org/wiki/Sokkie; https://www.wikidata.org/wiki/Q7555120

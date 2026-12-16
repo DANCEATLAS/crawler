@@ -1,13 +1,88 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Jumping or leaping",
+          "Stepping in reverse",
+          "Running ahead of the drum beat"
+        ],
+        "counts": "1 (toe tap), 2 (foot plant)",
+        "duration_minutes": "15",
+        "game_version": "Play 'The Scout Trail': children move forward in a clockwise circle matching drumbeats, practicing never taking a single step backward."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Stepping backwards",
+          "Abrupt pivoting",
+          "Unbalanced lunging"
+        ],
+        "counts": "Count 1: toe tap; Count 2: full foot drop.",
+        "seated_version": "Perform the toe-heel movement while seated in a chair: touch toe to floor on beat 1, press full sole down on beat 2, alternating feet.",
+        "standing_version": "Execute the toe-heel step in a small clockwise circle with light hand support on a railing if needed.",
+        "tempo_and_range": "Keep step lengths short (6-12 inches) and match a steady, gentle Southern drum pace."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Carrying an eagle or feather fan, mirror board, or tail stick in the hands while maintaining formal poise.",
+      "difficulty": "intermediate",
+      "footwork": "Toe-heel step: tapping the ground with the toe on the first drum beat and placing the full foot down on the second drum beat; always progressing forward clockwise.",
+      "formation_and_space": "Clockwise circular path around the arena floor.",
+      "hips_and_torso": "Stable, controlled torso reflecting the dignity of tracking quarry.",
+      "levels_and_jumps": "Ground-bound, level walking steps; no jumping.",
+      "partnering": "Solo dancing within a communal circle.",
+      "posture": "Dignified, upright, poised scouting posture",
+      "signature_moves": [
+        {
+          "description": "Tapping the toe to the ground on the first drum beat and placing the full foot down on the second beat.",
+          "name": "Toe-heel step"
+        },
+        {
+          "description": "Continuous forward advance around the circle, never taking a step backwards.",
+          "name": "Tracking path"
+        }
+      ],
+      "tempo_feel": "Deliberate, formal, and controlled.",
+      "what_to_avoid": "Never dance backwards, as taking backward steps represents retreating from an enemy."
+    },
+    "music_profile": {
+      "instruments": [
+        "Southern Drum"
+      ],
+      "meter": "Duple meter (2 drum beats per step cycle)",
+      "mood_keywords": [
+        "dignified",
+        "formal",
+        "measured",
+        "steady"
+      ],
+      "musical_form": "Powwow song with Southern Drum accompaniment",
+      "reference_recordings": [],
+      "rhythm_pattern": "Two-beat pulse: primary tap on beat 1, solid placement on beat 2",
+      "sound_description": "A resonant Southern Drum drives the dance with steady, authoritative pulses, over which singers deliver Southern Plains powwow songs.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Southern powwow singing style"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Toe tap: On count 1 (first drum beat), tap the ball or toe of the leading foot to the ground in front of the body.",
+        "Heel drop: On count 2 (second drum beat), place the whole foot firmly down onto the ground to support full body weight.",
+        "Step progression: Advance the opposite foot forward, repeating the toe-heel cadence continuously without reversing direction."
+      ],
+      "formation": "Clockwise circle around the powwow arena.",
+      "level_notes": "Beginners must maintain posture and forward orientation, strictly avoiding any backward steps while staying synchronized to the Southern Drum.",
+      "rhythm": "Two-beat meter played on a Southern Drum, matching toe tap (beat 1) and heel drop (beat 2)."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "b40a9a7b96b579766c862036f4062d1389562df4e9450fc88cce1c3f99368d69",
+  "fingerprint": "e666ddea792f1b3544bd95161c1aa36c9e5b820901f9c01c8b2c53811e908b5e",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +90,6 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -27,14 +99,16 @@
       "language: current human review with evidence and scope",
       "rights: current human review with evidence and scope",
       "social_accessibility: current human review with evidence and scope",
-      "Declare languages, audiences, session modes and territories covered by review"
+      "Declare languages, audiences, session modes and territories covered by review",
+      "Investigate: What protocol guidelines do Southern Plains tribal elders mandate for digital or non-Native instruction of war-society-derived steps? Evidence needed: Tribal historic preservation and cultural committee consultations with Ponca, Pawnee, and Kiowa representatives."
     ],
     "rights": [
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What is the precise biomechanical elevation and cadence of the toe tap relative to Southern Drum strike variations across different Southern Plains tribes? Evidence needed: Video corpus and movement analysis of Ponca, Kiowa, and Osage Straight dancers at intertribal gatherings."
     ]
   },
   "id": "atlas:straight-dance",
@@ -45,8 +119,27 @@
   ],
   "music_options": [],
   "name": "Straight dance",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "92de1819fd273ede",
+      "next_evidence": "Video corpus and movement analysis of Ponca, Kiowa, and Osage Straight dancers at intertribal gatherings.",
+      "question": "What is the precise biomechanical elevation and cadence of the toe tap relative to Southern Drum strike variations across different Southern Plains tribes?",
+      "source": "https://en.wikipedia.org/wiki/Straight_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Interactive sensor feedback requires defining exact acceptable tolerances for the toe-heel placement without confusing tribal variations."
+    },
+    {
+      "domain": "review",
+      "id": "2e1ae85b780580b5",
+      "next_evidence": "Tribal historic preservation and cultural committee consultations with Ponca, Pawnee, and Kiowa representatives.",
+      "question": "What protocol guidelines do Southern Plains tribal elders mandate for digital or non-Native instruction of war-society-derived steps?",
+      "source": "https://en.wikipedia.org/wiki/Straight_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Ensures digital teaching modules do not infringe upon sacred or restricted warrior society etiquette."
+    }
+  ],
+  "research_file": "research_results/straight-dance.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +151,7 @@
   "slug": "straight-dance",
   "sources": [
     "https://en.wikipedia.org/wiki/Straight_dance",
-    "https://www.crazycrow.com/site/native-american-straight-dance-style-article/"
+    "https://www.wikidata.org/wiki/Q7621066"
   ],
   "state": "researching",
   "video_evidence": []

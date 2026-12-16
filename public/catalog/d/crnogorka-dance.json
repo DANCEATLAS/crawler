@@ -32,6 +32,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Crnogorka_(dance)",
   "wikidata_qid": "Q5187002",
   "unesco": false,
+  "hero_video_youtube_id": "TaI7g3BngR8",
+  "video_stack": [
+   {
+    "youtube_id": "TaI7g3BngR8",
+    "role": "hero",
+    "title": "Саво Шумар - Приморка и Црногорка",
+    "channel": "Pobori Budva",
+    "hd": true
+   },
+   {
+    "youtube_id": "tPLEW-_5uXU",
+    "role": "rendition",
+    "title": "Сашо Ливрински - Црногорка",
+    "channel": "Bravo Production",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -44,7 +61,13 @@
   "pipeline_version": "v3.3",
   "profile_long": "Crnogorka is a traditional folk dance belonging to the Macedonian oro tradition, deeply rooted in the villages and settlements of the Skopje region. While documented in twentieth-century folkloric field studies in Skopje, it forms part of the living lineage of communal chain dances common across North Macedonia. The dance is organized as an open half circle, drawing both men and women into a shared line that moves dynamically across the dance space.\n\nTechnically, Crnogorka is recognized for its lively tempo and brisk footwork. Dancers clasp hands along the chain and carry their weight forward on half feet, executing rapid, compact steps that stay close to the floor before transitioning into elevated jumps. The performance demands coordination across the mixed line, balancing the brisk cadence of half-toe travel with the spring and suspension of vertical leaps. The foundational pulse is anchored in a steady 2/4 rhythm, providing a snappy structure for the dancers' repetitive patterns and shifting elevations.\n\nMusically, the dance relies on regional Macedonian folk instrumentation, prominently featuring the gajda (bagpipe) to lead the melody and set the pulse. The gajda's continuous drone and melodic ornamentation sustain the vibrant drive required for the dancers' rapid steps. Recorded samples and ethnographic archives from institutions like the Institut za folklor in Skopje confirm the central place of bagpipe performance in providing the acoustic drive for the dance.\n\nTraditional performances of Crnogorka take place in social and communal village gatherings across the Skopje valley, where men and women assemble in mixed lines to celebrate regional festivals and life-cycle events. Handholds establish physical unity across dancers of varied ages, maintaining the half-circle shape as it curves across the dancing ground. The dance demonstrates the shared rhythmic vocabulary of northern Macedonian village traditions, preserved through oral practice and folkloric documentation.",
   "movie_ready": true,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_qc": {
+   "verdict": "fail",
+   "checked_at": "2026-12-16T21:03:35Z",
+   "soft_fail": []
+  }
  },
  "profile": {
   "sections": {
@@ -265,6 +288,6 @@
   "polished": false,
   "file": "episodes/crnogorka-dance.json"
  },
- "fingerprint": "81118f48386df8b0",
- "updated": "2026-12-06"
+ "fingerprint": "ba014b3879acb3dc",
+ "updated": "2026-12-16"
 }

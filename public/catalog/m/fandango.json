@@ -5,8 +5,8 @@
  "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 3,
-  "one_witness": 11,
+  "held": 4,
+  "one_witness": 10,
   "missing": 15
  },
  "a_first_piece_could_be_asked_for": false,
@@ -59,7 +59,7 @@
     "the teacher Guillermina de Bedoya - Flamenco & Danza Española, in a filmed lesson"
    ],
    "count": 3,
-   "say_otherwise": 0
+   "say_otherwise": 1
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -72,40 +72,47 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
-     "step": "Golpe",
-     "counts": "1-2-3",
-     "teacher": "Guillermina de Bedoya - Flamenco & Danza Española",
-     "lesson": "M0M4JgAtyF8"
+     "step": "Paso 1",
+     "counts": "1-8",
+     "teacher": "Ama el Folklore",
+     "lesson": "5egVeOr41Aw"
     },
     {
-     "step": "Palmas",
-     "counts": "1-2",
-     "teacher": "Guillermina de Bedoya - Flamenco & Danza Española",
-     "lesson": "M0M4JgAtyF8"
+     "step": "Paso 2",
+     "counts": "1-8",
+     "teacher": "Ama el Folklore",
+     "lesson": "5egVeOr41Aw"
     },
     {
-     "step": "Círculo",
-     "counts": "1-2-3-4-5-6",
-     "teacher": "Guillermina de Bedoya - Flamenco & Danza Española",
-     "lesson": "M0M4JgAtyF8"
+     "step": "Paso 3",
+     "counts": "1-4",
+     "teacher": "Ama el Folklore",
+     "lesson": "5egVeOr41Aw"
     },
     {
-     "step": "Paso-paso",
-     "counts": "1-2-3",
-     "teacher": "Guillermina de Bedoya - Flamenco & Danza Española",
-     "lesson": "M0M4JgAtyF8"
+     "step": "Paso 4",
+     "counts": "1-8",
+     "teacher": "Ama el Folklore",
+     "lesson": "5egVeOr41Aw"
     },
     {
-     "step": "Sostenido",
-     "counts": "1-2-3",
-     "teacher": "Guillermina de Bedoya - Flamenco & Danza Española",
-     "lesson": "M0M4JgAtyF8"
+     "step": "Paso 5",
+     "counts": "1-8",
+     "teacher": "Ama el Folklore",
+     "lesson": "5egVeOr41Aw"
+    },
+    {
+     "step": "Paso 6",
+     "counts": "1-8",
+     "teacher": "Ama el Folklore",
+     "lesson": "5egVeOr41Aw"
     }
    ],
    "witnesses": [
+    "the teacher Ama el Folklore, in a filmed lesson",
     "the teacher Guillermina de Bedoya - Flamenco & Danza Española, in a filmed lesson"
    ]
   },
@@ -208,6 +215,18 @@
    "state": "one witness",
    "value": [
     {
+     "call": "1-2-3-4",
+     "teachers": 1
+    },
+    {
+     "call": "1-2-3-4-5-6-7-8",
+     "teachers": 1
+    },
+    {
+     "call": "5-6-7-8",
+     "teachers": 1
+    },
+    {
      "call": "Dentro, fuera",
      "teachers": 1
     },
@@ -246,5 +265,5 @@
   "the_tradition_is_named": "Spain, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-10"
+ "updated": "2026-12-16"
 }

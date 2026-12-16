@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "tandok-dance",
  "name": "Tandok dance",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ID"
@@ -147,6 +147,17 @@
     "pos": 0,
     "neg": 0,
     "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "MHUlkPUJhmk",
+    "title": "Belajar Tari Tandok utk anak2 sanggar Zhenna.",
+    "channel": "Sanggar Zhenna",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.25,
     "evidence": [],
     "lesson_status": "candidate"
    }
@@ -422,16 +433,11 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "posture",
-    "label": "posture"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
+   "posture": "performance",
    "rhythm": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
@@ -649,6 +655,56 @@
    }
   }
  ],
+ "performances": [
+  {
+   "youtube_id": "oMcdDmmYzb4",
+   "url": "https://www.youtube.com/watch?v=oMcdDmmYzb4",
+   "analysed_on": "2026-12-16",
+   "observation": {
+    "setting": "A stage in a shopping mall, decorated with traditional Indonesian elements, during a public event.",
+    "dancers": "Five women, performing as a group.",
+    "formation_and_space": "The dancers move in a circle, lines, and occasionally change positions, utilizing the entire stage space.",
+    "posture": "Upright torso, knees slightly bent, with a grounded, stable stance.",
+    "footwork": "Small, rhythmic steps, often involving a slight lift of the heel or a gentle shift of weight, keeping time with the music.",
+    "arms_and_hands": "Arms are extended, often with hands in specific mudra-like gestures, mimicking the act of gathering rice; sometimes hands are held together in a prayer-like position.",
+    "hips_and_torso": "The torso remains relatively stable, with subtle, fluid movements and occasional gentle swaying.",
+    "partnering": "None; the dancers perform in unison as a group.",
+    "levels_jumps_turns": "The dancers perform at a standing level, occasionally lowering into a squatting position, and execute slow, controlled turns.",
+    "costume_and_props": "Traditional black and red clothing, including sarongs and ulos; each dancer wears a tall, cylindrical headpiece and carries a tandok (rice-gathering container) on their head or in their hands.",
+    "cannot_infer": "The exact nature of the footwork is partially obscured by the long skirts of the costumes and the camera angle.",
+    "music_heard": {
+     "instruments": [
+      "Gondang ensemble (drums, gongs)"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "Dancers move in a circle with arms extended, mimicking the gathering of rice."
+     },
+     {
+      "start_s": 27,
+      "end_s": 30,
+      "what": "Dancers lower into a squatting position while maintaining the arm gestures."
+     },
+     {
+      "start_s": 113,
+      "end_s": 116,
+      "what": "Dancers balance the tandok on their heads while performing fluid arm movements."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -658,6 +714,6 @@
   "polished": false,
   "file": "episodes/tandok-dance.json"
  },
- "fingerprint": "b5bf6a4eb9a65181",
+ "fingerprint": "3eba39366e66488a",
  "updated": "2026-12-16"
 }

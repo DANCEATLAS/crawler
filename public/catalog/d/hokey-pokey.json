@@ -36,14 +36,14 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Hokey_Cokey",
   "wikidata_qid": "Q3643110",
   "unesco": false,
-  "hero_video_youtube_id": "CMHU2RxFgD4",
+  "hero_video_youtube_id": "JU-CPcadgsQ",
   "video_stack": [
    {
-    "youtube_id": "CMHU2RxFgD4",
+    "youtube_id": "JU-CPcadgsQ",
     "role": "hero",
-    "title": "Hokey Pokey (1953 Original - Jo Ann Greer) MR DICKIE BOWS DANCE SCHOOL (ROSE) NEW YEARS EVE 2018",
-    "channel": "PonytailRuth",
-    "hd": true
+    "title": "Dancing the Hokey Pokey With Sophie From United Kingdom BabyTV ",
+    "channel": "Oscar Villegas",
+    "hd": false
    }
   ],
   "tier": "content_ready",
@@ -75,8 +75,11 @@
   "hero_source": "crawler:qc_failed_pending_recrawl",
   "hero_qc": {
    "verdict": "fail",
-   "checked_at": "2026-11-17T21:04:04Z",
-   "soft_fail": []
+   "checked_at": "2026-12-16T20:59:38Z",
+   "soft_fail": [
+    "hd",
+    "not_talking_head"
+   ]
   }
  },
  "profile": {
@@ -322,6 +325,6 @@
   "polished": false,
   "file": "episodes/hokey-pokey.json"
  },
- "fingerprint": "2cb3c5b15846ddeb",
- "updated": "2026-12-02"
+ "fingerprint": "c387c19a7b6803df",
+ "updated": "2026-12-16"
 }

@@ -2,7 +2,7 @@
  "slug": "svadbarsko",
  "name": "Svadbarsko",
  "pack_version": "e2",
- "built_at": "2026-12-16T07:15:27Z",
+ "built_at": "2026-12-16T22:32:06Z",
  "researched_at": "2026-11-25T19:41:22Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -65,7 +65,7 @@
      "This is Svadbarsko. 20th century (documented 1977)."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (o3jqPSGeBIs)",
      "Title card: Svadbarsko · North Macedonia · 20th century (documented 1977)"
     ],
     "music": "theme (30 s)"
@@ -111,7 +111,7 @@
      "Watch for Whole-foot step."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (o3jqPSGeBIs)",
      "Captions name each signature move as it appears",
      "Formation: A half-circle formation."
     ],
@@ -717,7 +717,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "o3jqPSGeBIs",
+   "checked_by_vision_model": false,
+   "title": "Svadbarsko Zaramo - Boys from Buf"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -752,8 +756,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "339 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 339,
+  "source": "364 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 364,
   "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -764,16 +768,16 @@
   "cues": [
    "1-2-3-4",
    "1-2-3",
-   "1 2 3 4",
    "1-2-3-4-5-6-7-8",
+   "1 2 3 4",
    "5-6-7-8",
-   "let's go",
+   "1 2 3 4 5 6",
    "step kick step kick",
-   "putar",
    "hop back",
    "un dos tres",
-   "1 2 3 4 5 6",
-   "step together step"
+   "let's go",
+   "putar",
+   "adentro"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -792,7 +796,7 @@
   "tempo (bpm)",
   "instruments",
   "a verified recording to listen to",
-  "a hero video",
+  "the hero video's vision check",
   "licensed images (3 needed)",
   "licensed reference footage",
   "two or more connections"
@@ -804,6 +808,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "e8a870fd7459797f396a4eb07bdf1af25b564443642cc4d538b0334e0c105098",
- "hero_checked": null
+ "input_fingerprint": "9add262d98b7adbe8d9f28c3ef0f3237ff09b8a62ecf3efb0d86f543d4095c96",
+ "hero_checked": "fail"
 }

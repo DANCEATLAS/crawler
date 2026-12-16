@@ -117,5 +117,42 @@
   ],
   "distinctive_method": "Dividing the large classroom of students into specific column groups to take turns performing the dance while others watch or sit."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-16T22:04:36Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "4-3-2-1",
+    "steps": [
+     {
+      "t": "1:00",
+      "name": "Kwassa kwassa",
+      "counts": "4-3-2-1",
+      "feet": "step side to side, shifting weight",
+      "body": "hips move side to side, arms move forward and back"
+     },
+     {
+      "t": "1:11",
+      "name": "Kwassa kwassa",
+      "counts": "4-3-2-1",
+      "feet": "step side to side, shifting weight",
+      "body": "hips move side to side, arms move forward and back, bending knees"
+     }
+    ],
+    "pattern": "The steps are performed in a continuous side-to-side motion, with the teacher counting down from 4 to 1 to initiate the movement.",
+    "cannot_tell": "The video is a group activity, and the teacher is not demonstrating the steps in isolation, making it difficult to see the exact footwork.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "one_reading"
+ }
 }

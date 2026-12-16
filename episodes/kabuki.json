@@ -2,7 +2,7 @@
  "slug": "kabuki",
  "name": "Kabuki",
  "pack_version": "e2",
- "built_at": "2026-12-16T07:15:26Z",
+ "built_at": "2026-12-16T22:32:05Z",
  "researched_at": "2026-12-02T07:50:31Z",
  "qc_score": 9.55,
  "status": "draft",
@@ -276,7 +276,7 @@
       "Drill: Observation of historical mie prints"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -319,16 +319,15 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: opening leg too much"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -420,7 +419,7 @@
       "Step 2: Hanamichi walk: stylized movement along the footbridge"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -461,16 +460,15 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: opening leg too much"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -562,7 +560,7 @@
       "Step 2: Hanamichi walk: stylized movement along the footbridge"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -603,16 +601,15 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: opening leg too much"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -827,41 +824,40 @@
   ]
  },
  "teaching_formula": {
-  "source": "60 tutorial(s) of the classical-court family studied",
-  "videos_studied": 60,
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
-   "views used by most teachers: front, side, back",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
+   "views used by most teachers: front",
+   "tempo progression: full"
   ],
   "cues": [
-   "shoulders down",
-   "sindhet",
-   "one two",
-   "1 2 3 start",
-   "grab some space",
-   "start with a nice tandu devant",
-   "rise onto the ball of the foot",
-   "straighten both legs",
-   "slide the right foot along",
-   "come down into first position",
-   "left foot forward",
-   "left foot back"
+   "don't open leg too much",
+   "walk in-toed",
+   "need delicate expression"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "opening leg too much"
+  ],
   "segment_order": [
    "intro",
    "context",
-   "warmup",
    "breakdown",
-   "full_demo",
-   "slow_practice",
-   "follow_along",
-   "music_practice"
+   "full_demo"
   ],
-  "steps_as_taught": []
+  "steps_as_taught": [
+   {
+    "name": "Rowing a boat",
+    "counts": "",
+    "description": "Expressing a ship and rowing a boat using a fan."
+   },
+   {
+    "name": "Flowers and Plants",
+    "counts": "",
+    "description": "Movements looking like grass and flowers such as irises."
+   }
+  ]
  },
  "gaps": [
   "tempo (bpm)",
@@ -869,8 +865,7 @@
   "a verified recording to listen to",
   "the hero video's vision check",
   "two or more connections",
-  "teaching steps written out",
-  "what to avoid / common mistakes"
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Kabuki",
@@ -885,6 +880,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "d8f20c153b5fdc504ea8535905a225592882455d2ae98fb858044bed7bf49d1f",
+ "input_fingerprint": "4d60c66fcc13421bcc92abc324581c136cf51a8f0f04a961d7bcaf83d0a39425",
  "hero_checked": null
 }

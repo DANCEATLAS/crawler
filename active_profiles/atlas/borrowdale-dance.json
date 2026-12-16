@@ -1,13 +1,83 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Overextended sprints",
+          "Collisions in shared spaces"
+        ],
+        "counts": "Simple 1-and-a-2 galloping count",
+        "duration_minutes": "15",
+        "game_version": "Pony race game where dancers mimic racehorses galloping along marked lanes to the music."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid galloping jumps",
+          "Abrupt directional shifts",
+          "Deep knee bending under velocity"
+        ],
+        "counts": "Counted in a steady 1-2, 1-2 marching meter.",
+        "seated_version": "Perform rhythmic heel-toe taps from a seated position to replicate the horse stride cadence without bearing full weight.",
+        "standing_version": "Hold a stable chair or bar while performing low-impact marching and weight transfers.",
+        "tempo_and_range": "Perform at half-tempo, reducing stride width and avoiding sudden acceleration."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "Fancy footwork and galloping steps simulating horse racing strides",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "Galloping body movements",
+      "levels_and_jumps": "Low to medium bouncing and galloping transitions",
+      "partnering": "Individual social dancing or coordinated stage group choreography",
+      "posture": "Slight forward torso lean emulating a galloping posture",
+      "signature_moves": [
+        {
+          "description": "Rapid bounding and stepping movements mimicking the stride of a racing horse.",
+          "name": "Galloping horse motion"
+        }
+      ],
+      "tempo_feel": "Rapid, continuous, galloping drive",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Electric lead guitar",
+        "Electric bass guitar",
+        "Drum kit"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "energetic",
+        "galloping",
+        "fast-paced",
+        "exuberant"
+      ],
+      "musical_form": "Cyclic sungura groove building in tempo and instrumental complexity",
+      "reference_recordings": [],
+      "rhythm_pattern": "Rapid galloping pulse characteristic of Zimbabwean sungura guitar music",
+      "sound_description": "Bright, interlocking electric guitars over a swift, propulsive bassline and energetic drum beats, driving a perpetual, galloping rhythm.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "High-energy sungura vocal lines and stage calls"
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "Solo or social group facing performance stage",
+      "level_notes": "Requires rapid foot coordination, stamina, and agility to execute fast galloping steps without losing balance.",
+      "rhythm": "Galloping cadence aligned with fast-tempo Zimbabwean sungura rhythms"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "6ddc39d9a24c5a47ceccb5158be8f31a84cd21253af508e5910edbf3c9a519ce",
+  "fingerprint": "b48c8b76e2560b41282208b249f1d009ce2705cf538075c0c09ef9cfa80e070c",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +85,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: formation_and_space, what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: In what specific year did the Borrowdale dance emerge and enter the live performance repertoire of the Khiama Boyz? Evidence needed: Historical ethnomusicological studies or press interviews with Nicholas Zakaria or Alick Macheso dating the creation of the step."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +103,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact step mechanics, foot placements, and count patterns used by Khiama Boyz performers during live renditions of the Borrowdale dance? Evidence needed: Archival or contemporary video documentation of Alick Macheso, Nicholas Zakaria, or Khiama Boyz concert performances demonstrating the dance."
     ]
   },
   "id": "atlas:borrowdale-dance",
@@ -45,8 +115,27 @@
   ],
   "music_options": [],
   "name": "Borrowdale dance",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "73f338bf62b28143",
+      "next_evidence": "Archival or contemporary video documentation of Alick Macheso, Nicholas Zakaria, or Khiama Boyz concert performances demonstrating the dance.",
+      "question": "What are the exact step mechanics, foot placements, and count patterns used by Khiama Boyz performers during live renditions of the Borrowdale dance?",
+      "source": "https://en.wikipedia.org/wiki/Borrowdale_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Accurate choreographic teaching requires concrete step-by-step documentation beyond general galloping descriptions."
+    },
+    {
+      "domain": "research",
+      "id": "500805692407ede4",
+      "next_evidence": "Historical ethnomusicological studies or press interviews with Nicholas Zakaria or Alick Macheso dating the creation of the step.",
+      "question": "In what specific year did the Borrowdale dance emerge and enter the live performance repertoire of the Khiama Boyz?",
+      "source": "https://en.wikipedia.org/wiki/Borrowdale_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Chronological precision is needed to contextualize the dance within the history of Zimbabwean sungura music."
+    }
+  ],
+  "research_file": "research_results/borrowdale-dance.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +147,7 @@
   "slug": "borrowdale-dance",
   "sources": [
     "https://en.wikipedia.org/wiki/Borrowdale_dance",
-    "Source: Borrowdale dance on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Borrowdale_dance"
+    "https://www.wikidata.org/wiki/Q4946623"
   ],
   "state": "researching",
   "video_evidence": []

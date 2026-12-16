@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-16 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; notable figures; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** Encouraging folk dance master clear on rhythmic counts and spatial control.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Asymmetric Rhythm of Macedonia
 NARRATION: This is Lesnoto. Traditional; named 1939.
-ON SCREEN: Hero video, first 10 seconds (JDzXzO9JBVk)
+ON SCREEN: Hero video, first 10 seconds (t_GbfwsMRzk)
 ON SCREEN: Title card: Lesnoto · North Macedonia · Traditional; named 1939
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: Executed in an open circle or curved line moving to the right, the li
 NARRATION: The dance structure covers three measures in asymmetric 7/8 meter (divided into slow-quick-quick beats, or 3+2+2).
 NARRATION: In Measure 1, dancers step right on the right foot, cross or step the left foot in front, and pause.
 NARRATION: Watch for Leader handkerchief tricks.
-ON SCREEN: Hero video full screen, 30–45 s (JDzXzO9JBVk)
+ON SCREEN: Hero video full screen, 30–45 s (t_GbfwsMRzk)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Curved open line or circle moving to the right, led by the dancer on the far right.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -322,7 +322,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Lesnoto is performed in public gatherings, social parties, and traditional mehanas (cafés). Historically, dancers wore regional folk attire appropriate to their villages. The physical line relies on specific contact: shoulder holds where arms extend horizontally across neighbors' shoulders, or handholds maintained at shoulder height.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'JDzXzO9JBVk', 'checked_by_vision_model': False, 'title': None}
+Hero video: {'youtube_id': 't_GbfwsMRzk', 'checked_by_vision_model': True, 'title': 'Lesnoto (Instruction)'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Open curved line of dancers moving collectively to the right., Hands joined in a prominent W-shape at shoulder height., Handkerchief held high by the line leader.
@@ -332,9 +332,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 339 tutorial(s) of the folk-circle family studied · videos studied: 339
+Source: 364 tutorial(s) of the folk-circle family studied · videos studied: 364
 Counting: count the 7/8 (3+2+2), accelerating to 7/16 bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; let's go; step kick step kick; putar; hop back; un dos tres; 1 2 3 4 5 6; step together step
+Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; 1 2 3 4 5 6; step kick step kick; hop back; un dos tres; let's go; putar; adentro
 
 Sources (3): https://en.wikipedia.org/wiki/Lesnoto; https://www.wikidata.org/wiki/Q3236733; https://fr.wikipedia.org/wiki/Lesnoto

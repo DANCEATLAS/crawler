@@ -123,7 +123,7 @@ NARRATION: Step 1: Shimmy: alternate shoulders quickly while keeping body still
 NARRATION: Step 2: Charleston step: toes-in, heels-out twisting footwork
 NARRATION: Footwork from the sources: parallel foot positions, twisting and stepping with syncopated timing
 NARRATION: Drill: Shimmy shoulder alternations
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -197,7 +197,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Contractions: engage abdominal muscles to shape torso
 NARRATION: Drill: Contractions and releases
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -273,7 +273,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Torso isolations: move upper body independently from legs
 NARRATION: Step 2: Contractions: engage abdominal muscles to shape torso
 NARRATION: Drill: Dynamic floor work
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -348,8 +348,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 5-6-7-8
-Demonstration: views used by most teachers: front, back, side; tempo progression: full
-Cues: straight down; straight back up; find length in your spine; squeeze through your glute muscles; step together step; brush the foot; arms open close in a circle; don't forget to breathe; drop your shoulders; keep a flat back
-Common mistakes the studied teachers name: pitching forward during a sumo squat; leaning back during a sumo squat; crunched up back during a pyramid stretch; rounding over instead of keeping a flat back during stretches
+Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 4
+Cues: step together step; brush the foot; arms open close in a circle; straight down; straight back up; find length in your spine; squeeze through your glute muscles; lift up; keep going; don't forget to breathe; slow it down; hold it there
+Common mistakes the studied teachers name: pitching forward during a sumo squat; leaning back during a sumo squat; crunched up back during a pyramid stretch; rounding the back during a stretch; opening up to the side during a lunge
 
 Sources (5): https://en.wikipedia.org/wiki/Jazz_dance; https://www.wikidata.org/wiki/Q936055; https://es.wikipedia.org/wiki/Jazz_(baile); https://fr.wikipedia.org/wiki/Danse_jazz; https://pt.wikipedia.org/wiki/Jazz_dance

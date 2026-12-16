@@ -1,0 +1,804 @@
+{
+ "slug": "anyeint-myanmar",
+ "name": "Anyeint",
+ "pack_version": "e2",
+ "built_at": "2026-12-16T22:32:05Z",
+ "researched_at": "2026-12-16T20:18:12Z",
+ "qc_score": 9.7,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An experienced Burmese theatrical artist who demonstrates both the formal refinement of court dance postures and the sharp comedic timing of stage pwe.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Anyeint",
+   "Anyein",
+   "a-nyeint",
+   "anyeint pwe"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Anyeint",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Laughter and Grace: The Story of Anyeint",
+     "This is Anyeint. Traditional to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (SU7xASpT6m4)",
+     "Title card: Anyeint · Myanmar · Traditional to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Anyeint takes its name from a Burmese word meaning \"gentle.\" It originated as a royal court dance performed by female dancers.",
+     "After the end of the Konbaung dynasty in 1885, court performers adapted the art for the public, creating a hybrid of dance and comedy that appealed to the growing merchant class in British Burma.",
+     "The first known troupe was established in Mandalay around 1900 by comedian U Chit Phwe and dancer Ma Sein Thone."
+    ],
+    "on_screen": [
+     "Map: Myanmar · Southeast Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Anyeint is a form of *pwe* (traditional entertainment) categorized as light theatrical entertainment.",
+     "It provides popular celebration at public festivals, private sponsored events, and international diaspora gatherings.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The performance centers on the lead female dancer (anyeint minthami), who performs solo and group dances.",
+     "Her costume and physical posture mirror traditional marionette puppets.",
+     "The show begins with ancient verse recitations and a formal introductory speech (*pari kamma*), followed by introductory slapstick by male clowns (*lu shwin daw*)."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (SU7xASpT6m4)",
+     "Signature moves — MISSING",
+     "Formation: Solo female dancer centered on stage, surrounded by interacting clowns and supported by an on-stage or side male orchestra"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration",
+    "needs": [
+     "signature_moves"
+    ]
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Anyeint is accompanied by a small, all-male orchestra led by the *pattala* (xylophone).",
+     "The music supports instrumental dance numbers as well as a cappella and instrumental vocal pieces sung by the lead dancer.",
+     "Listen for the pattala.",
+     "A dynamic Burmese theatrical sound dominated by the sharp, melodic resonance of the pattala bamboo xylophone driving small ensemble instrumentation behind solo female vocals."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The costumes worn by female dancers are identical to those worn by marionettes in traditional puppet theater.",
+     "Male comedians typically wear checkered-patterned *Taungshay*-style longyi (sarongs) with loose coats, an aesthetic developed by U Po Sein.",
+     "Shows take place on stage at festivals, theatres, and community events, and are widely consumed via VCD recordings."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key historic and contemporary figures include U Chit Phwe and Ma Sein Thone (founders of the first troupe in Mandalay, c. 1900), 19th-century innovator U Po Sein, scriptwriter Maung Myat Hmaing, comedians Zarganar and Kutho, lead actresses May Than Nu and Yadana Khin, and modern troupe performers such as Ye Lay, Nay Toe, Htun Htun, and Kyaw Kyaw Bo.",
+     "Troupes originated prominently in Mandalay (such as Lamin Taya, established in the 20th century).",
+     "Anyeint developed directly from Konbaung-era Burmese royal court female dance, integrating marionette theater costume traditions, theatrical slapstick comedy, and musical accompaniment led by the pattala xylophone."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [],
+    "on_screen": [
+     "Connections — MISSING"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Enter stage following introduction by slapstick clowns",
+     "Adopt traditional marionette-inspired posture while singing or listening to musical introduction",
+     "Count it: .",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a royal Burmese court dance survived political change by transforming into a bold blend of classical dance and sharp slapstick comedy.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "the first steps of Anyeint",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: the first steps of Anyeint.",
+      "Level: beginner. Difficulty of the dance overall: advanced.",
+      "Your instructor: An experienced Burmese theatrical artist who demonstrates both the formal refinement of court dance postures and the sharp comedic timing of stage pwe."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Identical in style and aesthetic to puppets in traditional marionette theater"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Enter stage following introduction by slapstick clowns",
+      "Step 2: Adopt traditional marionette-inspired posture while singing or listening to musical introduction"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Perform solo movement sequence accompanied by pattala xylophone",
+      "Step 4: Engage in playful verbal rebuttal with clowns at the edge of the stage"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid politically sensitive topical satire or unauthorized cross-dressing routines that violate strict Myanmar Motion Picture Enterprise regulations."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the first steps of Anyeint.",
+      "Anyeint is a form of *pwe* (traditional entertainment) categorized as light theatrical entertainment.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Anyeint",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Anyeint.",
+      "Level: intermediate. Difficulty of the dance overall: advanced.",
+      "Your instructor: An experienced Burmese theatrical artist who demonstrates both the formal refinement of court dance postures and the sharp comedic timing of stage pwe."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Identical in style and aesthetic to puppets in traditional marionette theater"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Exit stage for costume change during clown slapstick interlude"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3,
+     "needs": [
+      "signature moves"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid politically sensitive topical satire or unauthorized cross-dressing routines that violate strict Myanmar Motion Picture Enterprise regulations."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Solo female dancer centered on stage, surrounded by interacting clowns and supported by an on-stage or side male orchestra"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Anyeint.",
+      "Key historic and contemporary figures include U Chit Phwe and Ma Sein Thone (founders of the first troupe in Mandalay, c. 1900), 19th-century innovator U Po Sein, scriptwriter Maung Myat Hmaing, comedians Zarganar and Kutho, lead actresses May Than Nu and Yadana Khin, and modern troupe performers such as Ye Lay, Nay Toe, Htun Htun, and Kyaw Kyaw Bo.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Anyeint",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Anyeint.",
+      "Level: advanced. Difficulty of the dance overall: advanced.",
+      "Your instructor: An experienced Burmese theatrical artist who demonstrates both the formal refinement of court dance postures and the sharp comedic timing of stage pwe."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Identical in style and aesthetic to puppets in traditional marionette theater"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Engage in playful verbal rebuttal with clowns at the edge of the stage",
+      "Step 2: Exit stage for costume change during clown slapstick interlude"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3,
+     "needs": [
+      "signature moves"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid politically sensitive topical satire or unauthorized cross-dressing routines that violate strict Myanmar Motion Picture Enterprise regulations."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Solo female dancer centered on stage, surrounded by interacting clowns and supported by an on-stage or side male orchestra"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Anyeint.",
+      "Anyeint developed directly from Konbaung-era Burmese royal court female dance, integrating marionette theater costume traditions, theatrical slapstick comedy, and musical accompaniment led by the pattala xylophone.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [
+   "pattala"
+  ],
+  "vocal_style": "Lead dancer sings either a cappella or accompanied by instrumental music",
+  "musical_form": "Alternating instrumental dance pieces, vocal songs, and dramatic musical cues during comedy skits",
+  "mood": [
+   "lively",
+   "theatrical",
+   "playful",
+   "light"
+  ],
+  "sound_description": "A dynamic Burmese theatrical sound dominated by the sharp, melodic resonance of the pattala bamboo xylophone driving small ensemble instrumentation behind solo female vocals.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Anyeint (Myanmar). Instruments: pattala. Vocal style: Lead dancer sings either a cappella or accompanied by instrumental music. Form: Alternating instrumental dance pieces, vocal songs, and dramatic musical cues during comedy skits. Mood: lively, theatrical, playful, light. It should sound like this: A dynamic Burmese theatrical sound dominated by the sharp, melodic resonance of the pattala bamboo xylophone driving small ensemble instrumentation behind solo female vocals. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "SU7xASpT6m4",
+   "checked_by_vision_model": false,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "The costumes worn by female dancers are identical to those worn by marionettes in traditional puppet theater. Male comedians typically wear checkered-patterned *Taungshay*-style longyi (sarongs) with loose coats, an aesthetic developed by U Po Sein. Shows take place on stage at festivals, theatres, and community events, and are widely consumed via VCD recordings.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AEternal_Rose_Anyient.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Eternal_Rose_Anyient.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Eternal_Rose_Anyient.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "wimcp / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AEternal_Rose_Anyient.jpg",
+    "description": "Eternal Rose Group entertaining as comedians in cultural dance show held in Singapore"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Pattala bamboo xylophone keys and mallets",
+   "Marionette-inspired silk costumes and elaborate headpieces",
+   "Checkered Taungshay longyi sarongs worn by comedians"
+  ],
+  "costume_notes": "The costumes worn by female dancers are identical to those worn by marionettes in traditional puppet theater. Male comedians typically wear checkered-patterned *Taungshay*-style longyi (sarongs) with loose coats, an aesthetic developed by U Po Sein. Shows take place on stage at festivals, theatres, and community events, and are widely consumed via VCD recordings.",
+  "setting_notes": "Anyeint is a form of *pwe* (traditional entertainment) categorized as light theatrical entertainment. It provides popular celebration at public festivals, private sponsored events, and international diaspora gatherings.",
+  "map": {
+   "country": "Myanmar",
+   "region": "Southeast Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "364 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 364,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3",
+   "1-2-3-4-5-6-7-8",
+   "1 2 3 4",
+   "5-6-7-8",
+   "1 2 3 4 5 6",
+   "step kick step kick",
+   "hop back",
+   "un dos tres",
+   "let's go",
+   "putar",
+   "adentro"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "the hero video's vision check",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "signature moves",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Anyeint",
+  "https://www.wikidata.org/wiki/Q4778246"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "b819aa5ef4f282ffc400ba0a9a0db0c1ead07d4a394f6e2d0a30b7078b45a7f0",
+ "hero_checked": "fail"
+}

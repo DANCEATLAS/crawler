@@ -2,7 +2,7 @@
  "slug": "malipenga",
  "name": "Malipenga",
  "pack_version": "e2",
- "built_at": "2026-12-16T07:15:27Z",
+ "built_at": "2026-12-16T22:32:06Z",
  "researched_at": "2026-12-15T07:04:52Z",
  "qc_score": 8.7,
  "status": "draft",
@@ -247,7 +247,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: .",
+      "Count: 1-2-3.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -266,11 +266,11 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "1-2-3",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -285,7 +285,7 @@
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "1-2-3",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -326,7 +326,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: .",
+      "Count-in: 1-2-3.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -390,7 +390,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: .",
+      "Count: 1-2-3.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -409,11 +409,11 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "1-2-3",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -428,7 +428,7 @@
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "1-2-3",
      "repetitions": 3,
      "needs": [
       "signature moves"
@@ -469,7 +469,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: .",
+      "Count-in: 1-2-3.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -532,7 +532,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: .",
+      "Count: 1-2-3.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -551,11 +551,11 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "1-2-3",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -570,7 +570,7 @@
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "1-2-3",
      "repetitions": 3,
      "needs": [
       "signature moves"
@@ -611,7 +611,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: .",
+      "Count-in: 1-2-3.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -739,41 +739,52 @@
   ]
  },
  "teaching_formula": {
-  "source": "63 tutorial(s) of the african-diaspora family studied",
-  "videos_studied": 63,
-  "counting": "",
-  "counting_basis": "missing",
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3",
+  "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → full",
-   "repetitions per step: about 4"
+   "views used by most teachers: front",
+   "tempo progression: slow → full"
   ],
   "cues": [
-   "rock step",
-   "have fun",
-   "1-2-3",
-   "bend your knees",
-   "quick quick slow",
-   "keep your legs bent",
-   "engage your glutes",
-   "hit each point",
-   "just step step steps",
-   "keep body in a vertical alignment",
-   "one two",
-   "just like that"
+   "1 2 3 go",
+   "up down down"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
    "context",
-   "full_demo",
    "breakdown",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
+   "layering",
+   "music_practice"
   ],
-  "steps_as_taught": []
+  "steps_as_taught": [
+   {
+    "name": "Leg lift",
+    "counts": "1-2-3",
+    "description": "lift left leg up and down",
+    "t": "2:25"
+   },
+   {
+    "name": "Leg lift with arm",
+    "counts": "1-2-3",
+    "description": "lift left leg up; bend one arm up and down",
+    "t": "3:08"
+   },
+   {
+    "name": "Leg lift alternating",
+    "counts": "1-2-3",
+    "description": "lift left then right leg; arms alternate going up and down",
+    "t": "3:30"
+   },
+   {
+    "name": "Pop shoulders",
+    "counts": "1-2-3",
+    "description": "left leg up and down; shoulders and arms pop up and down",
+    "t": "4:07"
+   }
+  ]
  },
  "gaps": [
   "tempo (bpm)",
@@ -797,6 +808,6 @@
  "claims_verified": 13,
  "claims": 13,
  "polished": false,
- "input_fingerprint": "7ce5d71197ac26952ef60b0cea3124955fc1717679816f124c329294b9467a1e",
+ "input_fingerprint": "b8dfef5aa9ad2822d840e0729bf849e405ba3bbeed2d9800b8290cd0359c4217",
  "hero_checked": null
 }

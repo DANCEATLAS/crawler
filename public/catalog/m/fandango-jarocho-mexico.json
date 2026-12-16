@@ -2,18 +2,18 @@
  "contract": "da_music_card_v1",
  "slug": "fandango-jarocho-mexico",
  "name": "Fandango Jarocho",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 10,
-  "missing": 19
+  "one_witness": 12,
+  "missing": 17
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
    "state": "missing",
-   "the_catalogues_were_asked": false
+   "the_catalogues_were_asked": true
   },
   "tradition": {
    "state": "one witness",
@@ -59,7 +59,13 @@
    ]
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to three or six",
+   "witnesses": [
+    "the teacher Vive el Folklore, in a filmed lesson"
+   ],
+   "count": 3,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -72,7 +78,30 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "cepillo sencillo",
+     "counts": "1-2-3",
+     "teacher": "Vive el Folklore",
+     "lesson": "vH52msavGQE"
+    },
+    {
+     "step": "cepillo doble",
+     "counts": "1-2-3",
+     "teacher": "Vive el Folklore",
+     "lesson": "vH52msavGQE"
+    },
+    {
+     "step": "carretilla",
+     "counts": "1-2",
+     "teacher": "Vive el Folklore",
+     "lesson": "vH52msavGQE"
+    }
+   ],
+   "witnesses": [
+    "the teacher Vive el Folklore, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"

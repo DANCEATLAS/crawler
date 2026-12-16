@@ -269,16 +269,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
+  "have": 9,
   "of": 15,
   "missing": [
    {
     "key": "story",
     "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
    },
    {
     "key": "posture",
@@ -289,16 +285,8 @@
     "label": "arms and hands"
    },
    {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
    },
    {
     "key": "mistakes",
@@ -307,13 +295,158 @@
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
+   "lesson_plan": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "gWBg6ZTqG6A",
+   "url": "https://www.youtube.com/watch?v=gWBg6ZTqG6A",
+   "title": "African Dancing for Kids -- Learn the Malipenga from Malawi",
+   "channel": "AllAroundThisWorld",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:07",
+     "seconds": 7,
+     "segment": "intro",
+     "note": "The teacher introduces the Malipenga dance from Malawi."
+    },
+    {
+     "t": "0:20",
+     "seconds": 20,
+     "segment": "context",
+     "note": "The teacher explains the origin of the Malipenga dance."
+    },
+    {
+     "t": "1:46",
+     "seconds": 106,
+     "segment": "other",
+     "note": "The teacher presents the lyrics of the song."
+    },
+    {
+     "t": "2:19",
+     "seconds": 139,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the dance moves, starting with the legs."
+    },
+    {
+     "t": "3:00",
+     "seconds": 180,
+     "segment": "layering",
+     "note": "The teacher adds hand movements to the leg steps."
+    },
+    {
+     "t": "4:30",
+     "seconds": 270,
+     "segment": "music_practice",
+     "note": "The teacher adds drumming and puts the steps together with the song."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Leg lift",
+     "counts": "1-2-3",
+     "description": "lift left leg up and down",
+     "t": "2:25",
+     "seconds": 145
+    },
+    {
+     "name": "Leg lift with arm",
+     "counts": "1-2-3",
+     "description": "lift left leg up; bend one arm up and down",
+     "t": "3:08",
+     "seconds": 188
+    },
+    {
+     "name": "Leg lift alternating",
+     "counts": "1-2-3",
+     "description": "lift left then right leg; arms alternate going up and down",
+     "t": "3:30",
+     "seconds": 210
+    },
+    {
+     "name": "Pop shoulders",
+     "counts": "1-2-3",
+     "description": "left leg up and down; shoulders and arms pop up and down",
+     "t": "4:07",
+     "seconds": 247
+    }
+   ],
+   "cues": [
+    "1, 2, 3, go",
+    "up, down, down"
+   ],
+   "images": [
+    "The hand movement is described as forcing the right leg to go up."
+   ],
+   "teacher_style": "The teacher provides a clear, step-by-step breakdown of the dance movements. She uses a friendly, encouraging tone and emphasizes the cultural context of the dance.",
+   "distinctive_method": "The teacher uses a combination of cultural storytelling and physical demonstration to teach the dance.",
+   "what_works": [
+    "Clear, step-by-step instructions",
+    "Repetition of the steps",
+    "Use of counting to guide the movements"
+   ],
+   "what_hinders": [
+    "The video is a bit fast-paced for beginners"
+   ],
+   "evidence": [
+    {
+     "start_s": 223,
+     "end_s": 233,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the leg lift step, lifting the left leg up.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 300,
+     "end_s": 310,
+     "topic": "movement",
+     "observation": "The teacher adds hand movements to the leg lift step.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 436,
+     "end_s": 443,
+     "topic": "movement",
+     "observation": "The teacher and the group perform the full dance sequence with drumming.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 119,
+    "to_s": 599,
+    "asked_on": "2026-12-16",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -323,6 +456,6 @@
   "polished": false,
   "file": "episodes/malipenga.json"
  },
- "fingerprint": "d4c666d02762c69c",
- "updated": "2026-12-15"
+ "fingerprint": "084413b1fcf34bd7",
+ "updated": "2026-12-16"
 }

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "dhalo",
  "name": "Dhalo",
- "state": "listed",
+ "state": "teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -12,11 +12,13 @@
   "name": "Dhalo",
   "country": "India",
   "country_code": "IN",
+  "flag_emoji": "🇮🇳",
   "region": "Goa",
+  "family": "folk-circle",
   "era": "Traditional (agrarian; centuries-old)",
-  "tagline": "Goan women's nocturnal ritual dance of protection",
-  "profile": "Dhalo is a ritual folk dance of Goa performed exclusively by women as a prayer for the protection and prosperity of their households (Wikipedia). Conducted over roughly a week in the lunar month of Pausha at the onset of winter, 12-24 women dance in two parallel rows facing each other with interlocked arms, at a slower pace than the energetic Fugdi (Wikipedia). Songs are sung in Konkani or Marathi on religious and social themes and the dance is performed at a sacred open ground called the 'mand'; on the final day women dress elaborately and draw caricatures of men (Wikipedia; Gomantak Times).",
-  "insight": "Performed by Kunbi, Bhandari, Naik, Gabit and Gaudi communities, Dhalo functions as a living archive of Goan oral tradition - its 'oviyos' preserve folklore and devotional songs, traditionally said to descend from love songs Radha sang to Krishna (Wikipedia; ItsGoa).",
+  "tagline": "Konkan women's nocturnal ritual dance of household protection",
+  "profile": "Dhalo is a ritual folk dance performed by women in Goa and the Konkan belt from Sindhudurg to Majali-Karwar. Dancing in two parallel lines called fanti, between 12 and 24 women link hands or wrap arms around each other's waists, singing Konkani or Marathi verses as they step forward and backward. The ritual unfolds over a week during the Hindu winter month of Pausha on a communal ground known as the Mand. Guided by experienced mentors, the gatherings bring together unmarried women, wives, and widows to pray for the safety and welfare of their households.",
+  "insight": "Over a week in the winter month of Pausha, 12 to 24 women form two facing lines called fanti on a sacred Mand, stepping forward and back with interlocked arms until dawn.",
   "aliases": [
    "Dhalo dance",
    "Dalo",
@@ -30,7 +32,8 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Dhalo",
-   "https://www.gomantaktimes.com/my-goa/art-culture/this-traditional-goan-dance-is-an-all-women-affair"
+   "https://www.gomantaktimes.com/my-goa/art-culture/this-traditional-goan-dance-is-an-all-women-affair",
+   "https://www.wikidata.org/wiki/Q5268801"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Dhalo",
   "wikidata_qid": "Q5268801",
@@ -38,10 +41,20 @@
   "hero_video_youtube_id": "FayxmhsUs6s",
   "lat": 15.4909,
   "lng": 73.8278,
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-16T19:41:26Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Dhalo is a ritual folk dance and seasonal festival celebrated by women across the Konkan region, stretching from Sindhudurg through Goa to Majali-Karwar. Performed primarily by women of the Kunbi, Bhandari, Nayak, Gabit, and Gawdi communities, as well as the Christian-Kunbi community, the dance serves as a collective prayer for the protection and well-being of the village and its households. The tradition is observed annually during the Hindu lunar month of Pausha at the onset of winter, typically spanning from the full moon through the sixth day of the waning moon (Krishna Paksha). The opening and closing dates of the festival are strictly governed by hereditary rights held by designated village families.\n\nThe dance takes place entirely outdoors or in open village spaces known as the Mand. A Mand is commonly situated in front of a domestic Tulsi vrindavan, inside temple precincts, or within a cleared residential courtyard. Gatherings occur nightly and are guided by elder, knowledgeable women who serve as mentors to younger participants. Ritual proceedings open with an offering to the village deity: women arrange betel leaves, betel nuts, bananas, and sweets on a plate beside a lit oil lamp. After offering collective prayers for the village's prosperity, each woman applies sandalwood paste to her forehead, adorns her hair with locally harvested flowers such as Surangi, Onval, Aboli, Mogra, or Chafa, and proceeds to the Mand. Unmarried women, married women, and widows join the circle without distinction, standing side by side through the nocturnal vigils.\n\nTechnically, Dhalo is executed by twelve to twenty-four women arranged into two parallel rows that face one another, called fanti. The dancers link their formation by holding hands or placing their arms around one another's waists, locking the line into a single cohesive front. The fundamental movement consists of moving forward toward the facing row and retreating backward, coordinated with call-and-response singing. In contrast to the fast-paced, breathless spinning of Fugdi, Dhalo is danced at a deliberate, slower pace that allows singers to deliver lengthy poetic narratives without losing breath.\n\nThe vocal repertoire is sung primarily in the Konkani or Marathi languages. Historically, the verses centered on religious and social themes, particularly devotional narratives celebrating Radha and Krishna, as well as episodes drawn from the Ramayana and Mahabharata. Over generations, the repertoire has incorporated wider social themes and contemporary popular melodies, including songs influenced by Marathi and Hindi cinema. No external accompaniment is required; the rhythm of the performance is generated through the unison step and voices of the two alternating rows.\n\nThe final night of the festival is regarded as its culmination. On this concluding evening, celebrations persist through the night until dawn. Participants dress in elaborate attire and engage in satirical roleplay, drawing caricatures of men to conclude the nocturnal gatherings. The festival ends at daybreak with the formal distribution of consecrated food offerings, a concluding performance of the dance, and the thorough communal sweeping and cleaning of the sacred Mand ground.",
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "Conducted on a consecrated Mand ground before a Tulsi vrindavan or temple precinct with preliminary offerings to the village deity. The opening and closing are controlled by hereditary family rights.",
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -54,58 +67,150 @@
    "fugdi-goa"
   ]
  },
- "performances": [
-  {
-   "youtube_id": "FayxmhsUs6s",
-   "url": "https://www.youtube.com/watch?v=FayxmhsUs6s",
-   "analysed_on": "2026-11-26",
-   "observation": {
-    "setting": "Outdoor dirt courtyard surrounded by lush green foliage and trees, near a decorated tulsi vrindavan shrine in Goa",
-    "dancers": "A group of women dancers in two facing lines, joined by other women standing nearby and male musicians in the background",
-    "formation_and_space": "Two parallel lines of women facing each other, later forming a large circle moving counterclockwise",
-    "posture": "Upright torso with soft knees, bending forward from the waist during bowing movements",
-    "footwork": "Stepping side to side, stepping in place, gentle marching on the beat with barefoot steps",
-    "arms_and_hands": "Arms held akimbo (hands on hips) or arms linked around each other's waists, occasionally hands raised or clasped",
-    "hips_and_torso": "Torso bends forward from the waist during group bows; otherwise held upright with minimal hip isolation",
-    "partnering": "Dancers hold hands or link arms/waists in lines and circles",
-    "levels_jumps_turns": "Low level changes through bowing/bending forward; stepping turns within the circle formation",
-    "costume_and_props": "Traditional colorful silk sarees (nauvari style in various colors like pink, green, yellow, blue, purple) with braided hair decorated with flowers and gold jewelry",
-    "cannot_infer": "Low video resolution and camera angles make exact foot articulation and weight transfer details difficult to observe clearly",
-    "music_heard": {
-     "instruments": [
-      "keyboard",
-      "ghatam",
-      "dholak"
-     ],
-     "vocals": "call and response",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 113,
-      "end_s": 116,
-      "what": "Dancers in two lines step toward each other and bow forward from the waist"
-     },
-     {
-      "start_s": 150,
-      "end_s": 155,
-      "what": "Dancers in lines step sideways in unison, maintaining linked waists"
-     },
-     {
-      "start_s": 221,
-      "end_s": 224,
-      "what": "Facing lines bow deeply toward one another in rhythm with the music"
-     }
-    ]
+ "profile": {
+  "sections": {
+   "origins_and_history": "Dhalo originated as an agrarian winter ritual across the Konkan coast, encompassing Goa, Sindhudurg, and Majali-Karwar. Performed by women from the Kunbi, Bhandari, Nayak, Gabit, and Gawdi communities, as well as the Christian-Kunbi community, the ritual functions as an invocation for domestic and village protection. The schedule is rooted in the Hindu lunar calendar, commencing on the full moon of Pausha and continuing through the sixth day of the waning moon, with hereditary village families holding the traditional rights to initiate and conclude the ceremonies.",
+   "how_it_is_danced": "The dance is performed by 12 to 24 women organized into two parallel rows facing each other, termed fanti. Participants bind their line by holding hands or resting arms around adjacent partners' waists. The rows step forward toward one another and retreat backward in synchronized cadence while singing. Dhalo is sustained at a measured, slower pace compared to the rapid tempo of Fugdi, maintaining an even rhythm suitable for continuous narrative singing through the night.",
+   "music_and_instruments": "Music in Dhalo is entirely vocal, carried by the dancers themselves in Konkani or Marathi. The songs traditionally narrate themes of Radha and Krishna, along with stories from the Ramayana and the Mahabharata, alongside newer songs influenced by Marathi and Hindi cinema. No musical instruments are specified in historical practice, the music relying on the interlocking voices of the two rows.",
+   "costume_and_setting": "Performances take place in the Mand, an open ground positioned before a Tulsi vrindavan, in temple courtyards, or on cleared domestic grounds. Dancers apply sandalwood paste to their foreheads and decorate their hair with fragrant blossoms including Surangi, Onval, Aboli, Mogra, and Chafa. On the final night, women dress up in elaborate clothing and sketch caricatures of men as part of dawn rituals before the Mand is swept clean.",
+   "occasions_and_meaning": "Held over the course of one week in the winter month of Pausha, Dhalo is an annual women's prayer of protection for their families and villages. It unites unmarried girls, married women, and widows in equal participation. Rituals begin with an offering plate bearing betel leaves, betel nuts, sweets, bananas, and a lit lamp presented to the local deity, followed by nightly dances that culminate at dawn on the final night.",
+   "notable_figures": "Dhalo is maintained collectively by community elders rather than individual choreographers; experienced women act as mentors to guide the nightly rituals and song delivery. Dhalo was selected for presentation representing Goan folk traditions at the national folk dance festival in New Delhi.",
+   "regional_variants": "The dance extends across the Konkan belt from Sindhudurg in Maharashtra to Majali-Karwar in Karnataka. Regional expressions vary across agrarian and coastal castes—such as the Kunbi, Bhandari, Nayak, Gabit, and Gawdi—and include observances by the Goan Christian-Kunbi community.",
+   "lineage": "Dhalo belongs to the Goan and Konkani folk ritual complex, distinct from faster circle games such as Fugdi, while sharing common regional staging sites at the village Mand and repertory ties to Konkan agrarian life."
+  },
+  "claims": [
+   {
+    "text": "Dhalo is a ritual folk dance form originating from Goa, India, performed by women as a prayer for household protection.",
+    "source": "https://en.wikipedia.org/wiki/Dhalo"
    },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
+   {
+    "text": "The songs accompanying the dance are sung in Konkani or Marathi and center on religious and social themes.",
+    "source": "https://en.wikipedia.org/wiki/Dhalo"
+   },
+   {
+    "text": "Dhalo takes place over a week during the winter month of Pausha, and concludes with women dressing up and drawing caricatures of men.",
+    "source": "https://en.wikipedia.org/wiki/Dhalo"
+   },
+   {
+    "text": "The dance spans from Sindhudurg to Majali-Karwar and is danced by Kunbi, Bhandari, Nayak, Gabit, and Gawdi women.",
+    "source": "https://en.wikipedia.org/wiki/Dhalo"
+   },
+   {
+    "text": "Gatherings take place in an open space called the Mand, in front of a Tulsi vrindavan or temple.",
+    "source": "https://en.wikipedia.org/wiki/Dhalo"
+   },
+   {
+    "text": "Participants decorate their hair with specific flowers and include unmarried women, married women, and widows led by mentors.",
+    "source": "https://en.wikipedia.org/wiki/Dhalo"
+   },
+   {
+    "text": "Between 12 and 24 women dance in two facing parallel rows with interlocked arms at a slower pace than Fugdi.",
+    "source": "https://en.wikipedia.org/wiki/Dhalo"
+   },
+   {
+    "text": "The festival runs from the Pausha full moon to the sixth day of the waning moon under hereditary family rights.",
+    "source": "https://en.wikipedia.org/wiki/Dhalo"
+   },
+   {
+    "text": "Participants form rows called fanti and hold hands or wrap arms around waists while moving forward and backward.",
+    "source": "https://en.wikipedia.org/wiki/Dhalo"
+   },
+   {
+    "text": "The festival is also celebrated by the Christian-Kunbi community.",
+    "source": "https://en.wikipedia.org/wiki/Dhalo"
    }
+  ],
+  "citation": {
+   "claims": 10,
+   "supported": 10,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Exact musical tempo (BPM) and metrical signatures are not specified in the sources.",
+   "Specific named footwork patterns beyond forward and backward walking are not detailed in the sources.",
+   "Commercial or field sound recording albums are not documented in the sources."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "Measured walking pulse sustained by antiphonal singing",
+   "instruments": [],
+   "vocal_style": "Antiphonal call-and-response group singing in Konkani and Marathi",
+   "musical_form": "Strophic call-and-response between two parallel facing lines",
+   "mood_keywords": [
+    "devotional",
+    "nocturnal",
+    "solemn",
+    "steady",
+    "communal"
+   ],
+   "reference_recordings": [],
+   "sound_description": "Unaccompanied female voices singing responsively in Konkani or Marathi across two lines, delivering devotional stories of Radha and Krishna at a measured, unhurried tempo."
+  },
+  "episode_brief": {
+   "title_hook": "The Winter Lines of the Mand",
+   "logline": "Under the Pausha moon, Goan women link arms in facing rows to shield their homes through a week of nocturnal song and ritual dance.",
+   "beats": [
+    "Gathering at the Mand: Women place betel leaves, bananas, and a lit lamp before the deity and apply sandalwood paste.",
+    "Adorning the hair: Elder mentors guide participants as they pin Surangi and Mogra flowers into their hair.",
+    "Forming the fanti: Two rows of twelve women lock arms around waists, establishing the facing line.",
+    "The slow advance: The lines move forward and backward across the ground, singing verses of Radha and Krishna.",
+    "The final vigil: On the last night, the women dance until daybreak, don elaborate costumes, and sweep the Mand clean."
+   ],
+   "visual_motifs": [
+    "A lit brass oil lamp surrounded by betel leaves and yellow bananas",
+    "Hair adorned with fresh Mogra and Aboli blossoms",
+    "Two neat, interlocked rows of women stepping forward across a clean earthen Mand",
+    "Morning light breaking over the cleared village courtyard at the close of the festival"
+   ],
+   "music_cue": "Unaccompanied, resonant Konkani call-and-response vocal verse delivered in measured walking tempo."
+  },
+  "connections": [
+   {
+    "name": "Fugdi",
+    "relation": "sibling",
+    "note": "Both are Goan women's folk dances, but Dhalo proceeds at a distinctly slower tempo with interlocked rows rather than fast circular spins."
+   },
+   {
+    "name": "Kunbi dance",
+    "relation": "sibling",
+    "note": "Practiced by the same agrarian Kunbi and Christian-Kunbi communities in Goa."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "researched_at": "2026-12-16T19:41:26Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 5,
+  "of": 6,
+  "missing": [
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ],
+  "via": {
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
   }
- ],
- "fingerprint": "e970db9f7fb3278f",
+ },
+ "teaching_withheld": "Conducted on a consecrated Mand ground before a Tulsi vrindavan or temple precinct with preliminary offerings to the village deity. The opening and closing are controlled by hereditary family rights.",
+ "episodes": {
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 6,
+  "runtime_min": 9,
+  "polished": false,
+  "file": "episodes/dhalo.json"
+ },
+ "fingerprint": "502fcf1eba760019",
  "updated": "2026-12-16"
 }

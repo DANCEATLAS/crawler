@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-16 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed reference footage; the how-it-is-danced section; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; the how-it-is-danced section
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic Northeastern Chinese folk performer skilled in prop twirling and quyi comedy timing.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Spinning Red Handkerchiefs of Liaoning
 NARRATION: This is Er ren zhuan. 18th century to present.
-ON SCREEN: Hero video, first 10 seconds (MQSWGYDXxKo)
+ON SCREEN: Hero video, first 10 seconds (CGtWrNjNC3E)
 ON SCREEN: Title card: Er ren zhuan · China · 18th century to present
 MUSIC: theme (30 s)
 
@@ -33,7 +33,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Handkerchief twirling, Fan twirling.
-ON SCREEN: Hero video full screen, 30–45 s (MQSWGYDXxKo)
+ON SCREEN: Hero video full screen, 30–45 s (CGtWrNjNC3E)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Duet performance by two actors on stage interacting with each other and the audience.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -74,7 +74,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Walking while singing and maintaining duo spatial orientation.
 NARRATION: Twirling square red handkerchiefs in continuous rotation.
-NARRATION: Count it: .
+NARRATION: Count it: 1-2-3-go.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -101,7 +101,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3-go.
 NARRATION: Rhythm pattern: Vocal melodies grounded in Northeast Chinese folk songs and quyi storytelling..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -113,15 +113,17 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Walking while singing and maintaining duo spatial orientation.
 NARRATION: Step 2: Twirling square red handkerchiefs in continuous rotation.
 NARRATION: Drill: Handkerchief wrist-rotation practice.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-go · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Opening, snapping, and manipulating folding fans in synchronization with comedic dialogue.
 NARRATION: Drill: Basic fan opening and closing dynamic.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: 1-2-3-go · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -132,12 +134,12 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: not having enough strength to keep the handkerchief spinning
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3-go.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -166,7 +168,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3-go.
 NARRATION: Rhythm pattern: Vocal melodies grounded in Northeast Chinese folk songs and quyi storytelling..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -177,9 +179,10 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Walking while singing and maintaining duo spatial orientation.
 NARRATION: Step 2: Twirling square red handkerchiefs in continuous rotation.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-go · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Opening, snapping, and manipulating folding fans in synchronization with comedic dialogue.
@@ -188,6 +191,7 @@ NARRATION: Fan twirling: Manipulating and spinning folding fans during character
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-go · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -198,12 +202,12 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: not having enough strength to keep the handkerchief spinning
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3-go.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Duet performance by two actors on stage interacting with each other and the audience.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -232,7 +236,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3-go.
 NARRATION: Rhythm pattern: Vocal melodies grounded in Northeast Chinese folk songs and quyi storytelling..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -243,9 +247,10 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Twirling square red handkerchiefs in continuous rotation.
 NARRATION: Step 2: Opening, snapping, and manipulating folding fans in synchronization with comedic dialogue.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-go · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Handkerchief twirling: Continuous rotation and manipulation of a square red handkerchief while singing or speaking.
@@ -253,6 +258,7 @@ NARRATION: Fan twirling: Manipulating and spinning folding fans during character
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-go · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -263,12 +269,12 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: not having enough strength to keep the handkerchief spinning
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3-go.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Duet performance by two actors on stage interacting with each other and the audience.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -295,7 +301,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Performers utilize specific hand props, primarily square-shaped red handkerchiefs and folding fans. Historically performed in rural off-season settings and urban teahouses, modern performances take place on theatrical stages, art troupe venues, and cultural congresses.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'MQSWGYDXxKo', 'checked_by_vision_model': False, 'title': '《磕儿》｜广场舞音乐｜经典中文歌曲｜Cheers & Chats｜纪伟版｜帅哥跳舞｜韩老弟 子鱼 孟涛｜梦想舞团｜Chinese Dance 特效混剪'}
+Hero video: {'youtube_id': 'CGtWrNjNC3E', 'checked_by_vision_model': True, 'title': '魏三何晓影精彩演唱东北二人转《杨姑娘》'}
 Images: 4 licensed — 张元柏 / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); lienyuan lee / Wikimedia Commons / CC BY 3.0 (CC BY 3.0); lienyuan lee / Wikimedia Commons / CC BY 3.0 (CC BY 3.0); lienyuan lee / Wikimedia Commons / CC BY 3.0 (CC BY 3.0)
 Footage: MISSING
 Motifs: Square red handkerchiefs spinning mid-air., Folding fans snapping open., Expressive duo facial interactions.
@@ -305,9 +311,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 339 tutorial(s) of the folk-circle family studied · videos studied: 339
-Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; let's go; step kick step kick; putar; hop back; un dos tres; 1 2 3 4 5 6; step together step
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-go
+Demonstration: views used by most teachers: front; tempo progression: slow
+Cues: 1-2-3-go
+Common mistakes the studied teachers name: not having enough strength to keep the handkerchief spinning
 
 Sources (3): https://en.wikipedia.org/wiki/Errenzhuan; https://www.wikidata.org/wiki/Q5384765; https://fr.wikipedia.org/wiki/Errenzhuan

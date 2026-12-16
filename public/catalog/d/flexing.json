@@ -288,12 +288,24 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "The Missing Element",
+    "url": "https://archive.org/details/ltvehny-The_Missing_Element",
+    "year": 2022,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Direct from their Guggenheim Premiere A Beatbox and Street Dance Collaboration SATURDAY, JULY 16, 7PM LTV STUDIO 3 75 INDUSTRIAL ROAD, WAINSCOTT BEATBOXING - BREAKING - FLEXN - KRUMPING plus a set by DJ FLYKAI Direct from the project’s premiere at Works & Process at the Guggenheim, The Missing Eleme",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-16T05:34:18Z",
   "qc_score": 9.85
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 10,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -301,23 +313,127 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "rhythm": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "kmqmdx3QT-U",
+   "url": "https://www.youtube.com/watch?v=kmqmdx3QT-U",
+   "title": "How to Do Bone Breaking & Flexing | Street Dance",
+   "channel": "Howcast",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "5-6-7-8",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "intro",
+     "note": "Jino Fort introduces bone breaking and flexing"
+    },
+    {
+     "t": "0:17",
+     "seconds": 17,
+     "segment": "context",
+     "note": "Teacher warns about muscle stiffness and cold weather safety"
+    },
+    {
+     "t": "0:39",
+     "seconds": 39,
+     "segment": "breakdown",
+     "note": "Demonstrating the dead arm bone break variation"
+    },
+    {
+     "t": "1:25",
+     "seconds": 85,
+     "segment": "slow_practice",
+     "note": "Practicing the dead arm with 5-6-7-8 count in"
+    },
+    {
+     "t": "1:57",
+     "seconds": 117,
+     "segment": "breakdown",
+     "note": "Demonstrating second bone break variation involving arm interlocking"
+    },
+    {
+     "t": "3:33",
+     "seconds": 213,
+     "segment": "music_practice",
+     "note": "Practicing bone breaking movements to music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Dead Arm Bone Break",
+     "counts": "5-6-7-8",
+     "description": "Place left hand on right elbow and slowly bend arm down"
+    }
+   ],
+   "cues": [
+    "Pull it down",
+    "Make sure you put it all the way back",
+    "Pull your shoulder muscle out"
+   ],
+   "images": [
+    "dead arm"
+   ],
+   "common_mistakes": [
+    "Being too muscled",
+    "Not being double jointed",
+    "Not being warmed up"
+   ],
+   "safety": [
+    "Do not do it if you are too muscled",
+    "Warm up first or you can get a cramp or hurt yourself"
+   ],
+   "teacher_style": "The instructor explains bone breaking techniques step-by-step with safety warnings, demonstrating slowly before counting through repetitions. He maintains a casual, encouraging tone while emphasizing proper form and avoiding injury.",
+   "distinctive_method": "Emphasizing physical safety and warm-up prerequisites before teaching contortion movements.",
+   "what_works": [
+    "Clear counting",
+    "Breaking down the movement step-by-step"
+   ],
+   "what_hinders": [
+    "Potential risk of injury if not warmed up"
+   ],
+   "evidence": [
+    {
+     "start_s": 12,
+     "end_s": 16,
+     "topic": "movement",
+     "observation": "Teacher demonstrates arm contortion motion in place",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "exact muscle engagement",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 56,
+     "end_s": 61,
+     "topic": "movement",
+     "observation": "Teacher shows dead arm position holding elbow",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "joint pressure degree",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -327,6 +443,6 @@
   "polished": false,
   "file": "episodes/flexing.json"
  },
- "fingerprint": "d6cd9c67e8118621",
+ "fingerprint": "5f1755d560633e5c",
  "updated": "2026-12-16"
 }

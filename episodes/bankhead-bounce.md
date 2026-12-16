@@ -311,6 +311,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 5-6-7-8 and 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: let's get started; let's pick up the speed a little bit; let's face the back; make it your own; let's go; 1 2 3 and back; 5 6 7 8; subo e deso o ombro
+Cues: let's get started; let's pick up the speed a little bit; let's face the back; make it your own; subo e deso o ombro; let's go; 1 2 3 and back; 5 6 7 8
 
 Sources (2): https://en.wikipedia.org/wiki/Bankhead_Bounce; https://www.wikidata.org/wiki/Q4856287

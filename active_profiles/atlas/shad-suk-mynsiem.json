@@ -1,13 +1,54 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "traditional Khasi instruments (not described in sources)"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "peaceful",
+        "sacred",
+        "religious"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "not described in sources",
+      "level_notes": "Technique not described in sources.",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "a76e755053e1e864de9fcfe889180f405f1755605d64a77e290b734fb468f1b4",
+  "fingerprint": "8299c0d8d8e8aeef930a5b7d4c04d84c41268153b249751897af7dac0fca0591",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +56,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
       "movement: footwork, posture, formation_and_space, what_to_avoid",
       "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific choreography patterns, footwork mechanics, and gender-differentiated roles in Shad Suk Mynsiem as documented by the Seng Khasi? Evidence needed: Consult primary ethnographies or publications issued by the Seng Khasi detailing dance procedures at Weiking Ground."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -27,7 +68,8 @@
       "language: current human review with evidence and scope",
       "rights: current human review with evidence and scope",
       "social_accessibility: current human review with evidence and scope",
-      "Declare languages, audiences, session modes and territories covered by review"
+      "Declare languages, audiences, session modes and territories covered by review",
+      "Investigate: What protocols and community permissions are required by the Seng Khasi for documenting and teaching Niam Khasi religious dances? Evidence needed: Review formal guidelines and advisories from Seng Khasi leadership regarding sacred dance representation."
     ],
     "rights": [
       "Two musically reviewed choices with composition AND recording rights for intended uses"
@@ -45,8 +87,27 @@
   ],
   "music_options": [],
   "name": "Shad Suk Mynsiem",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "18c3e26e3eededd8",
+      "next_evidence": "Consult primary ethnographies or publications issued by the Seng Khasi detailing dance procedures at Weiking Ground.",
+      "question": "What are the specific choreography patterns, footwork mechanics, and gender-differentiated roles in Shad Suk Mynsiem as documented by the Seng Khasi?",
+      "source": "https://en.wikipedia.org/wiki/Seng_Khasi_Movement",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement profile fields cannot be taught or documented without precise accounts of basic steps and choreography."
+    },
+    {
+      "domain": "review",
+      "id": "58f5239059c24e23",
+      "next_evidence": "Review formal guidelines and advisories from Seng Khasi leadership regarding sacred dance representation.",
+      "question": "What protocols and community permissions are required by the Seng Khasi for documenting and teaching Niam Khasi religious dances?",
+      "source": "https://en.wikipedia.org/wiki/Seng_Khasi_Movement",
+      "status": "candidate_unreviewed",
+      "why_needed": "Shad Suk Mynsiem is a religious dance of the indigenous Niam Khasi faith and requires community oversight."
+    }
+  ],
+  "research_file": "research_results/shad-suk-mynsiem.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +118,9 @@
   },
   "slug": "shad-suk-mynsiem",
   "sources": [
-    "https://meghalayahousedelhi.nic.in/festivals.html",
-    "https://www.sentinelassam.com/north-east-india-news/meghalaya-news/shad-suk-mynsiem-2026-thousands-celebrate-meghalayas-dance-of-the-joyful-souls-at-weiking-ground"
+    "https://en.wikipedia.org/wiki/Seng_Khasi_Movement",
+    "https://www.wikidata.org/wiki/Q116148331"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

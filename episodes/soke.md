@@ -77,7 +77,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Form a four-person vaka with two men facing two women.
 NARRATION: Stand stationary during the recited vocal stanzas.
-NARRATION: Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count it: 5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -106,7 +106,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Steady drum beat driving 4-count stick-striking refrains alternated with un-struck vocal verses..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -119,10 +119,10 @@ NARRATION: Step 1: Form a four-person vaka with two men facing two women.
 NARRATION: Step 2: Stand stationary during the recited vocal stanzas.
 NARRATION: Footwork from the sources: Transitions and turns performed on the 4th beat of each stick-striking phrase.
 NARRATION: Drill: Practice top-bottom-top stick hits on counts 1-2-3.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: On count 1 of refrain, women strike right stick to the top of the man's long stick.
@@ -130,7 +130,7 @@ NARRATION: Step 4: On count 2, women strike left stick to the bottom of the man'
 NARRATION: Drill: Practice turning on count 4 to reset position.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -142,13 +142,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid misaligned stick strikes to ensure safety during rapid four-beat contact patterns.
+NARRATION: Teachers of this dance warn against: the group is doing three rotations instead of two
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Performers sit in facing pairs, using shortened sticks to tap counts 1-3 on partner's stick and resting on count 4. · For children: Play 'Boat Captain' where four-child vaka teams try to complete 4 consecutive striking rounds without dropping rhythm.
 MUSIC: silence
 OPTIONS: Seated or supported option: Performers sit in facing pairs, using shortened sticks to tap counts 1-3 on partner's stick and resting on count 4. · For children: Play 'Boat Captain' where four-child vaka teams try to complete 4 consecutive striking rounds without dropping rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -179,7 +180,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Steady drum beat driving 4-count stick-striking refrains alternated with un-struck vocal verses..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -191,10 +192,10 @@ NEEDS: tempo
 NARRATION: Step 1: On count 3, women strike right stick back to the top of the man's long stick.
 NARRATION: Step 2: On count 4, execute a quarter turn to transition to the next stick interaction.
 NARRATION: Drill: Perform diagonal stick strikes across the vaka.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Eke nou: Short stick dance where each four-person vaka interacts strictly within its own group.
@@ -203,7 +204,7 @@ NARRATION: Drill: Coordinate male shield holds with female double-stick hits.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -215,13 +216,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid misaligned stick strikes to ensure safety during rapid four-beat contact patterns.
+NARRATION: Teachers of this dance warn against: the group is doing three rotations instead of two
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Performers sit in facing pairs, using shortened sticks to tap counts 1-3 on partner's stick and resting on count 4. · For children: Play 'Boat Captain' where four-child vaka teams try to complete 4 consecutive striking rounds without dropping rhythm.
 MUSIC: silence
 OPTIONS: Seated or supported option: Performers sit in facing pairs, using shortened sticks to tap counts 1-3 on partner's stick and resting on count 4. · For children: Play 'Boat Captain' where four-child vaka teams try to complete 4 consecutive striking rounds without dropping rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Vaka (boat) units of 4 dancers in rows; Eke nou stays within unit, Eke loa exchanges rows.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -252,7 +254,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Steady drum beat driving 4-count stick-striking refrains alternated with un-struck vocal verses..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -264,10 +266,10 @@ NEEDS: tempo
 NARRATION: Step 1: On count 3, women strike right stick back to the top of the man's long stick.
 NARRATION: Step 2: On count 4, execute a quarter turn to transition to the next stick interaction.
 NARRATION: Drill: Execute front-to-back row shifts on beat 4 during continuous chanting.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Eke nou: Short stick dance where each four-person vaka interacts strictly within its own group.
@@ -275,7 +277,7 @@ NARRATION: Eke loa: Long stick dance where four-person boats exchange row positi
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -287,13 +289,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid misaligned stick strikes to ensure safety during rapid four-beat contact patterns.
+NARRATION: Teachers of this dance warn against: the group is doing three rotations instead of two
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Performers sit in facing pairs, using shortened sticks to tap counts 1-3 on partner's stick and resting on count 4. · For children: Play 'Boat Captain' where four-child vaka teams try to complete 4 consecutive striking rounds without dropping rhythm.
 MUSIC: silence
 OPTIONS: Seated or supported option: Performers sit in facing pairs, using shortened sticks to tap counts 1-3 on partner's stick and resting on count 4. · For children: Play 'Boat Captain' where four-child vaka teams try to complete 4 consecutive striking rounds without dropping rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Vaka (boat) units of 4 dancers in rows; Eke nou stays within unit, Eke loa exchanges rows.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -330,9 +333,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 339 tutorial(s) of the folk-circle family studied · videos studied: 339
-Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; let's go; step kick step kick; putar; hop back; un dos tres; 1 2 3 4 5 6; step together step
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 5-6-7-8
+Demonstration: views used by most teachers: front; tempo progression: full
+Cues: so-ke; ka-we-ke-se-ke-yo
+Common mistakes the studied teachers name: the group is doing three rotations instead of two
 
 Sources (2): https://en.wikipedia.org/wiki/Soke_(dance); https://www.wikidata.org/wiki/Q7555085

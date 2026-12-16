@@ -5,8 +5,8 @@
  "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 9,
-  "one_witness": 10,
+  "held": 12,
+  "one_witness": 7,
   "missing": 10
  },
  "a_first_piece_could_be_asked_for": false,
@@ -64,10 +64,11 @@
    ]
   },
   "counted": {
-   "state": "one witness",
+   "state": "held",
    "value": "teachers count it aloud to two, four or eight",
    "witnesses": [
-    "the teacher Helen Wang Tango, in a filmed lesson"
+    "the teacher Helen Wang Tango, in a filmed lesson",
+    "the teacher MIRIAM LEONARDO Tango, in a filmed lesson"
    ],
    "count": 8,
    "say_otherwise": 0
@@ -83,7 +84,7 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
      "step": "side step",
@@ -108,10 +109,23 @@
      "counts": "1-8",
      "teacher": "Helen Wang Tango",
      "lesson": "qrdE4jqXq_k"
+    },
+    {
+     "step": "Basic Step",
+     "counts": "1-8",
+     "teacher": "MIRIAM LEONARDO Tango",
+     "lesson": "yepuyZCijKY"
+    },
+    {
+     "step": "Ocho Cortado",
+     "counts": "quick-quick-slow",
+     "teacher": "MIRIAM LEONARDO Tango",
+     "lesson": "yepuyZCijKY"
     }
    ],
    "witnesses": [
-    "the teacher Helen Wang Tango, in a filmed lesson"
+    "the teacher Helen Wang Tango, in a filmed lesson",
+    "the teacher MIRIAM LEONARDO Tango, in a filmed lesson"
    ]
   },
   "beat_grids": {
@@ -592,14 +606,26 @@
  },
  "teaching": {
   "calls": {
-   "state": "one witness",
+   "state": "held",
    "value": [
+    {
+     "call": "side step",
+     "teachers": 2
+    },
+    {
+     "call": "change weight",
+     "teachers": 1
+    },
     {
      "call": "collect your legs",
      "teachers": 1
     },
     {
-     "call": "side step",
+     "call": "cross",
+     "teachers": 1
+    },
+    {
+     "call": "fit together",
      "teachers": 1
     },
     {
@@ -622,6 +648,7 @@
   "by_measure": {
    "state": "held",
    "value": [
+    "it is counted as teachers count the dance",
     "major or minor as the style's recordings are",
     "its length is that of real pieces"
    ],
@@ -640,5 +667,5 @@
   "the_tradition_is_named": "Argentina, South America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-16"
 }

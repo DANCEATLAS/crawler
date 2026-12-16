@@ -1,0 +1,439 @@
+{
+ "slug": "mevlevi-sema",
+ "name": "Mevlevi Sema Ceremony",
+ "pack_version": "e2",
+ "built_at": "2026-12-16T22:32:06Z",
+ "researched_at": "2026-12-16T20:23:23Z",
+ "qc_score": 9.85,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "Reverent, calm documentary narrator presenting historical and spiritual context without exoticism.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Mevlevi Sema Ceremony",
+   "Sema",
+   "Whirling Dervishes",
+   "Mevlevi ayin",
+   "Semazen ceremony"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Mevlevi Sema Ceremony",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Sacred Orbit of Konya",
+     "This is Mevlevi Sema Ceremony. 13th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (hkuimX1bh6g)",
+     "Title card: Mevlevi Sema Ceremony · Turkiye · 13th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The Mevlevi Order was founded after the death of Jalaluddin Muhammad Balkhi Rumi in 1273 in Konya by his son Sultan Veled and Husam al-Din Chalabi.",
+     "Though popular stories trace Rumi's whirling to the beating hammers of goldsmiths in Konya's bazaar, scholars note whirling was practiced among earlier Sufis.",
+     "The order expanded significantly throughout the Ottoman Empire, enjoying royal patronage and opening 114 lodges."
+    ],
+    "on_screen": [
+     "Map: Turkiye · Middle East",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The Sema is a formal act of worship and spiritual ascent rather than a theatrical performance.",
+     "Its central annual occasion is Seb-i Arus ('Nuptial Night'), held in Konya to mark Rumi's death anniversary as his marriage to God.",
+     "The four Selams represent distinct stages: awareness of divine truth, rapture at creation's splendour, annihilation of self into love, and returning to serve creation as a servant of God.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Istanbul Whirling Dervishes.webm (https://upload.wikimedia.org/wikipedia/commons/4/4f/Istanbul_Whirling_Dervishes.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The semazen begins by casting off a black cloak (hırka) symbolizing death and the grave.",
+     "The dancer rotates on the left foot in short twists while using the right foot to drive the body counter-clockwise around the left foot axis.",
+     "The eyes are kept open but unfocused so images flow together.",
+     "Watch for Whirling (Sema), Devr-i Veled Walk."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (hkuimX1bh6g)",
+     "Captions name each signature move as it appears",
+     "Formation: Individual semazens moving in circular pathways around the central shaikh within the semahane hall."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The Sema is accompanied by a specific musical repertoire known as ayin.",
+     "The performance features at least one singer, the ney (end-blown reed flute), kudüm (kettledrums), and cymbals.",
+     "Listen for the ney, kudüm, cymbals, vocals.",
+     "The pulse is Four distinct movement sections (Selams) with varying traditional Turkish classical structures.",
+     "A sacred Turkish Sufi musical suite characterized by the breathy, contemplative tones of the ney flute, steady background pulse of kettledrums and cymbals, and solemn vocal chants."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Rhythmic driving patterns played on kudüm (kettledrums) and cymbals guiding the peshrev walk and selams"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Semazens wear a tall brown felt hat called a sikke, representing the tombstone and the death of the ego.",
+     "They enter wearing a heavy black cloak (hırka), which represents the grave.",
+     "Beneath the cloak, they wear a white jacket (destegül) and a wide, long white skirt (tennûre), both symbolizing resurrection."
+    ],
+    "on_screen": [
+     "Image gallery: 5 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key historic figures include Rumi, his mentor Shams of Tabriz, his son Sultan Veled, and Husam al-Din Chalabi.",
+     "Classical Ottoman Mevlevi composers include Ismail Dede and Mustafa Itri.",
+     "Historically, Mevlevi lodges spread across Ottoman territories including Istanbul, the Balkans, Syria, Egypt, and Jerusalem.",
+     "Originating from 13th-century Persian Sufi mysticism and Central Asian spiritual traditions, the formal Mevlevi ritual structure was organized by Sultan Veled and passed down through direct generations of Rumi's male descendants (the Çelebis)."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Mevlevi Sema Ceremony is parent of Dhikr: Whirling during Sema is an embodied form of Sufi dhikr (remembrance of God)."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "The Sema is a sacred Sufi act of worship and spiritual discipline. Outsiders attending or viewing must treat it as prayer rather than entertainment or commercial show."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover the 750-year-old Sufi ceremony where sacred geometry, sacred reed music, and ecstatic spinning converge into a meditation on love.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "Four distinct movement sections (Selams) with varying traditional Turkish classical structures",
+  "rhythm_pattern": "Rhythmic driving patterns played on kudüm (kettledrums) and cymbals guiding the peshrev walk and selams",
+  "instruments": [
+   "ney",
+   "kudüm",
+   "cymbals",
+   "vocals"
+  ],
+  "vocal_style": "Solo vocal eulogy (Naat) and traditional Mevlevi choir singing ayin compositions",
+  "musical_form": "Naat-i Sharif followed by ney taksim, Devr-i Veled peshrev, four distinct Selam movements, and Quranic recitation",
+  "mood": [
+   "devotional",
+   "sacred",
+   "transcendent",
+   "meditative"
+  ],
+  "sound_description": "A sacred Turkish Sufi musical suite characterized by the breathy, contemplative tones of the ney flute, steady background pulse of kettledrums and cymbals, and solemn vocal chants.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Mevlevi Sema Ceremony (Turkiye). Meter Four distinct movement sections (Selams) with varying traditional Turkish classical structures. Rhythm pattern: Rhythmic driving patterns played on kudüm (kettledrums) and cymbals guiding the peshrev walk and selams. Instruments: ney, kudüm, cymbals, vocals. Vocal style: Solo vocal eulogy (Naat) and traditional Mevlevi choir singing ayin compositions. Form: Naat-i Sharif followed by ney taksim, Devr-i Veled peshrev, four distinct Selam movements, and Quranic recitation. Mood: devotional, sacred, transcendent, meditative. It should sound like this: A sacred Turkish Sufi musical suite characterized by the breathy, contemplative tones of the ney flute, steady background pulse of kettledrums and cymbals, and solemn vocal chants. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "hkuimX1bh6g",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Semazens wear a tall brown felt hat called a sikke, representing the tombstone and the death of the ego. They enter wearing a heavy black cloak (hırka), which represents the grave. Beneath the cloak, they wear a white jacket (destegül) and a wide, long white skirt (tennûre), both symbolizing resurrection. The ceremony takes place in a semahane (ritual hall), traditionally designed for circular movement around the central shaikh.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AMevlanaMuseum.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AMevlana_ziyareti_Mustafa_Pa%C5%9Fa.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AWhirling_Dervishes_at_Hodjapasha.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/MevlanaMuseum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/MevlanaMuseum.jpg/1280px-MevlanaMuseum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Niels Elgaard Larsen / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMevlanaMuseum.jpg",
+    "description": "Mevlana museum, Konya, Turkey"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Mevlana_ziyareti_Mustafa_Pa%C5%9Fa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Mevlana_ziyareti_Mustafa_Pa%C5%9Fa.jpg/1280px-Mevlana_ziyareti_Mustafa_Pa%C5%9Fa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Gelibolulu Mustafa Ali / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMevlana_ziyareti_Mustafa_Pa%C5%9Fa.jpg",
+    "description": "* \"The Ottoman statesman and commander Serdar Lala Mustafa Paşa (c. 1500-1580) visiting the Mevlânâ Tomb in Konya in 1582. In the foreground dervishes whirling accompanied by an ensemble consisting of two neys, a kudüm, and a def (right). Topkapı Sarayı Museum, Istanbul. H. 1230, folio 121a. Nusretnâme. Topkapı Sarayı Museum, Istanbul. H. 1365, folio 36a.\" The Ottoman Tanbûr: The Long-Necked Lute "
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Whirling_Dervishes_at_Hodjapasha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Whirling_Dervishes_at_Hodjapasha.jpg/1280px-Whirling_Dervishes_at_Hodjapasha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Kemal.kubbe / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AWhirling_Dervishes_at_Hodjapasha.jpg",
+    "description": "Hodjapasha Culture Center  is a restored Ottoman hamam (Turkish bath) in Istanbul's Sirkeci district now used for performances of the Mevlevi (whirling dervish) sema."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Dedeanddavid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/36/Dedeanddavid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Zangtsal / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADedeanddavid.jpg",
+    "description": "Suleyman Loras appointing his American student David Bellak as a Mevlevi teacber in the 1970s."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Mainard-1890-Livre_d%27Or_des_voyages-Asie-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Mainard-1890-Livre_d%27Or_des_voyages-Asie-23.jpg/1280px-Mainard-1890-Livre_d%27Or_des_voyages-Asie-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "inconnu / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMainard-1890-Livre_d%27Or_des_voyages-Asie-23.jpg",
+    "description": "Une des illustrations du Livre d'Or des Voyages, tome : Asie, par Louis Mainard."
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Istanbul Whirling Dervishes.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Istanbul_Whirling_Dervishes.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 3.0",
+    "attribution": "Kamil PINARCI / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Karabas-i Veli Dergahı Sema Gösterisi.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Karabas-i_Veli_Dergah%C4%B1_Sema_G%C3%B6sterisi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 3.0",
+    "attribution": "yasin ilcebay / Wikimedia Commons / CC BY 3.0"
+   },
+   {
+    "title": "The dance",
+    "url": "https://archive.org/details/Flickr-14285389916",
+    "year": 2014,
+    "license": "https://creativecommons.org/licenses/by-nd/2.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Dervish Dance, Khartoum",
+    "url": "https://archive.org/details/Flickr-6175513211",
+    "year": 2011,
+    "license": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Tall brown sikke hats against white tennûre skirts fanning into circles.",
+   "The contrasting palms—right hand lifted to heaven, left hand turned to earth.",
+   "The geometric rotation of white robes across the wooden floor of a semahane."
+  ],
+  "costume_notes": "Semazens wear a tall brown felt hat called a sikke, representing the tombstone and the death of the ego. They enter wearing a heavy black cloak (hırka), which represents the grave. Beneath the cloak, they wear a white jacket (destegül) and a wide, long white skirt (tennûre), both symbolizing resurrection. The ceremony takes place in a semahane (ritual hall), traditionally designed for circular movement around the central shaikh.",
+  "setting_notes": "The Sema is a formal act of worship and spiritual ascent rather than a theatrical performance. Its central annual occasion is Seb-i Arus ('Nuptial Night'), held in Konya to mark Rumi's death anniversary as his marriage to God. The four Selams represent distinct stages: awareness of divine truth, rapture at creation's splendour, annihilation of self into love, and returning to serve creation as a servant of God.",
+  "map": {
+   "country": "Turkiye",
+   "region": "Middle East",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "84 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 84,
+  "counting": "count the Four distinct movement sections (Selams) with varying traditional Turkish classical structures bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "uno dos",
+   "1-2-3-4",
+   "deong-ttakki-deongtta-eolssu",
+   "1 is a tap 2 is body weight",
+   "king king king",
+   "one two three",
+   "acel aryo",
+   "wot wot",
+   "kaki bentuk v",
+   "bahu sama siku sejajar",
+   "siku ditarik ke belakang"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Mevlevi_Order",
+  "https://www.wikidata.org/wiki/Q113025294",
+  "https://ich.unesco.org/en/RL/00100"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "c7f5095c63236a5f656cd10b3a8d6d98f98f36fe504104f30eef1ceec1111b00",
+ "hero_checked": "pass"
+}

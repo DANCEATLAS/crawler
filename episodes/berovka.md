@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-16 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the occasions & meaning section; the costume & setting section; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; the occasions & meaning section; the costume & setting section; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An exacting, warm Macedonian folklore specialist focused on communal precision and light footwork.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Leaping in Maleševo: The Women's Oro of Berovo
 NARRATION: This is Berovka. 20th century documentation (1977).
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (nIn7qWmlfnQ)
 ON SCREEN: Title card: Berovka · North Macedonia · 20th century documentation (1977)
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ NARRATION: Berovka is performed exclusively as a women's dance.
 NARRATION: The dancers hold hands and arrange themselves in a half-circle formation at the start.
 NARRATION: Movement across the floor is fast and executed on the half-feet (balls of the feet), incorporating numerous jumps that require sustained lightness and elevation while preserving the connected curve of the line.
 NARRATION: Watch for Half-foot spring.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (nIn7qWmlfnQ)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Open half-circle moving through the dance space.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -319,7 +319,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'nIn7qWmlfnQ', 'checked_by_vision_model': True, 'title': 'Berovka / Беровка'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Close-up on shoes springing off the balls of the feet, Wide overhead shot of the half-circle curving through the floor, Hands clasped tightly in line connection, The bagpipe chanter and drone of Pece Atanasovski
@@ -329,9 +329,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 339 tutorial(s) of the folk-circle family studied · videos studied: 339
+Source: 364 tutorial(s) of the folk-circle family studied · videos studied: 364
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; let's go; step kick step kick; putar; hop back; un dos tres; 1 2 3 4 5 6; step together step
+Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; 1 2 3 4 5 6; step kick step kick; hop back; un dos tres; let's go; putar; adentro
 
 Sources (2): https://en.wikipedia.org/wiki/Berovka; https://www.wikidata.org/wiki/Q4894655

@@ -464,19 +464,69 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "7e8d-Fb5Dvs",
+   "url": "https://www.youtube.com/watch?v=7e8d-Fb5Dvs",
+   "analysed_on": "2026-12-16",
+   "observation": {
+    "setting": "open stone-paved public square with buildings and spectators in the background on a sunny day",
+    "dancers": "group of about ten mixed adult and younger dancers, men and women",
+    "formation_and_space": "two parallel lines facing each other, later shifting into pairs and circular turning movements",
+    "posture": "upright torso with soft knees, bending deeper during stick strikes and lunges",
+    "footwork": "springy steps, occasional hops, kicking legs high on beats, and dropping to one knee or squatting",
+    "arms_and_hands": "holding a wooden stick in each hand, striking partner's sticks horizontally and vertically at head and knee height",
+    "hips_and_torso": "upright with slight forward hinge during squats and lunges",
+    "partnering": "non-contact partnering through synchronized stick-clashing with opponents in the opposite row",
+    "levels_jumps_turns": "frequent levels changes from upright dancing to deep knee bends and lunges to the ground",
+    "costume_and_props": "white trousers or skirts, white tops with dark sashes or sashes in red/purple, headbands, and wooden sticks",
+    "cannot_infer": "exact footwork details obscured by wide-angle camera shot and fast motion",
+    "music_heard": {
+     "instruments": [
+      "tabor pipe",
+      "percussion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 6,
+      "what": "dancers in a line strike sticks together rhythmically while descending into a deep squat and rising back up"
+     },
+     {
+      "start_s": 12,
+      "end_s": 22,
+      "what": "dancers hop and kick legs forward while clashing sticks overhead and across rows"
+     },
+     {
+      "start_s": 35,
+      "end_s": 44,
+      "what": "dancers alternate high leg kicks with rapid stick striking in pairs passing each other"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -486,6 +536,6 @@
   "polished": false,
   "file": "episodes/ball-de-bastons.json"
  },
- "fingerprint": "43cfd720552c2c9a",
- "updated": "2026-12-15"
+ "fingerprint": "a3790451c67dc9d8",
+ "updated": "2026-12-16"
 }

@@ -1,28 +1,28 @@
 {
  "contract": "da_redteam_v1",
  "what_this_is": "The red team's nightly hunt for what nobody has named. Each night one chair (someone who would see what we do not) is seated before one part of the vision, shown what the library holds there and the gaps already known, and asked by two different free models what is missing. What a chair names is a candidate: it is not believed until a working session confirms it with a figure and enters it in the register (VULNERABILITIES.md). Nothing here reaches a learner.",
- "nights": 4,
+ "nights": 5,
  "tonight": {
   "sat": true,
-  "chair": "older_beginner",
-  "who": "a beginner of seventy with a new hip, who lives alone and has never danced",
-  "part": "person",
+  "chair": "wheelchair_dancer",
+  "who": "a dancer who uses a wheelchair",
+  "part": "body_and_eyes",
   "models": [
-   "gemini-3.5-flash-lite",
-   "gemini-3.1-flash-lite"
+   "gemini-3.1-flash-lite",
+   "gemini-3.5-flash-lite"
   ],
-  "named": 4,
-  "new": 4,
+  "named": 6,
+  "new": 6,
   "named_again": 0,
   "said_again_what_is_known": 0
  },
  "next": {
-  "chair": "wheelchair_dancer",
-  "part": "body_and_eyes"
+  "chair": "deaf_learner",
+  "part": "ground"
  },
  "candidates": {
-  "named_so_far": 20,
-  "waiting_for_a_judgement": 20,
+  "named_so_far": 26,
+  "waiting_for_a_judgement": 26,
   "confirmed": 0,
   "already_known": 0,
   "dismissed": 0,
@@ -289,6 +289,84 @@
    "models": [
     "gemini-3.1-flash-lite"
    ]
+  },
+  {
+   "id": "R21",
+   "what": "Wheelchair-specific kinematic translation library for standing-based dance steps.",
+   "why": "The mentor will fail to teach a seated learner if it only provides standing biomechanical models, rendering the dance impossible or dangerous to execute.",
+   "fill": "An open-source mapping database defining seated equivalent movements for every standing step, verified by wheelchair dance sport coaches.",
+   "count": "951 dances translated to seated kinematics.",
+   "chairs": [
+    "wheelchair_dancer"
+   ],
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
+  },
+  {
+   "id": "R22",
+   "what": "Spatial envelope requirements for wheelchair turning radii in home dance settings.",
+   "why": "Without accounting for the turning radius of a wheelchair versus a standing dancer, the mentor will suggest routines that result in furniture collisions.",
+   "fill": "A standardized spatial requirement metric (in meters) for each dance genre, defining the clearance needed for a seated dancer to execute turns.",
+   "count": "1691 dances mapped with spatial clearance data.",
+   "chairs": [
+    "wheelchair_dancer"
+   ],
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
+  },
+  {
+   "id": "R23",
+   "what": "Center-of-gravity (COG) stability profiles for seated dance maneuvers.",
+   "why": "Seated dancers rely on torso balance; the mentor must differentiate between upper-body cues versus standing footwork to prevent tipping or injury.",
+   "fill": "Biomechanical weight-shift protocols adapted for seated posture to ensure balance during rapid directional changes.",
+   "count": "951 dances with torso-balance metadata.",
+   "chairs": [
+    "wheelchair_dancer"
+   ],
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
+  },
+  {
+   "id": "R24",
+   "what": "Wheelchair turning radius and pivot clearance parameters for sitting choreography.",
+   "why": "The mentor will teach standing turns and footwork that require lateral spans impossible for a seated dancer, failing to adapt the geometry.",
+   "fill": "Standard ergonomic transit wheelchair turning specifications and clearance rules.",
+   "count": "0 listed",
+   "chairs": [
+    "wheelchair_dancer"
+   ],
+   "models": [
+    "gemini-3.5-flash-lite"
+   ]
+  },
+  {
+   "id": "R25",
+   "what": "Upper-body isolation translation rules for lower-limb steps.",
+   "why": "The mentor's body shows leg movements that a wheelchair user cannot execute, leaving the learner stranded without an upper-body translation of the rhythm.",
+   "fill": "Seated adaptive dance notation mapping foot percussion to torso and arm equivalents.",
+   "count": "0 listed",
+   "chairs": [
+    "wheelchair_dancer"
+   ],
+   "models": [
+    "gemini-3.5-flash-lite"
+   ]
+  },
+  {
+   "id": "R26",
+   "what": "Caster wheel traction and floor friction coefficients for indoor surfaces.",
+   "why": "The mentor might suggest rapid spins or slides unsuited for indoor castor wheels, risking sudden tipping or loss of control on domestic rugs.",
+   "fill": "Wheelchair sport science friction metrics for wood, tile, and carpet.",
+   "count": "0 listed",
+   "chairs": [
+    "wheelchair_dancer"
+   ],
+   "models": [
+    "gemini-3.5-flash-lite"
+   ]
   }
  ],
  "the_team_measures_itself": {
@@ -328,22 +406,31 @@
     "waiting": 4,
     "sat": 1,
     "to_replace": false
+   },
+   "wheelchair_dancer": {
+    "named": 6,
+    "confirmed": 0,
+    "already_known": 0,
+    "dismissed": 0,
+    "waiting": 6,
+    "sat": 1,
+    "to_replace": false
    }
   },
   "models": {
    "gemini-3.5-flash-lite": {
-    "named": 8,
+    "named": 11,
     "confirmed": 0,
     "already_known": 0,
     "dismissed": 0,
-    "waiting": 8
+    "waiting": 11
    },
    "gemini-3.1-flash-lite": {
-    "named": 12,
+    "named": 15,
     "confirmed": 0,
     "already_known": 0,
     "dismissed": 0,
-    "waiting": 12
+    "waiting": 15
    }
   },
   "chairs_to_replace": []
@@ -396,6 +483,12 @@
    "model": "gemini-3.1-flash-lite",
    "on": "2026-12-16",
    "who": "A geriatric physical therapist specializing in home-safety modifications."
+  },
+  {
+   "by": "wheelchair_dancer",
+   "model": "gemini-3.1-flash-lite",
+   "on": "2026-12-16",
+   "who": "A physical therapist specialized in wheelchair mobility and adaptive sports."
   }
  ],
  "said_to_be_wrong": [

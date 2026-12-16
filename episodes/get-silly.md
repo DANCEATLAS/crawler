@@ -314,9 +314,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 187 tutorial(s) of the street-urban family studied · videos studied: 187
+Source: 196 tutorial(s) of the street-urban family studied · videos studied: 196
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 5-6-7-8; one two three four; let's go; bend your knees; hit; cross; step left; anchor in place; shoulders back; 1-2-3-4; one and two; step touch
+Cues: one two three four; 5-6-7-8; cross; hit; bend your knees; let's go; right left right; 1-2-3-4; drop; here we go; kick; four steps to the right
 
 Sources (2): https://en.wikipedia.org/wiki/Get_Silly; https://www.wikidata.org/wiki/Q5554159

@@ -2,9 +2,9 @@
  "slug": "luddi",
  "name": "Luddi",
  "pack_version": "e2",
- "built_at": "2026-12-11T04:48:50Z",
- "researched_at": "2026-10-28T16:26:23Z",
- "qc_score": 9.45,
+ "built_at": "2026-12-16T22:32:06Z",
+ "researched_at": "2026-12-16T20:42:47Z",
+ "qc_score": 9.6,
  "status": "draft",
  "release_status": "not_validated",
  "sacred": false,
@@ -45,7 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes",
+   "persona": "An energetic elder from a Punjabi village who emphasizes joy over technical perfection.",
    "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
   },
   "pronunciation": [
@@ -61,12 +61,12 @@
     "title": "Cold open",
     "duration_s": 35,
     "narration": [
-     "Performed in circles to the sound of the dhol, Luddi celebrates triumph at weddings and sports matches across Punjab.",
-     "This is Luddi. traditional."
+     "The Dance of Victory",
+     "This is Luddi. Traditional."
     ],
     "on_screen": [
      "Hero video, first 10 seconds (RYX02ssRCNk)",
-     "Title card: Luddi · Pakistan & India · traditional"
+     "Title card: Luddi · Pakistan & India · Traditional"
     ],
     "music": "theme (30 s)"
    },
@@ -75,7 +75,9 @@
     "title": "Where and when",
     "duration_s": 70,
     "narration": [
-     "Luddi is a traditional folk dance native to the Punjab region, with established popularity across both eastern India and western Pakistan."
+     "Luddi is a traditional folk dance of the Punjab region, which today is divided between India and Pakistan.",
+     "It has historically been used to celebrate victory, whether in battle, sports, or social milestones.",
+     "In the 1980s, the popularity of the dance was bolstered by popular music, specifically the song 'Luddi hay jamalo' by Noor Jehan."
     ],
     "on_screen": [
      "Map: Pakistan & India · South Asia",
@@ -88,7 +90,9 @@
     "title": "When it is danced",
     "duration_s": 60,
     "narration": [
-     "Luddi is performed at weddings and sporting events specifically to celebrate victory.",
+     "The dance is a celebration of victory and joy.",
+     "It is a common sight at Punjabi weddings and following sports matches to mark a win.",
+     "It serves as a communal expression of success.",
      "Today it is a living tradition."
     ],
     "on_screen": [
@@ -101,29 +105,31 @@
     "title": "Watch it",
     "duration_s": 75,
     "narration": [
-     "The dance is performed in circles, pairs, or groups by men and women of all ages.",
-     "Movement elements include clicking fingers, clapping hands, executing jumps, and performing half-turns."
+     "The dance is performed in circles, pairs, or groups.",
+     "Dancers click their fingers and clap their hands in time with the music.",
+     "The movement includes jumps and half-turns.",
+     "Watch for Finger Clicking, Half-Turn."
     ],
     "on_screen": [
      "Hero video full screen, 30–45 s (RYX02ssRCNk)",
-     "Signature moves — MISSING"
+     "Captions name each signature move as it appears",
+     "Formation: Performed in circles, pairs, or groups"
     ],
-    "music": "diegetic (the video's own sound), underscore under narration",
-    "needs": [
-     "signature_moves"
-    ]
+    "music": "diegetic (the video's own sound), underscore under narration"
    },
    {
     "code": "music",
     "title": "Listen",
     "duration_s": 70,
     "narration": [
-     "Luddi is performed to the tunes of the dhol and shehnayi.",
-     "A prominent associated song is 'Luddi hay jamalo', sung by Noor Jehan in the 1980s and often sung at weddings by women."
+     "The primary musical accompaniment is the dhol (drum) and the shehnayi (wind instrument).",
+     "The music is rhythmic and celebratory, often featuring the famous 'Luddi hay jamalo' melody during wedding celebrations.",
+     "Listen for the dhol, shehnayi.",
+     "The sound is dominated by the deep, resonant beat of the dhol drum and the high-pitched, festive melodies of the shehnayi, often accompanied by communal singing of the 'Jamalo' refrain."
     ],
     "on_screen": [
      "Instrument names on screen as each is mentioned",
-     "Verified recording — MISSING",
+     "Listen later: Luddi hay jamalo — Noor Jehan",
      "Waveform or rhythm-pattern graphic: "
     ],
     "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
@@ -136,14 +142,17 @@
     "code": "costume",
     "title": "The costume and the setting",
     "duration_s": 60,
-    "narration": [],
+    "narration": [
+     "Luddi is performed at weddings and sports events.",
+     "While specific costumes are not mandated, participants typically wear festive Punjabi clothing.",
+     "The setting is usually an open space that allows for circular movement."
+    ],
     "on_screen": [
      "Image gallery: 1 licensed images with attribution",
      "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
     ],
     "music": "underscore",
     "needs": [
-     "costume_and_setting",
      "images"
     ]
    },
@@ -152,9 +161,9 @@
     "title": "The people",
     "duration_s": 60,
     "narration": [
-     "Noor Jehan, who sang the famous song 'Luddi hay jamalo' in the 1980s.",
-     "The dance is popular in both eastern (India) and western (Pakistan) Punjab.",
-     "Classified as a type of dance and a music genre originating from the Punjab folk tradition."
+     "Noor Jehan is a key figure associated with the dance's modern musical identity through her 1980s hit 'Luddi hay jamalo.'",
+     "The dance is popular in both Eastern Punjab (India) and Western Punjab (Pakistan), maintaining similar characteristics across the border.",
+     "Luddi is a subclass of Punjabi folk dance, sharing rhythmic and cultural roots with other regional forms like Bhangra and Giddha, though it maintains a distinct focus on victory and finger-clicking gestures."
     ],
     "on_screen": [
      "Names on screen as they are spoken",
@@ -166,22 +175,22 @@
     "code": "family",
     "title": "Family tree",
     "duration_s": 40,
-    "narration": [],
-    "on_screen": [
-     "Connections — MISSING"
+    "narration": [
+     "Luddi is sibling of Bhangra: Both are Punjabi folk dances performed to the dhol.",
+     "Luddi is sibling of Giddha: A female-centric Punjabi dance that shares the clapping and circular formation."
     ],
-    "music": "underscore",
-    "needs": [
-     "connections"
-    ]
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
    },
    {
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
     "narration": [
-     "Before we go, one step. Finger clicking",
-     "Hand clapping",
+     "Before we go, one step. Form a circle with other participants",
+     "Step rhythmically while clicking fingers",
      "Count it: 1-2-3-4-5-6-7-8.",
      "Chapter 1 takes it slowly from here."
     ],
@@ -196,6 +205,7 @@
     "title": "Until next time",
     "duration_s": 25,
     "narration": [
+     "Discover Luddi, the rhythmic celebration that unites Punjab through the sound of the dhol and the snap of fingers.",
      "Sources: 2 references are listed with the profile."
     ],
     "on_screen": [
@@ -210,17 +220,17 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "the first steps of Luddi",
-   "level": null,
+   "goal": "Master the basic finger-clicking rhythm while walking.",
+   "level": "The Snap and Step",
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: the first steps of Luddi.",
-      "Level: beginner. ",
-      "Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes"
+      "Chapter 1 — First steps. Today: Master the basic finger-clicking rhythm while walking..",
+      "Level: The Snap and Step. Difficulty of the dance overall: beginner.",
+      "Your instructor: An energetic elder from a Punjabi village who emphasizes joy over technical perfection."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -231,14 +241,13 @@
      "code": "body",
      "title": "Body and posture",
      "duration_s": 60,
-     "narration": [],
-     "on_screen": [
-      "Demonstration withheld until posture is sourced"
+     "narration": [
+      "Clicking fingers and clapping hands"
      ],
-     "music": "silence",
-     "needs": [
-      "posture"
-     ]
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
     },
     {
      "code": "count",
@@ -263,8 +272,10 @@
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Finger clicking",
-      "Step 2: Hand clapping"
+      "Step 1: Form a circle with other participants",
+      "Step 2: Step rhythmically while clicking fingers",
+      "Footwork from the sources: Includes jumps and half-turns",
+      "Drill: Walk in a circle to a slow dhol beat"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
@@ -279,7 +290,9 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Half-turns"
+      "Step 3: Clap hands in coordination with the dhol beat",
+      "Step 4: Execute a half-turn while maintaining the rhythm",
+      "Drill: Snap fingers on every second beat"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -295,7 +308,8 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Add a hand clap on the fourth beat"
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -311,10 +325,14 @@
       "Teachers of this dance warn against: confusing luddi steps with gidda steps"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction"
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the finger clicking and hand clapping while seated in a circle, moving the torso slightly to the rhythm. · For children: A 'follow the leader' game where children mimic the snaps and claps of the person in the center of the circle."
      ],
      "music": "silence",
-     "options": [],
+     "options": [
+      "Seated or supported option: Perform the finger clicking and hand clapping while seated in a circle, moving the torso slightly to the rhythm.",
+      "For children: A 'follow the leader' game where children mimic the snaps and claps of the person in the center of the circle."
+     ],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -336,8 +354,8 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: the first steps of Luddi.",
-      "Luddi is performed at weddings and sporting events specifically to celebrate victory.",
+      "You can now: Master the basic finger-clicking rhythm while walking..",
+      "The dance is a celebration of victory and joy.",
       "Next: Chapter 2."
      ],
      "on_screen": [
@@ -351,17 +369,17 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "the building the dance of Luddi",
-   "level": null,
+   "goal": "Incorporate the half-turn without losing the rhythm.",
+   "level": "The Victory Turn",
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: the building the dance of Luddi.",
-      "Level: intermediate. ",
-      "Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes"
+      "Chapter 2 — Building the dance. Today: Incorporate the half-turn without losing the rhythm..",
+      "Level: The Victory Turn. Difficulty of the dance overall: beginner.",
+      "Your instructor: An energetic elder from a Punjabi village who emphasizes joy over technical perfection."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -372,14 +390,13 @@
      "code": "body",
      "title": "Body and posture",
      "duration_s": 60,
-     "narration": [],
-     "on_screen": [
-      "Demonstration withheld until posture is sourced"
+     "narration": [
+      "Clicking fingers and clapping hands"
      ],
-     "music": "silence",
-     "needs": [
-      "posture"
-     ]
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
     },
     {
      "code": "count",
@@ -404,8 +421,8 @@
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Finger clicking",
-      "Step 2: Hand clapping"
+      "Step 1: Perform a small jump to emphasize the victory",
+      "Drill: Practice a 180-degree turn over two beats"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
@@ -420,10 +437,13 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Half-turns"
+      "Finger Clicking: Dancers snap their fingers rhythmically while moving.",
+      "Half-Turn: A 180-degree turn executed during the circular progression.",
+      "Drill: Combine the turn with a clap"
      ],
      "on_screen": [
-      "Instructor front and back view; slow, then half tempo"
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
@@ -436,7 +456,8 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Maintain the circular path while turning"
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -452,10 +473,14 @@
       "Teachers of this dance warn against: confusing luddi steps with gidda steps"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction"
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the finger clicking and hand clapping while seated in a circle, moving the torso slightly to the rhythm. · For children: A 'follow the leader' game where children mimic the snaps and claps of the person in the center of the circle."
      ],
      "music": "silence",
-     "options": [],
+     "options": [
+      "Seated or supported option: Perform the finger clicking and hand clapping while seated in a circle, moving the torso slightly to the rhythm.",
+      "For children: A 'follow the leader' game where children mimic the snaps and claps of the person in the center of the circle."
+     ],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -464,7 +489,7 @@
      "duration_s": 120,
      "narration": [
       "Count-in: 1-2-3-4-5-6-7-8.",
-      "Full tempo, the whole sequence, twice."
+      "Full tempo, the whole sequence, twice. Formation: Performed in circles, pairs, or groups"
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
@@ -477,8 +502,8 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: the building the dance of Luddi.",
-      "Noor Jehan, who sang the famous song 'Luddi hay jamalo' in the 1980s.",
+      "You can now: Incorporate the half-turn without losing the rhythm..",
+      "Noor Jehan is a key figure associated with the dance's modern musical identity through her 1980s hit 'Luddi hay jamalo.'",
       "Next: Chapter 3."
      ],
      "on_screen": [
@@ -492,17 +517,17 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "the dancing it fully of Luddi",
-   "level": null,
+   "goal": "Add vertical energy to the dance.",
+   "level": "The Celebration Jump",
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Luddi.",
-      "Level: advanced. ",
-      "Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes"
+      "Chapter 3 — Dancing it fully. Today: Add vertical energy to the dance..",
+      "Level: The Celebration Jump. Difficulty of the dance overall: beginner.",
+      "Your instructor: An energetic elder from a Punjabi village who emphasizes joy over technical perfection."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -513,14 +538,13 @@
      "code": "body",
      "title": "Body and posture",
      "duration_s": 60,
-     "narration": [],
-     "on_screen": [
-      "Demonstration withheld until posture is sourced"
+     "narration": [
+      "Clicking fingers and clapping hands"
      ],
-     "music": "silence",
-     "needs": [
-      "posture"
-     ]
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
     },
     {
      "code": "count",
@@ -545,8 +569,9 @@
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Hand clapping",
-      "Step 2: Half-turns"
+      "Step 1: Execute a half-turn while maintaining the rhythm",
+      "Step 2: Perform a small jump to emphasize the victory",
+      "Drill: Execute a small jump on the 'victory' beat"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
@@ -560,16 +585,18 @@
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [],
+     "narration": [
+      "Finger Clicking: Dancers snap their fingers rhythmically while moving.",
+      "Half-Turn: A 180-degree turn executed during the circular progression.",
+      "Drill: Coordinate the jump with a collective shout or cheer"
+     ],
      "on_screen": [
-      "Instructor front and back view; slow, then half tempo"
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3,
-     "needs": [
-      "signature moves"
-     ]
+     "repetitions": 3
     },
     {
      "code": "combine",
@@ -578,7 +605,8 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Perform the full sequence: snap, clap, turn, and jump"
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -594,10 +622,14 @@
       "Teachers of this dance warn against: confusing luddi steps with gidda steps"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction"
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the finger clicking and hand clapping while seated in a circle, moving the torso slightly to the rhythm. · For children: A 'follow the leader' game where children mimic the snaps and claps of the person in the center of the circle."
      ],
      "music": "silence",
-     "options": [],
+     "options": [
+      "Seated or supported option: Perform the finger clicking and hand clapping while seated in a circle, moving the torso slightly to the rhythm.",
+      "For children: A 'follow the leader' game where children mimic the snaps and claps of the person in the center of the circle."
+     ],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -606,7 +638,7 @@
      "duration_s": 120,
      "narration": [
       "Count-in: 1-2-3-4-5-6-7-8.",
-      "Full tempo, the whole sequence, twice."
+      "Full tempo, the whole sequence, twice. Formation: Performed in circles, pairs, or groups"
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
@@ -619,8 +651,8 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: the dancing it fully of Luddi.",
-      "Classified as a type of dance and a music genre originating from the Punjab folk tradition.",
+      "You can now: Add vertical energy to the dance..",
+      "Luddi is a subclass of Punjabi folk dance, sharing rhythmic and cultural roots with other regional forms like Bhangra and Giddha, though it maintains a distinct focus on victory and finger-clicking gestures.",
       "You know the dance. Go and dance it with people."
      ],
      "on_screen": [
@@ -639,13 +671,22 @@
   "tempo_bpm": null,
   "meter": null,
   "rhythm_pattern": null,
-  "instruments": [],
-  "vocal_style": null,
+  "instruments": [
+   "dhol",
+   "shehnayi"
+  ],
+  "vocal_style": "Often includes the song 'Luddi hay jamalo'",
   "musical_form": null,
-  "mood": [],
-  "sound_description": null,
-  "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Luddi (Pakistan & India). New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "mood": [
+   "celebratory",
+   "victorious",
+   "joyful"
+  ],
+  "sound_description": "The sound is dominated by the deep, resonant beat of the dhol drum and the high-pitched, festive melodies of the shehnayi, often accompanied by communal singing of the 'Jamalo' refrain.",
+  "listen_before_composing": [
+   "Luddi hay jamalo — Noor Jehan"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Luddi (Pakistan & India). Instruments: dhol, shehnayi. Vocal style: Often includes the song 'Luddi hay jamalo'. Mood: celebratory, victorious, joyful. It should sound like this: The sound is dominated by the deep, resonant beat of the dhol drum and the high-pitched, festive melodies of the shehnayi, often accompanied by communal singing of the 'Jamalo' refrain. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -684,10 +725,10 @@
    "title": "LUDDI Girls Performance at Kala Bhawan Punjabi University Patiala 2018"
   },
   "wardrobe": {
-   "policy": "neutral dress: the sources do not describe the costume yet",
-   "dress_the_narrator": false,
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
    "restricted_attire": false,
-   "from_sources": null,
+   "from_sources": "Luddi is performed at weddings and sports events. While specific costumes are not mandated, participants typically wear festive Punjabi clothing. The setting is usually an open space that allows for circular movement.",
    "reference_images": [
     "https://commons.wikimedia.org/wiki/File%3APunjabi_Luddi.jpg"
    ],
@@ -709,9 +750,14 @@
    }
   ],
   "footage": [],
-  "motifs": [],
-  "costume_notes": null,
-  "setting_notes": "Luddi is performed at weddings and sporting events specifically to celebrate victory.",
+  "motifs": [
+   "The circular formation of the crowd",
+   "The double-headed dhol drum",
+   "Brightly colored Punjabi textiles",
+   "Hands snapping against a clear sky"
+  ],
+  "costume_notes": "Luddi is performed at weddings and sports events. While specific costumes are not mandated, participants typically wear festive Punjabi clothing. The setting is usually an open space that allows for circular movement.",
+  "setting_notes": "The dance is a celebration of victory and joy. It is a common sight at Punjabi weddings and following sports matches to mark a win. It serves as a communal expression of success.",
   "map": {
    "country": "Pakistan & India",
    "region": "South Asia",
@@ -783,22 +829,17 @@
  "gaps": [
   "tempo (bpm)",
   "meter",
-  "instruments",
   "a verified recording to listen to",
   "licensed images (3 needed)",
-  "licensed reference footage",
-  "posture, arms and hands",
-  "signature moves",
-  "the costume & setting section",
-  "two or more connections"
+  "licensed reference footage"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Luddi",
   "https://www.wikidata.org/wiki/Q25624527"
  ],
- "claims_verified": 6,
- "claims": 6,
+ "claims_verified": 7,
+ "claims": 7,
  "polished": false,
- "input_fingerprint": "0441e0755700bc3a6504dc960d9f4048686d8ff5644e233da509e93ab8b64195",
+ "input_fingerprint": "47b81850965a0dfc1d5b80bc1d55918472cedcb87d7b9ea9e3b897c8499d1a91",
  "hero_checked": "pass"
 }

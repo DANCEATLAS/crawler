@@ -263,7 +263,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -271,16 +271,67 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
+  "via": {
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "18y9q1bgnM0",
+   "url": "https://www.youtube.com/watch?v=18y9q1bgnM0",
+   "analysed_on": "2026-12-16",
+   "observation": {
+    "setting": "outdoor public square, daytime, during a festival or celebration",
+    "dancers": "group of mixed gender, mostly men in traditional Greek costumes and some women in modern clothing, all wearing masks",
+    "formation_and_space": "circular formation, moving counter-clockwise",
+    "posture": "upright torso, knees slightly bent, weight shifts with the steps",
+    "footwork": "rhythmic stepping pattern, consistent with a two-step, moving on the beat",
+    "arms_and_hands": "dancers hold hands in a circle, arms raised at shoulder height",
+    "hips_and_torso": "minimal hip movement, torso remains relatively stable",
+    "partnering": "none, group dance in a circle",
+    "levels_jumps_turns": "dancers occasionally drop to the ground to mimic fainting, then rise to continue the dance",
+    "costume_and_props": "traditional Greek fustanella costumes for men, masks worn by all dancers",
+    "cannot_infer": "the exact nature of the footwork is partially obscured by the dancers' costumes and the camera angle",
+    "music_heard": {
+     "instruments": [
+      "clarinet",
+      "guitar",
+      "percussion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 7,
+      "end_s": 12,
+      "what": "a dancer in the circle collapses to the ground, mimicking a fainting spell"
+     },
+     {
+      "start_s": 105,
+      "end_s": 110,
+      "what": "the group gathers around a fallen dancer to 'revive' them"
+     },
+     {
+      "start_s": 135,
+      "end_s": 140,
+      "what": "the fallen dancer jumps up and rejoins the circle to continue the dance"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -290,6 +341,6 @@
   "polished": false,
   "file": "episodes/horos-tis-nifis-or-lipothimarikos.json"
  },
- "fingerprint": "4ddee106c17c88d8",
+ "fingerprint": "2c0ce652e4700898",
  "updated": "2026-12-16"
 }

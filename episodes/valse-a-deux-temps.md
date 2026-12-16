@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-16 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A dance historian specializing in 19th-century ballroom etiquette.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Russian Waltz that Conquered Paris
 NARRATION: This is Valse à deux temps. 19th century.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (d4GBGSgZlEE)
 ON SCREEN: Title card: Valse à deux temps · France · 19th century
 MUSIC: theme (30 s)
 
@@ -33,7 +33,7 @@ MUSIC: underscore
 NARRATION: Dancers execute a slide to the side on the first beat, bend the knees slightly on the second beat, and bring the trailing foot behind the leading foot on the third beat.
 NARRATION: The movement is performed on a diagonal path.
 NARRATION: Watch for Two-step sequence.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (d4GBGSgZlEE)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Diagonal movement forward and backward.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -304,7 +304,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The dance was performed in 19th-century ballrooms and elite salons, requiring formal attire appropriate for the period.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'd4GBGSgZlEE', 'checked_by_vision_model': True, 'title': 'Valse à Deux Temps (Cellarius Version)'}
 Images: 1 licensed — "La mode ou la valse à deux temps. Par J. Pasdeloup, G.30988" by Inconnu, graveur is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. Source: https://commons.wikimedia.org/w/index.php?curid=138615348 (CC0 1.0)
 Footage: MISSING
 Motifs: 19th-century ballroom attire, diagonal floor patterns, the contrast between elite salons and public halls
@@ -314,9 +314,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 40 tutorial(s) of the ballroom-partner family studied · videos studied: 40
+Source: 44 tutorial(s) of the ballroom-partner family studied · videos studied: 44
 Counting: 1-2-3, 2-2-3 (three counts a bar)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: slow slow quick quick; side; side close side; side together side; triple step; side step; one beat per step; five six seven and; push with the palm; use your right arm; slightly activate the arm; rock replace side together side
+Cues: side close side; slow slow quick quick; 1 2 3; side; triple step; side step; side together side; 1-2-3; man starts with right foot forward; lady starts with left foot back; one beat per step; five six seven and
 
 Sources (2): https://en.wikipedia.org/wiki/Valse_%C3%A0_deux_temps; https://www.wikidata.org/wiki/Q4103096

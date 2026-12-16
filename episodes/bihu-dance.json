@@ -2,7 +2,7 @@
  "slug": "bihu-dance",
  "name": "Bihu",
  "pack_version": "e2",
- "built_at": "2026-12-16T07:15:26Z",
+ "built_at": "2026-12-16T22:32:05Z",
  "researched_at": "2026-12-02T04:04:45Z",
  "qc_score": 9.1,
  "status": "draft",
@@ -327,9 +327,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: placing hands on the sides of the waist instead of the back",
-      "Teachers of this dance warn against: moving shoulders and back instead of hips",
-      "Teachers of this dance warn against: bending the knees too much while breaking the waist"
+      "Teachers of this dance warn against: bending the knees too much while breaking the waist",
+      "Teachers of this dance warn against: moving too roughly instead of smoothly",
+      "Teachers of this dance warn against: placing hands on the sides of the waist instead of the back"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -474,9 +474,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: placing hands on the sides of the waist instead of the back",
-      "Teachers of this dance warn against: moving shoulders and back instead of hips",
-      "Teachers of this dance warn against: bending the knees too much while breaking the waist"
+      "Teachers of this dance warn against: bending the knees too much while breaking the waist",
+      "Teachers of this dance warn against: moving too roughly instead of smoothly",
+      "Teachers of this dance warn against: placing hands on the sides of the waist instead of the back"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -618,9 +618,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: placing hands on the sides of the waist instead of the back",
-      "Teachers of this dance warn against: moving shoulders and back instead of hips",
-      "Teachers of this dance warn against: bending the knees too much while breaking the waist"
+      "Teachers of this dance warn against: bending the knees too much while breaking the waist",
+      "Teachers of this dance warn against: moving too roughly instead of smoothly",
+      "Teachers of this dance warn against: placing hands on the sides of the waist instead of the back"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -817,20 +817,20 @@
    "repetitions per step: about 8"
   ],
   "cues": [
+   "1 2 3 4 5 6 7 8",
    "kokal bhanga",
    "hori gita",
    "sereki pak",
    "pakhila pak",
    "mourai sali dhora",
    "takuri pak",
-   "hauli pak",
-   "1 2 3 4 5 6 7 8"
+   "hauli pak"
   ],
   "common_mistakes": [
-   "placing hands on the sides of the waist instead of the back",
-   "moving shoulders and back instead of hips",
    "bending the knees too much while breaking the waist",
-   "moving too roughly instead of smoothly"
+   "moving too roughly instead of smoothly",
+   "placing hands on the sides of the waist instead of the back",
+   "moving shoulders and back instead of hips"
   ],
   "segment_order": [
    "intro",
@@ -841,6 +841,11 @@
    "recap"
   ],
   "steps_as_taught": [
+   {
+    "name": "Kokal bhanga",
+    "counts": "1-8",
+    "description": "Waist breaking movement in Bihu dance"
+   },
    {
     "name": "Kokal bhanga",
     "counts": "1-2-3-4",
@@ -870,11 +875,6 @@
     "name": "Hauli Pak",
     "counts": "1-8",
     "description": "Low-level bending and rising step with arms extended"
-   },
-   {
-    "name": "Kokal bhanga",
-    "counts": "1-8",
-    "description": "Waist breaking movement in Bihu dance"
    }
   ]
  },
@@ -896,6 +896,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "ac4b5141222000ab953a2632d5d317f19d3c64daf26acbf1655d3b7323f6f41a",
+ "input_fingerprint": "fb59271179e678917ba594092871571848a2f49d4ea5b44d5ecf6306055a353e",
  "hero_checked": null
 }

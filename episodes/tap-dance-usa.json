@@ -2,7 +2,7 @@
  "slug": "tap-dance-usa",
  "name": "Tap dance",
  "pack_version": "e2",
- "built_at": "2026-12-01T01:16:37Z",
+ "built_at": "2026-12-16T22:32:06Z",
  "researched_at": "2026-11-30T23:23:08Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -871,12 +871,12 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front",
+   "views used by most teachers: front, back, side",
    "tempo progression: slow → full"
   ],
   "cues": [
@@ -887,16 +887,24 @@
    "ball-change",
    "flap",
    "stomp",
-   "stamp"
+   "stamp",
+   "keep the ankle relaxed",
+   "weight stays on the supporting leg",
+   "weight pushes forward onto the ball-dig",
+   "keep the heels off the ground"
   ],
   "common_mistakes": [
    "tensing up the ankles",
    "swinging the leg back too far",
-   "shuffling and then stepping instead of doing a flap"
+   "shuffling and then stepping instead of doing a flap",
+   "mixing up the shuffle and the flap",
+   "incorrect weight placement"
   ],
   "segment_order": [
    "intro",
+   "context",
    "breakdown",
+   "mistakes",
    "music_practice"
   ],
   "steps_as_taught": [
@@ -939,6 +947,16 @@
     "name": "Stamp",
     "counts": "1",
     "description": "Hit the floor with the whole foot and keep the weight on it."
+   },
+   {
+    "name": "Shuffle",
+    "counts": "1-2",
+    "description": "Brush forward and brush back."
+   },
+   {
+    "name": "Flap",
+    "counts": "1-2",
+    "description": "Brush forward and ball dig."
    }
   ]
  },
@@ -959,6 +977,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "e64ea153f5533a15f264deee2b652186eef175af65696fc81a5a2539bcab6e75",
+ "input_fingerprint": "d5c5ffa4e95717764003884aeaa67fb75a1b777833528ee494684573d8058c74",
  "hero_checked": "pass"
 }

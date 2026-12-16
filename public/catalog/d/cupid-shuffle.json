@@ -569,6 +569,142 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "vuB0zWyMxfg",
+   "url": "https://www.youtube.com/watch?v=vuB0zWyMxfg",
+   "title": "Popular Line Dances (BEGINNER DANCE TUTORIAL) Cupid Shuffle, Wobble, Cha-Cha Slide -- Step-by-Step",
+   "channel": "Beginner Dance Tutorials",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:10",
+     "seconds": 10,
+     "segment": "intro",
+     "note": "The teacher introduces herself and the dances to be covered."
+    },
+    {
+     "t": "0:40",
+     "seconds": 40,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the Cupid Shuffle steps."
+    },
+    {
+     "t": "1:46",
+     "seconds": 106,
+     "segment": "other",
+     "note": "The teacher explains that students can add their own style to the dance."
+    },
+    {
+     "t": "2:17",
+     "seconds": 137,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the kick step."
+    },
+    {
+     "t": "3:26",
+     "seconds": 206,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the walk it out step."
+    },
+    {
+     "t": "4:07",
+     "seconds": 247,
+     "segment": "full_demo",
+     "note": "The teacher demonstrates the full dance sequence."
+    },
+    {
+     "t": "5:43",
+     "seconds": 343,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the Wobble steps."
+    }
+   ],
+   "steps": [
+    {
+     "name": "side-steps",
+     "counts": "1-8",
+     "description": "Four steps to the right and four steps to the left."
+    },
+    {
+     "name": "kick",
+     "counts": "1-8",
+     "description": "Four alternating kicks."
+    },
+    {
+     "name": "walk it out",
+     "counts": "1-8",
+     "description": "Eight-count walk with a 90-degree turn."
+    }
+   ],
+   "cues": [
+    "four steps to the right",
+    "four steps to the left",
+    "four kicks",
+    "walk it out"
+   ],
+   "images": [
+    "add your own flavor",
+    "it's kind of mindless"
+   ],
+   "common_mistakes": [
+    "stiff movements"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions for each dance move. She encourages students to add their own personal flair and emphasizes that there is no wrong way to dance.",
+   "distinctive_method": "The teacher emphasizes that there is no wrong way to dance and encourages students to add their own personal style.",
+   "what_works": [
+    "The teacher breaks down the steps into small, manageable parts.",
+    "The teacher uses clear, simple language."
+   ],
+   "what_hinders": [
+    "The teacher does not use slow-motion demonstrations."
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher stands in front of a mirror and explains the dance steps.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 106,
+     "end_s": 115,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the side-step movement.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 226,
+     "end_s": 235,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the kick step.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 331,
+     "end_s": 340,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the walk it out step.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -626,6 +762,6 @@
   "polished": false,
   "file": "episodes/cupid-shuffle.json"
  },
- "fingerprint": "61f17c2e443e60cb",
- "updated": "2026-12-05"
+ "fingerprint": "54c9082bd69f189a",
+ "updated": "2026-12-16"
 }

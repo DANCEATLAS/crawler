@@ -29,6 +29,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Canadian_stepdance",
   "wikidata_qid": "Q5030884",
   "unesco": false,
+  "hero_video_youtube_id": "W4UC0pduttM",
+  "video_stack": [
+   {
+    "youtube_id": "W4UC0pduttM",
+    "role": "hero",
+    "title": "\"Gigue de L'Isle\" French-Canadian Stepdance",
+    "channel": "Commonwealth Dance Collective",
+    "hd": true
+   },
+   {
+    "youtube_id": "Fp3v7vlG7EE",
+    "role": "rendition",
+    "title": "Intro to Canadian stepdance with Jocelyn Pettit - Festival du Bois 2021 - Petit Chapiteau",
+    "channel": "Festival du Bois",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -42,6 +59,12 @@
   "profile_long": "Canadian stepdance refers to several related forms of percussive stepdance in Canada with European origins including France, Ireland, and Scotland. Canadian stepdancing involves percussive dancing to Celtic tunes, usually played by a fiddle. Percussive sounds are created through a combination of foot movements such as heel taps, toe taps, and shuffles, all designed to accentuate the music. Canadian stepdance is normally danced in a small space with limited lateral movement. Upper-body postures in Canadian stepdancing are typically relaxed but upright, allowing occasional arm movements that flow with the rhythm of the dance, or hands resting on hips.\n\nStepdance steps vary according to the Celtic tune type played, such as jigs, reels, strathspeys, clogs, hornpipes, two-steps, and polkas. A reel, the most common tune type in Canadian stepdance, is played in 4/4 time, and is fun, fast, and lively. A jig, also quite popular, is played in 6/8 time and sounds like an energetic march. The clog is slower, danced in half time, and is considered to be a more graceful dance.\n\nThere are numerous Canadian stepdance styles found in different regions of Canada. Cape Breton stepdance is unique to the Cape Breton Island region of Nova Scotia, brought there by large numbers of Scottish Gaelic settlers who arrived in the late eighteenth and early nineteenth centuries. The style originated in the Scottish Highlands and Western Islands, emerging from solo step dances that were likely not originally percussive in nature. While this style was preserved in Cape Breton through informal generational transmission in homes, the tradition died out in Scotland before being re-introduced.\n\nFrench Canadian or Quebecois stepdance originates from the lumber camps and villages of Quebec, taking influence from Irish and Breton dance. Ottawa Valley stepdance, found in the Ottawa Valley, features variable, aggressive steps danced high off the floor, alongside flowing arm movements and incorporated tap dance elements. Ottawa Valley style also originated in lumber camps as leisure after hard physical work. Other prominent regional variants include Newfoundland stepdance and Métis stepdance style, known as jigging.",
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-16T21:04:36Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "chapelloise"
   ]
@@ -211,7 +234,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -227,28 +250,63 @@
     "label": "ordered basic steps or a lesson ladder"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "W4UC0pduttM",
+   "url": "https://www.youtube.com/watch?v=W4UC0pduttM",
+   "analysed_on": "2026-12-16",
+   "observation": {
+    "setting": "A stage in a large, rustic, barn-like building, decorated with hanging fabric strips, likely a community event or performance.",
+    "dancers": "Two women.",
+    "formation_and_space": "Side-by-side, facing the audience, staying in a small, fixed area.",
+    "posture": "Upright, relaxed torso, knees slightly bent to facilitate percussive footwork.",
+    "footwork": "Percussive steps including heel taps, toe taps, and shuffles, performed in time with the music. The footwork is rapid and rhythmic.",
+    "arms_and_hands": "Arms hang naturally at the sides, occasionally moving slightly with the rhythm.",
+    "hips_and_torso": "Relatively still, with the focus on the lower body.",
+    "partnering": "None; they dance independently side-by-side.",
+    "levels_jumps_turns": "Mostly at one level, with small, controlled weight shifts and occasional lifts of the feet.",
+    "costume_and_props": "Casual dresses and flat, hard-soled shoes suitable for stepdancing.",
+    "cannot_infer": "The specific type of shoe sole cannot be confirmed, though the sound indicates a hard sole. The exact weight transfer is difficult to see due to the camera angle and distance.",
+    "music_heard": {
+     "instruments": [
+      "fiddle"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "Rapid, rhythmic shuffling and tapping of the feet while maintaining an upright, relaxed posture."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 7,
+  "gaps": 6,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/canadian-stepdance.json"
  },
- "fingerprint": "e52f245be9c3b545",
- "updated": "2026-12-14"
+ "fingerprint": "9b351e36c3e6ecb0",
+ "updated": "2026-12-16"
 }

@@ -31,13 +31,20 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Janani_Jhumar",
   "wikidata_qid": "Q60749913",
   "unesco": false,
-  "hero_video_youtube_id": "7jl-tW01CtQ",
+  "hero_video_youtube_id": "uPvLMkJ4Tgg",
   "video_stack": [
    {
-    "youtube_id": "7jl-tW01CtQ",
+    "youtube_id": "uPvLMkJ4Tgg",
     "role": "hero",
-    "title": "Folk Dances of india for competitive Exams | Classical ,folk dances of india state wise | UPSC | GK",
-    "channel": "jaganinfo",
+    "title": "Khadia Dance: Lahasua #khadia #aadivasidance #khadia",
+    "channel": "Aadivasi Beat",
+    "hd": true
+   },
+   {
+    "youtube_id": "BIFHYx_d6N4",
+    "role": "rendition",
+    "title": "Damkach Lahasua Geet//Chinha Bade Deide//Puja Singh kar Madwa Rati//Limda 2024",
+    "channel": "Jagannath Singh",
     "hd": true
    }
   ],
@@ -67,13 +74,11 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_small",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-10T01:22:05Z",
-   "soft_fail": [
-    "named"
-   ]
+   "verdict": "pass",
+   "checked_at": "2026-12-16T21:01:07Z",
+   "soft_fail": []
   },
   "related_slugs": [
    "janani-jhumar",
@@ -271,7 +276,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -291,10 +296,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
@@ -304,11 +305,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 10,
+  "gaps": 9,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/lahasua.json"
  },
- "fingerprint": "17ce5dff1ebb24ad",
- "updated": "2026-12-10"
+ "fingerprint": "cdbe297890fb459a",
+ "updated": "2026-12-16"
 }

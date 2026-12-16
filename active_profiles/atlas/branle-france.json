@@ -1,0 +1,180 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex triple-meter variants",
+          "Formal courtly etiquette"
+        ],
+        "counts": "Simple 2 and 4 counts.",
+        "duration_minutes": "5",
+        "game_version": "The 'Branle des Chevaux' (Horses), where children imitate animal movements and stomping within the circle."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "Pied en l'air",
+          "Rapid direction changes"
+        ],
+        "counts": "Strict 4-count phrases.",
+        "seated_version": "Perform the side-to-side swaying of the torso while seated, using hand-clapping patterns from the 'Lavandières' variant.",
+        "standing_version": "Perform the 'branle simple' (step-close) with a handrail for balance, focusing on the rhythmic sway rather than the travel.",
+        "tempo_and_range": "Reduce tempo to a slow walk; limit the 'largy' step to a comfortable width."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hands held at waist height in a circle or arms linked at the elbow.",
+      "difficulty": "beginner",
+      "footwork": "Lateral steps (largy) and closing steps (approché/joint). Steps can be walking, gliding, or skipping.",
+      "formation_and_space": "Circular or serpentine; the entire group moves progressively to the left.",
+      "hips_and_torso": "Gentle swaying (branlement) of the body in the direction of the movement.",
+      "levels_and_jumps": "Mostly low to the ground (à plat), but variants like Haut Barrois include small jumps (sautés).",
+      "partnering": "Couples usually stand side-by-side within the chain or circle.",
+      "posture": "Upright and modest; courtly versions require a 'grave and measured' bearing.",
+      "signature_moves": [
+        {
+          "description": "A small hop or kick replacing the final 'join' step in the Burgundian variant.",
+          "name": "Pied en l'air"
+        },
+        {
+          "description": "Dividing the standard steps into smaller, quicker movements with hops.",
+          "name": "Branle découpé"
+        }
+      ],
+      "tempo_feel": "Varies from slow and grave (courtly) to quick and jumping (regional/rustic).",
+      "what_to_avoid": "Avoid moving too far to the right; the net movement must be to the left."
+    },
+    "music_profile": {
+      "instruments": [
+        "Flute",
+        "Tambourin",
+        "Lute",
+        "Violin",
+        "Harpsichord"
+      ],
+      "meter": "2/4, 4/4, or 6/4",
+      "mood_keywords": [
+        "stately",
+        "rhythmic",
+        "communal",
+        "playful"
+      ],
+      "musical_form": "Sectional suites (branles coupés) often ending in a gavotte.",
+      "reference_recordings": [
+        {
+          "artist": "Francis Poulenc",
+          "title": "Suite Française"
+        },
+        {
+          "artist": "Igor Stravinsky",
+          "title": "Agon"
+        }
+      ],
+      "rhythm_pattern": "Strong downbeat with repetitive phrases matching the 4-count or 2-count step units.",
+      "sound_description": "A rhythmic, often modal melody supported by a steady drum beat. The music features clear cadences every two or four bars to signal the change in step direction.",
+      "tempo_bpm": "110",
+      "vocal_style": "Originally sung by dancers in a call-and-response or choral fashion."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step left with the left foot (pied gauche largy)",
+        "Bring the right foot close to the left (pied droit approché)",
+        "Step left again with the left foot (pied gauche largy)",
+        "Join the right foot to the left without shifting weight (pied droit joint)",
+        "Step right with the right foot (smaller step)",
+        "Join the left foot to the right"
+      ],
+      "formation": "Closed circle or open chain of couples holding hands or linking arms.",
+      "level_notes": "Beginners should focus on the 'branle double' and 'branle simple' to master the lateral drift before attempting jumps or pantomime.",
+      "rhythm": "Duple or triple meter depending on variant; typically 4/4 or 6/4."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "90662653a2013693b50a9873b2ee51fe700952624f91350e9ca0e2f756cee5c1",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific 'galliard tricks' mentioned in the 1604 description of Bianca's Brawl? Evidence needed: https://en.wikipedia.org/wiki/Branle"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there visual records of the 'Branle de Saint-Elme' from Marseille? Evidence needed: https://fr.wikipedia.org/wiki/Branle"
+    ]
+  },
+  "id": "atlas:branle-france",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Branle",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "1975e953ccec31f9",
+      "next_evidence": "https://en.wikipedia.org/wiki/Branle",
+      "question": "What are the specific 'galliard tricks' mentioned in the 1604 description of Bianca's Brawl?",
+      "source": "https://en.wikipedia.org/wiki/Branle",
+      "status": "candidate_unreviewed",
+      "why_needed": "To accurately teach the athletic 'interpolation' that differentiated English variants from French courtly forms."
+    },
+    {
+      "domain": "video",
+      "id": "f9bedb121b75146d",
+      "next_evidence": "https://fr.wikipedia.org/wiki/Branle",
+      "question": "Are there visual records of the 'Branle de Saint-Elme' from Marseille?",
+      "source": "https://fr.wikipedia.org/wiki/Branle",
+      "status": "candidate_unreviewed",
+      "why_needed": "To determine if regional maritime variants used different hand-holds or formations than the standard circle."
+    }
+  ],
+  "research_file": "research_results/branle-france.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "branle-france",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Branle",
+    "https://www.wikidata.org/wiki/Q898742",
+    "https://fr.wikipedia.org/wiki/Branle",
+    "https://es.wikipedia.org/wiki/Branle",
+    "https://de.wikipedia.org/wiki/Branle",
+    "https://it.wikipedia.org/wiki/Branle",
+    "https://archive.org/details/danceman056",
+    "https://archive.org/details/danceman160",
+    "https://archive.org/details/danceman023"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

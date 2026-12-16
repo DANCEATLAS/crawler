@@ -353,7 +353,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: none
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full
-Cues: keep your feet pointed; use your core; lean your body back; bringing my knees to chest; straightening my legs; bring the left leg in; bending both legs; opening my left arm; lean down; knees up; legs straighten; engage your core
+Cues: keep your feet pointed; use your core; lean your body back; lean down; knees up; legs straighten; engage your core; feet inside silks; bringing my knees to chest; straightening my legs; bring the left leg in; bending both legs
 Common mistakes the studied teachers name: not pointing feet; not engaging core and glutes; climbing up looking uncleaned if legs muscle not engaged
 
 Sources (6): https://en.wikipedia.org/wiki/Aerial_dance; https://www.wikidata.org/wiki/Q507033; https://es.wikipedia.org/wiki/Danza_aérea; https://fr.wikipedia.org/wiki/Danse_aérienne; https://pt.wikipedia.org/wiki/Tecido_acrobático; https://it.wikipedia.org/wiki/Tessuti_aerei

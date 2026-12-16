@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-16 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; posture, arms and hands; teaching steps written out
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; posture, arms and hands; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic Eisteddfod champion and revivalist dance leader from the Valleys, blending historical passion with exacting athletic coaching.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Rescuing the Forbidden Steps of Wales
 NARRATION: This is Welsh dance. 18th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (y-Yxgcdsykc)
 ON SCREEN: Title card: Welsh dance · Wales · 18th century to present
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: Welsh dance has long possessed a reputation for athleticism, speed, a
 NARRATION: Formations vary by tradition; the Nantgarw style specifically calls for eight dancers arranged in four pairs, working with accessories such as handkerchiefs or wooden sticks.
 NARRATION: Group dances feature sharp twists, rapid turns, and intricate directional changes.
 NARRATION: Watch for Toby stepping, Candle snuffing leap, Nantgarw handkerchief and stick figures.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (y-Yxgcdsykc)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Progressive sets of four couples (eight dancers) moving in coordinated team pathways, as well as solo arena floorwork
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -308,7 +308,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Performances are often staged in traditional Welsh costume. Social dancing historically took place at fairs, seasonal rural gatherings, outdoor taplas festivals, and balls. During nineteenth-century revivals, private estates like Llanover House provided performance settings, while early village dancers in Caerphilly gathered in open clearings below Twyn Chapel. Contemporary Welsh dancing takes place primarily on concert stages, community centers, schools, and competitive festival platforms.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'y-Yxgcdsykc', 'checked_by_vision_model': True, 'title': 'Ty Coch Caerdidd - welsh dance composed by Pat Sheldon Shaw'}
 Images: 8 licensed — Robin Drayton / Wikimedia Commons / CC BY-SA 2.0 (CC BY-SA 2.0); Tabulabells / Wikimedia Commons / CC0 (CC0); National Assembly for Wales / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); National Assembly for Wales / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); TG11TG15 / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: Welsh Dance 3 — https://archive.org/details/Welsh3; Welsh Dance 6 — https://archive.org/details/Welsh6; Welsh Dance 1 — https://archive.org/details/Welsh1; Welsh Dance 5 — https://archive.org/details/Welsh5; Welsh Dance 2 — https://archive.org/details/Welsh2
 Motifs: White handkerchiefs fluttering in four-pair symmetry, Carved wooden sticks clicking together in rapid cadence, The strings and pillar of a Welsh harp vibrating on stage, Traditional black beaver hats and Welsh wool skirts
@@ -318,9 +318,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 339 tutorial(s) of the folk-circle family studied · videos studied: 339
+Source: 364 tutorial(s) of the folk-circle family studied · videos studied: 364
 Counting: count the Compound duple (jig) and simple duple/quadruple (hornpipe) bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; let's go; step kick step kick; putar; hop back; un dos tres; 1 2 3 4 5 6; step together step
+Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; 1 2 3 4 5 6; step kick step kick; hop back; un dos tres; let's go; putar; adentro
 
 Sources (2): https://en.wikipedia.org/wiki/Welsh_dance; https://www.wikidata.org/wiki/Q6964316

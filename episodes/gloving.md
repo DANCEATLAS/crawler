@@ -347,10 +347,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 4 tutorial(s) of this dance studied · videos studied: 4
+Source: 5 tutorial(s) of this dance studied · videos studied: 5
 Counting: 1-2-3-4
 Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full
-Cues: start off with your hands fingers facing out; pivot over and under; fan that way; put your elbows up; open one finger at a time; make sure your pinkies are connected; don't rush them; arc them in their face; open one hand; close; reverse; l-shaped sort of tut
+Cues: open one finger at a time; make sure your pinkies are connected; don't rush them; arc them in their face; l-shaped sort of tut; roll it outwards; close it; bend your wrist as far back as possible; pinky out; index out; open one hand; close
 Common mistakes the studied teachers name: rushing the finger rolls before building muscle memory; relying on tilting the hands instead of clean finger motion; not bending wrists back 90 degrees, resulting in smaller circles and sloppy illusions; having palms facing outward to the sides instead of directly toward the viewer receiving the light show
 
 Sources (2): https://en.wikipedia.org/wiki/Gloving; https://www.wikidata.org/wiki/Q19571960

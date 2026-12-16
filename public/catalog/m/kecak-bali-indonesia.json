@@ -6,14 +6,14 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 8,
-  "missing": 21
+  "one_witness": 9,
+  "missing": 20
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
    "state": "missing",
-   "the_catalogues_were_asked": false
+   "the_catalogues_were_asked": true
   },
   "tradition": {
    "state": "one witness",
@@ -131,7 +131,28 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "cak-e cak-cak-e",
+     "teachers": 1
+    },
+    {
+     "call": "cak-e cak-e cak-e",
+     "teachers": 1
+    },
+    {
+     "call": "cak-ecak ecak ecak-ecak",
+     "teachers": 1
+    },
+    {
+     "call": "cakcak-cak-e",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"

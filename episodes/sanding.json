@@ -2,7 +2,7 @@
  "slug": "sanding",
  "name": "sanding",
  "pack_version": "e2",
- "built_at": "2026-12-16T07:15:27Z",
+ "built_at": "2026-12-16T22:32:06Z",
  "researched_at": "2026-11-28T17:48:50Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -66,7 +66,7 @@
      "This is sanding. 19th to 20th century."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (MQDsqNL0nNg)",
      "Title card: sanding · United States · 19th to 20th century"
     ],
     "music": "theme (30 s)"
@@ -110,7 +110,7 @@
      "Watch for swishing shuffle, two-foot box slide."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (MQDsqNL0nNg)",
      "Captions name each signature move as it appears",
      "Formation: Confined to a limited area of a few feet, such as a two-foot square zone or a designated wooden sand box."
     ],
@@ -726,7 +726,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "MQDsqNL0nNg",
+   "checked_by_vision_model": false,
+   "title": "malay classic sanding vlog 🤍 | shoe game, ribbon game, dance performance"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -762,8 +766,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "22 tutorial(s) of the stage-contemporary family studied",
-  "videos_studied": 22,
+  "source": "24 tutorial(s) of the stage-contemporary family studied",
+  "videos_studied": 24,
   "counting": "count the 2/2 bar out loud, then in pairs of bars",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -773,17 +777,17 @@
   ],
   "cues": [
    "split your legs",
-   "be completely present",
-   "share weight",
-   "reach into the negative space",
+   "make sure that you're grounded",
+   "feel yourself and just have fun",
+   "take your time",
+   "don't lose your balance",
    "reach with your hands",
-   "lets warm up",
-   "lets start with arms",
-   "shoulders roll",
-   "shoulder pull",
-   "spot running",
-   "swing your elbow back",
-   "punch up punch down"
+   "maintain the kind of pressure that we like",
+   "roll the point",
+   "replace the point",
+   "slide",
+   "stay in one line",
+   "heels do not lift up"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -791,8 +795,8 @@
    "warmup",
    "context",
    "breakdown",
-   "full_demo",
    "follow_along",
+   "full_demo",
    "music_practice"
   ],
   "steps_as_taught": []
@@ -800,7 +804,7 @@
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
-  "a hero video",
+  "the hero video's vision check",
   "licensed images (3 needed)",
   "licensed reference footage"
  ],
@@ -812,6 +816,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "65cdb20928695ad096dc3da336f2de2fbf58c683d79edd528db8aa1192a20549",
- "hero_checked": null
+ "input_fingerprint": "96c58ad8b32f7f733822f1cf4d7e967f4a629781264c5769bf4085c88d58b56d",
+ "hero_checked": "fail"
 }

@@ -294,9 +294,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front
-Cues: say the count before the move; name the body part, then the direction; one correction at a time
+Cues: fijemos el ojo en esa parte; hay un todo en la danza; la coordinacin es fundamental
 
 Sources (4): https://en.wikipedia.org/wiki/Music_of_Bolivia; https://www.wikidata.org/wiki/Q3328603; https://es.wikipedia.org/wiki/Música_de_Bolivia; https://fr.wikipedia.org/wiki/Musique_bolivienne

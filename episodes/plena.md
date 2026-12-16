@@ -81,7 +81,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Step to the 2/4 pulse of the panderetas
 NARRATION: Maintain a social couple formation
-NARRATION: Count it: 1-1-2 / 1-1-2-3.
+NARRATION: Count it: 1-2 / 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -110,7 +110,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-1-2 / 1-1-2-3. The meter is 2/4.
+NARRATION: Count: 1-2 / 1-2-3-4-5-6-7-8. The meter is 2/4.
 NARRATION: Rhythm pattern: Steady pulse on the seguidor with improvisational flourishes on the requinto.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -125,7 +125,7 @@ NARRATION: Drill: Clapping on the downbeat of the Seguidor
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-1-2 / 1-1-2-3 · repetitions: 3
+COUNTS: 1-2 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Engage in call-and-response singing while moving
@@ -133,7 +133,7 @@ NARRATION: Step 4: Incorporate rhythmic clapping with the audience
 NARRATION: Drill: Walking in place to the 2/4 rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-1-2 / 1-1-2-3 · repetitions: 3
+COUNTS: 1-2 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -153,7 +153,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 2/4 pulse using hand-clapping or tapping on knees while seated. · For children: A 'news-reporting' game where children make up a rhyme about their day to the Plena beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-1-2 / 1-1-2-3.
+NARRATION: Count-in: 1-2 / 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 105 bpm
@@ -184,7 +184,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-1-2 / 1-1-2-3. The meter is 2/4.
+NARRATION: Count: 1-2 / 1-2-3-4-5-6-7-8. The meter is 2/4.
 NARRATION: Rhythm pattern: Steady pulse on the seguidor with improvisational flourishes on the requinto.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -198,7 +198,7 @@ NARRATION: Drill: Mimicking the güiro scrape with hands
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-1-2 / 1-1-2-3 · repetitions: 3
+COUNTS: 1-2 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Engage in call-and-response singing while moving
@@ -208,7 +208,7 @@ NARRATION: Drill: Adding a slight hip sway to the scrape rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-1-2 / 1-1-2-3 · repetitions: 3
+COUNTS: 1-2 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -228,7 +228,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 2/4 pulse using hand-clapping or tapping on knees while seated. · For children: A 'news-reporting' game where children make up a rhyme about their day to the Plena beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-1-2 / 1-1-2-3.
+NARRATION: Count-in: 1-2 / 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples moving within a social space; often circular or informal
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 105 bpm
@@ -259,7 +259,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-1-2 / 1-1-2-3. The meter is 2/4.
+NARRATION: Count: 1-2 / 1-2-3-4-5-6-7-8. The meter is 2/4.
 NARRATION: Rhythm pattern: Steady pulse on the seguidor with improvisational flourishes on the requinto.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -273,7 +273,7 @@ NARRATION: Drill: Dancing the basic step with a partner (non-contact)
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-1-2 / 1-1-2-3 · repetitions: 3
+COUNTS: 1-2 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Periodico Step: A rhythmic walking step used while singing or listening to the narrative verses
@@ -281,7 +281,7 @@ NARRATION: Drill: Transitioning to a partner hold
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-1-2 / 1-1-2-3 · repetitions: 3
+COUNTS: 1-2 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -301,7 +301,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 2/4 pulse using hand-clapping or tapping on knees while seated. · For children: A 'news-reporting' game where children make up a rhyme about their day to the Plena beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-1-2 / 1-1-2-3.
+NARRATION: Count-in: 1-2 / 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples moving within a social space; often circular or informal
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 105 bpm
@@ -341,9 +341,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-1-2 / 1-1-2-3
+Counting: 1-2 / 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full
-Cues: contar en nuestra mente; arriba la msica; un dos; abre cierra; al frente atrs
+Cues: un dos; abre cierra; al frente atrs; contar en nuestra mente; arriba la msica
 Common mistakes the studied teachers name: stiff legs (the teacher advises keeping a slight bend in the knees)
 
 Sources (6): https://en.wikipedia.org/wiki/Plena; https://www.wikidata.org/wiki/Q2715398; https://es.wikipedia.org/wiki/Plena_(Puerto_Rico); https://fr.wikipedia.org/wiki/Plena; https://pt.wikipedia.org/wiki/Plena; https://it.wikipedia.org/wiki/Plena

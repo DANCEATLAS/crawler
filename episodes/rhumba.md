@@ -1,6 +1,6 @@
 # Rhumba — episode pack
 
-*Status: draft · built 2026-12-11 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); the how-it-is-danced section; the costume & setting section
 
@@ -118,7 +118,7 @@ NARRATION: Step 1: American style box step: slow step forward on beat 1, quick s
 NARRATION: Step 2: International style basic: quick step on beat 2, quick step on beat 3, slow step on beat 4
 NARRATION: Footwork from the sources: American style: slow-quick-quick box step on beats 1, 3, 4; International style: quick-quick-slow on beats 2, 3, 4
 NARRATION: Drill: Step timing with counts slow-quick-quick and quick-quick-slow
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: slow / quick-quick · repetitions: 3
@@ -143,8 +143,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rise and fall movements; maintain compact steps; no jumps or acrobatics
 NARRATION: Teachers of this dance warn against: moving the upper body and shoulders at the same time as the steps
-NARRATION: Teachers of this dance warn against: bringing ankles too close incorrectly
-NARRATION: Teachers of this dance warn against: arm too far behind yourself
+NARRATION: Teachers of this dance warn against: taking the arm too far behind yourself
+NARRATION: Teachers of this dance warn against: over-leading the underarm turn
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Basic slow-quick-quick steps adapted to seated foot taps and hip sways · For children: Simplified box step as a follow-the-leader game with hip sway imitation
 MUSIC: silence
@@ -192,7 +192,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Use free arm movements
 NARRATION: Drill: Simple turns with timing
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: slow / quick-quick · repetitions: 3
@@ -218,8 +218,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rise and fall movements; maintain compact steps; no jumps or acrobatics
 NARRATION: Teachers of this dance warn against: moving the upper body and shoulders at the same time as the steps
-NARRATION: Teachers of this dance warn against: bringing ankles too close incorrectly
-NARRATION: Teachers of this dance warn against: arm too far behind yourself
+NARRATION: Teachers of this dance warn against: taking the arm too far behind yourself
+NARRATION: Teachers of this dance warn against: over-leading the underarm turn
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Basic slow-quick-quick steps adapted to seated foot taps and hip sways · For children: Simplified box step as a follow-the-leader game with hip sway imitation
 MUSIC: silence
@@ -268,7 +268,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Keep steps compact without rise and fall
 NARRATION: Step 2: Use free arm movements
 NARRATION: Drill: Multiple turns and spins
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: slow / quick-quick · repetitions: 3
@@ -294,8 +294,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rise and fall movements; maintain compact steps; no jumps or acrobatics
 NARRATION: Teachers of this dance warn against: moving the upper body and shoulders at the same time as the steps
-NARRATION: Teachers of this dance warn against: bringing ankles too close incorrectly
-NARRATION: Teachers of this dance warn against: arm too far behind yourself
+NARRATION: Teachers of this dance warn against: taking the arm too far behind yourself
+NARRATION: Teachers of this dance warn against: over-leading the underarm turn
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Basic slow-quick-quick steps adapted to seated foot taps and hip sways · For children: Simplified box step as a follow-the-leader game with hip sway imitation
 MUSIC: silence
@@ -343,8 +343,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: slow / quick-quick
-Demonstration: views used by most teachers: back, front, mirror; tempo progression: slow → full
-Cues: side with the left; bring it in; switch weight; change weight onto the left; side replace close; rock replace side; step to side on 4-1; crossover with your left foot; transfer your weight fully; transfer your weight back; bring your leg back; pivot 90 degrees to your left
-Common mistakes the studied teachers name: moving the upper body and shoulders at the same time as the steps; bringing ankles too close incorrectly; arm too far behind yourself; arm too behind follower; too late with the under arm turn
+Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full; repetitions per step: about 2
+Cues: side with the left; bring it in; switch weight; change weight onto the left; step to side on 4-1; crossover with your left foot; transfer your weight fully; transfer your weight back; bring your leg back; pivot 90 degrees to your left; extend your right arm; extend your left arm
+Common mistakes the studied teachers name: moving the upper body and shoulders at the same time as the steps; taking the arm too far behind yourself; over-leading the underarm turn; being too late with the underarm turn
 
 Sources (6): https://en.wikipedia.org/wiki/Ballroom_rumba; https://www.wikidata.org/wiki/Q221438; https://es.wikipedia.org/wiki/Rumba_de_salón; https://fr.wikipedia.org/wiki/Rumba_(danse_de_salon); https://pt.wikipedia.org/wiki/Rumba; https://archive.org/details/ERIC_ED146720

@@ -41,13 +41,34 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Trepak",
   "wikidata_qid": "Q6524609",
   "unesco": false,
-  "hero_video_youtube_id": "Dnz1YaQD0OU",
+  "hero_video_youtube_id": "D_y0lBYpyN4",
   "video_stack": [
    {
-    "youtube_id": "Dnz1YaQD0OU",
+    "youtube_id": "D_y0lBYpyN4",
     "role": "hero",
-    "title": "Танець «Тропак»",
-    "channel": "KOZAMEDIA",
+    "title": "ТРОПАК. ГОРИЦВIТ - 2017 - на 40-летии Народного ансамбля танца РОВЕСНИКА",
+    "channel": "РАДОСТЬ - Народный ансамбль танца - г. Днепр",
+    "hd": true
+   },
+   {
+    "youtube_id": "hGHzFmoyCM8",
+    "role": "rendition",
+    "title": "Hopak by Tropak",
+    "channel": "akatnick",
+    "hd": false
+   },
+   {
+    "youtube_id": "IT5vy3XNaZk",
+    "role": "rendition",
+    "title": "Tropak - 2013 BCUCF",
+    "channel": "Chris Dmytruk",
+    "hd": true
+   },
+   {
+    "youtube_id": "GvZ6qRJxnZc",
+    "role": "rendition",
+    "title": "Tropak Kozachok DAnce",
+    "channel": "Chris Dmytruk",
     "hd": true
    }
   ],
@@ -85,13 +106,12 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_small",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-16T05:57:04Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-16T21:00:59Z",
    "soft_fail": [
-    "named",
-    "camera_ok"
+    "named"
    ]
   },
   "related_slugs": [
@@ -332,33 +352,89 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "D_y0lBYpyN4",
+   "url": "https://www.youtube.com/watch?v=D_y0lBYpyN4",
+   "analysed_on": "2026-12-16",
+   "observation": {
+    "setting": "a stage with curtains and a floral arrangement, likely a performance hall",
+    "dancers": "a group of 10 men",
+    "formation_and_space": "the dancers move in lines, circles, and scattered formations, frequently changing positions across the stage",
+    "posture": "upright torso, deep knee bends, and shifts in weight",
+    "footwork": "syncopated stamps, rapid stepping, and leaps; the footwork is fast and complex, making it difficult to see individual weight transfers",
+    "arms_and_hands": "arms are held in various positions: crossed, on hips, or extended; some dancers hold tambourines",
+    "hips_and_torso": "the torso is used for balance during jumps and squats; there are no specific hip isolations",
+    "partnering": "none; the dancers perform as a group with synchronized movements",
+    "levels_jumps_turns": "frequent use of low-level movements including deep squats, knee drops, and crawling, as well as high-level jumps and turns",
+    "costume_and_props": "traditional Ukrainian-style costume: white shirts, wide blue trousers, and red sashes; some dancers hold tambourines",
+    "cannot_infer": "the fast pace and complex footwork make it difficult to see individual weight transfers and precise foot placement",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "percussion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "accelerating",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "dancers enter the stage with a series of rapid, syncopated stamps and low-level squatting movements"
+     },
+     {
+      "start_s": 28,
+      "end_s": 35,
+      "what": "a group formation where dancers perform synchronized jumps and turns"
+     },
+     {
+      "start_s": 48,
+      "end_s": 55,
+      "what": "dancers perform a series of knee drops and crawling movements"
+     },
+     {
+      "start_s": 124,
+      "end_s": 130,
+      "what": "a high-energy sequence of split jumps and rapid footwork"
+     },
+     {
+      "start_s": 226,
+      "end_s": 232,
+      "what": "dancers perform a series of low-level, squatting kicks while moving in a circle"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 4,
+  "gaps": 3,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/tropak.json"
  },
- "fingerprint": "caebc7754e123251",
+ "fingerprint": "b7ee718ed1f6efa2",
  "updated": "2026-12-16"
 }

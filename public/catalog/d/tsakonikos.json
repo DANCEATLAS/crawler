@@ -274,7 +274,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -286,15 +286,56 @@
     "label": "two or more signature moves"
    },
    {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "O5uj6Y2l6Y0",
+   "url": "https://www.youtube.com/watch?v=O5uj6Y2l6Y0",
+   "analysed_on": "2026-12-16",
+   "observation": {
+    "setting": "outdoor stage, public performance",
+    "dancers": "large group of men and women",
+    "formation_and_space": "open circle, winding into a spiral",
+    "posture": "upright torso, knees slightly bent",
+    "footwork": "rhythmic stepping, weight shifts on the beat",
+    "arms_and_hands": "linked at elbows, held high",
+    "hips_and_torso": "minimal movement, mostly upright",
+    "partnering": "linked in a continuous line",
+    "levels_jumps_turns": "no jumps or floor work, steady walking pace",
+    "costume_and_props": "traditional Greek folk costumes",
+    "cannot_infer": "exact footwork details due to camera distance",
+    "music_heard": {
+     "instruments": [
+      "violin",
+      "lute",
+      "drum"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "5/4"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "the leader guides the line into a spiral"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -304,6 +345,6 @@
   "polished": false,
   "file": "episodes/tsakonikos.json"
  },
- "fingerprint": "c571525051efe671",
- "updated": "2026-12-15"
+ "fingerprint": "4f32479c777b58fc",
+ "updated": "2026-12-16"
 }

@@ -326,7 +326,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -348,27 +348,167 @@
    {
     "key": "signature_moves",
     "label": "two or more signature moves"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "mistakes": "lesson",
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "KmAZuEgGOks",
+   "url": "https://www.youtube.com/watch?v=KmAZuEgGOks",
+   "title": "LEARN HOW TO DANCE SAMBA DE RODA",
+   "channel": "Mestrona Renata EFI",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces the class and the dance style."
+    },
+    {
+     "t": "1:10",
+     "seconds": 70,
+     "segment": "breakdown",
+     "note": "The teacher explains the basic posture and hip movements."
+    },
+    {
+     "t": "1:35",
+     "seconds": 95,
+     "segment": "breakdown",
+     "note": "The teacher explains the hand movements."
+    },
+    {
+     "t": "1:50",
+     "seconds": 110,
+     "segment": "breakdown",
+     "note": "The teacher explains the footwork."
+    },
+    {
+     "t": "3:08",
+     "seconds": 188,
+     "segment": "other",
+     "note": "The teacher uses a scarf to demonstrate the hand movements."
+    },
+    {
+     "t": "4:40",
+     "seconds": 280,
+     "segment": "music_practice",
+     "note": "The teacher practices the steps with music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic Samba de Roda",
+     "counts": "1-2-3",
+     "description": "A low-posture step with side-to-side hip movements and back-stepping footwork."
+    }
+   ],
+   "cues": [
+    "go down",
+    "side side side",
+    "one two three"
+   ],
+   "images": [
+    "imagine you have a very long skirt",
+    "keep your knees low"
+   ],
+   "common_mistakes": [
+    "pointing your feet",
+    "lifting your hands too high"
+   ],
+   "safety": [
+    "keep your feet all in the ground"
+   ],
+   "teacher_style": "The teacher is encouraging and uses a friendly, direct tone to guide students through the steps. She breaks down the movements into manageable parts and emphasizes the importance of maintaining a low center of gravity.",
+   "distinctive_method": "The teacher uses a scarf as a prop to help students visualize the hand movements, which is a helpful and creative way to teach.",
+   "what_works": [
+    "The teacher uses a prop to visualize the hand movements.",
+    "The teacher breaks down the steps into simple, repeatable parts."
+   ],
+   "what_hinders": [
+    "The video is a bit shaky at times.",
+    "The teacher's explanations are sometimes a bit repetitive."
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher is standing in front of the camera and talking to the students.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 110,
+     "end_s": 120,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the basic posture and hip movements.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 135,
+     "end_s": 145,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the hand movements.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 150,
+     "end_s": 160,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the footwork.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 308,
+     "end_s": 318,
+     "topic": "teaching",
+     "observation": "The teacher uses a scarf to demonstrate the hand movements.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 440,
+     "end_s": 450,
+     "topic": "movement",
+     "observation": "The teacher practices the steps with music.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 4,
+  "gaps": 3,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/roda.json"
  },
- "fingerprint": "ec97b2c19d9e0842",
- "updated": "2026-12-06"
+ "fingerprint": "4f4a19645402e737",
+ "updated": "2026-12-16"
 }

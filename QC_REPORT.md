@@ -1,5 +1,5 @@
 # QC review queue
-_Generated 2026-12-16T07:21:26Z_
+_Generated 2026-12-16T22:37:15Z_
 
 | slug | gate | score | reasons | duplicate of |
 |---|---|---|---|---|
@@ -134,6 +134,7 @@ _Generated 2026-12-16T07:21:26Z_
 | dartington-morris | reject | 9.4 | judge_score=9.4, not_a_dance |  |
 | icknield-way-morris-men | reject | 9.4 | judge_score=9.4, not_a_dance |  |
 | apsara-aali | reject | 9.4 | judge_score=9.4, not_a_dance |  |
+| danza | reject | 9.4 | judge_score=9.4, not_a_dance |  |
 | you-got-served | reject | 9.35 | judge_score=9.35, not_a_dance |  |
 | winster-guisers | reject | 9.35 | sections_filled, sacred_handled, judge_score=9.35, not_a_dance, sacred |  |
 | pee-wee-s-big-adventure | reject | 9.35 | judge_score=9.35, doubts=1, not_a_dance |  |
@@ -302,7 +303,6 @@ _Generated 2026-12-16T07:21:26Z_
 | sabaragamuwa-province-sri-lanka | reject | 8.65 | profile_long_len, sections_filled, judge_score=8.65, not_a_dance |  |
 | scotland | reject | 8.65 | profile_long_len, sections_filled, judge_score=8.65, not_a_dance |  |
 | sophisticated-swing | reject | 8.65 | judge_score=8.65, not_a_dance |  |
-| turkish-language | reject | 8.65 | judge_score=8.65, not_a_dance, sacred |  |
 
 ## Audit: possible duplicates kept live, need a human (1)
 

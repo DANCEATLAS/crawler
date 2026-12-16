@@ -502,115 +502,140 @@
    "url": "https://www.youtube.com/watch?v=qM9C2B-87Mo",
    "title": "Pachanga Basics | Salsa Footwork Lesson #5",
    "channel": "Krambo Dance",
-   "analysed_on": "2026-11-03",
+   "analysed_on": "2026-12-16",
    "level": "beginner",
    "language": "English",
-   "counting_scheme": "1-3-5-7 with and-counts (and-1, and-3, and-5, and-7)",
+   "counting_scheme": "1-3-5-7 / and-1-and-3-and-5-and-7",
    "parts": [
-    {
-     "t": "0:04",
-     "seconds": 4,
-     "segment": "full_demo",
-     "note": "Demonstrates the pachanga basic footwork in front of a mirror."
-    },
     {
      "t": "0:18",
      "seconds": 18,
      "segment": "intro",
-     "note": "Introduces himself and the lesson on basic pachanga steps."
+     "note": "Teacher introduces himself and the lesson topic."
     },
     {
      "t": "0:48",
      "seconds": 48,
      "segment": "breakdown",
-     "note": "Breaks down upper body movement and posture."
+     "note": "Teacher explains the basic posture and counting."
     },
     {
-     "t": "1:10",
-     "seconds": 70,
-     "segment": "breakdown",
-     "note": "Explains the counting scheme and preparation phase."
+     "t": "1:17",
+     "seconds": 77,
+     "segment": "count_in",
+     "note": "Teacher explains the counting scheme."
     },
     {
-     "t": "2:06",
-     "seconds": 126,
+     "t": "2:05",
+     "seconds": 125,
      "segment": "breakdown",
-     "note": "Explains weight shifting from right to left."
+     "note": "Teacher explains the weight transfer."
+    },
+    {
+     "t": "2:18",
+     "seconds": 138,
+     "segment": "slow_practice",
+     "note": "Teacher demonstrates the weight transfer exercise."
     },
     {
      "t": "4:26",
      "seconds": 266,
      "segment": "breakdown",
-     "note": "Details footwork mechanics and opening knees."
+     "note": "Teacher explains the footwork."
     },
     {
      "t": "5:56",
      "seconds": 356,
      "segment": "breakdown",
-     "note": "Practicing heel-toe movements."
+     "note": "Teacher explains the heel-toe movement."
     }
    ],
    "steps": [
     {
-     "name": "basic step",
-     "counts": "and-1-and-3-and-5-and-7",
-     "description": "weight shifts from right to left and back, knees bent, feet stay close together; lean slightly forward, keep upper body still, arms relaxed",
-     "t": "0:59",
-     "seconds": 59
-    },
-    {
-     "name": "weight shift",
-     "counts": "and-1-and-3-and-5-and-7",
-     "description": "weight shifts from right to left, feet stay close together; hips follow the weight shift",
-     "t": "2:18",
-     "seconds": 138
-    },
-    {
-     "name": "footwork",
-     "counts": "and-1-and-3-and-5-and-7",
-     "description": "start with left, open right foot, then left, then right, knees open and close; upper body stays still",
-     "t": "4:37",
-     "seconds": 277
+     "name": "basic pachanga step",
+     "counts": "1-3-5-7",
+     "description": "A grounded, knee-bouncing glide with weight transfer from side to side."
     }
    ],
    "cues": [
-    "and one and three and five and seven",
+    "keep your knees relaxed",
+    "stay on your knees",
+    "don't go down and up",
     "keep your feet together",
-    "relax your knees"
+    "lean slightly forward"
    ],
    "images": [
-    "imagine you are like a doll and it's a plastic doll"
+    "imagine you are like a doll",
+    "it's a plastic doll, so there are no joints"
    ],
    "common_mistakes": [
-    "doing squats instead of small forward and back movements",
-    "making big upper body movements",
-    "bringing upper body too much back"
+    "doing squats (going down and up)",
+    "making big movements",
+    "bringing the upper body too far back"
    ],
    "safety": [
-    "relax your knees",
-    "stay on your knees"
+    "keep your neck relaxed"
    ],
-   "teacher_style": "The instructor breaks down salsa pachanga footwork thoroughly with clear verbal explanations and repeated demonstrations facing the mirror. He systematically details upper and lower body mechanics, weight shifts, and common pitfalls.",
+   "teacher_style": "The teacher is encouraging and emphasizes the importance of practice. He uses clear, repetitive instructions to break down complex movements into manageable parts.",
+   "distinctive_method": "The teacher uses a 'plastic doll' metaphor to emphasize the need for a fluid, jointless movement in the upper body.",
    "what_works": [
-    "Clear mirror angle showing both front and back view in reflection",
-    "Detailed breakdown of upper and lower body coordination"
+    "The teacher uses a mirror to show the movement from the front.",
+    "The teacher breaks down the movement into small, manageable parts.",
+    "The teacher uses clear, repetitive cues."
    ],
    "what_hinders": [
-    "Long verbal explanations before full speed practice"
+    "The teacher's explanations can be a bit repetitive at times."
    ],
-   "steps_read": {
-    "readings": 2,
-    "by": [
-     "gemini-3.5-flash-lite",
-     "gemini-3.1-flash-lite"
-    ],
-    "counts_alike": 1.0,
-    "from_s": 28,
-    "to_s": 508,
-    "asked_on": "2026-11-30",
-    "checked_by_a_person": false
-   },
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the basic pachanga step in front of a mirror.",
+     "viewpoint": "mirror",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 48,
+     "end_s": 58,
+     "topic": "teaching",
+     "observation": "The teacher explains the posture and points to his chest, hips, and abs.",
+     "viewpoint": "mirror",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 137,
+     "end_s": 142,
+     "topic": "teaching",
+     "observation": "The teacher demonstrates the incorrect squatting movement.",
+     "viewpoint": "mirror",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 218,
+     "end_s": 228,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the weight transfer exercise.",
+     "viewpoint": "mirror",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 433,
+     "end_s": 443,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the footwork exercise.",
+     "viewpoint": "mirror",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
    "seen": {
+    "from_s": 0,
+    "to_s": 480,
     "checked_by_a_person": false
    }
   },
@@ -755,6 +780,6 @@
   "polished": false,
   "file": "episodes/pachanga.json"
  },
- "fingerprint": "5362f2340ff18256",
- "updated": "2026-11-30"
+ "fingerprint": "ee5ed2b7e7603502",
+ "updated": "2026-12-16"
 }

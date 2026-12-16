@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "abay",
  "name": "Abayı",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "AZ"
@@ -12,11 +12,13 @@
   "name": "Abayı",
   "country": "Azerbaijan",
   "country_code": "AZ",
+  "flag_emoji": "🇦🇿",
   "region": "Caucasus",
+  "family": "folk-circle",
   "era": "Traditional; melody composed by Shaki composers",
-  "tagline": "Shaki's comic dance poking fun at middle age",
-  "profile": "Abayı (Azerbaijani: Abayı) is an Azerbaijani folk dance originating in the Shaki and Zaqatala regions, whose subject is middle age — in this area middle-aged people are called \"Abayı\" — and which is performed with slightly exaggerated, comic movements at a slow tempo (Wikipedia; Azerbaijani dances). Its melody was written by Shaki composers; once a group dance, it later evolved into a solo form, traditionally accompanied by instruments such as the tar, kamancha, saz and daf.",
-  "insight": "Abayı is a rare example of gently satirical folk dance: by exaggerating the gestures of the middle-aged, it turns the dignity of age into affectionate comedy, reflecting the regional humor of the Shaki–Zaqatala area (Wikipedia).",
+  "tagline": "A slow Azerbaijani comic solo dance depicting middle age",
+  "profile": "Abayı is an Azerbaijani folk dance with roots in the Shaki and Zaqatala regions of Azerbaijan. Named after the local word for middle-aged people, the dance takes middle age as its core theme. Performed at a slow tempo by men or women, it features slightly exaggerated and humorous movements. Once performed as a group dance, Abayı evolved into an individual solo performance accompanied by traditional instruments including the tar, kamancha, saz, and daf.",
+  "insight": "In the Shaki and Zaqatala regions of Azerbaijan, middle-aged dancers turn their own stage of life into gentle comedy through Abayı, a slow dance named after the local term for the middle-aged.",
   "aliases": [
    "Abayi",
    "Abani",
@@ -29,45 +31,60 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Abayi",
-   "https://en.wikipedia.org/wiki/Azerbaijani_dances"
+   "https://en.wikipedia.org/wiki/Azerbaijani_dances",
+   "https://www.wikidata.org/wiki/Q4663610"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Abayi",
   "wikidata_qid": "Q4663610",
   "unesco": false,
-  "hero_video_youtube_id": "ptO3E7Dp6Bg",
+  "hero_video_youtube_id": "Lw9W3d8YFD0",
   "video_stack": [
    {
-    "youtube_id": "ptO3E7Dp6Bg",
+    "youtube_id": "Lw9W3d8YFD0",
     "role": "hero",
-    "title": "Demir, Türkmen Kızına Abayı Yaktı - Savaşçı 99. Bölüm",
-    "channel": "Savaşçı",
+    "title": "Gülben Ergen - Abayı Yaktım (Powertürk TV)",
+    "channel": "Uzayli Müzik Arşivi",
     "hd": true
    },
    {
-    "youtube_id": "IqWesZ6mfaU",
+    "youtube_id": "HhfMhrx9hZs",
     "role": "rendition",
-    "title": "Bêhna Nebî",
-    "channel": "Rohat Abay",
-    "hd": true
+    "title": "ABAY rəqs qurupu (RUTULLAR) #rutul #lezgireqsmahnilari #dance",
+    "channel": "Rutul music",
+    "hd": false
    },
    {
-    "youtube_id": "4C7IRK0rpaE",
+    "youtube_id": "TocsuwXybOQ",
     "role": "rendition",
-    "title": "HAKAN İŞLEYEN   Anana Abayı Yaktım",
-    "channel": "AlemTv - Biz Konuşuyoruz ",
+    "title": "Gülben Ergen Abayı Yaktım Md Altyapı",
+    "channel": "MD Altyapı Müzikler (MDMedya)",
+    "hd": false
+   },
+   {
+    "youtube_id": "sQfH1UC79wY",
+    "role": "rendition",
+    "title": "Gülben Ergen-abayı yaktım",
+    "channel": "Mesut Kiraz",
     "hd": true
    }
   ],
   "lat": 41.19,
   "lng": 47.17,
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-16T20:13:40Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Abayı originated in the Shaki and Zaqatala regions of Azerbaijan, where the word \"Abayı\" is used locally to refer to middle-aged people. Built directly around the subject matter of middle age, the dance translates the mannerisms and life stage of older adults into a performance that is both entertaining and lightheartedly humorous.\n\nThe music for Abayı was created by composers from Shaki. Played at a measured, slow tempo, the accompaniment relies on classic Azerbaijani traditional instruments. Performers dance to the plucked strings of the tar and saz, the bowed voice of the kamancha, and the rhythmic frame-drum strokes of the daf. This melodic and rhythmic backing establishes the slow pace required for the dancer to execute subtle, comedic gestures.\n\nIn its early form, Abayı was performed by groups of dancers. Over time, the performance structure transitioned from collective ensemble movement to an individual solo dance. Both middle-aged men and middle-aged women execute the performance, bringing an exaggerated, theatrical quality to the movement while maintaining a slow tempo.\n\nBeyond its performance context, the physical practice of Abayı provides distinct health benefits. The sustained, slow movements strengthen muscles and bones, enhance joint flexibility and coordination, support cardiovascular health, build physical endurance, and help reduce stress and anxiety.",
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:qc_failed_pending_recrawl",
   "hero_qc": {
    "verdict": "fail",
-   "checked_at": "2026-12-16T06:05:55Z",
+   "checked_at": "2026-12-16T21:02:00Z",
    "soft_fail": [
     "not_talking_head"
    ]
@@ -77,6 +94,232 @@
    "asma-kasma"
   ]
  },
- "fingerprint": "77e906b8a19d40b7",
+ "profile": {
+  "sections": {
+   "origins_and_history": "Abayı originated in the Shaki and Zaqatala regions of Azerbaijan. The dance takes its name from the local terminology in these areas, where middle-aged people are called \"Abayı.\" The melody of the dance was created by composers from Shaki. Historically, Abayı began as a group performance before evolving into an individual solo dance style.",
+   "how_it_is_danced": "The dance is performed at a slow tempo by either middle-aged men or women. Performers use slightly exaggerated and humorous movements to convey the theme of middle age. Originally executed in group formations, modern practice focuses on individual solo performance.",
+   "music_and_instruments": "The melody of Abayı was composed by Shaki composers. The performance is set to a slow tempo and is traditionally accompanied by Azerbaijani musical instruments, including the long-necked plucked lute (tar), bowed spike fiddle (kamancha), plucked folk lute (saz), and frame drum (daf).",
+   "costume_and_setting": "Costume details and specific performance settings are not described in sources.",
+   "occasions_and_meaning": "The primary subject matter of Abayı is middle age. The dance serves as an entertaining performance that humorously portrays the middle-aged phase of life. In addition to entertainment, the practice brings health benefits including cardiovascular improvement, muscle and bone strengthening, increased flexibility, better coordination, built endurance, and stress reduction.",
+   "notable_figures": "The specific creators of the dance's melody are identified collectively as Shaki composers. Individual dancers or named historical choreographers are not described in sources.",
+   "regional_variants": "The dance is specific to the Shaki and Zaqatala regions of Azerbaijan. Further sub-regional variants are not described in sources.",
+   "lineage": "Abayı belongs to the Azerbaijani folk dance tradition, originating as a traditional group dance in Shaki and Zaqatala before evolving into its present individual solo form."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Adopt an exaggerated, humorous posture appropriate for portraying middle age.",
+    "Execute slow, deliberate steps matched to the measured tempo of the tar and daf.",
+    "Incorporate theatrical body gestures that exaggerate middle-aged movement mannerisms."
+   ],
+   "rhythm": "Slow tempo",
+   "formation": "Individual solo (formerly group formation)",
+   "level_notes": "Accessible to middle-aged adult beginners due to its slow tempo and emphasis on expressive comic gesture over technical jumps."
+  },
+  "claims": [
+   {
+    "text": "Abayı originates in the Shaki and Zaqatala regions of Azerbaijan.",
+    "source": "https://en.wikipedia.org/wiki/Abayi"
+   },
+   {
+    "text": "The central topic of the dance is middle age.",
+    "source": "https://en.wikipedia.org/wiki/Abayi"
+   },
+   {
+    "text": "In Shaki and Zaqatala, middle-aged people are called Abayı and perform this dance.",
+    "source": "https://en.wikipedia.org/wiki/Abayi"
+   },
+   {
+    "text": "The melody for Abayı was created by composers from Shaki.",
+    "source": "https://en.wikipedia.org/wiki/Abayi"
+   },
+   {
+    "text": "The dance features exaggerated comic movements performed at a slow tempo.",
+    "source": "https://en.wikipedia.org/wiki/Abayi"
+   },
+   {
+    "text": "Abayı transitioned from a group dance into a solo performance.",
+    "source": "https://en.wikipedia.org/wiki/Abayi"
+   },
+   {
+    "text": "Traditional instruments used in Abayı include the tar, kamancha, saz, and daf.",
+    "source": "https://en.wikipedia.org/wiki/Abayi"
+   }
+  ],
+  "citation": {
+   "claims": 8,
+   "supported": 7,
+   "rate": 0.875
+  },
+  "gaps": [
+   "Specific step patterns and count breakdowns are not described in sources.",
+   "Exact musical meter and BPM numbers are not described in sources.",
+   "Traditional costume requirements are not described in sources."
+  ],
+  "confidence": 0.9,
+  "music_profile": {
+   "tempo_bpm": "slow tempo",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [
+    "tar",
+    "kamancha",
+    "saz",
+    "daf"
+   ],
+   "vocal_style": "not described in sources",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "humorous",
+    "exaggerated",
+    "entertaining",
+    "measured"
+   ],
+   "reference_recordings": [],
+   "sound_description": "The music features melody composed by Shaki musicians, driven by the rhythmic framing of the daf alongside the melodic interplay of the tar, saz, and kamancha at a slow, measured tempo suitable for comedic pantomime."
+  },
+  "movement_profile": {
+   "posture": "Exaggerated humorous posture depicting middle age; detailed alignment not described in sources.",
+   "footwork": "Slow steps matching the deliberate tempo; detailed footwork counts not described in sources.",
+   "arms_and_hands": "Exaggerated gestures used for comedic effect; specific hand positions not described in sources.",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Individual solo dance space; historically performed in groups.",
+   "partnering": "None (individual solo dance).",
+   "tempo_feel": "Slow and deliberate.",
+   "signature_moves": [
+    {
+     "name": "Middle-age exaggeration",
+     "description": "Humorous, exaggerated physical gestures illustrating the mannerisms of middle age."
+    }
+   ],
+   "levels_and_jumps": "Low impact slow ground-level movement without jumps.",
+   "difficulty": "beginner",
+   "what_to_avoid": "Avoid fast tempo or aggressive athletic movements that detract from the slow, humorous characterization."
+  },
+  "episode_brief": {
+   "title_hook": "The Humor of Middle Age in Shaki",
+   "logline": "Discover Abayı, an Azerbaijani solo dance from Shaki and Zaqatala that turns the posture and gestures of middle age into slow-paced comic art.",
+   "beats": [
+    "Open in the regional landscape of Shaki, introducing the local term 'Abayı' used for middle-aged people.",
+    "Introduce the instruments: the plucked tar and saz, the bowed kamancha, and the beating daf.",
+    "Demonstrate the evolution of Abayı from an old group dance into a solo character performance.",
+    "Break down the slow, exaggerated physical gestures that create the dance's gentle humor.",
+    "Highlight the physical health benefits of the slow movements, from joint flexibility to stress relief."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Level 1: Tempo and Stance",
+     "goal": "Internalize the slow tempo and establish the comic middle-aged character posture.",
+     "drills": [
+      "Step in place to a slow daf beat.",
+      "Practice adopting exaggerated, relaxed upper-body postures."
+     ]
+    },
+    {
+     "level": "Level 2: Expressive Gestures",
+     "goal": "Add exaggerated arm and head gestures to convey humor.",
+     "drills": [
+      "Isolate slow arm gestures depicting everyday middle-aged actions.",
+      "Combine facial humor and body posture while stepping slowly."
+     ]
+    },
+    {
+     "level": "Level 3: Full Solo Performance",
+     "goal": "Combine footwork, posture, and gesture into a complete solo improvisation.",
+     "drills": [
+      "Perform a continuous solo sequence across the floor to live or recorded tar and kamancha music."
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Close-ups of traditional Azerbaijani instruments (tar, kamancha, saz, daf).",
+    "Exaggerated facial expressions and character gestures of middle-aged dancers.",
+    "Historic and scenic views of the Shaki and Zaqatala regions."
+   ],
+   "instructor_persona": "An encouraging, expressive instructor who emphasizes theatrical humor, character interpretation, and relaxed movement over rigid technical precision.",
+   "music_cue": "Slow-tempo instrumental performance featuring tar, kamancha, saz, and daf composed in the Shaki style."
+  },
+  "connections": [
+   {
+    "name": "Agir Karadagi",
+    "relation": "same_region",
+    "note": "Shares regional Azerbaijani folk dance origins and slow movement characteristics."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Performers execute the exaggerated arm, torso, and facial gestures depicting middle age while seated safely in a chair.",
+    "standing_version": "Perform the slow stepping patterns while holding onto a supportive chair back or rail.",
+    "tempo_and_range": "Maintain the original slow tempo while keeping arm movements within a comfortable range of motion.",
+    "counts": "Slow 1-2 step counts matching the steady drum rhythm.",
+    "avoid": [
+     "Rapid directional changes",
+     "Deep knee bends"
+    ]
+   },
+   "children": {
+    "game_version": "Turn the performance into a character-acting game where children imitate the slow, funny walking habits of grandparents.",
+    "duration_minutes": "3",
+    "counts": "Simple 1-2-3-4 slow walking counts.",
+    "avoid": [
+     "Rigid formal posture requirements"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-16T20:13:40Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 7,
+  "of": 15,
+  "missing": [
+   {
+    "key": "story",
+    "label": "origins, meaning and occasions, dress and setting — written from sources"
+   },
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "posture",
+    "label": "posture"
+   },
+   {
+    "key": "arms",
+    "label": "arms and hands"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ]
+ },
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 10,
+  "runtime_min": 50,
+  "polished": true,
+  "file": "episodes/abay.json"
+ },
+ "fingerprint": "d519b5ac7a9607af",
  "updated": "2026-12-16"
 }

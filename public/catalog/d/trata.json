@@ -244,7 +244,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 9,
   "of": 15,
   "missing": [
    {
@@ -252,28 +252,12 @@
     "label": "origins, meaning and occasions, dress and setting — written from sources"
    },
    {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
     "key": "posture",
     "label": "posture"
    },
    {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
    },
    {
     "key": "mistakes",
@@ -284,16 +268,148 @@
     "label": "a hero video that passed the vision check"
    },
    {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
+  "via": {
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
+   "lesson_plan": "lesson",
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "05lnmJ4YITg",
+   "url": "https://www.youtube.com/watch?v=05lnmJ4YITg",
+   "title": "I Trata,Grecia,Didattica, Tutorial, with Juancarlos Battilani",
+   "channel": "Juan Carlos Battilani",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "Italian",
+   "counting_scheme": "1-2-3-4-5-6",
+   "parts": [
+    {
+     "t": "0:07",
+     "seconds": 7,
+     "segment": "intro",
+     "note": "Teacher introduces the dance and its characteristics to the class"
+    },
+    {
+     "t": "0:50",
+     "seconds": 50,
+     "segment": "breakdown",
+     "note": "Teacher breaks down the net-hauling arm movements"
+    },
+    {
+     "t": "1:15",
+     "seconds": 75,
+     "segment": "breakdown",
+     "note": "Teacher breaks down the footwork and syrtos steps"
+    },
+    {
+     "t": "1:55",
+     "seconds": 115,
+     "segment": "music_practice",
+     "note": "Teacher and students practice the dance steps with music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "sirtos",
+     "counts": "1-2-3-4-5-6",
+     "description": "step right foot to the side, cross left foot behind, step right foot to the side, cross left foot in front of right foot, step right foot to the side, step left foot in place; dancers hold hands in a ",
+     "t": "1:29",
+     "seconds": 89
+    },
+    {
+     "name": "movimento della barca",
+     "counts": "6",
+     "description": "Arm movements imitating pulling rope and hauling nets"
+    },
+    {
+     "name": "passi di sirtos",
+     "counts": "6",
+     "description": "Six-step pattern moving to the right with crossing behind"
+    }
+   ],
+   "cues": [
+    "tirare e lasciare",
+    "fuori la rete dentro la rete",
+    "sei passi"
+   ],
+   "images": [
+    "movimenti di un uomo a bordo"
+   ],
+   "teacher_style": "The instructor explains the cultural context and movements of the dance verbally before demonstrating them step by step with a group of students. He combines detailed breakdowns of arm gestures and footwork with counts and slow practice accompanied by music.",
+   "distinctive_method": "Explaining the historical narrative and occupational gestures (net hauling) as a direct mnemonic for the choreography.",
+   "what_works": [
+    "Clear verbal explanation of movements before execution",
+    "Repetition of steps with music"
+   ],
+   "what_hinders": [
+    "Lack of close-ups on footwork during practice"
+   ],
+   "evidence": [
+    {
+     "start_s": 7,
+     "end_s": 49,
+     "topic": "teaching",
+     "observation": "Teacher stands in front of students explaining the dance movements",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact foot placement",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 57,
+     "end_s": 110,
+     "topic": "movement",
+     "observation": "Teacher demonstrates arm motions mimicking pulling and casting nets",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 120,
+     "end_s": 144,
+     "topic": "movement",
+     "observation": "Teacher and students hold hands and practice the step sequence",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact footwork details of students",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 218,
+     "end_s": 258,
+     "topic": "movement",
+     "observation": "Group dances in a circle with music, alternating footwork and net-hauling gestures",
+     "viewpoint": "back, unknown",
+     "cannot_infer": "upper body posture of all participants",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 30,
+    "to_s": 510,
+    "asked_on": "2026-12-16",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -303,6 +419,6 @@
   "polished": false,
   "file": "episodes/trata.json"
  },
- "fingerprint": "5d339763d7916e1a",
- "updated": "2026-12-04"
+ "fingerprint": "78bc0a01db95909e",
+ "updated": "2026-12-16"
 }

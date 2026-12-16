@@ -113,9 +113,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 73 tutorial(s) of the ritual-sacred family studied · videos studied: 73
-Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: deong-ttakki-deongtta-eolssu; 1-2-3-4; uno dos; dong-gi-dong; dong-dong-dong; dong-ta-dong; loosen those hips; connect with the earth; knees have to be bent; arms and your hands are free; satu dua tiga empat; always smile
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4-5-6-7-8
+Demonstration: views used by most teachers: front, side; tempo progression: slow
+Cues: kaki bentuk v; bahu sama siku sejajar; siku ditarik ke belakang; kepala ngikut tangan
+Common mistakes the studied teachers name: kaki terlalu lebar; dagu terlalu maju
 
 Sources (6): https://en.wikipedia.org/wiki/Balinese_dance; https://www.wikidata.org/wiki/Q713965; https://es.wikipedia.org/wiki/Danza_balinesa; https://pt.wikipedia.org/wiki/Dança_balinesa; https://de.wikipedia.org/wiki/Balinesischer_Tanz; https://archive.org/details/20131117program

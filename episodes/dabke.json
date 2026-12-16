@@ -2,7 +2,7 @@
  "slug": "dabke",
  "name": "Dabke",
  "pack_version": "e2",
- "built_at": "2026-12-05T20:45:01Z",
+ "built_at": "2026-12-16T22:32:05Z",
  "researched_at": "2026-12-04T19:00:50Z",
  "qc_score": 9.5,
  "status": "draft",
@@ -273,7 +273,7 @@
       "Drill: Side-step and cross-step in slow motion."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -317,7 +317,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Avoid leaning forward or breaking the grip with neighbors, which disrupts the line's unity."
+      "Avoid leaning forward or breaking the grip with neighbors, which disrupts the line's unity.",
+      "Teachers of this dance warn against: leaning forward or to the side while squatting"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -419,7 +420,7 @@
       "Drill: Linking arms and moving laterally as a group."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -464,7 +465,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Avoid leaning forward or breaking the grip with neighbors, which disrupts the line's unity."
+      "Avoid leaning forward or breaking the grip with neighbors, which disrupts the line's unity.",
+      "Teachers of this dance warn against: leaning forward or to the side while squatting"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -567,7 +569,7 @@
       "Drill: Twirling a handkerchief while maintaining footwork."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -612,7 +614,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Avoid leaning forward or breaking the grip with neighbors, which disrupts the line's unity."
+      "Avoid leaning forward or breaking the grip with neighbors, which disrupts the line's unity.",
+      "Teachers of this dance warn against: leaning forward or to the side while squatting"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -852,24 +855,31 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3-4-5-6",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
    "views used by most teachers: front, side, mirror",
-   "tempo progression: slow → full"
+   "tempo progression: slow → full",
+   "repetitions per step: about 3"
   ],
   "cues": [
    "kick with right slide back with left",
    "step kick and slide right left and stomp",
-   "hop with your left and your right knee goes up"
+   "hop with your left and your right knee goes up",
+   "1-2-3-4-5-6-7-8-9-10-11-12",
+   "1-2-3"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "leaning forward or to the side while squatting"
+  ],
   "segment_order": [
    "intro",
+   "count_in",
    "context",
    "breakdown",
+   "follow_along",
    "music_practice",
    "recap"
   ],
@@ -888,6 +898,21 @@
     "name": "Midwaz",
     "counts": "multiple",
     "description": "Faster continuous dabke style with leg crossovers and knee lifts."
+   },
+   {
+    "name": "Step 1",
+    "counts": "1-12",
+    "description": "A basic step involving forward and backward movement with a two-hit stomp."
+   },
+   {
+    "name": "Step 2",
+    "counts": "1-12",
+    "description": "A variation of the basic step with a focus on forward and backward movement."
+   },
+   {
+    "name": "Step 3",
+    "counts": "1-12",
+    "description": "A step that incorporates a squat, requiring good balance and posture."
    }
   ]
  },
@@ -905,6 +930,6 @@
  "claims_verified": 6,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "819d9008e9dcfe196932ef0a2c70e1d2911132bcd71b162b3e823bcc68a46a7a",
+ "input_fingerprint": "bffaef7ef67492d941675cd9c4a591a0ff4d5353c4b510f693f5a761e1a829b7",
  "hero_checked": "pass"
 }

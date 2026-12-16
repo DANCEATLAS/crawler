@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-16 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the music & instruments section; notable figures; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the music & instruments section; notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** Respectful cultural guide highlighting community heritage
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Sticks of Defense: The Tharu Laathi Nach
 NARRATION: This is Laathi nach. Traditional / contemporary.
-ON SCREEN: Hero video, first 10 seconds (enqWkVgK0Co)
+ON SCREEN: Hero video, first 10 seconds (6ARwE8JXeUo)
 ON SCREEN: Title card: Laathi nach · Nepal · Traditional / contemporary
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: The dance is performed by participants striking sticks together in co
 NARRATION: The main physical movement centers on stick-on-stick striking.
 NARRATION: While it bears structural similarities to Dandiya Raas from Gujarat, India, it differs in its precise movement patterns and overall style.
 NARRATION: Watch for Stick strike.
-ON SCREEN: Hero video full screen, 30–45 s (enqWkVgK0Co)
+ON SCREEN: Hero video full screen, 30–45 s (6ARwE8JXeUo)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Group performance space, indoor or outdoor
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -300,7 +300,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The dance is performed both outdoors in daytime or at night, as well as indoors during organized community events. Performance settings documented include villages in Chitwan and Gochhada in Nawalparasi district.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'enqWkVgK0Co', 'checked_by_vision_model': False, 'title': 'Lathi Nach |  Tharu stick Dance | Typical Nepali Dance | लोक मन्च २०७३'}
+Hero video: {'youtube_id': '6ARwE8JXeUo', 'checked_by_vision_model': True, 'title': 'Tharu Stick Dance Khichara Mahotsab 2076'}
 Images: 2 licensed — Less than 3 / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); Pratap Baniya / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Polished wooden sticks, Open outdoor village grounds
@@ -310,9 +310,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 339 tutorial(s) of the folk-circle family studied · videos studied: 339
+Source: 364 tutorial(s) of the folk-circle family studied · videos studied: 364
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; let's go; step kick step kick; putar; hop back; un dos tres; 1 2 3 4 5 6; step together step
+Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; 1 2 3 4 5 6; step kick step kick; hop back; un dos tres; let's go; putar; adentro
 
 Sources (2): https://en.wikipedia.org/wiki/Lathi_Nach; https://www.wikidata.org/wiki/Q28184013

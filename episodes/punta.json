@@ -2,7 +2,7 @@
  "slug": "punta",
  "name": "Punta",
  "pack_version": "e2",
- "built_at": "2026-12-16T07:15:27Z",
+ "built_at": "2026-12-16T22:32:06Z",
  "researched_at": "2026-12-02T07:52:45Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -795,22 +795,22 @@
    "movimiento de cadera",
    "lado lado",
    "pasitos pasitos",
-   "se baila con la punta del pie",
-   "sacudir",
-   "el quiebre",
    "flat-footed",
    "beat-step",
    "even it out",
    "move forward",
-   "move back"
+   "move back",
+   "se baila con la punta del pie",
+   "sacudir",
+   "el quiebre"
   ],
   "common_mistakes": [
    "exagerar el movimiento de cadera",
    "llevar todo el peso del cuerpo",
    "moverse demasiado arriba",
+   "dancing on tiptoes instead of flat-footed",
    "doing circular hip movements instead of side-to-side",
-   "keeping hands stiff instead of moving naturally",
-   "dancing on tiptoes instead of flat-footed"
+   "keeping hands stiff instead of moving naturally"
   ],
   "segment_order": [
    "intro",
@@ -834,6 +834,11 @@
     "description": "Circular hip movement with bent knees and light weight shifts"
    },
    {
+    "name": "Basic Punta Step",
+    "counts": "1-2-3-4",
+    "description": "A flat-footed step with hip movement."
+   },
+   {
     "name": "Paso de punta",
     "counts": "",
     "description": "Moving feet and hips rapidly side to side"
@@ -842,11 +847,6 @@
     "name": "El quiebre",
     "counts": "",
     "description": "Sharper hip break and attitude movement"
-   },
-   {
-    "name": "Basic Punta Step",
-    "counts": "1-2-3-4",
-    "description": "A flat-footed step with hip movement."
    }
   ]
  },
@@ -865,6 +865,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "01d9826c57bd9f4ecc40b5288673844a0bd5002a43565f7ebddc3b719e062714",
+ "input_fingerprint": "0f3d779a2d78ee2edac951cbdcde1e739aa2e3f2a298b4eb55e1d726b92bd45f",
  "hero_checked": "pass"
 }

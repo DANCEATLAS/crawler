@@ -74,7 +74,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. {'movement': 'Toprock', 'description': 'Footwork-oriented steps performed while standing up.'}
 NARRATION: {'movement': 'Downrock', 'description': 'Footwork performed with both hands and feet on the floor.'}
-NARRATION: Count it: 1-2-3-4-5-6-7-8.
+NARRATION: Count it: 5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -102,7 +102,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8.
+NARRATION: Count: 5-6-7-8.
 NARRATION: Rhythm pattern: break beat (rhythmic, musical interlude of a song that has been looped over and over again).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -118,14 +118,14 @@ NARRATION: Drill: Practice basic toprock steps while standing.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: {'movement': 'Freezes', 'description': 'Stylish poses done on your hands.'}
 NARRATION: Drill: Synchronize movements to the record's break beat.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -143,7 +143,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -173,7 +173,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8.
+NARRATION: Count: 5-6-7-8.
 NARRATION: Rhythm pattern: break beat (rhythmic, musical interlude of a song that has been looped over and over again).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -188,7 +188,7 @@ NARRATION: Drill: Execute drops from toprock to downrock.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: {'movement': 'Freezes', 'description': 'Stylish poses done on your hands.'}
@@ -198,7 +198,7 @@ NARRATION: Drill: Practice basic downrock footwork with hands and feet on the fl
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -216,7 +216,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Cypher (circular shaped dance space formed by spectators) or Apache Line (competing crews face each other).
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -246,7 +246,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8.
+NARRATION: Count: 5-6-7-8.
 NARRATION: Rhythm pattern: break beat (rhythmic, musical interlude of a song that has been looped over and over again).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -261,7 +261,7 @@ NARRATION: Drill: Hold a freeze on hands.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Freezes: Stylish poses done on your hands.
@@ -270,7 +270,7 @@ NARRATION: Drill: Improvise inside a cypher circle.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -288,7 +288,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Cypher (circular shaped dance space formed by spectators) or Apache Line (competing crews face each other).
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -326,9 +326,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: 1-2-3-4-5-6-7-8
+Counting: 5-6-7-8
 Demonstration: views used by most teachers: front, mirror, side; tempo progression: slow → half → full; repetitions per step: about 8
-Cues: out and up down pull; step left boom reach together; toes heels toes lift; left right left left right; stretch bend parallel stretch; seven eight; keep the beat; stay on your toes; bend your knees
+Cues: left right left left right; stretch bend parallel stretch; seven eight; keep the beat; stay on your toes; bend your knees; out and up down pull; step left boom reach together; toes heels toes lift
 Common mistakes the studied teachers name: becoming very stiff; arms not knowing what to do; putting legs flat down on the ground instead of staying on toes
 
 Sources (6): https://en.wikipedia.org/wiki/Hip-hop_dance; https://www.wikidata.org/wiki/Q2071053; https://es.wikipedia.org/wiki/Hip-hop_(baile); https://fr.wikipedia.org/wiki/Danse_hip-hop; https://pt.wikipedia.org/wiki/Dança_hip-hop; https://it.wikipedia.org/wiki/Danza_hip_hop

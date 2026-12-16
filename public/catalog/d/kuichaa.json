@@ -288,17 +288,9 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
@@ -306,6 +298,8 @@
   ],
   "via": {
    "footwork_counts": "lesson",
+   "posture": "performance",
+   "formation": "performance",
    "rhythm": "lesson",
    "study_video": "lesson"
   }
@@ -443,6 +437,72 @@
    }
   }
  ],
+ "performances": [
+  {
+   "youtube_id": "S86WuB7LnOw",
+   "url": "https://www.youtube.com/watch?v=S86WuB7LnOw",
+   "analysed_on": "2026-12-16",
+   "observation": {
+    "setting": "Indoor stage at a festival, with a banner in the background.",
+    "dancers": "A group of men and women of various ages, performing in a circle.",
+    "formation_and_space": "The dancers form a circle and move in a counter-clockwise direction.",
+    "posture": "Upright torso, with knees slightly bent and flexible.",
+    "footwork": "Rhythmic, forceful stamping on the ground, synchronized with the music.",
+    "arms_and_hands": "Arms are raised and moved in a rhythmic, swaying motion, often with hands open or clapping.",
+    "hips_and_torso": "The torso remains relatively upright, with some slight swaying and rhythmic movement.",
+    "partnering": "None; the dancers move as a group in a circle.",
+    "levels_jumps_turns": "The dancers maintain a consistent level, with some slight bouncing and rhythmic steps.",
+    "costume_and_props": "Traditional Japanese-style yukata or similar garments.",
+    "cannot_infer": "The video is a bit blurry, making it difficult to see the exact footwork and weight transfer.",
+    "music_heard": {
+     "instruments": [
+      "Sanshin",
+      "Taiko drum"
+     ],
+     "vocals": "Chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "Dancers in a circle, arms raised, moving in a rhythmic, swaying motion while stamping their feet."
+     },
+     {
+      "start_s": 20,
+      "end_s": 30,
+      "what": "Dancers clapping their hands in sync with the group singing, while maintaining the circle formation."
+     },
+     {
+      "start_s": 40,
+      "end_s": 50,
+      "what": "Dancers performing a rhythmic, synchronized step, moving in a counter-clockwise direction."
+     },
+     {
+      "start_s": 60,
+      "end_s": 70,
+      "what": "Dancers raising their arms and swaying them to and fro, while continuing the rhythmic stamping."
+     },
+     {
+      "start_s": 80,
+      "end_s": 90,
+      "what": "Dancers clapping their hands and moving in a circle, with a high-energy, synchronized performance."
+     },
+     {
+      "start_s": 100,
+      "end_s": 110,
+      "what": "Dancers performing a series of rhythmic, synchronized steps, with arms raised and swaying."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -452,6 +512,6 @@
   "polished": false,
   "file": "episodes/kuichaa.json"
  },
- "fingerprint": "d1091024fac8af5a",
+ "fingerprint": "4fdf97d712653012",
  "updated": "2026-12-16"
 }

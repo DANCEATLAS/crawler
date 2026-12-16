@@ -1,6 +1,6 @@
 # Oyilattam — episode pack
 
-*Status: draft · built 2026-12-03 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; notable figures; two or more connections
 
@@ -114,7 +114,7 @@ NARRATION: Step 1: Stand in a straight horizontal row holding or tying colored k
 NARRATION: Step 2: Execute rhythmic steps in synchrony with the thavil beat.
 NARRATION: Footwork from the sources: Rhythmic stepping synchronized with percussion and punctuated by ankle bells.
 NARRATION: Drill: Tie two handkerchiefs securely to the fingers and practice soft wrist flourishes.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -184,7 +184,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Stand in a straight horizontal row holding or tying colored kerchiefs to the fingers.
 NARRATION: Step 2: Execute rhythmic steps in synchrony with the thavil beat.
 NARRATION: Drill: Walk forward in a synchronized line of three dancers, matching foot timing.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -256,7 +256,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Wave the kerchiefs while sounding the ankle bells with each foot strike.
 NARRATION: Step 2: Incorporate incoming dancers into the row as the ensemble expands.
 NARRATION: Drill: Drill continuous rhythmic stepping while executing continuous hand flourishes.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -324,9 +324,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front; tempo progression: slow → full
+Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 4
 Cues: 1-2-3-4-5-6-7-8
 Common mistakes the studied teachers name: the teacher notes that hand and foot movements may not be synchronized initially
 

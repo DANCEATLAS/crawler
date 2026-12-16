@@ -1,0 +1,827 @@
+{
+ "slug": "berd",
+ "name": "Berd",
+ "pack_version": "e2",
+ "built_at": "2026-12-16T22:32:05Z",
+ "researched_at": "2026-12-16T20:15:40Z",
+ "qc_score": 9.85,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An experienced ensemble director from Yerevan emphasizing strength, group unity, and safety precision.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Berd",
+   "Berdapar",
+   "Bert",
+   "Fortress dance"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Berd",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Building the Living Fortress of Armenia",
+     "This is Berd. Origins in ancient Vaspurakan."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (Dwux09YTw70)",
+     "Title card: Berd · Armenia · Origins in ancient Vaspurakan"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Berd originates from the ancient Armenian province of Vaspurakan within the ancient kingdom of Armenia.",
+     "The dance developed from an old Armenian game called Gmbetakhagh.",
+     "Because of the inherent risk in building human towers, village performances were not done casually and were saved for occasions requiring a display of stamina and unity."
+    ],
+    "on_screen": [
+     "Map: Armenia · Middle East",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "In village contexts, Berd was performed at weddings and community festivals as a demonstration of collective strength and stamina.",
+     "The dance symbolizes defense, unity, and joint effort through the literal construction of a human fortress.",
+     "Today, stage ensembles often place Berd at the end of performance programs as a dramatic finale.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The main objective of Berd is to construct a two-story human wall that functions as a fortress.",
+     "Dancers build this structure by standing directly on top of each other's shoulders.",
+     "The formation features two circles of dancers linked tightly by their arms, with one circle positioned on the shoulders of the base circle.",
+     "Watch for Two-storey human wall."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (Dwux09YTw70)",
+     "Captions name each signature move as it appears",
+     "Formation: Two concentric or stacked circles forming a two-story rotating human wall"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Berd is traditionally accompanied by the zurna and dhol, which are traditional reed and drum instruments.",
+     "The music is defined by a strong, martial rhythm that regulates the pace and rotation of the stacked human formation.",
+     "Listen for the zurna, dhol.",
+     "The music features the high-pitched double-reed timbre of the zurna played over the driving, martial percussion of the dhol drum, providing a steady cadence for the moving human tower."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Strong, martial rhythm"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Performers of Berd wear traditional Armenian dress, known as taraz.",
+     "Historically performed outdoors during village festivals and weddings, the dance is now prominently staged in theaters and cultural venues worldwide."
+    ],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Boris Gevorgyan founded the Berd Dance Ensemble in Yerevan in 1963, making the fortress dance the signature piece of the ensemble.",
+     "Originating in the ancient Vaspurakan region, Berd spread across Armenia and into diaspora communities.",
+     "Berd evolved from the historical Armenian game Gmbetakhagh in Vaspurakan."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Berd is same region of Kochari: Traditional Armenian circle dance from the same cultural region.",
+     "Berd is same region of Yarkhushta: Armenian martial dance sharing historic military motifs."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Form a ground circle of dancers linking arms tightly",
+     "Mount upper-tier dancers onto the shoulders of the ground circle",
+     "Count it: .",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Dancers in Yerevan reconstruct an ancient mountain defense game by interlocking bodies into a rotating two-story human tower.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master ground circle stability and tight arm interlocking",
+   "level": "Foundation",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master ground circle stability and tight arm interlocking.",
+      "Level: Foundation. Difficulty of the dance overall: advanced.",
+      "Your instructor: An experienced ensemble director from Yerevan emphasizing strength, group unity, and safety precision."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, supporting weight on shoulders with arms linked tightly",
+      "Arms linked tightly between dancers in both the upper and lower circles",
+      "Torso kept rigid and strong to support the upper level of dancers"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Strong, martial rhythm.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Form a ground circle of dancers linking arms tightly",
+      "Step 2: Mount upper-tier dancers onto the shoulders of the ground circle",
+      "Drill: Practice locking arms tightly in a single circle"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Link upper-tier dancers tightly by arms to complete the second story",
+      "Step 4: Rotate the entire double-layer circle steadily in synchronization",
+      "Drill: Step in synchronized rotation while maintaining circle rigidity"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid uncoordinated movement or weak arm grips that compromise structural balance."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master ground circle stability and tight arm interlocking.",
+      "In village contexts, Berd was performed at weddings and community festivals as a demonstration of collective strength and stamina.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Develop shoulder support and mounting coordination",
+   "level": "Weight Bearing",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Develop shoulder support and mounting coordination.",
+      "Level: Weight Bearing. Difficulty of the dance overall: advanced.",
+      "Your instructor: An experienced ensemble director from Yerevan emphasizing strength, group unity, and safety precision."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, supporting weight on shoulders with arms linked tightly",
+      "Arms linked tightly between dancers in both the upper and lower circles",
+      "Torso kept rigid and strong to support the upper level of dancers"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Strong, martial rhythm.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Form a ground circle of dancers linking arms tightly",
+      "Step 2: Mount upper-tier dancers onto the shoulders of the ground circle",
+      "Drill: Practice shoulder-loading balance drills with safety partners"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Link upper-tier dancers tightly by arms to complete the second story",
+      "Step 4: Rotate the entire double-layer circle steadily in synchronization",
+      "Two-storey human wall: A secondary ring of dancers stands on the shoulders of the base circle with tightly linked arms.",
+      "Drill: Practice stepping in place under static shoulder weight"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid uncoordinated movement or weak arm grips that compromise structural balance."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Two concentric or stacked circles forming a two-story rotating human wall"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Develop shoulder support and mounting coordination.",
+      "Boris Gevorgyan founded the Berd Dance Ensemble in Yerevan in 1963, making the fortress dance the signature piece of the ensemble.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Execute the rotating two-story human structure",
+   "level": "Full Tower",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Execute the rotating two-story human structure.",
+      "Level: Full Tower. Difficulty of the dance overall: advanced.",
+      "Your instructor: An experienced ensemble director from Yerevan emphasizing strength, group unity, and safety precision."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, supporting weight on shoulders with arms linked tightly",
+      "Arms linked tightly between dancers in both the upper and lower circles",
+      "Torso kept rigid and strong to support the upper level of dancers"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Strong, martial rhythm.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Link upper-tier dancers tightly by arms to complete the second story",
+      "Step 2: Rotate the entire double-layer circle steadily in synchronization",
+      "Drill: Mount the full upper level onto the base circle"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Two-storey human wall: A secondary ring of dancers stands on the shoulders of the base circle with tightly linked arms.",
+      "Drill: Rotate the double circle steadily to martial drum cadence"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid uncoordinated movement or weak arm grips that compromise structural balance."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Two concentric or stacked circles forming a two-story rotating human wall"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute the rotating two-story human structure.",
+      "Berd evolved from the historical Armenian game Gmbetakhagh in Vaspurakan.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Strong, martial rhythm",
+  "instruments": [
+   "zurna",
+   "dhol"
+  ],
+  "vocal_style": null,
+  "musical_form": null,
+  "mood": [
+   "martial",
+   "strong",
+   "dramatic",
+   "festive"
+  ],
+  "sound_description": "The music features the high-pitched double-reed timbre of the zurna played over the driving, martial percussion of the dhol drum, providing a steady cadence for the moving human tower.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Berd (Armenia). Rhythm pattern: Strong, martial rhythm. Instruments: zurna, dhol. Mood: martial, strong, dramatic, festive. It should sound like this: The music features the high-pitched double-reed timbre of the zurna played over the driving, martial percussion of the dhol drum, providing a steady cadence for the moving human tower. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "Dwux09YTw70",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Performers of Berd wear traditional Armenian dress, known as taraz. Historically performed outdoors during village festivals and weddings, the dance is now prominently staged in theaters and cultural venues worldwide.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AArmeniapedia_dance1.jpg",
+    "https://commons.wikimedia.org/w/index.php?curid=175963877"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Armeniapedia_dance1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/26/Armeniapedia_dance1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Raffi Kojian / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AArmeniapedia_dance1.jpg",
+    "description": "Traditional Armenian dance"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Berd_Dance_Ensemble_2.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/da/Berd_Dance_Ensemble_2.jpg",
+    "attribution": "\"Berd Dance Ensemble 2\" by Saveunion is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. Source: https://commons.wikimedia.org/w/index.php?curid=175963877",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/w/index.php?curid=175963877",
+    "description": ""
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Traditional taraz clothing patterns",
+   "Interlocked arms forming structural rings",
+   "The steady rotation of the two-story human wall"
+  ],
+  "costume_notes": "Performers of Berd wear traditional Armenian dress, known as taraz. Historically performed outdoors during village festivals and weddings, the dance is now prominently staged in theaters and cultural venues worldwide.",
+  "setting_notes": "In village contexts, Berd was performed at weddings and community festivals as a demonstration of collective strength and stamina. The dance symbolizes defense, unity, and joint effort through the literal construction of a human fortress. Today, stage ensembles often place Berd at the end of performance programs as a dramatic finale.",
+  "map": {
+   "country": "Armenia",
+   "region": "Middle East",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "364 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 364,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3",
+   "1-2-3-4-5-6-7-8",
+   "1 2 3 4",
+   "5-6-7-8",
+   "1 2 3 4 5 6",
+   "step kick step kick",
+   "hop back",
+   "un dos tres",
+   "let's go",
+   "putar",
+   "adentro"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Berd_(dance)",
+  "https://www.wikidata.org/wiki/Q4084043"
+ ],
+ "claims_verified": 9,
+ "claims": 9,
+ "polished": false,
+ "input_fingerprint": "ce781ffe0ff7e25ea80280810850951492df7fc1226a4873fdf4cefb9f1ce387",
+ "hero_checked": "pass"
+}

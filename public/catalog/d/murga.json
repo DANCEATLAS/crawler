@@ -42,21 +42,35 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Murga",
   "wikidata_qid": "Q1452181",
   "unesco": false,
-  "hero_video_youtube_id": "_1FVfyrzWbE",
+  "hero_video_youtube_id": "7dCBupxONBg",
   "video_stack": [
    {
-    "youtube_id": "_1FVfyrzWbE",
+    "youtube_id": "7dCBupxONBg",
     "role": "hero",
-    "title": "IIT Ropar herlem shake || Murga Dance|| hostel masti",
-    "channel": "Himalayan",
+    "title": "PASOS MURGA",
+    "channel": "Noticias de Otamendi",
     "hd": true
    },
    {
-    "youtube_id": "J0V2nSVUxbU",
+    "youtube_id": "1x9ZMg9dzKA",
     "role": "rendition",
-    "title": "Dj murga song",
-    "channel": "sachindra Patel official",
+    "title": "Murga En Pampa Y La Vía - Coreo nueva \"Chiva\"",
+    "channel": "Brian Arias",
     "hd": false
+   },
+   {
+    "youtube_id": "amWQaaOlCq8",
+    "role": "rendition",
+    "title": "Clínica de Murga Argentina - Baile 01: Bomba",
+    "channel": "El carnaval es la fiesta que el pueblo",
+    "hd": false
+   },
+   {
+    "youtube_id": "JqAj-8qmsws",
+    "role": "rendition",
+    "title": "Centro Murga Los Arrebatados....demostración de baile de las murgueras",
+    "channel": "Matias Boedo",
+    "hd": true
    }
   ],
   "tier": "content_ready",
@@ -138,13 +152,11 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-16T05:57:07Z",
-   "soft_fail": [
-    "camera_ok"
-   ]
+   "verdict": "pass",
+   "checked_at": "2026-12-16T21:01:15Z",
+   "soft_fail": []
   },
   "related_slugs": [
    "candombe",
@@ -449,32 +461,79 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "7dCBupxONBg",
+   "url": "https://www.youtube.com/watch?v=7dCBupxONBg",
+   "analysed_on": "2026-12-16",
+   "observation": {
+    "setting": "Street at night, likely a carnival parade (corso), with spectators watching from the sidewalk.",
+    "dancers": "Group of mixed gender dancers, performing in a coordinated ensemble.",
+    "formation_and_space": "The dancers move in a loose, processional line along the street, occasionally breaking into smaller groups or solo movements.",
+    "posture": "Upright torso with frequent, deep knee bends and shifts in weight to accommodate athletic jumps and floor work.",
+    "footwork": "Rapid, rhythmic stepping that is highly responsive to the percussion, including quick foot changes and jumps.",
+    "arms_and_hands": "Exaggerated arm sweeps, often holding hats or other props, used to emphasize the rhythm and add flair to the movements.",
+    "hips_and_torso": "Dynamic torso movements, including twists and bends, that contribute to the energetic and parodic style of the dance.",
+    "partnering": "None; the dancers perform as an ensemble, with individual and group movements that do not involve physical contact between partners.",
+    "levels_jumps_turns": "High energy with frequent explosive vertical jumps, squats, and floor work, including movements where dancers drop to the ground and quickly recover.",
+    "costume_and_props": "Matching uniforms with jackets, trousers, and hats, often in bright colors with decorative elements; some dancers hold hats as props.",
+    "cannot_infer": "The fast pace and camera movement make it difficult to discern the exact weight transfer in the footwork, and the low-resolution video obscures some of the finer details of the dancers' movements.",
+    "music_heard": {
+     "instruments": [
+      "bass drum",
+      "snare drum",
+      "cymbals"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "Dancers perform a series of rhythmic steps while swinging their arms and hats in a coordinated, energetic fashion."
+     },
+     {
+      "start_s": 28,
+      "end_s": 32,
+      "what": "The group performs a synchronized sequence where they drop to the ground, perform floor-based movements, and quickly jump back up."
+     },
+     {
+      "start_s": 42,
+      "end_s": 46,
+      "what": "A dancer executes an explosive vertical jump followed by a quick transition into a floor-based movement."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 2,
+  "gaps": 1,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/murga.json"
  },
- "fingerprint": "ecdc67216c015499",
+ "fingerprint": "20b8691d61869c1b",
  "updated": "2026-12-16"
 }

@@ -1,0 +1,135 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "technique not described in sources",
+      "difficulty": "advanced",
+      "footwork": "technique not described in sources",
+      "formation_and_space": "Solo female dancer centered on stage, surrounded by interacting clowns and supported by an on-stage or side male orchestra",
+      "hips_and_torso": "technique not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Non-contact theatrical dynamic with male clowns who deliver jokes while the dancer responds verbally",
+      "posture": "Identical in style and aesthetic to puppets in traditional marionette theater",
+      "signature_moves": [],
+      "tempo_feel": "Varies between gentle classical solos and lively comical interludes",
+      "what_to_avoid": "Avoid politically sensitive topical satire or unauthorized cross-dressing routines that violate strict Myanmar Motion Picture Enterprise regulations."
+    },
+    "music_profile": {
+      "instruments": [
+        "pattala"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "lively",
+        "theatrical",
+        "playful",
+        "light"
+      ],
+      "musical_form": "Alternating instrumental dance pieces, vocal songs, and dramatic musical cues during comedy skits",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "A dynamic Burmese theatrical sound dominated by the sharp, melodic resonance of the pattala bamboo xylophone driving small ensemble instrumentation behind solo female vocals.",
+      "tempo_bpm": "",
+      "vocal_style": "Lead dancer sings either a cappella or accompanied by instrumental music"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Enter stage following introduction by slapstick clowns",
+        "Adopt traditional marionette-inspired posture while singing or listening to musical introduction",
+        "Perform solo movement sequence accompanied by pattala xylophone",
+        "Engage in playful verbal rebuttal with clowns at the edge of the stage",
+        "Exit stage for costume change during clown slapstick interlude"
+      ],
+      "formation": "Solo lead female dancer with interspersed male clown interactions on stage",
+      "level_notes": "Requires classical Burmese dance posture, marionette-like gestural control, and theatrical verbal timing.",
+      "rhythm": "Dynamic accompaniment led by pattala xylophone"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "c66d8dee06dc7ff18cd138ac2fe2cae2c5d3295a564a0e4939012869a37b1338",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific arm movements and foot steps characterize the marionette-style dance posture of the anyeint minthami during a solo set? Evidence needed: Video documentation and notation of traditional Mandalay anyeint minthami solo performances."
+    ]
+  },
+  "id": "atlas:anyeint-myanmar",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Anyeint",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "d711e4d92aba912d",
+      "next_evidence": "Video documentation and notation of traditional Mandalay anyeint minthami solo performances.",
+      "question": "What specific arm movements and foot steps characterize the marionette-style dance posture of the anyeint minthami during a solo set?",
+      "source": "https://en.wikipedia.org/wiki/Anyeint",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement technique details are absent from text sources, preventing precise digital movement breakdown or choreographic reconstruction."
+    }
+  ],
+  "research_file": "research_results/anyeint-myanmar.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "anyeint-myanmar",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Anyeint",
+    "https://www.wikidata.org/wiki/Q4778246"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

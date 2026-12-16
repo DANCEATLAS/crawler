@@ -2,7 +2,7 @@
  "slug": "caporales",
  "name": "Caporales",
  "pack_version": "e2",
- "built_at": "2026-12-10T02:10:09Z",
+ "built_at": "2026-12-16T22:32:05Z",
  "researched_at": "2026-12-10T01:03:36Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -787,23 +787,28 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3-4",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front",
+   "views used by most teachers: front, back",
    "tempo progression: slow → full",
    "repetitions per step: about 4"
   ],
   "cues": [
    "puntero",
    "abajo sol",
-   "arriba sol"
+   "arriba sol",
+   "siempre reboto en ambos pies",
+   "siempre tus rodillas",
+   "siempre sonriendo siempre coqueta"
   ],
   "common_mistakes": [],
   "segment_order": [
+   "full_demo",
    "intro",
+   "context",
    "layering",
    "breakdown",
    "music_practice",
@@ -819,6 +824,11 @@
     "name": "Triángulo",
     "counts": "1-2-3-4",
     "description": "stepping in a triangular pattern with ankle and arm coordination"
+   },
+   {
+    "name": "Paso básico de los Caporales",
+    "counts": "1-2-3-4",
+    "description": "Basic step with rebound on half-points alternating feet"
    }
   ]
  },
@@ -836,6 +846,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "c25341a9d5e05a98c1739a6bd6fce872cc85b9eb6907b11e89a0bd313d752f28",
+ "input_fingerprint": "52b33368cf3a074db3e129400da0f346948fdac9304a436f6ec60f224d8c278b",
  "hero_checked": "pass"
 }

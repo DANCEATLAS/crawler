@@ -412,24 +412,86 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "HCtVuFTZthA",
+   "url": "https://www.youtube.com/watch?v=HCtVuFTZthA",
+   "analysed_on": "2026-12-16",
+   "observation": {
+    "setting": "stage with a dark curtain backdrop and a large circular logo, likely a dance competition",
+    "dancers": "eight women, group",
+    "formation_and_space": "the dancers move in lines, circles, and pairs, frequently changing formations and traveling across the stage",
+    "posture": "upright torso, knees are flexible and often bent during jumps and steps",
+    "footwork": "lively, quick steps including hops, kicks, and small jumps; the footwork is rhythmic and synchronized with the music",
+    "arms_and_hands": "arms are used expressively, often held at the waist, extended to the sides, or raised above the head; hands are sometimes on hips or holding the edges of their skirts",
+    "hips_and_torso": "the torso remains relatively upright, with some swaying and turning movements",
+    "partnering": "dancers hold hands in circles and lines, and occasionally pair up for short sequences",
+    "levels_jumps_turns": "frequent jumps, hops, and turns; the dancers maintain a consistent level, occasionally dropping into a slight squat",
+    "costume_and_props": "traditional-style folk costumes consisting of white blouses, red vests, and full, patterned skirts; headpieces are worn",
+    "cannot_infer": "the exact nature of the footwork is sometimes obscured by the speed of the movement and the full skirts",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "violin"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 7,
+      "end_s": 12,
+      "what": "dancers perform a synchronized hop-kick sequence while holding their skirts"
+     },
+     {
+      "start_s": 20,
+      "end_s": 25,
+      "what": "the group forms a tight circle and rotates while performing quick, rhythmic steps"
+     },
+     {
+      "start_s": 50,
+      "end_s": 55,
+      "what": "dancers in pairs perform a turning sequence while holding hands"
+     },
+     {
+      "start_s": 113,
+      "end_s": 118,
+      "what": "dancers perform a series of jumps with legs tucked"
+     },
+     {
+      "start_s": 149,
+      "end_s": 154,
+      "what": "dancers perform a rapid, low-level turning sequence in pairs"
+     },
+     {
+      "start_s": 208,
+      "end_s": 213,
+      "what": "the group performs a synchronized, high-energy jump sequence with arms raised"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -439,6 +501,6 @@
   "polished": false,
   "file": "episodes/belarusian-folk-dance.json"
  },
- "fingerprint": "b88b39f0f23c34d7",
+ "fingerprint": "7ac1057050e3ff2d",
  "updated": "2026-12-16"
 }

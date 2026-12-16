@@ -76,7 +76,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Enter the performance space with a rhythmic, grounded walk
 NARRATION: Perform character-specific gestures (e.g., the aristocrat's swagger)
-NARRATION: Count it: 다섯-여섯-일곱-여덟.
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -104,7 +104,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 다섯-여섯-일곱-여덟.
+NARRATION: Count: 1-2-3-4-5-6-7-8.
 NARRATION: Rhythm pattern: Jangdan (Korean rhythmic structures).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -119,7 +119,7 @@ NARRATION: Drill: Walking in the posture of a commoner
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 다섯-여섯-일곱-여덟 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute the 'Youngnam' style fluid arm movements
@@ -127,7 +127,7 @@ NARRATION: Step 4: Deliver dramatic lines while maintaining dance posture
 NARRATION: Drill: Basic arm extensions in the Youngnam style
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 다섯-여섯-일곱-여덟 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -140,16 +140,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid performing exorcism rituals, as this specific tradition omits them in favor of entertainment.
+NARRATION: Teachers of this dance warn against: the teacher corrects the students' posture, specifically emphasizing the need to lower the center of gravity and bend the knees
 NARRATION: Teachers of this dance warn against: 박자가 안 맞았던 거요
 NARRATION: Teachers of this dance warn against: 다른 생각해서
-NARRATION: Teachers of this dance warn against: the teacher corrects the students' posture, specifically emphasizing the need to lower the center of gravity and bend the knees
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on the expressive arm gestures and facial mimicry (even without masks) while seated. · For children: A 'follow the leader' game where children mimic the different character masks (e.g., the 'clown' or the 'noble').
 MUSIC: silence
 OPTIONS: Seated or supported option: Focus on the expressive arm gestures and facial mimicry (even without masks) while seated. · For children: A 'follow the leader' game where children mimic the different character masks (e.g., the 'clown' or the 'noble'). (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 다섯-여섯-일곱-여덟.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -179,7 +179,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 다섯-여섯-일곱-여덟.
+NARRATION: Count: 1-2-3-4-5-6-7-8.
 NARRATION: Rhythm pattern: Jangdan (Korean rhythmic structures).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -192,14 +192,14 @@ NARRATION: Step 1: Exit following the completion of the act's story
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 다섯-여섯-일곱-여덟 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Youngnam Style: A regional aesthetic characterized by specific lines and mask-work preserved from the early 1900s.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 다섯-여섯-일곱-여덟 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -211,16 +211,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid performing exorcism rituals, as this specific tradition omits them in favor of entertainment.
+NARRATION: Teachers of this dance warn against: the teacher corrects the students' posture, specifically emphasizing the need to lower the center of gravity and bend the knees
 NARRATION: Teachers of this dance warn against: 박자가 안 맞았던 거요
 NARRATION: Teachers of this dance warn against: 다른 생각해서
-NARRATION: Teachers of this dance warn against: the teacher corrects the students' posture, specifically emphasizing the need to lower the center of gravity and bend the knees
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on the expressive arm gestures and facial mimicry (even without masks) while seated. · For children: A 'follow the leader' game where children mimic the different character masks (e.g., the 'clown' or the 'noble').
 MUSIC: silence
 OPTIONS: Seated or supported option: Focus on the expressive arm gestures and facial mimicry (even without masks) while seated. · For children: A 'follow the leader' game where children mimic the different character masks (e.g., the 'clown' or the 'noble'). (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 다섯-여섯-일곱-여덟.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular or open-front dramatic stage
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -250,7 +250,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 다섯-여섯-일곱-여덟.
+NARRATION: Count: 1-2-3-4-5-6-7-8.
 NARRATION: Rhythm pattern: Jangdan (Korean rhythmic structures).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -264,14 +264,14 @@ NARRATION: Step 2: Exit following the completion of the act's story
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 다섯-여섯-일곱-여덟 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Youngnam Style: A regional aesthetic characterized by specific lines and mask-work preserved from the early 1900s.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 다섯-여섯-일곱-여덟 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -283,16 +283,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid performing exorcism rituals, as this specific tradition omits them in favor of entertainment.
+NARRATION: Teachers of this dance warn against: the teacher corrects the students' posture, specifically emphasizing the need to lower the center of gravity and bend the knees
 NARRATION: Teachers of this dance warn against: 박자가 안 맞았던 거요
 NARRATION: Teachers of this dance warn against: 다른 생각해서
-NARRATION: Teachers of this dance warn against: the teacher corrects the students' posture, specifically emphasizing the need to lower the center of gravity and bend the knees
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on the expressive arm gestures and facial mimicry (even without masks) while seated. · For children: A 'follow the leader' game where children mimic the different character masks (e.g., the 'clown' or the 'noble').
 MUSIC: silence
 OPTIONS: Seated or supported option: Focus on the expressive arm gestures and facial mimicry (even without masks) while seated. · For children: A 'follow the leader' game where children mimic the different character masks (e.g., the 'clown' or the 'noble'). (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 다섯-여섯-일곱-여덟.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular or open-front dramatic stage
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -330,9 +330,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 다섯-여섯-일곱-여덟
+Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full
 Cues: say the count before the move; name the body part, then the direction; one correction at a time
-Common mistakes the studied teachers name: 박자가 안 맞았던 거요; 다른 생각해서; the teacher corrects the students' posture, specifically emphasizing the need to lower the center of gravity and bend the knees
+Common mistakes the studied teachers name: the teacher corrects the students' posture, specifically emphasizing the need to lower the center of gravity and bend the knees; 박자가 안 맞았던 거요; 다른 생각해서
 
 Sources (2): https://en.wikipedia.org/wiki/Goseong_ogwangdae; https://www.wikidata.org/wiki/Q5587169

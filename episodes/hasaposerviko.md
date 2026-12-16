@@ -83,7 +83,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Stand in a line or open circle
 NARRATION: Place hands on the shoulders of neighbors
-NARRATION: Count it: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count it: 1-2-3-4 / 5-6-7-8-9-10-11-12-13-14.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -112,7 +112,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.
+NARRATION: Count: 1-2-3-4 / 5-6-7-8-9-10-11-12-13-14. The meter is 2/4.
 NARRATION: Rhythm pattern: Driving 2/4 beat with 8-measure or occasional 6-measure phrases.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -125,10 +125,10 @@ NARRATION: Step 1: Stand in a line or open circle
 NARRATION: Step 2: Place hands on the shoulders of neighbors
 NARRATION: Footwork from the sources: Fast, synchronized steps; specific footwork not detailed in sources beyond its 2/4 timing
 NARRATION: Drill: Find the 2/4 beat with simple weight shifts
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4 / 5-6-7-8-9-10-11-12-13-14 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute synchronized steps in 2/4 time
@@ -136,7 +136,7 @@ NARRATION: Step 4: Follow the lead dancer's shoulder-tap signals for variations
 NARRATION: Drill: Practice the shoulder hold while walking in a line
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4 / 5-6-7-8-9-10-11-12-13-14 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -149,13 +149,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the shoulder-hold connection or falling out of sync with the 2/4 pulse
+NARRATION: Teachers of this dance warn against: πιέζουμε τον διπλανό μας προς τα κάτω
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the shoulder hold while seated, focusing on rhythmic torso sways and heel taps to the 2/4 beat. · For children: A 'follow the leader' game where children must mimic the lead dancer's footwork changes signaled by shoulder taps.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the shoulder hold while seated, focusing on rhythmic torso sways and heel taps to the 2/4 beat. · For children: A 'follow the leader' game where children must mimic the lead dancer's footwork changes signaled by shoulder taps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4 / 5-6-7-8-9-10-11-12-13-14.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -186,7 +187,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.
+NARRATION: Count: 1-2-3-4 / 5-6-7-8-9-10-11-12-13-14. The meter is 2/4.
 NARRATION: Rhythm pattern: Driving 2/4 beat with 8-measure or occasional 6-measure phrases.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -198,10 +199,10 @@ NEEDS: tempo
 NARRATION: Step 1: Stand in a line or open circle
 NARRATION: Step 2: Place hands on the shoulders of neighbors
 NARRATION: Drill: Basic side-steps in unison
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4 / 5-6-7-8-9-10-11-12-13-14 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute synchronized steps in 2/4 time
@@ -211,7 +212,7 @@ NARRATION: Drill: Responding to a lead dancer's change in direction
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4 / 5-6-7-8-9-10-11-12-13-14 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -224,13 +225,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the shoulder-hold connection or falling out of sync with the 2/4 pulse
+NARRATION: Teachers of this dance warn against: πιέζουμε τον διπλανό μας προς τα κάτω
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the shoulder hold while seated, focusing on rhythmic torso sways and heel taps to the 2/4 beat. · For children: A 'follow the leader' game where children must mimic the lead dancer's footwork changes signaled by shoulder taps.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the shoulder hold while seated, focusing on rhythmic torso sways and heel taps to the 2/4 beat. · For children: A 'follow the leader' game where children must mimic the lead dancer's footwork changes signaled by shoulder taps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4 / 5-6-7-8-9-10-11-12-13-14.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Line or open circle; can be stationary or move laterally
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -261,7 +263,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.
+NARRATION: Count: 1-2-3-4 / 5-6-7-8-9-10-11-12-13-14. The meter is 2/4.
 NARRATION: Rhythm pattern: Driving 2/4 beat with 8-measure or occasional 6-measure phrases.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -273,10 +275,10 @@ NEEDS: tempo
 NARRATION: Step 1: Execute synchronized steps in 2/4 time
 NARRATION: Step 2: Follow the lead dancer's shoulder-tap signals for variations
 NARRATION: Drill: High-speed footwork drills
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4 / 5-6-7-8-9-10-11-12-13-14 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Shoulder Tap Signal: The lead dancer taps the shoulder of the next dancer to signal a change in the step variation.
@@ -284,7 +286,7 @@ NARRATION: Drill: Practicing the shoulder-tap signal for variations
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4 / 5-6-7-8-9-10-11-12-13-14 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -297,13 +299,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the shoulder-hold connection or falling out of sync with the 2/4 pulse
+NARRATION: Teachers of this dance warn against: πιέζουμε τον διπλανό μας προς τα κάτω
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the shoulder hold while seated, focusing on rhythmic torso sways and heel taps to the 2/4 beat. · For children: A 'follow the leader' game where children must mimic the lead dancer's footwork changes signaled by shoulder taps.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the shoulder hold while seated, focusing on rhythmic torso sways and heel taps to the 2/4 beat. · For children: A 'follow the leader' game where children must mimic the lead dancer's footwork changes signaled by shoulder taps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4 / 5-6-7-8-9-10-11-12-13-14.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Line or open circle; can be stationary or move laterally
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -342,9 +345,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 339 tutorial(s) of the folk-circle family studied · videos studied: 339
-Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; let's go; step kick step kick; putar; hop back; un dos tres; 1 2 3 4 5 6; step together step
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4 / 5-6-7-8-9-10-11-12-13-14
+Demonstration: views used by most teachers: front, back; tempo progression: slow → full
+Cues: say the count before the move; name the body part, then the direction; one correction at a time
+Common mistakes the studied teachers name: πιέζουμε τον διπλανό μας προς τα κάτω
 
 Sources (4): https://en.wikipedia.org/wiki/Hasapiko; https://www.wikidata.org/wiki/Q303377; https://es.wikipedia.org/wiki/Hasapiko; https://de.wikipedia.org/wiki/Chasapiko

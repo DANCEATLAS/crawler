@@ -476,6 +476,121 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "ffQ237bNZeY",
+   "url": "https://www.youtube.com/watch?v=ffQ237bNZeY",
+   "title": "Aprende desde casa: Caporales, parte I",
+   "channel": "Linaje Peruano",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "full_demo",
+     "note": "Demonstration of the caporales basic step"
+    },
+    {
+     "t": "0:10",
+     "seconds": 10,
+     "segment": "intro",
+     "note": "Instructor introduces herself and the lesson topic"
+    },
+    {
+     "t": "0:20",
+     "seconds": 20,
+     "segment": "context",
+     "note": "Explanation of the origin and evolution of the dance"
+    },
+    {
+     "t": "0:38",
+     "seconds": 38,
+     "segment": "breakdown",
+     "note": "Breaking down the basic step with footwork"
+    },
+    {
+     "t": "1:01",
+     "seconds": 61,
+     "segment": "breakdown",
+     "note": "Repeating the basic step facing backward"
+    },
+    {
+     "t": "1:13",
+     "seconds": 73,
+     "segment": "layering",
+     "note": "Adding arm movements to the basic step"
+    },
+    {
+     "t": "1:37",
+     "seconds": 97,
+     "segment": "breakdown",
+     "note": "Practicing arms and footwork facing backward"
+    },
+    {
+     "t": "1:56",
+     "seconds": 116,
+     "segment": "recap",
+     "note": "Closing remarks and encouragement"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Paso básico de los Caporales",
+     "counts": "1-2-3-4",
+     "description": "Basic step with rebound on half-points alternating feet"
+    }
+   ],
+   "cues": [
+    "Siempre reboto en ambos pies",
+    "Siempre tus rodillas",
+    "Siempre sonriendo, siempre coqueta"
+   ],
+   "teacher_style": "The instructor explains the cultural background and context of the dance before breaking down steps clearly with counts. She demonstrates variations including footwork alone and with arm coordination, turning between repetitions.",
+   "distinctive_method": "Breaking down the dance into lower body footwork first, then layering upper body arm coordination in a separate progression.",
+   "what_works": [
+    "Clear breakdown separating footwork from arm movements",
+    "Turning around to show the back angle"
+   ],
+   "what_hinders": [
+    "No slow-motion demonstration of footwork"
+   ],
+   "evidence": [
+    {
+     "start_s": 38,
+     "end_s": 59,
+     "topic": "movement",
+     "observation": "Instructor demonstrates footwork bouncing on toes facing forward",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact weight distribution between feet",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 61,
+     "end_s": 73,
+     "topic": "movement",
+     "observation": "Instructor demonstrates footwork facing backward",
+     "viewpoint": "back, unmirrored",
+     "cannot_infer": "exact foot placement from behind",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 108,
+     "end_s": 113,
+     "topic": "movement",
+     "observation": "Close-up of feet showing bouncing movement on toes",
+     "viewpoint": "side, unmirrored",
+     "cannot_infer": "upper body posture",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -548,6 +663,6 @@
   "polished": false,
   "file": "episodes/caporales.json"
  },
- "fingerprint": "e6c0c346152cc751",
- "updated": "2026-12-11"
+ "fingerprint": "58527c57e8ba5e2a",
+ "updated": "2026-12-16"
 }

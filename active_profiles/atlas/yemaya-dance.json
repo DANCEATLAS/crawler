@@ -1,13 +1,53 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [],
+      "musical_form": "not described in sources",
+      "reference_recordings": [
+        {
+          "artist": "Omara Portuondo",
+          "title": "Lágrimas Negras (Canciones y Boleros)"
+        }
+      ],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "not described in sources",
+      "level_notes": "technique not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "9e0c88c20e345ec6435a71b97cb95408a8c2f9babf68460c653664061115a84e",
+  "fingerprint": "e1fb97087ab0c3ada4a3f836c7f2b6af49e213a89ecd7416d2c0970cb4142bb5",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +55,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
       "movement: footwork, posture, formation_and_space, what_to_avoid",
       "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific bata toques and sacred Lucumí songs that govern movement patterns in Yemaya ceremonies? Evidence needed: Ethnochoreological documentation and liturgical texts on Lucumí and Santería ceremonial dances in Cuba."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +85,18 @@
   ],
   "music_options": [],
   "name": "Yemaya dance",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "da1775ac7f79102c",
+      "next_evidence": "Ethnochoreological documentation and liturgical texts on Lucumí and Santería ceremonial dances in Cuba.",
+      "question": "What are the specific bata toques and sacred Lucumí songs that govern movement patterns in Yemaya ceremonies?",
+      "source": "https://en.wikipedia.org/wiki/Omara_Portuondo",
+      "status": "candidate_unreviewed",
+      "why_needed": "The provided sources contain biographical entries for Omara Portuondo and record the Yemaya music label, but lack liturgical dance documentation."
+    }
+  ],
+  "research_file": "research_results/yemaya-dance.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +107,13 @@
   },
   "slug": "yemaya-dance",
   "sources": [
-    "https://hakaimagazine.com/article-short/goddess-who-moves-waves/",
-    "https://fisherpub.sjf.edu/cgi/viewcontent.cgi?article=1019&context=nepca"
+    "https://en.wikipedia.org/wiki/Omara_Portuondo",
+    "https://www.wikidata.org/wiki/Q237997",
+    "https://es.wikipedia.org/wiki/Omara_Portuondo",
+    "https://fr.wikipedia.org/wiki/Omara_Portuondo",
+    "https://de.wikipedia.org/wiki/Omara_Portuondo",
+    "https://it.wikipedia.org/wiki/Omara_Portuondo"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

@@ -135,9 +135,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: thinking the dance is complicated
 NARRATION: Teachers of this dance warn against: stepping on the wrong foot
 NARRATION: Teachers of this dance warn against: not turning at the right count
-NARRATION: Teachers of this dance warn against: not keeping the rhythm
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -202,9 +202,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: thinking the dance is complicated
 NARRATION: Teachers of this dance warn against: stepping on the wrong foot
 NARRATION: Teachers of this dance warn against: not turning at the right count
-NARRATION: Teachers of this dance warn against: not keeping the rhythm
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -269,9 +269,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: thinking the dance is complicated
 NARRATION: Teachers of this dance warn against: stepping on the wrong foot
 NARRATION: Teachers of this dance warn against: not turning at the right count
-NARRATION: Teachers of this dance warn against: not keeping the rhythm
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -318,7 +318,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full; repetitions per step: about 3
-Cues: 1-2-3 4-5-6 7-8; cross step; boomerang right here; left foot all the time; left right left right left right; remember there's a pause; left foot is 1; right foot is 2; pause; left right left
-Common mistakes the studied teachers name: stepping on the wrong foot; not turning at the right count; not keeping the rhythm; not staying in the correct position; thinking the dance is complicated
+Cues: left foot is 1; right foot is 2; pause; left right left; 1-2-3 4-5-6 7-8; cross step; boomerang right here; left foot all the time; left right left right left right; remember there's a pause
+Common mistakes the studied teachers name: thinking the dance is complicated; stepping on the wrong foot; not turning at the right count; not keeping the rhythm; not staying in the correct position
 
 Sources (2): https://en.wikipedia.org/wiki/Chicago_stepping; https://www.wikidata.org/wiki/Q16987027

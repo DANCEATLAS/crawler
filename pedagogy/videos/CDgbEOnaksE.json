@@ -5,77 +5,74 @@
  "title": "Basic Zydeco Dance Lesson - Part 1",
  "channel": "gbenusa",
  "viewer_ratio": 2.0,
- "analysed_at": "2026-11-08T17:27:13Z",
+ "analysed_at": "2026-12-16T21:47:55Z",
  "url": "https://www.youtube.com/watch?v=CDgbEOnaksE",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
  "status": "ok",
  "extraction": {
-  "teacher_style": "The instructor calmly explains weight shifts and positioning while demonstrating with a partner. He breaks down steps into incremental counts and practice segments with music.",
+  "teacher_style": "The teacher provides clear, step-by-step instructions with a focus on weight transfer and partner connection. He uses a calm, encouraging tone and frequently repeats key concepts to ensure the students understand the mechanics of the dance.",
   "language": "English",
   "level": "beginner",
   "lesson_structure": [
    {
-    "t": "0:00",
-    "segment": "intro",
-    "note": "Introduction to Louisiana Dance Homeschool and Zydeco basics"
-   },
-   {
     "t": "0:27",
     "segment": "full_demo",
-    "note": "Demonstration of open and closed positions with music"
+    "note": "The teachers demonstrate the basic Zydeco steps in both open and closed positions."
    },
    {
     "t": "0:53",
-    "segment": "breakdown",
-    "note": "Instructor introduces himself and partner and explains the footwork"
+    "segment": "intro",
+    "note": "The teachers introduce themselves and outline the lesson plan."
    },
    {
-    "t": "1:29",
+    "t": "1:00",
     "segment": "breakdown",
-    "note": "Breaking down weight shifts without rhythm"
+    "note": "The teacher breaks down the basic weight shifts and footwork."
    },
    {
     "t": "1:57",
-    "segment": "breakdown",
-    "note": "Adding Zydeco rhythm with counts"
+    "segment": "count_in",
+    "note": "The teacher introduces the counting scheme for the basic steps."
    },
    {
     "t": "2:36",
     "segment": "music_practice",
-    "note": "Practicing basic weight shifts to music"
+    "note": "The teachers practice the basic steps to music."
    },
    {
-    "t": "3:42",
+    "t": "3:32",
     "segment": "breakdown",
-    "note": "Breaking down the rock step variation"
-   },
-   {
-    "t": "5:03",
-    "segment": "music_practice",
-    "note": "Practicing rock step variation to music"
+    "note": "The teacher introduces and breaks down the rock step."
    },
    {
     "t": "5:51",
-    "segment": "breakdown",
-    "note": "Explaining connection and closed position frame"
-   },
-   {
-    "t": "7:40",
-    "segment": "music_practice",
-    "note": "Practicing closed position basic with rock step to music"
+    "segment": "context",
+    "note": "The teacher explains the importance of the closed position and partner connection."
    }
   ],
-  "counting_scheme": "5-6-7-8 / slow-quick-quick-slow",
+  "counting_scheme": "5-6-7-8 / slow-quick-quick-slow / 1-2-3-4-5-6-7-8",
   "cues": [
-   "shift",
-   "slow",
-   "quick quick slow",
-   "rock step"
+   "Shift your weight",
+   "Step, step, step",
+   "Slow, quick, quick, slow"
   ],
-  "metaphors": [],
+  "metaphors": [
+   "Like a butterfly",
+   "Sting like a bee",
+   "Put a quarter in the palm of their hand"
+  ],
   "demonstration": {
    "angles": [
     "front",
-    "side"
+    "mirror"
    ],
    "tempo_progression": [
     "slow",
@@ -84,61 +81,82 @@
    "repetitions_per_step": null
   },
   "common_mistakes": [
-   "hoping instead of shifting weight",
-   "leading step size from the follower instead of the leader"
+   "Leading with shoulders",
+   "Hopping instead of shifting weight"
   ],
-  "safety": [],
+  "safety": [
+   "The teacher advises that the follower controls the closeness of the dance frame."
+  ],
   "steps_taught": [
    {
-    "name": "Zydeco Weight Shifts",
-    "counts": "slow quick quick slow",
-    "description": "Basic weight transfer from one foot to the other."
+    "name": "Basic Weight Shift",
+    "counts": "1-2-3-4",
+    "description": "Small, grounded weight transfers from one foot to the other."
    },
    {
-    "name": "Zydeco Rock Step",
-    "counts": "slow quick quick slow",
-    "description": "Basic step incorporating a rock back and forward weight change."
+    "name": "Rock Step",
+    "counts": "1-2-3-4",
+    "description": "A variation of the basic step where the dancer steps back and then forward."
    }
   ],
   "absorbability": {
    "what_works": [
-    "using inset video window for footwork closeups",
-    "progressing from silent weight shifts to full music practice"
+    "Clear, repetitive verbal cues",
+    "Use of inset video to show footwork clearly",
+    "Slow tempo practice before full speed"
    ],
    "what_hinders": [
-    "long explanations before dancing"
+    "The teacher's explanations can be slightly repetitive"
    ]
   },
   "quotes": [
    {
-    "t": "1:34",
-    "text": "It's just shifting your weight, you're not really hopping."
+    "t": "1:35",
+    "text": "You're not really hopping or anything like that, you're just shifting your weight."
    },
    {
-    "t": "4:39",
-    "text": "The rock step is a led move."
+    "t": "3:07",
+    "text": "You can also do this if you're a counter, if you want to count it."
    },
    {
-    "t": "6:19",
-    "text": "He's going to try to almost like pull her in."
+    "t": "4:38",
+    "text": "The rock step is a led move, so the guy is going to let his partner out."
    },
    {
-    "t": "6:26",
+    "t": "6:27",
     "text": "Her hand controls how close you get as far as dancing."
    }
-  ]
- },
- "identity": {
-  "version": 1,
-  "asked_at": "2026-11-30T04:23:23Z",
-  "readings": [
+  ],
+  "evidence_segments": [
    {
-    "verdict": "this_dance",
-    "shows": "A partner dance lesson teaching basic Zydeco weight shifts and steps.",
-    "why": "The instructor emphasizes grounded weight shifts, avoids hopping, and uses the slow-quick-quick rhythm characteristic of Zydeco.",
-    "model": "gemini-3.1-flash-lite"
+    "start_s": 129,
+    "end_s": 135,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the basic weight shift by moving his weight from one foot to the other without lifting his feet off the ground.",
+    "viewpoint": "front, mirrored",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 200,
+    "end_s": 205,
+    "topic": "teaching",
+    "observation": "The teacher uses an inset video to show his feet while he counts the steps.",
+    "viewpoint": "front, mirrored",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 415,
+    "end_s": 420,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the rock step by stepping back and then forward.",
+    "viewpoint": "front, mirrored",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
    }
   ],
-  "verdict": "this_dance"
- }
+  "distinctive_method": "The teacher emphasizes that the follower has control over the closeness of the dance frame, which is a unique approach to teaching partner connection."
+ },
+ "attempts": 2
 }

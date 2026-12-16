@@ -79,7 +79,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Choral circle walking with connected hands
 NARRATION: Rhythmic stepping matching call-and-response vocal phrases
-NARRATION: Count it: .
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +108,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3-4-5-6-7-8.
 NARRATION: Rhythm pattern: Rich variety of rhythms with frequent vocal exclamations.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -121,9 +121,10 @@ NARRATION: Step 1: Choral circle walking with connected hands
 NARRATION: Step 2: Rhythmic stepping matching call-and-response vocal phrases
 NARRATION: Footwork from the sources: Rhythmic walking and stepping in circle or line formations
 NARRATION: Drill: Practice rhythmic walking in a joined circle while maintaining consistent spacing
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Mimetic arm gestures simulating bird flight or sowing seeds
@@ -131,6 +132,7 @@ NARRATION: Step 4: Interactive line-crossing and partner facing during courtship
 NARRATION: Drill: Vocal projection drills combining simple step-touch with call-and-response refrains
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -142,13 +144,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rigid ballroom posture or modern theatrical staging that obscures communal circle dynamics
+NARRATION: Teachers of this dance warn against: not keeping legs straight
+NARRATION: Teachers of this dance warn against: not pointing toes
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform seated circle arm gestures mimicking bird flight and agricultural sowing while singing call-and-response phrases. · For children: Spring bird-calling game: children circle while tossing bird-shaped bread or cardboard birds into the air on vocal cues.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform seated circle arm gestures mimicking bird flight and agricultural sowing while singing call-and-response phrases. · For children: Spring bird-calling game: children circle while tossing bird-shaped bread or cardboard birds into the air on vocal cues. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -179,7 +183,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3-4-5-6-7-8.
 NARRATION: Rhythm pattern: Rich variety of rhythms with frequent vocal exclamations.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -190,9 +194,10 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Choral circle walking with connected hands
 NARRATION: Step 2: Rhythmic stepping matching call-and-response vocal phrases
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Mimetic arm gestures simulating bird flight or sowing seeds
@@ -202,6 +207,7 @@ NARRATION: Agricultural Pantomime: Stylized gestures representing plowing, sowin
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -213,13 +219,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rigid ballroom posture or modern theatrical staging that obscures communal circle dynamics
+NARRATION: Teachers of this dance warn against: not keeping legs straight
+NARRATION: Teachers of this dance warn against: not pointing toes
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform seated circle arm gestures mimicking bird flight and agricultural sowing while singing call-and-response phrases. · For children: Spring bird-calling game: children circle while tossing bird-shaped bread or cardboard birds into the air on vocal cues.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform seated circle arm gestures mimicking bird flight and agricultural sowing while singing call-and-response phrases. · For children: Spring bird-calling game: children circle while tossing bird-shaped bread or cardboard birds into the air on vocal cues. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Open-air circular chains (khorovody) or facing lines outdoors, in churchyards, or on elevated terrain
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -250,7 +258,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3-4-5-6-7-8.
 NARRATION: Rhythm pattern: Rich variety of rhythms with frequent vocal exclamations.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -261,9 +269,10 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Mimetic arm gestures simulating bird flight or sowing seeds
 NARRATION: Step 2: Interactive line-crossing and partner facing during courtship verses
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Bird Calling Gesture: Mimetic arm movements reaching upward to imitate flying spring birds
@@ -271,6 +280,7 @@ NARRATION: Agricultural Pantomime: Stylized gestures representing plowing, sowin
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -282,13 +292,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rigid ballroom posture or modern theatrical staging that obscures communal circle dynamics
+NARRATION: Teachers of this dance warn against: not keeping legs straight
+NARRATION: Teachers of this dance warn against: not pointing toes
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform seated circle arm gestures mimicking bird flight and agricultural sowing while singing call-and-response phrases. · For children: Spring bird-calling game: children circle while tossing bird-shaped bread or cardboard birds into the air on vocal cues.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform seated circle arm gestures mimicking bird flight and agricultural sowing while singing call-and-response phrases. · For children: Spring bird-calling game: children circle while tossing bird-shaped bread or cardboard birds into the air on vocal cues. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Open-air circular chains (khorovody) or facing lines outdoors, in churchyards, or on elevated terrain
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -325,9 +337,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 339 tutorial(s) of the folk-circle family studied · videos studied: 339
-Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; let's go; step kick step kick; putar; hop back; un dos tres; 1 2 3 4 5 6; step together step
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4-5-6-7-8
+Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full
+Cues: point your toe; hands on your waist; keep your legs straight; very good
+Common mistakes the studied teachers name: not keeping legs straight; not pointing toes
 
 Sources (3): https://en.wikipedia.org/wiki/Vesnianky; https://www.wikidata.org/wiki/Q3918025; https://de.wikipedia.org/wiki/Wesnjanky

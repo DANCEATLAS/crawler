@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-16 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic Swedish competition coach with a focus on precision and spatial geometry
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Power of Three: Sweden's Double Bugg
 NARRATION: This is Double bugg. 1980s to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (8w7XzWaMzy4)
 ON SCREEN: Title card: Double bugg · Sweden · 1980s to present
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: Double bugg is performed by three people, usually one man and two wom
 NARRATION: The dancers form various patterns including lines, circles, and triangles.
 NARRATION: A key feature is the constant changing of places between the three dancers while maintaining the swing rhythm and lead-follow connection.
 NARRATION: Watch for Formation change, Place changing.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (8w7XzWaMzy4)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Dynamic shifting between lines, circles, and triangles
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -317,7 +317,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: While it can be danced socially, it is primarily a competitive dance performed in sports halls and dance competitions under the administration of the Swedish Dancesport Federation.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': '8w7XzWaMzy4', 'checked_by_vision_model': True, 'title': 'SM 2024 final dubbelbugg Showcase'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Geometric overlays (triangles and lines) on the dance floor, 1980s Swedish pop culture cues, The interlocking hands of the trio
@@ -327,9 +327,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 339 tutorial(s) of the folk-circle family studied · videos studied: 339
+Source: 364 tutorial(s) of the folk-circle family studied · videos studied: 364
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; let's go; step kick step kick; putar; hop back; un dos tres; 1 2 3 4 5 6; step together step
+Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; 1 2 3 4 5 6; step kick step kick; hop back; un dos tres; let's go; putar; adentro
 
 Sources (2): https://en.wikipedia.org/wiki/Double_bugg; https://www.wikidata.org/wiki/Q5300119

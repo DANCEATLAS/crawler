@@ -1,0 +1,176 @@
+{
+ "youtube_id": "PFloOrU728w",
+ "slug": "er-ren-zhuan",
+ "dance": "Er ren zhuan",
+ "title": "麻辣夫妻表演东北二人转《江北送情郎》，现场教学转手绢丨群英会",
+ "channel": "综艺荟萃Variety show",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-16T21:41:30Z",
+ "url": "https://www.youtube.com/watch?v=PFloOrU728w",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher uses a casual, conversational approach, blending performance with lighthearted banter. They emphasize the cultural significance of the dance while keeping the atmosphere fun and accessible.",
+  "language": "Chinese",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "2:27",
+    "segment": "breakdown",
+    "note": "The teacher demonstrates the basic hand movement for spinning the handkerchief."
+   },
+   {
+    "t": "2:35",
+    "segment": "follow_along",
+    "note": "The host attempts to spin the handkerchief, followed by the other guest."
+   },
+   {
+    "t": "2:57",
+    "segment": "full_demo",
+    "note": "The male performer demonstrates advanced handkerchief spinning techniques."
+   }
+  ],
+  "counting_scheme": "1-2-3-go",
+  "cues": [
+   "1-2-3-go"
+  ],
+  "metaphors": [
+   "spinning the handkerchief is like cleaning glass"
+  ],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "not having enough strength to keep the handkerchief spinning"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Handkerchief spin",
+    "counts": "1-2-3",
+    "description": "A circular wrist motion used to keep the square handkerchief spinning in the air."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "The use of a simple, rhythmic count",
+    "The use of a relatable metaphor"
+   ],
+   "what_hinders": [
+    "The focus on performance over technical instruction"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "2:27",
+    "text": "1 2 3 走"
+   },
+   {
+    "t": "2:32",
+    "text": "这一手能转起来就不简单"
+   },
+   {
+    "t": "2:42",
+    "text": "要不我说让她多吃点"
+   },
+   {
+    "t": "3:24",
+    "text": "擦玻璃擦的好"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 147,
+    "end_s": 155,
+    "topic": "teaching",
+    "observation": "The teacher introduces the performers and their background.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 227,
+    "end_s": 235,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the wrist rotation required to spin the handkerchief.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 236,
+    "end_s": 242,
+    "topic": "movement",
+    "observation": "The host attempts the spin and drops the handkerchief.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 257,
+    "end_s": 265,
+    "topic": "movement",
+    "observation": "The male performer demonstrates advanced spinning techniques with two handkerchiefs.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher uses a lighthearted, comedic approach to introduce technical skills, often using humor to address the difficulty of the movement."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-16T22:05:07Z",
+  "window": {
+   "start_s": 127,
+   "end_s": 607,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video segment shows variety show interviews and handkerchief spinning demonstrations rather than dance instruction.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3",
+    "steps": [
+     {
+      "t": "2:27",
+      "name": "Handkerchief spin",
+      "counts": "1-2-3",
+      "feet": "Standing still, feet apart",
+      "body": "Right arm extended upward, holding the handkerchief by one corner, rotating the wrist to make the handkerchief spin horizontally"
+     }
+    ],
+    "pattern": "The step is a continuous rotation of the wrist to keep the handkerchief spinning in the air.",
+    "cannot_tell": "The video is a variety show performance and interview, not a structured dance tutorial. The teacher demonstrates a single move briefly, and the rest of the video is a performance and conversation.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

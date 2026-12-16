@@ -315,7 +315,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 
 Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: put your leg under your knee; come back up; spin; twist it inwards; heel toe step; remember to twist your foot
+Cues: twist it inwards; heel toe step; remember to twist your foot; put your leg under your knee; come back up; spin
 Common mistakes the studied teachers name: don't do that; please don't do that
 
 Sources (6): https://en.wikipedia.org/wiki/Jerkin%27; https://www.wikidata.org/wiki/Q1687669; https://fr.wikipedia.org/wiki/Jerk_urbain; https://es.wikipedia.org/wiki/Jerk_(baile); https://de.wikipedia.org/wiki/Jerk_(Raptanz); https://it.wikipedia.org/wiki/Jerkin'

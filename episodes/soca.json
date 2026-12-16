@@ -2,7 +2,7 @@
  "slug": "soca",
  "name": "Soca",
  "pack_version": "e2",
- "built_at": "2026-12-16T07:15:27Z",
+ "built_at": "2026-12-16T22:32:06Z",
  "researched_at": "2026-12-02T07:49:15Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -749,8 +749,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "3 tutorial(s) of this dance studied",
-  "videos_studied": 3,
+  "source": "4 tutorial(s) of this dance studied",
+  "videos_studied": 4,
   "counting": "5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -758,14 +758,18 @@
    "tempo progression: full"
   ],
   "cues": [
-   "have fun",
-   "breathe when you need to",
-   "make it bigger with more hands",
+   "slide from side to side",
+   "open up the chest",
+   "bring the knees up",
+   "reach over the head",
+   "step step together",
+   "push the hips",
+   "play the drums",
    "wine",
    "oil it",
-   "pick your position",
-   "wining up your waist",
-   "jump on it"
+   "have fun",
+   "breathe when you need to",
+   "make it bigger with more hands"
   ],
   "common_mistakes": [
    "start out too fast"
@@ -773,6 +777,7 @@
   "segment_order": [
    "full_demo",
    "intro",
+   "warmup",
    "context",
    "breakdown",
    "follow_along",
@@ -780,9 +785,44 @@
   ],
   "steps_as_taught": [
    {
-    "name": "Jumping Jack Reach",
-    "counts": "5-6-7-8",
-    "description": "Jump with arms reaching across the body and stepping side to side."
+    "name": "Slide",
+    "counts": "1-2-3-4",
+    "description": "Moving from side to side to warm up the body."
+   },
+   {
+    "name": "Front stutter step",
+    "counts": "1-2-3-4",
+    "description": "Stepping forward and back with a together step."
+   },
+   {
+    "name": "Side step",
+    "counts": "1-2-3-4",
+    "description": "Stepping to the side with a together step."
+   },
+   {
+    "name": "Back step",
+    "counts": "1-2-3-4",
+    "description": "Stepping back with a together step."
+   },
+   {
+    "name": "Shimmy",
+    "counts": "1-2-3-4",
+    "description": "Moving the shoulders back and forth."
+   },
+   {
+    "name": "Teapot shuffle",
+    "counts": "1-2-3-4",
+    "description": "Moving the arms as if holding a teapot while shuffling."
+   },
+   {
+    "name": "Playing the drums",
+    "counts": "1-2-3-4",
+    "description": "Moving the arms as if playing the drums."
+   },
+   {
+    "name": "Front shuffle",
+    "counts": "1-2-3-4",
+    "description": "Shuffling to the front with a clap and switch."
    },
    {
     "name": "wine",
@@ -790,9 +830,9 @@
     "description": "Rhythmic hip and waist circular movements"
    },
    {
-    "name": "Wining and jumping",
+    "name": "Jumping Jack Reach",
     "counts": "5-6-7-8",
-    "description": "High energy waist and hip wining combined with jumping and flag waving"
+    "description": "Jump with arms reaching across the body and stepping side to side."
    }
   ]
  },
@@ -813,6 +853,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "799a4f5ec1363b093f1fe5a983e3c457f04189dab19e5567635754b209780f51",
+ "input_fingerprint": "eb59b6211aa74d3bb0312e2d91e6f8cbd6f79f16ed8ee78034a6776329e1ba02",
  "hero_checked": "pass"
 }

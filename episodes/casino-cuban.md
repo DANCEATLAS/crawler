@@ -1,6 +1,6 @@
 # Casino — episode pack
 
-*Status: draft · built 2026-12-02 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); notable figures; teaching steps written out
 
@@ -148,6 +148,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Linear, slotted movement characteristic of North American salsa styles.
 NARRATION: Teachers of this dance warn against: taking hold the pause too literally and stopping the whole movement
 NARRATION: Teachers of this dance warn against: letting the whole body go back uncontrollably on back rocks
+NARRATION: Teachers of this dance warn against: leaning too far forward during the guapea
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -222,6 +223,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Linear, slotted movement characteristic of North American salsa styles.
 NARRATION: Teachers of this dance warn against: taking hold the pause too literally and stopping the whole movement
 NARRATION: Teachers of this dance warn against: letting the whole body go back uncontrollably on back rocks
+NARRATION: Teachers of this dance warn against: leaning too far forward during the guapea
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -295,6 +297,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Linear, slotted movement characteristic of North American salsa styles.
 NARRATION: Teachers of this dance warn against: taking hold the pause too literally and stopping the whole movement
 NARRATION: Teachers of this dance warn against: letting the whole body go back uncontrollably on back rocks
+NARRATION: Teachers of this dance warn against: leaning too far forward during the guapea
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -336,10 +339,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4-5-6-7-8 / quick-quick-slow
 Demonstration: views used by most teachers: back, front; tempo progression: slow → full
-Cues: quick quick slow; tap step; back and cross
-Common mistakes the studied teachers name: taking hold the pause too literally and stopping the whole movement; letting the whole body go back uncontrollably on back rocks
+Cues: quick quick slow; tap step; back and cross; 1-2-3; 5-6-7
+Common mistakes the studied teachers name: taking hold the pause too literally and stopping the whole movement; letting the whole body go back uncontrollably on back rocks; leaning too far forward during the guapea; going too far in front of the partner, which can lead to collisions
 
 Sources (8): https://en.wikipedia.org/wiki/Cuban_salsa; https://www.wikidata.org/wiki/Q1744659; https://es.wikipedia.org/wiki/Salsa_(estilo_cubano); https://fr.wikipedia.org/wiki/Salsa_(style_cubain); https://de.wikipedia.org/wiki/Klassisch-kubanischer_Stil; https://it.wikipedia.org/wiki/Salsa_cubana; https://archive.org/details/beautejada00valv; https://archive.org/details/alittlegarrison01bilsgoog

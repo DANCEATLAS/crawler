@@ -1,29 +1,55 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex footwork",
+          "Overly serious emotional requirements"
+        ],
+        "counts": "Simplified 12-beat cycle.",
+        "duration_minutes": "3 minutes",
+        "game_version": "Rhythm game using clapping to learn the 12-beat compás."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Balance-heavy movements",
+          "Knee strain",
+          "Jumps"
+        ],
+        "counts": "Simplified 12-beat cycle.",
+        "seated_version": "Seated zapateado using heels and toes, focusing on arm movements.",
+        "standing_version": "Supported standing version with focus on braceo and rhythmic torso movement.",
+        "tempo_and_range": "Reduced tempo, limited range of motion."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
     "movement_profile": {
-      "arms_and_hands": "Expressive, fluid arm movements",
+      "arms_and_hands": "Fluid, expressive movements that frame the body.",
       "difficulty": "advanced",
-      "footwork": "Zapateado (rhythmic footwork)",
-      "formation_and_space": "Solo dancer",
-      "hips_and_torso": "Subtle, expressive movement",
-      "levels_and_jumps": "Not described in sources",
-      "partnering": "Interaction with singer and guitarist",
-      "posture": "Serious and upright",
+      "footwork": "Zapateado (heel-striking) following the 12-beat compás.",
+      "formation_and_space": "Solo performance, stationary or moving within a small area.",
+      "hips_and_torso": "Active hip movement used to convey character and intensity.",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "Grounded, serious, and upright.",
       "signature_moves": [
         {
-          "description": "Rhythmic footwork used to punctuate the music.",
-          "name": "Zapateado"
+          "description": "A challenging, serious pose used to punctuate the dance.",
+          "name": "Desplante"
         }
       ],
-      "tempo_feel": "Slow and heavy",
-      "what_to_avoid": "Not described in sources"
+      "tempo_feel": "Slow and heavy.",
+      "what_to_avoid": "Avoid superficial or overly festive movements; maintain emotional gravity."
     },
     "music_profile": {
       "instruments": [
-        "Guitar",
-        "Voice"
+        "Guitar"
       ],
       "meter": "12-beat compás",
       "mood_keywords": [
@@ -32,27 +58,31 @@
         "intimate",
         "painful"
       ],
-      "musical_form": "Stanzas of 3 or 4 lines (cuarteta romanceada)",
-      "reference_recordings": [],
-      "rhythm_pattern": "3 + 2 + 2 + 2 + 3",
-      "sound_description": "A slow, heavy, and solemn sound characterized by the Phrygian mode, guitar accompaniment, and a voice that balances passion with restraint.",
-      "tempo_bpm": "Not described in sources",
-      "vocal_style": "Serious, melismatic, microtonal, expressive"
+      "musical_form": "Phrygian mode, altered cadence (iv, III, II, I).",
+      "reference_recordings": [
+        {
+          "artist": "Manolito de María",
+          "title": "Soleares de Alcalá"
+        }
+      ],
+      "rhythm_pattern": "3+2+2+2+3",
+      "sound_description": "A slow, heavy, and solemn sound characterized by a guitar in Phrygian mode and a voice that balances passion with restraint. The rhythm is a complex 12-beat cycle that feels both grounded and emotionally heavy.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Melismatic, expressive, serious, often using 'ay!' cries."
     },
     "teaching": {
       "basic_steps": [
-        "Master the 12-beat compás rhythm.",
-        "Practice expressive arm movements.",
-        "Execute basic zapateado footwork patterns.",
-        "Coordinate torso movement with the rhythm."
+        "Zapateado: Rhythmic heel-striking to mark the compás.",
+        "Braceo: Fluid, expressive arm and hand movements.",
+        "Desplante: A challenging, serious pose used to punctuate the dance."
       ],
       "formation": "Solo dancer.",
-      "level_notes": "Requires high level of emotional control and rhythmic precision.",
-      "rhythm": "12-beat compás with specific accents on beats 3, 6, 8, 10, 12."
+      "level_notes": "Advanced: Requires high level of emotional maturity and rhythmic precision.",
+      "rhythm": "12-beat compás with accents on 3, 6, 8, 10, 12."
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "d65f3e8daeac47c4e11fd2083c22fc318c7acb70ecfbd371a7ca1ecefb8c29c5",
+  "fingerprint": "4493f14379f990aba81781603c62dda582e5370a05b6dbab0f02e55eff66e1d3",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -60,8 +90,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "movement: what_to_avoid",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific traditional costumes are associated with the Soleá in different regions? Evidence needed: Ethnographic studies of Andalusian dance attire."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -76,7 +106,6 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Timestamped movement and teaching evidence with observation limits",
       "Compare independent teachers/variants; preserve unique methods"
     ]
   },
@@ -88,7 +117,17 @@
   ],
   "music_options": [],
   "name": "Soleá",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "9b5a67cdf94c04f7",
+      "next_evidence": "Ethnographic studies of Andalusian dance attire.",
+      "question": "What specific traditional costumes are associated with the Soleá in different regions?",
+      "source": "https://en.wikipedia.org/wiki/Sole%C3%A1",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate cultural context for the visual presentation."
+    }
+  ],
   "research_file": "research_results/solea.json",
   "runtime_active": false,
   "scope": {
@@ -104,7 +143,8 @@
     "https://www.wikidata.org/wiki/Q1617757",
     "https://es.wikipedia.org/wiki/Soleá_(flamenco)",
     "https://fr.wikipedia.org/wiki/Soleá",
-    "https://de.wikipedia.org/wiki/Soleá"
+    "https://de.wikipedia.org/wiki/Soleá",
+    "https://it.wikipedia.org/wiki/Soleá_(ballo)"
   ],
   "state": "researching",
   "video_evidence": [

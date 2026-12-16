@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-16 · judge 9.55 · 7/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An authoritative Andalusian flamenco historian and master dancer rooted in the cantes de las minas tradition.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: From the Mines of Almería: The Birth of the Taranto
 NARRATION: This is Taranto. 19th century (cantes); 1940s (dance).
-ON SCREEN: Hero video, first 10 seconds (bxjJnI5yjnU)
+ON SCREEN: Hero video, first 10 seconds (cCBxy8n8KFM)
 ON SCREEN: Title card: Taranto · Spain · 19th century (cantes); 1940s (dance)
 MUSIC: theme (30 s)
 
@@ -33,7 +33,7 @@ ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-ON SCREEN: Hero video full screen, 30–45 s (bxjJnI5yjnU)
+ON SCREEN: Hero video full screen, 30–45 s (cCBxy8n8KFM)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Solo stage performance
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -294,7 +294,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'bxjJnI5yjnU', 'checked_by_vision_model': False, 'title': None}
+Hero video: {'youtube_id': 'cCBxy8n8KFM', 'checked_by_vision_model': True, 'title': 'Noelia Vilches- Primer Premio Peña Flamenca de Ronda- Taranto'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Almería mining landscapes and historic railway lines, Spanish flamenco guitarists marking compás, Historic café de cante atmosphere of late 19th-century Almería
@@ -304,9 +304,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 339 tutorial(s) of the folk-circle family studied · videos studied: 339
+Source: 364 tutorial(s) of the folk-circle family studied · videos studied: 364
 Counting: count the measured compás bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; let's go; step kick step kick; putar; hop back; un dos tres; 1 2 3 4 5 6; step together step
+Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; 1 2 3 4 5 6; step kick step kick; hop back; un dos tres; let's go; putar; adentro
 
 Sources (7): https://en.wikipedia.org/wiki/Taranto_(flamenco_style); https://www.wikidata.org/wiki/Q3981078; https://es.wikipedia.org/wiki/Taranto_(música); https://it.wikipedia.org/wiki/Taranto_(flamenco); https://archive.org/details/NPDP19401217; https://archive.org/details/NPDP19401115; https://archive.org/details/NPSH19401117

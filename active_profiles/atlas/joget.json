@@ -1,0 +1,159 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex simultaneous rhythms",
+          "Long durations at high speed"
+        ],
+        "counts": "Simple 1-2-3-4 marching counts to the beat.",
+        "duration_minutes": "3",
+        "game_version": "A 'mirror game' where children must copy the 'teasing' gestures of a leader without touching them."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid weight shifts",
+          "Fast pivots",
+          "High-impact bouncing"
+        ],
+        "counts": "Standard 4-count steps but with a softer bounce.",
+        "seated_version": "Perform the teasing hand gestures and rhythmic foot tapping while seated in a sturdy chair.",
+        "standing_version": "Reduce the tempo and use a chair for balance during the forward-backward steps.",
+        "tempo_and_range": "Slow the music to 90 BPM; limit the distance of the forward/backward steps."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hands are held near the body, often performing graceful, teasing gestures toward the partner without contact.",
+      "difficulty": "intermediate",
+      "footwork": "Quick, light steps often in a four-beat cycle, emphasizing the shift between duple and triple time.",
+      "formation_and_space": "Partners face each other, moving forward and backward or in small circles while maintaining a consistent gap.",
+      "hips_and_torso": "The torso remains relatively stable while the hips may sway slightly with the footwork.",
+      "levels_and_jumps": "Mostly low to ground; no significant jumps, but a constant rhythmic bounce.",
+      "partnering": "Non-contact teasing; partners mirror each other's energy and speed.",
+      "posture": "Upright and alert, with a slight bounce in the knees to accommodate the fast tempo.",
+      "signature_moves": [
+        {
+          "description": "The basic forward and backward teasing step between partners.",
+          "name": "Maju Mundur"
+        }
+      ],
+      "tempo_feel": "Fairly quick and energetic.",
+      "what_to_avoid": "Physical contact between partners; overly aggressive movements that break the 'teasing' decorum."
+    },
+    "music_profile": {
+      "instruments": [
+        "Violin",
+        "Knobbed gong",
+        "Rebana",
+        "Gendang",
+        "Flute"
+      ],
+      "meter": "Duple and triple (2/4 and 6/8)",
+      "mood_keywords": [
+        "lively",
+        "teasing",
+        "playful",
+        "fast"
+      ],
+      "musical_form": "Strophic with instrumental interludes for dancing",
+      "reference_recordings": [],
+      "rhythm_pattern": "Simultaneous duple and triple beat divisions",
+      "sound_description": "A high-pitched, melodic violin leads the melody over a driving, syncopated percussion section of rebana drums and a steady, punctuating gong.",
+      "tempo_bpm": "120-160",
+      "vocal_style": "Northeast Malaysian style"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step forward with the right foot on the first beat",
+        "Close with the left foot while maintaining a slight bounce",
+        "Step back with the right foot to return to center",
+        "Repeat the sequence starting with the left foot",
+        "Incorporate a teasing hand gesture, moving hands near the torso without touching the partner"
+      ],
+      "formation": "Couples facing each other in lines or a circle; communal 'Lambak' style involves a large crowd",
+      "level_notes": "Beginners should focus on the 'teasing' distance and the quick weight shifts between feet.",
+      "rhythm": "Fast-paced alternating or simultaneous 2/4 and 6/8 feel"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "f6168addc0c35ab89a0cf879a7940b09445d00809ec1c387ef60e128371bc2ca",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: How do the duple and triple beat divisions specifically map to the footwork counts? Evidence needed: https://en.wikipedia.org/wiki/Joget"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific hand positions (mudras or gestures) used during the 'teasing' phase of the dance? Evidence needed: https://en.wikipedia.org/wiki/Joget"
+    ]
+  },
+  "id": "atlas:joget",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Joget",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "9240114808a59e38",
+      "next_evidence": "https://en.wikipedia.org/wiki/Joget",
+      "question": "What are the specific hand positions (mudras or gestures) used during the 'teasing' phase of the dance?",
+      "source": "https://en.wikipedia.org/wiki/Joget",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources mention teasing gestures but do not describe the exact shape or height of the hands, which is vital for accurate instruction."
+    },
+    {
+      "domain": "research",
+      "id": "82ada744b346f4d2",
+      "next_evidence": "https://en.wikipedia.org/wiki/Joget",
+      "question": "How do the duple and triple beat divisions specifically map to the footwork counts?",
+      "source": "https://en.wikipedia.org/wiki/Joget",
+      "status": "candidate_unreviewed",
+      "why_needed": "The music profile is rhythmically complex; knowing if the feet follow the 2/4 or 6/8 pulse is necessary for a teaching ladder."
+    }
+  ],
+  "research_file": "research_results/joget.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "joget",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Joget",
+    "https://www.wikidata.org/wiki/Q6214746"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

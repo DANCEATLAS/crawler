@@ -1,6 +1,6 @@
 # Virginia reel — episode pack
 
-*Status: draft · built 2026-12-06 · judge 9.25 · 6/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 9.25 · 6/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
 
@@ -81,7 +81,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Forward and back (4 steps each way)
 NARRATION: Two-hand turn (join hands and rotate once)
-NARRATION: Count it: 1-2-3-4-5-6-7-8 and left 2-3-4-5-6-7-8.
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -110,7 +110,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8 and left 2-3-4-5-6-7-8. The meter is 2/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4.
 NARRATION: Rhythm pattern: Continuous eighth notes with strong downbeats.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -125,7 +125,7 @@ NARRATION: Drill: Walking 4 steps in and 4 steps out in unison
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 1
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 and left 2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Do-si-do (pass right shoulders, go back-to-back)
@@ -133,7 +133,7 @@ NARRATION: Step 4: Sashay/Chasse (side-slip down the center and back)
 NARRATION: Drill: Practicing the two-hand turn with a partner
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 and left 2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -152,7 +152,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Dancers sit in two rows; perform 'forward and back' by leaning and 'turns' by circling arms with a partner. · For children: The 'Dancing Game' version: use simplified lyrics like 'Heel and toe, away we go' to cue movements. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8 and left 2-3-4-5-6-7-8.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 110 bpm
@@ -183,7 +183,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8 and left 2-3-4-5-6-7-8. The meter is 2/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4.
 NARRATION: Rhythm pattern: Continuous eighth notes with strong downbeats.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -197,7 +197,7 @@ NARRATION: Drill: Side-slip (sashay) down the center for 8 counts
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 1
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 and left 2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: The Arch (head couple forms a gate for others to pass through)
@@ -207,7 +207,7 @@ NARRATION: Drill: Peeling off the line to lead the march
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 and left 2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -226,7 +226,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Dancers sit in two rows; perform 'forward and back' by leaning and 'turns' by circling arms with a partner. · For children: The 'Dancing Game' version: use simplified lyrics like 'Heel and toe, away we go' to cue movements. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8 and left 2-3-4-5-6-7-8.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Two facing lines (longways set); movement occurs in the 'aisle' between lines and behind the lines during the march
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 110 bpm
@@ -257,7 +257,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8 and left 2-3-4-5-6-7-8. The meter is 2/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4.
 NARRATION: Rhythm pattern: Continuous eighth notes with strong downbeats.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -271,7 +271,7 @@ NARRATION: Drill: Right-arm swing with partner (1.5 turns)
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 1
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 and left 2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Reel: Head couple links right arms for a 1.5 turn, then left arm to the next person in the opposite line.
@@ -280,7 +280,7 @@ NARRATION: Drill: Left-arm swing with a 'neutral' dancer
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 and left 2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -299,7 +299,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Dancers sit in two rows; perform 'forward and back' by leaning and 'turns' by circling arms with a partner. · For children: The 'Dancing Game' version: use simplified lyrics like 'Heel and toe, away we go' to cue movements. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8 and left 2-3-4-5-6-7-8.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Two facing lines (longways set); movement occurs in the 'aisle' between lines and behind the lines during the march
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 110 bpm
@@ -339,8 +339,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3-4-5-6-7-8 and left 2-3-4-5-6-7-8
+Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, overhead; tempo progression: slow → full; repetitions per step: about 1
-Cues: right hand to your partner left hand to your friend; go-see-do with your partner; reeling the set; peeling the banana; move forward like this; take four steps back into your spot; link your right elbow
+Cues: move forward like this; take four steps back into your spot; link your right elbow; right hand to your partner left hand to your friend; go-see-do with your partner; reeling the set; peeling the banana
 
 Sources (5): https://en.wikipedia.org/wiki/Virginia_reel_(dance); https://www.wikidata.org/wiki/Q7934709; https://archive.org/details/SongsOfTheChildWorld; https://archive.org/details/danceman093; https://archive.org/details/danceman186

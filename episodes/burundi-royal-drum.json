@@ -1,0 +1,416 @@
+{
+ "slug": "burundi-royal-drum",
+ "name": "Ritual Dance of the Royal Drum",
+ "pack_version": "e2",
+ "built_at": "2026-12-16T22:32:05Z",
+ "researched_at": "2026-12-16T19:59:33Z",
+ "qc_score": 10.0,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An authoritative, respectful master drum practitioner emphasizing physical energy, precision, and historical reverence.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Ritual Dance of the Royal Drum",
+   "Ingoma",
+   "Umurishu w'ingoma",
+   "Tambour rituel du Burundi"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Ritual Dance of the Royal Drum",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Thunder of the Mwami: Burundi's Royal Drum Ritual",
+     "This is Ritual Dance of the Royal Drum. Precolonial to present (UNESCO 2014)."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (DL7OGDxvR8s)",
+     "Title card: Ritual Dance of the Royal Drum · Burundi · Precolonial to present (UNESCO 2014)"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The ritual dance of the royal drum is intertwined with the monarchical history of Burundi.",
+     "In Kirundi, the word ingoma designates both the percussion instruments themselves and the realm or royal authority.",
+     "In precolonial Burundi, sacred drums—most notably the sacred emblem karyenda—were manifestation of the king's (mwami) power."
+    ],
+    "on_screen": [
+     "Map: Burundi · Africa",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "In ancient Burundi, sacred drums were reserved strictly for sacred state events, including royal coronations, royal funerals, and seasonal rites like umuganuro.",
+     "According to traditional belief, the drumming awakens ancestral spirits and expels evil forces.",
+     "In contemporary Burundian society, the ritual dance serves as a major symbol of national identity, bringing together communities across generations while transmitting social, political, and cultural values.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The choreography is built directly around the playing of the central drum, the inkiranya.",
+     "Performers take turns moving from the outer arc to the center to play the inkiranya while executing athletic leaps, codified hand gestures, and expressive physical movements timed to the rhythm.",
+     "The drummers dance, sing, and recite heroic poetry as part of the ritual sequence.",
+     "Watch for Inkiranya solo rotation, Vertical ritual leap."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (DL7OGDxvR8s)",
+     "Captions name each signature move as it appears",
+     "Formation: Semicircular arrangement surrounding a central drum arena"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "An ensemble typically consists of an odd number of at least a dozen heavy drums arranged in a semicircle.",
+     "Positioned in the center is the inkiranya, which dictates the tempo and rhythms.",
+     "Listen for the Inkiranya (central drum), Amashako (left baseline drums), Ibishikiso (right cadence drums).",
+     "The pulse is Polyrhythmic / compound meter at about 125 beats a minute.",
+     "A resonant acoustic wall of deep wooden bass drums providing a steady continuous pulse, layered with sharp, accented solo drum beats, vocal declamations of heroic poetry, and energetic vocal responses."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Continuous steady base beat by amashako drums supporting accent patterns and lead cadences from inkiranya and ibishikiso drums"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Historically, performances took place in designated drum sanctuaries managed by hereditary sanctuary guards, as well as at court compounds.",
+     "In modern Burundi, performances occur at national festivals, local civic celebrations, and formal receptions for visiting dignitaries.",
+     "The drums are set up outdoors or on large stages in a distinct semicircular arrangement that creates a central performative arena for the lead players."
+    ],
+    "on_screen": [
+     "Image gallery: 6 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "The tradition was historically preserved by the batimbo, hereditary drum builders and court percussionists.",
+     "Today, practitioners are recruited across drum sanctuaries throughout Burundi, with many current performers directly descending from the historic guardians of these royal drum sanctuaries.",
+     "While the underlying musical and choreographic structure remains unified under the national ingoma tradition, active drum sanctuaries across Burundi maintain localized lineages of performance, passing down specific patterns, songs, and physical movements through oral tradition and community practice.",
+     "The ritual dance of the royal drum forms a foundational pillar of Great Lakes African percussion and performance arts."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Ritual Dance of the Royal Drum is influence of Intore: Shares Great Lakes regional tradition, royal court history, and athletic leaping performance styles."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "In ancient Burundi, drums were sacred objects reserved for state rituals and royal authority. By 2017 presidential decree, beating the drums is restricted to male performers, while female performers participate through accompanying folk dances."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how ancient drum sanctuary guardians in Burundi preserve a sacred UNESCO-listed ritual combining athletic leaps, heroic poetry, and polyrhythmic percussion.",
+     "Sources: 5 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 125,
+  "meter": "Polyrhythmic / compound meter",
+  "rhythm_pattern": "Continuous steady base beat by amashako drums supporting accent patterns and lead cadences from inkiranya and ibishikiso drums",
+  "instruments": [
+   "Inkiranya (central drum)",
+   "Amashako (left baseline drums)",
+   "Ibishikiso (right cadence drums)"
+  ],
+  "vocal_style": "Heroic poetry declamation, call-and-response singing, and dynamic vocal shouts",
+  "musical_form": "Semicircular polyrhythmic percussion ensemble with alternating soloists at the central drum",
+  "mood": [
+   "majestic",
+   "powerful",
+   "sacred",
+   "energetic",
+   "triumphant"
+  ],
+  "sound_description": "A resonant acoustic wall of deep wooden bass drums providing a steady continuous pulse, layered with sharp, accented solo drum beats, vocal declamations of heroic poetry, and energetic vocal responses.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Ritual Dance of the Royal Drum (Burundi). Meter Polyrhythmic / compound meter. Tempo about 125 bpm. Rhythm pattern: Continuous steady base beat by amashako drums supporting accent patterns and lead cadences from inkiranya and ibishikiso drums. Instruments: Inkiranya (central drum), Amashako (left baseline drums), Ibishikiso (right cadence drums). Vocal style: Heroic poetry declamation, call-and-response singing, and dynamic vocal shouts. Form: Semicircular polyrhythmic percussion ensemble with alternating soloists at the central drum. Mood: majestic, powerful, sacred, energetic, triumphant. It should sound like this: A resonant acoustic wall of deep wooden bass drums providing a steady continuous pulse, layered with sharp, accented solo drum beats, vocal declamations of heroic poetry, and energetic vocal responses. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 87
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 125
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "DL7OGDxvR8s",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Historically, performances took place in designated drum sanctuaries managed by hereditary sanctuary guards, as well as at court compounds. In modern Burundi, performances occur at national festivals, local civic celebrations, and formal receptions for visiting dignitaries. The drums are set up outdoors or on large stages in a distinct semicircular arrangement that creates a central performative arena for the lead players.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AGitega_drums.JPG",
+    "https://commons.wikimedia.org/wiki/File%3AGule_Wamkulu_mask.jpg",
+    "https://commons.wikimedia.org/wiki/File%3A120516-A-DL715-263_%287325186160%29.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Gitega_drums.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Gitega_drums.JPG/1280px-Gitega_drums.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "No machine-readable author provided. Tequendamia assumed (based on copyright claims). / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGitega_drums.JPG",
+    "description": "Gitega drums are famous around the world. Burundi is the land of the sacred tambours."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Gule_Wamkulu_mask.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Gule_Wamkulu_mask.jpg/1280px-Gule_Wamkulu_mask.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Rachael Zylstra from East Lansing, USA / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGule_Wamkulu_mask.jpg",
+    "description": "Gule Wamkulu mask; Chewa people; Malawi. Exhibition MASK: Secrets and Revelations, Michigan State University Museum, East Lansing."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/120516-A-DL715-263_%287325186160%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c6/120516-A-DL715-263_%287325186160%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "US Army Africa from Vicenza, Italy / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A120516-A-DL715-263_%287325186160%29.jpg",
+    "description": "Land Force Chiefs from 35 African nations enjoy a cultural demonstration during the 2nd biennial African Land Forces Summit in Kampala, Uganda May 14-18."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/African_Land_Forces_Summit_2012_%287254297734%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/fd/African_Land_Forces_Summit_2012_%287254297734%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "US Army Africa from Vicenza, Italy / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAfrican_Land_Forces_Summit_2012_%287254297734%29.jpg",
+    "description": "African Land Forces Summit 2012"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Burundian_drum_crew_perfoming_in_Kigali%2C_Rwanda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Burundian_drum_crew_perfoming_in_Kigali%2C_Rwanda.jpg/1280px-Burundian_drum_crew_perfoming_in_Kigali%2C_Rwanda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Shabanmasengesho / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABurundian_drum_crew_perfoming_in_Kigali%2C_Rwanda.jpg",
+    "description": "This is an image from"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Tamburineurs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Tamburineurs.jpg/1280px-Tamburineurs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "fghibaudi / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATamburineurs.jpg",
+    "description": "Ndere Center in Kampala is a center where all traditional dances are represented. The last dance is brought by the \"tamburineurs du Burundi\"."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Heavy carved wooden drums arranged in a precise semicircle",
+   "Drummers leaping high into the air with outstretched drumsticks",
+   "Rhythmic movement of drummers alternating at the central inkiranya drum"
+  ],
+  "costume_notes": "Historically, performances took place in designated drum sanctuaries managed by hereditary sanctuary guards, as well as at court compounds. In modern Burundi, performances occur at national festivals, local civic celebrations, and formal receptions for visiting dignitaries. The drums are set up outdoors or on large stages in a distinct semicircular arrangement that creates a central performative arena for the lead players.",
+  "setting_notes": "In ancient Burundi, sacred drums were reserved strictly for sacred state events, including royal coronations, royal funerals, and seasonal rites like umuganuro. According to traditional belief, the drumming awakens ancestral spirits and expels evil forces. In contemporary Burundian society, the ritual dance serves as a major symbol of national identity, bringing together communities across generations while transmitting social, political, and cultural values.",
+  "map": {
+   "country": "Burundi",
+   "region": "Africa",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "84 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 84,
+  "counting": "count the Polyrhythmic / compound meter bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "uno dos",
+   "1-2-3-4",
+   "deong-ttakki-deongtta-eolssu",
+   "1 is a tap 2 is body weight",
+   "king king king",
+   "one two three",
+   "acel aryo",
+   "wot wot",
+   "kaki bentuk v",
+   "bahu sama siku sejajar",
+   "siku ditarik ke belakang"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "licensed reference footage",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ritual_dance_of_the_royal_drum",
+  "https://www.wikidata.org/wiki/Q96213183",
+  "https://fr.wikipedia.org/wiki/Danse_rituelle_au_tambour_royal",
+  "https://it.wikipedia.org/wiki/Danza_rituale_dei_tamburi_reali",
+  "https://ich.unesco.org/en/RL/00989"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "f25deafe69b2a63ce19fb191bac7ee008fe907b0c00bbd060213c33fb952f568",
+ "hero_checked": "pass"
+}

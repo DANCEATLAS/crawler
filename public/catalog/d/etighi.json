@@ -192,7 +192,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 2,
+  "have": 5,
   "of": 15,
   "missing": [
    {
@@ -220,10 +220,6 @@
     "label": "two or more signature moves"
    },
    {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
    },
@@ -232,32 +228,137 @@
     "label": "ordered basic steps or a lesson ladder"
    },
    {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "rhythm": "lesson",
+   "mistakes": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "rjHUO-GvWJE",
+   "url": "https://www.youtube.com/watch?v=rjHUO-GvWJE",
+   "title": "How to Do the African Dance Move Etighi | Sexy Dance Moves",
+   "channel": "Howcast",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "5-6-7-8",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "intro",
+     "note": "The teachers introduce themselves and the dance."
+    },
+    {
+     "t": "0:37",
+     "seconds": 37,
+     "segment": "breakdown",
+     "note": "The teacher explains the basic posture and hip movement."
+    },
+    {
+     "t": "1:12",
+     "seconds": 72,
+     "segment": "layering",
+     "note": "The teacher adds arm movements to the basic step."
+    },
+    {
+     "t": "1:34",
+     "seconds": 94,
+     "segment": "context",
+     "note": "The teacher explains how to adapt the movement for different genders."
+    },
+    {
+     "t": "2:00",
+     "seconds": 120,
+     "segment": "music_practice",
+     "note": "The teachers practice the steps to a count."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Etighi basic step",
+     "counts": "1-2",
+     "description": "Lift one leg while isolating the hip and then drop it down."
+    }
+   ],
+   "cues": [
+    "isolate the hip",
+    "keep your legs straight",
+    "drop it down"
+   ],
+   "images": [
+    "walking peg-legged"
+   ],
+   "common_mistakes": [
+    "not isolating the hip enough"
+   ],
+   "safety": [
+    "bend down a little bit"
+   ],
+   "teacher_style": "The teacher uses a casual, encouraging tone and breaks down the movement into simple, manageable parts. He frequently uses humor and physical demonstrations to illustrate the technique.",
+   "distinctive_method": "The teacher uses humor and a comparison to 'walking peg-legged' to make the movement more relatable and easier to understand.",
+   "what_works": [
+    "The teacher breaks the movement down into small, easy-to-follow steps.",
+    "The teacher uses clear, simple language and physical demonstrations."
+   ],
+   "what_hinders": [
+    "The video is short and does not provide much practice time."
+   ],
+   "evidence": [
+    {
+     "start_s": 37,
+     "end_s": 45,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the basic posture and hip movement.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 48,
+     "end_s": 55,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the leg lift and drop.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 112,
+     "end_s": 120,
+     "topic": "movement",
+     "observation": "The teacher adds arm movements to the basic step.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 13,
+  "gaps": 12,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/etighi.json"
  },
- "fingerprint": "af0411579ffc6617",
- "updated": "2026-12-08"
+ "fingerprint": "996f762ceba10ba8",
+ "updated": "2026-12-16"
 }

@@ -299,9 +299,99 @@
      "on": "2026-12-16"
     }
    ]
+  },
+  {
+   "id": "R21",
+   "what": "Wheelchair-specific kinematic translation library for standing-based dance steps.",
+   "why": "The mentor will fail to teach a seated learner if it only provides standing biomechanical models, rendering the dance impossible or dangerous to execute.",
+   "fill": "An open-source mapping database defining seated equivalent movements for every standing step, verified by wheelchair dance sport coaches.",
+   "count": "951 dances translated to seated kinematics.",
+   "named_by": [
+    {
+     "chair": "wheelchair_dancer",
+     "part": "body_and_eyes",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "R22",
+   "what": "Spatial envelope requirements for wheelchair turning radii in home dance settings.",
+   "why": "Without accounting for the turning radius of a wheelchair versus a standing dancer, the mentor will suggest routines that result in furniture collisions.",
+   "fill": "A standardized spatial requirement metric (in meters) for each dance genre, defining the clearance needed for a seated dancer to execute turns.",
+   "count": "1691 dances mapped with spatial clearance data.",
+   "named_by": [
+    {
+     "chair": "wheelchair_dancer",
+     "part": "body_and_eyes",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "R23",
+   "what": "Center-of-gravity (COG) stability profiles for seated dance maneuvers.",
+   "why": "Seated dancers rely on torso balance; the mentor must differentiate between upper-body cues versus standing footwork to prevent tipping or injury.",
+   "fill": "Biomechanical weight-shift protocols adapted for seated posture to ensure balance during rapid directional changes.",
+   "count": "951 dances with torso-balance metadata.",
+   "named_by": [
+    {
+     "chair": "wheelchair_dancer",
+     "part": "body_and_eyes",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "R24",
+   "what": "Wheelchair turning radius and pivot clearance parameters for sitting choreography.",
+   "why": "The mentor will teach standing turns and footwork that require lateral spans impossible for a seated dancer, failing to adapt the geometry.",
+   "fill": "Standard ergonomic transit wheelchair turning specifications and clearance rules.",
+   "count": "0 listed",
+   "named_by": [
+    {
+     "chair": "wheelchair_dancer",
+     "part": "body_and_eyes",
+     "model": "gemini-3.5-flash-lite",
+     "on": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "R25",
+   "what": "Upper-body isolation translation rules for lower-limb steps.",
+   "why": "The mentor's body shows leg movements that a wheelchair user cannot execute, leaving the learner stranded without an upper-body translation of the rhythm.",
+   "fill": "Seated adaptive dance notation mapping foot percussion to torso and arm equivalents.",
+   "count": "0 listed",
+   "named_by": [
+    {
+     "chair": "wheelchair_dancer",
+     "part": "body_and_eyes",
+     "model": "gemini-3.5-flash-lite",
+     "on": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "R26",
+   "what": "Caster wheel traction and floor friction coefficients for indoor surfaces.",
+   "why": "The mentor might suggest rapid spins or slides unsuited for indoor castor wheels, risking sudden tipping or loss of control on domestic rugs.",
+   "fill": "Wheelchair sport science friction metrics for wood, tile, and carpet.",
+   "count": "0 listed",
+   "named_by": [
+    {
+     "chair": "wheelchair_dancer",
+     "part": "body_and_eyes",
+     "model": "gemini-3.5-flash-lite",
+     "on": "2026-12-16"
+    }
+   ]
   }
  ],
- "last_id": 20,
+ "last_id": 26,
  "chairs_named_as_missing": [
   {
    "by": "parent_of_a_small_child",
@@ -350,6 +440,12 @@
    "model": "gemini-3.1-flash-lite",
    "on": "2026-12-16",
    "who": "A geriatric physical therapist specializing in home-safety modifications."
+  },
+  {
+   "by": "wheelchair_dancer",
+   "model": "gemini-3.1-flash-lite",
+   "on": "2026-12-16",
+   "who": "A physical therapist specialized in wheelchair mobility and adaptive sports."
   }
  ],
  "said_to_be_wrong": [
@@ -360,11 +456,12 @@
    "says": "The existing list fails to distinguish between 'beginner' and 'geriatric beginner'; a seventy-year-old's 'beginner' is not the same as a thirty-year-old's."
   }
  ],
- "turn": 4,
+ "turn": 5,
  "sat": {
   "parent_of_a_small_child": 1,
   "kindergarten_teacher": 1,
   "physiotherapist": 1,
-  "older_beginner": 1
+  "older_beginner": 1,
+  "wheelchair_dancer": 1
  }
 }

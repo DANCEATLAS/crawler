@@ -287,9 +287,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 63 tutorial(s) of the african-diaspora family studied · videos studied: 63
+Source: 68 tutorial(s) of the african-diaspora family studied · videos studied: 68
 Counting: count the 2/2 bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: rock step; have fun; 1-2-3; bend your knees; quick quick slow; keep your legs bent; engage your glutes; hit each point; just step step steps; keep body in a vertical alignment; one two; just like that
+Cues: 1-2-3; rock step; have fun; bend your knees; side step; long long and low; flick the wrist; connect underneath the wrist; marcacin 1; marcacin 2; 1-2-3-4; 1-2-3-5-6-7-8
 
 Sources (2): https://en.wikipedia.org/wiki/Gusharaveli; https://www.wikidata.org/wiki/Q16841301

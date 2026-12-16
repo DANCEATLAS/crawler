@@ -2,7 +2,7 @@
  "slug": "virginia-reel-dance",
  "name": "Virginia reel (dance)",
  "pack_version": "e2",
- "built_at": "2026-12-15T07:52:15Z",
+ "built_at": "2026-12-16T22:32:06Z",
  "researched_at": "2026-11-30T23:11:39Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Virginia reel (dance). 17th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (gnLEnf-6S_U)",
      "Title card: Virginia reel (dance) · United States, Finland · 17th century to present"
     ],
     "music": "theme (30 s)"
@@ -109,7 +109,7 @@
      "Watch for The Reel, The March."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (gnLEnf-6S_U)",
      "Captions name each signature move as it appears",
      "Formation: Two parallel lines of 5-8 couples."
     ],
@@ -712,7 +712,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "gnLEnf-6S_U",
+   "checked_by_vision_model": true,
+   "title": "Virginia Reel"
+  },
   "wardrobe": {
    "policy": "neutral dress: the sources do not describe the costume yet",
    "dress_the_narrator": false,
@@ -811,7 +815,6 @@
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "the costume & setting section",
@@ -825,6 +828,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "78000729f41a51916a82322abed1e046f6ca6c1c7add7511cc38dda86c2be686",
- "hero_checked": null
+ "input_fingerprint": "5f46905237a6e04390d82b9818ae6aee0d68fc93ad853fbd1e6c962c7439feeb",
+ "hero_checked": "pass"
 }

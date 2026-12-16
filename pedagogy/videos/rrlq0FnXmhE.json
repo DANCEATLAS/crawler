@@ -5,143 +5,128 @@
  "title": "Basic Rumba TOP TEN STEPS & ROUTINE",
  "channel": "Dance Insanity",
  "viewer_ratio": 5.0,
- "analysed_at": "2026-11-03T18:36:07Z",
+ "analysed_at": "2026-12-16T21:47:08Z",
  "url": "https://www.youtube.com/watch?v=rrlq0FnXmhE",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
  "status": "ok",
  "extraction": {
-  "teacher_style": "The teachers provide clear, structured breakdowns with separate instruction for leaders and followers. They combine humor with detailed technical corrections.",
+  "teacher_style": "The teachers use a friendly, encouraging tone, often using humor to keep the mood light. They break down steps into clear, manageable segments for both leaders and followers.",
   "language": "English",
   "level": "beginner",
   "lesson_structure": [
    {
     "t": "0:00",
     "segment": "intro",
-    "note": "Introduction of Tytus and LiWen from Dance Insanity"
+    "note": "The teachers introduce themselves and the topic of the video."
    },
    {
-    "t": "0:08",
-    "segment": "full_demo",
-    "note": "Demonstration of Rumba dancing"
-   },
-   {
-    "t": "0:31",
-    "segment": "context",
-    "note": "Overview of what will be taught in the video"
-   },
-   {
-    "t": "0:44",
-    "segment": "context",
-    "note": "Explanation of learning in 3 levels: Patterns, Technique, Performance"
-   },
-   {
-    "t": "0:55",
-    "segment": "context",
-    "note": "Listing the top ten Rumba steps"
+    "t": "0:58",
+    "segment": "other",
+    "note": "The teachers list the ten steps they will cover in the video."
    },
    {
     "t": "1:18",
-    "segment": "breakdown",
-    "note": "Starting with footwork: leader left foot, follower right foot"
+    "segment": "context",
+    "note": "The teachers explain the starting footwork for leaders and followers."
    },
    {
     "t": "1:35",
     "segment": "breakdown",
-    "note": "Step 1: Basic step breakdown for partner, follower, and leader"
+    "note": "The teachers break down the basic Rumba step."
    },
    {
     "t": "2:22",
     "segment": "breakdown",
-    "note": "Step 2: Cucaracha breakdown with partner, follower, and leader"
-   },
-   {
-    "t": "3:06",
-    "segment": "mistakes",
-    "note": "Technical advice on closing feet correctly"
+    "note": "The teachers break down the Cucaracha step."
    },
    {
     "t": "3:18",
     "segment": "breakdown",
-    "note": "Step 3: Side Step breakdown for partner, follower, and leader"
+    "note": "The teachers break down the side step."
    },
    {
     "t": "4:11",
     "segment": "breakdown",
-    "note": "Step 4: Under Arm Turn breakdown and tips"
+    "note": "The teachers break down the underarm turn."
    },
    {
-    "t": "5:54",
-    "segment": "mistakes",
-    "note": "Leading mistakes to avoid during under arm turn"
-   },
-   {
-    "t": "7:04",
+    "t": "7:05",
     "segment": "breakdown",
-    "note": "Step 5: New Yorker breakdown for partner, follower, and leader"
+    "note": "The teachers break down the New Yorker step."
    }
   ],
-  "counting_scheme": "4-1-2-3-4",
+  "counting_scheme": "2-3-4-1",
   "cues": [
-   "side replace close",
-   "rock replace side"
+   "rock, replace, side",
+   "side, replace, close",
+   "side, close, side"
   ],
   "metaphors": [
-   "you're a beautiful angel",
-   "angel halo"
+   "the follower is a beautiful angel",
+   "the hand traces the angel's halo"
   ],
   "demonstration": {
    "angles": [
     "front",
-    "back",
     "mirror"
    ],
    "tempo_progression": [
     "slow",
     "full"
    ],
-   "repetitions_per_step": null
+   "repetitions_per_step": 2
   },
   "common_mistakes": [
-   "Bringing ankles too close incorrectly",
-   "Arm too far behind yourself",
-   "Arm too behind follower",
-   "Too late with the under arm turn"
+   "taking the arm too far behind yourself",
+   "over-leading the underarm turn",
+   "being too late with the underarm turn"
   ],
-  "safety": [],
+  "safety": [
+   "keep the hand short and low to avoid losing connection"
+  ],
   "steps_taught": [
    {
     "name": "Basic",
-    "counts": "4-1-2-3-4",
-    "description": "Rock forward, replace, side, rock back, replace, side"
+    "counts": "2-3-4-1",
+    "description": "A foundational step involving a rock, replace, and side movement."
    },
    {
     "name": "Cucaracha",
-    "counts": "4-1-2-3-4",
-    "description": "Side, replace, close side, replace, close"
+    "counts": "2-3-4-1",
+    "description": "A side-to-side movement with a rock and replace."
    },
    {
     "name": "Side Step",
-    "counts": "4-1-2-3-4",
-    "description": "Side, close, side, side, close, side"
+    "counts": "2-3-4-1",
+    "description": "A simple side-to-side step."
    },
    {
     "name": "Under Arm Turn",
-    "counts": "4-1-2-3-4",
-    "description": "Under arm turn using basic step footwork with arm circle over head"
+    "counts": "2-3-4-1",
+    "description": "A turn for the follower under the leader's arm."
    },
    {
     "name": "New Yorker",
-    "counts": "4-1-2-3-4",
-    "description": "Quarter turn rock step, replace, side, quarter turn rock step, replace, side"
+    "counts": "2-3-4-1",
+    "description": "A step where partners rock forward and back while connected."
    }
   ],
   "absorbability": {
    "what_works": [
-    "Clear separation of leader and follower footwork",
-    "Step-by-step numbering and titles on screen",
-    "Visual corrections for common mistakes"
+    "clear, step-by-step instructions",
+    "separate demonstrations for leaders and followers",
+    "visual cues for common mistakes"
    ],
    "what_hinders": [
-    "Rapid pace moving through many steps"
+    "the fast pace of the video might be challenging for absolute beginners"
    ]
   },
   "quotes": [
@@ -150,34 +135,61 @@
     "text": "We're going to set you up so good."
    },
    {
-    "t": "0:56",
-    "text": "How many you ask? Ten steps."
+    "t": "1:09",
+    "text": "You can always mix and match them."
    },
    {
-    "t": "1:20",
-    "text": "What foot do I start with?"
+    "t": "3:06",
+    "text": "One thing to remember when you're closing your feet is just try and bring your ankles to close."
    },
    {
-    "t": "4:47",
-    "text": "The world might stop spinning, so don't do that."
+    "t": "5:42",
+    "text": "Any follower is a beautiful angel."
    },
    {
-    "t": "5:37",
-    "text": "She's a beautiful angel, not just her, but any woman."
-   }
-  ]
- },
- "identity": {
-  "version": 1,
-  "asked_at": "2026-11-30T03:59:19Z",
-  "readings": [
-   {
-    "verdict": "this_dance",
-    "shows": "Ballroom rumba instruction",
-    "why": "The video teaches standard ballroom rumba steps like the basic box, cucaracha, and underarm turn with leader and follower breakdown.",
-    "model": "gemini-3.5-flash-lite"
+    "t": "6:50",
+    "text": "You've got to be gentle yet firm."
    }
   ],
-  "verdict": "this_dance"
- }
+  "evidence_segments": [
+   {
+    "start_s": 135,
+    "end_s": 142,
+    "topic": "movement",
+    "observation": "The teachers demonstrate the basic Rumba step in a closed position.",
+    "viewpoint": "front",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 224,
+    "end_s": 230,
+    "topic": "movement",
+    "observation": "The teachers demonstrate the Cucaracha step in a closed position.",
+    "viewpoint": "front",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 318,
+    "end_s": 324,
+    "topic": "movement",
+    "observation": "The teachers demonstrate the side step in a closed position.",
+    "viewpoint": "front",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 412,
+    "end_s": 417,
+    "topic": "movement",
+    "observation": "The teachers demonstrate the underarm turn.",
+    "viewpoint": "front",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher uses the metaphor of an 'angel's halo' to help the follower understand the arm movement during the underarm turn."
+ },
+ "attempts": 2
 }

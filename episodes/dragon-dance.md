@@ -112,9 +112,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 73 tutorial(s) of the ritual-sacred family studied · videos studied: 73
+Source: 84 tutorial(s) of the ritual-sacred family studied · videos studied: 84
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: deong-ttakki-deongtta-eolssu; 1-2-3-4; uno dos; dong-gi-dong; dong-dong-dong; dong-ta-dong; loosen those hips; connect with the earth; knees have to be bent; arms and your hands are free; satu dua tiga empat; always smile
+Cues: 1-2-3; uno dos; 1-2-3-4; deong-ttakki-deongtta-eolssu; 1 is a tap 2 is body weight; king king king; one two three; acel aryo; wot wot; kaki bentuk v; bahu sama siku sejajar; siku ditarik ke belakang
 
 Sources (6): https://en.wikipedia.org/wiki/Dragon_dance; https://www.wikidata.org/wiki/Q636304; https://es.wikipedia.org/wiki/Danza_del_dragón; https://fr.wikipedia.org/wiki/Danse_du_dragon; https://pt.wikipedia.org/wiki/Dança_do_dragão; https://de.wikipedia.org/wiki/Drachentanz

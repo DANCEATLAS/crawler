@@ -80,7 +80,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Step on the left foot on the second beat of the measure
 NARRATION: Transfer weight to the standing foot while executing a gentle lateral Cuban hip movement
-NARRATION: Count it: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -109,7 +109,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Cinquillo and slow son-related syncopation.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -121,17 +121,17 @@ NARRATION: Step 1: Step on the left foot on the second beat of the measure
 NARRATION: Step 2: Transfer weight to the standing foot while executing a gentle lateral Cuban hip movement
 NARRATION: Footwork from the sources: Three steps across four beats, stepping on beat two for traditional bolero-son or beat one for American rhythm
 NARRATION: Drill: Weight shift on standing foot
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Take remaining steps in accordance with the 4/4 or 2/4 meter without foot-flicks
 NARRATION: Drill: Basic side-to-side step
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -150,7 +150,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Seated upper-body sway with gentle arm extensions matching the slow 4/4 meter · For children: Partner matching game stepping to guitar counts with maracas (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -181,7 +181,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Cinquillo and slow son-related syncopation.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -192,10 +192,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Step on the left foot on the second beat of the measure
 NARRATION: Step 2: Transfer weight to the standing foot while executing a gentle lateral Cuban hip movement
 NARRATION: Drill: Cuban hip isolation drill
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Take remaining steps in accordance with the 4/4 or 2/4 meter without foot-flicks
@@ -204,7 +204,7 @@ NARRATION: Drill: Step-on-beat-two timing practice
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -223,7 +223,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Seated upper-body sway with gentle arm extensions matching the slow 4/4 meter · For children: Partner matching game stepping to guitar counts with maracas (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Partner dance executed either in place ('bailar en un solo ladrillo') or moving through open spatial figures
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -254,7 +254,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Cinquillo and slow son-related syncopation.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -265,10 +265,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Transfer weight to the standing foot while executing a gentle lateral Cuban hip movement
 NARRATION: Step 2: Take remaining steps in accordance with the 4/4 or 2/4 meter without foot-flicks
 NARRATION: Drill: Open embrace basic turn
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Solo ladrillo step: Sensual stepping in place on a single imaginary floor tile during slow, intimate boleros
@@ -276,7 +276,7 @@ NARRATION: Drill: Rumba-bolero transition drill
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -295,7 +295,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Seated upper-body sway with gentle arm extensions matching the slow 4/4 meter · For children: Partner matching game stepping to guitar counts with maracas (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Partner dance executed either in place ('bailar en un solo ladrillo') or moving through open spatial figures
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -334,9 +334,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 32 tutorial(s) of the latin-caribbean family studied · videos studied: 32
-Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: vuelta; floreo; escobilla'o; zapateo; paseo; atrs cruza pisa; mujer pie derecho hombre pie izquierdo; tomamos pareja; let it go; open lunge; simple turn; illusion
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4-5-6-7-8
+Demonstration: views used by most teachers: front, back; tempo progression: slow → full
+Cues: uno dos abro tres punta cuatro; izquierdo adelante regreso al centro tres al centro; arrastro
 
 Sources (9): https://en.wikipedia.org/wiki/Bolero; https://www.wikidata.org/wiki/Q15830404; https://es.wikipedia.org/wiki/Bolero; https://fr.wikipedia.org/wiki/Boléro_cubain; https://pt.wikipedia.org/wiki/Bolero; https://de.wikipedia.org/wiki/Bolero_(Musikstil); https://ich.unesco.org/en/RL/01990; https://archive.org/details/dancesongsofnati00marz

@@ -312,9 +312,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4
-Demonstration: views used by most teachers: back; tempo progression: full
-Cues: atas kanan; atas kiri; kanan kiri; ke bawah
+Demonstration: views used by most teachers: back, front; tempo progression: full
+Cues: atas kanan; atas kiri; kanan kiri; ke bawah; ayo
 
 Sources (2): https://en.wikipedia.org/wiki/Sundanese_dances; https://www.wikidata.org/wiki/Q7639201

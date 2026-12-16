@@ -1,6 +1,6 @@
 # Pavane — episode pack
 
-*Status: draft · built 2026-12-15 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed); licensed reference footage
 
@@ -80,7 +80,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Reverence: A formal bow or curtsy to the partner and the authorities.
 NARRATION: Simple Left: Step forward with the left foot, bring the right foot beside it, and rise slightly on the heels.
-NARRATION: Count it: left up down / right up down.
+NARRATION: Count it: 1-2-3-close / quick-quick-slow.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -109,7 +109,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: left up down / right up down. The meter is 2/2 or 4/4.
+NARRATION: Count: 1-2-3-close / quick-quick-slow. The meter is 2/2 or 4/4.
 NARRATION: Rhythm pattern: 1/2 - 1/4 - 1/4 (minim-crotchet-crotchet).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -124,7 +124,7 @@ NARRATION: Drill: Practice walking forward, bringing feet together on count 2.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: left up down / right up down · repetitions: 3
+COUNTS: 1-2-3-close / quick-quick-slow · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Simple Right: Step forward with the right foot, bring the left foot beside it, and rise slightly on the heels.
@@ -132,7 +132,7 @@ NARRATION: Step 4: Double Left: Three steps forward (Left, Right, Left) followed
 NARRATION: Drill: Add the heel rise and fall on the final beat of the bar.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: left up down / right up down · repetitions: 3
+COUNTS: 1-2-3-close / quick-quick-slow · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -145,13 +145,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid high steps or bouncy movements; do not rush the tempo; avoid looking at the feet.
+NARRATION: Teachers of this dance warn against: putting your weight on the right foot too early
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the 'simple' and 'double' steps with the feet while seated, focusing on the rhythmic heel rise and the elegant arm gestures. · For children: The 'Peacock Game': Children wear 'tails' (scarves) and must dance with enough gravity to keep the tail flat on the floor.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 'simple' and 'double' steps with the feet while seated, focusing on the rhythmic heel rise and the elegant arm gestures. · For children: The 'Peacock Game': Children wear 'tails' (scarves) and must dance with enough gravity to keep the tail flat on the floor. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: left up down / right up down.
+NARRATION: Count-in: 1-2-3-close / quick-quick-slow.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 70 bpm
@@ -182,7 +183,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: left up down / right up down. The meter is 2/2 or 4/4.
+NARRATION: Count: 1-2-3-close / quick-quick-slow. The meter is 2/2 or 4/4.
 NARRATION: Rhythm pattern: 1/2 - 1/4 - 1/4 (minim-crotchet-crotchet).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -195,7 +196,7 @@ NARRATION: Drill: Two simples (Left, then Right) followed by a double.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: left up down / right up down · repetitions: 3
+COUNTS: 1-2-3-close / quick-quick-slow · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Se pavaner: Strutting like a peacock with affected gravity and slow, deliberate steps.
@@ -204,7 +205,7 @@ NARRATION: Drill: Practice the sequence moving backward (démarche).
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: left up down / right up down · repetitions: 3
+COUNTS: 1-2-3-close / quick-quick-slow · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -217,13 +218,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid high steps or bouncy movements; do not rush the tempo; avoid looking at the feet.
+NARRATION: Teachers of this dance warn against: putting your weight on the right foot too early
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the 'simple' and 'double' steps with the feet while seated, focusing on the rhythmic heel rise and the elegant arm gestures. · For children: The 'Peacock Game': Children wear 'tails' (scarves) and must dance with enough gravity to keep the tail flat on the floor.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 'simple' and 'double' steps with the feet while seated, focusing on the rhythmic heel rise and the elegant arm gestures. · For children: The 'Peacock Game': Children wear 'tails' (scarves) and must dance with enough gravity to keep the tail flat on the floor. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: left up down / right up down.
+NARRATION: Count-in: 1-2-3-close / quick-quick-slow.
 NARRATION: Full tempo, the whole sequence, twice. Formation: A processional 'cortège' of couples circling the room or moving in 'marches and démarches' (advancing and retreating).
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 70 bpm
@@ -254,7 +256,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: left up down / right up down. The meter is 2/2 or 4/4.
+NARRATION: Count: 1-2-3-close / quick-quick-slow. The meter is 2/2 or 4/4.
 NARRATION: Rhythm pattern: 1/2 - 1/4 - 1/4 (minim-crotchet-crotchet).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -268,7 +270,7 @@ NARRATION: Drill: Perform the opening Reverence.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: left up down / right up down · repetitions: 3
+COUNTS: 1-2-3-close / quick-quick-slow · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Se pavaner: Strutting like a peacock with affected gravity and slow, deliberate steps.
@@ -277,7 +279,7 @@ NARRATION: Drill: Execute a 'Conversion' turn to change direction.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: left up down / right up down · repetitions: 3
+COUNTS: 1-2-3-close / quick-quick-slow · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -290,13 +292,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid high steps or bouncy movements; do not rush the tempo; avoid looking at the feet.
+NARRATION: Teachers of this dance warn against: putting your weight on the right foot too early
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the 'simple' and 'double' steps with the feet while seated, focusing on the rhythmic heel rise and the elegant arm gestures. · For children: The 'Peacock Game': Children wear 'tails' (scarves) and must dance with enough gravity to keep the tail flat on the floor.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 'simple' and 'double' steps with the feet while seated, focusing on the rhythmic heel rise and the elegant arm gestures. · For children: The 'Peacock Game': Children wear 'tails' (scarves) and must dance with enough gravity to keep the tail flat on the floor. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: left up down / right up down.
+NARRATION: Count-in: 1-2-3-close / quick-quick-slow.
 NARRATION: Full tempo, the whole sequence, twice. Formation: A processional 'cortège' of couples circling the room or moving in 'marches and démarches' (advancing and retreating).
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 70 bpm
@@ -335,9 +338,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: left up down / right up down
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 1-2-3-close / quick-quick-slow
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full
-Cues: left up down; right up down
+Cues: left; right; close; forward; back; sideways; left up down; right up down
+Common mistakes the studied teachers name: putting your weight on the right foot too early
 
 Sources (9): https://en.wikipedia.org/wiki/Pavane; https://www.wikidata.org/wiki/Q180853; https://it.wikipedia.org/wiki/Pavana; https://es.wikipedia.org/wiki/Pavana; https://fr.wikipedia.org/wiki/Pavane; https://de.wikipedia.org/wiki/Pavane; https://archive.org/details/danceman235; https://archive.org/details/danceman056

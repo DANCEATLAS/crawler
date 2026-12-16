@@ -1,0 +1,838 @@
+{
+ "slug": "khattak-dance-pashtun",
+ "name": "Khattak Dance",
+ "pack_version": "e2",
+ "built_at": "2026-12-16T22:32:06Z",
+ "researched_at": "2026-12-16T20:41:19Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A tribal elder or veteran performer who emphasizes the 'zeal of a hero' and physical discipline.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Khattak Dance",
+   "Khattak attanr",
+   "Khattak sword dance",
+   "Pashtun Khattak dance",
+   "Khattak attan"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Khattak Dance",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Three-Sword Spin",
+     "This is Khattak Dance. 17th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (WbOg3Hdd_fM)",
+     "Title card: Khattak Dance · Pakistan · 17th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The dance originated among the Khattak tribe of Pashtuns in present-day Pakistan.",
+     "It was used as a war-preparation exercise during the times of Malik Shahbaz Khan Khattak and Khushal Khan Khattak.",
+     "Some researchers trace its roots to ancient Greek dances brought to the region centuries ago, noting similarities between the terms 'Athan' and 'Athena'."
+    ],
+    "on_screen": [
+     "Map: Pakistan · South Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Originally a pre-war ritual, it is now a national dance of Pakistan and a symbol of Khattak tribal identity.",
+     "It is part of Pashtunwali social values and is performed to display heroism, physical fitness, and collective unity during festivals and celebrations.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "It is a 5-step routine involving spins with swords crossed over the back or held to the sides.",
+     "Dancers perform exaggerated strides, air thrusts, and parries.",
+     "The performance often features forty men in a circle, culminating in continuous twirling on the toes until exhaustion.",
+     "Watch for Braghoni, Bangrai."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (WbOg3Hdd_fM)",
+     "Captions name each signature move as it appears",
+     "Formation: Circular formation around a central fire or lanterns; can involve up to 40 men"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The music features the dhol (drum) beaten with sticks and the surnai (pipe or clarion).",
+     "It is characterized by an uptempo beat that distinguishes it from other slower Attan forms.",
+     "Listen for the Dhol (drum), Surnai (pipe/clarion), Sticks (for drumming).",
+     "The sound is dominated by the sharp, driving cracks of drumsticks on the dhol and the high-pitched, wailing melody of the surnai pipe. It begins with an atmospheric, irregular drumming that quickly tightens into a relentless, fast-paced rhythm designed to drive the dancers into a spinning frenzy."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Fast and rhythmic, starting with irregular dhol beats and transitioning to rapid, synchronized pulses"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Dancers are described as sinewy figures often performing around a campfire or lanterns.",
+     "They carry swords weighing 1.5kg and handkerchiefs.",
+     "The setting is typically an open arena or natural landscape, such as a valley or hillside, which provides a dramatic backdrop for the martial motions."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Khushal Khan Khattak (1613-1689), a warrior-poet, is the most prominent figure associated with the dance's popularization.",
+     "Malik Shahbaz Khan Khattak is also cited as a leader during whose time the dance was used for war preparation.",
+     "Variants include Bangrai (a circular warm-up), Balbala (a fast, swordless version), Qamar Balbala (performed on hills with swords for balance), Laila (stunts with two swords in groups of four), and Braghoni (the fastest version using three swords).",
+     "Khattak is a specific martial variant of the broader Attan (or Athan) family of Pashtun dances."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Khattak Dance is parent of Attan: Khattak is a martial variant of the broader Pashtun Attan tradition.",
+     "Khattak Dance is variant of Bhangra: The 'Bangrai' warm-up step shares a name and circular formation with the Punjabi Bhangra."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Exaggerated forward stride with sword parry",
+     "Exaggerated backward stride with air thrust",
+     "Count it: .",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Witness the high-speed martial heritage of the Khattak tribe, where warriors dance with steel until the point of total exhaustion.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the exaggerated stride",
+   "level": "1",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the exaggerated stride.",
+      "Level: 1. Difficulty of the dance overall: advanced.",
+      "Your instructor: A tribal elder or veteran performer who emphasizes the 'zeal of a hero' and physical discipline."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and heroic, with elbows held outward when swords are crossed over the back",
+      "Wielding one to three swords; arms used for air thrusts, parries, and crossing swords over the back",
+      "Agile and athletic; torso must remain stable during high-speed spins"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Fast and rhythmic, starting with irregular dhol beats and transitioning to rapid, synchronized pulses.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Exaggerated forward stride with sword parry",
+      "Step 2: Exaggerated backward stride with air thrust",
+      "Footwork from the sources: Exaggerated forward and backward strides; continuous twirling on toes during the finale",
+      "Drill: Forward stride with arm extension"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Half-spin in place with swords crossed over back",
+      "Step 4: Full synchronized spin with elbows outward",
+      "Drill: Backward stride with parry motion"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Walking the circle to the dhol beat"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid losing synchronization during the full spins; ensure safe clearance for sword arcs"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the arm parries and air thrusts with handkerchiefs instead of swords while seated. · For children: A 'follow the leader' circle game using wooden sticks or handkerchiefs."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the arm parries and air thrusts with handkerchiefs instead of swords while seated.",
+      "For children: A 'follow the leader' circle game using wooden sticks or handkerchiefs."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the exaggerated stride.",
+      "Originally a pre-war ritual, it is now a national dance of Pakistan and a symbol of Khattak tribal identity.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "The Khattak Spin",
+   "level": "2",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: The Khattak Spin.",
+      "Level: 2. Difficulty of the dance overall: advanced.",
+      "Your instructor: A tribal elder or veteran performer who emphasizes the 'zeal of a hero' and physical discipline."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and heroic, with elbows held outward when swords are crossed over the back",
+      "Wielding one to three swords; arms used for air thrusts, parries, and crossing swords over the back",
+      "Agile and athletic; torso must remain stable during high-speed spins"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Fast and rhythmic, starting with irregular dhol beats and transitioning to rapid, synchronized pulses.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Continuous twirling on toes (finale)",
+      "Drill: Half-spin in place with arms out"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Braghoni: A single dancer swings two swords in the air while holding a third in his mouth",
+      "Bangrai: A circular warm-up movement resembling a bangle from above",
+      "Drill: Full spin with elbows tucked"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Synchronized group spin on command"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid losing synchronization during the full spins; ensure safe clearance for sword arcs"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the arm parries and air thrusts with handkerchiefs instead of swords while seated. · For children: A 'follow the leader' circle game using wooden sticks or handkerchiefs."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the arm parries and air thrusts with handkerchiefs instead of swords while seated.",
+      "For children: A 'follow the leader' circle game using wooden sticks or handkerchiefs."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Circular formation around a central fire or lanterns; can involve up to 40 men"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: The Khattak Spin.",
+      "Khushal Khan Khattak (1613-1689), a warrior-poet, is the most prominent figure associated with the dance's popularization.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Sword Integration",
+   "level": "3",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Sword Integration.",
+      "Level: 3. Difficulty of the dance overall: advanced.",
+      "Your instructor: A tribal elder or veteran performer who emphasizes the 'zeal of a hero' and physical discipline."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and heroic, with elbows held outward when swords are crossed over the back",
+      "Wielding one to three swords; arms used for air thrusts, parries, and crossing swords over the back",
+      "Agile and athletic; torso must remain stable during high-speed spins"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Fast and rhythmic, starting with irregular dhol beats and transitioning to rapid, synchronized pulses.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Full synchronized spin with elbows outward",
+      "Step 2: Continuous twirling on toes (finale)",
+      "Drill: Spinning while holding weighted objects"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Braghoni: A single dancer swings two swords in the air while holding a third in his mouth",
+      "Bangrai: A circular warm-up movement resembling a bangle from above",
+      "Drill: Crossing 'swords' over the back during a turn"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Toe-twirling endurance drill"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid losing synchronization during the full spins; ensure safe clearance for sword arcs"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the arm parries and air thrusts with handkerchiefs instead of swords while seated. · For children: A 'follow the leader' circle game using wooden sticks or handkerchiefs."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the arm parries and air thrusts with handkerchiefs instead of swords while seated.",
+      "For children: A 'follow the leader' circle game using wooden sticks or handkerchiefs."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Circular formation around a central fire or lanterns; can involve up to 40 men"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Sword Integration.",
+      "Khattak is a specific martial variant of the broader Attan (or Athan) family of Pashtun dances.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Fast and rhythmic, starting with irregular dhol beats and transitioning to rapid, synchronized pulses",
+  "instruments": [
+   "Dhol (drum)",
+   "Surnai (pipe/clarion)",
+   "Sticks (for drumming)"
+  ],
+  "vocal_style": "High-pitched singing called 'Takkay'",
+  "musical_form": "Introductory slow irregular beat followed by a rapidly accelerating main section",
+  "mood": [
+   "martial",
+   "heroic",
+   "energetic",
+   "fierce"
+  ],
+  "sound_description": "The sound is dominated by the sharp, driving cracks of drumsticks on the dhol and the high-pitched, wailing melody of the surnai pipe. It begins with an atmospheric, irregular drumming that quickly tightens into a relentless, fast-paced rhythm designed to drive the dancers into a spinning frenzy.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Khattak Dance (Pakistan). Rhythm pattern: Fast and rhythmic, starting with irregular dhol beats and transitioning to rapid, synchronized pulses. Instruments: Dhol (drum), Surnai (pipe/clarion), Sticks (for drumming). Vocal style: High-pitched singing called 'Takkay'. Form: Introductory slow irregular beat followed by a rapidly accelerating main section. Mood: martial, heroic, energetic, fierce. It should sound like this: The sound is dominated by the sharp, driving cracks of drumsticks on the dhol and the high-pitched, wailing melody of the surnai pipe. It begins with an atmospheric, irregular drumming that quickly tightens into a relentless, fast-paced rhythm designed to drive the dancers into a spinning frenzy. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "WbOg3Hdd_fM",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Dancers are described as sinewy figures often performing around a campfire or lanterns. They carry swords weighing 1.5kg and handkerchiefs. The setting is typically an open arena or natural landscape, such as a valley or hillside, which provides a dramatic backdrop for the martial motions.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AKhattak_Dance.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Khattak_Dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/15/Khattak_Dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "amir taj / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKhattak_Dance.jpg",
+    "description": "Khattak is a swift martial sword-dance of the Khattak tribe of Pashtuns in Pakistan and Afghanistan. It is one of the Pashtun folk dances known as Atanr, not the classical Indian style of dance known as Kathak. Katthak is danced to fast music featuring the piper clarion and drums beaten with sticks. Up to 40 men dance together wielding swords or handkerchiefs, performing acrobatic feats. The fast "
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Glinting sword blades in firelight",
+   "Dust rising from the circular path",
+   "The silhouette of the surnai player against the night sky",
+   "Swords held in the mouth"
+  ],
+  "costume_notes": "Dancers are described as sinewy figures often performing around a campfire or lanterns. They carry swords weighing 1.5kg and handkerchiefs. The setting is typically an open arena or natural landscape, such as a valley or hillside, which provides a dramatic backdrop for the martial motions.",
+  "setting_notes": "Originally a pre-war ritual, it is now a national dance of Pakistan and a symbol of Khattak tribal identity. It is part of Pashtunwali social values and is performed to display heroism, physical fitness, and collective unity during festivals and celebrations.",
+  "map": {
+   "country": "Pakistan",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "364 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 364,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3",
+   "1-2-3-4-5-6-7-8",
+   "1 2 3 4",
+   "5-6-7-8",
+   "1 2 3 4 5 6",
+   "step kick step kick",
+   "hop back",
+   "un dos tres",
+   "let's go",
+   "putar",
+   "adentro"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Khattak_dance",
+  "https://www.wikidata.org/wiki/Q6400963",
+  "https://archive.org/details/NPTG19281005"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "cec4e40985b4830a354fce6084adefb70ca300b4d6cbc6ea996435a7c6e04040",
+ "hero_checked": "pass"
+}

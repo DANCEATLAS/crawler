@@ -41,7 +41,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Taranto_(flamenco_style)",
   "wikidata_qid": "Q3981078",
   "unesco": false,
-  "hero_video_youtube_id": "bxjJnI5yjnU",
+  "hero_video_youtube_id": "cCBxy8n8KFM",
+  "video_stack": [
+   {
+    "youtube_id": "cCBxy8n8KFM",
+    "role": "hero",
+    "title": "Noelia Vilches- Primer Premio Peña Flamenca de Ronda- Taranto",
+    "channel": "Noelia Vicente Vilches",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -67,17 +76,16 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-12T18:46:55Z",
-   "soft_fail": [
-    "named"
-   ]
+   "verdict": "pass",
+   "checked_at": "2026-12-16T20:59:14Z",
+   "soft_fail": []
   },
   "related_slugs": [
    "zambra",
-   "fandango"
+   "fandango",
+   "fandango-spain"
   ]
  },
  "profile": {
@@ -252,7 +260,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
+  "have": 6,
   "of": 15,
   "missing": [
    {
@@ -284,10 +292,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    },
@@ -302,11 +306,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 9,
+  "gaps": 8,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/taranto-flamenco-spain.json"
  },
- "fingerprint": "3943bf6cad178910",
+ "fingerprint": "461f7175f060d2f7",
  "updated": "2026-12-16"
 }

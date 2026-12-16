@@ -2,7 +2,7 @@
  "slug": "balinese-dance",
  "name": "Balinese dance",
  "pack_version": "e2",
- "built_at": "2026-12-16T07:15:26Z",
+ "built_at": "2026-12-16T22:32:05Z",
  "researched_at": "2026-12-05T19:13:38Z",
  "qc_score": 10.0,
  "status": "withheld-chapters",
@@ -420,41 +420,46 @@
   ]
  },
  "teaching_formula": {
-  "source": "73 tutorial(s) of the ritual-sacred family studied",
-  "videos_studied": 73,
-  "counting": "",
-  "counting_basis": "missing",
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3-4-5-6-7-8",
+  "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
+   "views used by most teachers: front, side",
+   "tempo progression: slow"
   ],
   "cues": [
-   "deong-ttakki-deongtta-eolssu",
-   "1-2-3-4",
-   "uno dos",
-   "dong-gi-dong",
-   "dong-dong-dong",
-   "dong-ta-dong",
-   "loosen those hips",
-   "connect with the earth",
-   "knees have to be bent",
-   "arms and your hands are free",
-   "satu dua tiga empat",
-   "always smile"
+   "kaki bentuk v",
+   "bahu sama siku sejajar",
+   "siku ditarik ke belakang",
+   "kepala ngikut tangan"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "kaki terlalu lebar",
+   "dagu terlalu maju"
+  ],
   "segment_order": [
    "intro",
-   "context",
-   "full_demo",
    "breakdown",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
+   "slow_practice"
   ],
-  "steps_as_taught": []
+  "steps_as_taught": [
+   {
+    "name": "Sikap Kaki",
+    "counts": "1-8",
+    "description": "Feet in a V-shape at a 45-degree angle."
+   },
+   {
+    "name": "Sikap Tangan",
+    "counts": "1-8",
+    "description": "Arms flexed at 90 degrees with shoulders and elbows aligned."
+   },
+   {
+    "name": "Geleng-geleng",
+    "counts": "1-8",
+    "description": "Head shaking movement using neck muscles."
+   }
+  ]
  },
  "gaps": [
   "tempo (bpm)",
@@ -472,6 +477,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "050fcc8a18ac8d1dc11f678bbe7d6eb53c62d9da99dedb765b9b6b0463e359aa",
+ "input_fingerprint": "4466b87e3254b035dfddd1e3cda7300d28398a4947fff8ed9ae02632e477fdb9",
  "hero_checked": "pass"
 }

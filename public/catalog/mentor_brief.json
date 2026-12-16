@@ -1,10 +1,15 @@
 {
  "contract": "da_mentor_brief_v1",
  "what_it_is_for": {
-  "said_by": "the owner of Dance Atlas, 16 December 2026 (translated from Hebrew, shortened)",
+  "said_by": "the owner of Dance Atlas, 16 December 2026, in two talks that day (translated from Hebrew, shortened)",
   "it_is_not": "An online dance workshop. 'What we are doing is the vision, and it is a much bigger vision.'",
   "the_time_it_is_made_for": "Artificial personalities are taking a human face: a friend, a partner for life, a human touch. Soon one cannot be told from a natural personality. People already surround themselves with a human illusion; some are led by it into addictive friendships, away from the world, into harming themselves and into less and less healthy habits, because such a bond has no other people in it and nobody to answer to.",
   "what_bdf_is": "A human-like AI that has no ability to harm: 'this is the most important thing in this product.' The Best Dance Friend brings a person to their own body, and through movement to other people, to a feeling of connection and to a greater ability to cope. Every person in the world is to have one.",
+  "what_one_process_does": [
+   "The product is a tool that makes a layer between a person and the harmful effects of AI.",
+   "A person goes through something that excites them and makes them long to come back; and that same process builds their muscles and their nervous system and makes good moods.",
+   "In the end it gives a feeling of community and of sharing with other people. Self-confidence and self-love follow from the whole of it."
+  ],
   "why_dance": "Dance is the most significant portal and the hardest to reach: a person needs an invitation to dance, music they love and a good setting, and many need alcohol. With the invitation, the music and the setting built into a human-like AI, 'we can give the world a medicine'.",
   "what_dancing_does_in_his_words": "It lowers pain, lessens troubles of the mind, deepens sleep and betters the way a person sees themselves. One healthy habit that becomes a person's main one opens the door to others. It is spiritual, physical, health, community, learning.",
   "how_bdf_comes_to_know_a_person": [
@@ -20,19 +25,24 @@
    "Even a person who weighs 150 kilos gets up from the sofa and moves ten steps today, with BDF, and gets every encouragement.",
    "The figure moves as it speaks, always toward the person coming back: the best dance friend."
   ],
+  "how_it_is_worked_on": [
+   "Whoever takes up the work goes back to the vision and the list every time, reads them in full (VISION_AND_LIST.md), and draws from them, better each time, how the product can be brought closer to the vision.",
+   "The owner is not asked what is missing. What exists and what is new is studied all the time: the knowledge of the dances and of everything around their culture, how a dance is taught, how an interaction with a person is begun and kept moving, and every technology by which an AI behaves naturally with a person."
+  ],
   "what_this_asks": [
    "That BDF cannot harm is not given by dancing being good: it is built into what a visit does and shown. The body moves, the visit ends, the person is led to other people.",
    "Time spent is not the measure of success (the owner, 13 December 2026): what happened to the person is.",
    "BDF says it is a machine, also when it cannot be told from a person.",
-   "A person's reactions are read only with their knowledge. Nothing here is medical advice."
+   "A person's reactions are read only with their knowledge. Nothing here is medical advice.",
+   "Each link of the one process (the body, the nervous system, the mood, other people, how a person holds themselves) is a claim to be studied, and the longing to come back has to be told apart from being held: BDF is itself a machine that talks."
   ],
-  "read_more": "LEDGER.md, 'What this is for'; PRODUCT_VISION.md, the owner's update of 16 December 2026; CHECKLIST.md, the lines L12 and P2"
+  "read_more": "VISION_AND_LIST.md: this text and every line of the list on one page, made to be read in full; LEDGER.md, 'What this is for'; PRODUCT_VISION.md, the owner's updates of 16 December 2026; CHECKLIST.md, the lines L12 and P2; choices.json: the choices that can be put before a person and what can be shown for each today (it decides nothing and says what is not known)"
  },
  "what_this_is": "How to teach anyone to dance, as far as the nightly study has come. Use 'default' as the way to teach, 'moments' at the points that decide whether a learner stays, 'when_it_is_hard' and 'when_a_feeling_shows' to answer the person, and 'remember' over time. It is evidence, not a verdict: watched and read by a machine, not checked by a person, not tested on learners. The whole study with its proof is in bdf_teaching_system.json.",
  "stands_on": {
-  "teachers_studied": 307,
-  "lessons_studied_for_method": 330,
-  "comments_read": 16336,
+  "teachers_studied": 315,
+  "lessons_studied_for_method": 339,
+  "comments_read": 16769,
   "science_findings_checked": 454,
   "practices_with_two_or_more_kinds": 38,
   "practices_total": 43
@@ -233,7 +243,7 @@
   {
    "moment": "opening",
    "title": "How they open",
-   "seen": 308,
+   "seen": 316,
    "teachers_do": [
     "Greets the viewers and introduces shuffle dance basics specifically tailored for older adults and those finding it difficult to train.",
     "The teacher introduces the lesson, listing the turns to be covered and inviting the learner to find a space to move.",
@@ -243,7 +253,7 @@
   {
    "moment": "before_hard_part",
    "title": "Before a hard part",
-   "seen": 415,
+   "seen": 428,
    "teachers_do": [
     "The teacher offers a simplified starting point on the spot if learners struggle at first.",
     "The teacher explains the correct knee alignment for a plié, emphasizing the importance of not overextending.",
@@ -253,7 +263,7 @@
   {
    "moment": "after_mistake",
    "title": "After a mistake",
-   "seen": 113,
+   "seen": 121,
    "teachers_do": [
     "The teacher shares her own past confusion about the term 'close your ribcage' to make the concept relatable and less intimidating.",
     "The teacher tells the learner to lift their legs to see the steps more clearly, framing the adjustment as a way to make the learning process easier.",
@@ -263,7 +273,7 @@
   {
    "moment": "after_success",
    "title": "After a success",
-   "seen": 132,
+   "seen": 136,
    "teachers_do": [
     "The teacher encourages the learner and expresses hope that the explanation was clear.",
     "The teacher tells the learner they are doing great and that if they can do this, they can definitely dance.",
@@ -273,7 +283,7 @@
   {
    "moment": "check_in",
    "title": "Checking in",
-   "seen": 100,
+   "seen": 103,
    "teachers_do": [
     "The teacher encourages the learner to return to the basics if they feel lost or overwhelmed during the turn breakdown.",
     "Maybe pause this video, put yourself some music on and practice this first movement.",
@@ -283,7 +293,7 @@
   {
    "moment": "closing",
    "title": "How they close",
-   "seen": 143,
+   "seen": 146,
    "teachers_do": [
     "The teacher transitions the learner into practicing the full sequence along with the music.",
     "The teacher invites the learner to check out their website for more in-depth dancing programs if they want to learn more technique.",
@@ -447,8 +457,8 @@
     "experts going too fast to learn in a day"
    ],
    "teachers_offer": [
-    "The teacher honestly tells the learner that the next part is harder and suggests they keep practicing the previous steps if they are struggling.",
-    "The teacher explains what flamenco is before diving into the workshop details and rhythm practice."
+    "The teacher provides a disclaimer that this video is not a substitute for professional training, but is intended to help beginners get started.",
+    "The teacher honestly tells the learner that the next part is harder and suggests they keep practicing the previous steps if they are struggling."
    ],
    "research_adds": [
     "Break down movements into small skill chunks for focused practice.",
@@ -489,7 +499,7 @@
  "when_a_feeling_shows": [
   {
    "feeling": "frustrated",
-   "seen": 55,
+   "seen": 59,
    "teachers_answer": [
     "The teacher validates the feeling by sharing her own past confusion about the term 'close your ribcage'.",
     "Acknowledge that à la seconde turns are complicated, but encourage learners not to give up on them."
@@ -497,7 +507,7 @@
   },
   {
    "feeling": "awkward",
-   "seen": 51,
+   "seen": 56,
    "teachers_answer": [
     "The teacher encourages the learner to have fun and add as much body sway as they want, making it easier to change weight.",
     "The teacher validates the feeling of being a \"trunk\" and offers a solution to help the learner feel more fluid."
@@ -505,7 +515,7 @@
   },
   {
    "feeling": "overwhelmed",
-   "seen": 32,
+   "seen": 34,
    "teachers_answer": [
     "The teacher advises students to return to the basics and focus on the fundamental positions when they feel lost or confused.",
     "The teacher acknowledges that the steps can be confusing and suggests repeating the sequence multiple times."
@@ -513,7 +523,7 @@
   },
   {
    "feeling": "self_doubt",
-   "seen": 26,
+   "seen": 28,
    "teachers_answer": [
     "The teacher shares a personal anecdote about having a 'sleepy passé' to normalize the struggle and encourage persistence.",
     "The teacher acknowledges the feeling of being on the sidelines and offers to help the learner join in."
@@ -529,7 +539,7 @@
   },
   {
    "feeling": "tired",
-   "seen": 20,
+   "seen": 22,
    "teachers_answer": [
     "The teacher suggests that these movements are a perfect way to relax after a long day of work or study.",
     "The teacher gives permission to relax and breathe before starting again."
@@ -563,7 +573,7 @@
  "what_teachers_believe": [
   {
    "about": "Who can dance",
-   "teachers": 79,
+   "teachers": 82,
    "in_their_words": [
     "Dancing and learning shuffle moves are accessible to older adults and those who find training difficult.",
     "Anyone can look cool and confident at a party, even if they do not know how to dance initially."
@@ -571,7 +581,7 @@
   },
   {
    "about": "What dancing is for",
-   "teachers": 44,
+   "teachers": 45,
    "in_their_words": [
     "Dancing is for social situations, like weddings and parties, where you can have fun with others.",
     "Line dancing is versatile and can be performed to almost any country song."
@@ -579,7 +589,7 @@
   },
   {
    "about": "How people learn",
-   "teachers": 140,
+   "teachers": 143,
    "in_their_words": [
     "Repetition is the mother of learning for building muscle memory in the body.",
     "Consistent practice and patience are the keys to overcoming initial difficulties in learning to dance."
@@ -609,6 +619,6 @@
   "how much talk and how much movement they like",
   "their body, their room and whether they have a partner"
  ],
- "fingerprint": "08520f478e6abfdc",
+ "fingerprint": "1c23ce929074626b",
  "updated": "2026-12-16"
 }

@@ -1,13 +1,84 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Participants alternate simultaneously as spectators and performers, forming an egalitarian gathering where thirty younger men sit on carpets according to seniority under an older leader and disciplinarian.",
+          "source": "https://it.wikipedia.org/wiki/Meshrep"
+        },
+        {
+          "description": "Men compete directly in whirling circle dances while dutar players progressively accelerate muqam melodies.",
+          "source": "https://en.wikipedia.org/wiki/Meshrep"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Circular formation where dancers whirl in open floor space surrounded by participants seated on carpets",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Solo whirling within a communal group competition",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Continuous spinning dance performed in a circular spatial path where participants compete for duration as the music accelerates",
+          "name": "Whirling circle dance"
+        }
+      ],
+      "tempo_feel": "Progressively accelerating from steady tempo to fast spinning",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "dutar"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "accelerating",
+        "communal",
+        "spirited",
+        "improvisational",
+        "dynamic"
+      ],
+      "musical_form": "Uyghur muqam variety transitioning into accelerating dance sections",
+      "reference_recordings": [],
+      "rhythm_pattern": "Progressively faster acceleration throughout the muqam suite",
+      "sound_description": "The sonic texture is defined by the resonant plucked tones of the two-stringed dutar executing muqam melodies that start measured and steadily increase in speed. Improvised vocal verses (qoshaq) and spoken poetic exchanges punctuate the instrumental progression, building rhythmic momentum that drives the room into continuous whirling.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Spontaneous improvised vocal poetry (qoshaq) alongside muqam singing"
+    },
+    "teaching": {
+      "basic_steps": [
+        "technique not described in sources"
+      ],
+      "formation": "Whirling circle dance within a communal room or courtyard",
+      "level_notes": "Participants compete in endurance whirling; beginner technical breakdown is not described in sources.",
+      "rhythm": "Progressively accelerating tempo within Uyghur muqam melodies"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "391ef95ca11b5b78378cd5128049a63d7cccbcaaffa89adc7a6ab05d8147e68d",
+  "fingerprint": "4deae2b5407609e1bf6520fa6bf0fe92b0542fbe1826b09cfb4cd2c628f21bc3",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +86,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, prerequisites",
+      "Investigate: What traditional movement roles, gestures, and steps do female participants execute when participating alongside men in mixed regional Meshreps? Evidence needed: Regional ethnographic documentation on female dance participation in mixed Meshrep assemblies across Xinjiang."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +105,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific footwork patterns, stepping counts, and rotational spotting techniques are used during the competitive whirling circle dances? Evidence needed: Ethnochoreological video recordings and field movement analyses of Dolan and Ili Meshrep dancers."
     ]
   },
   "id": "atlas:meshrep",
@@ -45,8 +117,27 @@
   ],
   "music_options": [],
   "name": "Meshrep",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "56b976996f6142b3",
+      "next_evidence": "Ethnochoreological video recordings and field movement analyses of Dolan and Ili Meshrep dancers.",
+      "question": "What specific footwork patterns, stepping counts, and rotational spotting techniques are used during the competitive whirling circle dances?",
+      "source": "https://en.wikipedia.org/wiki/Meshrep",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement profile footwork and beginner drills cannot be authored accurately because the sources mention only endurance whirling circle dances without foot mechanics."
+    },
+    {
+      "domain": "research",
+      "id": "1d7471fb75f13fce",
+      "next_evidence": "Regional ethnographic documentation on female dance participation in mixed Meshrep assemblies across Xinjiang.",
+      "question": "What traditional movement roles, gestures, and steps do female participants execute when participating alongside men in mixed regional Meshreps?",
+      "source": "https://en.wikipedia.org/wiki/Meshrep",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources confirm that women participate in song and dance in many regional variants, but describe kinetic endurance dance details only for men."
+    }
+  ],
+  "research_file": "research_results/meshrep.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +148,12 @@
   },
   "slug": "meshrep",
   "sources": [
-    "https://ich.unesco.org/en/USL/meshrep-00304",
-    "https://en.wikipedia.org/wiki/Meshrep"
+    "https://en.wikipedia.org/wiki/Meshrep",
+    "https://www.wikidata.org/wiki/Q2578021",
+    "https://fr.wikipedia.org/wiki/Meshrep",
+    "https://it.wikipedia.org/wiki/Meshrep",
+    "https://ich.unesco.org/en/USL/00304"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

@@ -45,7 +45,20 @@
    "soft_fail": [
     "hd"
    ]
-  }
+  },
+  "tutorials": [
+   {
+    "youtube_id": "FnSQRbjcMkw",
+    "title": "Tarian (Sekolah Seni Malaysia) - Pembelajaran Ragam Tarian Asyik",
+    "channel": "Bahagian Pembangunan Kurikulum KPM",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.25,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ]
  },
  "profile": {
   "sections": {
@@ -203,6 +216,106 @@
   }
  },
  "lessons": [
+  {
+   "youtube_id": "C4kPzxSE7rY",
+   "url": "https://www.youtube.com/watch?v=C4kPzxSE7rY",
+   "title": "belajar tarian asyik dengan primadona 🙏  episod 1  #dewanggapetalawati #petuahikayatdewanggamelayu",
+   "channel": "Panembahan PuteriKu NanG CintaMani",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "Malay",
+   "counting_scheme": "the teacher does not use verbal counts, relying on the rhyth",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates a sequence of hand and arm movements while seated."
+    },
+    {
+     "t": "0:43",
+     "seconds": 43,
+     "segment": "breakdown",
+     "note": "The teacher repeats the sequence, focusing on the fluidity of the hand gestures."
+    },
+    {
+     "t": "1:24",
+     "seconds": 84,
+     "segment": "breakdown",
+     "note": "The teacher breaks down a specific arm extension and hand rotation."
+    },
+    {
+     "t": "1:46",
+     "seconds": 106,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates the final sequence of the segment."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Hand and arm gestures",
+     "description": "Fluid, delicate movements of the hands and arms while seated."
+    }
+   ],
+   "cues": [
+    "Tangan",
+    "Buka",
+    "Tutup"
+   ],
+   "teacher_style": "The teacher demonstrates the movements while seated on the floor, mirroring the student. She provides minimal verbal instruction, focusing on visual modeling and rhythmic guidance.",
+   "distinctive_method": "The teacher uses a purely visual, non-verbal approach, relying on repetition and mirroring to teach the dance.",
+   "what_works": [
+    "The teacher's slow, repetitive demonstrations allow for clear observation of the hand and arm movements.",
+    "The seated position makes the movements easier to follow."
+   ],
+   "what_hinders": [
+    "The lack of verbal explanation or counting makes it difficult to understand the timing and structure of the dance.",
+    "The video does not provide a clear overview of the dance or its context."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The teacher and student are seated on the floor, performing synchronized, fluid hand and arm movements.",
+     "viewpoint": "front",
+     "cannot_infer": "The full body movement is obscured by the seated position.",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 43,
+     "end_s": 53,
+     "topic": "movement",
+     "observation": "The teacher demonstrates a specific hand rotation, emphasizing the delicacy of the movement.",
+     "viewpoint": "front",
+     "cannot_infer": "The exact finger placement is difficult to see due to the camera angle.",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 124,
+     "end_s": 134,
+     "topic": "movement",
+     "observation": "The teacher repeats the arm extension and hand rotation, focusing on the fluidity of the movement.",
+     "viewpoint": "front",
+     "cannot_infer": "The full range of motion is limited by the seated position.",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 146,
+     "end_s": 156,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the final sequence of the segment, emphasizing the grace and delicacy of the movements.",
+     "viewpoint": "front",
+     "cannot_infer": "The full body movement is obscured by the seated position.",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "FnSQRbjcMkw",
    "url": "https://www.youtube.com/watch?v=FnSQRbjcMkw",
@@ -509,6 +622,6 @@
   "polished": false,
   "file": "episodes/asyik.json"
  },
- "fingerprint": "b731ad27c8c6ec26",
+ "fingerprint": "ec913f28987ef25f",
  "updated": "2026-12-16"
 }

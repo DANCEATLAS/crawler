@@ -333,7 +333,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5-6-7-8-9-10-1-2
 Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full
-Cues: y un dos; tres cuatro cinco seis; golpe tacn planta; paso delante; paso detrs; y giro; accent it goes; keep the skirts here; change direction
+Cues: y un dos; tres cuatro cinco seis; golpe tacn planta; accent it goes; keep the skirts here; change direction; paso delante; paso detrs; y giro
 Common mistakes the studied teachers name: el codo hacia dentro que no se nos quede aquí atrás; letting the skirt drop or holding it incorrectly
 
 Sources (5): https://en.wikipedia.org/wiki/Alegr%C3%ADas; https://www.wikidata.org/wiki/Q2164055; https://es.wikipedia.org/wiki/Alegría_(flamenco); https://de.wikipedia.org/wiki/Alegría_(Flamenco); https://it.wikipedia.org/wiki/Alegrías

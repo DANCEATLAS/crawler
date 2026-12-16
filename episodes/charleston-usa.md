@@ -332,9 +332,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 63 tutorial(s) of the african-diaspora family studied · videos studied: 63
+Source: 68 tutorial(s) of the african-diaspora family studied · videos studied: 68
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: rock step; have fun; 1-2-3; bend your knees; quick quick slow; keep your legs bent; engage your glutes; hit each point; just step step steps; keep body in a vertical alignment; one two; just like that
+Cues: 1-2-3; rock step; have fun; bend your knees; side step; long long and low; flick the wrist; connect underneath the wrist; marcacin 1; marcacin 2; 1-2-3-4; 1-2-3-5-6-7-8
 
 Sources (7): https://en.wikipedia.org/wiki/Charleston_(dance); https://www.wikidata.org/wiki/Q1066703; https://es.wikipedia.org/wiki/Charlestón; https://fr.wikipedia.org/wiki/Charleston_(danse); https://pt.wikipedia.org/wiki/Charleston_(dança); https://de.wikipedia.org/wiki/Charleston_(Tanz); https://archive.org/details/TheComingFury

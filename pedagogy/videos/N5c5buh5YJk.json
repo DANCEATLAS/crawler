@@ -1,0 +1,207 @@
+{
+ "youtube_id": "N5c5buh5YJk",
+ "slug": "tap-dance-usa",
+ "dance": "Tap dance",
+ "title": "How to TAP DANCE - Learning the 'Time Step'",
+ "channel": "Taptopia",
+ "viewer_ratio": 6.0,
+ "analysed_at": "2026-12-16T21:51:19Z",
+ "url": "https://www.youtube.com/watch?v=N5c5buh5YJk",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher provides clear, step-by-step instructions with a focus on technical precision and weight placement. He uses a combination of verbal explanations, visual demonstrations, and on-screen text to reinforce the learning process.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:02",
+    "segment": "intro",
+    "note": "Teacher introduces himself and the topic of the video."
+   },
+   {
+    "t": "0:18",
+    "segment": "context",
+    "note": "Brief history and importance of the time step."
+   },
+   {
+    "t": "1:02",
+    "segment": "breakdown",
+    "note": "Breakdown of the shuffle and flap steps."
+   },
+   {
+    "t": "2:11",
+    "segment": "breakdown",
+    "note": "Breakdown of the single time step."
+   },
+   {
+    "t": "3:46",
+    "segment": "mistakes",
+    "note": "Discussion of common mistakes regarding weight placement."
+   },
+   {
+    "t": "6:11",
+    "segment": "breakdown",
+    "note": "Explanation of double and triple time steps."
+   }
+  ],
+  "counting_scheme": "8-and-1-2-and-3-and-4-and-5-6-and-7-and",
+  "cues": [
+   "Keep the ankle relaxed",
+   "Weight stays on the supporting leg",
+   "Weight pushes forward onto the ball-dig",
+   "Keep the heels off the ground"
+  ],
+  "metaphors": [
+   "Shoes are the instrument",
+   "Tap toolbox"
+  ],
+  "demonstration": {
+   "angles": [
+    "back",
+    "side"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "Mixing up the shuffle and the flap",
+   "Incorrect weight placement"
+  ],
+  "safety": [
+   "Rest your hand on the back of a chair for support"
+  ],
+  "steps_taught": [
+   {
+    "name": "Shuffle",
+    "counts": "1-2",
+    "description": "Brush forward and brush back."
+   },
+   {
+    "name": "Flap",
+    "counts": "1-2",
+    "description": "Brush forward and ball dig."
+   },
+   {
+    "name": "Single Time Step",
+    "counts": "8-and-1-2-and-3-and-4-and-5-6-and-7-and",
+    "description": "A combination of shuffle, hop, step, flap, and step."
+   },
+   {
+    "name": "Double Time Step",
+    "counts": "8-and-1-and-2-and-3-and-4-and-5-and-6-and-7-and",
+    "description": "A variation of the single time step with an extra brush step."
+   },
+   {
+    "name": "Triple Time Step",
+    "counts": "8-and-1-and-a-2-and-3-and-4-and-5-and-a-6-and-7-and",
+    "description": "A variation of the double time step with an extra shuffle."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear on-screen text for counts and steps",
+    "Slow-motion demonstrations",
+    "Focus on weight placement"
+   ],
+   "what_hinders": [
+    "Fast-paced transitions between steps"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "1:18",
+    "text": "Keep the ankle relaxed, and think of the movement pushing down and up."
+   },
+   {
+    "t": "3:52",
+    "text": "It's generally not the individual steps that will mess you up... it's the weight placement."
+   },
+   {
+    "t": "4:28",
+    "text": "When practicing, rest your hand on the back of a chair for support."
+   },
+   {
+    "t": "5:00",
+    "text": "It won't happen straight away. It's meant to take a little time."
+   },
+   {
+    "t": "5:53",
+    "text": "Try saying the beats as you're doing them."
+   },
+   {
+    "t": "6:04",
+    "text": "They're not nearly as scary as they sound."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 1,
+    "end_s": 10,
+    "topic": "teaching",
+    "observation": "Teacher introduces himself while sitting on the floor.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 48,
+    "end_s": 52,
+    "topic": "movement",
+    "observation": "Teacher demonstrates a shuffle step.",
+    "viewpoint": "side",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 113,
+    "end_s": 116,
+    "topic": "movement",
+    "observation": "Teacher demonstrates a brush forward and brush back.",
+    "viewpoint": "side",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 137,
+    "end_s": 143,
+    "topic": "movement",
+    "observation": "Teacher demonstrates a flap step.",
+    "viewpoint": "side",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 222,
+    "end_s": 225,
+    "topic": "movement",
+    "observation": "Teacher demonstrates a shuffle on the right foot.",
+    "viewpoint": "side",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 234,
+    "end_s": 237,
+    "topic": "movement",
+    "observation": "Teacher demonstrates a flap on the left foot.",
+    "viewpoint": "back",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher uses on-screen text to display the counts and steps simultaneously with the demonstration, which helps in visualizing the rhythm and the movement."
+ },
+ "attempts": 1
+}

@@ -1,0 +1,843 @@
+{
+ "slug": "sogdian-whirl-dance",
+ "name": "Sogdian Whirl dance",
+ "pack_version": "e2",
+ "built_at": "2026-12-16T22:32:06Z",
+ "researched_at": "2026-12-16T19:58:19Z",
+ "qc_score": 9.85,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An exacting dance historian and movement reconstruction specialist focusing on Silk Road dance iconography and rotational mechanics.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Sogdian Whirl dance",
+   "Húxuăn",
+   "Húxuănwǔ",
+   "Huxuan",
+   "Huxuan wu"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Sogdian Whirl dance",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Silk Road Whirl: Dancing in a Tang Dynasty Circle",
+     "This is Sogdian Whirl dance. 1st millennium AD (Tang dynasty)."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (kG0kNLrRRfA)",
+     "Title card: Sogdian Whirl dance · China · 1st millennium AD (Tang dynasty)"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The dance originated in Sogdia, entering China during the first half of the first millennium AD.",
+     "Carried by traveling Sogdian merchant-dancers, the practice flourished in China during the Tang dynasty, gaining immense popularity in the metropolitan hubs of Chang'an and Luoyang.",
+     "It was imitated by local dancers and officially performed at the imperial court, as documented in historical texts such as the Old Book of Tang."
+    ],
+    "on_screen": [
+     "Map: China · East Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Performed as entertainment at the Tang imperial court and throughout civic settings in China, the dance served as a celebrated display of dexterity and rotational balance.",
+     "It held prominent social currency among Sogdian immigrant networks and Chinese elites, and was memorialized on funerary monuments to mark prestige and cultural identity.",
+     "Today it is a historical tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance features rapid spinning within a circle, historically performed by a young woman.",
+     "The movement requires maintaining continuous rotation on a restricted circular footprint, utilizing multi-rotating foot work and clear rhythm to sustain spinning without straying beyond the circle.",
+     "Watch for Circular Whirl."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (kG0kNLrRRfA)",
+     "Captions name each signature move as it appears",
+     "Formation: Solo dancer confined inside a small circle"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Clear and lively rhythm"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "music_and_instruments",
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Image gallery: 4 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "costume_and_setting"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Notable historical figures associated with dancing the Sogdian Whirl at the Tang court include Emperor Xuanzong of Tang and his consort Yang Guifei, alongside traveling Sogdian merchant-dancers whose identities remain anonymous.",
+     "Originated as a folk dance from the Western Regions in Sogdia, assimilated into Tang dynasty court and urban dance repertoires in China, and preserved historically through depiction in Sogdian and native Chinese funerary art."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Sogdian Whirl dance is sibling of Huteng dance: A related Central Asian dance popular in Tang China, characterized by distinct leaps and energetic steps."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Establish a compact stance inside a small marked circle",
+     "Initiate rotations using multi-rotating foot pedals",
+     "Count it: .",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Step inside eighth-century Chang'an to uncover the rapid Sogdian spinning dance that captivated Tang dynasty emperors and decorated ancient stone tombs.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Establish axial orientation without spatial drift",
+   "level": "Level 1: Grounding the Center",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Establish axial orientation without spatial drift.",
+      "Level: Level 1: Grounding the Center. Difficulty of the dance overall: advanced.",
+      "Your instructor: An exacting dance historian and movement reconstruction specialist focusing on Silk Road dance iconography and rotational mechanics."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright rotational axis maintaining balance within a small radius"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Clear and lively rhythm.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Establish a compact stance inside a small marked circle",
+      "Step 2: Initiate rotations using multi-rotating foot pedals",
+      "Footwork from the sources: Multi-rotating pedals generating rapid turns inside a circle",
+      "Drill: Mark a small circle on the floor and hold central balance"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Maintain continuous spinning while remaining centered within the circular boundary",
+      "Drill: Execute quarter-turn foot steps on beat"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Complete slow half-turns staying strictly within the circle"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Drifting outside the circular boundary or losing balance during rapid spinning"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform rhythmic upper-body quarter-turns and alternating foot taps while seated firmly in a stable chair. · For children: Draw a chalk circle on the floor; dancers take turns spinning slowly inside without stepping over the chalk border, freezing on a drum stop."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform rhythmic upper-body quarter-turns and alternating foot taps while seated firmly in a stable chair.",
+      "For children: Draw a chalk circle on the floor; dancers take turns spinning slowly inside without stepping over the chalk border, freezing on a drum stop."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Establish axial orientation without spatial drift.",
+      "Performed as entertainment at the Tang imperial court and throughout civic settings in China, the dance served as a celebrated display of dexterity and rotational balance.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Build continuous spinning cadence using alternating pedal steps",
+   "level": "Level 2: Rotational Momentum",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Build continuous spinning cadence using alternating pedal steps.",
+      "Level: Level 2: Rotational Momentum. Difficulty of the dance overall: advanced.",
+      "Your instructor: An exacting dance historian and movement reconstruction specialist focusing on Silk Road dance iconography and rotational mechanics."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright rotational axis maintaining balance within a small radius"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Clear and lively rhythm.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Establish a compact stance inside a small marked circle",
+      "Step 2: Initiate rotations using multi-rotating foot pedals",
+      "Drill: Practice continuous foot-pedal stepping in place"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Maintain continuous spinning while remaining centered within the circular boundary",
+      "Circular Whirl: Continuous, rapid axial spinning sustained strictly within a small circular boundary.",
+      "Drill: Initiate continuous single spins pausing on clear beats"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Sustain four consecutive spins while maintaining eye focus"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Drifting outside the circular boundary or losing balance during rapid spinning"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform rhythmic upper-body quarter-turns and alternating foot taps while seated firmly in a stable chair. · For children: Draw a chalk circle on the floor; dancers take turns spinning slowly inside without stepping over the chalk border, freezing on a drum stop."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform rhythmic upper-body quarter-turns and alternating foot taps while seated firmly in a stable chair.",
+      "For children: Draw a chalk circle on the floor; dancers take turns spinning slowly inside without stepping over the chalk border, freezing on a drum stop."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Solo dancer confined inside a small circle"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Build continuous spinning cadence using alternating pedal steps.",
+      "Notable historical figures associated with dancing the Sogdian Whirl at the Tang court include Emperor Xuanzong of Tang and his consort Yang Guifei, alongside traveling Sogdian merchant-dancers whose identities remain anonymous.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Maintain rapid rotational speed across a lively rhythm inside the circle",
+   "level": "Level 3: Sustained Whirl",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Maintain rapid rotational speed across a lively rhythm inside the circle.",
+      "Level: Level 3: Sustained Whirl. Difficulty of the dance overall: advanced.",
+      "Your instructor: An exacting dance historian and movement reconstruction specialist focusing on Silk Road dance iconography and rotational mechanics."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright rotational axis maintaining balance within a small radius"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Clear and lively rhythm.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Initiate rotations using multi-rotating foot pedals",
+      "Step 2: Maintain continuous spinning while remaining centered within the circular boundary",
+      "Drill: Perform multi-rotating pedal turns up to speed"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Circular Whirl: Continuous, rapid axial spinning sustained strictly within a small circular boundary.",
+      "Drill: Execute prolonged spinning sequence without leaving the circle boundary"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Decelerate smoothly to a clean upright halt"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Drifting outside the circular boundary or losing balance during rapid spinning"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform rhythmic upper-body quarter-turns and alternating foot taps while seated firmly in a stable chair. · For children: Draw a chalk circle on the floor; dancers take turns spinning slowly inside without stepping over the chalk border, freezing on a drum stop."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform rhythmic upper-body quarter-turns and alternating foot taps while seated firmly in a stable chair.",
+      "For children: Draw a chalk circle on the floor; dancers take turns spinning slowly inside without stepping over the chalk border, freezing on a drum stop."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Solo dancer confined inside a small circle"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Maintain rapid rotational speed across a lively rhythm inside the circle.",
+      "Originated as a folk dance from the Western Regions in Sogdia, assimilated into Tang dynasty court and urban dance repertoires in China, and preserved historically through depiction in Sogdian and native Chinese funerary art.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Clear and lively rhythm",
+  "instruments": [],
+  "vocal_style": null,
+  "musical_form": null,
+  "mood": [
+   "lively",
+   "energetic",
+   "rhythmic",
+   "continuous"
+  ],
+  "sound_description": null,
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Sogdian Whirl dance (China). Rhythm pattern: Clear and lively rhythm. Mood: lively, energetic, rhythmic, continuous. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "kG0kNLrRRfA",
+   "checked_by_vision_model": true,
+   "title": "【完整版】最美唐朝胡旋舞《婵娟此豸》| Chinese Classical Dance (Sogdian Whirl) | 孙科舞蹈工作室 SUN KE Dance Studio"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": null,
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ASogdian_whirl_with_large_pipa.jpg",
+    "https://commons.wikimedia.org/wiki/File%3APilgrim_flask_with_Central_Asian_dancers%2C_China%2C_6th_century_CE.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ACentral_Asian_dancers_and_musicians%2C_Northern_Qi_jar_found_in_a_tomb_at_Anyang%2C_575_CE.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Sogdian_whirl_with_large_pipa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Sogdian_whirl_with_large_pipa.jpg/1280px-Sogdian_whirl_with_large_pipa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "unknown painter from Mid-Tang Dynasty(A.D.762-827) / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASogdian_whirl_with_large_pipa.jpg",
+    "description": "A dancer spins while the orchestra plays. There are three kinds of lutes in this image. The dancer has a large pipa. A smaller pipa is on the right side lower. Beside that instrument is a long-necked lute, possibly a sanxian (三弦). Mogao caves near Dunhuang―Grotto 46 Left interior wall, second panel. Also called cave 112."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Pilgrim_flask_with_Central_Asian_dancers%2C_China%2C_6th_century_CE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Pilgrim_flask_with_Central_Asian_dancers%2C_China%2C_6th_century_CE.jpg/1280px-Pilgrim_flask_with_Central_Asian_dancers%2C_China%2C_6th_century_CE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Metropolitan Museum of Art / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APilgrim_flask_with_Central_Asian_dancers%2C_China%2C_6th_century_CE.jpg",
+    "description": "Pilgrim flask with Central Asian dancers, China, 6th century CE"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Central_Asian_dancers_and_musicians%2C_Northern_Qi_jar_found_in_a_tomb_at_Anyang%2C_575_CE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Central_Asian_dancers_and_musicians%2C_Northern_Qi_jar_found_in_a_tomb_at_Anyang%2C_575_CE.jpg/1280px-Central_Asian_dancers_and_musicians%2C_Northern_Qi_jar_found_in_a_tomb_at_Anyang%2C_575_CE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Gary Todd / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACentral_Asian_dancers_and_musicians%2C_Northern_Qi_jar_found_in_a_tomb_at_Anyang%2C_575_CE.jpg",
+    "description": "Central Asian dancers and musicians, Northern Qi jar found in a tomb at Anyang, 575 CE. Reference: [1]"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Sui_Tomb_Wall_Painting%2C_Swirling_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Sui_Tomb_Wall_Painting%2C_Swirling_dance.jpg/1280px-Sui_Tomb_Wall_Painting%2C_Swirling_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Gary Todd / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASui_Tomb_Wall_Painting%2C_Swirling_dance.jpg",
+    "description": "Sui Tomb Wall Painting, Swirling dance"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "A tight circle drawn or laid upon the floor",
+   "Carved stone funerary reliefs depicting dancers mid-spin",
+   "Rapidly rotating silhouette remaining on a single axis"
+  ],
+  "costume_notes": null,
+  "setting_notes": "Performed as entertainment at the Tang imperial court and throughout civic settings in China, the dance served as a celebrated display of dexterity and rotational balance. It held prominent social currency among Sogdian immigrant networks and Chinese elites, and was memorialized on funerary monuments to mark prestige and cultural identity.",
+  "map": {
+   "country": "China",
+   "region": "East Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "44 tutorial(s) of the ballroom-partner family studied",
+  "videos_studied": 44,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → full",
+   "repetitions per step: about 3"
+  ],
+  "cues": [
+   "side close side",
+   "slow slow quick quick",
+   "1 2 3",
+   "side",
+   "triple step",
+   "side step",
+   "side together side",
+   "1-2-3",
+   "man starts with right foot forward",
+   "lady starts with left foot back",
+   "one beat per step",
+   "five six seven and"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "follow_along",
+   "recap",
+   "music_practice"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "instruments",
+  "a verified recording to listen to",
+  "licensed reference footage",
+  "the music & instruments section",
+  "the costume & setting section",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Sogdian_Whirl_dance",
+  "https://www.wikidata.org/wiki/Q11611770"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "b43ad31b4a72f789e6332bba85e6953252050d748ae9d9aa5ffdfe1c5f19ca2b",
+ "hero_checked": "pass"
+}

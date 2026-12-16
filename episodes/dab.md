@@ -331,6 +331,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: dab; stretch; there you go; switch arms; look at my dab; imagine you are sneezing; put your arms out; bend this arm in; loose legs
+Cues: dab; look at my dab; imagine you are sneezing; stretch; there you go; switch arms; put your arms out; bend this arm in; loose legs
 
 Sources (6): https://en.wikipedia.org/wiki/Dab_(dance); https://www.wikidata.org/wiki/Q23308964; https://es.wikipedia.org/wiki/Dab_(baile); https://fr.wikipedia.org/wiki/Dab; https://de.wikipedia.org/wiki/Dab_(Tanzfigur); https://it.wikipedia.org/wiki/Dab_(danza)

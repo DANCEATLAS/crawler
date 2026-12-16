@@ -331,8 +331,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full; repetitions per step: about 8
-Cues: lakukan dengan tempo yang cepat; yuk kita coba; sekali lagi ya; gabungkan dengan gerak-gerak sebelumnya; ayo ayo; satu dua tiga empat; bagus pintar
+Demonstration: views used by most teachers: front, mirror, back; tempo progression: slow → full; repetitions per step: about 8
+Cues: ayo ayo; satu dua tiga empat; bagus pintar; lakukan dengan tempo yang cepat; yuk kita coba; sekali lagi ya; gabungkan dengan gerak-gerak sebelumnya
 Common mistakes the studied teachers name: weight distribution: putting weight on the front foot instead of the back foot; arm position: keeping arms too low or not straight
 
 Sources (3): https://en.wikipedia.org/wiki/Jaipongan; https://www.wikidata.org/wiki/Q3160589; https://fr.wikipedia.org/wiki/Jaipongan

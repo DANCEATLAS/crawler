@@ -9,9 +9,9 @@
   "original: it leans on no one song and no one voice"
  ],
  "meter": {
-  "dances": 916,
+  "dances": 943,
   "ready": 6,
-  "ready_on_the_starting_line": 3,
+  "ready_on_the_starting_line": 4,
   "complete": 0,
   "ready_with_a_label_that_names_its_tradition": 0,
   "pieces_wanted": 12,
@@ -74,6 +74,10 @@
     {
      "dance": "sevillanas",
      "has": "missing"
+    },
+    {
+     "dance": "tango",
+     "has": "one witness"
     }
    ],
    "counted": [
@@ -92,27 +96,31 @@
     {
      "dance": "lambada",
      "has": "one witness"
+    },
+    {
+     "dance": "merengue",
+     "has": "one witness"
     }
    ]
   },
   "lacking": {
-   "danced_to": 846,
-   "tempo": 898,
-   "counted": 814
+   "danced_to": 872,
+   "tempo": 924,
+   "counted": 832
   },
   "lacking_together": {
-   "danced_to + tempo + counted": 756,
-   "danced_to + tempo": 82,
-   "tempo + counted": 47,
-   "tempo": 13,
+   "danced_to + tempo + counted": 774,
+   "danced_to + tempo": 90,
+   "tempo + counted": 46,
+   "tempo": 14,
    "danced_to + counted": 7,
-   "counted": 4,
+   "counted": 5,
    "danced_to": 1
   },
   "the_sound": {
    "instruments": {
     "authenticated": 0,
-    "one_witness": 693
+    "one_witness": 719
    },
    "rhythm_as_a_grid": {
     "authenticated": 0,
@@ -123,7 +131,7 @@
     "one_witness": 0
    },
    "key_and_mode": {
-    "authenticated": 21,
+    "authenticated": 22,
     "one_witness": 58
    },
    "harmony": {
@@ -132,7 +140,7 @@
    },
    "form": {
     "authenticated": 0,
-    "one_witness": 625
+    "one_witness": 648
    }
   }
  },
@@ -476,6 +484,87 @@
    "the_label_names_its_tradition": false
   },
   {
+   "slug": "soca",
+   "name": "Soca",
+   "on_the_starting_line": true,
+   "ready": true,
+   "complete": false,
+   "authenticated": {
+    "danced_to": {
+     "value": "Soca",
+     "witnesses": [
+      "works that Wikidata files under this name",
+      "performers whom MusicBrainz users tag with it"
+     ]
+    },
+    "tempo": {
+     "value": "its music runs at 110-163",
+     "witnesses": [
+      "the dance's research",
+      "a measure of Last Drop, Kevin Lyttle"
+     ],
+     "beats_a_minute": [
+      110,
+      163
+     ],
+     "measured": [
+      107.0
+     ],
+     "say_otherwise": 0
+    },
+    "counted": {
+     "value": "teachers count it aloud to two, four or eight",
+     "witnesses": [
+      "the teacher Bizzy Boom, in a filmed lesson",
+      "the teacher MOVE Fitness, in a filmed lesson",
+      "the teacher Zaiah Arts, in a filmed lesson",
+      "the teacher and8 Fitness, in a filmed lesson"
+     ],
+     "count": 8,
+     "say_otherwise": 0
+    }
+   },
+   "waits_for": {
+    "instruments": {
+     "has": "one witness",
+     "lacks": "the instruments credited on the style's recordings in MusicBrainz"
+    },
+    "rhythm_as_a_grid": {
+     "has": "missing",
+     "lacks": "the rhythm written as a grid of beats, voice by voice (which drum on which count): nobody wrote it"
+    },
+    "feel": {
+     "has": "missing",
+     "lacks": "straight or swung, and by how much: it can only be measured on sound"
+    },
+    "key_and_mode": {
+     "has": "one witness",
+     "lacks": "a second witness that does not depend on the first"
+    },
+    "harmony": {
+     "has": "missing",
+     "lacks": "the chords of real recordings: the measures exist in a frozen public source and are not kept yet"
+    },
+    "form": {
+     "has": "one witness",
+     "lacks": "a second witness that does not depend on the first"
+    },
+    "belongs_to": {
+     "has": "one witness",
+     "lacks": "whose music it is, by a second witness that does not depend on the first: a made piece is not offered before its label can name the tradition it learned from"
+    }
+   },
+   "levels": [
+    {
+     "level": "full",
+     "beats_a_minute": 110
+    }
+   ],
+   "asked_of_the_maker": "Teaching music for the dance Soca. The music: Soca. Teachers count it aloud to two, four or eight. No singing and no words: a voice is added over it in the lesson. Room is left for that voice. Original: it leans on no one song and no one voice.",
+   "label": "Made music, for teaching.",
+   "the_label_names_its_tradition": false
+  },
+  {
    "slug": "bossa-nova",
    "name": "Bossa Nova",
    "on_the_starting_line": false,
@@ -678,86 +767,6 @@
     }
    ],
    "asked_of_the_maker": "Teaching music for the dance Disco. The music: Disco. Teachers count it aloud to two, four or eight. No singing and no words: a voice is added over it in the lesson. Room is left for that voice. Original: it leans on no one song and no one voice.",
-   "label": "Made music, for teaching.",
-   "the_label_names_its_tradition": false
-  },
-  {
-   "slug": "soca",
-   "name": "Soca",
-   "on_the_starting_line": false,
-   "ready": true,
-   "complete": false,
-   "authenticated": {
-    "danced_to": {
-     "value": "Soca",
-     "witnesses": [
-      "works that Wikidata files under this name",
-      "performers whom MusicBrainz users tag with it"
-     ]
-    },
-    "tempo": {
-     "value": "its music runs at 110-163",
-     "witnesses": [
-      "the dance's research",
-      "a measure of Last Drop, Kevin Lyttle"
-     ],
-     "beats_a_minute": [
-      110,
-      163
-     ],
-     "measured": [
-      107.0
-     ],
-     "say_otherwise": 0
-    },
-    "counted": {
-     "value": "teachers count it aloud to two, four or eight",
-     "witnesses": [
-      "the teacher Bizzy Boom, in a filmed lesson",
-      "the teacher Zaiah Arts, in a filmed lesson",
-      "the teacher and8 Fitness, in a filmed lesson"
-     ],
-     "count": 8,
-     "say_otherwise": 0
-    }
-   },
-   "waits_for": {
-    "instruments": {
-     "has": "one witness",
-     "lacks": "the instruments credited on the style's recordings in MusicBrainz"
-    },
-    "rhythm_as_a_grid": {
-     "has": "missing",
-     "lacks": "the rhythm written as a grid of beats, voice by voice (which drum on which count): nobody wrote it"
-    },
-    "feel": {
-     "has": "missing",
-     "lacks": "straight or swung, and by how much: it can only be measured on sound"
-    },
-    "key_and_mode": {
-     "has": "one witness",
-     "lacks": "a second witness that does not depend on the first"
-    },
-    "harmony": {
-     "has": "missing",
-     "lacks": "the chords of real recordings: the measures exist in a frozen public source and are not kept yet"
-    },
-    "form": {
-     "has": "one witness",
-     "lacks": "a second witness that does not depend on the first"
-    },
-    "belongs_to": {
-     "has": "one witness",
-     "lacks": "whose music it is, by a second witness that does not depend on the first: a made piece is not offered before its label can name the tradition it learned from"
-    }
-   },
-   "levels": [
-    {
-     "level": "full",
-     "beats_a_minute": 110
-    }
-   ],
-   "asked_of_the_maker": "Teaching music for the dance Soca. The music: Soca. Teachers count it aloud to two, four or eight. No singing and no words: a voice is added over it in the lesson. Room is left for that voice. Original: it leans on no one song and no one voice.",
    "label": "Made music, for teaching.",
    "the_label_names_its_tradition": false
   }

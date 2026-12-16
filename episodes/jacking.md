@@ -308,7 +308,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8-and
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 8
-Cues: bend your knees with count en; open your legs sideways while jacking; walk while jacking; jacking to drop knees; jacking with height difference; heel step; stomp; farmer; basic jack; keep your knees loose; find that beat; down and up
+Cues: bend your knees with count en; open your legs sideways while jacking; walk while jacking; jacking to drop knees; jacking with height difference; keep your knees loose; find that beat; down and up; heel step; stomp; farmer; basic jack
 Common mistakes the studied teachers name: don't open your legs too much; do not bend your knees deeply; do not tilt your upper body forward too much
 
 Sources (5): https://en.wikipedia.org/wiki/Jacking_(dance); https://www.wikidata.org/wiki/Q6116746; https://fr.wikipedia.org/wiki/Jacking_(danse); https://pt.wikipedia.org/wiki/Jacking; https://archive.org/details/GAT_1949011801

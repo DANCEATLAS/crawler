@@ -336,6 +336,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 5-6-7-8
 Demonstration: views used by most teachers: front; tempo progression: slow
-Cues: wrap it around your waist from the back; make sure your two edges meet in the front; adjust it correctly; move together move in sync; the tune is carried from the back to the front
+Cues: move together move in sync; the tune is carried from the back to the front; wrap it around your waist from the back; make sure your two edges meet in the front; adjust it correctly
 
 Sources (2): https://en.wikipedia.org/wiki/Tautoga; https://www.wikidata.org/wiki/Q107416022

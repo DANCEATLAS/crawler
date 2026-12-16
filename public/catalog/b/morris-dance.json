@@ -27,21 +27,75 @@
   "rhythm": "Steady pulse in 6/8 or 4/4 time",
   "meter": "6/8 or 4/4",
   "tempo": "110",
-  "counted_steps_from_lessons": [],
+  "counted_steps_from_lessons": [
+   {
+    "name": "Double Step",
+    "counts": "1-2-3-hop",
+    "from_lesson": "mINwlMSJhB0"
+   },
+   {
+    "name": "Single Step",
+    "counts": "1-hop, 2-hop",
+    "from_lesson": "mINwlMSJhB0"
+   },
+   {
+    "name": "Feet-Together-Jump",
+    "counts": "1",
+    "from_lesson": "mINwlMSJhB0"
+   },
+   {
+    "name": "Caper",
+    "counts": "1",
+    "from_lesson": "mINwlMSJhB0"
+   }
+  ],
   "avoid": "Avoid limp wrist movements with handkerchiefs; ensure stick clashes are controlled to avoid injury."
  },
  "teach": {
-  "what_goes_wrong": [],
-  "what_teachers_say": [],
-  "pictures_teachers_use": [],
-  "care": [],
+  "what_goes_wrong": [
+   "Lifting your knees up too high",
+   "Letting one of the legs trail behind when travelling",
+   "Stopping after each caper"
+  ],
+  "what_teachers_say": [
+   "1-2-3-hop",
+   "1-hop, 2-hop",
+   "Keep moving forwards",
+   "Don't lift your knees up"
+  ],
+  "pictures_teachers_use": [
+   "practice skipping like they did as a child",
+   "pretend you're scooping water up"
+  ],
+  "care": [
+   "Don't use these muscles to lift your knee up; let the upper part of the leg swing freely"
+  ],
   "from": "the lessons studied for this dance, as a machine read them"
  },
- "show": [],
+ "show": [
+  {
+   "what": "breakdown",
+   "youtube_id": "mINwlMSJhB0",
+   "start": 31,
+   "end": 71,
+   "note": "Detailed breakdown of the Double Step (1-2-3-hop).",
+   "from": "the lesson study",
+   "part_ends": 187
+  }
+ ],
  "watch": {
   "film": "JC54BMOGRv0",
   "film_published": "2023-06-17",
-  "lessons": []
+  "lessons": [
+   {
+    "youtube_id": "mINwlMSJhB0",
+    "title": "Cotswold Morris Dance Basics Tutorial - John Sweeney",
+    "level": "beginner",
+    "counting": "1-2-3-hop",
+    "works": "Clear step-by-step breakdown",
+    "hinders": "Lacks live musical accompaniment during explanations"
+   }
+  ]
  },
  "hear": [
   {
@@ -67,10 +121,11 @@
  },
  "next": {
   "entry": {
-   "score": 27,
+   "score": 42,
    "because": [
     "its profile says of its difficulty: intermediate",
     "its music can be as slow as 110 beats a minute",
+    "its steps are on record with counts",
     "its page holds everything on the starting line"
    ],
    "measure": "a first rule of thumb; not tested with learners"
@@ -154,5 +209,5 @@
   "clock_started": "2026-12-02"
  },
  "more": "d/morris-dance.json",
- "updated": "2026-12-14"
+ "updated": "2026-12-16"
 }

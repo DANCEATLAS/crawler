@@ -2,17 +2,17 @@
 
 Evaluated 2026-12-16. No model calls; existing budgets unchanged.
 
-1,848 dossiers; 0 ready for activation; 0 running interactive experiences.
+1,874 dossiers; 0 ready for activation; 0 running interactive experiences.
 
 ## Missing work across the catalogue
 
 | Work stream | Profiles with gaps |
 |---|---:|
-| research | 1834 |
-| video | 1735 |
-| rights | 1848 |
-| review | 1848 |
-| platform | 1848 |
+| research | 1859 |
+| video | 1752 |
+| rights | 1874 |
+| review | 1874 |
+| platform | 1874 |
 
 Technology evidence needing recheck: video_learning, pose_feedback, social_sync, spatial_delivery, music_rights
 

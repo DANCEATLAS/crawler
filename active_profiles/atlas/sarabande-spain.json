@@ -1,0 +1,170 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex baroque arm positions",
+          "Strict court posture demands"
+        ],
+        "counts": "1 (step), 2 (glide), 3 (freeze).",
+        "duration_minutes": "15",
+        "game_version": "Play 'Statue Beat' where children glide on counts 1-2 and freeze on count 3."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Sudden direction changes",
+          "Unsupported single-leg balance holds"
+        ],
+        "counts": "Step on count 1, hold on count 2, touch on count 3.",
+        "seated_version": "Perform arm flourishes and triple-count leg taps while seated in a supportive chair.",
+        "standing_version": "Execute slow step-glides while holding a barre or sturdy chair back for support.",
+        "tempo_and_range": "Maintain slow tempo (50-60 BPM) with small step range."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Sustained second beat weight hold in triple metre.",
+          "source": "https://fr.wikipedia.org/wiki/Sarabande"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Low, rounded arm placements held near waist level; historically held castanets in early Spanish style.",
+      "difficulty": "intermediate",
+      "footwork": "Gliding steps (pas glissés) without heavy stamping, weight extended across the second beat.",
+      "formation_and_space": "Double line of couples, circular group path, or formal linear spatial progression.",
+      "hips_and_torso": "Stiff, upright torso in French court style; fluid hip movements in early popular Spanish form.",
+      "levels_and_jumps": "Low ground level (terre à terre) with no high jumps in court style.",
+      "partnering": "Side-by-side or facing partners with minimal touch or formal hand holds.",
+      "posture": "Upright, noble court posture with dropped shoulders and stable torso alignment.",
+      "signature_moves": [
+        {
+          "description": "A smooth gliding step moving weight across beats 1 and 2.",
+          "name": "Pas glissé"
+        }
+      ],
+      "tempo_feel": "Slow, sustained, and measured in court form; light and energetic in early folk form.",
+      "what_to_avoid": "Avoid quick jerky movements, unmanaged foot impacts, or rushing the second beat."
+    },
+    "music_profile": {
+      "instruments": [
+        "Baroque guitar",
+        "Castanets",
+        "Harpsichord",
+        "Lute",
+        "Violin",
+        "Violoncello"
+      ],
+      "meter": "3/4 or 3/2",
+      "mood_keywords": [
+        "Solemn",
+        "Grave",
+        "Noble",
+        "Melancholy",
+        "Majestic"
+      ],
+      "musical_form": "Binary form (A-B) with repeats",
+      "reference_recordings": [
+        {
+          "artist": "George Frideric Handel",
+          "title": "Keyboard Suite in D minor HWV 437: Sarabande"
+        },
+        {
+          "artist": "Johann Sebastian Bach",
+          "title": "Suite for Solo Cello No. 5 in C minor BWV 1011: Sarabande"
+        }
+      ],
+      "rhythm_pattern": "Crotchet - Dotted Crotchet - Quaver (emphasis/prolongation on beat 2)",
+      "sound_description": "A grave, stately triple-metre piece marked by a sustained second beat, rich binary phrasing, harmonic depth, and serious, elegant melodic contour.",
+      "tempo_bpm": "50-80 BPM (slow baroque court form) or faster in 16th-century popular variants",
+      "vocal_style": "Picaresque or satirical singing in early Spanish form; purely instrumental in mature baroque suite"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step forward on beat 1 with a smooth, controlled knee bend (plié).",
+        "Glide the trailing foot forward onto beat 2, holding and lengthening posture over the sustained second beat.",
+        "Transfer weight smoothly onto beat 3 without an exaggerated push.",
+        "Execute gentle body turn or directional change at the cadence."
+      ],
+      "formation": "Couples in formal processional line, solo stage dancer, or historical court pairing.",
+      "level_notes": "Requires strong core control, precise balance during sustained gliding steps, and musical accentuation of the second beat.",
+      "rhythm": "Triple metre (3/4 or 3/2) with prolonged or held weight on the second beat."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "12d1e1c70e49adb8090b2ff781bb9b98b2153ec684ca5522e212066209fd664a",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "interaction: feedback_rules, social_formats, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there surviving Feuillet notation choreographies that precisely detail foot placement for specific court sarabandes? Evidence needed: Reconstruction of 1704 Feuillet step plans for Sarabande à deux."
+    ]
+  },
+  "id": "atlas:sarabande-spain",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Sarabande",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "93d7407d0ce6a381",
+      "next_evidence": "Reconstruction of 1704 Feuillet step plans for Sarabande à deux.",
+      "question": "Are there surviving Feuillet notation choreographies that precisely detail foot placement for specific court sarabandes?",
+      "source": "https://en.wikipedia.org/wiki/Sarabande",
+      "status": "candidate_unreviewed",
+      "why_needed": "Required to create exact interactive step-tracking rules for court sarabande reconstructions."
+    }
+  ],
+  "research_file": "research_results/sarabande-spain.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "sarabande-spain",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sarabande",
+    "https://www.wikidata.org/wiki/Q208593",
+    "https://es.wikipedia.org/wiki/Zarabanda",
+    "https://fr.wikipedia.org/wiki/Sarabande",
+    "https://pt.wikipedia.org/wiki/Sarabanda",
+    "https://de.wikipedia.org/wiki/Sarabande",
+    "https://archive.org/details/danceman068",
+    "https://archive.org/details/histoireanecdot00unkngoog",
+    "https://archive.org/details/miniaturesforpia00godo"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

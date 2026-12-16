@@ -115,5 +115,53 @@
   ],
   "distinctive_method": "Providing a structured fallback step for an otherwise entirely improvisational dance."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-16T22:03:40Z",
+  "window": {
+   "start_s": 27,
+   "end_s": 507,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-and-2-and-3-and-4-and-5-and-6-and-7-and-8",
+    "steps": [
+     {
+      "t": "1:13",
+      "name": "step-kick",
+      "counts": "1-and-2-and-3-and-4-and-5-and-6-and-7-and-8",
+      "feet": "step on one foot, kick the other foot forward, alternate feet",
+      "body": "arms are held out to the sides at shoulder height, moving with the rhythm"
+     }
+    ],
+    "pattern": "The basic step is a continuous step-kick pattern that repeats indefinitely.",
+    "cannot_tell": "The video does not show the feet clearly at all times, and the speed of the dance is not specified.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-and-2-and-3-and-4-and-5-and-6-and-7-and-8",
+    "steps": [
+     {
+      "t": "1:13",
+      "name": "step kick",
+      "counts": "1-and-2-and-3-and-4-and-5-and-6-and-7-and-8",
+      "feet": "stepping and kicking alternately on each count and \"and\", shifting weight on every step",
+      "body": "arms out at shoulder height, bending and moving hands"
+     }
+    ],
+    "pattern": "a continuous step-kick pattern alternating feet on the beats and \"and\"s, while traveling in a circle",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

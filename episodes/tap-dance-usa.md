@@ -1,6 +1,6 @@
 # Tap dance — episode pack
 
-*Status: draft · built 2026-12-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to
 
@@ -341,10 +341,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 5-6-7-8
-Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: ball-heel; brush out; brush back; shuffle; ball-change; flap; stomp; stamp
-Common mistakes the studied teachers name: tensing up the ankles; swinging the leg back too far; shuffling and then stepping instead of doing a flap
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full
+Cues: ball-heel; brush out; brush back; shuffle; ball-change; flap; stomp; stamp; keep the ankle relaxed; weight stays on the supporting leg; weight pushes forward onto the ball-dig; keep the heels off the ground
+Common mistakes the studied teachers name: tensing up the ankles; swinging the leg back too far; shuffling and then stepping instead of doing a flap; mixing up the shuffle and the flap; incorrect weight placement
 
 Sources (7): https://en.wikipedia.org/wiki/Tap_dance; https://www.wikidata.org/wiki/Q244475; https://es.wikipedia.org/wiki/Claqué; https://fr.wikipedia.org/wiki/Claquettes; https://pt.wikipedia.org/wiki/Sapateado; https://de.wikipedia.org/wiki/Stepptanz; https://archive.org/details/The_New_York_Review_of_Books_February_25_2016

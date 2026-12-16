@@ -285,9 +285,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 63 tutorial(s) of the african-diaspora family studied · videos studied: 63
+Source: 68 tutorial(s) of the african-diaspora family studied · videos studied: 68
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: rock step; have fun; 1-2-3; bend your knees; quick quick slow; keep your legs bent; engage your glutes; hit each point; just step step steps; keep body in a vertical alignment; one two; just like that
+Cues: 1-2-3; rock step; have fun; bend your knees; side step; long long and low; flick the wrist; connect underneath the wrist; marcacin 1; marcacin 2; 1-2-3-4; 1-2-3-5-6-7-8
 
 Sources (6): https://en.wikipedia.org/wiki/Music_of_the_Democratic_Republic_of_the_Congo; https://www.wikidata.org/wiki/Q1955040; https://pt.wikipedia.org/wiki/Música_da_República_Democrática_do_Congo; https://fr.wikipedia.org/wiki/Musique_de_la_république_démocratique_du_Congo; https://es.wikipedia.org/wiki/Música_de_la_República_Democrática_del_Congo; https://de.wikipedia.org/wiki/Musik_in_der_Demokratischen_Republik_Kongo

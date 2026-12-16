@@ -2,7 +2,7 @@
  "slug": "treble-reel",
  "name": "Treble reel",
  "pack_version": "e2",
- "built_at": "2026-12-16T07:15:27Z",
+ "built_at": "2026-12-16T22:32:06Z",
  "researched_at": "2026-11-29T17:59:04Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -276,7 +276,7 @@
       "Drill: Practice toe taps keeping arms stationary"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -320,8 +320,9 @@
      "duration_s": 60,
      "narration": [
       "Excessive arm movement, torso swaying, or falling behind the steady 2/2 pulse.",
+      "Teachers of this dance warn against: dropping heels and creating extra sounds that muddy the rhythm",
       "Teachers of this dance warn against: knees going out instead of staying together and turned out",
-      "Teachers of this dance warn against: dropping heels and creating extra sounds that muddy the rhythm"
+      "Teachers of this dance warn against: not pulling up enough"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -424,7 +425,7 @@
       "Drill: Treble step-stamp patterns at 90 BPM"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -470,8 +471,9 @@
      "duration_s": 60,
      "narration": [
       "Excessive arm movement, torso swaying, or falling behind the steady 2/2 pulse.",
+      "Teachers of this dance warn against: dropping heels and creating extra sounds that muddy the rhythm",
       "Teachers of this dance warn against: knees going out instead of staying together and turned out",
-      "Teachers of this dance warn against: dropping heels and creating extra sounds that muddy the rhythm"
+      "Teachers of this dance warn against: not pulling up enough"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -573,7 +575,7 @@
       "Drill: Fast travelling treble sequences"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -617,8 +619,9 @@
      "duration_s": 60,
      "narration": [
       "Excessive arm movement, torso swaying, or falling behind the steady 2/2 pulse.",
+      "Teachers of this dance warn against: dropping heels and creating extra sounds that muddy the rhythm",
       "Teachers of this dance warn against: knees going out instead of staying together and turned out",
-      "Teachers of this dance warn against: dropping heels and creating extra sounds that muddy the rhythm"
+      "Teachers of this dance warn against: not pulling up enough"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -781,37 +784,49 @@
   ]
  },
  "teaching_formula": {
-  "source": "3 tutorial(s) of this dance studied",
-  "videos_studied": 3,
+  "source": "4 tutorial(s) of this dance studied",
+  "videos_studied": 4,
   "counting": "7-2-3-and-8-2-3",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
    "views used by most teachers: back, front",
-   "tempo progression: slow → full"
+   "tempo progression: slow → full",
+   "repetitions per step: about 2"
   ],
   "cues": [
+   "bang",
+   "step",
+   "treble",
+   "hop back",
    "7-2-3 and 8-2-3",
    "treble hop back",
    "treble step in",
    "let's try this all together",
-   "bang",
-   "step",
-   "treble",
-   "hop back"
+   "bang step",
+   "bang step treble hop toe heel down",
+   "down treble switch treble up",
+   "down treble treble step in"
   ],
   "common_mistakes": [
+   "dropping heels and creating extra sounds that muddy the rhythm",
    "knees going out instead of staying together and turned out",
-   "dropping heels and creating extra sounds that muddy the rhythm"
+   "not pulling up enough"
   ],
   "segment_order": [
    "intro",
    "context",
    "breakdown",
-   "music_practice",
    "slow_practice",
+   "full_demo",
+   "music_practice",
    "recap"
   ],
   "steps_as_taught": [
+   {
+    "name": "Beginner Treble Reel First Step",
+    "counts": "2-3 and",
+    "description": "A percussive combination featuring a bang, step, treble, and hop back in third position."
+   },
    {
     "name": "Treble hop back",
     "counts": "7-2-3 and 8-2-3",
@@ -828,9 +843,24 @@
     "description": "Combines four beginner steps into a continuous treble reel sequence."
    },
    {
-    "name": "Beginner Treble Reel First Step",
-    "counts": "2-3 and",
-    "description": "A percussive combination featuring a bang, step, treble, and hop back in third position."
+    "name": "bang step",
+    "counts": "7-2-3 and 8-2-3",
+    "description": "A kick-start movement."
+   },
+   {
+    "name": "treble hop toe heel down",
+    "counts": "1-2-3-4-5-6-7",
+    "description": "A rhythmic percussive movement."
+   },
+   {
+    "name": "switching trebles",
+    "counts": "1-2-3-4",
+    "description": "Two switching trebles into a butt kick."
+   },
+   {
+    "name": "step in",
+    "counts": "1-2-3",
+    "description": "A final step-in movement."
    }
   ]
  },
@@ -850,6 +880,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "c73b7a0d828d8a9301d8522130b517626d54df93125166f43b4c449523d4f766",
+ "input_fingerprint": "edcdf022405f7a40dd39580944344542d06159f35b037f3dde229fd21d487145",
  "hero_checked": "pass"
 }

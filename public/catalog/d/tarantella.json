@@ -555,6 +555,100 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "pujZlAkRmrI",
+   "url": "https://www.youtube.com/watch?v=pujZlAkRmrI",
+   "title": "Lezione di Tarantella di Chiara Surace - by ToniCondello2",
+   "channel": "ToniCondello2",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "Italian",
+   "counting_scheme": "1-2-1-2",
+   "parts": [
+    {
+     "t": "0:17",
+     "seconds": 17,
+     "segment": "context",
+     "note": "The teacher introduces the history and context of the Tarantella dance."
+    },
+    {
+     "t": "1:14",
+     "seconds": 74,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the first step, demonstrating it slowly and then with the group."
+    },
+    {
+     "t": "4:34",
+     "seconds": 274,
+     "segment": "breakdown",
+     "note": "The teacher introduces and demonstrates a second step, focusing on the footwork."
+    },
+    {
+     "t": "7:41",
+     "seconds": 461,
+     "segment": "breakdown",
+     "note": "The teacher introduces a third step, 'ballo tarantella', and demonstrates it."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Passo di base",
+     "counts": "1-2",
+     "description": "A basic step involving a step and a hop."
+    },
+    {
+     "name": "Passo zoppo",
+     "counts": "1-2",
+     "description": "A step that mimics a limp."
+    },
+    {
+     "name": "Ballo tarantella",
+     "counts": "1-2",
+     "description": "A step involving a circular motion."
+    }
+   ],
+   "cues": [
+    "1-2",
+    "1-2-1-2"
+   ],
+   "images": [
+    "come se fosse zoppo"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions while demonstrating the movements. She maintains a calm and encouraging demeanor throughout the lesson.",
+   "distinctive_method": "The teacher uses a 'limping' metaphor to explain a specific step, which is a unique way to describe the movement.",
+   "what_works": [
+    "The teacher breaks down the steps into simple, manageable parts.",
+    "The teacher demonstrates the steps clearly and at a slow pace initially."
+   ],
+   "what_hinders": [
+    "The video quality is somewhat low, making it difficult to see the footwork clearly at times."
+   ],
+   "evidence": [
+    {
+     "start_s": 122,
+     "end_s": 130,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the basic step, moving her feet in a rhythmic pattern.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 444,
+     "end_s": 452,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'passo zoppo', showing the limping motion.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -617,6 +711,6 @@
   "polished": false,
   "file": "episodes/tarantella.json"
  },
- "fingerprint": "407289fa39e05b2e",
- "updated": "2026-12-12"
+ "fingerprint": "08bc68357673c45e",
+ "updated": "2026-12-16"
 }

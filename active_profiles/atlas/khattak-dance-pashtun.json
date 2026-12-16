@@ -1,0 +1,165 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Metal swords",
+          "Swords in mouth",
+          "Exhaustion-level intensity"
+        ],
+        "counts": "Simplified 4-count rhythm.",
+        "duration_minutes": "3",
+        "game_version": "A 'follow the leader' circle game using wooden sticks or handkerchiefs."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Spins",
+          "Twirling on toes",
+          "Weighted swords",
+          "Rapid head movements"
+        ],
+        "counts": "4-count strides instead of the rapid 5-step routine.",
+        "seated_version": "Perform the arm parries and air thrusts with handkerchiefs instead of swords while seated.",
+        "standing_version": "Slow-motion strides and arm extensions without the high-speed spins.",
+        "tempo_and_range": "Reduce tempo by 50%; limit arm movements to shoulder height."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Wielding one to three swords; arms used for air thrusts, parries, and crossing swords over the back",
+      "difficulty": "advanced",
+      "footwork": "Exaggerated forward and backward strides; continuous twirling on toes during the finale",
+      "formation_and_space": "Circular formation around a central fire or lanterns; can involve up to 40 men",
+      "hips_and_torso": "Agile and athletic; torso must remain stable during high-speed spins",
+      "levels_and_jumps": "Acrobatic feats and leaping",
+      "partnering": "None; dancers synchronize as a group or perform solo turns",
+      "posture": "Upright and heroic, with elbows held outward when swords are crossed over the back",
+      "signature_moves": [
+        {
+          "description": "A single dancer swings two swords in the air while holding a third in his mouth",
+          "name": "Braghoni"
+        },
+        {
+          "description": "A circular warm-up movement resembling a bangle from above",
+          "name": "Bangrai"
+        }
+      ],
+      "tempo_feel": "Very quick and athletic; faster than other Attan variants",
+      "what_to_avoid": "Avoid losing synchronization during the full spins; ensure safe clearance for sword arcs"
+    },
+    "music_profile": {
+      "instruments": [
+        "Dhol (drum)",
+        "Surnai (pipe/clarion)",
+        "Sticks (for drumming)"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "martial",
+        "heroic",
+        "energetic",
+        "fierce"
+      ],
+      "musical_form": "Introductory slow irregular beat followed by a rapidly accelerating main section",
+      "reference_recordings": [],
+      "rhythm_pattern": "Fast and rhythmic, starting with irregular dhol beats and transitioning to rapid, synchronized pulses",
+      "sound_description": "The sound is dominated by the sharp, driving cracks of drumsticks on the dhol and the high-pitched, wailing melody of the surnai pipe. It begins with an atmospheric, irregular drumming that quickly tightens into a relentless, fast-paced rhythm designed to drive the dancers into a spinning frenzy.",
+      "tempo_bpm": "Uptempo (exact BPM not described in sources)",
+      "vocal_style": "High-pitched singing called 'Takkay'"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Exaggerated forward stride with sword parry",
+        "Exaggerated backward stride with air thrust",
+        "Half-spin in place with swords crossed over back",
+        "Full synchronized spin with elbows outward",
+        "Continuous twirling on toes (finale)"
+      ],
+      "formation": "Large circle around a central point (fire or lanterns)",
+      "level_notes": "Requires significant upper body strength to manage 1.5kg swords while spinning.",
+      "rhythm": "Uptempo and fast, driven by stick-beaten drums"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "6ba687b4eabbacc18404778566deb4b05e08ad694ba742b6391452700c4b17f1",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What is the specific rhythmic meter used by the dhol players for the Khattak style? Evidence needed: https://en.wikipedia.org/wiki/Khattak_dance"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific foot placements for the 12 individual steps mentioned in the sources? Evidence needed: https://en.wikipedia.org/wiki/Khattak_dance"
+    ]
+  },
+  "id": "atlas:khattak-dance-pashtun",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Khattak Dance",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "aa97c13b7022e728",
+      "next_evidence": "https://en.wikipedia.org/wiki/Khattak_dance",
+      "question": "What are the specific foot placements for the 12 individual steps mentioned in the sources?",
+      "source": "https://en.wikipedia.org/wiki/Khattak_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources mention 12 steps but only describe the general 5-step routine and a few variants; precise footwork is needed for teaching."
+    },
+    {
+      "domain": "research",
+      "id": "608aad54e4b74b78",
+      "next_evidence": "https://en.wikipedia.org/wiki/Khattak_dance",
+      "question": "What is the specific rhythmic meter used by the dhol players for the Khattak style?",
+      "source": "https://en.wikipedia.org/wiki/Khattak_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "To recreate the music accurately, the time signature and specific stick-drumming patterns must be identified."
+    }
+  ],
+  "research_file": "research_results/khattak-dance-pashtun.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "khattak-dance-pashtun",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Khattak_dance",
+    "https://www.wikidata.org/wiki/Q6400963",
+    "https://archive.org/details/NPTG19281005"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

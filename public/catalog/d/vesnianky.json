@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "vesnianky",
  "name": "Vesnianky",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "UA"
@@ -352,20 +352,157 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
-   "rhythm": "performance",
-   "study_video": "performance"
+   "footwork_counts": "lesson",
+   "rhythm": "lesson",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "O4wgduA9cSM",
+   "url": "https://www.youtube.com/watch?v=O4wgduA9cSM",
+   "title": "Vesnianka - Ukrainian dance children's lessons, St.Volodymyr Church hall 404 Bathurst, Toronto 1994",
+   "channel": "Kurelech Media",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates and explains the basic steps of the dance."
+    },
+    {
+     "t": "0:12",
+     "seconds": 12,
+     "segment": "slow_practice",
+     "note": "The students practice the steps at a slower tempo with the teacher's guidance."
+    },
+    {
+     "t": "0:45",
+     "seconds": 45,
+     "segment": "breakdown",
+     "note": "The teacher introduces a new step and explains the technique."
+    },
+    {
+     "t": "1:53",
+     "seconds": 113,
+     "segment": "slow_practice",
+     "note": "The students practice the new step with the teacher's guidance."
+    },
+    {
+     "t": "2:42",
+     "seconds": 162,
+     "segment": "breakdown",
+     "note": "The teacher explains the arm movements and the overall structure of the dance."
+    },
+    {
+     "t": "3:43",
+     "seconds": 223,
+     "segment": "music_practice",
+     "note": "The students practice the dance with music, incorporating all the steps and arm movements."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic step",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "A simple step involving weight transfer and leg movement."
+    },
+    {
+     "name": "Arm movements",
+     "counts": "1-2-3-4",
+     "description": "Coordinated arm movements that accompany the steps."
+    }
+   ],
+   "cues": [
+    "Point your toe",
+    "Hands on your waist",
+    "Keep your legs straight",
+    "Very good"
+   ],
+   "common_mistakes": [
+    "Not keeping legs straight",
+    "Not pointing toes"
+   ],
+   "teacher_style": "The teacher leads the class by demonstrating the steps while counting aloud and providing verbal corrections. She maintains a supportive and encouraging tone, often praising the students for their efforts.",
+   "distinctive_method": "The teacher uses a combination of verbal cues, physical demonstration, and repetitive practice to teach the dance steps.",
+   "what_works": [
+    "The teacher's clear demonstrations and verbal cues make the steps easy to follow.",
+    "The repetitive nature of the practice helps the students internalize the movements."
+   ],
+   "what_hinders": [
+    "The large number of students can make it difficult for the teacher to provide individual feedback."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher demonstrates the basic step while counting aloud, and the students follow along.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 45,
+     "end_s": 55,
+     "topic": "teaching",
+     "observation": "The teacher explains the technique for a new step, emphasizing the importance of keeping the legs straight.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 115,
+     "end_s": 125,
+     "topic": "teaching",
+     "observation": "The teacher demonstrates the new step and provides verbal cues to the students.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 242,
+     "end_s": 252,
+     "topic": "teaching",
+     "observation": "The teacher explains the arm movements and demonstrates how they coordinate with the steps.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 343,
+     "end_s": 353,
+     "topic": "movement",
+     "observation": "The students practice the dance with music, incorporating all the steps and arm movements.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 435,
+     "end_s": 445,
+     "topic": "teaching",
+     "observation": "The teacher provides final instructions and encouragement to the students.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "4uwBvpkB_JM",
@@ -426,6 +563,6 @@
   "polished": false,
   "file": "episodes/vesnianky.json"
  },
- "fingerprint": "ce456e8a6ffa7c41",
- "updated": "2026-12-13"
+ "fingerprint": "e40ea29352000cdb",
+ "updated": "2026-12-16"
 }

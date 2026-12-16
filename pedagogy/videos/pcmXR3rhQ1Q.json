@@ -89,5 +89,80 @@
   ],
   "distinctive_method": "Teaching dance to young children in a preschool classroom environment using call-and-response style verbal prompts."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-16T22:03:48Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": true,
+    "counting": "1-2-3-4",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "feet out of frame",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4",
+    "steps": [
+     {
+      "t": "0:19",
+      "name": "Arm movement",
+      "counts": "1-2-3-4",
+      "feet": "Feet are planted, knees slightly bent",
+      "body": "Arms move up and down in a rhythmic motion, alternating sides"
+     },
+     {
+      "t": "0:30",
+      "name": "Side-to-side movement",
+      "counts": "1-2-3-4",
+      "feet": "Feet step side-to-side",
+      "body": "Arms are held out to the sides, moving with the steps"
+     },
+     {
+      "t": "0:42",
+      "name": "Hand movement",
+      "counts": "1-2-3-4",
+      "feet": "Feet are planted",
+      "body": "Hands move in a circular motion in front of the body"
+     },
+     {
+      "t": "1:13",
+      "name": "Step and turn",
+      "counts": "1-2-3-4",
+      "feet": "Feet step and turn",
+      "body": "Arms move with the turn"
+     },
+     {
+      "t": "1:58",
+      "name": "Up and down movement",
+      "counts": "1-2-3-4",
+      "feet": "Feet move up and down",
+      "body": "Arms move up and down"
+     },
+     {
+      "t": "2:15",
+      "name": "Hand movement",
+      "counts": "1-2-3-4",
+      "feet": "Feet are planted",
+      "body": "Hands move in a circular motion in front of the body"
+     }
+    ],
+    "pattern": "The dance consists of a series of simple, repetitive steps that are performed in a sequence.",
+    "cannot_tell": "The specific names of the steps are not provided, and the language used by the teacher is not understood.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.0
+ }
 }

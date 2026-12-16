@@ -1,13 +1,89 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Rigid formal posture requirements"
+        ],
+        "counts": "Simple 1-2-3-4 slow walking counts.",
+        "duration_minutes": "3",
+        "game_version": "Turn the performance into a character-acting game where children imitate the slow, funny walking habits of grandparents."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid directional changes",
+          "Deep knee bends"
+        ],
+        "counts": "Slow 1-2 step counts matching the steady drum rhythm.",
+        "seated_version": "Performers execute the exaggerated arm, torso, and facial gestures depicting middle age while seated safely in a chair.",
+        "standing_version": "Perform the slow stepping patterns while holding onto a supportive chair back or rail.",
+        "tempo_and_range": "Maintain the original slow tempo while keeping arm movements within a comfortable range of motion."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Performed as an individual solo dance, having evolved from an earlier group dance format.",
+          "source": "https://en.wikipedia.org/wiki/Abayi"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Exaggerated gestures used for comedic effect; specific hand positions not described in sources.",
+      "difficulty": "beginner",
+      "footwork": "Slow steps matching the deliberate tempo; detailed footwork counts not described in sources.",
+      "formation_and_space": "Individual solo dance space; historically performed in groups.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Low impact slow ground-level movement without jumps.",
+      "partnering": "None (individual solo dance).",
+      "posture": "Exaggerated humorous posture depicting middle age; detailed alignment not described in sources.",
+      "signature_moves": [
+        {
+          "description": "Humorous, exaggerated physical gestures illustrating the mannerisms of middle age.",
+          "name": "Middle-age exaggeration"
+        }
+      ],
+      "tempo_feel": "Slow and deliberate.",
+      "what_to_avoid": "Avoid fast tempo or aggressive athletic movements that detract from the slow, humorous characterization."
+    },
+    "music_profile": {
+      "instruments": [
+        "tar",
+        "kamancha",
+        "saz",
+        "daf"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "humorous",
+        "exaggerated",
+        "entertaining",
+        "measured"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "The music features melody composed by Shaki musicians, driven by the rhythmic framing of the daf alongside the melodic interplay of the tar, saz, and kamancha at a slow, measured tempo suitable for comedic pantomime.",
+      "tempo_bpm": "slow tempo",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Adopt an exaggerated, humorous posture appropriate for portraying middle age.",
+        "Execute slow, deliberate steps matched to the measured tempo of the tar and daf.",
+        "Incorporate theatrical body gestures that exaggerate middle-aged movement mannerisms."
+      ],
+      "formation": "Individual solo (formerly group formation)",
+      "level_notes": "Accessible to middle-aged adult beginners due to its slow tempo and emphasis on expressive comic gesture over technical jumps.",
+      "rhythm": "Slow tempo"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "89524503e31d39842d69e9ff1c3281c6f569179bae12b317385c5842400dd50b",
+  "fingerprint": "23e2d815c6a5bf709f920c1434fabf9ea10917329826bca8e25de07d30ce53b6",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +91,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, prerequisites",
+      "Investigate: Which specific historical Shaki composers wrote the melody of Abayı, and does a standardized musical notation score exist? Evidence needed: Sheet music publications or historical musicological studies from the Azerbaijan National Library."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +110,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific footwork patterns and torso movements distinguish Abayı from other slow Azerbaijani solo dances like Agir Karadagi? Evidence needed: Archival film footage or instructional videos of master dancers from Shaki performing Abayı."
     ]
   },
   "id": "atlas:abay",
@@ -45,8 +122,27 @@
   ],
   "music_options": [],
   "name": "Abayı",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "b2d82ad4f9b69b8d",
+      "next_evidence": "Archival film footage or instructional videos of master dancers from Shaki performing Abayı.",
+      "question": "What specific footwork patterns and torso movements distinguish Abayı from other slow Azerbaijani solo dances like Agir Karadagi?",
+      "source": "https://en.wikipedia.org/wiki/Abayi",
+      "status": "candidate_unreviewed",
+      "why_needed": "The provided sources describe the tempo as slow and gestures as funny and exaggerated, but lack footwork count breakdowns necessary for precise interactive motion capture analysis."
+    },
+    {
+      "domain": "research",
+      "id": "1d39c73ab22b2552",
+      "next_evidence": "Sheet music publications or historical musicological studies from the Azerbaijan National Library.",
+      "question": "Which specific historical Shaki composers wrote the melody of Abayı, and does a standardized musical notation score exist?",
+      "source": "https://en.wikipedia.org/wiki/Abayi",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source attributes the melody generically to 'Shaki composers' without naming individuals or providing exact musical scores."
+    }
+  ],
+  "research_file": "research_results/abay.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +154,7 @@
   "slug": "abay",
   "sources": [
     "https://en.wikipedia.org/wiki/Abayi",
-    "https://en.wikipedia.org/wiki/Azerbaijani_dances"
+    "https://www.wikidata.org/wiki/Q4663610"
   ],
   "state": "researching",
   "video_evidence": []

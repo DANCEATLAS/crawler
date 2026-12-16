@@ -221,60 +221,162 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
+  "have": 11,
   "of": 15,
   "missing": [
    {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
     "key": "arms",
     "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
    },
    {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
+   "lesson_plan": "lesson",
+   "mistakes": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "atMcYW6bBjE",
+   "url": "https://www.youtube.com/watch?v=atMcYW6bBjE",
+   "title": "FLORY Z Florazalo donne DES COURS DE MAPOUKA DÉCALÉ",
+   "channel": "Flory Z ",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "French",
+   "counting_scheme": "1-2-3-4 / devant-derrière",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "breakdown",
+     "note": "Demonstrating first step with arm swings"
+    },
+    {
+     "t": "0:14",
+     "seconds": 14,
+     "segment": "music_practice",
+     "note": "Practicing first step with music playback"
+    },
+    {
+     "t": "1:15",
+     "seconds": 75,
+     "segment": "breakdown",
+     "note": "Introducing second step breakdown"
+    },
+    {
+     "t": "3:11",
+     "seconds": 191,
+     "segment": "breakdown",
+     "note": "Detailed breakdown of base footwork"
+    },
+    {
+     "t": "4:04",
+     "seconds": 244,
+     "segment": "music_practice",
+     "note": "Practicing hip movements with music"
+    },
+    {
+     "t": "4:48",
+     "seconds": 288,
+     "segment": "breakdown",
+     "note": "Reviewing previous steps and introducing the third step"
+    },
+    {
+     "t": "5:12",
+     "seconds": 312,
+     "segment": "breakdown",
+     "note": "Demonstrating hip bounce from the back position"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Premier pas",
+     "counts": "devant derrière",
+     "description": "Step forward and back with arm swings and hip movement."
+    },
+    {
+     "name": "Deuxième pas",
+     "counts": "tac tac tac",
+     "description": "Side-to-side or rotating hip movement with foot articulation."
+    },
+    {
+     "name": "Pas de base débutante",
+     "counts": "devant derrière",
+     "description": "Basic stance with bent knees, wide legs, and hip bouncing."
+    }
+   ],
+   "cues": [
+    "en pas de base",
+    "devant derrière",
+    "rotation"
+   ],
+   "images": [
+    "comme si vous sautiez"
+   ],
+   "common_mistakes": [
+    "letting the legs move when they should stay still"
+   ],
+   "teacher_style": "The instructor breaks down Mapouka movements step-by-step with clear counting and verbal guidance. She demonstrates foundational footwork and hip rotations before combining them with music.",
+   "distinctive_method": "Breaking down traditional high-energy hip isolation dances into structured beginner steps with verbal positioning cues.",
+   "what_works": [
+    "breaking down the movement into slow repetitions",
+    "demonstrating from both front and back views"
+   ],
+   "what_hinders": [
+    "stopping to operate the music player manually"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 5,
+     "topic": "movement",
+     "observation": "Instructor demonstrates side hip movement facing forward with arm coordination",
+     "viewpoint": "front mirrored",
+     "cannot_infer": "exact weight distribution on feet",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 420,
+     "end_s": 430,
+     "topic": "movement",
+     "observation": "Instructor demonstrates hip bouncing facing away from the camera",
+     "viewpoint": "back unmirrored",
+     "cannot_infer": "precise muscle contraction in lower back",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 10,
+  "gaps": 9,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/mapouka.json"
  },
- "fingerprint": "f6a6e23271cf5db3",
- "updated": "2026-12-15"
+ "fingerprint": "0bc045439a93abd5",
+ "updated": "2026-12-16"
 }

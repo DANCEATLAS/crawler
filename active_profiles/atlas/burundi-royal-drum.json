@@ -1,13 +1,91 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Positioning in a semicircle and executing the basic amashako continuous drumming pattern.",
+          "source": "https://fr.wikipedia.org/wiki/Danse_rituelle_au_tambour_royal"
+        },
+        {
+          "description": "Rotating to the central inkiranya drum to lead variations while executing athletic movements.",
+          "source": "https://fr.wikipedia.org/wiki/Danse_rituelle_au_tambour_royal"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "High physical stamina for continuous drumming and explosive leaping.",
+          "source": "https://ich.unesco.org/en/RL/00989"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Group ensemble in a semicircle with alternating lead soloists at the central drum.",
+          "source": "https://ich.unesco.org/en/RL/00989"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Powerful drum-stick strikes combined with broad, codified arm gestures and dramatic posture holding",
+      "difficulty": "advanced",
+      "footwork": "Dynamic athletic strides, sudden direction changes towards the center drum, high vertical leaps",
+      "formation_and_space": "Semicircular arrangement surrounding a central drum arena",
+      "hips_and_torso": "Engaged core allowing full torso extension during high jumps and rhythmic drum hits",
+      "levels_and_jumps": "Frequent explosive high leaps and dynamic level shifts from standing to striking posture",
+      "partnering": "Group ensemble coordination with sequential solo rotations to the center drum",
+      "posture": "Grounded, upright, athletic posture ready for explosive leaping and heavy drum striking",
+      "signature_moves": [
+        {
+          "description": "Stepping out of the outer ring into the center to take over leadership of the main drum while dancing",
+          "name": "Inkiranya solo rotation"
+        },
+        {
+          "description": "High vertical jump performed directly over or beside the central drum while striking a rhythm",
+          "name": "Vertical ritual leap"
+        }
+      ],
+      "tempo_feel": "Driving, driving polyrhythmic push with high energetic leaps",
+      "what_to_avoid": "Avoid breaking the semicircular spatial line; maintain strict respect for traditional gender role regulations during official performances."
+    },
+    "music_profile": {
+      "instruments": [
+        "Inkiranya (central drum)",
+        "Amashako (left baseline drums)",
+        "Ibishikiso (right cadence drums)"
+      ],
+      "meter": "Polyrhythmic / compound meter",
+      "mood_keywords": [
+        "majestic",
+        "powerful",
+        "sacred",
+        "energetic",
+        "triumphant"
+      ],
+      "musical_form": "Semicircular polyrhythmic percussion ensemble with alternating soloists at the central drum",
+      "reference_recordings": [],
+      "rhythm_pattern": "Continuous steady base beat by amashako drums supporting accent patterns and lead cadences from inkiranya and ibishikiso drums",
+      "sound_description": "A resonant acoustic wall of deep wooden bass drums providing a steady continuous pulse, layered with sharp, accented solo drum beats, vocal declamations of heroic poetry, and energetic vocal responses.",
+      "tempo_bpm": "110-140",
+      "vocal_style": "Heroic poetry declamation, call-and-response singing, and dynamic vocal shouts"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Maintain a wide, grounded stance while striking the continuous amashako rhythm beat",
+        "Step forward from the outer semicircular line to approach the central inkiranya drum",
+        "Execute vertical athletic leaps above the central drum while maintaining percussion strike timing",
+        "Recite vocal calls and heroic poetry while performing codified arm gestures"
+      ],
+      "formation": "Semicircle of at least twelve drums with one central lead drum",
+      "level_notes": "Requires high physical conditioning, jumping ability, precise striking control, and vocal mastery.",
+      "rhythm": "Polyrhythmic ensemble pattern led by central inkiranya drum with continuous amashako base"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "9345ba9e554b6ef580b1190e0f4323987620ae371a50ba16329cbe6644d3332d",
+  "fingerprint": "4af8b037846d89641df9f1ef6f8ff3b1d514e861561e0331dd569335d6267116",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +93,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: feedback_rules",
+      "Investigate: What are the exact Kirundi technical terms for the athletic jump variations performed around the inkiranya? Evidence needed: Ethnochoreological documentation from Burundian drum sanctuaries."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +121,18 @@
   ],
   "music_options": [],
   "name": "Ritual Dance of the Royal Drum",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "59697bebcfee76db",
+      "next_evidence": "Ethnochoreological documentation from Burundian drum sanctuaries.",
+      "question": "What are the exact Kirundi technical terms for the athletic jump variations performed around the inkiranya?",
+      "source": "https://ich.unesco.org/en/RL/00989",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate pedagogical names for the signature leaps in the movement profile."
+    }
+  ],
+  "research_file": "research_results/burundi-royal-drum.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +143,12 @@
   },
   "slug": "burundi-royal-drum",
   "sources": [
-    "https://ich.unesco.org/en/RL/ritual-dance-of-the-royal-drum-00989",
-    "https://en.wikipedia.org/wiki/Ritual_dance_of_the_royal_drum"
+    "https://en.wikipedia.org/wiki/Ritual_dance_of_the_royal_drum",
+    "https://www.wikidata.org/wiki/Q96213183",
+    "https://fr.wikipedia.org/wiki/Danse_rituelle_au_tambour_royal",
+    "https://it.wikipedia.org/wiki/Danza_rituale_dei_tamburi_reali",
+    "https://ich.unesco.org/en/RL/00989"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

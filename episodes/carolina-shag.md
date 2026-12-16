@@ -325,7 +325,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-and-2-3-and-4-5-6
 Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full; repetitions per step: about 2
-Cues: one and two; three and four; rock step; step touch; keep your knees flexible not stiff; weight forward on the balls of your feet; start a new step on count 1; left-right-left; right-left-right; rock-step; forward-forward-back; back-stay-stay
+Cues: keep your knees flexible not stiff; weight forward on the balls of your feet; start a new step on count 1; one and two; three and four; rock step; step touch; left-right-left; right-left-right; rock-step; forward-forward-back; back-stay-stay
 Common mistakes the studied teachers name: bouncing hands up and down; getting the partner out of alignment and balance during turns; not maintaining tension; hand placement too low
 
 Sources (2): https://en.wikipedia.org/wiki/Carolina_shag; https://www.wikidata.org/wiki/Q5044924

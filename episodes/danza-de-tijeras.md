@@ -113,9 +113,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 73 tutorial(s) of the ritual-sacred family studied · videos studied: 73
-Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: deong-ttakki-deongtta-eolssu; 1-2-3-4; uno dos; dong-gi-dong; dong-dong-dong; dong-ta-dong; loosen those hips; connect with the earth; knees have to be bent; arms and your hands are free; satu dua tiga empat; always smile
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3
+Demonstration: views used by most teachers: front; tempo progression: slow → full
+Cues: primer movimiento; segundo movimiento; tercer movimiento
 
 Sources (5): https://en.wikipedia.org/wiki/Danza_de_tijeras; https://www.wikidata.org/wiki/Q5221455; https://es.wikipedia.org/wiki/Danza_de_las_tijeras; https://fr.wikipedia.org/wiki/Danza_de_las_tijeras; https://pt.wikipedia.org/wiki/Dança_das_tesouras

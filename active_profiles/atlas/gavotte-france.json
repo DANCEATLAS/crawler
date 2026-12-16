@@ -1,0 +1,178 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex Baroque arm positions",
+          "Extended dancing on toes"
+        ],
+        "counts": "Simple 'hop-step-step-jump' vocal cues.",
+        "duration_minutes": "3",
+        "game_version": "The 'Kissing Circle' (replaced by a high-five or flower pass) where one couple dances in the middle."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "Caprioles",
+          "Rapid weight shifts"
+        ],
+        "counts": "Strict 1-2-3-4 counts without the 'and' subdivisions.",
+        "seated_version": "Perform the 1-2-3-4 foot taps while seated, focusing on the rhythmic upbeat with hand claps.",
+        "standing_version": "Execute the double steps without the 'petit saut' (hops) to maintain balance.",
+        "tempo_and_range": "Reduce tempo to a slow walk; limit leg extensions to low levels."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "In folk versions, dancers link pinky fingers or hold arms; in court, graceful presentation of hands or flowers.",
+      "difficulty": "intermediate",
+      "footwork": "Small springs and steps on the toes (pointe).",
+      "formation_and_space": "Can be a long chain (open chain), a closed circle, or a formal ballroom square for four couples.",
+      "hips_and_torso": "Stable and vertical; movement is concentrated in the legs and feet.",
+      "levels_and_jumps": "Small springs (petit saut) and the 'capriole' (a leap with an entrechat).",
+      "partnering": "Couples may dance alone in the center of a circle; in later versions, couples face each other.",
+      "posture": "Upright and noble; in the Baroque style, 'compassed and pensive'.",
+      "signature_moves": [
+        {
+          "description": "A hop on one foot while the other extends, followed by two steps on the toes.",
+          "name": "Contretemps de gavotte"
+        },
+        {
+          "description": "A jumping movement ending with feet together in a closed position.",
+          "name": "Assemblé"
+        }
+      ],
+      "tempo_feel": "Moderate and steady, contrasting with the shuffling minuet.",
+      "what_to_avoid": "Avoid syncopation (unlike the Bourrée) and maintain the half-measure upbeat timing."
+    },
+    "music_profile": {
+      "instruments": [
+        "Harpsichord",
+        "Violin",
+        "Biniou (bagpipe)",
+        "Bombarde",
+        "Lute"
+      ],
+      "meter": "2/2 or 4/4",
+      "mood_keywords": [
+        "stately",
+        "noble",
+        "cheerful",
+        "moderate"
+      ],
+      "musical_form": "Binary (AABB) or Rondeau (ABACA).",
+      "reference_recordings": [
+        {
+          "artist": "J.S. Bach",
+          "title": "Gavotte en Rondeau from Partita No. 3"
+        },
+        {
+          "artist": "Jean-Philippe Rameau",
+          "title": "Gavotte Variée in A minor"
+        }
+      ],
+      "rhythm_pattern": "Two quarter-note upbeat leading to a strong downbeat.",
+      "sound_description": "A moderate, steady duple pulse characterized by a half-bar lead-in. It often features a 'musette' section with a persistent drone imitating bagpipes.",
+      "tempo_bpm": "72",
+      "vocal_style": "Often accompanied by a solo singer or group in folk traditions."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Contretemps: Hop on the supporting leg while extending the free leg forward.",
+        "Step forward on the toes (pointe).",
+        "Step forward again on the toes.",
+        "Assemblé: Jump and land with both feet together in a closed position."
+      ],
+      "formation": "Line, circle, or couple-facing-couple.",
+      "level_notes": "Requires precise timing for the upbeat and light, controlled jumps.",
+      "rhythm": "Duple meter (2/2 or 4/4) with a half-measure upbeat."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "eecc03f6fc332c46c4945112fd62e1286b0d2722760fccceeea08e27f47fba59",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific hand-linking protocols for the different Breton 'terroirs' (Aven vs. Montagnes)? Evidence needed: https://fr.wikipedia.org/wiki/Gavotte_(danse)"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How do the 'little springs' of the Renaissance version differ in height from the Baroque 'contretemps'? Evidence needed: https://en.wikipedia.org/wiki/Gavotte"
+    ]
+  },
+  "id": "atlas:gavotte-france",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Gavotte",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "d140d4b4c4080875",
+      "next_evidence": "https://en.wikipedia.org/wiki/Gavotte",
+      "question": "How do the 'little springs' of the Renaissance version differ in height from the Baroque 'contretemps'?",
+      "source": "https://en.wikipedia.org/wiki/Gavotte",
+      "status": "candidate_unreviewed",
+      "why_needed": "To accurately teach the stylistic shift from rustic folk to courtly refinement."
+    },
+    {
+      "domain": "research",
+      "id": "bec71ba15047b4ef",
+      "next_evidence": "https://fr.wikipedia.org/wiki/Gavotte_(danse)",
+      "question": "What are the specific hand-linking protocols for the different Breton 'terroirs' (Aven vs. Montagnes)?",
+      "source": "https://fr.wikipedia.org/wiki/Gavotte_(danse)",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources mention variants but not the specific physical connection methods for each."
+    }
+  ],
+  "research_file": "research_results/gavotte-france.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "gavotte-france",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gavotte",
+    "https://www.wikidata.org/wiki/Q215742",
+    "https://fr.wikipedia.org/wiki/Gavotte_(danse)",
+    "https://es.wikipedia.org/wiki/Gavota",
+    "https://de.wikipedia.org/wiki/Gavotte",
+    "https://it.wikipedia.org/wiki/Gavotta",
+    "https://archive.org/details/danceman056",
+    "https://archive.org/details/danceman085",
+    "https://archive.org/details/danceindexunse_17"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

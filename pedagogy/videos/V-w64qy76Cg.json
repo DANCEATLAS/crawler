@@ -131,5 +131,49 @@
   ],
   "distinctive_method": "Breaking the dance into two distinct components (traveling steps and ground taps) before merging them together."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-16T22:01:59Z",
+  "window": {
+   "start_s": 129,
+   "end_s": 609,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5",
+    "steps": [
+     {
+      "t": "2:31",
+      "name": "step right, step left, step right, step left, touch right",
+      "counts": "1-2-3-4-5",
+      "feet": "right foot forward, left foot forward, right foot forward, left foot forward, right foot touches the floor",
+      "body": "arms are bent at the elbows, hands at shoulder height, palms facing forward"
+     },
+     {
+      "t": "3:00",
+      "name": "step right, step left, step right",
+      "counts": "1-2-3",
+      "feet": "right foot forward, left foot forward, right foot forward",
+      "body": "arms are bent at the elbows, hands at shoulder height, palms facing forward"
+     },
+     {
+      "t": "3:47",
+      "name": "step left, step right",
+      "counts": "1-2",
+      "feet": "left foot steps back, right foot steps back",
+      "body": "arms are bent at the elbows, hands at shoulder height, palms facing forward"
+     }
+    ],
+    "pattern": "The dance is a sequence of three steps, repeated in a continuous loop.",
+    "cannot_tell": "The speed of the music is not specified, and the language is English.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "one_reading"
+ }
 }

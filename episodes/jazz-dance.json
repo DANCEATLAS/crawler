@@ -2,7 +2,7 @@
  "slug": "jazz-dance",
  "name": "Jazz dance",
  "pack_version": "e2",
- "built_at": "2026-12-16T07:15:26Z",
+ "built_at": "2026-12-16T22:32:05Z",
  "researched_at": "2026-11-09T20:54:18Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -279,7 +279,7 @@
       "Drill: Shimmy shoulder alternations"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -428,7 +428,7 @@
       "Drill: Contractions and releases"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -579,7 +579,7 @@
       "Drill: Dynamic floor work"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -833,26 +833,30 @@
   "counting": "5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: full"
+   "views used by most teachers: front, back",
+   "tempo progression: slow → full",
+   "repetitions per step: about 4"
   ],
   "cues": [
+   "step together step",
+   "brush the foot",
+   "arms open close in a circle",
    "straight down",
    "straight back up",
    "find length in your spine",
    "squeeze through your glute muscles",
-   "step together step",
-   "brush the foot",
-   "arms open close in a circle",
+   "lift up",
+   "keep going",
    "don't forget to breathe",
-   "drop your shoulders",
-   "keep a flat back"
+   "slow it down",
+   "hold it there"
   ],
   "common_mistakes": [
    "pitching forward during a sumo squat",
    "leaning back during a sumo squat",
    "crunched up back during a pyramid stretch",
-   "rounding over instead of keeping a flat back during stretches"
+   "rounding the back during a stretch",
+   "opening up to the side during a lunge"
   ],
   "segment_order": [
    "intro",
@@ -861,26 +865,6 @@
    "recap"
   ],
   "steps_as_taught": [
-   {
-    "name": "Jumping Jacks",
-    "counts": "4-3-2-1",
-    "description": "A full-body exercise involving jumping with legs apart and arms overhead."
-   },
-   {
-    "name": "Plié",
-    "counts": "4-3-2-1",
-    "description": "A bending of the knees while keeping the back straight."
-   },
-   {
-    "name": "Sumo Squat",
-    "counts": "4-3-2-1",
-    "description": "A wide-stance squat with knees pointing outward."
-   },
-   {
-    "name": "Runner's Lunge",
-    "counts": "4-3-2-1",
-    "description": "A deep lunge with one leg forward and the other extended back."
-   },
    {
     "name": "Jazz Walks",
     "counts": "null",
@@ -910,6 +894,26 @@
     "name": "Pirouette",
     "counts": "null",
     "description": "Turn on one leg."
+   },
+   {
+    "name": "Battement",
+    "counts": "null",
+    "description": "High kick with straight legs and pointed toes."
+   },
+   {
+    "name": "Lindy",
+    "counts": "null",
+    "description": "Chassé ball change combination."
+   },
+   {
+    "name": "Chassé",
+    "counts": "null",
+    "description": "Gallop step chasing one foot with the other."
+   },
+   {
+    "name": "Jazz Leap",
+    "counts": "null",
+    "description": "Leaping across the room with arms in a high V."
    }
   ]
  },
@@ -927,6 +931,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "2f29739249a3bc5694d47bdffdf125fe5acc443524a815f6e2b3a8650417ca6c",
+ "input_fingerprint": "be509034f00b47e2a5261addb379f207a68b6e9a35fa7a3e2b3a41d77a4947ba",
  "hero_checked": "pass"
 }

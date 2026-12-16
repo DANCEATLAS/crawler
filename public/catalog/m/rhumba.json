@@ -247,11 +247,15 @@
      "teachers": 1
     },
     {
-     "call": "rock replace side",
+     "call": "rock, replace, side",
      "teachers": 1
     },
     {
-     "call": "side replace close",
+     "call": "side, close, side",
+     "teachers": 1
+    },
+    {
+     "call": "side, replace, close",
      "teachers": 1
     },
     {
@@ -270,11 +274,7 @@
    "state": "one witness",
    "value": [
     {
-     "says": "Arm too far behind yourself",
-     "teacher": "Dance Insanity"
-    },
-    {
-     "says": "Arm too behind follower",
+     "says": "taking the arm too far behind yourself",
      "teacher": "Dance Insanity"
     }
    ],
@@ -304,5 +304,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-16"
 }

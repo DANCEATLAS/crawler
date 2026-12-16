@@ -33,6 +33,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Virginia_reel_(dance)",
   "wikidata_qid": "Q7934709",
   "unesco": false,
+  "hero_video_youtube_id": "gnLEnf-6S_U",
+  "video_stack": [
+   {
+    "youtube_id": "gnLEnf-6S_U",
+    "role": "hero",
+    "title": "Virginia Reel",
+    "channel": "Mormon Pioneer Dances",
+    "hd": true
+   },
+   {
+    "youtube_id": "bm09xegxosQ",
+    "role": "rendition",
+    "title": "Virginia Reel Music",
+    "channel": "Matteo Rossini",
+    "hd": false
+   },
+   {
+    "youtube_id": "0JIJj3ZDf9M",
+    "role": "rendition",
+    "title": "The Virginia Reel",
+    "channel": "Historical Belle",
+    "hd": true
+   },
+   {
+    "youtube_id": "7ciPQOvX6J4",
+    "role": "rendition",
+    "title": "How To Dance The Virginia Reel",
+    "channel": "Dancing for Dunces",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -54,6 +85,12 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-16T21:04:06Z",
+   "soft_fail": []
+  },
   "tutorials": [
    {
     "youtube_id": "7ciPQOvX6J4",
@@ -259,7 +296,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 10,
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -273,10 +310,6 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    },
    {
     "key": "picture",
@@ -475,11 +508,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 8,
+  "gaps": 7,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/virginia-reel-dance.json"
  },
- "fingerprint": "36d304e49c49a24d",
- "updated": "2026-12-15"
+ "fingerprint": "c9df330d66448caa",
+ "updated": "2026-12-16"
 }

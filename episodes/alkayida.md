@@ -135,8 +135,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: not jumping into the step
-NARRATION: Teachers of this dance warn against: keeping the double bounce constant
 NARRATION: Teachers of this dance warn against: closing and opening hands instead of crossing them
+NARRATION: Teachers of this dance warn against: keeping the double bounce constant
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -202,8 +202,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: not jumping into the step
-NARRATION: Teachers of this dance warn against: keeping the double bounce constant
 NARRATION: Teachers of this dance warn against: closing and opening hands instead of crossing them
+NARRATION: Teachers of this dance warn against: keeping the double bounce constant
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -268,8 +268,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: not jumping into the step
-NARRATION: Teachers of this dance warn against: keeping the double bounce constant
 NARRATION: Teachers of this dance warn against: closing and opening hands instead of crossing them
+NARRATION: Teachers of this dance warn against: keeping the double bounce constant
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -316,7 +316,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4
 Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 2
-Cues: in-out-in-in; 1-2-3-4; get the groove right; don't forget to bounce; cross open cross cross; close open close close; one two one two three
-Common mistakes the studied teachers name: not jumping into the step; keeping the double bounce constant; closing and opening hands instead of crossing them
+Cues: in-out-in-in; 1-2-3-4; close open close close; one two one two three; get the groove right; don't forget to bounce; cross open cross cross
+Common mistakes the studied teachers name: not jumping into the step; closing and opening hands instead of crossing them; keeping the double bounce constant
 
 Sources (2): https://en.wikipedia.org/wiki/Alkayida; https://www.wikidata.org/wiki/Q16208174

@@ -5,8 +5,8 @@
  "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 3,
-  "one_witness": 14,
+  "held": 2,
+  "one_witness": 15,
   "missing": 12
  },
  "a_first_piece_could_be_asked_for": false,
@@ -252,7 +252,7 @@
      "teachers": 1
     },
     {
-     "call": "Stomp spank step",
+     "call": "Stomp, spank, step",
      "teachers": 1
     },
     {
@@ -268,15 +268,11 @@
    "state": "missing"
   },
   "what_goes_wrong_with_the_music": {
-   "state": "held",
+   "state": "one witness",
    "value": [
     {
      "says": "making steps too big instead of using rhythm",
      "teacher": "Laura Glaess"
-    },
-    {
-     "says": "Falling into the wrong rhythm on the break",
-     "teacher": "Hillary-Marie"
     }
    ],
    "witnesses": [
@@ -305,5 +301,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-16"
 }

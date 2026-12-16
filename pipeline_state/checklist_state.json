@@ -37,15 +37,15 @@
    "day": "2026-12-15"
   },
   {
-   "lines": 1162,
-   "by_hand": 490,
-   "by_the_machine": 15,
-   "questions": 405,
-   "questions_by_the_machine": 39,
-   "ties": 855,
+   "lines": 1191,
+   "by_hand": 498,
+   "by_the_machine": 18,
+   "questions": 436,
+   "questions_by_the_machine": 47,
+   "ties": 894,
    "hold": 12,
    "do_not_fit": 37,
-   "the_owner_said": 132,
+   "the_owner_said": 137,
    "day": "2026-12-16"
   }
  ],
@@ -205,6 +205,7 @@
   "R4": "nothing",
   "R5": "nothing",
   "R5.1": "nothing",
+  "R5.2": "nothing",
   "R6": "nothing",
   "R7": "partial",
   "R7.1": "nothing",
@@ -260,6 +261,7 @@
   "N4": "partial",
   "N9": "partial",
   "N10": "nothing",
+  "N10.1": "partial",
   "N12": "nothing",
   "N11": "partial",
   "F1": "paper",
@@ -269,6 +271,7 @@
   "F1.4": "paper",
   "F1.5": "unknown",
   "F1.6": "unknown",
+  "F1.7": "paper",
   "F2": "nothing",
   "F3": "partial",
   "F4": "paper",
@@ -295,6 +298,9 @@
   "F.watch.why_people_stay": "partial",
   "F.watch.teaching_with_devices": "partial",
   "F.watch.children_and_devices": "nothing",
+  "F.watch.natural_behaviour_with_a_person": "nothing",
+  "F.watch.machines_that_befriend": "nothing",
+  "F.watch.what_dancing_does": "nothing",
   "A5": "partial",
   "A13": "partial",
   "A14": "partial",
@@ -665,14 +671,14 @@
   "A11.19": "unknown",
   "A11.18": "unknown",
   "N.stage.bootstrap": "unknown",
-  "N.stage.health": "partial",
+  "N.stage.health": "nightly",
   "N.stage.audit": "nightly",
   "N.stage.discover": "nightly",
   "N.stage.research": "partial",
   "N.stage.qc": "nightly",
   "N.stage.hero_qc": "partial",
   "N.stage.build": "nightly",
-  "N.stage.teaching": "nightly",
+  "N.stage.teaching": "partial",
   "N.stage.pedagogy": "partial",
   "N.stage.footage": "nightly",
   "N.stage.pictures": "nightly",
@@ -1038,7 +1044,7 @@
   "X.chair.kindergarten_teacher": "partial",
   "X.chair.physiotherapist": "partial",
   "X.chair.older_beginner": "partial",
-  "X.chair.wheelchair_dancer": "nothing",
+  "X.chair.wheelchair_dancer": "partial",
   "X.chair.deaf_learner": "nothing",
   "X.chair.blind_learner": "nothing",
   "X.chair.keeper_of_a_tradition": "nothing",
@@ -1128,6 +1134,7 @@
   "X.hole.J23": "gap",
   "X.hole.J24": "gap",
   "N.rule.18": "unknown",
+  "N.rule.19": "unknown",
   "N.open.41": "gap",
   "T3.4": "nothing",
   "T3.5": "partial",
@@ -1154,21 +1161,27 @@
   "R18": "nothing",
   "K12": "partial",
   "N.stage.for_whom": "partial",
+  "N.stage.choices": "partial",
   "N.hole.J27": "gap",
   "N.open.44": "gap",
   "N1.3": "nothing",
   "N.hole.J28": "gap",
   "N.open.45": "gap",
+  "N.open.46": "gap",
+  "N.open.47": "gap",
   "L12": "nothing",
   "L12.1": "nothing",
   "L12.2": "nothing",
   "L12.3": "nothing",
   "L12.4": "partial",
+  "L12.5": "nothing",
+  "L12.6": "nothing",
   "P2.1": "nothing",
   "P2.2": "partial",
   "P2.3": "nothing",
   "P2.4": "nothing",
   "P2.5": "nothing",
+  "P2.6": "nothing",
   "E5.1": "nothing",
   "B11": "nothing",
   "R19": "nothing",
@@ -1176,6 +1189,8 @@
   "K13": "nothing",
   "N11.3": "partial",
   "X15.19": "paper",
+  "X15.20": "paper",
+  "X15.21": "paper",
   "T.topic.finding_what_a_person_likes_by_showing": "nothing",
   "T.topic.signs_of_interest_in_a_person": "nothing",
   "T.topic.reading_a_feeling_from_a_face": "nothing",
@@ -1197,6 +1212,17 @@
   "T.topic.moving_in_a_heavy_body": "nothing",
   "T.topic.speaking_without_pressure": "nothing",
   "T.topic.one_habit_opens_the_door_to_others": "nothing",
+  "T.topic.dance_and_the_muscles": "nothing",
+  "T.topic.dance_and_the_brain": "nothing",
+  "T.topic.dance_and_good_mood": "nothing",
+  "T.topic.dancing_and_feeling_less_alone": "nothing",
+  "T.topic.moving_in_place_of_a_screen_that_holds": "nothing",
+  "T.topic.a_passion_that_is_good_and_one_that_holds": "nothing",
+  "T.topic.when_moving_itself_becomes_a_compulsion": "nothing",
+  "T.topic.how_a_talk_with_a_machine_is_begun": "nothing",
+  "T.topic.a_machine_that_speaks_first": "nothing",
+  "T.topic.taking_turns_with_a_machine": "nothing",
+  "T.topic.a_figure_that_stays_with_a_person_for_months": "nothing",
   "C1.m1": "unknown",
   "C1.m2": "unknown",
   "C1.m3": "unknown",
@@ -1211,7 +1237,10 @@
   "T6.m1": "unknown",
   "T6.m2": "unknown",
   "C3.m1": "unknown",
-  "L1.2.m1": "unknown"
+  "L1.2.m1": "unknown",
+  "C10.m1": "unknown",
+  "C10.m2": "unknown",
+  "C10.m3": "unknown"
  },
  "moved": [
   {
@@ -3093,6 +3122,230 @@
   {
    "day": "2026-12-16",
    "id": "L1.2.m1",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "R5.2",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "N10.1",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "F1.7",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "F.watch.natural_behaviour_with_a_person",
+   "how": "new",
+   "to": "nothing",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "F.watch.machines_that_befriend",
+   "how": "new",
+   "to": "nothing",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "F.watch.what_dancing_does",
+   "how": "new",
+   "to": "nothing",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "N.stage.health",
+   "how": "better",
+   "from": "partial",
+   "to": "nightly"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "N.stage.teaching",
+   "how": "worse",
+   "from": "nightly",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "X.chair.wheelchair_dancer",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "N.rule.19",
+   "how": "new",
+   "to": "unknown",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "N.stage.choices",
+   "how": "new",
+   "to": "partial",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "N.open.46",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "N.open.47",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "L12.5",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "L12.6",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "P2.6",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "X15.20",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "X15.21",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "T.topic.dance_and_the_muscles",
+   "how": "new",
+   "to": "nothing",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "T.topic.dance_and_the_brain",
+   "how": "new",
+   "to": "nothing",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "T.topic.dance_and_good_mood",
+   "how": "new",
+   "to": "nothing",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "T.topic.dancing_and_feeling_less_alone",
+   "how": "new",
+   "to": "nothing",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "T.topic.moving_in_place_of_a_screen_that_holds",
+   "how": "new",
+   "to": "nothing",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "T.topic.a_passion_that_is_good_and_one_that_holds",
+   "how": "new",
+   "to": "nothing",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "T.topic.when_moving_itself_becomes_a_compulsion",
+   "how": "new",
+   "to": "nothing",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "T.topic.how_a_talk_with_a_machine_is_begun",
+   "how": "new",
+   "to": "nothing",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "T.topic.a_machine_that_speaks_first",
+   "how": "new",
+   "to": "nothing",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "T.topic.taking_turns_with_a_machine",
+   "how": "new",
+   "to": "nothing",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "T.topic.a_figure_that_stays_with_a_person_for_months",
+   "how": "new",
+   "to": "nothing",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "C10.m1",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "C10.m2",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "C10.m3",
    "how": "new",
    "to": "unknown",
    "by": "the machine's proposal"

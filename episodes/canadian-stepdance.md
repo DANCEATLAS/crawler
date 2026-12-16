@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-16 · judge 9.6 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; notable figures; two or more connections; teaching steps written out
+**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic regional folk tradition champion with deep knowledge of Maritime and Ottawa Valley styles.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Feet of Wood and Fiddle Strings: The Story of Canadian Stepdance
 NARRATION: This is Canadian stepdance. 18th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (W4UC0pduttM)
 ON SCREEN: Title card: Canadian stepdance · Canada · 18th century to present
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: Canadian stepdance is normally danced in a small space with limited l
 NARRATION: Percussive sounds are created through a combination of foot movements such as heel taps, toe taps, and shuffles designed to accentuate the music.
 NARRATION: Upper-body postures are typically relaxed but upright, allowing occasional arm movements that flow with the rhythm or hands on hips.
 NARRATION: Watch for Ottawa Valley aggressive step.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (W4UC0pduttM)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Solo percussive stepdance performed in a small space
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -305,7 +305,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Canadian stepdance is performed in small spaces with limited lateral movement. Historically, regional styles like French Canadian and Ottawa Valley stepdance were performed in lumber camps and village settings.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'W4UC0pduttM', 'checked_by_vision_model': True, 'title': '"Gigue de L\'Isle" French-Canadian Stepdance'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Close-up of wooden taps striking small floor space, Fiddler playing lively reel, Upright torso with flowing arms
@@ -315,9 +315,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 339 tutorial(s) of the folk-circle family studied · videos studied: 339
+Source: 364 tutorial(s) of the folk-circle family studied · videos studied: 364
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; let's go; step kick step kick; putar; hop back; un dos tres; 1 2 3 4 5 6; step together step
+Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; 1 2 3 4 5 6; step kick step kick; hop back; un dos tres; let's go; putar; adentro
 
 Sources (2): https://en.wikipedia.org/wiki/Canadian_stepdance; https://www.wikidata.org/wiki/Q5030884

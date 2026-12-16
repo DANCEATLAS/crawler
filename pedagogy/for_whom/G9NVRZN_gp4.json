@@ -1,6 +1,6 @@
 {
  "youtube_id": "G9NVRZN_gp4",
- "version": 2,
+ "version": 3,
  "title": "Pregnancy Dance Cardio Workout | Day 14 - 30 Minute Low Impact Pregnancy Dance Workout!",
  "channel": "Pregnancy and Postpartum TV",
  "seconds": 1800,
@@ -19,11 +19,12 @@
    "reader": "gemini-3.5-flash-lite",
    "proposed": 2,
    "outside_the_stretch": 0,
-   "limits": "This stretch does not show any seated options or alternative low-impact modifications other than keeping movements grounded.",
-   "made_for": "Pregnancy workout challenge, pregnancy dance party workout, safe for all trimesters",
+   "limits": "The stretch shows low-impact cardio dance steps and warm-up movements tailored for pregnancy without floor work or high-intensity jumps.",
+   "made_for": "Pregnancy dance cardio workout",
    "checker": "gemini-3.1-flash-lite",
    "controls": [
     "said elsewhere",
+    "said to anyone",
     "invented"
    ],
    "not_said": 0,
@@ -36,10 +37,10 @@
   {
    "t": "0:09",
    "who": "",
-   "kind": "who_it_is_for",
-   "says": "The teacher tells the learners they do not need any dance experience and assures them that being perfect does not matter.",
-   "cue": "You don't have to have any dance experience",
-   "case": "they have never danced",
+   "kind": "to_begin",
+   "says": "The teacher tells learners they do not need any dance experience to take the class.",
+   "cue": "you don't have to have any dance experience",
+   "case": "These learners have no dance experience.",
    "reader": "gemini-3.5-flash-lite",
    "checker": "gemini-3.1-flash-lite",
    "stretch": 0
@@ -48,9 +49,9 @@
    "t": "0:30",
    "who": "",
    "kind": "safety",
-   "says": "The teacher shows a safety message reminding learners to consult their doctor, listen to their body, and stop if they experience adverse symptoms.",
-   "cue": "Listen to your body and only do movement that feels safe",
-   "case": "their bodies may feel vulnerable",
+   "says": "A safety slide appears reminding learners to consult their doctor, listen to their body, stop if they feel unwell, and prioritize safety.",
+   "cue": "Listen to your body and only do movement that feels safe for",
+   "case": "These learners are pregnant women who need to monitor exertion for safety.",
    "reader": "gemini-3.5-flash-lite",
    "checker": "gemini-3.1-flash-lite",
    "stretch": 0
@@ -60,5 +61,5 @@
  "read_to": 600,
  "speakers": [],
  "people_of_the_craft": [],
- "made_for": "Pregnancy workout challenge, pregnancy dance party workout, safe for all trimesters"
+ "made_for": "Pregnancy dance cardio workout"
 }

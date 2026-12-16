@@ -138,6 +138,24 @@
    "outside_the_stretch": 0,
    "limits": "This stretch of the panel discussion does not show any movement exercises being taught or demonstrated; it is a conversational exchange about career viability, burnout, and financial pressures in movement direction.",
    "on": "2026-12-16"
+  },
+  {
+   "start": 4200,
+   "end": 4763,
+   "status": "read",
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 3,
+   "outside_the_stretch": 0,
+   "limits": "This stretch discusses the psychological support and pastoral roles of movement directors in theatrical productions rather than specific step-by-step dance instructions.",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "invented",
+    "said elsewhere"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-16"
   }
  ],
  "moves": [
@@ -459,12 +477,45 @@
    "reader": "gemini-3.5-flash-lite",
    "checker": "gemini-3.1-flash-lite",
    "stretch": 3000
+  },
+  {
+   "t": "70:13",
+   "who": "",
+   "kind": "other",
+   "says": "In theatrical spaces, drama therapists are sometimes brought in to support actors working with potentially traumatic themes.",
+   "cue": "",
+   "case": "",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 4200
+  },
+  {
+   "t": "71:22",
+   "who": "",
+   "kind": "other",
+   "says": "Movement directors provide support to ensure performers maintain autonomy over a character like Shelley without fully fusing with it.",
+   "cue": "",
+   "case": "Shelley",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 4200
+  },
+  {
+   "t": "74:46",
+   "who": "",
+   "kind": "other",
+   "says": "Rituals are set in motion before and after working on intense scenes to help performers unravel and avoid carrying traumatic experiences away.",
+   "cue": "",
+   "case": "",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 4200
   }
  ],
  "tries": {
   "0": 0
  },
- "read_to": 4200,
+ "read_to": 4763,
  "speakers": [
   {
    "name": "Stella Kanu",

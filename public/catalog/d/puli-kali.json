@@ -459,24 +459,60 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "kOfkFELsKlU",
+   "url": "https://www.youtube.com/watch?v=kOfkFELsKlU",
+   "analysed_on": "2026-12-16",
+   "observation": {
+    "setting": "urban street and preparation area outdoors under roof structures during daytime",
+    "dancers": "group of men and one child in tiger body paint, mixed crowd",
+    "formation_and_space": "processional line walking forward on street, and individuals standing in preparation area",
+    "posture": "upright walking posture, slight forward lean and crouch when performing dance steps",
+    "footwork": "marching and stepping in place to the beat, rapid foot adjustments obscured by low resolution",
+    "arms_and_hands": "arms raised overhead or extended outward, fists clenched or fingers relaxed",
+    "hips_and_torso": "bouncing and undulating belly movement animating painted tiger faces",
+    "partnering": "none",
+    "levels_jumps_turns": "standing level with slight bouncing and hopping",
+    "costume_and_props": "body paint resembling tigers and leopards, green satin shorts/skirts with decorative trim, tiger masks or hats",
+    "cannot_infer": "exact footwork details and precise weight distribution are obscured by camera movement and low resolution",
+    "music_heard": {
+     "instruments": [
+      "percussion instruments including chenda and thakil"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 12,
+      "end_s": 15,
+      "what": "dancers in tiger paint marching in a line on a street while holding arms outward and moving shoulders"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -486,6 +522,6 @@
   "polished": false,
   "file": "episodes/puli-kali.json"
  },
- "fingerprint": "dfb5f7c87e30cd21",
- "updated": "2026-12-15"
+ "fingerprint": "43e490b70b3642ab",
+ "updated": "2026-12-16"
 }

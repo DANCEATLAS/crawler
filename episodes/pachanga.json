@@ -2,7 +2,7 @@
  "slug": "pachanga",
  "name": "pachanga",
  "pack_version": "e2",
- "built_at": "2026-12-16T07:15:27Z",
+ "built_at": "2026-12-16T22:32:06Z",
  "researched_at": "2026-11-19T19:46:22Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -317,8 +317,8 @@
      "narration": [
       "Fully straightening the knees.",
       "Teachers of this dance warn against: having two heels on the ground at the same time",
-      "Teachers of this dance warn against: doing squats instead of small forward and back movements",
-      "Teachers of this dance warn against: making big upper body movements"
+      "Teachers of this dance warn against: doing squats (going down and up)",
+      "Teachers of this dance warn against: making big movements"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -469,8 +469,8 @@
      "narration": [
       "Fully straightening the knees.",
       "Teachers of this dance warn against: having two heels on the ground at the same time",
-      "Teachers of this dance warn against: doing squats instead of small forward and back movements",
-      "Teachers of this dance warn against: making big upper body movements"
+      "Teachers of this dance warn against: doing squats (going down and up)",
+      "Teachers of this dance warn against: making big movements"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -618,8 +618,8 @@
      "narration": [
       "Fully straightening the knees.",
       "Teachers of this dance warn against: having two heels on the ground at the same time",
-      "Teachers of this dance warn against: doing squats instead of small forward and back movements",
-      "Teachers of this dance warn against: making big upper body movements"
+      "Teachers of this dance warn against: doing squats (going down and up)",
+      "Teachers of this dance warn against: making big movements"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -785,9 +785,11 @@
   "cues": [
    "1-2-3-5-6-7-8",
    "back and forward",
-   "and one and three and five and seven",
+   "keep your knees relaxed",
+   "stay on your knees",
+   "don't go down and up",
    "keep your feet together",
-   "relax your knees",
+   "lean slightly forward",
    "bend the knees",
    "change the weight",
    "turn on the heels",
@@ -795,9 +797,9 @@
   ],
   "common_mistakes": [
    "having two heels on the ground at the same time",
-   "doing squats instead of small forward and back movements",
-   "making big upper body movements",
-   "bringing upper body too much back",
+   "doing squats (going down and up)",
+   "making big movements",
+   "bringing the upper body too far back",
    "bending both ankles",
    "turning on the toes instead of the heels",
    "putting the leg too far behind"
@@ -805,9 +807,10 @@
   "segment_order": [
    "intro",
    "context",
-   "full_demo",
+   "count_in",
    "breakdown",
    "slow_practice",
+   "full_demo",
    "layering",
    "music_practice"
   ],
@@ -818,22 +821,9 @@
     "description": "Hinging action in hips and knees with alternating back foot touches on eight."
    },
    {
-    "name": "basic step",
-    "counts": "and-1-and-3-and-5-and-7",
-    "description": "weight shifts from right to left and back, knees bent, feet stay close together; lean slightly forward, keep upper body still, arms relaxed",
-    "t": "0:59"
-   },
-   {
-    "name": "weight shift",
-    "counts": "and-1-and-3-and-5-and-7",
-    "description": "weight shifts from right to left, feet stay close together; hips follow the weight shift",
-    "t": "2:18"
-   },
-   {
-    "name": "footwork",
-    "counts": "and-1-and-3-and-5-and-7",
-    "description": "start with left, open right foot, then left, then right, knees open and close; upper body stays still",
-    "t": "4:37"
+    "name": "basic pachanga step",
+    "counts": "1-3-5-7",
+    "description": "A grounded, knee-bouncing glide with weight transfer from side to side."
    },
    {
     "name": "Bounce",
@@ -873,6 +863,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "5c29eb145c2ac8d7cea66e783902ba4b3240b90e3d9121b790ca4827b4119e76",
+ "input_fingerprint": "1bd89ce447e992040f6a91a45d418fe0135022c6bc86feb95fbab64dadf68dc3",
  "hero_checked": "pass"
 }

@@ -1,0 +1,205 @@
+{
+ "youtube_id": "XnoaUNBycMA",
+ "slug": "pavane",
+ "dance": "Pavane",
+ "title": "Elizabeth Dodd - How to Dance a Tudor Pavan",
+ "channel": "Higham Hall",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-16T21:31:22Z",
+ "url": "https://www.youtube.com/watch?v=XnoaUNBycMA",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher provides step-by-step instructions for historical court dances with verbal counts and directional cues. She breaks down movements into components, offering variations for different spatial constraints and specific bow techniques for men and women.",
+  "language": "en",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:01",
+    "segment": "intro",
+    "note": "Welcome and introduction to the Tudor Pavan part one"
+   },
+   {
+    "t": "0:30",
+    "segment": "breakdown",
+    "note": "Demonstrating the basic sideways steps and forward progression steps"
+   },
+   {
+    "t": "1:21",
+    "segment": "breakdown",
+    "note": "Repeating the full sequence of steps"
+   },
+   {
+    "t": "1:47",
+    "segment": "breakdown",
+    "note": "Teaching spatial variations when running out of space"
+   },
+   {
+    "t": "2:30",
+    "segment": "breakdown",
+    "note": "Explaining the final bow for men and women"
+   }
+  ],
+  "counting_scheme": "1-2-3-close / quick-quick-slow",
+  "cues": [
+   "left",
+   "right",
+   "close",
+   "forward",
+   "back",
+   "sideways"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "putting your weight on the right foot too early"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "sideways step",
+    "counts": "1-2",
+    "description": "Stepping sideways and closing without putting full weight until needed"
+   },
+   {
+    "name": "forward double step",
+    "counts": "1-2-3-close",
+    "description": "Three steps forward beginning with the left and closing"
+   },
+   {
+    "name": "backward double step",
+    "counts": "1-2-3-close",
+    "description": "Three steps backward and closing"
+   },
+   {
+    "name": "pavan bow",
+    "counts": "various",
+    "description": "Knee bend and eye gaze to the ground for ladies and men"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "clear verbal counting",
+    "slow and steady pacing"
+   ],
+   "what_hinders": [
+    "no musical accompaniment during instruction"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:30",
+    "text": "Imagine yourself dressed in Tudor clothes."
+   },
+   {
+    "t": "0:45",
+    "text": "Don't put your weight on the right foot."
+   },
+   {
+    "t": "2:06",
+    "text": "I know you might have run out of space."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 35,
+    "end_s": 54,
+    "topic": "movement",
+    "observation": "Instructor demonstrates side steps lifting heels slightly off the ground",
+    "viewpoint": "front",
+    "cannot_infer": "exact weight distribution",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Teaching historical court dance solo without music before adding musical accompaniment in a later part."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-16T22:01:11Z",
+  "window": {
+   "start_s": 10,
+   "end_s": 490,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3 / 1-2-3-4-5-6-7",
+    "steps": [
+     {
+      "t": "0:40",
+      "name": "sideways step",
+      "counts": "1-2",
+      "feet": "left foot steps to the left, right foot closes to left",
+      "body": "upright, arms at sides"
+     },
+     {
+      "t": "0:50",
+      "name": "sideways step",
+      "counts": "1-2",
+      "feet": "right foot steps to the right, left foot closes to right",
+      "body": "upright, arms at sides"
+     },
+     {
+      "t": "0:57",
+      "name": "steps forward",
+      "counts": "1-2-3",
+      "feet": "left foot forward, right foot forward, left foot forward, right foot closes to left",
+      "body": "upright, arms at sides"
+     },
+     {
+      "t": "1:15",
+      "name": "steps backward",
+      "counts": "1-2-3",
+      "feet": "right foot backward, left foot backward, right foot backward, left foot closes to right",
+      "body": "upright, arms at sides"
+     },
+     {
+      "t": "2:01",
+      "name": "quick steps",
+      "counts": "1-2-3-4-5-6-7",
+      "feet": "seven quick steps forward, closing with feet together",
+      "body": "upright, arms at sides"
+     },
+     {
+      "t": "2:24",
+      "name": "turn",
+      "counts": "1-2-3",
+      "feet": "three steps turning halfway around, closing with feet together",
+      "body": "turning body halfway around"
+     },
+     {
+      "t": "2:45",
+      "name": "bow",
+      "counts": "",
+      "feet": "knees bend, weight on both feet",
+      "body": "eyes cast down, head slightly bowed"
+     }
+    ],
+    "pattern": "The dance consists of a sequence of sideways steps, forward steps, backward steps, and turns, which are repeated in the opposite direction.",
+    "cannot_tell": "The speed of the dance is not clear as the teacher is demonstrating at a slow, instructional pace.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "one_reading"
+ }
+}

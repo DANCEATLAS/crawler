@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "fandango-jarocho-mexico",
  "name": "Fandango Jarocho",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "MX"
@@ -42,7 +42,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Son_jarocho",
   "wikidata_qid": "Q1797650",
   "unesco": false,
-  "hero_video_youtube_id": "Qc-ieoSvHzA",
+  "hero_video_youtube_id": "PqbBZ5r0DWY",
+  "video_stack": [
+   {
+    "youtube_id": "PqbBZ5r0DWY",
+    "role": "hero",
+    "title": "Fandango Jarocho - Xapoxil Ballet Folclórico",
+    "channel": "Xapoxil Ballet Folclórico",
+    "hd": true
+   },
+   {
+    "youtube_id": "hKvzfA1ioUE",
+    "role": "rendition",
+    "title": "Fandango Jarocho",
+    "channel": "amdmchicago",
+    "hd": false
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -122,13 +138,11 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-08T17:20:41Z",
-   "soft_fail": [
-    "named"
-   ]
+   "verdict": "pass",
+   "checked_at": "2026-12-16T20:58:43Z",
+   "soft_fail": []
   },
   "related_slugs": [
    "joropo",
@@ -384,38 +398,214 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "UCLA Ethnomusicology Spring Festival of World Music 2026: Son Jarocho Ensemble",
+    "url": "https://archive.org/details/calauem_200201_omvf0000704_pt1_ac",
+    "year": 2026,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "PROGRAM Music of Son Jarocho, directed by César Castro. Sones: La Guacamaya La Bruja El Colás La Candela La Bamba Personnel: Angel Ramirez – Leona and jarana Cassidy Hill – Jarana, Quijada, Vocals Dayanara Bravo – Leona, jarana, vocals Enrique Rodriguez – Jarana, Requinto, Quijada Finn Cragen – Jara",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-16T05:28:30Z",
   "qc_score": 9.65
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   }
-  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "vH52msavGQE",
+   "url": "https://www.youtube.com/watch?v=vH52msavGQE",
+   "title": "Tutorial  Son de La Bruja - Son Jarocho",
+   "channel": "Vive el Folklore",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:23",
+     "seconds": 23,
+     "segment": "intro",
+     "note": "The teachers introduce themselves and the company."
+    },
+    {
+     "t": "1:29",
+     "seconds": 89,
+     "segment": "context",
+     "note": "The teacher introduces the dance, 'Son de La Bruja', and its cultural significance."
+    },
+    {
+     "t": "2:31",
+     "seconds": 151,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the 'cepillo sencillo' step."
+    },
+    {
+     "t": "4:22",
+     "seconds": 262,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the 'cepillo doble' step."
+    },
+    {
+     "t": "6:32",
+     "seconds": 392,
+     "segment": "slow_practice",
+     "note": "The teacher practices the 'carretilla' step."
+    },
+    {
+     "t": "7:22",
+     "seconds": 442,
+     "segment": "layering",
+     "note": "The teacher adds an adornment to the basic steps."
+    }
+   ],
+   "steps": [
+    {
+     "name": "cepillo sencillo",
+     "counts": "1-2-3",
+     "description": "A basic step involving a strike, heel, and toe."
+    },
+    {
+     "name": "cepillo doble",
+     "counts": "1-2-3",
+     "description": "A variation of the basic step with a double heel strike."
+    },
+    {
+     "name": "carretilla",
+     "counts": "1-2",
+     "description": "A rhythmic step used in the instrumental parts."
+    }
+   ],
+   "cues": [
+    "Golpe, sale tacón, regresa punta",
+    "Golpe, tacón, punta, golpe",
+    "Suena el tacón, suena la punta"
+   ],
+   "images": [
+    "El zapateado funciona como una percusión",
+    "El zapateado es un instrumento vivo"
+   ],
+   "common_mistakes": [
+    "Not making the tacón and punta sounds clearly"
+   ],
+   "teacher_style": "The teacher explains the steps clearly, breaking them down into small, manageable parts. She uses a supportive and encouraging tone, emphasizing that the dance is accessible to everyone.",
+   "distinctive_method": "The teacher uses a split-screen view to show both the full body and a close-up of the feet, which is very helpful for learning the footwork.",
+   "what_works": [
+    "The teacher breaks down the steps into small, manageable parts.",
+    "The teacher uses clear verbal cues and demonstrates the steps from multiple angles."
+   ],
+   "what_hinders": [
+    "The video is a bit long and could be more concise."
+   ],
+   "evidence": [
+    {
+     "start_s": 235,
+     "end_s": 245,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'cepillo sencillo' step from the back.",
+     "viewpoint": "back",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 343,
+     "end_s": 350,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'cepillo sencillo' step from the side.",
+     "viewpoint": "side",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 434,
+     "end_s": 440,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'cepillo doble' step from the side.",
+     "viewpoint": "side",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "PqbBZ5r0DWY",
+   "url": "https://www.youtube.com/watch?v=PqbBZ5r0DWY",
+   "analysed_on": "2026-12-16",
+   "observation": {
+    "setting": "outdoor stage at night, likely a public event or festival",
+    "dancers": "four men and four women, mixed group",
+    "formation_and_space": "couples arranged in a line, moving in unison across the stage",
+    "posture": "upright torso, knees slightly bent, weight shifts with the footwork",
+    "footwork": "percussive zapateado, rhythmic stamping and tapping on the wooden stage, syncopated with the music",
+    "arms_and_hands": "men keep arms at sides or behind backs; women hold the edges of their skirts, lifting and swaying them",
+    "hips_and_torso": "torso remains relatively still while the hips and legs engage in the rhythmic footwork",
+    "partnering": "couples dance in proximity, mirroring each other's movements, but without physical contact",
+    "levels_jumps_turns": "mostly upright, occasional small jumps and turns, no floor work",
+    "costume_and_props": "men wear white shirts, white trousers, and white hats; women wear white dresses with blue sashes and hair accessories",
+    "cannot_infer": "exact weight transfer and intricate footwork details are obscured by the low-resolution video",
+    "music_heard": {
+     "instruments": [
+      "jarana",
+      "requinto",
+      "harp"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "compound"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "synchronized zapateado footwork by the entire group"
+     },
+     {
+      "start_s": 20,
+      "end_s": 25,
+      "what": "women lifting and swaying their skirts in rhythmic coordination with the music"
+     },
+     {
+      "start_s": 45,
+      "end_s": 50,
+      "what": "men and women performing a coordinated turn while maintaining the zapateado rhythm"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "draft",
+  "status": "complete",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 1,
+  "gaps": 0,
   "runtime_min": 50,
   "polished": false,
+  "languages": [
+   "es"
+  ],
   "file": "episodes/fandango-jarocho-mexico.json"
  },
- "fingerprint": "94aeac21c92df76c",
+ "fingerprint": "0a2609ed6b85430b",
  "updated": "2026-12-16"
 }

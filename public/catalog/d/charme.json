@@ -248,32 +248,161 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
    "formation": "performance",
-   "signature_moves": "performance",
-   "rhythm": "performance",
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
    "sound": "performance",
-   "study_video": "performance"
+   "lesson_plan": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "9lAO800Toko",
+   "url": "https://www.youtube.com/watch?v=9lAO800Toko",
+   "title": "4 Passinhos Básicos de baile charme(tutorial)",
+   "channel": "As Irmãs Frill",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "Portuguese",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Greeting and introduction of the 4 basic passinhos of baile charme."
+    },
+    {
+     "t": "0:30",
+     "seconds": 30,
+     "segment": "breakdown",
+     "note": "Breakdown of the first basic step."
+    },
+    {
+     "t": "0:58",
+     "seconds": 58,
+     "segment": "music_practice",
+     "note": "Practicing the first step to music."
+    },
+    {
+     "t": "1:10",
+     "seconds": 70,
+     "segment": "breakdown",
+     "note": "Breakdown of the second step."
+    },
+    {
+     "t": "1:28",
+     "seconds": 88,
+     "segment": "music_practice",
+     "note": "Practicing the second step to music."
+    },
+    {
+     "t": "2:02",
+     "seconds": 122,
+     "segment": "breakdown",
+     "note": "Breakdown of the third step."
+    },
+    {
+     "t": "2:54",
+     "seconds": 174,
+     "segment": "music_practice",
+     "note": "Practicing the third step to music."
+    },
+    {
+     "t": "3:10",
+     "seconds": 190,
+     "segment": "breakdown",
+     "note": "Breakdown of the fourth step."
+    },
+    {
+     "t": "4:17",
+     "seconds": 257,
+     "segment": "music_practice",
+     "note": "Practicing the fourth step to music."
+    },
+    {
+     "t": "4:30",
+     "seconds": 270,
+     "segment": "follow_along",
+     "note": "Trying all steps together with music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "1º passo",
+     "counts": "1-2-3-4",
+     "description": "Kick forward twice and throw back."
+    },
+    {
+     "name": "2º passo",
+     "counts": "1-2-3-4",
+     "description": "Step forward and back with foot flick."
+    },
+    {
+     "name": "3º passo",
+     "counts": "1-2-3-4",
+     "description": "Side steps with dips and turns."
+    },
+    {
+     "name": "4º passo",
+     "counts": "1-2-3-4",
+     "description": "Walking cross steps forward."
+    }
+   ],
+   "cues": [
+    "Chuta chuta joga pra trás",
+    "Anda pra frente, joga o pé",
+    "1 2 3 e 4"
+   ],
+   "teacher_style": "Two enthusiastic young women teach basic passinhos steps with a friendly, encouraging tone. They alternate between talking to the camera, demonstrating slowly from the front, and practicing to music.",
+   "distinctive_method": "Breaking down each of the four fundamental street passinhos individually and immediately testing each one with music before combining them.",
+   "what_works": [
+    "Clear step-by-step breakdown before music",
+    "Demonstration of footwork close-up"
+   ],
+   "what_hinders": [
+    "Fast transitions between talking and dancing"
+   ],
+   "evidence": [
+    {
+     "start_s": 31,
+     "end_s": 45,
+     "topic": "teaching",
+     "observation": "Teacher demonstrates footwork slowly facing front while explaining verbally.",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 59,
+     "end_s": 109,
+     "topic": "movement",
+     "observation": "Both dancers perform the step continuously to a music track.",
+     "viewpoint": "front",
+     "cannot_infer": "exact foot placement on the ground",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "BKgBvDIDCww",
@@ -335,6 +464,6 @@
   "polished": false,
   "file": "episodes/charme.json"
  },
- "fingerprint": "a8c55776fc65db22",
+ "fingerprint": "df60fffbe84ee8df",
  "updated": "2026-12-16"
 }

@@ -2,7 +2,7 @@
  "slug": "welsh-dance",
  "name": "Welsh dance",
  "pack_version": "e2",
- "built_at": "2026-12-16T07:15:27Z",
+ "built_at": "2026-12-16T22:32:06Z",
  "researched_at": "2026-12-02T03:31:45Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -66,7 +66,7 @@
      "This is Welsh dance. 18th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (y-Yxgcdsykc)",
      "Title card: Welsh dance · Wales · 18th century to present"
     ],
     "music": "theme (30 s)"
@@ -110,7 +110,7 @@
      "Watch for Toby stepping, Candle snuffing leap, Nantgarw handkerchief and stick figures."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (y-Yxgcdsykc)",
      "Captions name each signature move as it appears",
      "Formation: Progressive sets of four couples (eight dancers) moving in coordinated team pathways, as well as solo arena floorwork"
     ],
@@ -716,7 +716,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "y-Yxgcdsykc",
+   "checked_by_vision_model": true,
+   "title": "Ty Coch Caerdidd - welsh dance composed by Pat Sheldon Shaw"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -857,8 +861,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "339 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 339,
+  "source": "364 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 364,
   "counting": "count the Compound duple (jig) and simple duple/quadruple (hornpipe) bar out loud, then in pairs of bars",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -869,16 +873,16 @@
   "cues": [
    "1-2-3-4",
    "1-2-3",
-   "1 2 3 4",
    "1-2-3-4-5-6-7-8",
+   "1 2 3 4",
    "5-6-7-8",
-   "let's go",
+   "1 2 3 4 5 6",
    "step kick step kick",
-   "putar",
    "hop back",
    "un dos tres",
-   "1 2 3 4 5 6",
-   "step together step"
+   "let's go",
+   "putar",
+   "adentro"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -896,7 +900,6 @@
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
-  "a hero video",
   "posture, arms and hands",
   "teaching steps written out"
  ],
@@ -907,6 +910,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "27efb4e842588b6fee4a4190522780a90e2019a477c7a4fe3f6f6dc0711e8482",
- "hero_checked": null
+ "input_fingerprint": "1bb207cdcefbed778b5b2123cc5abcde7faf5498c4f69de2c24ff18a91026447",
+ "hero_checked": "pass"
 }

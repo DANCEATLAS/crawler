@@ -1,0 +1,860 @@
+{
+ "slug": "samba-de-roda-brazil",
+ "name": "Samba de Roda",
+ "pack_version": "e2",
+ "built_at": "2026-12-16T22:32:06Z",
+ "researched_at": "2026-12-16T20:43:39Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A respected elder 'sambadeira' from the Recôncavo, embodying both maternal warmth and rhythmic precision.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Samba de Roda",
+   "roda de samba",
+   "Samba de Roda of the Recôncavo of Bahia",
+   "samba de umbigada"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Samba de Roda",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "In 2005, UNESCO recognized this Bahian circle dance, where women use the 'umbigada' (belly bump) to invite the next dancer into the ring, as a fundamental root of Brazil's urban samba.",
+     "This is Samba de Roda. 17th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (w9ucBmUrboI)",
+     "Title card: Samba de Roda · Brazil · 17th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Originating in the 17th century in Bahia's Recôncavo region, the dance was shaped by Bantu slaves from Angola and the Congo.",
+     "It was initially performed in slave quarters and later became associated with Candomblé ceremonies and Catholic festivals like the commemoration of Saints Cosmas and Damian."
+    ],
+    "on_screen": [
+     "Map: Brazil · South America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "It is performed during religious festivals, Candomblé de Caboclo, and spontaneous social gatherings.",
+     "It represents Afro-Brazilian identity, freedom, and resistance against cultural marginalization.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Senzala de Santos. Samba de Roda, Capoeira e Makulelé (Brasile): 2 dicembre 1996 - Multisala, via dello Scalo (https://archive.org/details/19961202.senzala.de.santos)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Participants form a circle (roda).",
+     "A dancer enters the center to perform improvised steps involving the feet, legs, and hips.",
+     "The 'miudinho' step involves keeping feet close to the ground with rapid hip oscillations.",
+     "Watch for Umbigada, Miudinho."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (w9ucBmUrboI)",
+     "Captions name each signature move as it appears",
+     "Formation: A circular 'roda' where one or two dancers occupy the center while others form the perimeter."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The music features responsorial singing and syncopated 2/4 rhythms.",
+     "Key instruments include the pandeiro (tambourine), atabaque (drum), viola machete (10-string lute), and the prato-e-faca (playing a plate with a knife).",
+     "Listen for the Pandeiro, Atabaque, Viola machete, Prato-e-faca.",
+     "The pulse is 2/4.",
+     "A dense percussive texture dominated by the metallic scraping of a knife on a plate and the rhythmic strumming of the viola machete, supporting melodic call-and-response vocals."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Vozes da Purificação — Dona Edith do Prato; Abre Caminhos — Mariene de Castro; Vozes da Purificação — Dona Edith do Prato (2003)",
+     "Waveform or rhythm-pattern graphic: Syncopated with an 'absent beat' that the dancer fills with movement."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Traditionally performed outdoors or in community spaces.",
+     "Women often wear long, flowing skirts (baianas) that accentuate the hip movements, though it is also practiced in everyday festive attire."
+    ],
+    "on_screen": [
+     "Image gallery: 3 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Dona Edith do Prato, known for playing the plate and knife; Dona Dalva, who founded a samba school to preserve the tradition; and Dona Damiana de Freitas, a key teacher in the Recôncavo.",
+     "The two main styles are Samba Chula (poetry first, then dance) and Samba Corrido (simultaneous singing and dancing).",
+     "Derived from African 'semba' and 'batuque' traditions; it is the direct ancestor of urban Rio samba and influenced modern genres like Bossa Nova and Samba-Reggae."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Samba de Roda is child of Samba no pé: The urban solo samba of Carnival evolved from the steps of the Samba de Roda.",
+     "Samba de Roda is sibling of Capoeira: Often practiced in the same communities and sharing similar circular formations and instruments like the berimbau.",
+     "Samba de Roda is parent of Lundu: A primary rhythmic and dance ancestor brought by Bantu slaves."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Form a circle with other participants",
+     "Clap hands in a syncopated 2/4 rhythm",
+     "Count it: 1-2, 1-2 (two beats a bar; practice pulse only).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Journey to the sugar fields of Bahia to discover the circle dance that transformed from a slave resistance ritual into Brazil's national heartbeat.",
+     "Sources: 7 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the syncopated clap",
+   "level": "1",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the syncopated clap.",
+      "Level: 1. Difficulty of the dance overall: beginner.",
+      "Your instructor: A respected elder 'sambadeira' from the Recôncavo, embodying both maternal warmth and rhythmic precision."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Relaxed but upright, with weight centered to allow for rapid hip and foot movement.",
+      "Used for balance and expression; participants in the circle clap to the beat.",
+      "Continuous swaying (requebrando) and shimmying (saracoteando) originating from the hips."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Rhythm pattern: Syncopated with an 'absent beat' that the dancer fills with movement..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Form a circle with other participants",
+      "Step 2: Clap hands in a syncopated 2/4 rhythm",
+      "Footwork from the sources: The 'miudinho' involves a subtle va-et-vient of the feet kept glued to the ground.",
+      "Drill: Listen for the 'absent beat' in the 2/4 rhythm"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Execute the miudinho: small, rapid steps with feet close to the floor",
+      "Step 4: Incorporate fluid hip swaying (requebrando)",
+      "Drill: Practice the basic hand-clapping pattern used by the circle"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid breaking the circle structure; do not enter the center without being invited by an umbigada."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the responsorial singing and hand-clapping while seated; use upper body swaying to mimic the 'requebrando'. · For children: A 'follow the leader' game where the child in the center performs a move and uses a gentle belly-tap to pick the next leader."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the responsorial singing and hand-clapping while seated; use upper body swaying to mimic the 'requebrando'.",
+      "For children: A 'follow the leader' game where the child in the center performs a move and uses a gentle belly-tap to pick the next leader."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the syncopated clap.",
+      "It is performed during religious festivals, Candomblé de Caboclo, and spontaneous social gatherings.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "The Miudinho step",
+   "level": "2",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: The Miudinho step.",
+      "Level: 2. Difficulty of the dance overall: beginner.",
+      "Your instructor: A respected elder 'sambadeira' from the Recôncavo, embodying both maternal warmth and rhythmic precision."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Relaxed but upright, with weight centered to allow for rapid hip and foot movement.",
+      "Used for balance and expression; participants in the circle clap to the beat.",
+      "Continuous swaying (requebrando) and shimmying (saracoteando) originating from the hips."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Rhythm pattern: Syncopated with an 'absent beat' that the dancer fills with movement..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Perform the umbigada to invite a new person into the center",
+      "Drill: Keep feet flat and close together"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Umbigada: A 'belly bump' or navel-to-navel gesture used to invite the next dancer.",
+      "Miudinho: Subtle, rapid footwork and hip movements performed in the center of the circle.",
+      "Drill: Shift weight rapidly to create a vibration in the hips"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Maintain a relaxed upper body while the lower body moves"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid breaking the circle structure; do not enter the center without being invited by an umbigada."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the responsorial singing and hand-clapping while seated; use upper body swaying to mimic the 'requebrando'. · For children: A 'follow the leader' game where the child in the center performs a move and uses a gentle belly-tap to pick the next leader."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the responsorial singing and hand-clapping while seated; use upper body swaying to mimic the 'requebrando'.",
+      "For children: A 'follow the leader' game where the child in the center performs a move and uses a gentle belly-tap to pick the next leader."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: A circular 'roda' where one or two dancers occupy the center while others form the perimeter."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: The Miudinho step.",
+      "Dona Edith do Prato, known for playing the plate and knife; Dona Dalva, who founded a samba school to preserve the tradition; and Dona Damiana de Freitas, a key teacher in the Recôncavo.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "The Roda transition",
+   "level": "3",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: The Roda transition.",
+      "Level: 3. Difficulty of the dance overall: beginner.",
+      "Your instructor: A respected elder 'sambadeira' from the Recôncavo, embodying both maternal warmth and rhythmic precision."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Relaxed but upright, with weight centered to allow for rapid hip and foot movement.",
+      "Used for balance and expression; participants in the circle clap to the beat.",
+      "Continuous swaying (requebrando) and shimmying (saracoteando) originating from the hips."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Rhythm pattern: Syncopated with an 'absent beat' that the dancer fills with movement..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Incorporate fluid hip swaying (requebrando)",
+      "Step 2: Perform the umbigada to invite a new person into the center",
+      "Drill: Practice the umbigada gesture with a partner"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Umbigada: A 'belly bump' or navel-to-navel gesture used to invite the next dancer.",
+      "Miudinho: Subtle, rapid footwork and hip movements performed in the center of the circle.",
+      "Drill: Enter and exit the circle in time with the responsorial singing"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid breaking the circle structure; do not enter the center without being invited by an umbigada."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the responsorial singing and hand-clapping while seated; use upper body swaying to mimic the 'requebrando'. · For children: A 'follow the leader' game where the child in the center performs a move and uses a gentle belly-tap to pick the next leader."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the responsorial singing and hand-clapping while seated; use upper body swaying to mimic the 'requebrando'.",
+      "For children: A 'follow the leader' game where the child in the center performs a move and uses a gentle belly-tap to pick the next leader."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: A circular 'roda' where one or two dancers occupy the center while others form the perimeter."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: The Roda transition.",
+      "Derived from African 'semba' and 'batuque' traditions; it is the direct ancestor of urban Rio samba and influenced modern genres like Bossa Nova and Samba-Reggae.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "2/4",
+  "rhythm_pattern": "Syncopated with an 'absent beat' that the dancer fills with movement.",
+  "instruments": [
+   "Pandeiro",
+   "Atabaque",
+   "Viola machete",
+   "Prato-e-faca",
+   "Agogô",
+   "Berimbau"
+  ],
+  "vocal_style": "Responsorial (call and response) in Portuguese.",
+  "musical_form": "Alternating solo verses and choral refrains.",
+  "mood": [
+   "festive",
+   "rhythmic",
+   "communal",
+   "vibrant"
+  ],
+  "sound_description": "A dense percussive texture dominated by the metallic scraping of a knife on a plate and the rhythmic strumming of the viola machete, supporting melodic call-and-response vocals.",
+  "listen_before_composing": [
+   "Vozes da Purificação — Dona Edith do Prato",
+   "Abre Caminhos — Mariene de Castro",
+   "Vozes da Purificação — Dona Edith do Prato (2003)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Samba de Roda (Brazil). Meter 2/4. Rhythm pattern: Syncopated with an 'absent beat' that the dancer fills with movement.. Instruments: Pandeiro, Atabaque, Viola machete, Prato-e-faca, Agogô, Berimbau. Vocal style: Responsorial (call and response) in Portuguese.. Form: Alternating solo verses and choral refrains.. Mood: festive, rhythmic, communal, vibrant. It should sound like this: A dense percussive texture dominated by the metallic scraping of a knife on a plate and the rhythmic strumming of the viola machete, supporting melodic call-and-response vocals. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "w9ucBmUrboI",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Traditionally performed outdoors or in community spaces. Women often wear long, flowing skirts (baianas) that accentuate the hip movements, though it is also practiced in everyday festive attire.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ASamba_in_cold_rain.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ASamba_de_roda_%286244051631%29.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ASamba_de_Roda_do_Rec%C3%B4ncavo_-_Bahia_-_3909_005.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Samba_in_cold_rain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/84/Samba_in_cold_rain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Jonik / Wikimedia Commons / CC BY-SA 2.5",
+    "license": "CC BY-SA 2.5",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASamba_in_cold_rain.jpg",
+    "description": "Helsinki Samba Carnaval, 2004, seen on Keskuskatu in downtown Helsinki. Heavy rain and a temperature of only about 13 °C did not seem to dampen the spirits of the samba dancers. The samba school pictured here is, afaik, Império do Papagaio, based in Helsinki."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Samba_de_roda_%286244051631%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Samba_de_roda_%286244051631%29.jpg/1280px-Samba_de_roda_%286244051631%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Rosino / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASamba_de_roda_%286244051631%29.jpg",
+    "description": "Cachoeira, Brazil [2011]"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Samba_de_Roda_do_Rec%C3%B4ncavo_-_Bahia_-_3909_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Samba_de_Roda_do_Rec%C3%B4ncavo_-_Bahia_-_3909_005.jpg/1280px-Samba_de_Roda_do_Rec%C3%B4ncavo_-_Bahia_-_3909_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Maria Eugenia Tita / Wikimedia Commons / CC BY 4.0",
+    "license": "CC BY 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASamba_de_Roda_do_Rec%C3%B4ncavo_-_Bahia_-_3909_005.jpg",
+    "description": "Samba de Roda no Recôncavo Baiano. Foto tirada durante as gravações do programa Danças Brasileiras da TV Futura."
+   }
+  ],
+  "footage": [
+   {
+    "title": "Senzala de Santos. Samba de Roda, Capoeira e Makulelé (Brasile): 2 dicembre 1996 - Multisala, via dello Scalo",
+    "url": "https://archive.org/details/19961202.senzala.de.santos",
+    "year": 1996,
+    "license": "https://creativecommons.org/licenses/by-nd/4.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "The white lace of the baiana skirts",
+   "The circular formation of the crowd",
+   "The metallic glint of the prato-e-faca",
+   "Dust rising from the center of the roda"
+  ],
+  "costume_notes": "Traditionally performed outdoors or in community spaces. Women often wear long, flowing skirts (baianas) that accentuate the hip movements, though it is also practiced in everyday festive attire.",
+  "setting_notes": "It is performed during religious festivals, Candomblé de Caboclo, and spontaneous social gatherings. It represents Afro-Brazilian identity, freedom, and resistance against cultural marginalization.",
+  "map": {
+   "country": "Brazil",
+   "region": "South America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "364 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 364,
+  "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3",
+   "1-2-3-4-5-6-7-8",
+   "1 2 3 4",
+   "5-6-7-8",
+   "1 2 3 4 5 6",
+   "step kick step kick",
+   "hop back",
+   "un dos tres",
+   "let's go",
+   "putar",
+   "adentro"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Samba_(Brazilian_dance)",
+  "https://www.wikidata.org/wiki/Q9300201",
+  "https://pt.wikipedia.org/wiki/Samba_de_roda",
+  "https://es.wikipedia.org/wiki/Samba_de_roda",
+  "https://fr.wikipedia.org/wiki/Samba_de_roda",
+  "https://it.wikipedia.org/wiki/Samba_de_roda",
+  "https://ich.unesco.org/en/RL/00101"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "ab83669fb868a66d27efda79bd36fdf9933c66857c949c7d96b1330073e80e20",
+ "hero_checked": "pass"
+}

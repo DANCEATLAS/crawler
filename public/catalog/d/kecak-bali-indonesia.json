@@ -468,12 +468,64 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "Kecak Dance",
+    "url": "https://archive.org/details/horacelongKecakDance",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/by-nc-sa/2.5/",
+    "license_url": "http://creativecommons.org/licenses/by-nc-sa/2.5/",
+    "attribution": "Internet Archive",
+    "description": "Bali's most 'unusual' dance",
+    "source": "archive"
+   },
+   {
+    "title": "kekak and fire dance",
+    "url": "https://archive.org/details/kekak_and_fire_dance_1",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "More from the kecak dance, this part is with the virgins and the fire dance.",
+    "source": "archive"
+   },
+   {
+    "title": "Kecak and Fire dance",
+    "url": "https://archive.org/details/HoraceLongKecakandFiredance_0",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/by-nc-sa/2.5/",
+    "license_url": "http://creativecommons.org/licenses/by-nc-sa/2.5/",
+    "attribution": "Internet Archive",
+    "description": "this part has virgins and a guy dressed as a horse stomping in a fire.",
+    "source": "archive"
+   },
+   {
+    "title": "kecak and fire dance",
+    "url": "https://archive.org/details/horacelongkecakandfiredance",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/by-nc-sa/2.5/",
+    "license_url": "http://creativecommons.org/licenses/by-nc-sa/2.5/",
+    "attribution": "Internet Archive",
+    "description": "after the initial story of Ramyan then comes the dance of the virgins and then the fire dance",
+    "source": "archive"
+   },
+   {
+    "title": "2004-02-17_1841.58_Kecak",
+    "url": "https://archive.org/details/MatthewSpong20040217184158Kecak",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+    "license_url": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+    "attribution": "Internet Archive",
+    "description": "Video of a Kecak or monkey dance, Ubud, Bali.",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-16T04:59:11Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -483,14 +535,178 @@
    {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "NSDdz0Deg40",
+   "url": "https://www.youtube.com/watch?v=NSDdz0Deg40",
+   "title": "Tutorial terbaru belajar kecak dengan Loop Station",
+   "channel": "made agus wardana",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "Indonesian",
+   "counting_scheme": "the teacher uses rhythmic vocal syllables like 'yangir', 'ca",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces the tutorial while wearing a traditional Balinese mask."
+    },
+    {
+     "t": "0:33",
+     "seconds": 33,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the 'melodi pokok' (main melody) using a loop station."
+    },
+    {
+     "t": "2:09",
+     "seconds": 129,
+     "segment": "breakdown",
+     "note": "The teacher introduces 'Cak Telu 1' and records it into the loop station."
+    },
+    {
+     "t": "3:16",
+     "seconds": 196,
+     "segment": "breakdown",
+     "note": "The teacher introduces 'Cak Telu 2' and records it into the loop station."
+    },
+    {
+     "t": "3:58",
+     "seconds": 238,
+     "segment": "breakdown",
+     "note": "The teacher introduces 'Cak Telu 3' and records it into the loop station."
+    },
+    {
+     "t": "4:36",
+     "seconds": 276,
+     "segment": "breakdown",
+     "note": "The teacher introduces 'Cak Telu 5' and records it into the loop station."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Melodi Pokok",
+     "description": "The foundational vocal melody of the Kecak chant."
+    },
+    {
+     "name": "Cak Telu 1",
+     "description": "A specific rhythmic vocal pattern added to the loop."
+    },
+    {
+     "name": "Cak Telu 2",
+     "description": "A second rhythmic vocal pattern added to the loop."
+    },
+    {
+     "name": "Cak Telu 3",
+     "description": "A third rhythmic vocal pattern added to the loop."
+    },
+    {
+     "name": "Cak Telu 5",
+     "description": "A fifth rhythmic vocal pattern added to the loop."
+    }
+   ],
+   "cues": [
+    "yangir yangur yanger yangsir",
+    "cak-e cak-cak-e",
+    "cak-e cak-e cak-e",
+    "cakcak-cak-e",
+    "cak-ecak ecak ecak-ecak"
+   ],
+   "teacher_style": "The teacher uses a humorous, energetic, and informal tone to engage the audience. He breaks down complex vocal rhythms into manageable, repetitive segments using a loop station.",
+   "distinctive_method": "The teacher uses a loop station to build the complex, interlocking vocal layers of the Kecak chant one part at a time, allowing the student to hear the final polyrhythmic result.",
+   "what_works": [
+    "The use of a loop station allows students to hear how different vocal parts layer together.",
+    "The teacher breaks down the complex rhythm into small, manageable segments."
+   ],
+   "what_hinders": [
+    "The video ends abruptly due to memory issues."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher is speaking directly to the camera, explaining the tutorial.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 33,
+     "end_s": 40,
+     "topic": "movement",
+     "observation": "The teacher is rhythmically chanting while using his hands to keep time.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 209,
+     "end_s": 215,
+     "topic": "teaching",
+     "observation": "The teacher demonstrates a new vocal pattern and records it into the loop station.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "EVZ66239mWM",
+   "url": "https://www.youtube.com/watch?v=EVZ66239mWM",
+   "analysed_on": "2026-12-16",
+   "observation": {
+    "setting": "Open-air amphitheater at sunset, with a large audience seated on tiered stone benches surrounding a circular performance area.",
+    "dancers": "A large group of bare-chested men forming a circle, and several costumed actors (men and women) performing in the center.",
+    "formation_and_space": "The male chorus sits in a large circle, while the actors move within the central space.",
+    "posture": "The chorus members sit cross-legged, swaying their torsos and moving their arms. The actors maintain a low, athletic stance with bent knees.",
+    "footwork": "The chorus members remain seated. The actors perform intricate, rhythmic steps, often with bent knees and feet flexed.",
+    "arms_and_hands": "The chorus members raise their arms and tremble their fingers. The actors use expressive hand gestures and arm movements.",
+    "hips_and_torso": "The chorus members sway their torsos rhythmically. The actors perform torso bends and isolations.",
+    "partnering": "The actors interact with each other in a dramatic, narrative-driven manner.",
+    "levels_jumps_turns": "The actors perform jumps, turns, and low-level movements, including crouching and lunging.",
+    "costume_and_props": "The chorus members wear checked waistcloths. The actors wear elaborate, traditional Balinese costumes, including masks, headdresses, and ornate fabrics. A central fire is used as a prop.",
+    "cannot_infer": "The video is a wide shot, making it difficult to see the precise footwork of the actors. The rapid movement and low light conditions also make it difficult to see some of the finer details of the choreography.",
+    "music_heard": {
+     "instruments": [],
+     "vocals": "chorus",
+     "tempo_feel": "varied",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "The chorus members chant in unison while swaying their torsos and raising their arms."
+     },
+     {
+      "start_s": 50,
+      "end_s": 60,
+      "what": "The actors perform a dramatic sequence around a central fire."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -500,6 +716,6 @@
   "polished": false,
   "file": "episodes/kecak-bali-indonesia.json"
  },
- "fingerprint": "80415390cb85513b",
+ "fingerprint": "382fd0b5afe6e794",
  "updated": "2026-12-16"
 }

@@ -1,0 +1,124 @@
+{
+ "slug": "graj",
+ "qc_at": "2026-12-16T20:55:05Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "reject",
+ "qc_score": 7.25,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Graj"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "66"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "143"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "In Haiti, the scraper called graj abandons the dried calabash gourd entirely, ta"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "640"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "2620"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,music_and_instruments,occasions_and_meaning,regional_variants,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": false,
+   "detail": "3/6 rate=0.5"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Haiti"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "Caribbean"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "4 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=['ceremon', 'religious'] read=open"
+  }
+ ],
+ "judge": {
+  "accuracy": 7,
+  "respect": 10,
+  "specificity": 8,
+  "teaching_value": 2,
+  "is_a_dance": false,
+  "factual_doubt": [
+   "In Haiti, the scraper called graj abandons the dried calabash gourd entirely, taking shape as an elongated tin cone fitted with a metal handle."
+  ],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 5,
+  "verdict": "reject",
+  "notes": "The subject is a percussion instrument (scraper), not a dance. The database requires dance traditions or styles. Fails is_a_dance criterion."
+ },
+ "judge_reused": false,
+ "duplicate_of": null,
+ "is_sacred": false,
+ "restriction": "open",
+ "reasons": [
+  "citations",
+  "judge_score=7.25",
+  "doubts=1",
+  "not_a_dance"
+ ],
+ "citation": {
+  "claims": 6,
+  "supported": 3,
+  "rate": 0.5
+ },
+ "researched_at": "2026-12-16T20:03:42Z"
+}

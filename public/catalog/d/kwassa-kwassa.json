@@ -92,6 +92,19 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "tutorials": [
+   {
+    "youtube_id": "rPiWo1ay080",
+    "title": "Kwassa Kwassa dance energizer before starting the class",
+    "channel": "Ariel Casimero Grijaldo Jr.",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "soukous",
    "ndombolo",
@@ -341,6 +354,106 @@
  },
  "lessons": [
   {
+   "youtube_id": "O4HmT9bcly4",
+   "url": "https://www.youtube.com/watch?v=O4HmT9bcly4",
+   "title": "FRANCE DELEGATION LEARNING KWASA KWASA DANCE IN NAMIBIA",
+   "channel": "Hans Gariseb",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces the dance and sets the rhythm."
+    },
+    {
+     "t": "0:38",
+     "seconds": 38,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates the basic hip and hand movements."
+    },
+    {
+     "t": "1:30",
+     "seconds": 90,
+     "segment": "follow_along",
+     "note": "The group follows the teacher's movements while he plays music."
+    },
+    {
+     "t": "2:58",
+     "seconds": 178,
+     "segment": "music_practice",
+     "note": "The group practices the dance to the live music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic Kwasa Kwasa",
+     "counts": "1-2-3-4",
+     "description": "Rhythmic, jerky hip movements oscillating back and forth with hands tracking the motion."
+    }
+   ],
+   "cues": [
+    "Side, side, side, side",
+    "One, two, three, four"
+   ],
+   "teacher_style": "The teacher leads the group by demonstrating the movements while simultaneously singing and playing the keyboard. He provides rhythmic guidance and verbal encouragement to keep the participants engaged and moving.",
+   "distinctive_method": "The teacher integrates live musical performance with dance instruction, using the keyboard to dictate the tempo and rhythm of the dance.",
+   "what_works": [
+    "The live music and the teacher's constant rhythmic counting make it easy to follow the beat.",
+    "The repetitive nature of the steps allows for quick learning."
+   ],
+   "what_hinders": [
+    "The video quality is low, making it difficult to see the precise footwork.",
+    "The camera angle is fixed and does not provide a clear view of the full body movement."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher is playing the keyboard while singing and instructing the group.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 38,
+     "end_s": 45,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the hip movement while standing and playing.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 130,
+     "end_s": 140,
+     "topic": "teaching",
+     "observation": "The teacher instructs the group to follow his lead.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 258,
+     "end_s": 265,
+     "topic": "movement",
+     "observation": "The group is dancing in a line, following the teacher's rhythm.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "rPiWo1ay080",
    "url": "https://www.youtube.com/watch?v=rPiWo1ay080",
    "title": "Kwassa Kwassa dance energizer before starting the class",
@@ -437,6 +550,6 @@
   "polished": false,
   "file": "episodes/kwassa-kwassa.json"
  },
- "fingerprint": "7808e50fa2d50f2a",
+ "fingerprint": "799473cfd71ef701",
  "updated": "2026-12-16"
 }

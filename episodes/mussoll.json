@@ -2,7 +2,7 @@
  "slug": "mussoll",
  "name": "Mussoll",
  "pack_version": "e2",
- "built_at": "2026-12-16T07:15:27Z",
+ "built_at": "2026-12-16T22:32:06Z",
  "researched_at": "2026-11-26T19:38:53Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -66,7 +66,7 @@
      "This is Mussoll. 14th century."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (zuennBV916o)",
      "Title card: Mussoll · India · 14th century"
     ],
     "music": "theme (30 s)"
@@ -111,7 +111,7 @@
      "Watch for Pounding."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (zuennBV916o)",
      "Captions name each signature move as it appears",
      "Formation: Two rows transitioning into a circle in front of temples, churches, and house yards"
     ],
@@ -720,7 +720,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "zuennBV916o",
+   "checked_by_vision_model": true,
+   "title": "Mussal Khel | Mussoll Nach | Pestel Dance | Folk Dances of Goa | Folk Music of Goa | Goan Folk Dance"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -756,8 +760,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "339 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 339,
+  "source": "364 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 364,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -768,16 +772,16 @@
   "cues": [
    "1-2-3-4",
    "1-2-3",
-   "1 2 3 4",
    "1-2-3-4-5-6-7-8",
+   "1 2 3 4",
    "5-6-7-8",
-   "let's go",
+   "1 2 3 4 5 6",
    "step kick step kick",
-   "putar",
    "hop back",
    "un dos tres",
-   "1 2 3 4 5 6",
-   "step together step"
+   "let's go",
+   "putar",
+   "adentro"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -796,7 +800,6 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "two or more connections"
@@ -808,6 +811,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "ad2b68ec333f414f584ecaeec9d972ce933021c67c5de6a6dab6056408cd83b5",
- "hero_checked": null
+ "input_fingerprint": "cf83ad18260114e161307e99a05d7d2260e1ee078c2b3906bbfeecbbb886a7ac",
+ "hero_checked": "pass"
 }

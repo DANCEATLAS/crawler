@@ -446,10 +446,134 @@
   "have": 15,
   "of": 15,
   "via": {
-   "signature_moves": "performance",
-   "study_video": "performance"
+   "signature_moves": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "tr9SzPEmg5Y",
+   "url": "https://www.youtube.com/watch?v=tr9SzPEmg5Y",
+   "title": "¡Bailemos! Pasos básicos para aprender a bailar Bolero",
+   "channel": "TD Mas",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:12",
+     "seconds": 12,
+     "segment": "intro",
+     "note": "The teachers introduce themselves and the topic of the tutorial."
+    },
+    {
+     "t": "0:23",
+     "seconds": 23,
+     "segment": "breakdown",
+     "note": "The teachers break down the basic step in place."
+    },
+    {
+     "t": "1:04",
+     "seconds": 64,
+     "segment": "breakdown",
+     "note": "The teachers explain the forward and backward movement of the basic step."
+    },
+    {
+     "t": "2:41",
+     "seconds": 161,
+     "segment": "breakdown",
+     "note": "The teachers introduce a turn to the basic step."
+    },
+    {
+     "t": "3:35",
+     "seconds": 215,
+     "segment": "full_demo",
+     "note": "The teachers perform the full combination of steps."
+    },
+    {
+     "t": "5:12",
+     "seconds": 312,
+     "segment": "layering",
+     "note": "The teachers introduce a variation by replacing the point with a drag."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Básico en el lugar",
+     "counts": "1-2-3-4",
+     "description": "A basic step performed in place with a point on count 4."
+    },
+    {
+     "name": "Básico adelante y atrás",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "A basic step moving forward and backward."
+    },
+    {
+     "name": "Giro a la izquierda",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "A basic step with a half-turn to the left."
+    },
+    {
+     "name": "Arrastre",
+     "counts": "1-2-3-4",
+     "description": "A variation where the point is replaced by a drag."
+    }
+   ],
+   "cues": [
+    "uno, dos, abro, tres, punta, cuatro",
+    "izquierdo adelante, regreso al centro, tres al centro",
+    "arrastro"
+   ],
+   "images": [
+    "bailar en un solo ladrillo"
+   ],
+   "teacher_style": "The teachers are energetic and maintain a friendly, encouraging tone throughout the lesson. They work as a pair, demonstrating the steps together to show how the lead and follow roles interact.",
+   "distinctive_method": "The teachers use a 'drag' (arrastre) as a stylistic variation to replace the 'point' (punta) in the basic step, which they claim helps the dancer better utilize the musical rhythm.",
+   "what_works": [
+    "The teachers break down the steps into small, manageable parts.",
+    "The use of both front and back views helps the viewer see the steps from different angles.",
+    "The teachers count out loud, which helps the viewer follow the rhythm."
+   ],
+   "what_hinders": [
+    "The video does not provide a slow-motion breakdown of the steps."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The teachers demonstrate the basic step in place, moving their feet in a rhythmic pattern.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 104,
+     "end_s": 115,
+     "topic": "teaching",
+     "observation": "The teacher explains the forward and backward movement of the basic step while demonstrating it.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 241,
+     "end_s": 255,
+     "topic": "movement",
+     "observation": "The teachers demonstrate a turn to the left while maintaining the basic step rhythm.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "Njct-y21ccc",
@@ -506,6 +630,6 @@
   "polished": false,
   "file": "episodes/bolero.json"
  },
- "fingerprint": "23d85d02610ef59e",
- "updated": "2026-12-08"
+ "fingerprint": "35da6411eb4a0ae8",
+ "updated": "2026-12-16"
 }

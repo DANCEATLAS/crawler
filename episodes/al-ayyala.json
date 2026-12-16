@@ -1,0 +1,854 @@
+{
+ "slug": "al-ayyala",
+ "name": "Al-Ayyala",
+ "pack_version": "e2",
+ "built_at": "2026-12-16T22:32:05Z",
+ "researched_at": "2026-12-16T20:17:04Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "Dignified, precise cultural master emphasizing group unity, martial pride, and rhythmic synchronization.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Al-Ayyala",
+   "Al-Ayyalah",
+   "Yowlah",
+   "Al-Yawlah",
+   "Al-Razfah"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Al-Ayyala",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Battle Lines of Bamboo and Drum",
+     "This is Al-Ayyala. Bedouin desert tradition to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (6O5GQjvpsOk)",
+     "Title card: Al-Ayyala · United Arab Emirates · Bedouin desert tradition to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Al-Ayyala originated as a Bedouin war dance and victory celebration across the Arabian Peninsula, performed after successful tribal warfare or returning from seasonal pearl diving expeditions.",
+     "Historically, the dance served as a public ritual of tribal unity and collective defense, staged whenever a tribe faced external threats or sought to affirm solidarity among its members."
+    ],
+    "on_screen": [
+     "Map: United Arab Emirates · Middle East",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Al-Ayyala is regularly performed during national holidays, weddings, official state visits, cultural festivals, and major sporting events such as football matches across the UAE, Oman, and Qatar.",
+     "The tradition is inclusive across social backgrounds and age groups, with younger children learning alongside elders.",
+     "The role of lead performer is often an inherited position responsible for instructing younger members and maintaining synchronization during long performances.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance routine simulates a tactical battle scene between two opposing forces.",
+     "Approximately twenty men stand side-by-side in each of two long, facing rows.",
+     "The performers hold thin bamboo sticks that symbolize spears or swords, though contemporary renditions occasionally feature wooden or metal dummy rifles, real swords, or functional firearms.",
+     "Watch for Bamboo Stick Nodding, Al-Naash (Hair Tossing), Camel Head Sway."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (6O5GQjvpsOk)",
+     "Captions name each signature move as it appears",
+     "Formation: Two static or slowly advancing parallel rows of ~20 men facing each other across an open arena floor."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The musical accompaniment relies on a distinct melodic structure comprising seven tones arranged in an irregular repeated pattern.",
+     "The chanted poetry varies directly according to the nature of the event, drawing from traditional repertoires that glorify nomadic lifestyle, tribal solidarity, defense, and military victory.",
+     "Listen for the large drums, small drums, tambourines, brass cymbals.",
+     "The pulse is irregular repeated pattern.",
+     "Resonant, deep drum rhythms punctuated by sharp brass cymbals and high flutes or bagpipe melodies, supporting unison male chant recitations in seven-tone cycles."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: 7-tone melodic cycle driven by large and small drum pulses and cymbal clashing"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Performers wear traditional garments appropriate to the region.",
+     "Men typically wear a clean white dishdasha, anchoring their hands around one another's waists or holding their wooden sticks firmly at chest and head level.",
+     "Women and girls who participate wear full-length traditional dresses, leaving their long hair unbound to allow maximum movement during the head-swaying hair toss."
+    ],
+    "on_screen": [
+     "Image gallery: 3 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "The Dubai Department of Tourism and Commerce Marketing established the Shaikh Hamdan bin Mohammed bin Rashid Al Maktoum Championship in 2002, incorporating a competitive Yowlah Championship.",
+     "On 26 November 2010, Fujairah set a Guinness World Record for the largest yowlah performance, featuring 285 participants from three tribes performing in front of the Crown Prince of Fujairah.",
+     "Several distinct regional styles and related forms exist under the broader banner of weapon dances in the Gulf.",
+     "Al-Ayyala belongs to the broader family of Arabian Peninsula weapon and battle performance traditions."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Al-Ayyala is variant of Ardah: Considered a related Arabian Peninsula weapon and sword performance.",
+     "Al-Ayyala is variant of Al-Razfah: A closely related performance form using poetry and stick movements.",
+     "Al-Ayyala is variant of Al-Harbiyya: A variant where chanted poetry directly regulates dancer movement without heavy drums.",
+     "Al-Ayyala is variant of Al-Wahabbiyya: A rural and coastal variant featuring weapons and drum rhythms at a slower tempo."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Stand in line shoulder-to-shoulder, holding a thin bamboo stick vertically in one hand.",
+     "Step hopping from foot to foot in place or with small forward-backward shifts.",
+     "Count it: count the irregular repeated pattern bar out loud, then in pairs of bars.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Step into the desert arena where facing rows of dancers turn tribal battle tactics into a soaring spectacle of poetry, drums, and hair-tossing grace.",
+     "Sources: 4 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master row alignment and basic foot hopping",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master row alignment and basic foot hopping.",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: Dignified, precise cultural master emphasizing group unity, martial pride, and rhythmic synchronization."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, heroic stance in white dishdasha, holding stick or placing hands around partner's waist",
+      "One hand holding a bamboo stick elevated and nodding up and down; secondary performers spin, throw, and catch rifles or swords.",
+      "Controlled torso posture for men; torso swaying and rapid head-turning for female hair-tossing (al-naash)."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the irregular repeated pattern bar out loud, then in pairs of bars. The meter is irregular repeated pattern.",
+      "Rhythm pattern: 7-tone melodic cycle driven by large and small drum pulses and cymbal clashing.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Stand in line shoulder-to-shoulder, holding a thin bamboo stick vertically in one hand.",
+      "Step 2: Step hopping from foot to foot in place or with small forward-backward shifts.",
+      "Footwork from the sources: Hopping rhythmically from one foot to the other (saltellano da un piede all'altro); in Oman, swaying steps moving forward and back.",
+      "Drill: Practice alternating weight from foot to foot in place."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the irregular repeated pattern bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Tilt and nod the head synchronously up and down to the drum rhythm.",
+      "Step 4: Raise and lower the bamboo stick in cadence with the head movement and chanted drum count.",
+      "Drill: Hold a light wooden dowel vertically at shoulder height."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the irregular repeated pattern bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Coordinate soft head nods with every downbeat."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid out-of-sync head nodding; avoid mishandling wooden or metal weapon props near central musicians."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Performers sit in facing rows, holding light bamboo dowels and practicing rhythmic up-and-down arm and head movements to drum counts. · For children: 'Mirror Battle Line': two lines of kids copy the lead dancer's stick tilts and drum counts, earning points for unison movement."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Performers sit in facing rows, holding light bamboo dowels and practicing rhythmic up-and-down arm and head movements to drum counts.",
+      "For children: 'Mirror Battle Line': two lines of kids copy the lead dancer's stick tilts and drum counts, earning points for unison movement."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the irregular repeated pattern bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master row alignment and basic foot hopping.",
+      "Al-Ayyala is regularly performed during national holidays, weddings, official state visits, cultural festivals, and major sporting events such as football matches across the UAE, Oman, and Qatar.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Synchronize bamboo tilting and chanted poetry rhythm",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Synchronize bamboo tilting and chanted poetry rhythm.",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: Dignified, precise cultural master emphasizing group unity, martial pride, and rhythmic synchronization."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, heroic stance in white dishdasha, holding stick or placing hands around partner's waist",
+      "One hand holding a bamboo stick elevated and nodding up and down; secondary performers spin, throw, and catch rifles or swords.",
+      "Controlled torso posture for men; torso swaying and rapid head-turning for female hair-tossing (al-naash)."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the irregular repeated pattern bar out loud, then in pairs of bars. The meter is irregular repeated pattern.",
+      "Rhythm pattern: 7-tone melodic cycle driven by large and small drum pulses and cymbal clashing.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: For female performers in front: sway torso and flip long hair rhythmically from side to side (al-naash).",
+      "Drill: Combine foot-hopping with rhythmic stick elevation."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the irregular repeated pattern bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Bamboo Stick Nodding: Synchronized up-and-down tilting of thin bamboo sticks matched exactly to head movements and drum beats.",
+      "Al-Naash (Hair Tossing): Side-to-side rhythmic whipping of long hair by women standing at the front of the line.",
+      "Drill: Practice call-and-response chant cadence while maintaining posture."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the irregular repeated pattern bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Execute the Omani camel-sway forward and backward shift."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid out-of-sync head nodding; avoid mishandling wooden or metal weapon props near central musicians."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Performers sit in facing rows, holding light bamboo dowels and practicing rhythmic up-and-down arm and head movements to drum counts. · For children: 'Mirror Battle Line': two lines of kids copy the lead dancer's stick tilts and drum counts, earning points for unison movement."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Performers sit in facing rows, holding light bamboo dowels and practicing rhythmic up-and-down arm and head movements to drum counts.",
+      "For children: 'Mirror Battle Line': two lines of kids copy the lead dancer's stick tilts and drum counts, earning points for unison movement."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the irregular repeated pattern bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Two static or slowly advancing parallel rows of ~20 men facing each other across an open arena floor."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Synchronize bamboo tilting and chanted poetry rhythm.",
+      "The Dubai Department of Tourism and Commerce Marketing established the Shaikh Hamdan bin Mohammed bin Rashid Al Maktoum Championship in 2002, incorporating a competitive Yowlah Championship.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Perform central weapon trickery or al-naash dynamics",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Perform central weapon trickery or al-naash dynamics.",
+      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: Dignified, precise cultural master emphasizing group unity, martial pride, and rhythmic synchronization."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, heroic stance in white dishdasha, holding stick or placing hands around partner's waist",
+      "One hand holding a bamboo stick elevated and nodding up and down; secondary performers spin, throw, and catch rifles or swords.",
+      "Controlled torso posture for men; torso swaying and rapid head-turning for female hair-tossing (al-naash)."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the irregular repeated pattern bar out loud, then in pairs of bars. The meter is irregular repeated pattern.",
+      "Rhythm pattern: 7-tone melodic cycle driven by large and small drum pulses and cymbal clashing.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Raise and lower the bamboo stick in cadence with the head movement and chanted drum count.",
+      "Step 2: For female performers in front: sway torso and flip long hair rhythmically from side to side (al-naash).",
+      "Drill: Practice vertical prop throws and hand-catches while stepping."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the irregular repeated pattern bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Camel Head Sway: Forward-and-backward rock step in Omani tradition simulating the gait of a moving camel.",
+      "Weapon Twirling: Solo performance in the center aisle involving throwing and catching dummy or real rifles and swords.",
+      "Drill: Master head-sweeping dynamics for al-naash hair tossing without losing balance."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the irregular repeated pattern bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid out-of-sync head nodding; avoid mishandling wooden or metal weapon props near central musicians."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Performers sit in facing rows, holding light bamboo dowels and practicing rhythmic up-and-down arm and head movements to drum counts. · For children: 'Mirror Battle Line': two lines of kids copy the lead dancer's stick tilts and drum counts, earning points for unison movement."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Performers sit in facing rows, holding light bamboo dowels and practicing rhythmic up-and-down arm and head movements to drum counts.",
+      "For children: 'Mirror Battle Line': two lines of kids copy the lead dancer's stick tilts and drum counts, earning points for unison movement."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the irregular repeated pattern bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Two static or slowly advancing parallel rows of ~20 men facing each other across an open arena floor."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Perform central weapon trickery or al-naash dynamics.",
+      "Al-Ayyala belongs to the broader family of Arabian Peninsula weapon and battle performance traditions.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "irregular repeated pattern",
+  "rhythm_pattern": "7-tone melodic cycle driven by large and small drum pulses and cymbal clashing",
+  "instruments": [
+   "large drums",
+   "small drums",
+   "tambourines",
+   "brass cymbals",
+   "leather bagpipes",
+   "flutes"
+  ],
+  "vocal_style": "Antiphonal chanted poetry glorifying tribal values, victory, and nomadic life",
+  "musical_form": "Call-and-response verse recitation layered over continuous percussion",
+  "mood": [
+   "martial",
+   "festive",
+   "triumphant",
+   "stately",
+   "rhythmic"
+  ],
+  "sound_description": "Resonant, deep drum rhythms punctuated by sharp brass cymbals and high flutes or bagpipe melodies, supporting unison male chant recitations in seven-tone cycles.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Al-Ayyala (United Arab Emirates). Meter irregular repeated pattern. Rhythm pattern: 7-tone melodic cycle driven by large and small drum pulses and cymbal clashing. Instruments: large drums, small drums, tambourines, brass cymbals, leather bagpipes, flutes. Vocal style: Antiphonal chanted poetry glorifying tribal values, victory, and nomadic life. Form: Call-and-response verse recitation layered over continuous percussion. Mood: martial, festive, triumphant, stately, rhythmic. It should sound like this: Resonant, deep drum rhythms punctuated by sharp brass cymbals and high flutes or bagpipe melodies, supporting unison male chant recitations in seven-tone cycles. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "6O5GQjvpsOk",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Performers wear traditional garments appropriate to the region. Men typically wear a clean white dishdasha, anchoring their hands around one another's waists or holding their wooden sticks firmly at chest and head level. Women and girls who participate wear full-length traditional dresses, leaving their long hair unbound to allow maximum movement during the head-swaying hair toss. Performances take place in wide outdoor public spaces, stadium grounds, festive plazas, or private event halls capable of accommodating two full lines of dancers and central musicians.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3A01.13.SFLF.WDC.23jun05_%2823320043%29.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AYowla_dance.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AYowlah.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/01.13.SFLF.WDC.23jun05_%2823320043%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/01.13.SFLF.WDC.23jun05_%2823320043%29.jpg/1280px-01.13.SFLF.WDC.23jun05_%2823320043%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Elvert Barnes / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A01.13.SFLF.WDC.23jun05_%2823320043%29.jpg",
+    "description": "Smithsonian Folklife Festival . Grand Opening . National Mall . NW WDC . Thursday, 23 June 2005\nAl Majd Ensemble\n\nOman . Magna Stage"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Yowla_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Yowla_dance.jpg/1280px-Yowla_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Sharon Harper / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AYowla_dance.jpg",
+    "description": "Yowla, a traditional dance in the United Arab Emirates"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Yowlah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/05/Yowlah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Kalashae / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AYowlah.jpg",
+    "description": "An Emirati kid performing yowlah"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Crisp white dishdashas aligned in neat parallel rows",
+   "Thin bamboo sticks tilting in unison against the sky",
+   "Swirling long hair moving side to side in al-naash",
+   "Rifles turning in mid-air above beating drums"
+  ],
+  "costume_notes": "Performers wear traditional garments appropriate to the region. Men typically wear a clean white dishdasha, anchoring their hands around one another's waists or holding their wooden sticks firmly at chest and head level. Women and girls who participate wear full-length traditional dresses, leaving their long hair unbound to allow maximum movement during the head-swaying hair toss. Performances take place in wide outdoor public spaces, stadium grounds, festive plazas, or private event halls capable of accommodating two full lines of dancers and central musicians.",
+  "setting_notes": "Al-Ayyala is regularly performed during national holidays, weddings, official state visits, cultural festivals, and major sporting events such as football matches across the UAE, Oman, and Qatar. The tradition is inclusive across social backgrounds and age groups, with younger children learning alongside elders. The role of lead performer is often an inherited position responsible for instructing younger members and maintaining synchronization during long performances.",
+  "map": {
+   "country": "United Arab Emirates",
+   "region": "Middle East",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "364 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 364,
+  "counting": "count the irregular repeated pattern bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3",
+   "1-2-3-4-5-6-7-8",
+   "1 2 3 4",
+   "5-6-7-8",
+   "1 2 3 4 5 6",
+   "step kick step kick",
+   "hop back",
+   "un dos tres",
+   "let's go",
+   "putar",
+   "adentro"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Yowlah",
+  "https://www.wikidata.org/wiki/Q12213610",
+  "https://it.wikipedia.org/wiki/Yowlah",
+  "https://ich.unesco.org/en/RL/01012"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "611347aead73605909dc4a6e355274747af9a570b90db8902582fe3073322d5c",
+ "hero_checked": "pass"
+}

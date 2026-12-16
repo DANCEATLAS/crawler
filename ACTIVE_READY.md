@@ -2,7 +2,7 @@
 
 _Measured 2026-12-16 by `pipeline/readiness.py` (standard AR-1); no model calls. The goal: many thousands._
 
-## 193 profiles are active-ready
+## 202 profiles are active-ready
 
 Active-ready means the machine has gathered and source-checked everything an AI teaching service needs to write the lesson for that dance. It is not human-reviewed, rights-cleared or platform-tested: that comes after this line (ACTIVE_PROFILE_STANDARD.md).
 
@@ -12,37 +12,37 @@ Since 30 November 2026 a studied video is read against what the dance is (`pipel
 
 | Step | Profiles |
 |---|---:|
-| In the atlas | 1,665 |
-| Researched from sources (in the atlas) | 1,391 |
-| Published (passed every gate) | 1,219 |
-| **Active-ready** | **193** |
-| One item short | 199 |
-| Two items short | 121 |
-| Three to five short | 231 |
-| Story-ready, teaching withheld (sacred or restricted) | 169 |
+| In the atlas | 1,691 |
+| Researched from sources (in the atlas) | 1,435 |
+| Published (passed every gate) | 1,258 |
+| **Active-ready** | **202** |
+| One item short | 225 |
+| Two items short | 137 |
+| Three to five short | 219 |
+| Story-ready, teaching withheld (sacred or restricted) | 178 |
 
-Video studied so far: 864 lessons, 884 performances.
+Video studied so far: 928 lessons, 931 performances.
 
-Pace over the last two weeks: +48 active-ready a week.
-Pace over the last two weeks: +190 published a week.
+Pace over the last two weeks: +52 active-ready a week.
+Pace over the last two weeks: +210 published a week.
 
 ## What holds profiles back most
 
 | Missing item | Profiles |
 |---|---:|
-| the steps with their counts | 562 |
+| the steps with their counts | 575 |
 | what to avoid: common mistakes or safety | 340 |
-| a hero video that passed the vision check | 277 |
-| a lesson or performance the machine studied, with timestamps | 261 |
-| a licensed picture or licensed footage | 258 |
-| two or more signature moves | 193 |
-| ordered basic steps or a lesson ladder | 167 |
-| posture | 159 |
-| tempo, meter or the teacher's count | 146 |
-| arms and hands | 141 |
-| the instruments and what the music sounds like | 122 |
-| origins, meaning and occasions, dress and setting — written from sources | 116 |
-| formation and use of space | 68 |
+| a licensed picture or licensed footage | 263 |
+| a hero video that passed the vision check | 262 |
+| a lesson or performance the machine studied, with timestamps | 239 |
+| two or more signature moves | 188 |
+| ordered basic steps or a lesson ladder | 161 |
+| posture | 150 |
+| arms and hands | 142 |
+| tempo, meter or the teacher's count | 132 |
+| origins, meaning and occasions, dress and setting — written from sources | 113 |
+| the instruments and what the music sounds like | 113 |
+| formation and use of space | 67 |
 | known to be living, revived or historical | 7 |
 
 ## Closest to the line
@@ -50,16 +50,19 @@ Pace over the last two weeks: +190 published a week.
 - **Aerial dance** — needs: the steps with their counts
 - **Agwara** — needs: the steps with their counts
 - **Akdağmadeni halay** — needs: a licensed picture or licensed footage
+- **Al-Ayyala** — needs: the steps with their counts
 - **Alegrías** — needs: the steps with their counts
 - **Allemande** — needs: a hero video that passed the vision check
 - **Apache** — needs: the steps with their counts
 - **Attan** — needs: a hero video that passed the vision check
 - **Baladi** — needs: a hero video that passed the vision check
 - **Balboa** — needs: a hero video that passed the vision check
+- **ball de bastons** — needs: the steps with their counts
 - **Ballet** — needs: a hero video that passed the vision check
 - **Bandari dance** — needs: a hero video that passed the vision check
 - **Barn dance** — needs: what to avoid: common mistakes or safety
 - **Baroque dance** — needs: what to avoid: common mistakes or safety
+- **Belarusian folk dance** — needs: the steps with their counts
 - **Bèlè** — needs: the steps with their counts
 - **Belly dance** — needs: a hero video that passed the vision check
 - **Biguine** — needs: the steps with their counts
@@ -72,6 +75,7 @@ Pace over the last two weeks: +190 published a week.
 - **Breaking (B-boying)** — needs: the steps with their counts
 - **Britannia Coconut Dancers** — needs: the steps with their counts
 - **Bugg** — needs: ordered basic steps or a lesson ladder
+- **Bush dance** — needs: the steps with their counts
 - **Cachimbo** — needs: a licensed picture or licensed footage
 - **Cajun music** — needs: the steps with their counts
 - **Cakewalk** — needs: the steps with their counts
@@ -83,10 +87,6 @@ Pace over the last two weeks: +190 published a week.
 - **Ceracap Inai** — needs: a licensed picture or licensed footage
 - **Chari Dance** — needs: the steps with their counts
 - **Charleston** — needs: a hero video that passed the vision check
-- **Charleston** — needs: what to avoid: common mistakes or safety
-- **Cheraw (Bamboo dance)** — needs: the steps with their counts
-- **Chobi** — needs: the steps with their counts
-- **Choobazi** — needs: the steps with their counts
 
 ## The fifteen items
 

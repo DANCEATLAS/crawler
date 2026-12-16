@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Unbroken Ring of Manipur
 NARRATION: This is Ougri. 1st century CE to present.
-ON SCREEN: Hero video, first 10 seconds (wjLpHfH4OXw)
+ON SCREEN: Hero video, first 10 seconds (_B6EKQ4-T_w)
 ON SCREEN: Title card: Ougri · India · 1st century CE to present
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: The ritual is executed by an equal number of men or women who form a 
 NARRATION: Under the instruction of the maibi's opening call 'Ougri kollo' ('gather in the rope'), performers place their feet in position and grip the cord firmly.
 NARRATION: Dancers execute steps moving inward and outward relative to the circular boundary in a prescribed spatial arrangement.
 NARRATION: Watch for Ougri kollo entry, In-and-out circular stepping.
-ON SCREEN: Hero video full screen, 30–45 s (wjLpHfH4OXw)
+ON SCREEN: Hero video full screen, 30–45 s (_B6EKQ4-T_w)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Strictly closed circle formation holding an unbroken bell-tied rope; stepping in and out relative to the center
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -100,7 +100,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'wjLpHfH4OXw', 'checked_by_vision_model': False, 'title': 'Group Dance - the Miracles | Ougri 2018'}
+Hero video: {'youtube_id': '_B6EKQ4-T_w', 'checked_by_vision_model': False, 'title': 'Ougri 2017 | Dance Competition | Changkhonba Hijam'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Taut rope with bells suspended at the joints moving in unison, Symmetrical circular geometry contracting and expanding, Maibi priestess chanting at the nucleus of the circle
@@ -110,9 +110,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 73 tutorial(s) of the ritual-sacred family studied · videos studied: 73
+Source: 84 tutorial(s) of the ritual-sacred family studied · videos studied: 84
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: deong-ttakki-deongtta-eolssu; 1-2-3-4; uno dos; dong-gi-dong; dong-dong-dong; dong-ta-dong; loosen those hips; connect with the earth; knees have to be bent; arms and your hands are free; satu dua tiga empat; always smile
+Cues: 1-2-3; uno dos; 1-2-3-4; deong-ttakki-deongtta-eolssu; 1 is a tap 2 is body weight; king king king; one two three; acel aryo; wot wot; kaki bentuk v; bahu sama siku sejajar; siku ditarik ke belakang
 
 Sources (2): https://en.wikipedia.org/wiki/Ougri; https://www.wikidata.org/wiki/Q107669200

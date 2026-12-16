@@ -113,5 +113,60 @@
   ],
   "distinctive_method": "Focuses heavily on two stylistic variations—one with high bounciness (samba style) and one flatter version using different counting schemes."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-16T22:02:14Z",
+  "window": {
+   "start_s": 1,
+   "end_s": 481,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-a-2 / a-3-a-4 / a-1-a-2 / a-3-a-4",
+    "steps": [
+     {
+      "t": "2:09",
+      "name": "Carioca Run",
+      "counts": "1-a-2",
+      "feet": "Left foot crosses, right foot to the side, left foot crosses in front",
+      "body": "Arms in opposition"
+     },
+     {
+      "t": "2:20",
+      "name": "Carioca Run",
+      "counts": "a-3-a-4",
+      "feet": "Right foot to the side, left foot to the side, right foot crosses in front",
+      "body": "Arms in opposition"
+     }
+    ],
+    "pattern": "The steps are a continuous sequence of side-to-side runs that repeat.",
+    "cannot_tell": "The video is in English, and the steps are clearly visible.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "a-1 / a-2 / a-3 / a-4",
+    "steps": [
+     {
+      "t": "0:36",
+      "name": "carioca run",
+      "counts": "1 & 2 & 3 & 4",
+      "feet": "cross left foot behind right, step right to side, cross left in front, rock weight back to right foot, step left to side, cross right in front, rock weight back to left, cross right over left",
+      "body": "arms held out to sides, body turning and traveling sideways"
+     }
+    ],
+    "pattern": "a continuous sideways traveling step pattern alternating feet on counts a-1-a-2-a-3-a-4",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.0
+ }
 }

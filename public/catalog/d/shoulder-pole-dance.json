@@ -290,7 +290,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -300,13 +300,63 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "8gnNkvE3yNU",
+   "url": "https://www.youtube.com/watch?v=8gnNkvE3yNU",
+   "analysed_on": "2026-12-16",
+   "observation": {
+    "setting": "Indoor studio and outdoor rural field; cultural performance",
+    "dancers": "Group of women",
+    "formation_and_space": "Pairs facing each other across a wooden bench",
+    "posture": "Upright torso, knees slightly bent, weight shifts between feet",
+    "footwork": "Rhythmic stepping in place, alternating feet to the beat",
+    "arms_and_hands": "Holding a long wooden pole with both hands, striking the bench or the partner's pole",
+    "hips_and_torso": "Slight swaying and rhythmic movement of the torso",
+    "partnering": "Coordinated striking of poles between partners",
+    "levels_jumps_turns": "Standing level, no jumps or turns",
+    "costume_and_props": "Traditional Zhuang ethnic clothing with colorful headpieces; long wooden poles and wooden benches",
+    "cannot_infer": "Footwork details are partially obscured by the benches and the camera angle.",
+    "music_heard": {
+     "instruments": [
+      "Drums",
+      "Gongs"
+     ],
+     "vocals": "Chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 14,
+      "end_s": 20,
+      "what": "Dancers in pairs rhythmically strike their poles against a wooden bench and each other's poles while stepping in time."
+     },
+     {
+      "start_s": 30,
+      "end_s": 35,
+      "what": "Dancers in an outdoor setting strike their poles against benches in a synchronized, repetitive pattern."
+     },
+     {
+      "start_s": 40,
+      "end_s": 45,
+      "what": "Dancers perform a coordinated sequence of striking poles against each other's poles while smiling and moving in rhythm."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -316,6 +366,6 @@
   "polished": false,
   "file": "episodes/shoulder-pole-dance.json"
  },
- "fingerprint": "87f3fe9092eec5d8",
+ "fingerprint": "32576c1fbe8b2a02",
  "updated": "2026-12-16"
 }

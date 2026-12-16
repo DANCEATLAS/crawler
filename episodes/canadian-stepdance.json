@@ -2,7 +2,7 @@
  "slug": "canadian-stepdance",
  "name": "Canadian stepdance",
  "pack_version": "e2",
- "built_at": "2026-12-16T07:15:26Z",
+ "built_at": "2026-12-16T22:32:05Z",
  "researched_at": "2026-11-16T19:45:57Z",
  "qc_score": 9.6,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Canadian stepdance. 18th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (W4UC0pduttM)",
      "Title card: Canadian stepdance · Canada · 18th century to present"
     ],
     "music": "theme (30 s)"
@@ -109,7 +109,7 @@
      "Watch for Ottawa Valley aggressive step."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (W4UC0pduttM)",
      "Captions name each signature move as it appears",
      "Formation: Solo percussive stepdance performed in a small space"
     ],
@@ -699,7 +699,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "W4UC0pduttM",
+   "checked_by_vision_model": true,
+   "title": "\"Gigue de L'Isle\" French-Canadian Stepdance"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -734,8 +738,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "339 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 339,
+  "source": "364 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 364,
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -746,16 +750,16 @@
   "cues": [
    "1-2-3-4",
    "1-2-3",
-   "1 2 3 4",
    "1-2-3-4-5-6-7-8",
+   "1 2 3 4",
    "5-6-7-8",
-   "let's go",
+   "1 2 3 4 5 6",
    "step kick step kick",
-   "putar",
    "hop back",
    "un dos tres",
-   "1 2 3 4 5 6",
-   "step together step"
+   "let's go",
+   "putar",
+   "adentro"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -772,7 +776,6 @@
  },
  "gaps": [
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "notable figures",
@@ -786,6 +789,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "7391a58a909e04c4d34cf2ce8fcacf512e7bfccef6876b0262d9539557c07f39",
- "hero_checked": null
+ "input_fingerprint": "9037fed194c0bf01e8ad05bea353f8fa7aea5e4154e555592d23c889e5895fe8",
+ "hero_checked": "pass"
 }

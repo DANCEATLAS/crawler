@@ -33,14 +33,28 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Lathi_Nach",
   "wikidata_qid": "Q28184013",
   "unesco": false,
-  "hero_video_youtube_id": "enqWkVgK0Co",
+  "hero_video_youtube_id": "6ARwE8JXeUo",
   "video_stack": [
    {
-    "youtube_id": "enqWkVgK0Co",
+    "youtube_id": "6ARwE8JXeUo",
     "role": "hero",
-    "title": "Lathi Nach |  Tharu stick Dance | Typical Nepali Dance | लोक मन्च २०७३",
-    "channel": "Rodhi Music",
+    "title": "Tharu Stick Dance Khichara Mahotsab 2076",
+    "channel": "ASK Tent & Video Mixing",
     "hd": true
+   },
+   {
+    "youtube_id": "z_9HMK8I1sM",
+    "role": "rendition",
+    "title": "Dhamaka tharu stick dance",
+    "channel": "Ashok Mahato",
+    "hd": true
+   },
+   {
+    "youtube_id": "4xm8lvFbjao",
+    "role": "rendition",
+    "title": "Tharu Stick Dance || New Galaxy School - Nadipur",
+    "channel": "Bazu Magar",
+    "hd": false
    }
   ],
   "tier": "content_ready",
@@ -80,10 +94,10 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_small",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-25T21:00:11Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-16T21:00:08Z",
    "soft_fail": []
   },
   "related_slugs": [
@@ -276,41 +290,81 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 10,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "6ARwE8JXeUo",
+   "url": "https://www.youtube.com/watch?v=6ARwE8JXeUo",
+   "analysed_on": "2026-12-16",
+   "observation": {
+    "setting": "outdoor stage at a festival",
+    "dancers": "group of 8 women",
+    "formation_and_space": "circle formation, moving in a counter-clockwise direction",
+    "posture": "upright torso, knees slightly bent, weight shifts between feet",
+    "footwork": "rhythmic stepping, alternating feet, keeping time with the beat",
+    "arms_and_hands": "arms move in coordination with the rhythm, holding wooden sticks in each hand",
+    "hips_and_torso": "minimal hip movement, torso remains relatively stable",
+    "partnering": "no direct physical contact between dancers, but coordinated stick-striking with neighbors",
+    "levels_jumps_turns": "mostly at one level, occasional slight knee dips",
+    "costume_and_props": "traditional white skirts, dark tops, headpieces, and wooden sticks",
+    "cannot_infer": "exact footwork details due to low resolution and camera distance",
+    "music_heard": {
+     "instruments": [
+      "drums",
+      "cymbals"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "dancers strike their sticks against their neighbors' sticks in a rhythmic pattern while stepping"
+     },
+     {
+      "start_s": 25,
+      "end_s": 30,
+      "what": "dancers crouch slightly while continuing to strike sticks in time with the music"
+     },
+     {
+      "start_s": 45,
+      "end_s": 50,
+      "what": "dancers perform a turn while maintaining the stick-striking rhythm"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 9,
+  "gaps": 8,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/laathi-nach.json"
  },
- "fingerprint": "2f8d2f26a802db42",
- "updated": "2026-12-02"
+ "fingerprint": "362460e1efed220c",
+ "updated": "2026-12-16"
 }

@@ -5,9 +5,9 @@
  "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 13,
-  "missing": 16
+  "held": 2,
+  "one_witness": 12,
+  "missing": 15
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -62,12 +62,13 @@
    ]
   },
   "counted": {
-   "state": "one witness",
+   "state": "held",
    "value": "teachers count it aloud to two, four or eight",
    "witnesses": [
+    "the teacher El Tuzo, in a filmed lesson",
     "the teacher Luisa Fernanda Flórez Mesa, in a filmed lesson"
    ],
-   "count": 2,
+   "count": 8,
    "say_otherwise": 0
   },
   "rhythm_cell": {
@@ -81,28 +82,47 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
      "step": "Balanceo",
-     "counts": "1-2",
-     "teacher": "Luisa Fernanda Flórez Mesa",
-     "lesson": "LanJbnUHKIc"
+     "counts": "1-2-3-4",
+     "teacher": "El Tuzo",
+     "lesson": "1BAZij83Fwg"
     },
     {
-     "step": "Enlace",
-     "counts": "1-2",
-     "teacher": "Luisa Fernanda Flórez Mesa",
-     "lesson": "LanJbnUHKIc"
+     "step": "L-step",
+     "counts": "1-2-3-4",
+     "teacher": "El Tuzo",
+     "lesson": "1BAZij83Fwg"
     },
     {
-     "step": "Chacé",
-     "counts": "1-2",
-     "teacher": "Luisa Fernanda Flórez Mesa",
-     "lesson": "LanJbnUHKIc"
+     "step": "Quinta",
+     "counts": "1-2-3-4",
+     "teacher": "El Tuzo",
+     "lesson": "1BAZij83Fwg"
+    },
+    {
+     "step": "Cruzado adelante",
+     "counts": "1-2-3-4",
+     "teacher": "El Tuzo",
+     "lesson": "1BAZij83Fwg"
+    },
+    {
+     "step": "Amago centro diagonal",
+     "counts": "1-2-3-4",
+     "teacher": "El Tuzo",
+     "lesson": "1BAZij83Fwg"
+    },
+    {
+     "step": "Paso en V",
+     "counts": "1-2-3-4",
+     "teacher": "El Tuzo",
+     "lesson": "1BAZij83Fwg"
     }
    ],
    "witnesses": [
+    "the teacher El Tuzo, in a filmed lesson",
     "the teacher Luisa Fernanda Flórez Mesa, in a filmed lesson"
    ]
   },
@@ -180,7 +200,23 @@
    "state": "one witness",
    "value": [
     {
+     "call": "A ambos lados",
+     "teachers": 1
+    },
+    {
      "call": "abro, cierro",
+     "teachers": 1
+    },
+    {
+     "call": "Al otro lado",
+     "teachers": 1
+    },
+    {
+     "call": "Cambio al frente",
+     "teachers": 1
+    },
+    {
+     "call": "Cruzo adelante",
      "teachers": 1
     },
     {
@@ -201,7 +237,13 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
   },
   "by_those_who_know": {
    "state": "missing"
@@ -214,5 +256,5 @@
   "the_tradition_is_named": "Colombia, Cordoba/Sucre",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-11"
+ "updated": "2026-12-16"
 }

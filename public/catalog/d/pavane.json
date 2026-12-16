@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "pavane",
  "name": "Pavane",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IT"
@@ -387,15 +387,10 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -470,6 +465,106 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "XnoaUNBycMA",
+   "url": "https://www.youtube.com/watch?v=XnoaUNBycMA",
+   "title": "Elizabeth Dodd - How to Dance a Tudor Pavan",
+   "channel": "Higham Hall",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "en",
+   "counting_scheme": "1-2-3-close / quick-quick-slow",
+   "parts": [
+    {
+     "t": "0:01",
+     "seconds": 1,
+     "segment": "intro",
+     "note": "Welcome and introduction to the Tudor Pavan part one"
+    },
+    {
+     "t": "0:30",
+     "seconds": 30,
+     "segment": "breakdown",
+     "note": "Demonstrating the basic sideways steps and forward progression steps"
+    },
+    {
+     "t": "1:21",
+     "seconds": 81,
+     "segment": "breakdown",
+     "note": "Repeating the full sequence of steps"
+    },
+    {
+     "t": "1:47",
+     "seconds": 107,
+     "segment": "breakdown",
+     "note": "Teaching spatial variations when running out of space"
+    },
+    {
+     "t": "2:30",
+     "seconds": 150,
+     "segment": "breakdown",
+     "note": "Explaining the final bow for men and women"
+    }
+   ],
+   "steps": [
+    {
+     "name": "sideways step",
+     "counts": "1-2",
+     "description": "Stepping sideways and closing without putting full weight until needed"
+    },
+    {
+     "name": "forward double step",
+     "counts": "1-2-3-close",
+     "description": "Three steps forward beginning with the left and closing"
+    },
+    {
+     "name": "backward double step",
+     "counts": "1-2-3-close",
+     "description": "Three steps backward and closing"
+    },
+    {
+     "name": "pavan bow",
+     "counts": "various",
+     "description": "Knee bend and eye gaze to the ground for ladies and men"
+    }
+   ],
+   "cues": [
+    "left",
+    "right",
+    "close",
+    "forward",
+    "back",
+    "sideways"
+   ],
+   "common_mistakes": [
+    "putting your weight on the right foot too early"
+   ],
+   "teacher_style": "The teacher provides step-by-step instructions for historical court dances with verbal counts and directional cues. She breaks down movements into components, offering variations for different spatial constraints and specific bow techniques for men and women.",
+   "distinctive_method": "Teaching historical court dance solo without music before adding musical accompaniment in a later part.",
+   "what_works": [
+    "clear verbal counting",
+    "slow and steady pacing"
+   ],
+   "what_hinders": [
+    "no musical accompaniment during instruction"
+   ],
+   "evidence": [
+    {
+     "start_s": 35,
+     "end_s": 54,
+     "topic": "movement",
+     "observation": "Instructor demonstrates side steps lifting heels slightly off the ground",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -526,6 +621,6 @@
   "polished": false,
   "file": "episodes/pavane.json"
  },
- "fingerprint": "c2b99e7e02227e5d",
- "updated": "2026-12-15"
+ "fingerprint": "96e8fb3f0eae6622",
+ "updated": "2026-12-16"
 }

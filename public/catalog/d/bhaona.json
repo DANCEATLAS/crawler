@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "bhaona",
  "name": "Bhaona",
- "state": "teaching_withheld",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -35,34 +35,13 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Bhaona",
   "wikidata_qid": "Q405584",
   "unesco": false,
-  "hero_video_youtube_id": "a-Sao3cAj74",
+  "hero_video_youtube_id": "AsNr9JYYusM",
   "video_stack": [
    {
-    "youtube_id": "a-Sao3cAj74",
+    "youtube_id": "AsNr9JYYusM",
     "role": "hero",
-    "title": "Shwetha और Bhawna के Sensuous Moves ने किया Judges को Impress | India's Best Dancer",
-    "channel": "SET India",
-    "hd": true
-   },
-   {
-    "youtube_id": "bZsxxaMTvJc",
-    "role": "rendition",
-    "title": "India's Best Dancer S3 | Bhawna और Samarpan की Romantic Act ने बटोरी Judges की तारीफ | Performance",
-    "channel": "SET India",
-    "hd": true
-   },
-   {
-    "youtube_id": "z4IOd5AtH1Q",
-    "role": "rendition",
-    "title": "Geeta माँ ने दी Muskan और  Bhawna को Advice | India's Best Dancer 2 | इंडियाज बेस्ट डांसर 2",
-    "channel": "SET India",
-    "hd": true
-   },
-   {
-    "youtube_id": "FMNK8AykLxM",
-    "role": "rendition",
-    "title": "Swetha और Bhawna के Sassy Act को मिला Judges से Standing Ovation | India's Best Dancer| Performances",
-    "channel": "SET India",
+    "title": "Assamese vauna//বালি,সুগ্ৰীৱ আৰু হনুমানৰ অদ্ভূত প্ৰৱেশ সুন্দৰ অভিনয়।#bali#honuman#culture#vauna",
+    "channel": "অসমীয়া সংস্কৃতি ভাওনা",
     "hd": true
    }
   ],
@@ -105,10 +84,10 @@
   "sacred_note": "Bhaona is a Hindu Vaishnavite devotional performance tradition linked to satra monasteries and namghars; female roles are traditionally acted by male bhaoriyas and casting remains bounded within satra institutional networks.",
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-16T05:57:18Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-16T21:01:33Z",
    "soft_fail": []
   },
   "related_slugs": [
@@ -332,25 +311,19 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
-  "of": 6,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ]
+  "have": 6,
+  "of": 6
  },
  "teaching_withheld": "Bhaona is a Hindu Vaishnavite devotional performance tradition linked to satra monasteries and namghars; female roles are traditionally acted by male bhaoriyas and casting remains bounded within satra institutional networks.",
  "episodes": {
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 6,
+  "gaps": 5,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/bhaona.json"
  },
- "fingerprint": "d522b4e224434a86",
+ "fingerprint": "1df45bc281b6533d",
  "updated": "2026-12-16"
 }

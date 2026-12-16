@@ -1,43 +1,31 @@
 {
  "contract": "da_machine_v1",
- "generated_at": "2026-12-16T07:16:39Z",
+ "generated_at": "2026-12-16T22:33:08Z",
  "last_night": {
   "date": "2026-12-16",
-  "started": "2026-12-16T04:24:13Z",
-  "finished": "2026-12-16T07:16:37Z",
-  "minutes": 172,
-  "questions": 499,
-  "unanswered": 4,
+  "started": "2026-12-16T19:30:35Z",
+  "finished": "2026-12-16T22:33:06Z",
+  "minutes": 183,
+  "questions": 563,
+  "unanswered": 1,
   "stages": 19,
-  "errors": [],
+  "errors": [
+   "teaching: open paper search: HTTP 503 https://www.ebi.ac.uk/europepmc/webservices/rest/search :: {\"errCode\":503,\"errMsg\":\"Search service is temporarily unavailable. Please retry later.\"}"
+  ],
   "trouble": [
-   "research: model trouble: overloaded 21, day_quota_used_up 5, timeout_or_network 2, model_gone 1",
-   "qc: model trouble: waited_seconds 90, overloaded 3, model_gone 1",
-   "hero_qc: model trouble: waited_seconds 159, overloaded 12, model_gone 2",
-   "teaching: model trouble: waited_seconds 45, overloaded 4, model_gone 2",
-   "craft: model trouble: waited_seconds 114, overloaded 2, model_gone 1, unusable_answer 1",
-   "for_whom: model trouble: waited_seconds 162, overloaded 3, model_gone 1",
-   "pedagogy: model trouble: waited_seconds 38, overloaded 7, model_gone 2, key_refused 2, no_model_available 2",
-   "footage: model trouble: overloaded 2",
-   "pictures: model trouble: overloaded 2",
+   "research: model trouble: overloaded 18, day_quota_used_up 5, timeout_or_network 1, model_gone 1",
+   "qc: model trouble: waited_seconds 135, overloaded 5, model_gone 1",
+   "hero_qc: model trouble: overloaded 5",
+   "teaching: model trouble: waited_seconds 72, overloaded 4, model_gone 2",
+   "craft: model trouble: waited_seconds 102, overloaded 3, model_gone 1",
+   "pedagogy: model trouble: waited_seconds 45, overloaded 26, unusable_answer 3, model_gone 2, timeout_or_network 1",
+   "footage: model trouble: waited_seconds 11",
+   "pictures: model trouble: overloaded 1",
+   "episodes: model trouble: overloaded 1",
    "translate: model trouble: overloaded 1"
   ]
  },
  "nights": [
-  {
-   "date": "2026-12-05",
-   "minutes": 159,
-   "questions": 730,
-   "unanswered": 1,
-   "errors": 0
-  },
-  {
-   "date": "2026-12-06",
-   "minutes": 173,
-   "questions": 668,
-   "unanswered": 0,
-   "errors": 0
-  },
   {
    "date": "2026-12-07",
    "minutes": 248,
@@ -103,23 +91,30 @@
   },
   {
    "date": "2026-12-16",
-   "minutes": 172,
-   "questions": 499,
+   "minutes": 177,
+   "questions": 512,
    "unanswered": 4,
    "errors": 0
+  },
+  {
+   "date": "2026-12-16",
+   "minutes": 183,
+   "questions": 563,
+   "unanswered": 1,
+   "errors": 1
   }
  ],
  "counts": {
-  "listed": 1665,
-  "researched": 1391,
-  "published": 1219,
-  "active_ready": 193,
-  "one_short": 199,
-  "two_short": 121,
-  "three_to_five_short": 231,
-  "story_ready_teaching_withheld": 169,
-  "lessons_studied": 864,
-  "performances_observed": 884
+  "listed": 1691,
+  "researched": 1435,
+  "published": 1258,
+  "active_ready": 202,
+  "one_short": 225,
+  "two_short": 137,
+  "three_to_five_short": 219,
+  "story_ready_teaching_withheld": 178,
+  "lessons_studied": 928,
+  "performances_observed": 931
  },
  "line": [
   {
@@ -367,27 +362,27 @@
   },
   {
    "date": "2026-12-16",
-   "listed": 1665,
-   "researched": 1391,
-   "published": 1219,
-   "active_ready": 193,
-   "lessons_studied": 864,
-   "performances_observed": 884
+   "listed": 1691,
+   "researched": 1435,
+   "published": 1258,
+   "active_ready": 202,
+   "lessons_studied": 928,
+   "performances_observed": 931
   }
  ],
  "pace": {
   "days": 14,
   "per_night": {
-   "listed": 12.3,
-   "published": 27.2,
-   "active_ready": 6.9
+   "listed": 14.1,
+   "published": 30.0,
+   "active_ready": 7.5
   }
  },
  "blockers": [
   {
    "key": "footwork_counts",
    "label": "the steps with their counts",
-   "profiles": 562
+   "profiles": 575
   },
   {
    "key": "mistakes",
@@ -395,59 +390,59 @@
    "profiles": 340
   },
   {
+   "key": "picture",
+   "label": "a licensed picture or licensed footage",
+   "profiles": 263
+  },
+  {
    "key": "hero_video",
    "label": "a hero video that passed the vision check",
-   "profiles": 277
+   "profiles": 262
   },
   {
    "key": "study_video",
    "label": "a lesson or performance the machine studied, with timestamps",
-   "profiles": 261
-  },
-  {
-   "key": "picture",
-   "label": "a licensed picture or licensed footage",
-   "profiles": 258
+   "profiles": 239
   },
   {
    "key": "signature_moves",
    "label": "two or more signature moves",
-   "profiles": 193
+   "profiles": 188
   },
   {
    "key": "lesson_plan",
    "label": "ordered basic steps or a lesson ladder",
-   "profiles": 167
+   "profiles": 161
   },
   {
    "key": "posture",
    "label": "posture",
-   "profiles": 159
-  },
-  {
-   "key": "rhythm",
-   "label": "tempo, meter or the teacher's count",
-   "profiles": 146
+   "profiles": 150
   },
   {
    "key": "arms",
    "label": "arms and hands",
-   "profiles": 141
+   "profiles": 142
   },
   {
-   "key": "sound",
-   "label": "the instruments and what the music sounds like",
-   "profiles": 122
+   "key": "rhythm",
+   "label": "tempo, meter or the teacher's count",
+   "profiles": 132
   },
   {
    "key": "story",
    "label": "origins, meaning and occasions, dress and setting — written from sources",
-   "profiles": 116
+   "profiles": 113
+  },
+  {
+   "key": "sound",
+   "label": "the instruments and what the music sounds like",
+   "profiles": 113
   },
   {
    "key": "formation",
    "label": "formation and use of space",
-   "profiles": 68
+   "profiles": 67
   },
   {
    "key": "status",
@@ -484,6 +479,16 @@
    ],
    "need_keys": [
     "picture"
+   ]
+  },
+  {
+   "slug": "al-ayyala",
+   "name": "Al-Ayyala",
+   "needs": [
+    "the steps with their counts"
+   ],
+   "need_keys": [
+    "footwork_counts"
    ]
   },
   {
@@ -547,6 +552,16 @@
    ]
   },
   {
+   "slug": "ball-de-bastons",
+   "name": "ball de bastons",
+   "needs": [
+    "the steps with their counts"
+   ],
+   "need_keys": [
+    "footwork_counts"
+   ]
+  },
+  {
    "slug": "ballet",
    "name": "Ballet",
    "needs": [
@@ -584,6 +599,16 @@
    ],
    "need_keys": [
     "mistakes"
+   ]
+  },
+  {
+   "slug": "belarusian-folk-dance",
+   "name": "Belarusian folk dance",
+   "needs": [
+    "the steps with their counts"
+   ],
+   "need_keys": [
+    "footwork_counts"
    ]
   },
   {
@@ -707,6 +732,16 @@
    ]
   },
   {
+   "slug": "bush-dance",
+   "name": "Bush dance",
+   "needs": [
+    "the steps with their counts"
+   ],
+   "need_keys": [
+    "footwork_counts"
+   ]
+  },
+  {
    "slug": "cachimbo",
    "name": "Cachimbo",
    "needs": [
@@ -815,46 +850,6 @@
    "need_keys": [
     "hero_video"
    ]
-  },
-  {
-   "slug": "charleston-usa",
-   "name": "Charleston",
-   "needs": [
-    "what to avoid: common mistakes or safety"
-   ],
-   "need_keys": [
-    "mistakes"
-   ]
-  },
-  {
-   "slug": "cheraw",
-   "name": "Cheraw (Bamboo dance)",
-   "needs": [
-    "the steps with their counts"
-   ],
-   "need_keys": [
-    "footwork_counts"
-   ]
-  },
-  {
-   "slug": "chobi",
-   "name": "Chobi",
-   "needs": [
-    "the steps with their counts"
-   ],
-   "need_keys": [
-    "footwork_counts"
-   ]
-  },
-  {
-   "slug": "choobazi",
-   "name": "Choobazi",
-   "needs": [
-    "the steps with their counts"
-   ],
-   "need_keys": [
-    "footwork_counts"
-   ]
   }
  ],
  "owner": {
@@ -863,52 +858,53 @@
   "verified_at": "2026-12-13"
  },
  "study": {
-  "topics": 133,
+  "topics": 144,
   "topics_read": 95,
   "first": {
-   "topics": 67,
+   "topics": 78,
    "read": 36
   },
   "next": [
-   "how_a_figure_moves_when_it_talks",
-   "a_figure_almost_human",
-   "machines_that_befriend_and_loneliness",
-   "dependence_on_a_machine_that_talks",
-   "bonds_with_one_side_only",
-   "answering_to_another_person"
+   "answering_to_another_person",
+   "how_a_talk_with_a_machine_is_begun",
+   "a_machine_that_speaks_first",
+   "taking_turns_with_a_machine",
+   "a_figure_that_stays_with_a_person_for_months",
+   "how_a_figure_moves_when_it_talks"
   ],
   "papers_read": 64,
-  "lessons_studied": 330,
-  "teachers_studied": 307,
+  "lessons_studied": 339,
+  "teachers_studied": 315,
   "findings_checked": 454,
   "practices": 43,
   "practices_in_dna": 38
  },
  "last_crawl": {
-  "at": "2026-12-16T03:56:42Z",
+  "at": "2026-12-16T19:00:25Z",
   "hero": {
-   "to_try": 78,
-   "tried": 78,
-   "found": 50,
+   "to_try": 70,
+   "tried": 70,
+   "found": 46,
    "once_more_under_the_new_search": 40,
-   "still_waiting_for_it": 178,
-   "looked_for_with_a_name_in_its_own_language": 37,
-   "found_as_a_small_film": 25,
+   "still_waiting_for_it": 138,
+   "looked_for_with_a_name_in_its_own_language": 26,
+   "found_as_a_small_film": 26,
    "videos_left_out_by_reason": {
-    "its title and description do not name the dance": 745,
-    "few likes for its views": 21,
-    "a music video, a song or a film": 137,
-    "fewer than 5 likes": 37,
-    "few likes or no comments, and its title does not name the dance": 22,
-    "too short or too long": 8
+    "a music video, a song or a film": 64,
+    "its title and description do not name the dance": 701,
+    "fewer than 5 likes": 14,
+    "few likes for its views": 17,
+    "few likes or no comments, and its title does not name the dance": 11,
+    "may not be shown inside a page": 3,
+    "too short or too long": 5
    }
   },
   "lessons": {
-   "due": 11,
-   "looked_at": 11,
-   "found": 8,
-   "second_looks": 9,
-   "one_more_lesson": 1,
+   "due": 32,
+   "looked_at": 32,
+   "found": 20,
+   "second_looks": 12,
+   "one_more_lesson": 11,
    "without_a_wider_articles_names": 0
   },
   "viral": {

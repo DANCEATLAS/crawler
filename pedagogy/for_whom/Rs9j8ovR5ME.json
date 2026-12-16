@@ -1,6 +1,6 @@
 {
  "youtube_id": "Rs9j8ovR5ME",
- "version": 2,
+ "version": 3,
  "title": "Как научиться танцевать дома. 5 ПРОСТЫХ ДВИЖЕНИЙ ДЛЯ НАЧИНАЮЩИХ.",
  "channel": "Rianna Bartuli",
  "seconds": 824,
@@ -17,188 +17,48 @@
    "status": "read",
    "without_the_learner_named": 0,
    "reader": "gemini-3.5-flash-lite",
-   "proposed": 5,
+   "proposed": 4,
    "outside_the_stretch": 0,
-   "limits": "The instructor demonstrates four simple steps with variations and encourages practice to music.",
-   "made_for": "совершенно не умеешь танцевать",
+   "limits": "The instructor demonstrates two more basic dance moves and how to combine them with music.",
+   "made_for": "для начинающих",
    "checker": "gemini-3.1-flash-lite",
    "controls": [
+    "said to anyone",
     "invented"
    ],
    "not_said": 0,
-   "said_otherwise": 0,
-   "said_to_anyone": 0,
-   "on": "2026-12-16"
-  },
-  {
-   "start": 600,
-   "end": 824,
-   "status": "read",
-   "without_the_learner_named": 0,
-   "reader": "gemini-3.5-flash-lite",
-   "proposed": 8,
-   "outside_the_stretch": 0,
-   "limits": "This stretch shows no safety instructions or advice on body pain and strain.",
-   "made_for": "начинающих",
-   "checker": "gemini-3.1-flash-lite",
-   "controls": [
-    "invented",
-    "said elsewhere"
-   ],
-   "not_said": 0,
-   "said_otherwise": 0,
-   "said_to_anyone": 0,
+   "said_otherwise": 1,
+   "said_to_anyone": 1,
    "on": "2026-12-16"
   }
  ],
  "moves": [
   {
-   "t": "0:25",
+   "t": "0:11",
    "who": "",
-   "kind": "who_it_is_for",
-   "says": "The teacher addresses beginners who cannot dance at all, promising they will learn how to look confident at a party.",
-   "cue": "даже если ты совсем не умеешь танцевать",
-   "case": "ты совсем не умеешь танцевать",
+   "kind": "first_words",
+   "says": "The teacher greets the learners and introduces himself as a professional dancer who works with Russian pop stars.",
+   "cue": "Всем привет! Меня зовут Иван.",
+   "case": "These learners are meeting the dance teacher.",
    "reader": "gemini-3.5-flash-lite",
    "checker": "gemini-3.1-flash-lite",
    "stretch": 0
   },
   {
-   "t": "0:41",
+   "t": "0:18",
    "who": "",
    "kind": "what_they_come_for",
-   "says": "The teacher promises 5 simple basic dance movements to look confident and feel great at any party.",
-   "cue": "5 простых базовых танцевальных движений",
-   "case": "достойно выглядеть и уверенно себя чувствовать",
+   "says": "The teacher promises to teach them how to look cool and confident on a party dance floor even if they cannot dance at all.",
+   "cue": "как круто и достойно выглядеть на вечеринке, даже если ты совсем не",
+   "case": "These learners want to look good at parties without knowing how to dance.",
    "reader": "gemini-3.5-flash-lite",
    "checker": "gemini-3.1-flash-lite",
    "stretch": 0
-  },
-  {
-   "t": "1:36",
-   "who": "",
-   "kind": "safety",
-   "says": "The teacher warns against chaotic, sharp hand movements to avoid hitting anyone and scaring people away.",
-   "cue": "без всякой суеты",
-   "case": "будешь отталкивать человека от себя",
-   "reader": "gemini-3.5-flash-lite",
-   "checker": "gemini-3.1-flash-lite",
-   "stretch": 0
-  },
-  {
-   "t": "4:15",
-   "who": "",
-   "kind": "safety",
-   "says": "The teacher advises against doing movements too abruptly so people won't be scared to approach and make the dancer nervous.",
-   "cue": "не надо делать это резко",
-   "case": "люди просто побоятся к вам подходить",
-   "reader": "gemini-3.5-flash-lite",
-   "checker": "gemini-3.1-flash-lite",
-   "stretch": 0
-  },
-  {
-   "t": "5:47",
-   "who": "",
-   "kind": "about_them",
-   "says": "The teacher reassures learners not to worry if something does not work out at first, emphasizing practice and perseverance.",
-   "cue": "не переживайте, если у вас поначалу что-то не получается",
-   "case": "у вас поначалу что-то не получается",
-   "reader": "gemini-3.5-flash-lite",
-   "checker": "gemini-3.1-flash-lite",
-   "stretch": 0
-  },
-  {
-   "t": "10:05",
-   "who": "",
-   "kind": "their_choice",
-   "says": "The teacher suggests closing your eyes if it helps you relax into the movement.",
-   "cue": "Закрывайте глаза, если вам это помогает",
-   "case": "if it helps you relax",
-   "reader": "gemini-3.5-flash-lite",
-   "checker": "gemini-3.1-flash-lite",
-   "stretch": 600
-  },
-  {
-   "t": "11:09",
-   "who": "",
-   "kind": "their_choice",
-   "says": "The teacher gives freedom of direction, showing that you can step not only forward but also to the side.",
-   "cue": "Шагать можно не только вперед, можно делать движение в сторону",
-   "case": "you can step not only forward",
-   "reader": "gemini-3.5-flash-lite",
-   "checker": "gemini-3.1-flash-lite",
-   "stretch": 600
-  },
-  {
-   "t": "11:28",
-   "who": "",
-   "kind": "their_choice",
-   "says": "The teacher encourages improvisation, telling learners they can step backward or anywhere else because it does not matter.",
-   "cue": "Пробуйте импровизировать, можно сделать шаг назад",
-   "case": "absolute not matter where you step",
-   "reader": "gemini-3.5-flash-lite",
-   "checker": "gemini-3.1-flash-lite",
-   "stretch": 600
-  },
-  {
-   "t": "11:34",
-   "who": "",
-   "kind": "about_them",
-   "says": "The teacher reassures the learners that the exact direction of their steps is unimportant.",
-   "cue": "абсолютно не важно, куда вы шагаете",
-   "case": "absolute not matter where you step",
-   "reader": "gemini-3.5-flash-lite",
-   "checker": "gemini-3.1-flash-lite",
-   "stretch": 600
-  },
-  {
-   "t": "11:42",
-   "who": "",
-   "kind": "pace_and_rest",
-   "says": "The teacher advises starting always with a slow pace and gradually increasing the rhythm.",
-   "cue": "Начинайте всегда с медленного и потихонечку увеличивайте ритм",
-   "case": "starting with a slow pace",
-   "reader": "gemini-3.5-flash-lite",
-   "checker": "gemini-3.1-flash-lite",
-   "stretch": 600
-  },
-  {
-   "t": "11:51",
-   "who": "",
-   "kind": "their_choice",
-   "says": "The teacher shows that hand movements can also be varied according to preference, such as rotating the wrists.",
-   "cue": "крутить ручками можно вот таким образом",
-   "case": "hands can be varied",
-   "reader": "gemini-3.5-flash-lite",
-   "checker": "gemini-3.1-flash-lite",
-   "stretch": 600
-  },
-  {
-   "t": "13:01",
-   "who": "",
-   "kind": "when_it_is_hard",
-   "says": "The teacher advises performing movements slowly if doing them quickly is difficult, until the muscles remember the trajectory.",
-   "cue": "Не получается быстро, делайте медленно",
-   "case": "not getting it fast",
-   "reader": "gemini-3.5-flash-lite",
-   "checker": "gemini-3.1-flash-lite",
-   "stretch": 600
-  },
-  {
-   "t": "13:17",
-   "who": "",
-   "kind": "about_them",
-   "says": "The teacher encourages learners not to get upset if something is unclear, suggesting they simply rewind and rewatch the video.",
-   "cue": "Не расстраиваемся... перематывайте видео, просматривайте еще раз",
-   "case": "if something is unclear",
-   "reader": "gemini-3.5-flash-lite",
-   "checker": "gemini-3.1-flash-lite",
-   "stretch": 600
   }
  ],
  "tries": {},
- "read_to": 824,
+ "read_to": 600,
  "speakers": [],
  "people_of_the_craft": [],
- "made_for": "совершенно не умеешь танцевать"
+ "made_for": "для начинающих"
 }

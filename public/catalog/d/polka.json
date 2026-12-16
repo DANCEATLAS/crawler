@@ -580,9 +580,104 @@
   "have": 15,
   "of": 15,
   "via": {
-   "study_video": "performance"
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "fYm-N2qiV_Q",
+   "url": "https://www.youtube.com/watch?v=fYm-N2qiV_Q",
+   "title": "POLKA Dancing Lesson - American Style Part 1",
+   "channel": "Simply Polish",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:12",
+     "seconds": 12,
+     "segment": "intro",
+     "note": "welcomes viewers and introduces polka dancing"
+    },
+    {
+     "t": "0:24",
+     "seconds": 24,
+     "segment": "breakdown",
+     "note": "demonstrates basic footwork solo"
+    },
+    {
+     "t": "0:41",
+     "seconds": 41,
+     "segment": "context",
+     "note": "explains history and American style Chicago Hop"
+    },
+    {
+     "t": "1:07",
+     "seconds": 67,
+     "segment": "breakdown",
+     "note": "practices footwork with hop solo"
+    },
+    {
+     "t": "1:33",
+     "seconds": 93,
+     "segment": "breakdown",
+     "note": "introduces partner hold and joint footwork"
+    },
+    {
+     "t": "2:38",
+     "seconds": 158,
+     "segment": "follow_along",
+     "note": "dances with partner to music"
+    },
+    {
+     "t": "3:30",
+     "seconds": 210,
+     "segment": "recap",
+     "note": "concludes first lesson on polka dancing"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic Polka Step",
+     "counts": "1 2 3",
+     "description": "Three steps with a hop"
+    }
+   ],
+   "cues": [
+    "right foot left foot right foot",
+    "1 2 3"
+   ],
+   "images": [
+    "the polka is an exercise"
+   ],
+   "teacher_style": "The teacher explains steps clearly with verbal counts and demonstrates solo first before adding a partner. She maintains an encouraging, friendly tone throughout.",
+   "distinctive_method": "uses her brother as an on-camera partner to demonstrate couple positioning and holds",
+   "what_works": [
+    "breaking down solo footwork before partnering",
+    "counting out loud consistently"
+   ],
+   "what_hinders": [
+    "none noted"
+   ],
+   "evidence": [
+    {
+     "start_s": 24,
+     "end_s": 38,
+     "topic": "movement",
+     "observation": "teacher steps side to side demonstrating foot sequence",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "ZrWJL8JZLT0",
@@ -646,6 +741,6 @@
   ],
   "file": "episodes/polka.json"
  },
- "fingerprint": "4b5eb35b02c5ccc0",
- "updated": "2026-12-13"
+ "fingerprint": "a8ded8b292094d37",
+ "updated": "2026-12-16"
 }

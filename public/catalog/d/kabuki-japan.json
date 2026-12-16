@@ -154,23 +154,6 @@
     "named"
    ]
   },
-  "tutorials": [
-   {
-    "youtube_id": "oidE2SSDczw",
-    "title": "Kabuki: The people's dramatic art - Amanda Mattes",
-    "channel": "TED-Ed",
-    "level": "general",
-    "pos": 3,
-    "neg": 0,
-    "ratio": 3.0,
-    "evidence": [
-     "Very nice video ! Thank you so well explained",
-     "Thank you so much!\n",
-     "It all makes sense now....O.O"
-    ],
-    "lesson_status": "in_review"
-   }
-  ],
   "related_slugs": [
    "noh"
   ]
@@ -433,25 +416,49 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "File:Kabukiza - Tokyo - 2025-06-02.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Kabukiza_-_Tokyo_-_2025-06-02.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Nesnad / Wikimedia Commons / CC BY-SA 4.0",
+    "description": "Kabuki-za (歌舞伎座)",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKabukiza_-_Tokyo_-_2025-06-02.webm",
+    "source": "commons"
+   },
+   {
+    "title": "Yoshi No Yama",
+    "url": "https://archive.org/details/yoshinoyama",
+    "year": 1951,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "A classical Japanese dance in which a single performer, with the aid of the \"figure in black\" on stage, tells the entire story. Shows the application of kabuki makeup. A buyo dance with the stylization of the noh tradition is performed with masks and characteristic folk humor. SummaryPresents a sing",
+    "source": "archive"
+   },
+   {
+    "title": "Sahomi Tachibana American Legacy Of A Japanese Dancer",
+    "url": "https://archive.org/details/sahomi-tachibana",
+    "year": 2022,
+    "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "attribution": "Internet Archive",
+    "description": "Born in Mountain View, California in 1924, Doris Haruno Abey began studying traditional Japanese dance at age seven. Between raspberry seasons, her farming family was active in the local kabuki theater, pointing the young girl to her life’s passion. For several years, Doris studied dance in Japan, e",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-15T07:20:11Z",
   "qc_score": 9.7
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "lesson_plan",
@@ -460,13 +467,60 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "jVDUcFOnVKk",
+   "url": "https://www.youtube.com/watch?v=jVDUcFOnVKk",
+   "analysed_on": "2026-12-16",
+   "observation": {
+    "setting": "Outdoor stage at night, Portland Japanese Garden, with an audience seated in front.",
+    "dancers": "One solo performer, male, dressed as an onnagata.",
+    "formation_and_space": "Solo performer moves across the stage, sometimes kneeling, sometimes standing.",
+    "posture": "Upright, often with a slight forward lean; knees are frequently bent.",
+    "footwork": "Small, sliding steps; feet are often close together or in a kneeling position.",
+    "arms_and_hands": "Highly stylized, expressive movements; hands often hold props like a paper fan or a parasol.",
+    "hips_and_torso": "Controlled, subtle movements; the torso remains relatively stable while the arms and head move.",
+    "partnering": "None; an assistant is present on stage but does not dance.",
+    "levels_jumps_turns": "Transitions between standing and kneeling; no jumps or complex floor work.",
+    "costume_and_props": "Elaborate kimono, traditional makeup (white face, red accents), and hair ornaments; props include a paper fan and a parasol.",
+    "cannot_infer": "Specific weight transfer details due to the distance of the camera.",
+    "music_heard": {
+     "instruments": [
+      "shamisen",
+      "percussion"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "varied",
+     "meter_feel": "free"
+    },
+    "signature_moments": [
+     {
+      "start_s": 21,
+      "end_s": 27,
+      "what": "The performer holds a dramatic, frozen facial expression and posture, known as a mie pose."
+     },
+     {
+      "start_s": 132,
+      "end_s": 136,
+      "what": "The performer transitions from a standing position to a kneeling position with controlled, deliberate movements."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -476,6 +530,6 @@
   "polished": false,
   "file": "episodes/kabuki-japan.json"
  },
- "fingerprint": "bbbf277e4fcc4541",
+ "fingerprint": "f1b1f99118fdb0aa",
  "updated": "2026-12-16"
 }

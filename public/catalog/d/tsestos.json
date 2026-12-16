@@ -280,7 +280,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 10,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -288,23 +288,68 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "JQJw_O5qI18",
+   "url": "https://www.youtube.com/watch?v=JQJw_O5qI18",
+   "analysed_on": "2026-12-16",
+   "observation": {
+    "setting": "Outdoor wooden stage at night with stone-like backdrop and potted plants, performance setting.",
+    "dancers": "Mixed group of men and women (about 12 dancers total); later all men form a single line.",
+    "formation_and_space": "Initially a mixed-gender curved line/circle moving in a circle, then transitioning into a straight horizontal line of men across the stage.",
+    "posture": "Torso upright with slight forward inclination; knees kept continuously bent and flexible throughout.",
+    "footwork": "Rhythmic stepping with side-to-side steps, quick weight shifts, stamps, and high knee lifts (stamps/kicks on fast beats).",
+    "arms_and_hands": "Arms held extended or linked at shoulder/waist level, gripping belts (zonaria) of adjacent dancers.",
+    "hips_and_torso": "Torso remains relatively stable while lower body and knees articulate deeply with bounces and bends.",
+    "partnering": "Side-by-side line dance formation holding belts/hands; no individual partner work.",
+    "levels_jumps_turns": "Knees bent low, occasional deep crouches/squats to the floor, high knee lifts and kicks.",
+    "costume_and_props": "Traditional Greek folk costumes: men in brown trousers/baggy breeches, white shirts, dark vests, red sashes (zonaria), and dark hats; women in dark skirts with patterned borders, aprons, white blouses, and red headscarves.",
+    "cannot_infer": "Exact foot articulation details obscured by dark footwear and low-resolution lighting in wide shots.",
+    "music_heard": {
+     "instruments": [
+      "davul",
+      "zurna",
+      "accordion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 1,
+      "end_s": 8,
+      "what": "Curved line of mixed dancers stepping in a circle with knees bent and belt-hold."
+     },
+     {
+      "start_s": 121,
+      "end_s": 130,
+      "what": "Men aligned in a straight horizontal line stepping together in sync with bent knees."
+     },
+     {
+      "start_s": 247,
+      "end_s": 255,
+      "what": "High knee lifts in place with rapid stamping footwork in the male line."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -314,6 +359,6 @@
   "polished": false,
   "file": "episodes/tsestos.json"
  },
- "fingerprint": "e2dab8966a81f5bb",
- "updated": "2026-12-15"
+ "fingerprint": "82b76c109f55862e",
+ "updated": "2026-12-16"
 }

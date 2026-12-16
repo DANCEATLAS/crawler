@@ -2,7 +2,7 @@
  "slug": "crnogorka-dance",
  "name": "Crnogorka (dance)",
  "pack_version": "e2",
- "built_at": "2026-12-16T07:15:26Z",
+ "built_at": "2026-12-16T22:32:05Z",
  "researched_at": "2026-12-06T18:32:15Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -65,7 +65,7 @@
      "This is Crnogorka (dance). 20th century documentation (1977)."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (TaI7g3BngR8)",
      "Title card: Crnogorka (dance) · North Macedonia · 20th century documentation (1977)"
     ],
     "music": "theme (30 s)"
@@ -107,7 +107,7 @@
      "Watch for Half-foot travel, Oro jump."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (TaI7g3BngR8)",
      "Captions name each signature move as it appears",
      "Formation: Half circle open chain formation"
     ],
@@ -710,7 +710,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "TaI7g3BngR8",
+   "checked_by_vision_model": false,
+   "title": "Саво Шумар - Приморка и Црногорка"
+  },
   "wardrobe": {
    "policy": "neutral dress: the sources do not describe the costume yet",
    "dress_the_narrator": false,
@@ -745,8 +749,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "339 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 339,
+  "source": "364 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 364,
   "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -757,16 +761,16 @@
   "cues": [
    "1-2-3-4",
    "1-2-3",
-   "1 2 3 4",
    "1-2-3-4-5-6-7-8",
+   "1 2 3 4",
    "5-6-7-8",
-   "let's go",
+   "1 2 3 4 5 6",
    "step kick step kick",
-   "putar",
    "hop back",
    "un dos tres",
-   "1 2 3 4 5 6",
-   "step together step"
+   "let's go",
+   "putar",
+   "adentro"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -784,7 +788,7 @@
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
-  "a hero video",
+  "the hero video's vision check",
   "licensed images (3 needed)",
   "licensed reference footage",
   "the costume & setting section",
@@ -797,6 +801,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "7972cdd1e3a0df9e79ad07c4f8a58e801cb2e4a916936203d21d43c976c6b253",
- "hero_checked": null
+ "input_fingerprint": "3bed98e7cce808a0b03dc1f30fb3bc8d721f0d66ec24be3c8e4a08823567e03e",
+ "hero_checked": "fail"
 }

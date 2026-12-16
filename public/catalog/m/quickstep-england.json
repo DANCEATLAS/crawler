@@ -5,8 +5,8 @@
  "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 12,
+  "held": 2,
+  "one_witness": 10,
   "missing": 17
  },
  "a_first_piece_could_be_asked_for": false,
@@ -78,7 +78,7 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
      "step": "basic step",
@@ -91,9 +91,34 @@
      "counts": "3",
      "teacher": "vivaladance",
      "lesson": "5y7XQ3_3iK4"
+    },
+    {
+     "step": "Chasse",
+     "counts": "slow-quick-quick-slow",
+     "teacher": "Egils Smagris",
+     "lesson": "KIsaBN_2Tl0"
+    },
+    {
+     "step": "Quarter Turn to Right",
+     "counts": "slow-quick-quick-slow",
+     "teacher": "Egils Smagris",
+     "lesson": "KIsaBN_2Tl0"
+    },
+    {
+     "step": "Progressive Chasse",
+     "counts": "slow-quick-quick-slow",
+     "teacher": "Egils Smagris",
+     "lesson": "KIsaBN_2Tl0"
+    },
+    {
+     "step": "Natural Spin Turn",
+     "counts": "slow-quick-quick-slow",
+     "teacher": "Egils Smagris",
+     "lesson": "KIsaBN_2Tl0"
     }
    ],
    "witnesses": [
+    "the teacher Egils Smagris, in a filmed lesson",
     "the teacher vivaladance, in a filmed lesson"
    ]
   },
@@ -172,14 +197,18 @@
  },
  "teaching": {
   "calls": {
-   "state": "one witness",
+   "state": "held",
    "value": [
+    {
+     "call": "side close side",
+     "teachers": 2
+    },
     {
      "call": "right foot forward",
      "teachers": 1
     },
     {
-     "call": "side close side",
+     "call": "toe-toe-toe-heel",
      "teachers": 1
     }
    ],
@@ -209,5 +238,5 @@
   "the_tradition_is_named": "United Kingdom, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-16"
 }

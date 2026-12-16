@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-16 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; signature moves; notable figures; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; signature moves; notable figures; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An encouraging cultural guide rooted in Nagpuri folk traditions who emphasizes group harmony and smooth movement.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Courtyards of Chota Nagpur: The Rhythm of Lahasua
 NARRATION: This is Lahasua. Traditional.
-ON SCREEN: Hero video, first 10 seconds (7jl-tW01CtQ)
+ON SCREEN: Hero video, first 10 seconds (uPvLMkJ4Tgg)
 ON SCREEN: Title card: Lahasua · India · Traditional
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ MUSIC: underscore
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Women form a linear line while holding each other's hands, executing movements in a circle.
 NARRATION: The dance is characterized by feminine grace, with women singing while dancing in unison.
-ON SCREEN: Hero video full screen, 30–45 s (7jl-tW01CtQ)
+ON SCREEN: Hero video full screen, 30–45 s (uPvLMkJ4Tgg)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Linear line formed into a circle within a courtyard
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -294,7 +294,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Lahasua is performed in household courtyards (angnai) across the Chota Nagpur Plateau in Jharkhand.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': '7jl-tW01CtQ', 'checked_by_vision_model': False, 'title': 'Folk Dances of india for competitive Exams | Classical ,folk dances of india state wise | UPSC | GK'}
+Hero video: {'youtube_id': 'uPvLMkJ4Tgg', 'checked_by_vision_model': True, 'title': 'Khadia Dance: Lahasua #khadia #aadivasidance #khadia'}
 Images: 1 licensed — Augustus Binu/ facebook / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: MISSING
 Motifs: Interlocked hands along the dancer line, Close-up of mandar drum and bansi flute being played, Open courtyard (angnai) setting in Jharkhand
@@ -304,9 +304,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 339 tutorial(s) of the folk-circle family studied · videos studied: 339
+Source: 364 tutorial(s) of the folk-circle family studied · videos studied: 364
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; let's go; step kick step kick; putar; hop back; un dos tres; 1 2 3 4 5 6; step together step
+Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; 1 2 3 4 5 6; step kick step kick; hop back; un dos tres; let's go; putar; adentro
 
 Sources (2): https://en.wikipedia.org/wiki/Janani_Jhumar; https://www.wikidata.org/wiki/Q60749913

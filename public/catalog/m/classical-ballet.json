@@ -2,12 +2,12 @@
  "contract": "da_music_card_v1",
  "slug": "classical-ballet",
  "name": "Classical Ballet",
- "on_the_starting_line": true,
+ "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 6,
-  "missing": 23
+  "one_witness": 4,
+  "missing": 25
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -45,13 +45,7 @@
    "state": "missing"
   },
   "counted": {
-   "state": "one witness",
-   "value": "teachers count it aloud to two, four or eight",
-   "witnesses": [
-    "the teacher Ballet with Kate, in a filmed lesson"
-   ],
-   "count": 8,
-   "say_otherwise": 0
+   "state": "missing"
   },
   "rhythm_cell": {
    "state": "missing"
@@ -60,36 +54,7 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
-   "value": [
-    {
-     "step": "demi-plie",
-     "counts": "1-2",
-     "teacher": "Ballet with Kate",
-     "lesson": "CEeKwg91lVc"
-    },
-    {
-     "step": "grand plie",
-     "counts": "1-4",
-     "teacher": "Ballet with Kate",
-     "lesson": "CEeKwg91lVc"
-    },
-    {
-     "step": "tendu",
-     "counts": "1-2",
-     "teacher": "Ballet with Kate",
-     "lesson": "CEeKwg91lVc"
-    },
-    {
-     "step": "port de bras",
-     "counts": "1-4",
-     "teacher": "Ballet with Kate",
-     "lesson": "CEeKwg91lVc"
-    }
-   ],
-   "witnesses": [
-    "the teacher Ballet with Kate, in a filmed lesson"
-   ]
+   "state": "missing"
   },
   "beat_grids": {
    "state": "missing"
@@ -172,5 +137,5 @@
   "the_tradition_is_named": "France, Italy, Russia, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-16"
 }

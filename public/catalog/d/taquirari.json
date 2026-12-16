@@ -133,6 +133,19 @@
     "hd"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "JMHv3mVPARE",
+    "title": "Aprendamos los pasos principales del \"Taquirari\"",
+    "channel": "Villa Alemana en casa",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.25,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "carnavalito",
    "cueca",
@@ -438,6 +451,113 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "KrFq4y2OXsw",
+   "url": "https://www.youtube.com/watch?v=KrFq4y2OXsw",
+   "title": "Sigamos aprendiendo a bailar la Danza del \"Taquirari\"",
+   "channel": "Villa Alemana en casa",
+   "analysed_on": "2026-12-16",
+   "level": "mixed",
+   "language": "Spanish",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "intro",
+     "note": "The teacher introduces herself and the topic of the lesson."
+    },
+    {
+     "t": "0:18",
+     "seconds": 18,
+     "segment": "context",
+     "note": "The teacher provides context about the Taquirari dance."
+    },
+    {
+     "t": "0:38",
+     "seconds": 38,
+     "segment": "other",
+     "note": "The teacher explains the focus of the lesson, which is to complement previous learning by focusing on rhythm and partner work."
+    },
+    {
+     "t": "1:04",
+     "seconds": 64,
+     "segment": "context",
+     "note": "The teacher discusses the importance of coordination in traditional dances."
+    },
+    {
+     "t": "2:38",
+     "seconds": 158,
+     "segment": "full_demo",
+     "note": "The teacher shows a video of a couple performing the Taquirari, highlighting arm movements and partner coordination."
+    }
+   ],
+   "cues": [
+    "fijemos el ojo en esa parte",
+    "hay un todo en la danza",
+    "la coordinación es fundamental"
+   ],
+   "teacher_style": "The teacher provides a brief introduction and context for the dance, emphasizing the importance of coordination. She then guides the viewer through a visual analysis of the dance, focusing on arm movements and partner interaction.",
+   "distinctive_method": "The teacher uses a visual analysis approach, where she guides the viewer through a video of the dance to highlight specific elements like arm movements and partner coordination, rather than teaching the steps directly.",
+   "what_works": [
+    "The teacher provides clear context and explains the focus of the lesson.",
+    "The use of a demonstration video helps to visualize the dance."
+   ],
+   "what_hinders": [
+    "The lesson lacks a step-by-step breakdown or counting, which might make it difficult for beginners to learn the steps."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher is speaking directly to the camera, introducing the lesson.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 238,
+     "end_s": 245,
+     "topic": "movement",
+     "observation": "A couple is dancing the Taquirari, with the woman in a white dress and the man in a vest and hat.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 303,
+     "end_s": 310,
+     "topic": "movement",
+     "observation": "The man is performing a solo dance, showing his footwork and arm movements.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 357,
+     "end_s": 365,
+     "topic": "movement",
+     "observation": "The couple is dancing together, coordinating their arm movements.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 435,
+     "end_s": 442,
+     "topic": "movement",
+     "observation": "The couple is dancing together, holding hands and moving in sync.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -516,6 +636,6 @@
   "polished": false,
   "file": "episodes/taquirari.json"
  },
- "fingerprint": "9bedb206d4f290f4",
+ "fingerprint": "a8b8022c74cc500f",
  "updated": "2026-12-16"
 }

@@ -1,0 +1,178 @@
+{
+ "youtube_id": "kmqmdx3QT-U",
+ "slug": "flexing",
+ "dance": "Flexing",
+ "title": "How to Do Bone Breaking & Flexing | Street Dance",
+ "channel": "Howcast",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-16T21:39:33Z",
+ "url": "https://www.youtube.com/watch?v=kmqmdx3QT-U",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor explains bone breaking techniques step-by-step with safety warnings, demonstrating slowly before counting through repetitions. He maintains a casual, encouraging tone while emphasizing proper form and avoiding injury.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:05",
+    "segment": "intro",
+    "note": "Jino Fort introduces bone breaking and flexing"
+   },
+   {
+    "t": "0:17",
+    "segment": "context",
+    "note": "Teacher warns about muscle stiffness and cold weather safety"
+   },
+   {
+    "t": "0:39",
+    "segment": "breakdown",
+    "note": "Demonstrating the dead arm bone break variation"
+   },
+   {
+    "t": "1:25",
+    "segment": "slow_practice",
+    "note": "Practicing the dead arm with 5-6-7-8 count in"
+   },
+   {
+    "t": "1:57",
+    "segment": "breakdown",
+    "note": "Demonstrating second bone break variation involving arm interlocking"
+   },
+   {
+    "t": "3:33",
+    "segment": "music_practice",
+    "note": "Practicing bone breaking movements to music"
+   }
+  ],
+  "counting_scheme": "5-6-7-8",
+  "cues": [
+   "Pull it down",
+   "Make sure you put it all the way back",
+   "Pull your shoulder muscle out"
+  ],
+  "metaphors": [
+   "dead arm"
+  ],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": 4
+  },
+  "common_mistakes": [
+   "Being too muscled",
+   "Not being double jointed",
+   "Not being warmed up"
+  ],
+  "safety": [
+   "Do not do it if you are too muscled",
+   "Warm up first or you can get a cramp or hurt yourself"
+  ],
+  "steps_taught": [
+   {
+    "name": "Dead Arm Bone Break",
+    "counts": "5-6-7-8",
+    "description": "Place left hand on right elbow and slowly bend arm down"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear counting",
+    "Breaking down the movement step-by-step"
+   ],
+   "what_hinders": [
+    "Potential risk of injury if not warmed up"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:06",
+    "text": "I'm a teach you a little thing called bone breaking"
+   },
+   {
+    "t": "0:18",
+    "text": "Flexing and bone breaking can be dangerous if you are too muscled"
+   },
+   {
+    "t": "0:33",
+    "text": "You can get a cramp or hurt yourself"
+   },
+   {
+    "t": "1:08",
+    "text": "At first you're not going to be able to go nowhere"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 12,
+    "end_s": 16,
+    "topic": "movement",
+    "observation": "Teacher demonstrates arm contortion motion in place",
+    "viewpoint": "front, unknown mirror",
+    "cannot_infer": "exact muscle engagement",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 56,
+    "end_s": 61,
+    "topic": "movement",
+    "observation": "Teacher shows dead arm position holding elbow",
+    "viewpoint": "front, unknown mirror",
+    "cannot_infer": "joint pressure degree",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Emphasizing physical safety and warm-up prerequisites before teaching contortion movements."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-16T22:04:30Z",
+  "window": {
+   "start_s": 19,
+   "end_s": 499,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "5-6-7-8 / 1-2-3-4",
+    "steps": [
+     {
+      "t": "1:28",
+      "name": "Dead arm",
+      "counts": "1-2-3-4",
+      "feet": "standing still, feet shoulder-width apart",
+      "body": "left hand on right elbow, right arm bent and pulled down and across the body"
+     },
+     {
+      "t": "2:20",
+      "name": "Interlocked fingers",
+      "counts": "1-2-3-4",
+      "feet": "standing still, feet shoulder-width apart",
+      "body": "hands interlocked, right hand on top of left, arms pulled up and then bent down to the side"
+     }
+    ],
+    "pattern": "The teacher demonstrates two variations of the bone-breaking move, each performed in a 4-count sequence, and repeats them for practice.",
+    "cannot_tell": "The video does not show the feet clearly throughout the entire demonstration, and the speed of the movement is dependent on the dancer's flexibility.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "one_reading"
+ }
+}

@@ -1,13 +1,86 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "High speed execution before rhythm recognition"
+        ],
+        "counts": "Count steps 1 through 7 across 3 measures",
+        "duration_minutes": "5",
+        "game_version": "Follow-the-leader chain matching the grapevine foot steps"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid directional changes",
+          "Deep side lunges"
+        ],
+        "counts": "1, 2, 3 measures",
+        "seated_version": "Perform foot tapping following the step-cross pattern while seated",
+        "standing_version": "Execute reduced step range grapevine with chair support",
+        "tempo_and_range": "Slowed tempo with smaller side steps"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Mastering the 3-measure, 7-step grapevine sequence",
+          "source": "https://en.wikipedia.org/wiki/Undecuple_meter"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Chain/line dance format moving laterally",
+          "source": "https://en.wikipedia.org/wiki/Undecuple_meter"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "A three-measure dance using a seven-step grapevine. Begins with right foot to the right, left foot crossing in front over two measures. The third measure steps left foot left, right foot crossing in back, left foot stepping left.",
+      "formation_and_space": "line formation moving right and left",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "A three-measure step sequence moving right with front cross, then left with back cross.",
+          "name": "Seven-step grapevine"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step right foot to the right",
+        "Cross left foot in front over two measures",
+        "Step left foot to the left for the third measure",
+        "Cross right foot in back",
+        "Step left foot to the left"
+      ],
+      "formation": "line dance",
+      "level_notes": "Beginners focus on mastering the seven-step grapevine across three measures.",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "9d3b9a82b8243e806b96450eca2e8e8fbd51b247c574ba16c3acf49e8fac93df",
+  "fingerprint": "fbedd6ed5f6e1aa74394868e25e1b0e32d16fb83afa2e77d69f0b389e83af56b",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +88,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
+      "movement: posture, what_to_avoid",
       "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: feedback_rules, prerequisites",
+      "Investigate: What specific regional musical arrangements distinguish Dunavsko horo performance in brass band traditions? Evidence needed: Ethnomusicological documentation of Northern Bulgarian brass band repertoire."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,7 +118,17 @@
   ],
   "music_options": [],
   "name": "Dunavsko Horo",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "dc7e90767b8e7a1b",
+      "next_evidence": "Ethnomusicological documentation of Northern Bulgarian brass band repertoire.",
+      "question": "What specific regional musical arrangements distinguish Dunavsko horo performance in brass band traditions?",
+      "source": "https://en.wikipedia.org/wiki/Undecuple_meter",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate musical notation and audio cues beyond generic step meter."
+    }
+  ],
   "research_file": "research_results/dunavsko-horo.json",
   "runtime_active": false,
   "scope": {
@@ -57,8 +140,9 @@
   },
   "slug": "dunavsko-horo",
   "sources": [
-    "https://www.fortcollinsfolkdance.org/dances/pages/bulgaria/dunavsko-horo/",
-    "https://bnr.bg/en/post/101579386/dunavsko-horo-chain-dance-the-invisible-thread-that-connects-bulgarians-around-the-world"
+    "https://en.wikipedia.org/wiki/Undecuple_meter",
+    "https://www.wikidata.org/wiki/Q124655588",
+    "https://fr.wikipedia.org/wiki/Mesure_à_onze_temps"
   ],
   "state": "researching",
   "video_evidence": []

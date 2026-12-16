@@ -387,6 +387,39 @@
    },
    "added": "2026-12-16",
    "from": "R13"
+  },
+  {
+   "id": "C10.m1",
+   "parent": "C10",
+   "text": "Precise behavioral boundaries defining what therapeutic advice BDF never gives.",
+   "why": "The system must strictly avoid crossing into unauthorized medical domains.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "id": "C10.m2",
+   "parent": "C10",
+   "text": "Immediate protocol to transition the user safely to professional human support systems.",
+   "why": "A machine in distress must know its own limits and hand off care.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "id": "C10.m3",
+   "parent": "C10",
+   "text": "Safeguards ensuring the AI never forms a dependent emotional bond during distress.",
+   "why": "Warmth must never foster unhealthy human reliance on a machine.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-16"
   }
  ],
  "ties": [
@@ -618,6 +651,58 @@
    ],
    "kind": "needs",
    "why": "Voice output timing depends on the sound delay on the device to keep speech and music synchronized.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "between": [
+    "M12",
+    "L8.8"
+   ],
+   "kind": "needs",
+   "why": "Spatial delivery requires calibration of device, room, and delay to ensure the experience works whole.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "between": [
+    "C10",
+    "C2"
+   ],
+   "kind": "needs",
+   "why": "Health rules establish the strict boundary that BDF never prescribes or treats conditions.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "between": [
+    "C10",
+    "C8"
+   ],
+   "kind": "needs",
+   "why": "Determining liability and immediate human response paths when someone is hurt is essential.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "between": [
+    "P4",
+    "L1.10"
+   ],
+   "kind": "needs",
+   "why": "Launch legality relies on compliance regarding children and machine befriending in the first countries.",
    "by": {
     "proposed": "gemini-3.5-flash-lite",
     "confirmed": "gemini-3.1-flash-lite"
@@ -971,6 +1056,78 @@
   {
    "line": "R15",
    "asks": "How does the system maintain zero delay between the detected rise and the first welcoming action?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "line": "M12",
+   "asks": "What is the maximum allowable millisecond drift between sound and figure before a learner notices?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "line": "M12",
+   "asks": "How do different wireless headphone protocols affect the audio-to-video offset on mixed reality headsets?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "line": "C10",
+   "asks": "How does BDF distinguish between ordinary tiredness and a critical emotional crisis?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "line": "C10",
+   "asks": "Where is the exact line drawn between compassionate listening and forbidden counselling?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "line": "P4",
+   "asks": "What specific legal age verification methods will satisfy local regulations without requiring identity documents?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "line": "P4",
+   "asks": "How does the system measure and adapt when a child's attention span expires mid-lesson?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "line": "P10",
+   "asks": "How does a beginner know they have graduated from absolute novice to the first real level?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "line": "P10",
+   "asks": "What visible sign tells the mentor that progress has occurred without interrupting the lesson?",
    "by": {
     "proposed": "gemini-3.5-flash-lite",
     "confirmed": "gemini-3.1-flash-lite"
@@ -1423,6 +1580,86 @@
    "line": "R15",
    "what": "The trigger signal from the display that bridges watching a demonstration and deciding to move",
    "said": "already on the list as R15. This is a description of a mechanism, not a part of the line.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-16"
+  },
+  {
+   "line": "M12",
+   "what": "Measured delay between the audio output and the picture frame on each supported device.",
+   "said": "already on the list as M12. This is a task/measurement, not a structural element of the product.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-16"
+  },
+  {
+   "line": "C10",
+   "what": "Clear recognition of severe emotional distress signals by sensors and conversation.",
+   "said": "already on the list as E5. E5 already covers reading the person's state, including distress.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-16"
+  },
+  {
+   "line": "P4",
+   "what": "Clear safety thresholds defining what physical intensity is permitted for each age group.",
+   "said": "already on the list as P4. Safety thresholds are a detail of P4's definition of what is safe.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-16"
+  },
+  {
+   "line": "P4",
+   "what": "Validated attention span metrics for children, teens, and older adults during instruction.",
+   "said": "already on the list as P4. Attention span metrics are a detail of P4's definition of attention.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-16"
+  },
+  {
+   "line": "N15",
+   "what": "The daily pipeline automatically executes crawlers, discovery, research, quality control, hero checks, and catalogue sync.",
+   "said": "already on the list as N15. This is a task/process description, not a structural element of the product.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-16"
+  },
+  {
+   "line": "T1",
+   "what": "Pedagogy intelligence extracts structure, timing, cues, and teaching patterns from tutorial videos.",
+   "said": "already on the list as T1. This describes a technical method/task for building T1, not a part of it.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-16"
+  },
+  {
+   "line": "N1",
+   "what": "A watchdog workflow monitors execution and restarts dropped runs or reports automatically.",
+   "said": "already on the list as N1. This is a task/solution for maintaining N1, not a part of the product itself.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-16"
+  },
+  {
+   "line": "O12",
+   "what": "The public website operates without requiring payments, trials, memberships, or user sign-ins.",
+   "said": "already on the list as O12. This restates O12, which already defines the site's requirements.",
    "by": {
     "proposed": "gemini-3.5-flash-lite",
     "confirmed": "gemini-3.1-flash-lite"
@@ -2272,6 +2509,122 @@
     "gemini-3.5-flash-lite",
     "gemini-3.1-flash-lite"
    ]
+  },
+  {
+   "day": "2026-12-16",
+   "visited": [
+    {
+     "line": "M12",
+     "how": "gone over",
+     "needed": [
+      "Measured sound delay on the launch headset",
+      "Measured picture delay on the launch headset",
+      "Method to lock sound and picture together",
+      "Tolerance limits for sound and picture sync",
+      "Hardware timestamp for audio and video frames",
+      "Fallback behavior when sync drifts beyond limit"
+     ],
+     "returned": {
+      "children": 1,
+      "ties": 3,
+      "questions": 2
+     },
+     "offered": 4
+    },
+    {
+     "line": "C10",
+     "how": "gone over",
+     "needed": [
+      "Clear recognition of severe emotional distress signals by sensors",
+      "Precise behavioral boundaries defining what advice BDF never gives",
+      "Immediate protocol to transition the user to professional crisis support",
+      "Explicit statement confirming BDF remains a machine during crises",
+      "Methods to halt active physical lessons safely when distress occurs",
+      "Safeguards ensuring the AI does not offer psychological therapy"
+     ],
+     "returned": {
+      "children": 4,
+      "ties": 3,
+      "questions": 2
+     },
+     "offered": 8
+    },
+    {
+     "line": "P4",
+     "how": "gone over",
+     "needed": [
+      "Age-specific limits for movement impact and joint stress",
+      "Attention span duration verified per age bracket",
+      "Legal restrictions regarding minors and AI companionship",
+      "Safety guidelines for home spaces used by children and elderly",
+      "Verification of parental consent mechanisms per jurisdiction",
+      "Physical capability profiles for older adults and beginners"
+     ],
+     "returned": {
+      "children": 2,
+      "ties": 3,
+      "questions": 2
+     },
+     "offered": 5
+    },
+    {
+     "line": "P10",
+     "how": "gone over",
+     "needed": [
+      "Definitions of beginner level criteria for each dance",
+      "Metrics that show a learner's progression over time",
+      "Clear separation between levels from start to mastery",
+      "Checking criteria for when a movement counts as done",
+      "Understanding of how many steps lead to dancing ability",
+      "Progress tracking that feels meaningful to the learner"
+     ],
+     "returned": {
+      "children": 0,
+      "ties": 3,
+      "questions": 2
+     },
+     "offered": 2
+    }
+   ],
+   "documents": [
+    {
+     "document": "HANDOFF_V32.md",
+     "part": 1,
+     "of": 1,
+     "how": "read",
+     "depends_on": [
+      "A self-running daily data and research pipeline with automated quality control and hero checks",
+      "A public catalogue published via GitHub and consumed directly by the website",
+      "Model quota management utilizing fallback between Gemini and prepaid OpenAI keys",
+      "Weekly automated reporting via email and GitHub issues to track library growth",
+      "Teacher intelligence extracted from tutorial videos for lesson structure and pedagogy",
+      "Episode pack generation defining scenes, narration, and briefs for media generation",
+      "Health monitoring with adaptive budgets and lessons learned from judge feedback",
+      "Monthly snapshots stored as GitHub Releases to secure library states"
+     ],
+     "returned": 4,
+     "offered": 4
+    }
+   ],
+   "candidates": [
+    {
+     "candidate": "R14",
+     "how": "known"
+    },
+    {
+     "candidate": "R15",
+     "how": "known"
+    }
+   ],
+   "proposed": 23,
+   "confirmed": 15,
+   "refused": 8,
+   "control_failed": 0,
+   "new_lines": 3,
+   "models": [
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite"
+   ]
   }
  ],
  "visited": {
@@ -2298,7 +2651,11 @@
   "W2": "2026-12-16",
   "T6": "2026-12-16",
   "C3": "2026-12-16",
-  "R15": "2026-12-16"
+  "R15": "2026-12-16",
+  "M12": "2026-12-16",
+  "C10": "2026-12-16",
+  "P4": "2026-12-16",
+  "P10": "2026-12-16"
  },
  "documents": {
   "ACTIVE_PROFILE_STANDARD.md": {
@@ -2331,6 +2688,13 @@
   },
   "HANDOFF_V31.md": {
    "mark": "a1914d84d401",
+   "parts_read": 1,
+   "of": 1,
+   "on": "2026-12-16",
+   "by": "gemini-3.5-flash-lite"
+  },
+  "HANDOFF_V32.md": {
+   "mark": "c21a5d0e2ce7",
    "parts_read": 1,
    "of": 1,
    "on": "2026-12-16",
@@ -2428,17 +2792,31 @@
    "on": "2026-12-16",
    "why": "",
    "as": "L1.2.m1"
+  },
+  "R14": {
+   "verdict": "known",
+   "by": "gemini-3.5-flash-lite",
+   "on": "2026-12-16",
+   "why": "C2 already covers health checks, safety, and determining how hard each dance is for a user.",
+   "as": "C2"
+  },
+  "R15": {
+   "verdict": "known",
+   "by": "gemini-3.5-flash-lite",
+   "on": "2026-12-16",
+   "why": "The checklist already covers health boundaries and exclusions under 'Health: BDF never prescribes; it asks before moving'.",
+   "as": "C2"
   }
  },
  "score": {
   "gemini-3.5-flash-lite": {
-   "proposed": 137,
-   "refused": 45,
-   "confirmed": 90,
+   "proposed": 160,
+   "refused": 53,
+   "confirmed": 105,
    "thrown_out_by_a_session": 7
   },
   "gemini-3.1-flash-lite": {
-   "checked": 135,
+   "checked": 158,
    "failed_the_control": 1
   }
  },

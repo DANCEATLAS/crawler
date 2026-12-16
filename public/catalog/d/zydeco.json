@@ -358,103 +358,125 @@
    "url": "https://www.youtube.com/watch?v=CDgbEOnaksE",
    "title": "Basic Zydeco Dance Lesson - Part 1",
    "channel": "gbenusa",
-   "analysed_on": "2026-11-08",
+   "analysed_on": "2026-12-16",
    "level": "beginner",
    "language": "English",
-   "counting_scheme": "5-6-7-8 / slow-quick-quick-slow",
+   "counting_scheme": "5-6-7-8 / slow-quick-quick-slow / 1-2-3-4-5-6-7-8",
    "parts": [
-    {
-     "t": "0:00",
-     "seconds": 0,
-     "segment": "intro",
-     "note": "Introduction to Louisiana Dance Homeschool and Zydeco basics"
-    },
     {
      "t": "0:27",
      "seconds": 27,
      "segment": "full_demo",
-     "note": "Demonstration of open and closed positions with music"
+     "note": "The teachers demonstrate the basic Zydeco steps in both open and closed positions."
     },
     {
      "t": "0:53",
      "seconds": 53,
-     "segment": "breakdown",
-     "note": "Instructor introduces himself and partner and explains the footwork"
+     "segment": "intro",
+     "note": "The teachers introduce themselves and outline the lesson plan."
     },
     {
-     "t": "1:29",
-     "seconds": 89,
+     "t": "1:00",
+     "seconds": 60,
      "segment": "breakdown",
-     "note": "Breaking down weight shifts without rhythm"
+     "note": "The teacher breaks down the basic weight shifts and footwork."
     },
     {
      "t": "1:57",
      "seconds": 117,
-     "segment": "breakdown",
-     "note": "Adding Zydeco rhythm with counts"
+     "segment": "count_in",
+     "note": "The teacher introduces the counting scheme for the basic steps."
     },
     {
      "t": "2:36",
      "seconds": 156,
      "segment": "music_practice",
-     "note": "Practicing basic weight shifts to music"
+     "note": "The teachers practice the basic steps to music."
     },
     {
-     "t": "3:42",
-     "seconds": 222,
+     "t": "3:32",
+     "seconds": 212,
      "segment": "breakdown",
-     "note": "Breaking down the rock step variation"
-    },
-    {
-     "t": "5:03",
-     "seconds": 303,
-     "segment": "music_practice",
-     "note": "Practicing rock step variation to music"
+     "note": "The teacher introduces and breaks down the rock step."
     },
     {
      "t": "5:51",
      "seconds": 351,
-     "segment": "breakdown",
-     "note": "Explaining connection and closed position frame"
-    },
-    {
-     "t": "7:40",
-     "seconds": 460,
-     "segment": "music_practice",
-     "note": "Practicing closed position basic with rock step to music"
+     "segment": "context",
+     "note": "The teacher explains the importance of the closed position and partner connection."
     }
    ],
    "steps": [
     {
-     "name": "Zydeco Weight Shifts",
-     "counts": "slow quick quick slow",
-     "description": "Basic weight transfer from one foot to the other."
+     "name": "Basic Weight Shift",
+     "counts": "1-2-3-4",
+     "description": "Small, grounded weight transfers from one foot to the other."
     },
     {
-     "name": "Zydeco Rock Step",
-     "counts": "slow quick quick slow",
-     "description": "Basic step incorporating a rock back and forward weight change."
+     "name": "Rock Step",
+     "counts": "1-2-3-4",
+     "description": "A variation of the basic step where the dancer steps back and then forward."
     }
    ],
    "cues": [
-    "shift",
-    "slow",
-    "quick quick slow",
-    "rock step"
+    "Shift your weight",
+    "Step, step, step",
+    "Slow, quick, quick, slow"
+   ],
+   "images": [
+    "Like a butterfly",
+    "Sting like a bee",
+    "Put a quarter in the palm of their hand"
    ],
    "common_mistakes": [
-    "hoping instead of shifting weight",
-    "leading step size from the follower instead of the leader"
+    "Leading with shoulders",
+    "Hopping instead of shifting weight"
    ],
-   "teacher_style": "The instructor calmly explains weight shifts and positioning while demonstrating with a partner. He breaks down steps into incremental counts and practice segments with music.",
+   "safety": [
+    "The teacher advises that the follower controls the closeness of the dance frame."
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions with a focus on weight transfer and partner connection. He uses a calm, encouraging tone and frequently repeats key concepts to ensure the students understand the mechanics of the dance.",
+   "distinctive_method": "The teacher emphasizes that the follower has control over the closeness of the dance frame, which is a unique approach to teaching partner connection.",
    "what_works": [
-    "using inset video window for footwork closeups",
-    "progressing from silent weight shifts to full music practice"
+    "Clear, repetitive verbal cues",
+    "Use of inset video to show footwork clearly",
+    "Slow tempo practice before full speed"
    ],
    "what_hinders": [
-    "long explanations before dancing"
+    "The teacher's explanations can be slightly repetitive"
+   ],
+   "evidence": [
+    {
+     "start_s": 129,
+     "end_s": 135,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the basic weight shift by moving his weight from one foot to the other without lifting his feet off the ground.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 200,
+     "end_s": 205,
+     "topic": "teaching",
+     "observation": "The teacher uses an inset video to show his feet while he counts the steps.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 415,
+     "end_s": 420,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the rock step by stepping back and then forward.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
    ],
    "seen": {
+    "from_s": 0,
+    "to_s": 480,
     "checked_by_a_person": false
    }
   }
@@ -515,6 +537,6 @@
   "polished": false,
   "file": "episodes/zydeco.json"
  },
- "fingerprint": "1db540b251d93b8c",
- "updated": "2026-11-30"
+ "fingerprint": "957a0386d8ab0bdf",
+ "updated": "2026-12-16"
 }

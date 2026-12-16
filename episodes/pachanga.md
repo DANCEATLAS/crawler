@@ -139,8 +139,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Fully straightening the knees.
 NARRATION: Teachers of this dance warn against: having two heels on the ground at the same time
-NARRATION: Teachers of this dance warn against: doing squats instead of small forward and back movements
-NARRATION: Teachers of this dance warn against: making big upper body movements
+NARRATION: Teachers of this dance warn against: doing squats (going down and up)
+NARRATION: Teachers of this dance warn against: making big movements
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the knee-bounce and upper body rock while seated. · For children: Follow-the-leader game focusing on the knee-bounce.
 MUSIC: silence
@@ -214,8 +214,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Fully straightening the knees.
 NARRATION: Teachers of this dance warn against: having two heels on the ground at the same time
-NARRATION: Teachers of this dance warn against: doing squats instead of small forward and back movements
-NARRATION: Teachers of this dance warn against: making big upper body movements
+NARRATION: Teachers of this dance warn against: doing squats (going down and up)
+NARRATION: Teachers of this dance warn against: making big movements
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the knee-bounce and upper body rock while seated. · For children: Follow-the-leader game focusing on the knee-bounce.
 MUSIC: silence
@@ -286,8 +286,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Fully straightening the knees.
 NARRATION: Teachers of this dance warn against: having two heels on the ground at the same time
-NARRATION: Teachers of this dance warn against: doing squats instead of small forward and back movements
-NARRATION: Teachers of this dance warn against: making big upper body movements
+NARRATION: Teachers of this dance warn against: doing squats (going down and up)
+NARRATION: Teachers of this dance warn against: making big movements
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the knee-bounce and upper body rock while seated. · For children: Follow-the-leader game focusing on the knee-bounce.
 MUSIC: silence
@@ -336,7 +336,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-5-6-7-8, entering on 8
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: 1-2-3-5-6-7-8; back and forward; and one and three and five and seven; keep your feet together; relax your knees; bend the knees; change the weight; turn on the heels; keep it small
-Common mistakes the studied teachers name: having two heels on the ground at the same time; doing squats instead of small forward and back movements; making big upper body movements; bringing upper body too much back; bending both ankles; turning on the toes instead of the heels; putting the leg too far behind
+Cues: 1-2-3-5-6-7-8; back and forward; keep your knees relaxed; stay on your knees; don't go down and up; keep your feet together; lean slightly forward; bend the knees; change the weight; turn on the heels; keep it small
+Common mistakes the studied teachers name: having two heels on the ground at the same time; doing squats (going down and up); making big movements; bringing the upper body too far back; bending both ankles; turning on the toes instead of the heels; putting the leg too far behind
 
 Sources (6): https://en.wikipedia.org/wiki/Pachanga; https://www.wikidata.org/wiki/Q367751; https://es.wikipedia.org/wiki/Pachanga_(música); https://fr.wikipedia.org/wiki/Pachanga; https://de.wikipedia.org/wiki/Pachanga_(Genre); https://it.wikipedia.org/wiki/Pachanga

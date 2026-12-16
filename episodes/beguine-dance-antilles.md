@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-16 · judge 8.95 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); instruments; the hero video's vision check; licensed images (3 needed); posture, arms and hands; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); instruments; licensed images (3 needed); posture, arms and hands; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Rhythm of the Antilles
 NARRATION: This is Beguine (dance). 19th century to 1930s.
-ON SCREEN: Hero video, first 10 seconds (hln5pmiuqDE)
+ON SCREEN: Hero video, first 10 seconds (kTWhltwwBNo)
 ON SCREEN: Title card: Beguine (dance) · France · 19th century to 1930s
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ MUSIC: underscore
 NARRATION: It is a close-embrace couple dance.
 NARRATION: The movement is characterized by a slow, spirited tempo and a distinct roll of the hips, similar to the rumba.
 NARRATION: Watch for Hip roll.
-ON SCREEN: Hero video full screen, 30–45 s (hln5pmiuqDE)
+ON SCREEN: Hero video full screen, 30–45 s (kTWhltwwBNo)
 ON SCREEN: Captions name each signature move as it appears
 MUSIC: diegetic (the video's own sound), underscore under narration
 
@@ -297,7 +297,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Historically performed in ballrooms and dance halls, though its roots include street-based (rue) and salon-based settings.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'hln5pmiuqDE', 'checked_by_vision_model': False, 'title': None}
+Hero video: {'youtube_id': 'kTWhltwwBNo', 'checked_by_vision_model': True, 'title': '"Begin the Beguine" performed by Molly Model'}
 Images: 0 licensed
 Footage: "Begin the Beguine" - Ballet MINDDANCE of SF, Theatre Artaud — https://archive.org/details/csfpal_000335
 Motifs: 1930s ballroom attire, Archive footage of Fred Astaire, Maps of Martinique and Guadeloupe
@@ -307,9 +307,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 40 tutorial(s) of the ballroom-partner family studied · videos studied: 40
+Source: 44 tutorial(s) of the ballroom-partner family studied · videos studied: 44
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: slow slow quick quick; side; side close side; side together side; triple step; side step; one beat per step; five six seven and; push with the palm; use your right arm; slightly activate the arm; rock replace side together side
+Cues: side close side; slow slow quick quick; 1 2 3; side; triple step; side step; side together side; 1-2-3; man starts with right foot forward; lady starts with left foot back; one beat per step; five six seven and
 
 Sources (5): https://en.wikipedia.org/wiki/Beguine_(dance); https://www.wikidata.org/wiki/Q17080629; https://es.wikipedia.org/wiki/Beguine; https://de.wikipedia.org/wiki/Beguine; https://it.wikipedia.org/wiki/Beguine

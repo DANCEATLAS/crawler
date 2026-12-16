@@ -41,7 +41,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Lesnoto",
   "wikidata_qid": "Q3236733",
   "unesco": false,
-  "hero_video_youtube_id": "JDzXzO9JBVk",
+  "hero_video_youtube_id": "t_GbfwsMRzk",
+  "video_stack": [
+   {
+    "youtube_id": "t_GbfwsMRzk",
+    "role": "hero",
+    "title": "Lesnoto (Instruction)",
+    "channel": "Folk Dance with Henry",
+    "hd": true
+   },
+   {
+    "youtube_id": "IRQD1yzbEdU",
+    "role": "rendition",
+    "title": "Lesnoto - Circle Dance with Cindy & Adrian",
+    "channel": "Cindy & Adrian",
+    "hd": true
+   }
+  ],
   "image_significance": "The 'easy' slow 7/8 line dance. A representative image shows folk dress and patterned partner or group figures — Pirin/Macedonia, North Macedonia.",
   "tier": "content_ready",
   "_is_sacred": false,
@@ -52,11 +68,13 @@
   "profile_long": "### Origins and History\nLesnoto represents the foundational line dance tradition across North Macedonia, Bulgaria, and adjacent Balkan areas. Historically, local communities did not use a single overarching title; dances were identified by town names, specific song tunes, or descriptive terms like Pravoto and Ramnoto (meaning straight or direct), Za ramo (by the shoulders), or Tesko (heavy and deliberate). In 1939, Yugoslav folk dance collectors Ljuba and Danica Janković applied the term 'Lesnoto'—meaning 'the easy one' or 'the simple one'—to categorize the large family of dances following a three-steps-right, one-step-left spatial pattern. During the 1940s and 1950s, choreographers and scholars adopted this classification, establishing it as the standard dance term.\n\n### How It Is Danced\nExecuted in an open circle or curved line moving to the right, the line is led by the dancer on the far right end, who is responsible for steering to prevent collisions with other lines. The dance structure covers three measures in asymmetric 7/8 meter (divided into slow-quick-quick beats, or 3+2+2). In Measure 1, dancers step right on the right foot, cross or step the left foot in front, and pause. Measure 2 repeats the right step and concludes with a lift or touch of the left foot. Measure 3 steps left onto the left foot and lifts or touches the right foot in front. Men's styling features powerful movements and high leg lifts, whereas women perform smaller, demure steps. The leader may hold a handkerchief and execute turns, squats, or acrobatic improvisations supported by the second dancer.\n\n### Music and Instruments\nMusic for Lesnoto is played in a distinct 7/8 meter, often accelerating into 7/16 tempo as the performance progresses. It ranges from slow, deliberate acoustic arrangements to fast modern party music. A primary example of a popular song played for Lesnoto is the classic melody Makedonsko devojče.\n\n### Costume and Setting\nLesnoto is performed in public gatherings, social parties, and traditional mehanas (cafés). Historically, dancers wore regional folk attire appropriate to their villages. The physical line relies on specific contact: shoulder holds where arms extend horizontally across neighbors' shoulders, or handholds maintained at shoulder height.\n\n### Occasions and Meaning\nAs a central social dance of North Macedonia, Lesnoto functions as a participatory celebration of community identity. Its evolution from gender-segregated lines to unified mixed lines mirrors mid-20th-century social shifts while retaining historical floor patterns.\n\n### Lineage and Regional Variants\nIn Bulgaria, the dance is often designated simply as Makedonsko horo. Regional variations differ primarily in tempo acceleration, height of leg lifts, handholds, and local tune accompaniment.",
   "movie_ready": true,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-04T18:54:44Z",
-   "soft_fail": []
+   "verdict": "pass",
+   "checked_at": "2026-12-16T20:57:53Z",
+   "soft_fail": [
+    "not_talking_head"
+   ]
   },
   "related_slugs": [
    "flamenco",
@@ -251,40 +269,76 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 10,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "signature_moves": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "t_GbfwsMRzk",
+   "url": "https://www.youtube.com/watch?v=t_GbfwsMRzk",
+   "analysed_on": "2026-12-16",
+   "observation": {
+    "setting": "sunroom or indoor porch with tiled floor and large windows showing a green lawn outside",
+    "dancers": "one man solo",
+    "formation_and_space": "solitary dancer performing facing the camera, moving in place and turning in a small area",
+    "posture": "upright torso, relaxed knees, weight shifting between feet",
+    "footwork": "stepping side-to-side, crossing steps, and lifting knees with light foot placement on alternating beats",
+    "arms_and_hands": "arms bent at elbow with hands held up at shoulder height; holding a small cloth or scarf in one hand during turns",
+    "hips_and_torso": "minimal torso movement, natural slight sway with weight changes",
+    "partnering": "none",
+    "levels_jumps_turns": "standing level, no jumps, occasional turns on the spot",
+    "costume_and_props": "black t-shirt, dark shorts, black sneakers, holding a blue-and-white cloth",
+    "cannot_infer": "exact floor pressure and weight transfer details due to video compression and resolution",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "synthesizer",
+      "percussion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "compound"
+    },
+    "signature_moments": [
+     {
+      "start_s": 122,
+      "end_s": 128,
+      "what": "alternating knee lifts with loose lower leg on each step"
+     },
+     {
+      "start_s": 231,
+      "end_s": 239,
+      "what": "stepping right, crossing left behind or in front, and lifting right knee"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 8,
+  "gaps": 7,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/lesnoto.json"
  },
- "fingerprint": "b60906e911a72863",
- "updated": "2026-12-15"
+ "fingerprint": "fa78b72581454c8b",
+ "updated": "2026-12-16"
 }

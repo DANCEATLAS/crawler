@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "dunavsko-horo",
  "name": "Dunavsko Horo",
- "state": "listed",
+ "state": "not_published",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BG"
@@ -40,6 +40,10 @@
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "review",
+  "qc_score": 8.25,
+  "last_researched_at": "2026-12-16T19:45:44Z",
+  "pipeline_version": "v3.3",
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -50,6 +54,41 @@
    "pravo-horo",
    "daychovo-horo"
   ]
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 10,
+  "of": 15,
+  "missing": [
+   {
+    "key": "published",
+    "label": "passed every quality gate and the independent judge"
+   },
+   {
+    "key": "story",
+    "label": "origins, meaning and occasions, dress and setting — written from sources"
+   },
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
  "performances": [
   {
@@ -103,6 +142,6 @@
    }
   }
  ],
- "fingerprint": "89ef65cb6d59d38a",
- "updated": "2026-11-26"
+ "fingerprint": "0926062abdf4fb2c",
+ "updated": "2026-12-16"
 }

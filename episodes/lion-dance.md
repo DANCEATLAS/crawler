@@ -338,7 +338,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, mirror, overhead; tempo progression: slow → full
-Cues: 1 2 3 4; r l r l r r l r l; three bowls; hec; sam sing; five star; triplets; prep jump is just a little jump; straight up like a rocket; make sure your legs are in sync
+Cues: 1 2 3 4; r l r l r r l r l; prep jump is just a little jump; straight up like a rocket; make sure your legs are in sync; three bowls; hec; sam sing; five star; triplets
 Common mistakes the studied teachers name: 鼓棒握法錯誤導致手很難整個舉起來; being out of sync and falling; pushing from the back or arms instead of legs; keeping legs back and risking kicking the partner
 
 Sources (7): https://en.wikipedia.org/wiki/Lion_dance; https://www.wikidata.org/wiki/Q713866; https://es.wikipedia.org/wiki/Danza_del_león; https://fr.wikipedia.org/wiki/Danse_du_lion; https://pt.wikipedia.org/wiki/Dança_do_leão; https://de.wikipedia.org/wiki/Löwentanz; https://archive.org/details/chinesepapercutscatalogue

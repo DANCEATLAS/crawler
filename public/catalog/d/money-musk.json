@@ -35,6 +35,30 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Money_Musk",
   "wikidata_qid": "Q109297320",
   "unesco": false,
+  "hero_video_youtube_id": "nMAdXu_KYac",
+  "video_stack": [
+   {
+    "youtube_id": "nMAdXu_KYac",
+    "role": "hero",
+    "title": "Monymusk",
+    "channel": "Jeffrey Browne",
+    "hd": true
+   },
+   {
+    "youtube_id": "gxzacAl1X6M",
+    "role": "rendition",
+    "title": "Money Musk - traditional contra",
+    "channel": "nhcaller",
+    "hd": false
+   },
+   {
+    "youtube_id": "3AJWhPnb0Do",
+    "role": "rendition",
+    "title": "Money Musk party - contra dance",
+    "channel": "nhcaller",
+    "hd": false
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -80,6 +104,12 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-16T21:03:45Z",
+   "soft_fail": []
+  },
   "tutorials": [
    {
     "youtube_id": "u9YTNVnVls4",
@@ -312,32 +342,18 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 10,
+  "have": 14,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    }
   ],
   "via": {
    "footwork_counts": "lesson",
+   "posture": "performance",
+   "sound": "performance",
    "study_video": "lesson"
   }
  },
@@ -434,15 +450,65 @@
    }
   }
  ],
+ "performances": [
+  {
+   "youtube_id": "nMAdXu_KYac",
+   "url": "https://www.youtube.com/watch?v=nMAdXu_KYac",
+   "analysed_on": "2026-12-16",
+   "observation": {
+    "setting": "an indoor hall with wooden walls and floors, filled with many participants at a social dance workshop or gathering",
+    "dancers": "a large group of mixed men and women, mostly young adults, arranged in groups or sets",
+    "formation_and_space": "multiple groups of three couples arranged in rows or lines facing each other, forming sets across the room",
+    "posture": "upright torso, relaxed knees, weight shifting naturally between steps",
+    "footwork": "walking and stepping to the beat, balancing forward and back; precise stepping cannot be seen in detail due to camera angle and crowd occlusion",
+    "arms_and_hands": "hands held in circle formations with neighbors, joining right hands with partners for turns, or arms relaxed by sides",
+    "hips_and_torso": "minimal torso and hip movement, upright and stable",
+    "partnering": "hand holds with partners and neighbors, turning with partners, leading and following during set reorientations",
+    "levels_jumps_turns": "standing level throughout, turns executed on the spot or travelling in pairs",
+    "costume_and_props": "informal everyday clothing including dresses, skirts, jeans, t-shirts, tank tops, and a cap on one leader",
+    "cannot_infer": "exact footwork details, weight transfer nuances, and lower body positioning due to crowd occlusion and wide camera framing",
+    "music_heard": {
+     "instruments": [
+      "fiddle"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 2,
+      "end_s": 15,
+      "what": "dancers forming lines of three and holding hands in a circle configuration"
+     },
+     {
+      "start_s": 221,
+      "end_s": 227,
+      "what": "a pair of dancers joining right hands and turning around each other"
+     },
+     {
+      "start_s": 235,
+      "end_s": 240,
+      "what": "dancers in lines balancing forward and back together"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 7,
+  "gaps": 6,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/money-musk.json"
  },
- "fingerprint": "858521d8fcc0f71f",
- "updated": "2026-11-26"
+ "fingerprint": "45fc01202bb89643",
+ "updated": "2026-12-16"
 }

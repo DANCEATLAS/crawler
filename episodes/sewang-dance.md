@@ -327,6 +327,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 2
-Cues: kaki bentuk v; posisi tangan sejajar dengan bahu; siku ditarik ke belakang; posisi kaki agem; pandangan mata ke depan; agem kanan; agem kiri; tutup kaki; ngesah; lier
+Cues: agem kanan; agem kiri; tutup kaki; ngesah; lier; kaki bentuk v; posisi tangan sejajar dengan bahu; siku ditarik ke belakang; posisi kaki agem; pandangan mata ke depan
 
 Sources (3): https://en.wikipedia.org/wiki/Pendet_dance; https://www.wikidata.org/wiki/Q3034630; https://pt.wikipedia.org/wiki/Pendet

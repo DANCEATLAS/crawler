@@ -317,9 +317,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 60 tutorial(s) of the classical-court family studied · videos studied: 60
+Source: 67 tutorial(s) of the classical-court family studied · videos studied: 67
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: shoulders down; sindhet; one two; 1 2 3 start; grab some space; start with a nice tandu devant; rise onto the ball of the foot; straighten both legs; slide the right foot along; come down into first position; left foot forward; left foot back
+Cues: shoulders down; sindhet; one two; neutralize your pelvis; shoulders are dropped; squeeze your abs; keep your eyes locked; 1 2 3 4; boure; pas coup; c'est ici qu'on se spare; push over the shoe
 
 Sources (8): https://en.wikipedia.org/wiki/Kabuki; https://www.wikidata.org/wiki/Q199701; https://es.wikipedia.org/wiki/Kabuki; https://fr.wikipedia.org/wiki/Kabuki; https://pt.wikipedia.org/wiki/Kabuki; https://de.wikipedia.org/wiki/Kabuki; https://ich.unesco.org/en/RL/00163; https://archive.org/details/ERIC_ED236712

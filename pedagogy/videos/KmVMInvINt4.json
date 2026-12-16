@@ -5,124 +5,181 @@
  "title": "Beginner Jazz Dance Class I Warm up & Technique Tutorial",
  "channel": "BodyKinect by Kendall",
  "viewer_ratio": 6.0,
- "analysed_at": "2026-11-09T21:49:05Z",
+ "analysed_at": "2026-12-16T21:46:58Z",
  "url": "https://www.youtube.com/watch?v=KmVMInvINt4",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
  "status": "ok",
  "extraction": {
-  "teacher_style": "The teacher is encouraging and thorough, guiding students step-by-step through a structured warm-up. She provides detailed technical feedback while her assistant demonstrates.",
+  "teacher_style": "The teacher is encouraging and provides clear, step-by-step instructions. She uses her assistant to demonstrate the movements while she explains the technique.",
   "language": "English",
   "level": "beginner",
   "lesson_structure": [
    {
     "t": "0:00",
     "segment": "intro",
-    "note": "Introduction to the 30-minute beginner jazz class"
+    "note": "The teacher introduces the class and its purpose."
    },
    {
-    "t": "0:33",
+    "t": "0:36",
     "segment": "warmup",
-    "note": "Cardio warm-up with jumping jacks and high knees"
+    "note": "The teacher leads a series of warm-up exercises including jumping jacks, high knees, and butt kicks."
    },
    {
-    "t": "1:39",
+    "t": "1:40",
     "segment": "warmup",
-    "note": "Head rolls and plies warm-up"
+    "note": "The teacher leads a series of stretches including neck rolls, shoulder rolls, and plies."
    },
    {
-    "t": "3:24",
+    "t": "3:26",
     "segment": "warmup",
-    "note": "Grand plies and floor stretches"
-   },
-   {
-    "t": "5:45",
-    "segment": "warmup",
-    "note": "Lunges and splits stretches"
+    "note": "The teacher leads a series of floor stretches including lunges and splits."
    }
   ],
   "counting_scheme": "5-6-7-8",
   "cues": [
+   "Lift up",
+   "Keep going",
    "Don't forget to breathe",
-   "Drop your shoulders",
-   "Keep a flat back"
+   "Slow it down",
+   "Hold it there",
+   "Drop your shoulders"
   ],
-  "metaphors": [],
+  "metaphors": [
+   "Kick your butt",
+   "Shake it out no and shake it out yes",
+   "Imagine tucking your pelvis under"
+  ],
   "demonstration": {
    "angles": [
-    "front",
-    "side"
+    "front"
    ],
    "tempo_progression": [
-    "full"
+    "slow"
    ],
-   "repetitions_per_step": null
+   "repetitions_per_step": 4
   },
   "common_mistakes": [
-   "Rounding over instead of keeping a flat back during stretches"
+   "Rounding the back during a stretch",
+   "Opening up to the side during a lunge"
   ],
   "safety": [
-   "Feel free to shift side to side if you need to",
-   "Use your elbows to push those knees back"
+   "Keep a flat back during stretches",
+   "Keep a straight line from the knee to the ankle"
   ],
   "steps_taught": [
    {
-    "name": "Jumping jacks",
+    "name": "Jumping Jacks",
     "counts": "5-6-7-8",
-    "description": "Standard jumping jacks for cardio warm-up"
+    "description": "A full-body exercise involving jumping with legs apart and arms overhead."
    },
    {
-    "name": "High knees",
+    "name": "High Knees",
     "counts": "5-6-7-8",
-    "description": "Marching with high knees and heel kicks"
+    "description": "A cardio exercise involving running in place while lifting knees high."
+   },
+   {
+    "name": "Butt Kicks",
+    "counts": "5-6-7-8",
+    "description": "A cardio exercise involving running in place while kicking heels towards the glutes."
    },
    {
     "name": "Plie",
     "counts": "1-2-3-4",
-    "description": "Bend knees in first and second position"
+    "description": "A ballet-inspired movement involving bending the knees while keeping the back straight."
+   },
+   {
+    "name": "Lunge",
+    "counts": "1-2-3-4",
+    "description": "A stretch involving stepping forward and bending the front knee while keeping the back leg straight."
    }
   ],
   "absorbability": {
    "what_works": [
-    "Having an assistant demonstrate while the teacher explains",
-    "Clear verbal cues on posture and alignment"
+    "The teacher uses an assistant to demonstrate the movements while she explains the technique.",
+    "The teacher provides clear, step-by-step instructions."
    ],
    "what_hinders": [
-    "None noted"
+    "The video is a bit fast-paced for a complete beginner."
    ]
   },
   "quotes": [
    {
-    "t": "0:04",
-    "text": "Today I'm bringing you a 30-minute beginner jazz class."
+    "t": "0:36",
+    "text": "Let's start with a good warm up."
    },
    {
-    "t": "0:34",
-    "text": "Let's start with a good warm-up."
+    "t": "1:01",
+    "text": "Don't forget to breathe."
    },
    {
-    "t": "1:39",
-    "text": "Let's slow it down."
-   },
-   {
-    "t": "3:01",
+    "t": "3:00",
     "text": "You want to make sure you have a flat back there."
    },
    {
     "t": "5:00",
-    "text": "Instead of rounding over, the more elongated the stretch, the deeper the stretch you're going to get."
-   }
-  ]
- },
- "identity": {
-  "version": 1,
-  "asked_at": "2026-11-30T03:56:49Z",
-  "readings": [
+    "text": "The more elongated the stretch, the deeper the stretch you're going to get."
+   },
    {
-    "verdict": "this_dance",
-    "shows": "Beginner jazz dance class with warm-up and technical tutorial",
-    "why": "The video is explicitly a beginner jazz dance class teaching warm-ups, plies, and technique foundational to jazz dance.",
-    "model": "gemini-3.5-flash-lite"
+    "t": "6:26",
+    "text": "Think of tucking your pelvis under to really get a good stretch."
    }
   ],
-  "verdict": "this_dance"
- }
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "teaching",
+    "observation": "The teacher stands in front of the camera and introduces the class.",
+    "viewpoint": "front",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 40,
+    "end_s": 50,
+    "topic": "movement",
+    "observation": "The teacher and her assistant perform jumping jacks.",
+    "viewpoint": "front",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 140,
+    "end_s": 150,
+    "topic": "movement",
+    "observation": "The teacher and her assistant perform neck rolls.",
+    "viewpoint": "front",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 230,
+    "end_s": 240,
+    "topic": "movement",
+    "observation": "The teacher and her assistant perform squats.",
+    "viewpoint": "front",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 326,
+    "end_s": 336,
+    "topic": "movement",
+    "observation": "The teacher and her assistant perform a grand plie.",
+    "viewpoint": "front",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher uses an assistant to demonstrate the movements while she explains the technique, which allows her to focus on providing clear, step-by-step instructions."
+ },
+ "attempts": 2
 }

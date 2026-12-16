@@ -302,9 +302,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 22 tutorial(s) of the stage-contemporary family studied · videos studied: 22
+Source: 24 tutorial(s) of the stage-contemporary family studied · videos studied: 24
 Counting: count the Varies by theatrical scene and musical score bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 2
-Cues: split your legs; be completely present; share weight; reach into the negative space; reach with your hands; lets warm up; lets start with arms; shoulders roll; shoulder pull; spot running; swing your elbow back; punch up punch down
+Cues: split your legs; make sure that you're grounded; feel yourself and just have fun; take your time; don't lose your balance; reach with your hands; maintain the kind of pressure that we like; roll the point; replace the point; slide; stay in one line; heels do not lift up
 
 Sources (2): https://en.wikipedia.org/wiki/Wuju; https://www.wikidata.org/wiki/Q131850333

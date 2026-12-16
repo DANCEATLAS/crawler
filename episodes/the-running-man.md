@@ -337,8 +337,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2 / 7-and
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
-Cues: tabletop position; split the line; land flat footed; perch up; hop back; right leg out front; jump split your legs; the back foot goes up; lift the left leg up; land on the balls of your feet; engage your core; down up down up
+Demonstration: views used by most teachers: side, front, back; tempo progression: slow → full
+Cues: right leg out front; jump split your legs; the back foot goes up; lift the left leg up; tabletop position; split the line; land flat footed; perch up; hop back; land on the balls of your feet; engage your core; down up down up
 Common mistakes the studied teachers name: landing like a jog instead of both feet landing at the same time; leaning too far forward or too far back; landing heel heavy; standing too straight and robotic; skipping foundational steps
 
 Sources (2): https://en.wikipedia.org/wiki/Running_man_(dance); https://www.wikidata.org/wiki/Q7761867

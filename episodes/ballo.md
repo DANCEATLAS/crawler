@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Quattrocento Code: How 15th-Century Italians Danced to Changing Meters
 NARRATION: This is Ballo. 15th-18th century.
-ON SCREEN: Hero video, first 10 seconds (xHvwq1SF3xA)
+ON SCREEN: Hero video, first 10 seconds (a4i2Sfph0hk)
 ON SCREEN: Title card: Ballo · Italy · 15th-18th century
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: Dancers move with a debita misura, maintaining a gentle, moderate, an
 NARRATION: The body is held with a noble and lordly carriage, remaining light on the feet with well-formed gestures.
 NARRATION: Dancers keep their gaze cast modestly toward the ground with the head held straight.
 NARRATION: Watch for Onesta e piatosa riverenza.
-ON SCREEN: Hero video full screen, 30–45 s (xHvwq1SF3xA)
+ON SCREEN: Hero video full screen, 30–45 s (a4i2Sfph0hk)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Walking in columns or lines (in schiera) within noble chambers or performance spaces.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -321,7 +321,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The dance was performed in Renaissance noble courts, chambers, and civic festival spaces. Participants wore formal court attire appropriate to the Quattrocento and subsequent Baroque periods, reflecting their high social standing and the elite nature of the gatherings.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'xHvwq1SF3xA', 'checked_by_vision_model': False, 'title': 'WAKA WAKA This Time for Africa By Shakira   Official Choreography 2014   Ballo di gruppo ufficiale'}
+Hero video: {'youtube_id': 'a4i2Sfph0hk', 'checked_by_vision_model': False, 'title': 'ITALODISCO the Kolors ✨ coreo Paolo Marincolo ✨ Ballo di gruppo 2023'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Quattrocento manuscript pages from Guglielmo Ebreo's treatise, Dancers moving in structured lines inside a noble hall, Lute tablature scores alongside early music ensembles
@@ -331,9 +331,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 60 tutorial(s) of the classical-court family studied · videos studied: 60
+Source: 67 tutorial(s) of the classical-court family studied · videos studied: 67
 Counting: count the variable across four misure (bassadanza structured as slow 64 or 32; quadernaria, saltarello, and piva at faster relative fractions) bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: shoulders down; sindhet; one two; 1 2 3 start; grab some space; start with a nice tandu devant; rise onto the ball of the foot; straighten both legs; slide the right foot along; come down into first position; left foot forward; left foot back
+Cues: shoulders down; sindhet; one two; neutralize your pelvis; shoulders are dropped; squeeze your abs; keep your eyes locked; 1 2 3 4; boure; pas coup; c'est ici qu'on se spare; push over the shoe
 
 Sources (5): https://en.wikipedia.org/wiki/Ballo; https://www.wikidata.org/wiki/Q16837390; https://archive.org/details/trattatodellarte00gugluoft; https://archive.org/details/ilballarinodimf00vatigoog; https://archive.org/details/trattatodelballo00dufo

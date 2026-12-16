@@ -1,13 +1,101 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Uncontrolled spinning leading to dizziness",
+          "Colliding with boundaries or other dancers"
+        ],
+        "counts": "Count out 1-2-3-4 spins, freezing on count 4.",
+        "duration_minutes": "10",
+        "game_version": "Draw a chalk circle on the floor; dancers take turns spinning slowly inside without stepping over the chalk border, freezing on a drum stop."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid continuous spinning",
+          "Free-standing unassisted turns",
+          "Sudden directional reversals"
+        ],
+        "counts": "Slow 4-count steps per turn.",
+        "seated_version": "Perform rhythmic upper-body quarter-turns and alternating foot taps while seated firmly in a stable chair.",
+        "standing_version": "Hold a steady support barre or wall while stepping gently in a slow four-count circle.",
+        "tempo_and_range": "Reduce the tempo to a slow walking pace, limiting rotation to quarter-turns with pauses between steps."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Stepping outside the designated circle boundary during rotation constitutes an execution fault.",
+          "source": "https://en.wikipedia.org/wiki/Sogdian_Whirl_dance"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Maintain balance while executing multi-rotating pedals within a designated small circular boundary.",
+          "source": "https://www.wikidata.org/wiki/Q11611770"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Ability to sustain continuous spinning and rotational equilibrium without losing spatial orientation.",
+          "source": "https://en.wikipedia.org/wiki/Sogdian_Whirl_dance"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Solo dancer spinning inside a circle, performed for court audiences or social gatherings.",
+          "source": "https://en.wikipedia.org/wiki/Sogdian_Whirl_dance"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "advanced",
+      "footwork": "Multi-rotating pedals generating rapid turns inside a circle",
+      "formation_and_space": "Solo dancer confined inside a small circle",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Ground-level rotation with multi-rotating foot pedals; jumps not described in sources",
+      "partnering": "Solo performance, though historically danced socially or at court",
+      "posture": "Upright rotational axis maintaining balance within a small radius",
+      "signature_moves": [
+        {
+          "description": "Continuous, rapid axial spinning sustained strictly within a small circular boundary.",
+          "name": "Circular Whirl"
+        }
+      ],
+      "tempo_feel": "Lively and rapid",
+      "what_to_avoid": "Drifting outside the circular boundary or losing balance during rapid spinning"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "lively",
+        "energetic",
+        "rhythmic",
+        "continuous"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "Clear and lively rhythm",
+      "sound_description": "Historical documentation indicates a clear and lively rhythmic pulse designed to drive multi-rotating foot motions, though specific instruments and acoustic arrangements are not described in sources.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Establish a compact stance inside a small marked circle",
+        "Initiate rotations using multi-rotating foot pedals",
+        "Maintain continuous spinning while remaining centered within the circular boundary"
+      ],
+      "formation": "Solo dancer spinning inside a circle",
+      "level_notes": "Requires intense rotational balance and spatial orientation to avoid dizziness or drifting outside the circle.",
+      "rhythm": "Clear and lively rhythm"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "506b3ba0af6450f2ed335b98724c13380afdeb27634d60efcded98813af5cc32",
+  "fingerprint": "4d7a03f77274387d73857cf94d9eb165f60006bbfe1efb7a1d5cc210af91c279",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +103,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter, sound_description",
+      "Investigate: What exact physical mechanics defined the 'multi-rotating pedals' mentioned in Tang dynasty dance descriptions? Evidence needed: Textual translation and movement analysis of Tang dynasty dance treatises describing 'multi-rotating pedals'."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +120,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How do visual depictions in Sogdian and native Chinese funerary art portray the arm positions and circular carpet boundaries during the whirl? Evidence needed: High-resolution iconographic survey of Sogdian sarcophagi and Tang tomb reliefs depicting the dance."
     ]
   },
   "id": "atlas:sogdian-whirl-dance",
@@ -45,8 +132,27 @@
   ],
   "music_options": [],
   "name": "Sogdian Whirl dance",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "2ffe5d09fb77a15c",
+      "next_evidence": "Textual translation and movement analysis of Tang dynasty dance treatises describing 'multi-rotating pedals'.",
+      "question": "What exact physical mechanics defined the 'multi-rotating pedals' mentioned in Tang dynasty dance descriptions?",
+      "source": "https://www.wikidata.org/wiki/Q11611770",
+      "status": "candidate_unreviewed",
+      "why_needed": "To reconstruct authentic stepping technique and rotational propulsion for interactive teaching."
+    },
+    {
+      "domain": "video",
+      "id": "803b2428c0171b67",
+      "next_evidence": "High-resolution iconographic survey of Sogdian sarcophagi and Tang tomb reliefs depicting the dance.",
+      "question": "How do visual depictions in Sogdian and native Chinese funerary art portray the arm positions and circular carpet boundaries during the whirl?",
+      "source": "https://en.wikipedia.org/wiki/Sogdian_Whirl_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "To model accurate upper-body carriage and floor boundary constraints for 3D posture feedback."
+    }
+  ],
+  "research_file": "research_results/sogdian-whirl-dance.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +164,7 @@
   "slug": "sogdian-whirl-dance",
   "sources": [
     "https://en.wikipedia.org/wiki/Sogdian_Whirl_dance",
-    "https://sogdians.si.edu/the-sogdians-abroad/"
+    "https://www.wikidata.org/wiki/Q11611770"
   ],
   "state": "researching",
   "video_evidence": []

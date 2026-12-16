@@ -5,48 +5,58 @@
  "title": "Learn the Tap Shim Sham (How to)",
  "channel": "Hillary-Marie",
  "viewer_ratio": 12.0,
- "analysed_at": "2026-11-03T03:31:19Z",
+ "analysed_at": "2026-12-16T21:46:39Z",
  "url": "https://www.youtube.com/watch?v=Lr5teQ6TL9w",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
  "status": "ok",
  "extraction": {
-  "teacher_style": "The teacher provides clear, structured breakdowns of tap steps with verbal counts and physical demonstrations. She emphasizes proper technique and rhythmic accuracy while gradually building up routines.",
+  "teacher_style": "The teacher is very precise and focuses on the rhythm and the specific counts of each step. She breaks down the choreography into small, manageable sections and repeats them to ensure the student understands.",
   "language": "English",
-  "level": "intermediate",
+  "level": "beginner",
   "lesson_structure": [
    {
-    "t": "0:00",
-    "segment": "intro",
-    "note": "Title slide and intro"
-   },
-   {
-    "t": "0:02",
+    "t": "0:03",
     "segment": "context",
-    "note": "Historical background on the Shim Sham Shimmy"
+    "note": "Brief history of the Shim Sham."
    },
    {
     "t": "0:24",
     "segment": "breakdown",
-    "note": "Breakdown of the first step stomp spank step"
+    "note": "Teaching the first step: Stomp, spank, step."
    },
    {
-    "t": "2:27",
+    "t": "0:48",
     "segment": "breakdown",
-    "note": "Breakdown of the break step"
+    "note": "Teaching the second step: Stomp, spank, ball change."
+   },
+   {
+    "t": "2:26",
+    "segment": "breakdown",
+    "note": "Teaching the break."
    },
    {
     "t": "5:05",
     "segment": "breakdown",
-    "note": "Breakdown of section two push / stomp heel stomp heel"
+    "note": "Teaching the second section: Push."
    }
   ],
   "counting_scheme": "1-2-3-4",
   "cues": [
-   "Stomp spank step",
-   "Stomp spank ball change",
-   "Step toe step hop step hop out in",
-   "Stomp heel stomp heel"
+   "Stomp, spank, step",
+   "Stomp, spank, ball change",
+   "Step, heel, step, heel, step"
   ],
-  "metaphors": [],
+  "metaphors": [
+   "The Shim Sham is the tap dancer's National Anthem."
+  ],
   "demonstration": {
    "angles": [
     "back"
@@ -55,65 +65,96 @@
     "slow",
     "full"
    ],
-   "repetitions_per_step": null
+   "repetitions_per_step": 3
   },
   "common_mistakes": [
-   "Doing a big full foot instead of a stomp",
-   "Falling into the wrong rhythm on the break"
+   "Doing a full foot stomp instead of a toe stomp."
   ],
   "safety": [],
   "steps_taught": [
    {
-    "name": "Stomp Spank Step",
+    "name": "Stomp, spank, step",
     "counts": "1-2-3-4",
-    "description": "Stomp, spank, and step starting on count four."
+    "description": "A basic tap step involving a stomp, a spank, and a step."
+   },
+   {
+    "name": "Stomp, spank, ball change",
+    "counts": "1-2-3-4",
+    "description": "A basic tap step involving a stomp, a spank, and a ball change."
    },
    {
     "name": "Break",
     "counts": "1-2-3-4",
-    "description": "Step toe step hop step hop out and in."
+    "description": "A transition step used throughout the routine."
    },
    {
-    "name": "Push / Stomp Heel Stomp Heel",
+    "name": "Push",
     "counts": "1-2-3-4",
-    "description": "Stomp heel stomp heel alternating feet."
+    "description": "A step involving a stomp, heel, stomp, heel."
    }
   ],
   "absorbability": {
    "what_works": [
-    "Clear counting and repetition of each step",
-    "Demonstrating both right and left sides separately"
+    "The teacher breaks down the steps into small, manageable sections.",
+    "The teacher repeats the steps multiple times.",
+    "The teacher uses clear verbal cues."
    ],
    "what_hinders": [
-    "Camera angle faces away from the mirror, showing only the back of the teacher"
+    "The video only shows the teacher from the back, which can make it difficult to see the footwork clearly."
    ]
   },
   "quotes": [
    {
     "t": "0:25",
-    "text": "So from the top, we're going to start with stomp spank step."
+    "text": "So from the top, we're going to start with stomp, spank, step."
    },
    {
-    "t": "2:35",
-    "text": "And this break you will see multiple times throughout the piece."
+    "t": "1:58",
+    "text": "Make sure you're doing a stomp and not a full foot."
    },
    {
-    "t": "5:15",
+    "t": "3:38",
+    "text": "That's where it gets tricky because you say stomp, spank, ball change."
+   },
+   {
+    "t": "5:12",
     "text": "There are multiple versions of the Shim Sham in the world."
-   }
-  ]
- },
- "identity": {
-  "version": 1,
-  "asked_at": "2026-11-30T04:00:41Z",
-  "readings": [
+   },
    {
-    "verdict": "this_dance",
-    "shows": "A tap dance tutorial teaching the Shim Sham routine.",
-    "why": "The video explicitly teaches the Tap Shim Sham, featuring recognized steps and breakdowns of the routine.",
-    "model": "gemini-3.5-flash-lite"
+    "t": "6:08",
+    "text": "Make sure you're very specific with your rhythm."
    }
   ],
-  "verdict": "this_dance"
- }
+  "evidence_segments": [
+   {
+    "start_s": 24,
+    "end_s": 30,
+    "topic": "teaching",
+    "observation": "The teacher stands with her back to the camera and demonstrates the first step.",
+    "viewpoint": "back",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 48,
+    "end_s": 55,
+    "topic": "teaching",
+    "observation": "The teacher demonstrates the second step while counting aloud.",
+    "viewpoint": "back",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 226,
+    "end_s": 235,
+    "topic": "teaching",
+    "observation": "The teacher explains the break step.",
+    "viewpoint": "back",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher uses a specific counting scheme and emphasizes the importance of rhythm and precision."
+ },
+ "attempts": 2
 }

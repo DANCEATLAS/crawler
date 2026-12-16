@@ -1,0 +1,139 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Mastering the basic agem kanan asymmetrical stance and 90-degree arm positioning.",
+          "source": "https://es.wikipedia.org/wiki/Danza_balinesa"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Elbows bent at 90 degrees, wrists lower than elbows, hands flexed backward, fingers actively articulated into mudras.",
+      "difficulty": "advanced",
+      "footwork": "Asymmetrical footing with support leg taking weight and lead leg turned outward at a 45-degree angle.",
+      "formation_and_space": "Solo masked dancers, paired lines, dynamic group drama formations, or concentric sitting circles.",
+      "hips_and_torso": "Angled torso following the tilted vertical axis of agem, with articulated hip shifts reflecting percussive accents.",
+      "levels_and_jumps": "Low grounded stances, sitting positions (Janger, Kecak), and controlled level changes without modern high jumps.",
+      "partnering": "Paired dancers performing synchronized parallel movements or dramatic character oppositions (Barong vs. Rangda).",
+      "posture": "Asymmetrical agem posture with tilted vertical axis, bent knees, and low center of gravity.",
+      "signature_moves": [
+        {
+          "description": "Asymmetrical basic stance with tilted vertical body axis and 90-degree bent arms.",
+          "name": "Agem"
+        },
+        {
+          "description": "Sharp, rapid side-to-side eye movement coordinated with gamelan accents.",
+          "name": "Seledet"
+        }
+      ],
+      "tempo_feel": "Dynamic and sudden, shifting rapidly between suspended control and fast percussive bursts.",
+      "what_to_avoid": "Do not elevate sacred props like the ceremonial pedestal (dulang) below shoulder height during sacred rituals."
+    },
+    "music_profile": {
+      "instruments": [
+        "gamelan"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "dynamic",
+        "angular",
+        "expressive",
+        "sacred",
+        "heroic"
+      ],
+      "musical_form": "Traditional Balinese gamelan structure coordinating dynamic tempo shifts with dance cues.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Multi-layered percussive patterns synchronized with physical articulation points.",
+      "sound_description": "A percussive bronze gamelan ensemble featuring metallic tones, sharp rhythmic stops, and dynamic accelerations paired with dramatic physical cues.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Chanting by male choruses in Kecak; narrative singing in Gambuh and Arja."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Establish agem posture by weight-shifting to one supporting leg and turning the opposite foot out at 45 degrees.",
+        "Flex elbows to 90 degrees, positioning wrists lower than elbows with hands flexed back.",
+        "Execute eye movements (seledet) aligned sharply with percussive gamelan strikes.",
+        "Coordinate finger gestures (mudras) while maintaining low asymmetrical weight shifts."
+      ],
+      "formation": "Varies by dance: pairs of young girls (Sanghyang Dedari, Legong), lines of male dancers (Baris, Janger), or large concentric circles (Kecak).",
+      "level_notes": "Beginners start with basic body alignment (agem) and hand flexing before attempting multi-articulated eye and facial gestures.",
+      "rhythm": "Complex multi-layered percussive rhythms matched strictly to gamelan accent beats."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "48edecfef0a15b6db543b004da3da96f83d006a465c2fcf8b13d32c4097d5231",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "music_structure: meter",
+      "interaction: feedback_rules, social_formats, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific gamelan rhythm patterns dictate the execution of seledet eye movements across different dance genres? Evidence needed: Detailed video analysis of gamelan performance cues paired with dancer face tracking."
+    ]
+  },
+  "id": "atlas:balinese-dance-indonesia",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Three Genres of Traditional Balinese Dance",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "b859697f747e3e50",
+      "next_evidence": "Detailed video analysis of gamelan performance cues paired with dancer face tracking.",
+      "question": "What specific gamelan rhythm patterns dictate the execution of seledet eye movements across different dance genres?",
+      "source": "https://en.wikipedia.org/wiki/Balinese_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "To align video movement tracking accurately with musical percussion stops."
+    }
+  ],
+  "research_file": "research_results/balinese-dance-indonesia.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "balinese-dance-indonesia",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Balinese_dance",
+    "https://www.wikidata.org/wiki/Q713965",
+    "https://es.wikipedia.org/wiki/Danza_balinesa",
+    "https://pt.wikipedia.org/wiki/Dança_balinesa",
+    "https://de.wikipedia.org/wiki/Balinesischer_Tanz"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

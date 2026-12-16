@@ -1,8 +1,6 @@
 # Fandango Jarocho — episode pack
 
-*Status: draft · built 2026-12-16 · judge 9.65 · 5/6 claims verified · narration assembled from the profile*
-
-**Gaps** (handed to the research queue): the hero video's vision check
+*Status: complete · built 2026-12-16 · judge 9.65 · 5/6 claims verified · narration assembled from the profile*
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A seasoned 'sonero' who emphasizes that the feet are part of the band.
@@ -13,7 +11,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Drum Beneath Your Feet
 NARRATION: This is Fandango Jarocho. 18th century to present.
-ON SCREEN: Hero video, first 10 seconds (Qc-ieoSvHzA)
+ON SCREEN: Hero video, first 10 seconds (PqbBZ5r0DWY)
 ON SCREEN: Title card: Fandango Jarocho · Mexico · 18th century to present
 MUSIC: theme (30 s)
 
@@ -38,7 +36,7 @@ NARRATION: The dance is centered on the tarima, where dancers perform zapateado.
 NARRATION: The choreography follows the musical structure: during instrumental 'figuras,' dancers perform 'redobles' (stamping patterns), and during the 'pregón' (singing), they perform 'mudanzas' (changing steps).
 NARRATION: Sones are classified by participants: 'sones de montón' are for groups of women, 'sones de pareja' for a man and a woman, and 'sones mixtos' for one man and two or more women.
 NARRATION: Watch for Redobles, Mudanzas.
-ON SCREEN: Hero video full screen, 30–45 s (Qc-ieoSvHzA)
+ON SCREEN: Hero video full screen, 30–45 s (PqbBZ5r0DWY)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Dancers occupy the limited space of the tarima, often facing a partner or in a line of women.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -80,7 +78,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Step onto the tarima to establish the percussive base
 NARRATION: Execute the 'café con pan' rhythm with the heels and soles
-NARRATION: Count it: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
+NARRATION: Count it: 1-2-3.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -109,7 +107,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8 and 3/4.
+NARRATION: Count: 1-2-3. The meter is 6/8 and 3/4.
 NARRATION: Rhythm pattern: 1/8 - 1/4 - 1/4 - 1/8 (café con pan).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -121,10 +119,10 @@ NARRATION: Step 1: Step onto the tarima to establish the percussive base
 NARRATION: Step 2: Execute the 'café con pan' rhythm with the heels and soles
 NARRATION: Footwork from the sources: Percussive zapateado using heels and soles to create rhythmic patterns like 'café con pan'.
 NARRATION: Drill: Clapping the 6/8 pattern
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Perform 'mudanzas' (softer traveling steps) during the vocal pregón
@@ -132,7 +130,7 @@ NARRATION: Step 4: Execute 'redobles' (loud percussive stamps) during instrument
 NARRATION: Drill: Walking the rhythm on the floor
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -145,13 +143,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid over-dancing during the vocal sections (pregones) to respect the singer's verses.
+NARRATION: Teachers of this dance warn against: not making the tacón and punta sounds clearly
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the 'café con pan' rhythm using palms on thighs or feet while seated. · For children: The 'Iguana' game: dancers mimic the animal's movements on the floor during the chorus.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 'café con pan' rhythm using palms on thighs or feet while seated. · For children: The 'Iguana' game: dancers mimic the animal's movements on the floor during the chorus. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -182,7 +181,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8 and 3/4.
+NARRATION: Count: 1-2-3. The meter is 6/8 and 3/4.
 NARRATION: Rhythm pattern: 1/8 - 1/4 - 1/4 - 1/8 (café con pan).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -192,10 +191,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Maintain a dialogue with the jarana player's strumming
 NARRATION: Drill: Soft stepping during a vocal track
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Redobles: Rapid, loud percussive stamps performed during instrumental breaks.
@@ -204,7 +203,7 @@ NARRATION: Drill: Switching to stamps when the harp solos
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -217,13 +216,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid over-dancing during the vocal sections (pregones) to respect the singer's verses.
+NARRATION: Teachers of this dance warn against: not making the tacón and punta sounds clearly
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the 'café con pan' rhythm using palms on thighs or feet while seated. · For children: The 'Iguana' game: dancers mimic the animal's movements on the floor during the chorus.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 'café con pan' rhythm using palms on thighs or feet while seated. · For children: The 'Iguana' game: dancers mimic the animal's movements on the floor during the chorus. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Dancers occupy the limited space of the tarima, often facing a partner or in a line of women.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -254,7 +254,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8 and 3/4.
+NARRATION: Count: 1-2-3. The meter is 6/8 and 3/4.
 NARRATION: Rhythm pattern: 1/8 - 1/4 - 1/4 - 1/8 (café con pan).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -264,10 +264,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute 'redobles' (loud percussive stamps) during instrumental figures
 NARRATION: Step 2: Maintain a dialogue with the jarana player's strumming
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Redobles: Rapid, loud percussive stamps performed during instrumental breaks.
@@ -275,7 +275,7 @@ NARRATION: Mudanzas: Lighter, traveling steps used while the singer is performin
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -287,13 +287,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid over-dancing during the vocal sections (pregones) to respect the singer's verses.
+NARRATION: Teachers of this dance warn against: not making the tacón and punta sounds clearly
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the 'café con pan' rhythm using palms on thighs or feet while seated. · For children: The 'Iguana' game: dancers mimic the animal's movements on the floor during the chorus.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 'café con pan' rhythm using palms on thighs or feet while seated. · For children: The 'Iguana' game: dancers mimic the animal's movements on the floor during the chorus. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Dancers occupy the limited space of the tarima, often facing a partner or in a line of women.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -322,7 +323,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Fandangos traditionally take place in public squares or community spaces around the tarima. While specific folk costumes are often seen in stage performances (white lace dresses for women and guayaberas for men), the community fandango is a social event where participants wear regional festive attire. The tarima is often made of resonant woods like cedar or spring wood to enhance the percussive sound of the heels.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'Qc-ieoSvHzA', 'checked_by_vision_model': False, 'title': None}
+Hero video: {'youtube_id': 'PqbBZ5r0DWY', 'checked_by_vision_model': True, 'title': 'Fandango Jarocho - Xapoxil Ballet Folclórico'}
 Images: 4 licensed — Codo . / Wikimedia Commons / CC BY-SA 2.0 (CC BY-SA 2.0); Thelmadatter / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Wotancito / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); CuriosityModifier / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: UCLA Ethnomusicology Spring Festival of World Music 2026: Son Jarocho Ensemble — https://archive.org/details/calauem_200201_omvf0000704_pt1_ac
 Motifs: Close-ups of vibrating wood on the tarima, The cow-horn pick striking the requinto strings, Dust rising from the rhythmic stamping, The circular gathering of the community
@@ -332,9 +333,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 339 tutorial(s) of the folk-circle family studied · videos studied: 339
-Counting: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; let's go; step kick step kick; putar; hop back; un dos tres; 1 2 3 4 5 6; step together step
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
+Cues: golpe sale tacn regresa punta; golpe tacn punta golpe; suena el tacn suena la punta
+Common mistakes the studied teachers name: not making the tacón and punta sounds clearly
 
 Sources (6): https://en.wikipedia.org/wiki/Son_jarocho; https://www.wikidata.org/wiki/Q1797650; https://es.wikipedia.org/wiki/Son_jarocho; https://fr.wikipedia.org/wiki/Son_jarocho; https://pt.wikipedia.org/wiki/Son_jarocho; https://it.wikipedia.org/wiki/Son_jarocho

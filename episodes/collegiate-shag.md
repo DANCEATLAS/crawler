@@ -323,6 +323,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: slow-slow-quick-quick
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: slow slow quick quick; single kick basic; double kick basic; 1 and 2 3 and 4 5 and 6; step step step; rock step
+Cues: slow slow quick quick; single kick basic; double kick basic; step step step; rock step; 1 and 2 3 and 4 5 and 6
 
 Sources (4): https://en.wikipedia.org/wiki/Collegiate_shag; https://www.wikidata.org/wiki/Q9302770; https://pt.wikipedia.org/wiki/Collegiate_shag; https://de.wikipedia.org/wiki/Shag_(Tanz)

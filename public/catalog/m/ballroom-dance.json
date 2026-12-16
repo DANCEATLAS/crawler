@@ -50,11 +50,11 @@
   },
   "counted": {
    "state": "one witness",
-   "value": "teachers count it aloud to three or six",
+   "value": "teachers count it aloud to two, four or eight",
    "witnesses": [
     "the teacher Oleg Astakhov, in a filmed lesson"
    ],
-   "count": 6,
+   "count": 8,
    "say_otherwise": 0
   },
   "rhythm_cell": {
@@ -71,6 +71,30 @@
    "state": "one witness",
    "value": [
     {
+     "step": "Walks",
+     "counts": "1-2-3-4",
+     "teacher": "Oleg Astakhov",
+     "lesson": "1GrQzJWJgVw"
+    },
+    {
+     "step": "Box Step",
+     "counts": "1-2-3, 1-2-3",
+     "teacher": "Oleg Astakhov",
+     "lesson": "1GrQzJWJgVw"
+    },
+    {
+     "step": "Triple Step",
+     "counts": "1-2-3",
+     "teacher": "Oleg Astakhov",
+     "lesson": "1GrQzJWJgVw"
+    },
+    {
+     "step": "Rock Step",
+     "counts": "1-2",
+     "teacher": "Oleg Astakhov",
+     "lesson": "1GrQzJWJgVw"
+    },
+    {
      "step": "Box Step",
      "counts": "6 steps",
      "teacher": "Oleg Astakhov",
@@ -79,12 +103,6 @@
     {
      "step": "Triple Step",
      "counts": "3 steps",
-     "teacher": "Oleg Astakhov",
-     "lesson": "u0oggGCS28g"
-    },
-    {
-     "step": "Rock Step",
-     "counts": "2 steps",
      "teacher": "Oleg Astakhov",
      "lesson": "u0oggGCS28g"
     }
@@ -163,7 +181,15 @@
    "state": "one witness",
    "value": [
     {
+     "call": "1, 2, 3",
+     "teachers": 1
+    },
+    {
      "call": "Change body weight",
+     "teachers": 1
+    },
+    {
+     "call": "Forward, side, together",
      "teachers": 1
     },
     {
@@ -201,5 +227,5 @@
   "the_tradition_is_named": "United Kingdom, Global",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-16"
 }

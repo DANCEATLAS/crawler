@@ -312,10 +312,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 3 tutorial(s) of this dance studied · videos studied: 3
+Source: 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 5-6-7-8
 Demonstration: views used by most teachers: front, mirror; tempo progression: full
-Cues: have fun; breathe when you need to; make it bigger with more hands; wine; oil it; pick your position; wining up your waist; jump on it
+Cues: slide from side to side; open up the chest; bring the knees up; reach over the head; step step together; push the hips; play the drums; wine; oil it; have fun; breathe when you need to; make it bigger with more hands
 Common mistakes the studied teachers name: start out too fast
 
 Sources (6): https://en.wikipedia.org/wiki/Soca_music; https://www.wikidata.org/wiki/Q1051735; https://es.wikipedia.org/wiki/Soca; https://fr.wikipedia.org/wiki/Soca; https://pt.wikipedia.org/wiki/Soca; https://de.wikipedia.org/wiki/Soca_(Musikrichtung)

@@ -1,6 +1,6 @@
 # Lezginka — episode pack
 
-*Status: draft · built 2026-12-02 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed)
 
@@ -343,10 +343,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4 / 1-and-2-and
-Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: fix them; keep your fingers like this; fix your posture
-Common mistakes the studied teachers name: dropping or not fixing the fingers; moving shoulders, neck, and head instead of isolating the upper body; moving arms too fast or bouncing around
+Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full; repetitions per step: about 4
+Cues: fix them; keep your fingers like this; fix your posture; bend your knees; keep your back straight; pull your stomach in; keep your shoulders down
+Common mistakes the studied teachers name: dropping or not fixing the fingers; moving shoulders, neck, and head instead of isolating the upper body; moving arms too fast or bouncing around; not bending the knees; taking steps that are too large; leaning the head forward; placing the point too far forward or backward
 
 Sources (5): https://en.wikipedia.org/wiki/Lezginka; https://www.wikidata.org/wiki/Q1142848; https://fr.wikipedia.org/wiki/Lezginka; https://de.wikipedia.org/wiki/Lesginka; https://it.wikipedia.org/wiki/Lezginka

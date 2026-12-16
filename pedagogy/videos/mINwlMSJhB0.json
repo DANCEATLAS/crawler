@@ -1,0 +1,158 @@
+{
+ "youtube_id": "mINwlMSJhB0",
+ "slug": "morris-dance",
+ "dance": "Morris dance",
+ "title": "Cotswold Morris Dance Basics Tutorial - John Sweeney",
+ "channel": "John Sweeney",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-16T21:49:02Z",
+ "url": "https://www.youtube.com/watch?v=mINwlMSJhB0",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor breaks down Cotswold Morris dance basics systematically, emphasizing proper form and avoiding common mistakes. He demonstrates steps clearly while explaining footwork and hand movements.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:01",
+    "segment": "intro",
+    "note": "Introduction to Cotswold Morris basics: double step and single step."
+   },
+   {
+    "t": "0:31",
+    "segment": "breakdown",
+    "note": "Detailed breakdown of the Double Step (1-2-3-hop)."
+   },
+   {
+    "t": "3:07",
+    "segment": "breakdown",
+    "note": "Detailed breakdown of the Single Steps (1-hop, 2-hop)."
+   },
+   {
+    "t": "4:48",
+    "segment": "breakdown",
+    "note": "Explanation of the Feet-Together-Jump."
+   },
+   {
+    "t": "6:18",
+    "segment": "breakdown",
+    "note": "Explanation of the Spring, Caper, and Double Caper."
+   }
+  ],
+  "counting_scheme": "1-2-3-hop",
+  "cues": [
+   "1-2-3-hop",
+   "1-hop, 2-hop",
+   "Keep moving forwards",
+   "Don't lift your knees up"
+  ],
+  "metaphors": [
+   "practice skipping like they did as a child",
+   "pretend you're scooping water up"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "side"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "Lifting your knees up too high",
+   "Letting one of the legs trail behind when travelling",
+   "Stopping after each caper"
+  ],
+  "safety": [
+   "Don't use these muscles to lift your knee up; let the upper part of the leg swing freely"
+  ],
+  "steps_taught": [
+   {
+    "name": "Double Step",
+    "counts": "1-2-3-hop",
+    "description": "Three steps followed by a hop without lifting knees high."
+   },
+   {
+    "name": "Single Step",
+    "counts": "1-hop, 2-hop",
+    "description": "Single step alternated with a hop on each foot."
+   },
+   {
+    "name": "Feet-Together-Jump",
+    "counts": "1",
+    "description": "Jump into the air with both feet together and land together."
+   },
+   {
+    "name": "Caper",
+    "counts": "1",
+    "description": "Spring from one foot to the other with higher knee lift and bigger arm movement."
+   },
+   {
+    "name": "Double Caper",
+    "counts": "caper-hop, caper-hop",
+    "description": "Continuous flowing capers with arms going round twice for each one."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear step-by-step breakdown",
+    "Demonstrating common errors and how to fix them"
+   ],
+   "what_hinders": [
+    "Lacks live musical accompaniment during explanations"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:02",
+    "text": "There are two basic steps in the Morris, the double step and the single step."
+   },
+   {
+    "t": "0:56",
+    "text": "Notice that the knees are not lifted."
+   },
+   {
+    "t": "1:08",
+    "text": "A good exercise is to just switch feet in midair."
+   },
+   {
+    "t": "3:16",
+    "text": "Some people have difficulty with it, so I get them to practice skipping like they did as a child."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 35,
+    "end_s": 46,
+    "topic": "movement",
+    "observation": "Teacher demonstrates double step facing forward with handkerchiefs.",
+    "viewpoint": "front, mirrored",
+    "cannot_infer": "exact weight distribution on the floor",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 60,
+    "end_s": 67,
+    "topic": "movement",
+    "observation": "Teacher demonstrates foot action from the side view.",
+    "viewpoint": "side, mirrored",
+    "cannot_infer": "subtle tension in ankle joints",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Focusing on corrective exercises like skipping like a child to overcome footwork difficulties."
+ },
+ "attempts": 1
+}

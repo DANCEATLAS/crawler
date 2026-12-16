@@ -2,14 +2,14 @@
  "contract": "da_research_v1",
  "what_this_is": "The reading list of the mentor's study. A finding is shown only when the words quoted for it were found in the source. Most studies are about learning movement in general, not dance. Read by a machine, not yet checked by a person.",
  "counts": {
-  "topics": 133,
+  "topics": 144,
   "read": 95,
   "next": 6,
-  "waiting": 9,
-  "thin": 23,
-  "no_sources": 0,
+  "waiting": 14,
+  "thin": 28,
+  "no_sources": 1,
   "unanswered": 0,
-  "owner_topics": 67,
+  "owner_topics": 78,
   "owner_read": 36,
   "papers": 64,
   "papers_shown": 64,
@@ -22,12 +22,12 @@
   "papers": 4
  },
  "next": [
-  "how_a_figure_moves_when_it_talks",
-  "a_figure_almost_human",
-  "machines_that_befriend_and_loneliness",
-  "dependence_on_a_machine_that_talks",
-  "bonds_with_one_side_only",
-  "answering_to_another_person"
+  "answering_to_another_person",
+  "how_a_talk_with_a_machine_is_begun",
+  "a_machine_that_speaks_first",
+  "taking_turns_with_a_machine",
+  "a_figure_that_stays_with_a_person_for_months",
+  "how_a_figure_moves_when_it_talks"
  ],
  "groups": [
   {
@@ -1952,22 +1952,107 @@
      "on": "2026-12-16"
     },
     {
-     "key": "the_smallest_reactions",
-     "name": "the smallest reactions",
+     "key": "machines_that_befriend_and_loneliness",
+     "name": "machines that befriend and loneliness",
      "state": "thin",
      "tags": [
-      "names_the_feeling"
+      "social_connection"
      ],
      "on": "2026-12-16"
     },
     {
-     "key": "reading_a_feeling_from_a_voice",
-     "name": "reading a feeling from a voice",
+     "key": "dependence_on_a_machine_that_talks",
+     "name": "dependence on a machine that talks",
      "state": "thin",
      "tags": [
-      "names_the_feeling"
+      "autonomy"
      ],
      "on": "2026-12-16"
+    },
+    {
+     "key": "moving_in_place_of_a_screen_that_holds",
+     "name": "moving in place of a screen that holds",
+     "state": "thin",
+     "tags": [
+      "reason_to_return",
+      "autonomy"
+     ],
+     "on": "2026-12-16"
+    },
+    {
+     "key": "a_passion_that_is_good_and_one_that_holds",
+     "name": "a passion that is good and one that holds",
+     "state": "no_sources",
+     "tags": [
+      "reason_to_return",
+      "rest_and_kindness"
+     ],
+     "on": "2026-12-16"
+    },
+    {
+     "key": "when_moving_itself_becomes_a_compulsion",
+     "name": "when moving itself becomes a compulsion",
+     "state": "thin",
+     "tags": [
+      "rest_and_kindness",
+      "checks_in"
+     ],
+     "on": "2026-12-16"
+    },
+    {
+     "key": "bonds_with_one_side_only",
+     "name": "bonds with one side only",
+     "state": "thin",
+     "tags": [
+      "social_connection"
+     ],
+     "on": "2026-12-16"
+    },
+    {
+     "key": "answering_to_another_person",
+     "name": "answering to another person",
+     "state": "next",
+     "tags": [
+      "social_connection",
+      "reason_to_return"
+     ]
+    },
+    {
+     "key": "how_a_talk_with_a_machine_is_begun",
+     "name": "how a talk with a machine is begun",
+     "state": "next",
+     "tags": [
+      "checks_in",
+      "quick_win"
+     ]
+    },
+    {
+     "key": "a_machine_that_speaks_first",
+     "name": "a machine that speaks first",
+     "state": "next",
+     "tags": [
+      "autonomy",
+      "checks_in"
+     ]
+    },
+    {
+     "key": "taking_turns_with_a_machine",
+     "name": "taking turns with a machine",
+     "state": "next",
+     "tags": [
+      "checks_in",
+      "moment_of_presence"
+     ]
+    },
+    {
+     "key": "a_figure_that_stays_with_a_person_for_months",
+     "name": "a figure that stays with a person for months",
+     "state": "next",
+     "tags": [
+      "reason_to_return",
+      "long_road",
+      "checks_in"
+     ]
     },
     {
      "key": "rapport_with_a_figure_on_a_screen",
@@ -1990,43 +2075,28 @@
     {
      "key": "a_figure_almost_human",
      "name": "a figure almost human",
-     "state": "next",
+     "state": "waiting",
      "tags": [
       "character_and_attitude"
      ]
     },
     {
-     "key": "machines_that_befriend_and_loneliness",
-     "name": "machines that befriend and loneliness",
-     "state": "next",
+     "key": "the_smallest_reactions",
+     "name": "the smallest reactions",
+     "state": "thin",
      "tags": [
-      "social_connection"
-     ]
+      "names_the_feeling"
+     ],
+     "on": "2026-12-16"
     },
     {
-     "key": "dependence_on_a_machine_that_talks",
-     "name": "dependence on a machine that talks",
-     "state": "next",
+     "key": "reading_a_feeling_from_a_voice",
+     "name": "reading a feeling from a voice",
+     "state": "thin",
      "tags": [
-      "autonomy"
-     ]
-    },
-    {
-     "key": "bonds_with_one_side_only",
-     "name": "bonds with one side only",
-     "state": "next",
-     "tags": [
-      "social_connection"
-     ]
-    },
-    {
-     "key": "answering_to_another_person",
-     "name": "answering to another person",
-     "state": "next",
-     "tags": [
-      "social_connection",
-      "reason_to_return"
-     ]
+      "names_the_feeling"
+     ],
+     "on": "2026-12-16"
     },
     {
      "key": "dancing_together_and_pain",
@@ -2059,6 +2129,41 @@
      "state": "waiting",
      "tags": [
       "learner_as_dancer"
+     ]
+    },
+    {
+     "key": "dance_and_the_muscles",
+     "name": "dance and the muscles",
+     "state": "waiting",
+     "tags": [
+      "body_adaptation",
+      "progression"
+     ]
+    },
+    {
+     "key": "dance_and_the_brain",
+     "name": "dance and the brain",
+     "state": "waiting",
+     "tags": [
+      "chunking",
+      "long_road"
+     ]
+    },
+    {
+     "key": "dance_and_good_mood",
+     "name": "dance and good mood",
+     "state": "waiting",
+     "tags": [
+      "fun_and_energy",
+      "names_the_feeling"
+     ]
+    },
+    {
+     "key": "dancing_and_feeling_less_alone",
+     "name": "dancing and feeling less alone",
+     "state": "waiting",
+     "tags": [
+      "social_connection"
      ]
     },
     {
@@ -8137,6 +8242,6 @@
    ]
   }
  ],
- "fingerprint": "8e64ae0586a77bee",
+ "fingerprint": "dc5ed643684d7286",
  "updated": "2026-12-16"
 }

@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Riding the 1960s Beat: The Pony Craze
 NARRATION: This is Pony. 1960s.
-ON SCREEN: Hero video, first 10 seconds (YOxkg-2pLkw)
+ON SCREEN: Hero video, first 10 seconds (kAgcwEm7KbY)
 ON SCREEN: Title card: Pony · United States · 1960s
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ NARRATION: The dancer attempts to look as if riding a horse.
 NARRATION: The beat is 1&2, 3&4.
 NARRATION: Dancers keep their feet comfortably together while executing arm and hand motions.
 NARRATION: Watch for Horse-riding bounce.
-ON SCREEN: Hero video full screen, 30–45 s (YOxkg-2pLkw)
+ON SCREEN: Hero video full screen, 30–45 s (kAgcwEm7KbY)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Couples generally face each other without touching; open floor with no line-of-dance; turns and chase positions allowed.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -320,7 +320,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Social dance halls and party settings. Later television and stage performances featured mid-century early 1960s outfits and hairstyles.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'YOxkg-2pLkw', 'checked_by_vision_model': False, 'title': 'Pink Pony Club Gets New Twist From Military Vet Benjamin Hightower on AGT'}
+Hero video: {'youtube_id': 'kAgcwEm7KbY', 'checked_by_vision_model': False, 'title': '[4K] My Little Pony Live Show | Meet & Greet 🚶 Atrium Tunjungan Plaza 6 Surabaya'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Early 1960s outfits and hairstyles, Bouncing silhouettes mimicking horse riding, Couples facing each other on a dance floor without touching

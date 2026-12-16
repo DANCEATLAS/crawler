@@ -5,9 +5,9 @@
  "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
+  "held": 1,
   "one_witness": 11,
-  "missing": 18
+  "missing": 17
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -62,7 +62,13 @@
    ]
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to three or six",
+   "witnesses": [
+    "the teacher Associacio Sardanista 1 d ́octubre, in a filmed lesson"
+   ],
+   "count": 3,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -75,8 +81,20 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
+    {
+     "step": "curts",
+     "counts": "1-2-3",
+     "teacher": "Associacio Sardanista 1 d ́octubre",
+     "lesson": "NANSGs3OpXI"
+    },
+    {
+     "step": "llargs",
+     "counts": "1-2-3",
+     "teacher": "Associacio Sardanista 1 d ́octubre",
+     "lesson": "NANSGs3OpXI"
+    },
     {
      "step": "curts (short steps)",
      "counts": "al davant, al costat, cap enrere, creuar",
@@ -91,6 +109,7 @@
     }
    ],
    "witnesses": [
+    "the teacher Associacio Sardanista 1 d ́octubre, in a filmed lesson",
     "the teacher Easy Catalan, in a filmed lesson"
    ]
   },
@@ -189,5 +208,5 @@
   "the_tradition_is_named": "Spain, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-12"
+ "updated": "2026-12-16"
 }

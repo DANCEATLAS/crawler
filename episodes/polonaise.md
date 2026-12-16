@@ -82,7 +82,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Processional glide step starting with a slight knee bend on one leg while taking a step forward with the other
 NARRATION: Promenade walk arm-in-arm with a partner following the lead pair's trajectory
-NARRATION: Count it: 1-2-3, 2-2-3 (three counts a bar).
+NARRATION: Count it: 1-2-3 / 1-2-3.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -110,7 +110,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4.
+NARRATION: Count: 1-2-3 / 1-2-3. The meter is 3/4.
 NARRATION: Rhythm pattern: An accented opening note followed by shorter subdivisions and specific cadence patterns.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,17 +122,17 @@ NARRATION: Step 1: Processional glide step starting with a slight knee bend on o
 NARRATION: Step 2: Promenade walk arm-in-arm with a partner following the lead pair's trajectory
 NARRATION: Footwork from the sources: The basic step involves bending one leg while taking a step forward with the other, followed by successive steps
 NARRATION: Drill: Stand with proud posture and upright alignment
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: 1-2-3 / 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Arch bridge formation where pairs raise joined hands for other participants to pass underneath
 NARRATION: Drill: Practice the smooth 3/4 walking step with a subtle knee bend on the beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: 1-2-3 / 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -151,7 +151,7 @@ OPTIONS: Seated or supported option: Seated upper-body arm movements and gentle 
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
+NARRATION: Count-in: 1-2-3 / 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 92 bpm
@@ -181,7 +181,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4.
+NARRATION: Count: 1-2-3 / 1-2-3. The meter is 3/4.
 NARRATION: Rhythm pattern: An accented opening note followed by shorter subdivisions and specific cadence patterns.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -192,10 +192,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Processional glide step starting with a slight knee bend on one leg while taking a step forward with the other
 NARRATION: Step 2: Promenade walk arm-in-arm with a partner following the lead pair's trajectory
 NARRATION: Drill: Link arms with a partner while maintaining the glide step
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: 1-2-3 / 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Arch bridge formation where pairs raise joined hands for other participants to pass underneath
@@ -205,7 +205,7 @@ NARRATION: Drill: Practice stopping, turning toward partner, and bowing on cue
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: 1-2-3 / 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -224,7 +224,7 @@ OPTIONS: Seated or supported option: Seated upper-body arm movements and gentle 
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
+NARRATION: Count-in: 1-2-3 / 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Pairs marching in a procession following a trajectory proposed by the first pair, executing figures such as promenades, alleys, parades, snails, and fountains
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 92 bpm
@@ -254,7 +254,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4.
+NARRATION: Count: 1-2-3 / 1-2-3. The meter is 3/4.
 NARRATION: Rhythm pattern: An accented opening note followed by shorter subdivisions and specific cadence patterns.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -265,10 +265,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Promenade walk arm-in-arm with a partner following the lead pair's trajectory
 NARRATION: Step 2: Arch bridge formation where pairs raise joined hands for other participants to pass underneath
 NARRATION: Drill: Form overhead arches with joined hands while walking underneath
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: 1-2-3 / 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Die Promenade: Couples march side by side in procession following the lead pair's path
@@ -277,7 +277,7 @@ NARRATION: Drill: Execute serpentine 'snail' winding patterns in a group of pair
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: 1-2-3 / 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -296,7 +296,7 @@ OPTIONS: Seated or supported option: Seated upper-body arm movements and gentle 
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
+NARRATION: Count-in: 1-2-3 / 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Pairs marching in a procession following a trajectory proposed by the first pair, executing figures such as promenades, alleys, parades, snails, and fountains
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 92 bpm
@@ -335,9 +335,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 73 tutorial(s) of the ritual-sacred family studied · videos studied: 73
-Counting: 1-2-3, 2-2-3 (three counts a bar)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: deong-ttakki-deongtta-eolssu; 1-2-3-4; uno dos; dong-gi-dong; dong-dong-dong; dong-ta-dong; loosen those hips; connect with the earth; knees have to be bent; arms and your hands are free; satu dua tiga empat; always smile
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3 / 1-2-3
+Demonstration: views used by most teachers: front; tempo progression: slow
+Cues: 1-2-3
 
 Sources (9): https://en.wikipedia.org/wiki/Polonaise; https://www.wikidata.org/wiki/Q203478; https://es.wikipedia.org/wiki/Polonesa; https://fr.wikipedia.org/wiki/Polonaise_(danse); https://pt.wikipedia.org/wiki/Polonesa; https://de.wikipedia.org/wiki/Polonaise; https://ich.unesco.org/en/RL/01982; https://archive.org/details/danceman201

@@ -330,7 +330,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 12-beat compas / 1-2-3-4-5-6-7-8-9-10-11-12
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: left leg starts; these are plantas; flick down and flip and back; ese piececito hay que levantarlo; ese bracito
+Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full; repetitions per step: about 4
+Cues: ese piececito hay que levantarlo; ese bracito; left leg starts; these are plantas; flick down and flip and back
 
 Sources (5): https://en.wikipedia.org/wiki/Siguiriyas; https://www.wikidata.org/wiki/Q2339999; https://es.wikipedia.org/wiki/Seguiriya; https://fr.wikipedia.org/wiki/Seguiriya; https://de.wikipedia.org/wiki/Seguiriya

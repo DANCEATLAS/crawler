@@ -144,8 +144,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid slouching or letting the arms become limp; do not lose the 'compás' (rhythmic timing).
-NARRATION: Teachers of this dance warn against: keeping arms straight instead of rounded
-NARRATION: Teachers of this dance warn against: moving arms along with the hands
+NARRATION: Teachers of this dance warn against: que no se nos caigan los codos hacia abajo
+NARRATION: Teachers of this dance warn against: que esto no se me venga hacia acá
+NARRATION: Teachers of this dance warn against: que no se me muevan los codos
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform 'braceo' and 'floreos' while seated, using the feet for light rhythmic tapping without full weight. · For children: The 'Call and Response' game: the teacher claps a rhythm and the children must 'answer' with their feet.
 MUSIC: silence
@@ -219,8 +220,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid slouching or letting the arms become limp; do not lose the 'compás' (rhythmic timing).
-NARRATION: Teachers of this dance warn against: keeping arms straight instead of rounded
-NARRATION: Teachers of this dance warn against: moving arms along with the hands
+NARRATION: Teachers of this dance warn against: que no se nos caigan los codos hacia abajo
+NARRATION: Teachers of this dance warn against: que esto no se me venga hacia acá
+NARRATION: Teachers of this dance warn against: que no se me muevan los codos
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform 'braceo' and 'floreos' while seated, using the feet for light rhythmic tapping without full weight. · For children: The 'Call and Response' game: the teacher claps a rhythm and the children must 'answer' with their feet.
 MUSIC: silence
@@ -293,8 +295,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid slouching or letting the arms become limp; do not lose the 'compás' (rhythmic timing).
-NARRATION: Teachers of this dance warn against: keeping arms straight instead of rounded
-NARRATION: Teachers of this dance warn against: moving arms along with the hands
+NARRATION: Teachers of this dance warn against: que no se nos caigan los codos hacia abajo
+NARRATION: Teachers of this dance warn against: que esto no se me venga hacia acá
+NARRATION: Teachers of this dance warn against: que no se me muevan los codos
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform 'braceo' and 'floreos' while seated, using the feet for light rhythmic tapping without full weight. · For children: The 'Call and Response' game: the teacher claps a rhythm and the children must 'answer' with their feet.
 MUSIC: silence
@@ -340,10 +343,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: 1 2 3 4; golpe y palmas; derecha; izquierda; stay in compas; rounded arms; keep your arms up; start off with the pinky
-Common mistakes the studied teachers name: keeping arms straight instead of rounded; moving arms along with the hands
+Cues: 1 2 3 4; golpe y palmas; derecha; izquierda; colocamos los brazos encima de nuestra cabeza; bajamos a la mitad; bajamos hasta la altura del ombligo; poner en funcionamiento las muecas; hacer crculos hacia dentro y hacia fuera; separando dedo por dedo; stay in compas; rounded arms
+Common mistakes the studied teachers name: que no se nos caigan los codos hacia abajo; que esto no se me venga hacia acá; que no se me muevan los codos; keeping arms straight instead of rounded; moving arms along with the hands
 
 Sources (7): https://en.wikipedia.org/wiki/Flamenco; https://www.wikidata.org/wiki/Q9764; https://es.wikipedia.org/wiki/Flamenco; https://fr.wikipedia.org/wiki/Flamenco; https://pt.wikipedia.org/wiki/Flamenco; https://de.wikipedia.org/wiki/Flamenco; https://ich.unesco.org/en/RL/00363

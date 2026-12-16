@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "gujo-odori",
  "name": "Gujō Odori",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "JP"
@@ -142,6 +142,17 @@
     "youtube_id": "X7jZ273PPVA",
     "title": "【郡上おどり】初心者が本場のレッスン受けたら踊れるようになった？【岐阜旅行】",
     "channel": "HERE WE GO ! Yamashita",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.25,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "48i1TQx8JO4",
+    "title": "『郡上おどり』No.06 猫の子How to Gujo Odori (Neko-no-ko)【郡上踊り保存会主催講習会】（輪に加われない同志達に贈る）",
+    "channel": "kei eye's TV",
     "level": "general",
     "pos": 0,
     "neg": 0,
@@ -411,25 +422,14 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
+   "posture": "performance",
+   "arms": "performance",
    "rhythm": "lesson",
+   "sound": "performance",
    "mistakes": "lesson",
    "study_video": "lesson"
   },
@@ -636,6 +636,73 @@
    }
   }
  ],
+ "performances": [
+  {
+   "youtube_id": "qbUZUpUJ_EM",
+   "url": "https://www.youtube.com/watch?v=qbUZUpUJ_EM",
+   "analysed_on": "2026-12-16",
+   "observation": {
+    "setting": "A street in Gujō Hachiman, Japan, at night, during the Obon festival.",
+    "dancers": "A large group of men and women of various ages, dancing together.",
+    "formation_and_space": "A large, continuous circle of dancers moving counter-clockwise along the street.",
+    "posture": "Upright torso, knees slightly bent, with a relaxed, grounded stance.",
+    "footwork": "A rhythmic, shuffling step, with the feet sliding along the ground, often lifting slightly on the beat. The exact weight transfer is difficult to see due to the low resolution.",
+    "arms_and_hands": "Arms are held at various heights, often with hands open or gesturing, sometimes mimicking the act of holding reins or other activities. Some dancers hold fans.",
+    "hips_and_torso": "The torso remains relatively stable, with subtle, rhythmic swaying and occasional slight turns.",
+    "partnering": "None; the dancers move in a group, not in pairs.",
+    "levels_jumps_turns": "The dancers maintain a consistent level, with no jumps or floor work. Occasional, simple turns are performed.",
+    "costume_and_props": "Most dancers wear yukata (traditional Japanese summer robes) and geta (wooden sandals). Some hold fans.",
+    "cannot_infer": "The low resolution and fast movement make it difficult to see the exact footwork and weight transfer.",
+    "music_heard": {
+     "instruments": [
+      "shamisen",
+      "flute",
+      "percussion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "Dancers move in a circle, shuffling their feet and gesturing with their arms."
+     },
+     {
+      "start_s": 10,
+      "end_s": 15,
+      "what": "Dancers raise their arms and perform a simple, rhythmic step."
+     },
+     {
+      "start_s": 20,
+      "end_s": 25,
+      "what": "Dancers perform a slight turn while continuing to move in the circle."
+     },
+     {
+      "start_s": 30,
+      "end_s": 35,
+      "what": "Dancers clap their hands in rhythm with the music."
+     },
+     {
+      "start_s": 40,
+      "end_s": 45,
+      "what": "Dancers gesture with their arms, as if holding reins."
+     },
+     {
+      "start_s": 50,
+      "end_s": 55,
+      "what": "Dancers continue the circular movement with rhythmic steps and arm gestures."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -645,6 +712,6 @@
   "polished": false,
   "file": "episodes/gujo-odori.json"
  },
- "fingerprint": "cdd3d0037642137e",
+ "fingerprint": "ed33152cc964673b",
  "updated": "2026-12-16"
 }

@@ -1,8 +1,8 @@
 # Virginia reel (dance) — episode pack
 
-*Status: draft · built 2026-12-15 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the costume & setting section; notable figures; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; the costume & setting section; notable figures; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** Clear, rhythmic, and encouraging.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Endless Reel: How One Dance Makes Everyone a Leader.
 NARRATION: This is Virginia reel (dance). 17th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (gnLEnf-6S_U)
 ON SCREEN: Title card: Virginia reel (dance) · United States, Finland · 17th century to present
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: Dancers form two lines of 5-8 couples.
 NARRATION: The head couple initiates figures including forward and back, two-hand turns, do-si-do, and a reel.
 NARRATION: The dance concludes with a march where the head couple leads the lines to the foot, forming an arch for others to pass through, effectively rotating the lead position.
 NARRATION: Watch for The Reel, The March.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (gnLEnf-6S_U)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Two parallel lines of 5-8 couples.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -312,7 +312,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'gnLEnf-6S_U', 'checked_by_vision_model': True, 'title': 'Virginia Reel'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Parallel lines of dancers., The archway formed by joined hands., The head couple leading the march.

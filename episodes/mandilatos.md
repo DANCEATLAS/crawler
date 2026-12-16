@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Handkerchiefs and mirrors: The wedding dance of Thrace
 NARRATION: This is Mandilatos. 19th century.
-ON SCREEN: Hero video, first 10 seconds (_Caobe0lnmw)
+ON SCREEN: Hero video, first 10 seconds (WFXUknXQjuY)
 ON SCREEN: Title card: Mandilatos · Greece · 19th century
 MUSIC: theme (30 s)
 
@@ -31,7 +31,7 @@ NEEDS: occasions_and_meaning
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Mandili Wave.
-ON SCREEN: Hero video full screen, 30–45 s (_Caobe0lnmw)
+ON SCREEN: Hero video full screen, 30–45 s (WFXUknXQjuY)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: couples moving in a wedding procession line or open space
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -305,7 +305,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': '_Caobe0lnmw', 'checked_by_vision_model': False, 'title': 'Mandilatos Haris / Sandansko Horo - Saüc Ensemble'}
+Hero video: {'youtube_id': 'WFXUknXQjuY', 'checked_by_vision_model': False, 'title': 'Mαντηλάτος  - Mandilatos- Apodimi Compania - Αποδημη Κομπανια'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Waving white mandilia handkerchiefs against village backdrops, Guests carrying ceremonial mirrors reflecting light along the path, Thracian gaida bagpipe player leading the musical procession
@@ -315,9 +315,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 339 tutorial(s) of the folk-circle family studied · videos studied: 339
+Source: 364 tutorial(s) of the folk-circle family studied · videos studied: 364
 Counting: count the 9/8 or regional Thracian meter bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; let's go; step kick step kick; putar; hop back; un dos tres; 1 2 3 4 5 6; step together step
+Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; 1 2 3 4 5 6; step kick step kick; hop back; un dos tres; let's go; putar; adentro
 
 Sources (2): https://en.wikipedia.org/wiki/Music_of_Thrace; https://www.wikidata.org/wiki/Q2132478

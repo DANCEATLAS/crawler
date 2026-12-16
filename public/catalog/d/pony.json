@@ -32,14 +32,21 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Pony_Time",
   "wikidata_qid": "Q17000192",
   "unesco": false,
-  "hero_video_youtube_id": "YOxkg-2pLkw",
+  "hero_video_youtube_id": "kAgcwEm7KbY",
   "video_stack": [
    {
-    "youtube_id": "YOxkg-2pLkw",
+    "youtube_id": "kAgcwEm7KbY",
     "role": "hero",
-    "title": "Pink Pony Club Gets New Twist From Military Vet Benjamin Hightower on AGT",
-    "channel": "Freakin' Famous Auditions",
+    "title": "[4K] My Little Pony Live Show | Meet & Greet 🚶 Atrium Tunjungan Plaza 6 Surabaya",
+    "channel": "trepling",
     "hd": true
+   },
+   {
+    "youtube_id": "Khn2Se_pdKI",
+    "role": "rendition",
+    "title": "DWTS Dance All Night Tour PONY",
+    "channel": "LMVs Dancing With The Stars",
+    "hd": false
    }
   ],
   "tier": "content_ready",
@@ -78,10 +85,8 @@
   "hero_source": "crawler:qc_failed_pending_recrawl",
   "hero_qc": {
    "verdict": "fail",
-   "checked_at": "2026-12-16T05:55:09Z",
-   "soft_fail": [
-    "not_talking_head"
-   ]
+   "checked_at": "2026-12-16T20:59:54Z",
+   "soft_fail": []
   },
   "tutorials": [
    {
@@ -89,6 +94,17 @@
     "title": "Basic Moves : PONY STEP Lesson",
     "channel": "BootScootin",
     "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "KyRWh7xmXls",
+    "title": "How to do the Gallop / Pony Step [Fuwa Dance Basics]",
+    "channel": "Fuwa Dance Tutorials",
+    "level": "beginner",
     "pos": 0,
     "neg": 0,
     "ratio": 0.5,
@@ -532,6 +548,6 @@
   "polished": false,
   "file": "episodes/pony.json"
  },
- "fingerprint": "807cae03cf6d97ec",
+ "fingerprint": "cc7cef1b6946f340",
  "updated": "2026-12-16"
 }

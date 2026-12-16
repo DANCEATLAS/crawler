@@ -37,13 +37,34 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Errenzhuan",
   "wikidata_qid": "Q5384765",
   "unesco": false,
-  "hero_video_youtube_id": "MQSWGYDXxKo",
+  "hero_video_youtube_id": "CGtWrNjNC3E",
   "video_stack": [
    {
-    "youtube_id": "MQSWGYDXxKo",
+    "youtube_id": "CGtWrNjNC3E",
     "role": "hero",
-    "title": "《磕儿》｜广场舞音乐｜经典中文歌曲｜Cheers & Chats｜纪伟版｜帅哥跳舞｜韩老弟 子鱼 孟涛｜梦想舞团｜Chinese Dance 特效混剪",
-    "channel": "AlluringAsiaMen",
+    "title": "魏三何晓影精彩演唱东北二人转《杨姑娘》",
+    "channel": " 角落的秘密",
+    "hd": false
+   },
+   {
+    "youtube_id": "x6NKhLpwUbY",
+    "role": "rendition",
+    "title": "Love Like a Whirlwind Er Ren Zhuan Finger Dance  Relaxing Hand Performance  Fengbao",
+    "channel": "Feng Bao",
+    "hd": true
+   },
+   {
+    "youtube_id": "xLsQVhYonOY",
+    "role": "rendition",
+    "title": "闫学晶潘长江二人转《猪八戒拱地》，小品味道，双重搞笑，好看！",
+    "channel": "孙李赵钱",
+    "hd": false
+   },
+   {
+    "youtube_id": "aVUnhW6bo7M",
+    "role": "rendition",
+    "title": "Shenyang - 二人转 \"er ren zhuan\" exhibition. Traditional show!",
+    "channel": "willbut21 - Un Siciliano in Cina 🇨🇳",
     "hd": true
    }
   ],
@@ -106,12 +127,12 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_small",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-13T02:07:18Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-16T21:01:31Z",
    "soft_fail": [
-    "named"
+    "hd"
    ]
   },
   "related_slugs": [
@@ -345,44 +366,186 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "rhythm": "lesson",
+   "mistakes": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "PFloOrU728w",
+   "url": "https://www.youtube.com/watch?v=PFloOrU728w",
+   "title": "麻辣夫妻表演东北二人转《江北送情郎》，现场教学转手绢丨群英会",
+   "channel": "综艺荟萃Variety show",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "Chinese",
+   "counting_scheme": "1-2-3-go",
+   "parts": [
+    {
+     "t": "2:27",
+     "seconds": 147,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates the basic hand movement for spinning the handkerchief."
+    },
+    {
+     "t": "2:35",
+     "seconds": 155,
+     "segment": "follow_along",
+     "note": "The host attempts to spin the handkerchief, followed by the other guest."
+    },
+    {
+     "t": "2:57",
+     "seconds": 177,
+     "segment": "full_demo",
+     "note": "The male performer demonstrates advanced handkerchief spinning techniques."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Handkerchief spin",
+     "counts": "1-2-3",
+     "description": "A circular wrist motion used to keep the square handkerchief spinning in the air."
+    }
+   ],
+   "cues": [
+    "1-2-3-go"
+   ],
+   "images": [
+    "spinning the handkerchief is like cleaning glass"
+   ],
+   "common_mistakes": [
+    "not having enough strength to keep the handkerchief spinning"
+   ],
+   "teacher_style": "The teacher uses a casual, conversational approach, blending performance with lighthearted banter. They emphasize the cultural significance of the dance while keeping the atmosphere fun and accessible.",
+   "distinctive_method": "The teacher uses a lighthearted, comedic approach to introduce technical skills, often using humor to address the difficulty of the movement.",
+   "what_works": [
+    "The use of a simple, rhythmic count",
+    "The use of a relatable metaphor"
+   ],
+   "what_hinders": [
+    "The focus on performance over technical instruction"
+   ],
+   "evidence": [
+    {
+     "start_s": 147,
+     "end_s": 155,
+     "topic": "teaching",
+     "observation": "The teacher introduces the performers and their background.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 227,
+     "end_s": 235,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the wrist rotation required to spin the handkerchief.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 236,
+     "end_s": 242,
+     "topic": "movement",
+     "observation": "The host attempts the spin and drops the handkerchief.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 257,
+     "end_s": 265,
+     "topic": "movement",
+     "observation": "The male performer demonstrates advanced spinning techniques with two handkerchiefs.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "CGtWrNjNC3E",
+   "url": "https://www.youtube.com/watch?v=CGtWrNjNC3E",
+   "analysed_on": "2026-12-16",
+   "observation": {
+    "setting": "A stage with a curtain backdrop and a circular logo, likely a theater or performance hall.",
+    "dancers": "Two dancers: one man and one woman.",
+    "formation_and_space": "The dancers move in a side-by-side formation, occasionally crossing paths or moving in a small circle.",
+    "posture": "Upright torso, knees slightly bent, weight shifts between feet.",
+    "footwork": "Simple walking steps, side-to-side steps, and small, rhythmic steps that align with the music's beat.",
+    "arms_and_hands": "The dancers hold red handkerchiefs and folding fans, which they twirl and manipulate in rhythmic patterns.",
+    "hips_and_torso": "Minimal hip movement; the torso remains relatively stable while the arms and hands perform the main movements.",
+    "partnering": "The dancers perform together, coordinating their movements and interacting through gestures and synchronized prop manipulation.",
+    "levels_jumps_turns": "The dancers remain mostly at a standing level, with occasional small turns and rhythmic steps.",
+    "costume_and_props": "The man wears a white outfit, and the woman wears a red outfit. Both hold red handkerchiefs and folding fans.",
+    "cannot_infer": "The video quality is low, making it difficult to see the exact footwork and weight transfer.",
+    "music_heard": {
+     "instruments": [
+      "percussion",
+      "stringed instruments"
+     ],
+     "vocals": "call and response",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 6,
+      "end_s": 15,
+      "what": "The dancers walk in a rhythmic, side-to-side motion while twirling their red handkerchiefs."
+     },
+     {
+      "start_s": 50,
+      "end_s": 55,
+      "what": "The male dancer performs a rhythmic, circular motion with his handkerchief while moving his feet."
+     },
+     {
+      "start_s": 125,
+      "end_s": 130,
+      "what": "The dancers perform a synchronized, side-to-side step while twirling their props."
+     },
+     {
+      "start_s": 203,
+      "end_s": 208,
+      "what": "The dancers perform a small, rhythmic turn while moving their handkerchiefs."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 7,
+  "gaps": 5,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/er-ren-zhuan.json"
  },
- "fingerprint": "1cc523d47fd22fe9",
- "updated": "2026-12-13"
+ "fingerprint": "79f86f111869558a",
+ "updated": "2026-12-16"
 }

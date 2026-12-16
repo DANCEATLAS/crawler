@@ -1,6 +1,6 @@
 # Dabke — episode pack
 
-*Status: draft · built 2026-12-05 · judge 9.5 · 6/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 9.5 · 6/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to
 
@@ -119,7 +119,7 @@ NARRATION: Step 1: Cross the left foot in front of the right foot.
 NARRATION: Step 2: Bring the right foot to the side of the left foot, slightly apart.
 NARRATION: Footwork from the sources: A combination of crossing steps, side steps, and heavy stomps. The 'stomp' is the defining characteristic.
 NARRATION: Drill: Side-step and cross-step in slow motion.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6 · repetitions: 3
@@ -143,6 +143,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid leaning forward or breaking the grip with neighbors, which disrupts the line's unity.
+NARRATION: Teachers of this dance warn against: leaning forward or to the side while squatting
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the cross-steps and stomps while seated, focusing on the rhythmic movement of the feet and clapping. · For children: The 'Follow the Leader' game where children must mimic the lawweeh's silly movements or jumps.
 MUSIC: silence
@@ -190,7 +191,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stomp the left foot firmly on the ground.
 NARRATION: Drill: Linking arms and moving laterally as a group.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6 · repetitions: 3
@@ -215,6 +216,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid leaning forward or breaking the grip with neighbors, which disrupts the line's unity.
+NARRATION: Teachers of this dance warn against: leaning forward or to the side while squatting
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the cross-steps and stomps while seated, focusing on the rhythmic movement of the feet and clapping. · For children: The 'Follow the Leader' game where children must mimic the lawweeh's silly movements or jumps.
 MUSIC: silence
@@ -263,7 +265,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Lift the left knee to a 90-degree angle (thigh and calf at a right angle).
 NARRATION: Step 2: Stomp the left foot firmly on the ground.
 NARRATION: Drill: Twirling a handkerchief while maintaining footwork.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6 · repetitions: 3
@@ -288,6 +290,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid leaning forward or breaking the grip with neighbors, which disrupts the line's unity.
+NARRATION: Teachers of this dance warn against: leaning forward or to the side while squatting
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the cross-steps and stomps while seated, focusing on the rhythmic movement of the feet and clapping. · For children: The 'Follow the Leader' game where children must mimic the lawweeh's silly movements or jumps.
 MUSIC: silence
@@ -333,9 +336,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4-5-6
-Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full
-Cues: kick with right slide back with left; step kick and slide right left and stomp; hop with your left and your right knee goes up
+Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full; repetitions per step: about 3
+Cues: kick with right slide back with left; step kick and slide right left and stomp; hop with your left and your right knee goes up; 1-2-3-4-5-6-7-8-9-10-11-12; 1-2-3
+Common mistakes the studied teachers name: leaning forward or to the side while squatting
 
 Sources (6): https://en.wikipedia.org/wiki/Dabke; https://www.wikidata.org/wiki/Q1156570; https://es.wikipedia.org/wiki/Dabke; https://fr.wikipedia.org/wiki/Dabkeh; https://pt.wikipedia.org/wiki/Dabke; https://de.wikipedia.org/wiki/Dabke

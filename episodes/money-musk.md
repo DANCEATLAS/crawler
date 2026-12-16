@@ -1,8 +1,8 @@
 # Money Musk — episode pack
 
-*Status: draft · built 2026-11-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; a hero video; licensed images (3 needed); the costume & setting section; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed images (3 needed); the costume & setting section; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A knowledgeable folk dance historian with a focus on contra dance mechanics.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Dance That Survived Two Centuries
 NARRATION: This is Money Musk. 18th century.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (nMAdXu_KYac)
 ON SCREEN: Title card: Money Musk · Scotland, United States · 18th century
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: The dance is performed in a triple minor, proper formation.
 NARRATION: It consists of three parts (A, B, C).
 NARRATION: The active couple performs right-hand allemandes, moves down the outside of the set, and joins lines of three.
 NARRATION: Watch for Right-hand allemande, Passing through.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (nMAdXu_KYac)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Triple minor, proper formation; reoriented lines facing sides and ends of the hall
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -304,7 +304,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'nMAdXu_KYac', 'checked_by_vision_model': True, 'title': 'Monymusk'}
 Images: 2 licensed — Greg Stringham / Wikimedia Commons / CC BY-SA 2.0 (CC BY-SA 2.0); Thomas Jefferson (scribe) and Daniel Dow (author) / Wikimedia Commons / Public domain (Public domain)
 Footage: File:Money Musk at Youth Dance Weekend 2019.webm — https://upload.wikimedia.org/wikipedia/commons/4/48/Money_Musk_at_Youth_Dance_Weekend_2019.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 Motifs: 18th-century tunebooks, Diagrams of triple minor sets, Modern dance hall footage

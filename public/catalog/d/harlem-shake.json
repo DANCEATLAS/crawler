@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "harlem-shake",
  "name": "Harlem shake",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "US"
@@ -35,34 +35,27 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Harlem_shake_(dance)",
   "wikidata_qid": "Q5169794",
   "unesco": false,
-  "hero_video_youtube_id": "vRuHRsoAOZc",
+  "hero_video_youtube_id": "q3KRbJR5OGc",
   "video_stack": [
    {
-    "youtube_id": "vRuHRsoAOZc",
+    "youtube_id": "q3KRbJR5OGc",
     "role": "hero",
-    "title": "Harlem Shake (on a Plane)",
-    "channel": "PCT Cheer & Tumble",
-    "hd": false
-   },
-   {
-    "youtube_id": "ae8lpll7qeQ",
-    "role": "rendition",
-    "title": "Brock University - Harlem Shake [OFFICIAL]",
-    "channel": "Brock Harlem",
+    "title": "Learn Hip Hop Dance: Harlem Shake",
+    "channel": "MahaloDance",
     "hd": true
    },
    {
-    "youtube_id": "G14djvYhcls",
+    "youtube_id": "NeNvYnK4ETU",
     "role": "rendition",
-    "title": "World Record Harlem Shake! 35000 people in Sweden, Gothia Cup",
-    "channel": "Msnoobtv",
+    "title": "HARLEM SHAKE - Baauer Dance | Choreography by @MattSteffanina » Original NEW Routine",
+    "channel": "Matt Steffanina",
     "hd": true
    },
    {
-    "youtube_id": "iXCl0fY-HfQ",
+    "youtube_id": "ewX-Z8IFHjQ",
     "role": "rendition",
-    "title": "Office Harlem Shake | National Geographic",
-    "channel": "National Geographic",
+    "title": "Just Harlem Shake by the Just Dance Team",
+    "channel": "Just Dance",
     "hd": true
    }
   ],
@@ -136,13 +129,11 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-16T05:54:19Z",
-   "soft_fail": [
-    "hd"
-   ]
+   "verdict": "pass",
+   "checked_at": "2026-12-16T20:59:42Z",
+   "soft_fail": []
   },
   "tutorials": [
    {
@@ -380,14 +371,8 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
    "posture": "performance",
@@ -691,11 +676,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 11,
+  "gaps": 10,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/harlem-shake.json"
  },
- "fingerprint": "4ca52a96a883e046",
+ "fingerprint": "764bf568002cb8b4",
  "updated": "2026-12-16"
 }

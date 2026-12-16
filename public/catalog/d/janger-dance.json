@@ -496,35 +496,74 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 13,
   "of": 15,
   "missing": [
-   {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "Biwf4rO_beY",
+   "url": "https://www.youtube.com/watch?v=Biwf4rO_beY",
+   "analysed_on": "2026-12-16",
+   "observation": {
+    "setting": "outdoor garden with stone stairs and traditional Balinese architecture in the background",
+    "dancers": "8 dancers total: 4 men and 4 women",
+    "formation_and_space": "the dancers move in a group, often in a staggered line or small cluster, shifting positions across the lawn",
+    "posture": "knees are deeply bent in a wide stance, torso is upright with a slight forward lean",
+    "footwork": "rhythmic, small, shuffling steps that emphasize the beat; the dancers often shift weight from side to side while keeping the knees bent",
+    "arms_and_hands": "fluid, undulating arm movements; women hold fans in one hand and a long, flowing yellow scarf in the other; men have arms extended or bent at the elbows with hands in a stylized gesture",
+    "hips_and_torso": "the torso remains relatively stable while the arms and shoulders perform fluid, wave-like motions",
+    "partnering": "none; the dancers perform as a group without physical contact",
+    "levels_jumps_turns": "the dancers maintain a low level throughout due to the deep knee bend; there are no jumps or floor work, but they perform small, controlled turns",
+    "costume_and_props": "traditional Balinese dance attire: ornate headpieces, patterned sarongs, and sashes; women carry fans and long yellow scarves",
+    "cannot_infer": "the exact footwork is partially obscured by the long sarongs and the camera angle; the speed of the footwork is difficult to determine due to the video's frame rate",
+    "music_heard": {
+     "instruments": [
+      "gamelan ensemble"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 3,
+      "end_s": 10,
+      "what": "the dancers hold a low, wide-stanced pose with arms extended and fans held high, creating a tableau"
+     },
+     {
+      "start_s": 30,
+      "end_s": 35,
+      "what": "the women perform a slow, fluid arm wave while holding their scarves, moving in unison"
+     },
+     {
+      "start_s": 115,
+      "end_s": 125,
+      "what": "the dancers perform a synchronized, low-level side-to-side movement with arms extended, emphasizing the undulating motion"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -534,6 +573,6 @@
   "polished": false,
   "file": "episodes/janger-dance.json"
  },
- "fingerprint": "21b445122096a3e5",
+ "fingerprint": "f6c0b880cb9176d4",
  "updated": "2026-12-16"
 }

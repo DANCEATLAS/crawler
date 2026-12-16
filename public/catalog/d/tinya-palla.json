@@ -272,24 +272,61 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "lVgnHUxlhZY",
+   "url": "https://www.youtube.com/watch?v=lVgnHUxlhZY",
+   "analysed_on": "2026-12-16",
+   "observation": {
+    "setting": "outdoor dirt ground, likely a village plaza or schoolyard, with spectators seated on a hillside",
+    "dancers": "a group of 6 female dancers (pallas) and 1 male dancer (gurikuq)",
+    "formation_and_space": "the dancers move in a circle, with the male dancer moving in and out of the center",
+    "posture": "upright torso, knees slightly bent, weight shifts with the steps",
+    "footwork": "rhythmic, small steps, with the dancers moving in a circular pattern; the exact weight transfer is difficult to see due to the camera distance",
+    "arms_and_hands": "the female dancers hold decorated staffs (kiyaya) in one hand, while the male dancer holds a whip (culebrilla)",
+    "hips_and_torso": "the torso remains relatively upright, with some slight swaying as they move",
+    "partnering": "none, the dancers move in a group formation",
+    "levels_jumps_turns": "the dancers maintain a consistent level, with no jumps or floor work",
+    "costume_and_props": "the female dancers wear traditional colorful skirts, blouses, and hats; the male dancer wears a white shirt, dark pants, and a hat",
+    "cannot_infer": "the exact footwork and weight transfer are difficult to see due to the camera distance and low resolution",
+    "music_heard": {
+     "instruments": [
+      "flute",
+      "drum"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "the dancers move in a circular formation, with the male dancer leading and the female dancers following with their staffs"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -299,6 +336,6 @@
   "polished": false,
   "file": "episodes/tinya-palla.json"
  },
- "fingerprint": "87e81c27afadb71c",
+ "fingerprint": "acd0e3b4eabc9457",
  "updated": "2026-12-16"
 }

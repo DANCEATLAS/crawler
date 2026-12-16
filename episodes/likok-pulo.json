@@ -2,7 +2,7 @@
  "slug": "likok-pulo",
  "name": "Likok Pulo",
  "pack_version": "e2",
- "built_at": "2026-12-16T07:15:26Z",
+ "built_at": "2026-12-16T22:32:06Z",
  "researched_at": "2026-12-06T19:24:46Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -796,12 +796,12 @@
    "tempo progression: slow → full"
   ],
   "cues": [
-   "kuy praktekkin bareng",
-   "ikuti gerakan pemain",
    "satu",
    "dua",
    "tiga",
-   "empat"
+   "empat",
+   "kuy praktekkin bareng",
+   "ikuti gerakan pemain"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -814,6 +814,11 @@
    "recap"
   ],
   "steps_as_taught": [
+   {
+    "name": "Saleum 1 & 2",
+    "counts": "1-8",
+    "description": "Seated synchronized hand and chest percussion movements"
+   },
    {
     "name": "Gerakan I",
     "counts": "1-8",
@@ -830,11 +835,6 @@
     "name": "Seated arm and body movement",
     "counts": "1-8",
     "description": "Seated group synchronized upper body, arm, and hand movements."
-   },
-   {
-    "name": "Saleum 1 & 2",
-    "counts": "1-8",
-    "description": "Seated synchronized hand and chest percussion movements"
    },
    {
     "name": "Gerakan 1",
@@ -884,6 +884,6 @@
  "claims_verified": 9,
  "claims": 9,
  "polished": false,
- "input_fingerprint": "8a79db62ae89f41ef98fd98d38d33a706e541cc0943eadb5aae36f515fdf7ac2",
+ "input_fingerprint": "991fbe050593bca271d7b8659ab35acb51ff1aefacab75feeaf5572dd13357ee",
  "hero_checked": "pass"
 }

@@ -5,15 +5,19 @@
  "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 13,
-  "missing": 16
+  "held": 10,
+  "one_witness": 11,
+  "missing": 8
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "held",
+   "value": "Merengue",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "performers whom MusicBrainz users tag with it"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -39,16 +43,25 @@
  },
  "time": {
   "tempo": {
-   "state": "one witness",
+   "state": "held",
    "value": "its music runs at 120-180 bpm",
    "witnesses": [
-    "the dance's research"
+    "the dance's research",
+    "a measure of Enamorame, Papi Sánchez",
+    "a measure of Tu sonrisa, Elvis Crespo",
+    "a measure of El Niágara en bicicleta, Juan Luis Guerra 440",
+    "a measure of Mujer Amiga, Luys Bien"
    ],
    "beats_a_minute": [
     120,
     180
    ],
-   "measured": [],
+   "measured": [
+    125.1,
+    128.1,
+    129.0,
+    152.0
+   ],
    "say_otherwise": 0
   },
   "meter": {
@@ -98,7 +111,17 @@
    ]
   },
   "beat_grids": {
-   "state": "missing"
+   "state": "held",
+   "value": 4,
+   "witnesses": [
+    "a measure of the sound of 4 recordings by 4 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "0aa65dfd-1132-4883-a108-64a165c093b4",
+    "fa3970db-105c-407e-849f-05895cc86f17",
+    "4e651b15-60b7-4288-9b11-898778a68d96",
+    "3ac5fc12-c8fb-4e09-810b-f0b374a022a4"
+   ]
   }
  },
  "sound": {
@@ -126,7 +149,20 @@
    ]
   },
   "key_and_mode": {
-   "state": "missing"
+   "state": "held",
+   "value": {
+    "major": 3,
+    "minor": 1,
+    "keys": {
+     "A# major": 1,
+     "C major": 1,
+     "F major": 1,
+     "D minor": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 4 recordings (AcousticBrainz)"
+   ]
   },
   "harmony": {
    "state": "missing"
@@ -144,21 +180,338 @@
    ]
   },
   "length": {
-   "state": "missing"
+   "state": "held",
+   "value": {
+    "shortest": 259,
+    "middle": 270,
+    "longest": 349
+   },
+   "witnesses": [
+    "the length of 4 real recordings"
+   ]
   }
  },
  "canon": {
   "songs": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Enamórame",
+     "by": "Papi Sánchez",
+     "year": "2004",
+     "wikidata": "Q3053688",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Suavemente",
+     "by": "Elvis Crespo",
+     "year": "2005",
+     "wikidata": "Q834123",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Tu Sonrisa",
+     "by": "Elvis Crespo",
+     "year": "1998",
+     "wikidata": "Q24964749",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Dándole",
+     "by": "Omega",
+     "year": "2011",
+     "wikidata": "Q5320085",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "El Niágara en Bicicleta",
+     "by": "Juan Luis Guerra",
+     "year": "1999",
+     "wikidata": "Q5351692",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "La llave de mi corazón",
+     "by": "Juan Luis Guerra",
+     "year": "2007",
+     "wikidata": "Q6466221",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Mi PC",
+     "by": "Juan Luis Guerra",
+     "year": "1998",
+     "wikidata": "Q6827014",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Ojalá que llueva café",
+     "by": "Juan Luis Guerra 4.40",
+     "year": null,
+     "wikidata": "Q61788572",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Tu Angelito",
+     "by": "Chino & Nacho",
+     "year": "2010",
+     "wikidata": "Q7850503",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Loma de Cayenas",
+     "by": "Juan Luis Guerra",
+     "year": "2018",
+     "wikidata": "Q65044508",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Latidos de Tambor",
+     "by": "Ramón Orlando",
+     "year": "2022",
+     "wikidata": "Q114383163",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Mujer Amiga",
+     "by": "Luys Bien",
+     "year": null,
+     "wikidata": "Q109916353",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Nos Queremos Tanto",
+     "by": "Luys Bien",
+     "year": "2022",
+     "wikidata": "Q113516996",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Déjame Nacer",
+     "by": "Luys Bien",
+     "year": "2021",
+     "wikidata": "Q109827007",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
   },
   "performers": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "name": "Chino & Nacho",
+     "musicbrainz": "9971d582-1582-4b48-850a-2dfe793a5d30",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Elvis Crespo",
+     "musicbrainz": "776b2c10-31fe-4c4b-9982-f408279b80a9",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Juan Luis Guerra 4.40",
+     "musicbrainz": "1659a41f-27d3-4823-8a15-bf7cd295cf59",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Omega",
+     "musicbrainz": "376f53bf-2dc4-4da7-bb12-6869a1f8b28a",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Papi Sánchez",
+     "musicbrainz": "639d9e1c-1490-4e8b-996d-0457aedaa96f",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Ramón Orlando",
+     "musicbrainz": "fd9335a6-4f7d-492d-912f-0d4c817386e2",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "La Mákina",
+     "musicbrainz": "b22e1053-59c7-42e7-b712-6211d88b2f6e",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Olga Tañón",
+     "musicbrainz": "368e6707-d17c-4f06-97e2-cca841afd52f",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Roy Tavaré",
+     "musicbrainz": "a3b4257a-3825-4e9d-95f1-5ac4cf499b0f",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Rubby Pérez",
+     "musicbrainz": "7708fd26-e83d-480b-8b35-7760a9e7bf25",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Alex Bueno",
+     "musicbrainz": "e7f63397-83ae-4506-b015-4b604ac38b01",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Alexandra Queen",
+     "musicbrainz": "718dbe5f-1a8d-48f4-a8f3-a86c6560d41d",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Amarfis y La Banda de Atakke",
+     "musicbrainz": "0a19939a-f68c-43cd-9886-441985451215",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Andy Andy",
+     "musicbrainz": "572d6bb7-58cc-4a96-8e5c-58eae4739190",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Bonny Cepeda",
+     "musicbrainz": "a22e19b3-9e3a-4083-b2e3-98f5a063ea48",
+     "made_a_work_filed_under_the_style": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
   },
   "albums": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Suavemente",
+     "by": "Elvis Crespo",
+     "year": "1998",
+     "wikidata": "Q7630544",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Mientras más lo pienso …tú",
+     "by": "Juan Luis Guerra 4.40",
+     "year": "1987",
+     "wikidata": "Q16965418",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Mudanza y acarreo",
+     "by": "Juan Luis Guerra 4.40",
+     "year": "1985",
+     "wikidata": "Q6931551",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Soplando",
+     "by": "Juan Luis Guerra 4.40",
+     "year": "1984",
+     "wikidata": "Q5639614",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Supremo",
+     "by": "Chino & Nacho",
+     "year": "2011",
+     "wikidata": "Q7645125",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "The Remixes",
+     "by": "Elvis Crespo",
+     "year": "1999",
+     "wikidata": "Q7760163",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Caliente",
+     "by": "Calle Ciega",
+     "year": "1998",
+     "wikidata": "Q5019899",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Píntame",
+     "by": "Elvis Crespo",
+     "year": "1999",
+     "wikidata": "Q7264758",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Regresó el Jefe",
+     "by": "Elvis Crespo",
+     "year": "2007",
+     "wikidata": "Q7309546",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Saboréalo",
+     "by": "Elvis Crespo",
+     "year": "2004",
+     "wikidata": "Q7396290",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
   },
   "recordings": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
      "title": "Ojalá que llueva café",
@@ -173,10 +526,60 @@
      "musicbrainz": "75f0ca93-a12c-492f-827b-597c11454760",
      "named_by": "the dance's research",
      "the_name_stands_in_a_checked_source": false
+    },
+    {
+     "title": "Enamorame",
+     "performer": "Papi Sánchez",
+     "musicbrainz": "0aa65dfd-1132-4883-a108-64a165c093b4",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Tu sonrisa",
+     "performer": "Elvis Crespo",
+     "musicbrainz": "fa3970db-105c-407e-849f-05895cc86f17",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "El Niágara en bicicleta",
+     "performer": "Juan Luis Guerra 440",
+     "musicbrainz": "4e651b15-60b7-4288-9b11-898778a68d96",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Mi PC (remix)",
+     "performer": "Juan Luis Guerra",
+     "musicbrainz": "40b557f0-fdad-4ef0-9520-bd84b9d6bb30",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Tu angelito",
+     "performer": "Chino & Nacho",
+     "musicbrainz": "0c4aa397-eb9c-4bed-8201-d2a63b5762f5",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Loma de cayenas",
+     "performer": "Vicente García & Juan Luis Guerra",
+     "musicbrainz": "7df1d2f5-c9ed-47be-b138-52dcabfd698d",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Mujer Amiga",
+     "performer": "Luys Bien",
+     "musicbrainz": "3ac5fc12-c8fb-4e09-810b-f0b374a022a4",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
     }
    ],
    "witnesses": [
-    "MusicBrainz, where each was found"
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
    ]
   },
   "free_recordings": {
@@ -210,7 +613,15 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    "its tempo lies in the span the style holds",
+    "major or minor as the style's recordings are",
+    "its length is that of real pieces"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
   },
   "by_those_who_know": {
    "state": "missing"

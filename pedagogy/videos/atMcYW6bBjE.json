@@ -1,0 +1,240 @@
+{
+ "youtube_id": "atMcYW6bBjE",
+ "slug": "mapouka",
+ "dance": "Mapouka",
+ "title": "FLORY Z Florazalo donne DES COURS DE MAPOUKA DÉCALÉ",
+ "channel": "Flory Z ",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-16T21:45:22Z",
+ "url": "https://www.youtube.com/watch?v=atMcYW6bBjE",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor breaks down Mapouka movements step-by-step with clear counting and verbal guidance. She demonstrates foundational footwork and hip rotations before combining them with music.",
+  "language": "French",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "breakdown",
+    "note": "Demonstrating first step with arm swings"
+   },
+   {
+    "t": "0:14",
+    "segment": "music_practice",
+    "note": "Practicing first step with music playback"
+   },
+   {
+    "t": "1:15",
+    "segment": "breakdown",
+    "note": "Introducing second step breakdown"
+   },
+   {
+    "t": "3:11",
+    "segment": "breakdown",
+    "note": "Detailed breakdown of base footwork"
+   },
+   {
+    "t": "4:04",
+    "segment": "music_practice",
+    "note": "Practicing hip movements with music"
+   },
+   {
+    "t": "4:48",
+    "segment": "breakdown",
+    "note": "Reviewing previous steps and introducing the third step"
+   },
+   {
+    "t": "5:12",
+    "segment": "breakdown",
+    "note": "Demonstrating hip bounce from the back position"
+   }
+  ],
+  "counting_scheme": "1-2-3-4 / devant-derrière",
+  "cues": [
+   "en pas de base",
+   "devant derrière",
+   "rotation"
+  ],
+  "metaphors": [
+   "comme si vous sautiez"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "back",
+    "side",
+    "mirror"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "letting the legs move when they should stay still"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Premier pas",
+    "counts": "devant derrière",
+    "description": "Step forward and back with arm swings and hip movement."
+   },
+   {
+    "name": "Deuxième pas",
+    "counts": "tac tac tac",
+    "description": "Side-to-side or rotating hip movement with foot articulation."
+   },
+   {
+    "name": "Pas de base débutante",
+    "counts": "devant derrière",
+    "description": "Basic stance with bent knees, wide legs, and hip bouncing."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "breaking down the movement into slow repetitions",
+    "demonstrating from both front and back views"
+   ],
+   "what_hinders": [
+    "stopping to operate the music player manually"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:42",
+    "text": "On va aller tout doucement."
+   },
+   {
+    "t": "1:16",
+    "text": "C'était notre premier pas."
+   },
+   {
+    "t": "1:21",
+    "text": "En deuxième pas, on va..."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 5,
+    "topic": "movement",
+    "observation": "Instructor demonstrates side hip movement facing forward with arm coordination",
+    "viewpoint": "front mirrored",
+    "cannot_infer": "exact weight distribution on feet",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 420,
+    "end_s": 430,
+    "topic": "movement",
+    "observation": "Instructor demonstrates hip bouncing facing away from the camera",
+    "viewpoint": "back unmirrored",
+    "cannot_infer": "precise muscle contraction in lower back",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Breaking down traditional high-energy hip isolation dances into structured beginner steps with verbal positioning cues."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-16T22:07:49Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:43",
+      "name": "First step / Pas de base",
+      "counts": "",
+      "feet": "Feet apart, shifting weight side to side or stepping front and back",
+      "body": "Bending knees slightly, swinging arms or holding hands by waist, hips moving in rhythm"
+     },
+     {
+      "t": "1:26",
+      "name": "Second step",
+      "counts": "",
+      "feet": "Standing with legs apart",
+      "body": "Arms out to sides, hips moving in quick side-to-side rotation"
+     },
+     {
+      "t": "5:14",
+      "name": "Third step",
+      "counts": "",
+      "feet": "Standing facing away from camera, legs bent and slightly apart",
+      "body": "Hands on hips, upper body leaning forward slightly, hips bouncing and rotating"
+     }
+    ],
+    "pattern": "The teacher breaks down three distinct steps, showing each at a slow pace first and then adding music and repetition.",
+    "cannot_tell": "Exact musical counts as the teacher speaks French and uses descriptive terms rather than numbers.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "tac-tac",
+    "steps": [
+     {
+      "t": "0:00",
+      "name": "Basic step",
+      "counts": "",
+      "feet": "feet apart, knees bent, weight shifts from one foot to the other",
+      "body": "hips move side to side"
+     },
+     {
+      "t": "1:26",
+      "name": "Basic step",
+      "counts": "",
+      "feet": "feet apart, knees bent, weight shifts from one foot to the other",
+      "body": "hips move side to side"
+     },
+     {
+      "t": "2:18",
+      "name": "Basic step",
+      "counts": "",
+      "feet": "feet apart, knees bent, weight shifts from one foot to the other",
+      "body": "hips move side to side"
+     },
+     {
+      "t": "2:41",
+      "name": "Basic step",
+      "counts": "",
+      "feet": "feet apart, knees bent, weight shifts from one foot to the other",
+      "body": "hips move side to side"
+     },
+     {
+      "t": "5:14",
+      "name": "Basic step",
+      "counts": "",
+      "feet": "feet apart, knees bent, weight shifts from one foot to the other",
+      "body": "hips move side to side"
+     }
+    ],
+    "pattern": "The basic step is a rhythmic side-to-side hip movement with knees bent, repeated throughout the dance.",
+    "cannot_tell": "The exact tempo of the music and the specific names of the steps beyond the teacher's description.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

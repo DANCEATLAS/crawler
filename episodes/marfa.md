@@ -327,7 +327,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 8
-Cues: 1 2 3 4; ready start; 5-6-7-go; 1-2-3-4; right leg; left leg
+Cues: 5-6-7-go; 1-2-3-4; right leg; left leg; 1 2 3 4; ready start
 Common mistakes the studied teachers name: ఎక్కువ ఎగరొద్దండి (do not jump too much)
 
 Sources (2): https://en.wikipedia.org/wiki/Marfa_(music); https://www.wikidata.org/wiki/Q6759033

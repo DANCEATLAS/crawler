@@ -5,62 +5,70 @@
  "title": "Flamenco Dance Solea Upper Body Technique",
  "channel": "Rina Orellana Flamenco",
  "viewer_ratio": 5.0,
- "analysed_at": "2026-11-03T18:38:24Z",
+ "analysed_at": "2026-12-16T21:47:31Z",
  "url": "https://www.youtube.com/watch?v=LQcX7FgRvyM",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
  "status": "ok",
  "extraction": {
-  "teacher_style": "The teacher emphasizes proper body engagement and core strength to prevent injury while dancing. She uses clear, descriptive language to explain the mechanics of movement and encourages students to practice technique during daily activities.",
+  "teacher_style": "The teacher provides clear, step-by-step instructions with a focus on body mechanics and emotional expression. She frequently emphasizes the importance of core engagement and proper posture to prevent injury.",
   "language": "English",
   "level": "intermediate",
   "lesson_structure": [
    {
     "t": "0:00",
     "segment": "intro",
-    "note": "The teacher introduces the focus on upper body technique for Soleá."
+    "note": "Introduction to the class and emphasis on core engagement."
    },
    {
-    "t": "0:15",
-    "segment": "other",
-    "note": "The teacher demonstrates how to stretch the back and engage the core."
+    "t": "0:25",
+    "segment": "context",
+    "note": "Explanation of upper body mobility and expression in Soleá."
    },
    {
     "t": "0:43",
     "segment": "breakdown",
-    "note": "The teacher explains the rib cage movement and how to lift it without lifting the shoulders."
+    "note": "Breakdown of rib cage movement and upper body technique."
    },
    {
     "t": "1:30",
     "segment": "slow_practice",
-    "note": "The teacher guides the student through the rib cage movement on both sides."
+    "note": "Slow practice of the upper body movements."
    },
    {
     "t": "2:37",
     "segment": "breakdown",
-    "note": "The teacher explains how to combine rib cage movement with arm positioning."
-   },
-   {
-    "t": "3:52",
-    "segment": "slow_practice",
-    "note": "The teacher leads a slow practice of the combined movements."
+    "note": "Breakdown of the 'goddess' poses and arm movements."
    },
    {
     "t": "4:27",
+    "segment": "full_demo",
+    "note": "Demonstration of the full sequence with music."
+   },
+   {
+    "t": "6:45",
     "segment": "music_practice",
-    "note": "The teacher performs the movements to music."
+    "note": "Practice of the sequence with music."
    }
   ],
-  "counting_scheme": "12-1-2-3 / 12-1-2-3-4-5-6",
+  "counting_scheme": "12-1-2-3-4-5-6-7-8-9-10",
   "cues": [
-   "Keep those abs pulled in",
-   "Engage all the muscles",
    "Keep those shoulders down",
-   "Control, control"
+   "Keep those abs pulled in",
+   "Make it count",
+   "Engage all the muscles"
   ],
   "metaphors": [
    "Pulling a bra strap in the front up",
    "Pulling a bra strap in the back down",
    "Dancing through syrup",
-   "Goddess poses",
    "Indian statues"
   ],
   "demonstration": {
@@ -71,74 +79,107 @@
     "slow",
     "full"
    ],
-   "repetitions_per_step": null
+   "repetitions_per_step": 3
   },
   "common_mistakes": [
-   "Lifting the shoulders while lifting the rib cage",
+   "Lifting shoulders while breathing",
    "Bending over while opening the rib cage"
   ],
   "safety": [
-   "If your body starts to hurt, especially your lower back, stop."
+   "If your body starts to hurt, especially your lower back, stop and work on stretching your back and engaging your abs."
   ],
   "steps_taught": [
    {
     "name": "Rib cage lift",
     "counts": "12-1-2-3",
-    "description": "Lifting the rib cage while keeping shoulders down and core engaged."
+    "description": "Lifting the rib cage without lifting the shoulders."
    },
    {
-    "name": "Marking",
-    "counts": "12-1-2-3-4-5-6",
-    "description": "Combining rib cage movement with arm positioning and hip movement."
+    "name": "Goddess pose",
+    "counts": "12-1-2-3",
+    "description": "A series of arm and body movements that emphasize the rib cage and hip movement."
    }
   ],
   "absorbability": {
    "what_works": [
-    "Clear, step-by-step breakdown of complex movements",
-    "Use of relatable metaphors to explain body mechanics"
+    "Clear verbal explanations of body mechanics",
+    "Repetitive practice of movements",
+    "Focus on specific body parts"
    ],
    "what_hinders": [
-    "The fast pace of the music practice might be challenging for some"
+    "The complexity of the movements might be difficult for beginners"
    ]
   },
   "quotes": [
    {
-    "t": "0:19",
-    "text": "To prevent any injury, you really need to keep those abs pulled in."
+    "t": "0:13",
+    "text": "If at any time that your body starts to hurt, like especially your lower back, stop."
    },
    {
-    "t": "0:57",
-    "text": "Lifting up the rib cage without lifting up the shoulders."
+    "t": "0:33",
+    "text": "We're going to work on the whole upper body."
    },
    {
-    "t": "1:21",
-    "text": "Basically, you're pulling a bra strap in the front up."
-   },
-   {
-    "t": "2:56",
+    "t": "2:52",
     "text": "I love calling all these like little goddess poses."
    },
    {
-    "t": "4:38",
-    "text": "You need to be completely engaged in your body."
+    "t": "4:39",
+    "text": "You need to be completely engaged in your body, like you're dancing through syrup."
    },
    {
     "t": "6:37",
-    "text": "It's the mobility in the body that counts, so make it count."
-   }
-  ]
- },
- "identity": {
-  "version": 1,
-  "asked_at": "2026-11-30T04:21:14Z",
-  "readings": [
-   {
-    "verdict": "this_dance",
-    "shows": "Flamenco technique for the Soleá dance focusing on upper body mechanics.",
-    "why": "The video teaches specific upper body technique and the 12-beat compás rhythm essential to the Soleá flamenco form.",
-    "model": "gemini-3.1-flash-lite"
+    "text": "Make it count."
    }
   ],
-  "verdict": "this_dance"
- }
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "teaching",
+    "observation": "The teacher stands in front of a mirror and explains the importance of core engagement.",
+    "viewpoint": "front, mirrored",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 43,
+    "end_s": 53,
+    "topic": "movement",
+    "observation": "The teacher demonstrates how to lift the rib cage without lifting the shoulders.",
+    "viewpoint": "front, mirrored",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 130,
+    "end_s": 140,
+    "topic": "movement",
+    "observation": "The teacher practices the rib cage lift with arm movements.",
+    "viewpoint": "front, mirrored",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 237,
+    "end_s": 247,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the 'goddess' pose with arm movements.",
+    "viewpoint": "front, mirrored",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 427,
+    "end_s": 437,
+    "topic": "teaching",
+    "observation": "The teacher explains the importance of being engaged in the body while dancing.",
+    "viewpoint": "front, mirrored",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher uses the metaphor of 'dancing through syrup' to explain the resistance and engagement required in Soleá."
+ },
+ "attempts": 2
 }

@@ -584,9 +584,132 @@
   "have": 15,
   "of": 15,
   "via": {
-   "study_video": "performance"
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "mINwlMSJhB0",
+   "url": "https://www.youtube.com/watch?v=mINwlMSJhB0",
+   "title": "Cotswold Morris Dance Basics Tutorial - John Sweeney",
+   "channel": "John Sweeney",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-hop",
+   "parts": [
+    {
+     "t": "0:01",
+     "seconds": 1,
+     "segment": "intro",
+     "note": "Introduction to Cotswold Morris basics: double step and single step."
+    },
+    {
+     "t": "0:31",
+     "seconds": 31,
+     "segment": "breakdown",
+     "note": "Detailed breakdown of the Double Step (1-2-3-hop)."
+    },
+    {
+     "t": "3:07",
+     "seconds": 187,
+     "segment": "breakdown",
+     "note": "Detailed breakdown of the Single Steps (1-hop, 2-hop)."
+    },
+    {
+     "t": "4:48",
+     "seconds": 288,
+     "segment": "breakdown",
+     "note": "Explanation of the Feet-Together-Jump."
+    },
+    {
+     "t": "6:18",
+     "seconds": 378,
+     "segment": "breakdown",
+     "note": "Explanation of the Spring, Caper, and Double Caper."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Double Step",
+     "counts": "1-2-3-hop",
+     "description": "Three steps followed by a hop without lifting knees high."
+    },
+    {
+     "name": "Single Step",
+     "counts": "1-hop, 2-hop",
+     "description": "Single step alternated with a hop on each foot."
+    },
+    {
+     "name": "Feet-Together-Jump",
+     "counts": "1",
+     "description": "Jump into the air with both feet together and land together."
+    },
+    {
+     "name": "Caper",
+     "counts": "1",
+     "description": "Spring from one foot to the other with higher knee lift and bigger arm movement."
+    },
+    {
+     "name": "Double Caper",
+     "counts": "caper-hop, caper-hop",
+     "description": "Continuous flowing capers with arms going round twice for each one."
+    }
+   ],
+   "cues": [
+    "1-2-3-hop",
+    "1-hop, 2-hop",
+    "Keep moving forwards",
+    "Don't lift your knees up"
+   ],
+   "images": [
+    "practice skipping like they did as a child",
+    "pretend you're scooping water up"
+   ],
+   "common_mistakes": [
+    "Lifting your knees up too high",
+    "Letting one of the legs trail behind when travelling",
+    "Stopping after each caper"
+   ],
+   "safety": [
+    "Don't use these muscles to lift your knee up; let the upper part of the leg swing freely"
+   ],
+   "teacher_style": "The instructor breaks down Cotswold Morris dance basics systematically, emphasizing proper form and avoiding common mistakes. He demonstrates steps clearly while explaining footwork and hand movements.",
+   "distinctive_method": "Focusing on corrective exercises like skipping like a child to overcome footwork difficulties.",
+   "what_works": [
+    "Clear step-by-step breakdown",
+    "Demonstrating common errors and how to fix them"
+   ],
+   "what_hinders": [
+    "Lacks live musical accompaniment during explanations"
+   ],
+   "evidence": [
+    {
+     "start_s": 35,
+     "end_s": 46,
+     "topic": "movement",
+     "observation": "Teacher demonstrates double step facing forward with handkerchiefs.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "exact weight distribution on the floor",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 60,
+     "end_s": 67,
+     "topic": "movement",
+     "observation": "Teacher demonstrates foot action from the side view.",
+     "viewpoint": "side, mirrored",
+     "cannot_infer": "subtle tension in ankle joints",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "JC54BMOGRv0",
@@ -646,6 +769,6 @@
   ],
   "file": "episodes/morris-dance.json"
  },
- "fingerprint": "32f4f6158a74d4d5",
- "updated": "2026-12-13"
+ "fingerprint": "a3f1f847faa58071",
+ "updated": "2026-12-16"
 }

@@ -79,7 +79,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Grooving: Establish a rhythmic flow based on Jamaican dancehall movements.
 NARRATION: Gliding: Practice hand and foot placement to create the illusion of air walking.
-NARRATION: Count it: .
+NARRATION: Count it: 5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +108,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 5-6-7-8.
 NARRATION: Rhythm pattern: Chopped-up instrumental patterns based on the 'Volume' riddim..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -124,6 +124,7 @@ NARRATION: Drill: Basic Grooving to a dancehall beat
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Pausing: Move in discrete increments to mimic a frame-by-frame film effect.
@@ -131,6 +132,7 @@ NARRATION: Step 4: Connecting: Create geometric patterns with arms and hands (K'
 NARRATION: Drill: Introduction to the 'Volume' riddim rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -143,13 +145,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid attempting bone-breaking without specific training due to the risk of joint injury.
+NARRATION: Teachers of this dance warn against: being too muscled
+NARRATION: Teachers of this dance warn against: not being double jointed
+NARRATION: Teachers of this dance warn against: not being warmed up
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on 'Connecting' (K'nect'N) and 'Hat Tricks' using arm and hand geometry while seated. · For children: A 'Freeze Dance' variation using the 'Pauzn' technique to mimic a broken robot.
 MUSIC: silence
 OPTIONS: Seated or supported option: Focus on 'Connecting' (K'nect'N) and 'Hat Tricks' using arm and hand geometry while seated. · For children: A 'Freeze Dance' variation using the 'Pauzn' technique to mimic a broken robot. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -180,7 +185,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 5-6-7-8.
 NARRATION: Rhythm pattern: Chopped-up instrumental patterns based on the 'Volume' riddim..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -194,6 +199,7 @@ NARRATION: Drill: Pauzn: moving in 4-count increments with sharp stops
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Bone-breaking: Rhythmic contortionist movement involving joint manipulation.
@@ -202,6 +208,7 @@ NARRATION: Drill: K'nect'N: creating 90-degree angles with the arms
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -214,13 +221,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid attempting bone-breaking without specific training due to the risk of joint injury.
+NARRATION: Teachers of this dance warn against: being too muscled
+NARRATION: Teachers of this dance warn against: not being double jointed
+NARRATION: Teachers of this dance warn against: not being warmed up
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on 'Connecting' (K'nect'N) and 'Hat Tricks' using arm and hand geometry while seated. · For children: A 'Freeze Dance' variation using the 'Pauzn' technique to mimic a broken robot.
 MUSIC: silence
 OPTIONS: Seated or supported option: Focus on 'Connecting' (K'nect'N) and 'Hat Tricks' using arm and hand geometry while seated. · For children: A 'Freeze Dance' variation using the 'Pauzn' technique to mimic a broken robot. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Utilizes multiple levels from standing to 'Get Lo' floorwork.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -251,7 +261,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 5-6-7-8.
 NARRATION: Rhythm pattern: Chopped-up instrumental patterns based on the 'Volume' riddim..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -266,6 +276,7 @@ NARRATION: Drill: Get Lo: transitioning to the floor while maintaining rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: GlidN: The illusion of air walking, sliding, and floating.
@@ -273,6 +284,7 @@ NARRATION: Drill: Combining Gliding with Pauzn
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -285,13 +297,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid attempting bone-breaking without specific training due to the risk of joint injury.
+NARRATION: Teachers of this dance warn against: being too muscled
+NARRATION: Teachers of this dance warn against: not being double jointed
+NARRATION: Teachers of this dance warn against: not being warmed up
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on 'Connecting' (K'nect'N) and 'Hat Tricks' using arm and hand geometry while seated. · For children: A 'Freeze Dance' variation using the 'Pauzn' technique to mimic a broken robot.
 MUSIC: silence
 OPTIONS: Seated or supported option: Focus on 'Connecting' (K'nect'N) and 'Hat Tricks' using arm and hand geometry while seated. · For children: A 'Freeze Dance' variation using the 'Pauzn' technique to mimic a broken robot. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Utilizes multiple levels from standing to 'Get Lo' floorwork.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -330,9 +345,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 187 tutorial(s) of the street-urban family studied · videos studied: 187
-Counting: 
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 5-6-7-8; one two three four; let's go; bend your knees; hit; cross; step left; anchor in place; shoulders back; 1-2-3-4; one and two; step touch
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 5-6-7-8
+Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 4
+Cues: pull it down; make sure you put it all the way back; pull your shoulder muscle out
+Common mistakes the studied teachers name: being too muscled; not being double jointed; not being warmed up
 
 Sources (2): https://en.wikipedia.org/wiki/Flexing_(dance); https://www.wikidata.org/wiki/Q4491043

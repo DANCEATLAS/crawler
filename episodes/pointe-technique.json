@@ -2,7 +2,7 @@
  "slug": "pointe-technique",
  "name": "Pointe technique",
  "pack_version": "e2",
- "built_at": "2026-12-11T04:48:51Z",
+ "built_at": "2026-12-16T22:32:06Z",
  "researched_at": "2026-12-10T00:50:43Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -273,7 +273,7 @@
       "Drill: Barre relevés in first and second positions"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 15",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -423,7 +423,7 @@
       "Drill: Two-foot relevés rolling up through demi-pointe"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 15",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -574,7 +574,7 @@
       "Drill: Center relevés on one foot"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 15",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -800,30 +800,37 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, mirror",
+   "views used by most teachers: front, mirror, side",
    "tempo progression: slow",
-   "repetitions per step: about 2"
+   "repetitions per step: about 15"
   ],
   "cues": [
    "push over the shoe",
    "feel the arch",
    "heels together",
-   "keep the arch"
+   "keep the arch",
+   "slide up",
+   "resist and squeeze",
+   "don't squash the grape"
   ],
   "common_mistakes": [
    "wrapping ribbons too many times",
    "using too much padding",
-   "rolling on the arches"
+   "rolling on the arches",
+   "jumping onto pointe instead of sliding up",
+   "heels hitting the floor too hard"
   ],
   "segment_order": [
    "intro",
+   "slow_practice",
+   "breakdown",
    "warmup",
-   "breakdown"
+   "music_practice"
   ],
   "steps_as_taught": [
    {
@@ -840,6 +847,16 @@
     "name": "Tendu",
     "counts": "1-8",
     "description": "Extending the leg while maintaining the shape of the foot."
+   },
+   {
+    "name": "Calf raises with TheraBand",
+    "counts": "1-2-3",
+    "description": "Calf raises with resistance to strengthen ankles and calves."
+   },
+   {
+    "name": "Relevé in first position",
+    "counts": "1-2-3",
+    "description": "Rising onto the tips of the toes in first position with a focus on smooth, controlled movement."
    }
   ]
  },
@@ -858,6 +875,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "4e08846c0fda36303f7bd7645b803d971288be8e5fd5f0d89b14ea88fdcaba80",
+ "input_fingerprint": "4699f949b30a90db185708b587c45f2820a7e8bc8cabc20d0336439b64d37055",
  "hero_checked": "pass"
 }

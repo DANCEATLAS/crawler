@@ -240,7 +240,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 6,
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -248,48 +248,206 @@
     "label": "origins, meaning and occasions, dress and setting — written from sources"
    },
    {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
     "key": "formation",
     "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
    },
    {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
    },
    {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
+   "mistakes": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "3UR-cySv9bw",
+   "url": "https://www.youtube.com/watch?v=3UR-cySv9bw",
+   "title": "TOZ PEMBE - manifest DANCE TUTORIAL (Dans Anlatımı)",
+   "channel": "Aleyna Çetiner",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "Turkish",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "breakdown",
+     "note": "The teacher introduces the basic hand and foot movements for the dance."
+    },
+    {
+     "t": "1:35",
+     "seconds": 95,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the hand movements in detail."
+    },
+    {
+     "t": "2:00",
+     "seconds": 120,
+     "segment": "breakdown",
+     "note": "The teacher explains the footwork and how it coordinates with the hand movements."
+    },
+    {
+     "t": "3:40",
+     "seconds": 220,
+     "segment": "breakdown",
+     "note": "The teacher introduces a new sequence involving shoulder and arm movements."
+    },
+    {
+     "t": "4:16",
+     "seconds": 256,
+     "segment": "breakdown",
+     "note": "The teacher combines the previous steps into a continuous sequence."
+    },
+    {
+     "t": "5:06",
+     "seconds": 306,
+     "segment": "breakdown",
+     "note": "The teacher explains a specific transition and the accompanying footwork."
+    },
+    {
+     "t": "6:11",
+     "seconds": 371,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates a turn and the subsequent footwork."
+    },
+    {
+     "t": "7:27",
+     "seconds": 447,
+     "segment": "breakdown",
+     "note": "The teacher explains the final sequence of the dance."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Weight shift with leg lifts",
+     "counts": "1-2-3",
+     "description": "weight shifts from left to right, right leg lifts and bends behind; arms open sideways, then right hand goes to waist",
+     "t": "2:24",
+     "seconds": 144
+    },
+    {
+     "name": "Basic Step",
+     "counts": "1-2-3",
+     "description": "Steady steps on the whole foot with a characteristic heel motion."
+    },
+    {
+     "name": "Hand Movement",
+     "counts": "1-2-3",
+     "description": "Hands held at shoulder level, moving in a V shape."
+    },
+    {
+     "name": "Turn",
+     "counts": "1-2-3",
+     "description": "A turn performed while maintaining the hand position."
+    }
+   ],
+   "cues": [
+    "Aldım, döndüm",
+    "Yana doğru açtım",
+    "Kapat, öne üfle",
+    "Sağa doğru ağırlığını ver"
+   ],
+   "images": [
+    "Elini V şekline getirdim",
+    "Elimde sanki bir şey var gibi",
+    "Avucumda sanki toz var gibi",
+    "Kendime sarılır gibi yapıyorum"
+   ],
+   "common_mistakes": [
+    "The teacher emphasizes the importance of keeping the hands at shoulder level and maintaining a steady rhythm."
+   ],
+   "safety": [
+    "The teacher advises keeping the knees slightly bent to maintain balance and avoid strain."
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions, focusing on both hand and foot movements. She demonstrates each segment multiple times, often breaking down complex sequences into smaller, manageable parts.",
+   "distinctive_method": "The teacher uses descriptive metaphors to explain the hand movements, which helps in visualizing the action.",
+   "what_works": [
+    "The teacher's clear, step-by-step breakdown of the movements makes the dance easy to follow.",
+    "The repetition of each step helps in reinforcing the learning."
+   ],
+   "what_hinders": [
+    "The lack of music during the breakdown might make it difficult to understand the rhythm of the dance."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher stands in front of the camera and explains the initial hand position.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 135,
+     "end_s": 145,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the hand movements, emphasizing the V shape.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 200,
+     "end_s": 210,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the footwork, showing how to shift weight.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 340,
+     "end_s": 350,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the shoulder and arm movements.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.2,
+    "from_s": 0,
+    "to_s": 480,
+    "asked_on": "2026-12-16",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 11,
+  "gaps": 10,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/pembe.json"
  },
- "fingerprint": "0d6e87877c5338ea",
- "updated": "2026-12-06"
+ "fingerprint": "34627b77ac1e3061",
+ "updated": "2026-12-16"
 }

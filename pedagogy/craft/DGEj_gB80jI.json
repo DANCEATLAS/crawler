@@ -10,10 +10,305 @@
    "end": 600,
    "status": "no reader",
    "on": "2026-12-15"
+  },
+  {
+   "start": 0,
+   "end": 600,
+   "status": "read",
+   "reader": "gemini-3.1-flash-lite",
+   "proposed": 5,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not show the initial physical warm-up exercises or the specific technical feedback given during the first session.",
+   "checker": "gemini-3.5-flash-lite",
+   "controls": [
+    "said elsewhere",
+    "invented"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-16"
+  },
+  {
+   "start": 600,
+   "end": 1200,
+   "status": "read",
+   "reader": "gemini-3.1-flash-lite",
+   "proposed": 7,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not show the actual physical training or specific exercises used to teach the movement.",
+   "checker": "gemini-3.5-flash-lite",
+   "controls": [
+    "invented",
+    "said elsewhere"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-16"
+  },
+  {
+   "start": 1200,
+   "end": 1800,
+   "status": "read",
+   "reader": "gemini-3.1-flash-lite",
+   "proposed": 8,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not show the actual physical training or the specific exercises used to teach the movement.",
+   "checker": "gemini-3.5-flash-lite",
+   "controls": [
+    "invented",
+    "said elsewhere"
+   ],
+   "not_said": 2,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-16"
+  },
+  {
+   "start": 1800,
+   "end": 1998,
+   "status": "the checker failed the control: said elsewhere",
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 4,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not show any physical movement demonstrations or rehearsal exercises being performed in the room.",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "invented",
+    "said elsewhere"
+   ],
+   "on": "2026-12-16"
   }
  ],
- "moves": [],
+ "moves": [
+  {
+   "t": "6:14",
+   "who": "Polly Bennett",
+   "kind": "against_the_mechanical",
+   "says": "To avoid a mechanical performance, the coach works to strip away the performer's preconceived notions of the character's iconic movements.",
+   "cue": "",
+   "case": "Elvis",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "7:09",
+   "who": "Polly Bennett",
+   "kind": "studying_the_mover",
+   "says": "The coach acts as a private detective, analyzing the performer's breathing, gaze, and heartbeat to understand the character's internal state.",
+   "cue": "",
+   "case": "Elvis",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "7:31",
+   "who": "Polly Bennett",
+   "kind": "other",
+   "says": "The coach uses diverse activities like speaking lyrics as poetry, tap dancing, and swing dancing to build the character's movement language.",
+   "cue": "",
+   "case": "Elvis",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "9:34",
+   "who": "Austin Butler",
+   "kind": "correcting",
+   "says": "When the performer focuses too much on specific, external physical details, the coach instructs them to pull back and focus on how the music feels.",
+   "cue": "Let's pull back",
+   "case": "Elvis",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "9:48",
+   "who": "Austin Butler",
+   "kind": "other",
+   "says": "The coach encourages the performer to embody the music by asking them to perform the song as it moves them, rather than trying to replicate a specific look.",
+   "cue": "",
+   "case": "Elvis",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "10:18",
+   "who": "Austin Butler",
+   "kind": "studying_the_mover",
+   "says": "To understand the character's movement, the actor watched hours of footage of the people the character interacted with, rather than just the character themselves.",
+   "cue": "",
+   "case": "Elvis",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "10:44",
+   "who": "Austin Butler",
+   "kind": "image_or_cue",
+   "says": "The actor tried to imagine what the character was seeing in a specific moment to understand their perspective, rather than just mimicking their physical actions.",
+   "cue": "imagine what Elvis was seeing",
+   "case": "Elvis",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "11:38",
+   "who": "Polly Bennett",
+   "kind": "other",
+   "says": "The coach believes that people are a summation of their physical experiences, and uses this belief to inform her movement coaching.",
+   "cue": "",
+   "case": "",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "12:09",
+   "who": "Polly Bennett",
+   "kind": "studying_the_mover",
+   "says": "The coach studied the performers the character grew up watching to understand how those experiences influenced the character's own movement and musicality.",
+   "cue": "",
+   "case": "Elvis",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "12:40",
+   "who": "Polly Bennett",
+   "kind": "other",
+   "says": "The coach took small pieces of movement from different performers the character admired and integrated them into the character's movement vocabulary.",
+   "cue": "",
+   "case": "Elvis",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "17:53",
+   "who": "Polly Bennett",
+   "kind": "exact_and_free",
+   "says": "The coach distinguishes between 'train spotting,' which is an exact replication of a well-known movement, and creating movement based on research when no footage exists.",
+   "cue": "",
+   "case": "Elvis",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "18:09",
+   "who": "Polly Bennett",
+   "kind": "studying_the_mover",
+   "says": "When no footage of a performance existed, the coach and actor devised the movement based on photographs, stories, and anecdotes.",
+   "cue": "",
+   "case": "Elvis",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "20:27",
+   "who": "Austin Butler",
+   "kind": "order_of_work",
+   "says": "The movement was developed by creating a basic structure or skeleton of the character's movement, which was then continuously adapted and refined to fit the music and the scene.",
+   "cue": "",
+   "case": "Elvis",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "23:23",
+   "who": "Polly Bennett",
+   "kind": "correcting",
+   "says": "The actor had to adjust the manner in which certain gestures were performed to ensure they were authentic to the character, even when the movement itself was already established.",
+   "cue": "",
+   "case": "Elvis",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "25:54",
+   "who": "Polly Bennett",
+   "kind": "studying_the_mover",
+   "says": "The process involved analyzing footage from different decades to identify similarities and new movements that emerged in the character's performance over time.",
+   "cue": "",
+   "case": "Elvis",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "26:34",
+   "who": "Polly Bennett",
+   "kind": "studying_the_mover",
+   "says": "The process involved identifying key physical markers in the character's life, such as changes in clothing or new activities, to create a framework for the performance.",
+   "cue": "",
+   "case": "Elvis",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "27:46",
+   "who": "Polly Bennett",
+   "kind": "studying_the_mover",
+   "says": "The goal was to find an authentic way for the actor to embody the character's physical changes over time, rather than simply replicating the character's appearance.",
+   "cue": "",
+   "case": "Elvis",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "29:12",
+   "who": "Austin Butler",
+   "kind": "other",
+   "says": "The movement coach provided subtle reminders about breath or specific physical details at the end of a take to help the actor maintain the character's movement.",
+   "cue": "remind me about my breath",
+   "case": "Elvis",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 1200
+  }
+ ],
  "tries": {
-  "0": 0
- }
+  "0": 0,
+  "1800": 1
+ },
+ "read_to": 1800,
+ "speakers": [
+  {
+   "name": "Tyler Coates",
+   "role": "host"
+  },
+  {
+   "name": "Austin Butler",
+   "role": "actor"
+  },
+  {
+   "name": "Mandy Walker",
+   "role": "cinematographer"
+  },
+  {
+   "name": "Polly Bennett",
+   "role": "movement coach"
+  },
+  {
+   "name": "Mandy Walker",
+   "role": "other"
+  }
+ ],
+ "people_of_the_craft": [
+  "Polly Bennett"
+ ]
 }

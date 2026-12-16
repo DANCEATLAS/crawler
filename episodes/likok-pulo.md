@@ -314,6 +314,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: kuy praktekkin bareng; ikuti gerakan pemain; satu; dua; tiga; empat
+Cues: satu; dua; tiga; empat; kuy praktekkin bareng; ikuti gerakan pemain
 
 Sources (2): https://en.wikipedia.org/wiki/Likok_Pulo; https://www.wikidata.org/wiki/Q6547319

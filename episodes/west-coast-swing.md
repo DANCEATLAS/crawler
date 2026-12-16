@@ -335,7 +335,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: walk-walk / trip-ple-step / 1-2-3-4
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full
-Cues: anchor in place; come towards me; get out of the way; she comes towards me; something happens; cross; anchor and stretch
+Cues: anchor in place; come towards me; get out of the way; cross; anchor and stretch; she comes towards me; something happens
 Common mistakes the studied teachers name: learning the sugar push as the only basic step; <learning the sugar push first>
 
 Sources (6): https://en.wikipedia.org/wiki/West_Coast_Swing; https://www.wikidata.org/wiki/Q1738733; https://es.wikipedia.org/wiki/West_coast_swing; https://fr.wikipedia.org/wiki/West_Coast_Swing; https://pt.wikipedia.org/wiki/West_Coast_Swing; https://de.wikipedia.org/wiki/West_Coast_Swing

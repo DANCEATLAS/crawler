@@ -293,17 +293,9 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
@@ -312,6 +304,7 @@
   "via": {
    "footwork_counts": "lesson",
    "signature_moves": "lesson",
+   "sound": "performance",
    "study_video": "lesson"
   }
  },
@@ -541,6 +534,73 @@
    }
   }
  ],
+ "performances": [
+  {
+   "youtube_id": "vDQHoHM3wCY",
+   "url": "https://www.youtube.com/watch?v=vDQHoHM3wCY",
+   "analysed_on": "2026-12-16",
+   "observation": {
+    "setting": "A room with wooden floors and red curtains, likely a dance studio or a private home used for dance practice.",
+    "dancers": "Three adults: two men and one woman.",
+    "formation_and_space": "The dancers move in a line, holding hands, and occasionally break into smaller groups or move individually.",
+    "posture": "Upright torso, knees slightly bent, weight shifts between feet.",
+    "footwork": "A rhythmic stepping pattern, with steps taken on the beat. The dancers perform a series of steps, including side-to-side movements and forward-and-back steps.",
+    "arms_and_hands": "The dancers hold hands in a line, and when the music stops, they raise their arms or clap.",
+    "hips_and_torso": "The dancers' torsos remain relatively still, with some slight movement as they step.",
+    "partnering": "The dancers hold hands in a line, and there is no specific lead and follow.",
+    "levels_jumps_turns": "The dancers perform small jumps and turns, and there is no floor work.",
+    "costume_and_props": "Casual clothing, including t-shirts, pants, and skirts.",
+    "cannot_infer": "The video is low-resolution, making it difficult to see the exact footwork and weight transfer.",
+    "music_heard": {
+     "instruments": [
+      "Accordion",
+      "Clarinet",
+      "Percussion"
+     ],
+     "vocals": "Chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 1,
+      "end_s": 3,
+      "what": "The music stops abruptly, and the dancers freeze, clap, or shout 'Hey!'."
+     },
+     {
+      "start_s": 120,
+      "end_s": 122,
+      "what": "The dancers freeze and clap when the music stops."
+     },
+     {
+      "start_s": 140,
+      "end_s": 142,
+      "what": "The dancers freeze and clap when the music stops."
+     },
+     {
+      "start_s": 157,
+      "end_s": 159,
+      "what": "The dancers freeze and clap when the music stops."
+     },
+     {
+      "start_s": 213,
+      "end_s": 215,
+      "what": "The dancers freeze and clap when the music stops."
+     },
+     {
+      "start_s": 230,
+      "end_s": 232,
+      "what": "The dancers freeze and clap when the music stops."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -550,6 +610,6 @@
   "polished": false,
   "file": "episodes/koftos.json"
  },
- "fingerprint": "43e29495f16cb8b0",
+ "fingerprint": "b3319de8df6071df",
  "updated": "2026-12-16"
 }

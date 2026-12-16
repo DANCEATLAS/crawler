@@ -10,10 +10,98 @@
    "end": 385,
    "status": "no reader",
    "on": "2026-12-15"
+  },
+  {
+   "start": 0,
+   "end": 385,
+   "status": "read",
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 5,
+   "outside_the_stretch": 0,
+   "limits": "The stretch does not show physical demonstrations in a studio setting, warmup routines, or step-by-step choreographic breakdowns.",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "said elsewhere",
+    "invented"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-16"
   }
  ],
- "moves": [],
+ "moves": [
+  {
+   "t": "1:51",
+   "who": "Polly Bennett",
+   "kind": "image_or_cue",
+   "says": "Actors are given specific visual images like laser beams coming at them to alter their physical presence and energy in a scene.",
+   "cue": "laser beams coming at her",
+   "case": "The Crown",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "2:08",
+   "who": "Polly Bennett",
+   "kind": "image_or_cue",
+   "says": "An actor playing a royal figure is given the image of glitter and light walking into light to create a distinct bodily energy.",
+   "cue": "glitter and light walking into light",
+   "case": "The Crown",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "4:27",
+   "who": "Polly Bennett",
+   "kind": "image_or_cue",
+   "says": "Actors walking behind a casket are directed to focus on the feeling of the crowd rather than the casket itself to ground their movement.",
+   "cue": "feeling of the crowd",
+   "case": "The Crown",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "4:53",
+   "who": "Polly Bennett",
+   "kind": "image_or_cue",
+   "says": "Actors are instructed to imagine themselves as the color purple to change their body language and posture without forcing emotional expression.",
+   "cue": "themselves as purple",
+   "case": "The Crown",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "5:35",
+   "who": "Polly Bennett",
+   "kind": "other",
+   "says": "Actors playing real family members are asked to physically adopt the body language and stance of specific relatives to portray family resemblance.",
+   "cue": "act like Dominic, act like Charles",
+   "case": "The Crown",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  }
+ ],
  "tries": {
   "0": 0
- }
+ },
+ "read_to": 385,
+ "speakers": [
+  {
+   "name": "Bonnie Laufer",
+   "role": "host"
+  },
+  {
+   "name": "Polly Bennett",
+   "role": "movement director"
+  }
+ ],
+ "people_of_the_craft": [
+  "Polly Bennett"
+ ]
 }

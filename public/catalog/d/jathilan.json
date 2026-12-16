@@ -37,14 +37,14 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Kuda_Lumping",
   "wikidata_qid": "Q11233468",
   "unesco": false,
-  "hero_video_youtube_id": "00MRf1Dp2Bo",
+  "hero_video_youtube_id": "ccEir5qRgtw",
   "video_stack": [
    {
-    "youtube_id": "00MRf1Dp2Bo",
+    "youtube_id": "ccEir5qRgtw",
     "role": "hero",
-    "title": "Tari Jathilan performed by Aglar Dance Co",
-    "channel": "cico corleone",
-    "hd": false
+    "title": "TARI JATHILAN - SANGGAR TARI GITA MUSTIKA",
+    "channel": "sanggar tari gita mustika",
+    "hd": true
    }
   ],
   "tier": "content_ready",
@@ -150,14 +150,11 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-30T23:51:14Z",
-   "soft_fail": [
-    "hd",
-    "camera_ok"
-   ]
+   "verdict": "pass",
+   "checked_at": "2026-12-16T20:59:32Z",
+   "soft_fail": []
   },
   "related_slugs": [
    "reog-ponorogo"
@@ -494,45 +491,91 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "ccEir5qRgtw",
+   "url": "https://www.youtube.com/watch?v=ccEir5qRgtw",
+   "analysed_on": "2026-12-16",
+   "observation": {
+    "setting": "Outdoor paved courtyard in front of a building, likely a school or community center, during a dance competition.",
+    "dancers": "Four female dancers.",
+    "formation_and_space": "The dancers move in a line and in a square formation, traveling across the space.",
+    "posture": "Torso is upright, knees are bent in a deep squat, and weight is shifted from side to side.",
+    "footwork": "The stepping pattern is rhythmic and synchronized with the music, involving small, quick steps and jumps. The footwork is difficult to see clearly due to the low resolution of the video.",
+    "arms_and_hands": "Arms are held in various positions, sometimes extended, sometimes bent at the elbows. Hands are often held in a specific mudra-like position. Dancers hold the hobbyhorses with one hand.",
+    "hips_and_torso": "The hips and torso are kept relatively still, with some subtle movements to emphasize the rhythm.",
+    "partnering": "None.",
+    "levels_jumps_turns": "The dancers perform jumps, squats, and turns throughout the dance.",
+    "costume_and_props": "The dancers wear traditional Javanese dance costumes, including a batik sarong, a sash, and a headdress. They also carry flat, decorated hobbyhorses made from woven bamboo.",
+    "cannot_infer": "The low resolution of the video makes it difficult to see the exact footwork and the details of the dancers' movements.",
+    "music_heard": {
+     "instruments": [
+      "Gamelan ensemble"
+     ],
+     "vocals": "Chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 32,
+      "end_s": 40,
+      "what": "The dancers enter the space in a line, holding their hobbyhorses and performing a synchronized, rhythmic step."
+     },
+     {
+      "start_s": 46,
+      "end_s": 55,
+      "what": "The dancers perform a series of jumps and turns while holding their hobbyhorses."
+     },
+     {
+      "start_s": 132,
+      "end_s": 140,
+      "what": "The dancers kneel on the ground and perform a series of arm movements while holding their hobbyhorses."
+     },
+     {
+      "start_s": 148,
+      "end_s": 155,
+      "what": "The dancers perform a series of jumps and turns while holding their hobbyhorses."
+     },
+     {
+      "start_s": 212,
+      "end_s": 220,
+      "what": "The dancers perform a series of synchronized, rhythmic steps while holding their hobbyhorses."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 5,
+  "gaps": 4,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/jathilan.json"
  },
- "fingerprint": "90532b48e807e059",
- "updated": "2026-12-02"
+ "fingerprint": "ad48ad805822bbdd",
+ "updated": "2026-12-16"
 }

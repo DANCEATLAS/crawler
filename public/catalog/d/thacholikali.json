@@ -328,23 +328,85 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "Dy39qU5esB8",
+   "url": "https://www.youtube.com/watch?v=Dy39qU5esB8",
+   "analysed_on": "2026-12-16",
+   "observation": {
+    "setting": "Outdoor, nighttime, likely a village or temple courtyard, with a crowd of spectators.",
+    "dancers": "A large group of men, dressed in traditional white and red dhotis, dancing in a circle.",
+    "formation_and_space": "Circular formation, with dancers moving in a clockwise direction, occasionally expanding and contracting.",
+    "posture": "Low, athletic stance with knees bent, torso slightly forward, maintaining a grounded, martial-like posture.",
+    "footwork": "Rhythmic, energetic stepping, with dancers frequently dropping into a deep squat or lunge on the beat.",
+    "arms_and_hands": "Dancers hold small wooden sticks in both hands, striking them against each other and their neighbors' sticks in a rhythmic, percussive pattern.",
+    "hips_and_torso": "The torso remains relatively stable, with movement focused on the legs and arms, though there is some rotation as they move in the circle.",
+    "partnering": "No direct physical contact between dancers, but they coordinate their stick strikes with the person next to them.",
+    "levels_jumps_turns": "Dancers frequently transition between standing and deep, low-level squats, with some quick, agile movements.",
+    "costume_and_props": "Dancers wear white dhotis with red borders and hold small wooden sticks.",
+    "cannot_infer": "The low-light conditions and fast movement make it difficult to discern the exact footwork and weight distribution.",
+    "music_heard": {
+     "instruments": [
+      "drums",
+      "cymbals"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "The group moves in a circle, rhythmically striking their sticks together while maintaining a low, bent-knee posture."
+     },
+     {
+      "start_s": 10,
+      "end_s": 15,
+      "what": "Dancers simultaneously drop into a deep squat while continuing to strike their sticks in time with the music."
+     },
+     {
+      "start_s": 30,
+      "end_s": 35,
+      "what": "The circle contracts as dancers move closer to the center, maintaining their rhythmic stick-striking and low stance."
+     },
+     {
+      "start_s": 45,
+      "end_s": 50,
+      "what": "The circle expands as dancers move outward, continuing their coordinated, percussive stick movements."
+     },
+     {
+      "start_s": 105,
+      "end_s": 110,
+      "what": "Dancers perform a series of quick, agile steps while maintaining their low, martial-inspired posture."
+     },
+     {
+      "start_s": 120,
+      "end_s": 125,
+      "what": "The tempo of the music and the intensity of the stick-striking increase, with dancers moving more rapidly around the circle."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -354,6 +416,6 @@
   "polished": false,
   "file": "episodes/thacholikali.json"
  },
- "fingerprint": "93f79fa3bd37e0c8",
- "updated": "2026-12-15"
+ "fingerprint": "e7940fa0dca0e381",
+ "updated": "2026-12-16"
 }

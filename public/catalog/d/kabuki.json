@@ -480,7 +480,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 7,
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -492,40 +492,142 @@
     "label": "arms and hands"
    },
    {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
     "key": "rhythm",
     "label": "tempo, meter or the teacher's count"
    },
    {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "signature_moves": "lesson",
+   "lesson_plan": "lesson",
+   "mistakes": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "QruPs8uAWw4",
+   "url": "https://www.youtube.com/watch?v=QruPs8uAWw4",
+   "title": "【Geisha Dance】Tutorial An Actor acts Female role | Japanese classic Kabuki.Demon Slayer",
+   "channel": "侍俳優 新井敬太",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "English",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Instructor introduces himself as samurai actor Keita Arai and introduces Nihon Buyo"
+    },
+    {
+     "t": "0:13",
+     "seconds": 13,
+     "segment": "context",
+     "note": "Instructor explains his background preparation for a role and introduces points for the dance"
+    },
+    {
+     "t": "0:32",
+     "seconds": 32,
+     "segment": "breakdown",
+     "note": "Instructor explains Point 1: expressing a ship and rowing a boat with a fan"
+    },
+    {
+     "t": "0:47",
+     "seconds": 47,
+     "segment": "breakdown",
+     "note": "Instructor explains Point 2: expressing grass, flowers, and irises"
+    },
+    {
+     "t": "0:59",
+     "seconds": 59,
+     "segment": "breakdown",
+     "note": "Instructor explains Point 3: Onnagata posture rules (don't open legs too much, walk in-toed, delicate expression)"
+    },
+    {
+     "t": "1:21",
+     "seconds": 81,
+     "segment": "full_demo",
+     "note": "Instructor performs the dance routine to traditional music with fan"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Rowing a boat",
+     "description": "Expressing a ship and rowing a boat using a fan."
+    },
+    {
+     "name": "Flowers and Plants",
+     "description": "Movements looking like grass and flowers such as irises."
+    }
+   ],
+   "cues": [
+    "Don't open leg too much",
+    "Walk in-toed",
+    "Need delicate expression"
+   ],
+   "images": [
+    "Role is like a Japanese mafia"
+   ],
+   "common_mistakes": [
+    "Opening leg too much"
+   ],
+   "teacher_style": "The instructor introduces background context on the traditional dance and breaks down three key movement points using a fan and posture tips. He then performs the routine with traditional music while overlaying verbal explanations of the choreography.",
+   "distinctive_method": "Framing traditional Kabuki and Nihon Buyo techniques through the lens of a samurai actor preparing for a modern film role.",
+   "what_works": [
+    "Dividing the lesson into three clear visual and thematic points before dancing"
+   ],
+   "what_hinders": [
+    "Lack of slow count-by-count breakdown before the full performance"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "Instructor speaks directly to camera in front of a traditional screen background with text overlay.",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 32,
+     "end_s": 46,
+     "topic": "teaching",
+     "observation": "Instructor holds a folding fan and demonstrates arm and upper body movements while an instructional graphic appears on screen.",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "footwork and weight distribution obscured by kimono",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 121,
+     "end_s": 140,
+     "topic": "movement",
+     "observation": "Instructor begins dancing on tatami mats, starting from a kneeling bow and rising to hold a fan.",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "precise foot placement during transitions",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 7,
+  "gaps": 6,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/kabuki.json"
  },
- "fingerprint": "81a7ae723f5c936c",
- "updated": "2026-12-03"
+ "fingerprint": "d0978f70ba45912e",
+ "updated": "2026-12-16"
 }

@@ -1,6 +1,6 @@
 # Pointe technique — episode pack
 
-*Status: draft · built 2026-12-11 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed reference footage
 
@@ -119,7 +119,7 @@ NARRATION: Step 1: Relevé: smooth articulation of the foot rolling from flat or
 NARRATION: Step 2: Échappé: sliding the feet from a closed position to an open position en pointe
 NARRATION: Footwork from the sources: Extending the foot so the instep is fully stretched, toes perpendicular to the floor, resting squarely on the flat platform of the toe box.
 NARRATION: Drill: Barre relevés in first and second positions
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 15
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -194,7 +194,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Pas de bourrée en pointe: small, quick travelling steps performed while maintaining full height on pointe
 NARRATION: Step 2: Retiré en pointe: drawing one foot up to the knee of the supporting leg while standing en pointe
 NARRATION: Drill: Two-foot relevés rolling up through demi-pointe
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 15
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -270,7 +270,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Pas de bourrée en pointe: small, quick travelling steps performed while maintaining full height on pointe
 NARRATION: Step 2: Retiré en pointe: drawing one foot up to the knee of the supporting leg while standing en pointe
 NARRATION: Drill: Center relevés on one foot
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 15
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -340,10 +340,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front, mirror; tempo progression: slow; repetitions per step: about 2
-Cues: push over the shoe; feel the arch; heels together; keep the arch
-Common mistakes the studied teachers name: wrapping ribbons too many times; using too much padding; rolling on the arches
+Demonstration: views used by most teachers: front, mirror, side; tempo progression: slow; repetitions per step: about 15
+Cues: push over the shoe; feel the arch; heels together; keep the arch; slide up; resist and squeeze; don't squash the grape
+Common mistakes the studied teachers name: wrapping ribbons too many times; using too much padding; rolling on the arches; jumping onto pointe instead of sliding up; heels hitting the floor too hard
 
 Sources (6): https://en.wikipedia.org/wiki/Pointe_technique; https://www.wikidata.org/wiki/Q2302727; https://es.wikipedia.org/wiki/Técnica_de_puntas; https://fr.wikipedia.org/wiki/Pointes; https://de.wikipedia.org/wiki/Spitzentanz; https://it.wikipedia.org/wiki/En_pointe

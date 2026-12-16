@@ -336,7 +336,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: hit dem folks; slam that mother down; pay attention to how i'm knocking my head; in; hit; cross; pull; bounce with it; one leg go up; put a little bounce into it; tree pose; flex
+Cues: hit dem folks; slam that mother down; pay attention to how i'm knocking my head; bounce with it; one leg go up; put a little bounce into it; in; hit; cross; pull; tree pose; flex
 Common mistakes the studied teachers name: doing the hit in the wrong part of the music; being too lazy to try the move; doing it without a bounce; having your arm too close in your face; bringing the leg up too far to the side resembling an a shape
 
 Sources (2): https://en.wikipedia.org/wiki/Hit_Dem_Folks; https://www.wikidata.org/wiki/Q110921126

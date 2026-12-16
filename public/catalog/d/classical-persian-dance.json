@@ -242,35 +242,175 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "arms": "performance",
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "O54Ph5AZFOg",
+   "url": "https://www.youtube.com/watch?v=O54Ph5AZFOg",
+   "title": "persian dance tutorial/فیگورهای رقص کلاسیک ایرانی#persian #dance",
+   "channel": "Sahar Fit Dance",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "Persian",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher introduces herself and outlines four classical figures."
+    },
+    {
+     "t": "0:40",
+     "seconds": 40,
+     "segment": "breakdown",
+     "note": "Breakdown of the first figure: Frame (Ghab)."
+    },
+    {
+     "t": "5:50",
+     "seconds": 350,
+     "segment": "breakdown",
+     "note": "Breakdown of the second figure: Question and Answer."
+    }
+   ],
+   "steps": [
+    {
+     "name": "figoure ghab (frame figure)",
+     "counts": "1-2-3-4",
+     "description": "Hands form a frame around the head with specific wrist angles and head tilts."
+    },
+    {
+     "name": "soal o javab (question and answer)",
+     "counts": "1-2-3-4",
+     "description": "One hand moves independently from the other in a dialogue motion."
+    }
+   ],
+   "cues": [
+    "یک و دو سه و چهار",
+    "شروع حرکات از کتف باشه",
+    "فاصله مشت دست با قفسه سینه"
+   ],
+   "images": [
+    "انگار کسی داره دست من رو میکشه بالا",
+    "چرخاندن مچ دست رو به بیرون"
+   ],
+   "common_mistakes": [
+    "صادقانه بالا بردن دست بدون شکست مچ",
+    "صاف آوردن دست بالا"
+   ],
+   "teacher_style": "The teacher breaks down Persian dance figures step-by-step, focusing heavily on upper body, wrist, and head positioning. She explains the theoretical basis of each movement before demonstrating.",
+   "distinctive_method": "Breaking down classical dance poses by identifying anatomical starting points like the shoulder and connecting them to historical stylistic descriptions.",
+   "what_works": [
+    "Clear visual demonstration from multiple angles",
+    "Detailed explanation of body posture and hand placement"
+   ],
+   "what_hinders": [
+    "Lacks background music during instruction",
+    "Fast transitions between theoretical explanation and practice"
+   ],
+   "evidence": [
+    {
+     "start_s": 100,
+     "end_s": 105,
+     "topic": "movement",
+     "observation": "Teacher demonstrates hand framing position around the head.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "exact muscle tension",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 121,
+     "end_s": 133,
+     "topic": "teaching",
+     "observation": "Teacher explains shoulder-led arm movement breakdown.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "HrU61l8b5TE",
+   "url": "https://www.youtube.com/watch?v=HrU61l8b5TE",
+   "analysed_on": "2026-12-16",
+   "observation": {
+    "setting": "A living room with furniture, curtains, and lamps, suggesting a home performance.",
+    "dancers": "One woman.",
+    "formation_and_space": "Solo dancer, moving within a small, confined space.",
+    "posture": "Upright, elegant, and graceful, with a focus on fluid torso movement.",
+    "footwork": "Small, delicate steps, often involving pivots and turns, though the camera angle and long dress obscure the specific footwork.",
+    "arms_and_hands": "Arms are held in fluid, expressive positions, often above the head or extended to the sides, with delicate hand gestures.",
+    "hips_and_torso": "The torso is fluid and expressive, with subtle hip movements that follow the rhythm of the music.",
+    "partnering": "None.",
+    "levels_jumps_turns": "The dancer performs several turns, including spins, while maintaining a consistent level.",
+    "costume_and_props": "The dancer wears a long, patterned dress with a black, gold-embroidered jacket.",
+    "cannot_infer": "The long dress and camera angle make it difficult to see the specific footwork and weight transfer.",
+    "music_heard": {
+     "instruments": [
+      "stringed instrument",
+      "percussion"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 14,
+      "end_s": 20,
+      "what": "The dancer performs a graceful, fluid arm movement, raising her arms above her head while maintaining a soft, expressive posture."
+     },
+     {
+      "start_s": 35,
+      "end_s": 40,
+      "what": "The dancer executes a series of spins, her long dress swirling around her as she maintains a poised and elegant posture."
+     },
+     {
+      "start_s": 120,
+      "end_s": 125,
+      "what": "The dancer performs a graceful turn, her arms extended and moving in a fluid, circular motion."
+     },
+     {
+      "start_s": 223,
+      "end_s": 228,
+      "what": "The dancer executes a series of spins, her arms held in a graceful, elevated position."
+     },
+     {
+      "start_s": 252,
+      "end_s": 255,
+      "what": "The dancer performs a final, elegant turn, her arms held in a soft, expressive position as she concludes the dance."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -280,6 +420,6 @@
   "polished": false,
   "file": "episodes/classical-persian-dance.json"
  },
- "fingerprint": "7d8f185426bfc2ac",
+ "fingerprint": "89a561002fa8e299",
  "updated": "2026-12-16"
 }

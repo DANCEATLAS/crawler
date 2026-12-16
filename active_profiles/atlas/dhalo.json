@@ -1,13 +1,88 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Dancers must maintain an even, slow pace and avoid accelerating toward the rapid tempo characteristic of Fugdi.",
+          "source": "https://en.wikipedia.org/wiki/Dhalo"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Forming the fanti: 12 to 24 dancers form two parallel rows facing each other, interlocking arms or holding hands around neighbors' waists.",
+          "source": "https://en.wikipedia.org/wiki/Dhalo"
+        },
+        {
+          "description": "Fanti advance and retreat: Moving forward and backward in locked formation while singing in Konkani or Marathi at a slower pace than Fugdi.",
+          "source": "https://en.wikipedia.org/wiki/Dhalo"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Ability to walk in synchronized unison while supporting and maintaining physical waist-level arm contact with adjacent dancers.",
+          "source": "https://en.wikipedia.org/wiki/Dhalo"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Community group dance executed in two opposing rows (fanti) of 6 to 12 women each on a sacred Mand ground.",
+          "source": "https://en.wikipedia.org/wiki/Dhalo"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Interlocked arms or hands held together, or arms wrapped around neighbors' waists",
+      "difficulty": "beginner",
+      "footwork": "Even forward and backward steps synchronized across the line",
+      "formation_and_space": "Two parallel rows (fanti) facing each other on an open Mand ground",
+      "hips_and_torso": "Unified linear torso sway forward and back as the row steps",
+      "levels_and_jumps": "Ground-level walking steps; no jumps",
+      "partnering": "Side-by-side row locking with frontal opposition to the facing fanti",
+      "posture": "Upright communal posture with locked arms or hands held at waist level",
+      "signature_moves": [
+        {
+          "description": "Linear forward and backward advance of interlocked rows facing each other",
+          "name": "Fanti progression"
+        }
+      ],
+      "tempo_feel": "Slower and more deliberate than Fugdi",
+      "what_to_avoid": "Do not break the line formation, rush into the rapid spinning of Fugdi, or step onto the sacred Mand without ceremonial preparation."
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "devotional",
+        "nocturnal",
+        "solemn",
+        "steady",
+        "communal"
+      ],
+      "musical_form": "Strophic call-and-response between two parallel facing lines",
+      "reference_recordings": [],
+      "rhythm_pattern": "Measured walking pulse sustained by antiphonal singing",
+      "sound_description": "Unaccompanied female voices singing responsively in Konkani or Marathi across two lines, delivering devotional stories of Radha and Krishna at a measured, unhurried tempo.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Antiphonal call-and-response group singing in Konkani and Marathi"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Stand in a linear row of 6 to 12 dancers facing an opposing line, linking hands or wrapping arms around neighbors' waists.",
+        "Step forward toward the opposite row in measured rhythm while singing the opening verse line.",
+        "Step backward to the starting position while the opposing row answers in call-and-response.",
+        "Maintain continuous slow-paced forward and backward linear pacing without breaking the locked arm hold."
+      ],
+      "formation": "Two parallel facing rows (fanti) of 6 to 12 women each",
+      "level_notes": "Beginner-friendly walking mechanics; requires memorization of Konkani/Marathi song lines and spatial coordination within a locked-arm row.",
+      "rhythm": "Slow, steady walking cadence matching unison singing"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "0c89b62d811c39065fe16ce4def5d7ec44ae6e8a62cb61440bf0e0fa590ef7c0",
+  "fingerprint": "05ba224b983a1e087dac051148072ef5b1373921644ffd0e6cf542c64308ace7",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +90,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter",
+      "Investigate: What are the specific melodic scales and rhythmic time cycles (talas) used in traditional Dhalo oviyo verses across Goan communities? Evidence needed: Ethnomusicological field recordings and verse transcriptions from Goa and Konkan regional folklore archives."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +107,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What exact stepping footwork and weight shifts occur during the forward and backward transit of the fanti rows? Evidence needed: Direct documentary footage of authentic Mand performances in Goan villages during Pausha."
     ]
   },
   "id": "atlas:dhalo",
@@ -45,8 +119,27 @@
   ],
   "music_options": [],
   "name": "Dhalo",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "bed1f7ac3c066250",
+      "next_evidence": "Ethnomusicological field recordings and verse transcriptions from Goa and Konkan regional folklore archives.",
+      "question": "What are the specific melodic scales and rhythmic time cycles (talas) used in traditional Dhalo oviyo verses across Goan communities?",
+      "source": "https://en.wikipedia.org/wiki/Dhalo",
+      "status": "candidate_unreviewed",
+      "why_needed": "Accurate teaching and composition require knowing whether verses adhere to specific metric cycles or free-tempo recitative pacing."
+    },
+    {
+      "domain": "video",
+      "id": "492556cb225847cd",
+      "next_evidence": "Direct documentary footage of authentic Mand performances in Goan villages during Pausha.",
+      "question": "What exact stepping footwork and weight shifts occur during the forward and backward transit of the fanti rows?",
+      "source": "https://en.wikipedia.org/wiki/Dhalo",
+      "status": "candidate_unreviewed",
+      "why_needed": "Video documentation is required to verify whether dancers use flat steps, toe-heel transitions, or rhythmic stamping while advancing."
+    }
+  ],
+  "research_file": "research_results/dhalo.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +151,8 @@
   "slug": "dhalo",
   "sources": [
     "https://en.wikipedia.org/wiki/Dhalo",
-    "https://www.gomantaktimes.com/my-goa/art-culture/this-traditional-goan-dance-is-an-all-women-affair"
+    "https://www.wikidata.org/wiki/Q5268801"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

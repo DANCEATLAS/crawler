@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 4,
-  "one_witness": 10,
-  "missing": 15
+  "one_witness": 13,
+  "missing": 12
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -63,7 +63,13 @@
    ]
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to three or six",
+   "witnesses": [
+    "the teacher Simply Polish, in a filmed lesson"
+   ],
+   "count": 3,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -76,7 +82,18 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Basic Polka Step",
+     "counts": "1 2 3",
+     "teacher": "Simply Polish",
+     "lesson": "fYm-N2qiV_Q"
+    }
+   ],
+   "witnesses": [
+    "the teacher Simply Polish, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -548,7 +565,16 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "1 2 3",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -572,5 +598,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-11"
+ "updated": "2026-12-16"
 }

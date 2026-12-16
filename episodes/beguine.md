@@ -299,9 +299,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 32 tutorial(s) of the latin-caribbean family studied · videos studied: 32
+Source: 34 tutorial(s) of the latin-caribbean family studied · videos studied: 34
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: vuelta; floreo; escobilla'o; zapateo; paseo; atrs cruza pisa; mujer pie derecho hombre pie izquierdo; tomamos pareja; let it go; open lunge; simple turn; illusion
+Cues: step back; cross; always at a slight angle; back to the base; one two three; bend your knees; relax your hips; trust your partner; mujeres; exhibela; abajo; desplazate
 
 Sources (6): https://en.wikipedia.org/wiki/Beguine_(dance); https://www.wikidata.org/wiki/Q17080629; https://it.wikipedia.org/wiki/Beguine; https://es.wikipedia.org/wiki/Beguine; https://de.wikipedia.org/wiki/Beguine; https://archive.org/details/GAT_1987031701

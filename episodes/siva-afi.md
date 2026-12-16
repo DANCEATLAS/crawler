@@ -306,8 +306,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full
-Cues: every time the blade faces down count; hold your hands out; hit the bottom and pop it up; keep your nice stance; bend your knee; left and right; keep practice
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
+Cues: bend your knee; left and right; keep practice; hold your hands out; hit the bottom and pop it up; keep your nice stance; every time the blade faces down count
 Common mistakes the studied teachers name: catching with blade facing down instead of up
 
 Sources (2): https://en.wikipedia.org/wiki/Fire_knife; https://www.wikidata.org/wiki/Q5451612

@@ -469,20 +469,74 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "yyD-qAvzxqk",
+   "url": "https://www.youtube.com/watch?v=yyD-qAvzxqk",
+   "analysed_on": "2026-12-16",
+   "observation": {
+    "setting": "A public street in a town, during a daytime festival or parade.",
+    "dancers": "One person inside a hobby horse costume, accompanied by a 'teaser' figure and a group of musicians.",
+    "formation_and_space": "The dancer moves in a circular and back-and-forth pattern within a small, open space in the street.",
+    "posture": "The dancer is bent forward, supporting the weight of the costume frame.",
+    "footwork": "Stomping and shuffling steps, often in time with the drum beats.",
+    "arms_and_hands": "The dancer's arms are likely inside the frame, manipulating the horse's head and jaw.",
+    "hips_and_torso": "The dancer uses their torso to swing and rotate the large, skirted frame.",
+    "partnering": "The 'teaser' figure interacts with the hobby horse, leading and provoking its movements.",
+    "levels_jumps_turns": "The dancer performs sudden lunges, spins, and occasionally drops low to the ground.",
+    "costume_and_props": "A large, circular, skirted frame with a horse's head and snapping jaw; the 'teaser' carries a padded club.",
+    "cannot_infer": "The exact footwork is obscured by the costume's skirt; the dancer's body position inside the frame is not fully visible.",
+    "music_heard": {
+     "instruments": [
+      "drum"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "The hobby horse spins rapidly while the 'teaser' figure dances around it."
+     },
+     {
+      "start_s": 13,
+      "end_s": 18,
+      "what": "The hobby horse lunges forward and snaps its wooden jaws."
+     },
+     {
+      "start_s": 28,
+      "end_s": 33,
+      "what": "The hobby horse drops low to the ground, sweeping its skirt across the street."
+     },
+     {
+      "start_s": 47,
+      "end_s": 52,
+      "what": "The hobby horse performs a sudden, dramatic lunge towards the crowd."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -492,6 +546,6 @@
   "polished": false,
   "file": "episodes/hobby-horse.json"
  },
- "fingerprint": "eb0ce018e90ab1f5",
- "updated": "2026-12-15"
+ "fingerprint": "6028a9ae02876cfb",
+ "updated": "2026-12-16"
 }

@@ -1,13 +1,101 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "duration_minutes": "0",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Forming the base interlocked circle and maintaining tight arm links while rotating.",
+          "source": "https://en.wikipedia.org/wiki/Berd_(dance)"
+        },
+        {
+          "description": "Mounting the upper-tier dancers onto the shoulders of the base circle.",
+          "source": "https://en.wikipedia.org/wiki/Berd_(dance)"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "High physical stamina and upper-body/shoulder strength to support partner weight.",
+          "source": "https://en.wikipedia.org/wiki/Berd_(dance)"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Two concentric, stacked circles of dancers performing as a synchronized ensemble.",
+          "source": "https://en.wikipedia.org/wiki/Berd_(dance)"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Arms linked tightly between dancers in both the upper and lower circles",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "Two concentric or stacked circles forming a two-story rotating human wall",
+      "hips_and_torso": "Torso kept rigid and strong to support the upper level of dancers",
+      "levels_and_jumps": "Two vertical human levels; no jumps described in sources",
+      "partnering": "Stacking partnership where one dancer stands directly on another's shoulders",
+      "posture": "Upright, supporting weight on shoulders with arms linked tightly",
+      "signature_moves": [
+        {
+          "description": "A secondary ring of dancers stands on the shoulders of the base circle with tightly linked arms.",
+          "name": "Two-storey human wall"
+        }
+      ],
+      "tempo_feel": "Steady and controlled rotation under heavy load",
+      "what_to_avoid": "Avoid uncoordinated movement or weak arm grips that compromise structural balance."
+    },
+    "music_profile": {
+      "instruments": [
+        "zurna",
+        "dhol"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "martial",
+        "strong",
+        "dramatic",
+        "festive"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "Strong, martial rhythm",
+      "sound_description": "The music features the high-pitched double-reed timbre of the zurna played over the driving, martial percussion of the dhol drum, providing a steady cadence for the moving human tower.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Form a ground circle of dancers linking arms tightly",
+        "Mount upper-tier dancers onto the shoulders of the ground circle",
+        "Link upper-tier dancers tightly by arms to complete the second story",
+        "Rotate the entire double-layer circle steadily in synchronization"
+      ],
+      "formation": "Two-story human circle, with one ring standing on the shoulders of another, linked tightly by arms",
+      "level_notes": "Requires high strength, balance, and specialized training for safe execution of upper-tier mounting.",
+      "rhythm": "Strong martial rhythm provided by zurna and dhol"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "7afb50c50f2fafaa38f4a6248b1549bff812482ec5f52ac5574ddd4b6cc7036d",
+  "fingerprint": "9c55ed9c5ea235c38427ff6fb37abd86a8003399aeb3f85a4b97c622a3e94bb9",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +103,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork",
+      "music_structure: meter",
+      "interaction: feedback_rules",
+      "Investigate: What are the exact musical time signatures and tempos (BPM) used in traditional dhol and zurna accompaniment for Berd? Evidence needed: Ethnomusicological notation or studio audio recordings of Berd music."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +122,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What exact footwork patterns and step counts do the lower and upper dancers use during the rotation of the human fortress? Evidence needed: Analysis of video recordings of authentic performances by the Berd Dance Ensemble or Armenian State Dance Ensemble."
     ]
   },
   "id": "atlas:berd",
@@ -45,8 +134,27 @@
   ],
   "music_options": [],
   "name": "Berd",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "3c7d5975d04a6302",
+      "next_evidence": "Analysis of video recordings of authentic performances by the Berd Dance Ensemble or Armenian State Dance Ensemble.",
+      "question": "What exact footwork patterns and step counts do the lower and upper dancers use during the rotation of the human fortress?",
+      "source": "https://en.wikipedia.org/wiki/Berd_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Footwork details are missing from current text sources, preventing step-by-step movement instruction."
+    },
+    {
+      "domain": "research",
+      "id": "1e4a0d0c2abbbb69",
+      "next_evidence": "Ethnomusicological notation or studio audio recordings of Berd music.",
+      "question": "What are the exact musical time signatures and tempos (BPM) used in traditional dhol and zurna accompaniment for Berd?",
+      "source": "https://en.wikipedia.org/wiki/Berd_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Musical meter and tempo parameters are not fully documented in the provided text."
+    }
+  ],
+  "research_file": "research_results/berd.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +165,8 @@
   },
   "slug": "berd",
   "sources": [
-    "https://en.wikipedia.org/wiki/Armenian_dance",
-    "https://natakallam.com/blog/armenian-folk-dance/"
+    "https://en.wikipedia.org/wiki/Berd_(dance)",
+    "https://www.wikidata.org/wiki/Q4084043"
   ],
   "state": "researching",
   "video_evidence": []

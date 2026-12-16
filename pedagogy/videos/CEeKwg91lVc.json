@@ -5,112 +5,171 @@
  "title": "Beginner Ballet Class | Step-by-Step Barre 🩰 Classical Music",
  "channel": "Ballet with Kate",
  "viewer_ratio": 2.0,
- "analysed_at": "2026-11-06T18:56:13Z",
+ "analysed_at": "2026-12-16T21:47:43Z",
  "url": "https://www.youtube.com/watch?v=CEeKwg91lVc",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
  "status": "ok",
  "extraction": {
-  "teacher_style": "The teacher demonstrates exercises gracefully at the barre while providing calm, clear instructions. She breaks down combinations step-by-step before executing them with music.",
+  "teacher_style": "The teacher provides clear, concise instructions while demonstrating the movements herself. She maintains a calm, professional demeanor throughout the session.",
   "language": "English",
   "level": "beginner",
   "lesson_structure": [
    {
-    "t": "0:01",
-    "segment": "intro",
-    "note": "Introduction to the ballet class"
-   },
-   {
     "t": "0:09",
     "segment": "warmup",
-    "note": "Warm-up at the barre"
+    "note": "The teacher leads a warmup at the barre, focusing on demi-pointes and pliés."
+   },
+   {
+    "t": "1:01",
+    "segment": "breakdown",
+    "note": "The teacher breaks down a combination involving tendus and demi-rond de jambe."
    },
    {
     "t": "3:26",
     "segment": "breakdown",
-    "note": "Step-by-step breakdown of combination"
+    "note": "The teacher explains a combination step-by-step before performing it with music."
    },
    {
     "t": "5:21",
     "segment": "music_practice",
-    "note": "Practice combination with music"
+    "note": "The teacher performs the combination with music."
    }
   ],
-  "counting_scheme": "5-6-7-8",
+  "counting_scheme": "the teacher does not use a specific counting scheme, but rat",
   "cues": [
+   "Keep the spine tall",
+   "Feel the feet articulating through the floor",
    "Keep length in both sides of the waist",
-   "Keep the supporting leg strong and stable",
-   "Keep the spine long"
+   "Keep the supporting leg strong and stable"
   ],
-  "metaphors": [],
+  "metaphors": [
+   "The teacher uses the image of the knuckles of the toes being grounded on the floor."
+  ],
   "demonstration": {
    "angles": [
     "front",
     "side"
    ],
    "tempo_progression": [
-    "slow",
-    "full"
+    "slow"
    ],
    "repetitions_per_step": null
   },
-  "common_mistakes": [],
-  "safety": [],
+  "common_mistakes": [
+   "The teacher mentions keeping the knuckles of the toes grounded on the floor."
+  ],
+  "safety": [
+   "The teacher advises keeping the supporting leg strong and stable."
+  ],
   "steps_taught": [
    {
-    "name": "demi-plie",
-    "counts": "1-2",
-    "description": "Half bend of the knees keeping heels on the floor"
+    "name": "demi-point",
+    "counts": "none",
+    "description": "Rising onto the balls of the feet."
    },
    {
-    "name": "grand plie",
-    "counts": "1-4",
-    "description": "Full bend of the knees allowing heels to lift in certain positions"
+    "name": "plié",
+    "counts": "none",
+    "description": "Bending the knees."
    },
    {
     "name": "tendu",
-    "counts": "1-2",
-    "description": "Stretching the foot along the floor to a pointed position"
+    "counts": "none",
+    "description": "Stretching the leg along the floor."
+   },
+   {
+    "name": "grand plié",
+    "counts": "none",
+    "description": "A deep bend of the knees."
    },
    {
     "name": "port de bras",
-    "counts": "1-4",
-    "description": "Carriage of the arms and torso bending"
+    "counts": "none",
+    "description": "Arm movements."
    }
   ],
   "absorbability": {
    "what_works": [
-    "Clear visual demonstration",
-    "Step-by-step breakdown before music"
+    "The teacher's clear, step-by-step instructions and demonstrations make the lesson easy to follow."
    ],
    "what_hinders": [
-    "Lack of spoken counting during some exercises"
+    "The lack of a specific counting scheme might make it difficult for some students to keep time."
    ]
   },
   "quotes": [
    {
-    "t": "0:01",
-    "text": "Hello, I'm Kate."
+    "t": "0:20",
+    "text": "Feel the feet articulating through the floor."
    },
    {
-    "t": "0:04",
-    "text": "I'm happy to see you in my ballet class."
+    "t": "1:14",
+    "text": "Keep length in both sides of the waist."
    },
    {
     "t": "3:29",
     "text": "First, we will learn the combination step by step, and then we will do it with music."
-   }
-  ]
- },
- "identity": {
-  "version": 1,
-  "asked_at": "2026-11-30T03:55:38Z",
-  "readings": [
+   },
    {
-    "verdict": "this_dance",
-    "shows": "A beginner ballet barre class with step-by-step instructions.",
-    "why": "The video title, teacher's demonstration, and vocabulary like demi-plie and tendu clearly match classical ballet.",
-    "model": "gemini-3.5-flash-lite"
+    "t": "5:15",
+    "text": "Hold the balance."
    }
   ],
-  "verdict": "this_dance"
- }
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "teaching",
+    "observation": "The teacher stands at the barre and demonstrates the warmup exercises.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 10,
+    "end_s": 20,
+    "topic": "movement",
+    "observation": "The teacher demonstrates a plié while holding the barre.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 100,
+    "end_s": 110,
+    "topic": "movement",
+    "observation": "The teacher demonstrates a tendu to the front, side, and back.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 200,
+    "end_s": 210,
+    "topic": "movement",
+    "observation": "The teacher demonstrates a combination in second position.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 300,
+    "end_s": 310,
+    "topic": "movement",
+    "observation": "The teacher performs a forward fold at the barre.",
+    "viewpoint": "side",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher uses a combination of verbal instruction and visual demonstration to teach the movements."
+ },
+ "attempts": 2
 }

@@ -33,6 +33,30 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Berovka",
   "wikidata_qid": "Q4894655",
   "unesco": false,
+  "hero_video_youtube_id": "nIn7qWmlfnQ",
+  "video_stack": [
+   {
+    "youtube_id": "nIn7qWmlfnQ",
+    "role": "hero",
+    "title": "Berovka / Беровка",
+    "channel": "mungos80",
+    "hd": false
+   },
+   {
+    "youtube_id": "W3V-7bRMDnQ",
+    "role": "rendition",
+    "title": "BEROVKA ORO Macedonian Dance @ 2013 WESTWOOD CALIFORNIA FOLK DANCE COOP HALLOWEEN PARTY",
+    "channel": "Ira Weisburd",
+    "hd": true
+   },
+   {
+    "youtube_id": "LzyeFEg2NSM",
+    "role": "rendition",
+    "title": "Berovka, Nacedonia, Pece Atanasovski",
+    "channel": "Kolo Dragan",
+    "hd": false
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -60,6 +84,12 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-16T21:04:20Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "kolo"
   ]
@@ -263,7 +293,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -279,28 +309,66 @@
     "label": "two or more signature moves"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "nIn7qWmlfnQ",
+   "url": "https://www.youtube.com/watch?v=nIn7qWmlfnQ",
+   "analysed_on": "2026-12-16",
+   "observation": {
+    "setting": "Stage performance with a live band in the background, likely a professional folk ensemble.",
+    "dancers": "6 women, group.",
+    "formation_and_space": "Closed circle, moving counter-clockwise.",
+    "posture": "Upright torso, knees slightly bent, weight centered.",
+    "footwork": "Fast, rhythmic steps on the balls of the feet, including small hops and quick weight transfers.",
+    "arms_and_hands": "Hands held at shoulder height, linked with neighbors.",
+    "hips_and_torso": "Relatively still, with slight swaying due to the movement.",
+    "partnering": "Connected in a circle by holding hands.",
+    "levels_jumps_turns": "Small, frequent jumps on the balls of the feet.",
+    "costume_and_props": "Traditional Macedonian folk costumes with white headscarves, embroidered vests, and skirts.",
+    "cannot_infer": "Specific footwork details are obscured by the long-distance camera angle and the dancers' long skirts.",
+    "music_heard": {
+     "instruments": [
+      "Accordion",
+      "Clarinet",
+      "Guitar",
+      "Bass guitar"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "The group moves in a tight circle with quick, light steps on the balls of the feet, punctuated by small, rhythmic hops."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 8,
+  "gaps": 7,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/berovka.json"
  },
- "fingerprint": "9bd25e7dd4d9bf83",
- "updated": "2026-12-05"
+ "fingerprint": "bc0d755462db880e",
+ "updated": "2026-12-16"
 }

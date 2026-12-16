@@ -1,0 +1,132 @@
+{
+ "youtube_id": "dNJhXRWkNSs",
+ "slug": "mizmar",
+ "dance": "Mizmar",
+ "title": "مزمار يمني روعه مراقصه صنعاء لتعليم رقصه المزمار شاهد الفيديو",
+ "channel": "Koora Magical",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-16T21:43:18Z",
+ "url": "https://www.youtube.com/watch?v=dNJhXRWkNSs",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The video does not feature a formal teacher or instructional commentary. It is a raw, observational recording of a group performance.",
+  "language": "none",
+  "level": "mixed",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "other",
+    "note": "The video shows a group of men performing the Mizmar dance in a public space."
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [],
+  "absorbability": {
+   "what_works": [],
+   "what_hinders": [
+    "The video is a performance recording, not a tutorial, making it difficult to learn specific steps."
+   ]
+  },
+  "quotes": [],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "movement",
+    "observation": "A group of men in traditional clothing are dancing in two facing rows, holding sticks and moving in rhythm.",
+    "viewpoint": "front",
+    "cannot_infer": "The specific footwork is obscured by the clothing and the group movement.",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 30,
+    "end_s": 40,
+    "topic": "movement",
+    "observation": "Dancers are moving in a coordinated fashion, with some individuals twirling their sticks.",
+    "viewpoint": "front",
+    "cannot_infer": "The exact hand technique for twirling the sticks is not clearly visible.",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 110,
+    "end_s": 120,
+    "topic": "movement",
+    "observation": "The group is performing a rhythmic step while maintaining their formation.",
+    "viewpoint": "front",
+    "cannot_infer": "The weight distribution during the steps is unclear.",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 200,
+    "end_s": 210,
+    "topic": "movement",
+    "observation": "The dancers are moving in a circle, with some individuals stepping into the center.",
+    "viewpoint": "front",
+    "cannot_infer": "The transition between the row formation and the circle is fast and hard to follow.",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 300,
+    "end_s": 310,
+    "topic": "movement",
+    "observation": "The dancers are performing a series of jumps and steps in unison.",
+    "viewpoint": "front",
+    "cannot_infer": "The timing of the jumps relative to the drum beats is not explicitly clear.",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 400,
+    "end_s": 410,
+    "topic": "movement",
+    "observation": "The group is performing a synchronized movement with their sticks.",
+    "viewpoint": "front",
+    "cannot_infer": "The specific grip on the sticks is not visible.",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The video relies entirely on observational learning, with no verbal instruction or breakdown of the steps."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-16T22:06:31Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a group of men performing a traditional dance, but there is no instructional breakdown or teaching of steps.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts"
+ }
+}

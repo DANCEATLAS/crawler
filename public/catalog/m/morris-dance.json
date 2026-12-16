@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 10,
-  "missing": 19
+  "one_witness": 14,
+  "missing": 15
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -59,7 +59,13 @@
    ]
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to three or six",
+   "witnesses": [
+    "the teacher John Sweeney, in a filmed lesson"
+   ],
+   "count": 3,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -72,7 +78,42 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Double Step",
+     "counts": "1-2-3-hop",
+     "teacher": "John Sweeney",
+     "lesson": "mINwlMSJhB0"
+    },
+    {
+     "step": "Single Step",
+     "counts": "1-hop, 2-hop",
+     "teacher": "John Sweeney",
+     "lesson": "mINwlMSJhB0"
+    },
+    {
+     "step": "Feet-Together-Jump",
+     "counts": "1",
+     "teacher": "John Sweeney",
+     "lesson": "mINwlMSJhB0"
+    },
+    {
+     "step": "Caper",
+     "counts": "1",
+     "teacher": "John Sweeney",
+     "lesson": "mINwlMSJhB0"
+    },
+    {
+     "step": "Double Caper",
+     "counts": "caper-hop, caper-hop",
+     "teacher": "John Sweeney",
+     "lesson": "mINwlMSJhB0"
+    }
+   ],
+   "witnesses": [
+    "the teacher John Sweeney, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -154,13 +195,39 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "1-2-3-hop",
+     "teachers": 1
+    },
+    {
+     "call": "1-hop, 2-hop",
+     "teachers": 1
+    },
+    {
+     "call": "Keep moving forwards",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
   },
   "what_goes_wrong_with_the_music": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "says": "Letting one of the legs trail behind when travelling",
+     "teacher": "John Sweeney"
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   }
  },
  "judgement": {
@@ -178,5 +245,5 @@
   "the_tradition_is_named": "United Kingdom, Western Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-10"
+ "updated": "2026-12-16"
 }

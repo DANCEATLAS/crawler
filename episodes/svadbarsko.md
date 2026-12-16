@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-16 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A respected village elder from Veles who emphasizes gravity and community over individual flair.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Weight of the Wedding
 NARRATION: This is Svadbarsko. 20th century (documented 1977).
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (o3jqPSGeBIs)
 ON SCREEN: Title card: Svadbarsko · North Macedonia · 20th century (documented 1977)
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: The dance is performed exclusively by men.
 NARRATION: The participants arrange themselves in a half-circle formation.
 NARRATION: The primary connection is the shoulder hold, where each dancer places his hands on the shoulders of the neighbors.
 NARRATION: Watch for Whole-foot step.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (o3jqPSGeBIs)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: A half-circle formation.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -321,7 +321,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'o3jqPSGeBIs', 'checked_by_vision_model': False, 'title': 'Svadbarsko Zaramo - Boys from Buf'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Dust rising slightly from flat-footed steps, The horizontal line of arms across shoulders, Serious, focused expressions of the men
@@ -331,9 +331,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 339 tutorial(s) of the folk-circle family studied · videos studied: 339
+Source: 364 tutorial(s) of the folk-circle family studied · videos studied: 364
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; let's go; step kick step kick; putar; hop back; un dos tres; 1 2 3 4 5 6; step together step
+Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; 1 2 3 4 5 6; step kick step kick; hop back; un dos tres; let's go; putar; adentro
 
 Sources (2): https://en.wikipedia.org/wiki/Svadbarsko; https://www.wikidata.org/wiki/Q7651588

@@ -1,6 +1,6 @@
 # Joropo — episode pack
 
-*Status: draft · built 2026-12-12 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed reference footage
 
@@ -81,7 +81,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Valsiao: A sliding waltz step performed in a closed embrace.
 NARRATION: Escobillao: A sweeping motion where the woman slides her feet back and forth as if brushing the floor.
-NARRATION: Count it: ta-tan-tan-tan-tan-tan.
+NARRATION: Count it: 1-2-3-1-2-3-4-5-6.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -110,7 +110,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: ta-tan-tan-tan-tan-tan. The meter is 3/4 and 6/8.
+NARRATION: Count: 1-2-3-1-2-3-4-5-6. The meter is 3/4 and 6/8.
 NARRATION: Rhythm pattern: Hemiola or sesquiáltero (3 against 2).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -125,7 +125,7 @@ NARRATION: Drill: Sliding the feet in 3/4 time without lifting them.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: ta-tan-tan-tan-tan-tan · repetitions: 3
+COUNTS: 1-2-3-1-2-3-4-5-6 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Zapateo: Vigorous rhythmic stomping performed by the man in response to the harp's flourish.
@@ -133,7 +133,7 @@ NARRATION: Step 4: Hand Turns: Coordinated turns while maintaining the couple's 
 NARRATION: Drill: Maintaining the waltz embrace while moving in a circle.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: ta-tan-tan-tan-tan-tan · repetitions: 3
+COUNTS: 1-2-3-1-2-3-4-5-6 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -146,6 +146,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lifting the feet too high during the valsiao; avoid losing the 3-against-2 rhythmic tension.
+NARRATION: Teachers of this dance warn against: the teacher notes that the girl should start by dragging with her right foot, just like the man
 NARRATION: Teachers of this dance warn against: las niñas van a botar el escobillado hacia arriba
 NARRATION: Teachers of this dance warn against: algunas academias marcan hacia adentro el pie
 ON SCREEN: Side-by-side: source-supported correction
@@ -154,7 +155,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the escobillao (sweeping) and zapateo (tapping) while seated, focusing on ankle mobility. · For children: The 'Horse Gallop' game: children must match their zapateo to the speed of the 'horse' (the music). (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: ta-tan-tan-tan-tan-tan.
+NARRATION: Count-in: 1-2-3-1-2-3-4-5-6.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 152 bpm
@@ -185,7 +186,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: ta-tan-tan-tan-tan-tan. The meter is 3/4 and 6/8.
+NARRATION: Count: 1-2-3-1-2-3-4-5-6. The meter is 3/4 and 6/8.
 NARRATION: Rhythm pattern: Hemiola or sesquiáltero (3 against 2).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -199,7 +200,7 @@ NARRATION: Drill: Women: Practice the 'brushing' motion with extended legs.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: ta-tan-tan-tan-tan-tan · repetitions: 3
+COUNTS: 1-2-3-1-2-3-4-5-6 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Zapateo: Vigorous rhythmic stomping performed by the man in response to the harp's flourish.
@@ -210,7 +211,7 @@ NARRATION: Drill: Men: Simple rhythmic stomps (1-2-3) mimicking the harp.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: ta-tan-tan-tan-tan-tan · repetitions: 3
+COUNTS: 1-2-3-1-2-3-4-5-6 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -223,6 +224,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lifting the feet too high during the valsiao; avoid losing the 3-against-2 rhythmic tension.
+NARRATION: Teachers of this dance warn against: the teacher notes that the girl should start by dragging with her right foot, just like the man
 NARRATION: Teachers of this dance warn against: las niñas van a botar el escobillado hacia arriba
 NARRATION: Teachers of this dance warn against: algunas academias marcan hacia adentro el pie
 ON SCREEN: Side-by-side: source-supported correction
@@ -231,7 +233,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the escobillao (sweeping) and zapateo (tapping) while seated, focusing on ankle mobility. · For children: The 'Horse Gallop' game: children must match their zapateo to the speed of the 'horse' (the music). (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: ta-tan-tan-tan-tan-tan.
+NARRATION: Count-in: 1-2-3-1-2-3-4-5-6.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples move in a circular path (waltz turns) or stay in place for footwork displays.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 152 bpm
@@ -262,7 +264,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: ta-tan-tan-tan-tan-tan. The meter is 3/4 and 6/8.
+NARRATION: Count: 1-2-3-1-2-3-4-5-6. The meter is 3/4 and 6/8.
 NARRATION: Rhythm pattern: Hemiola or sesquiáltero (3 against 2).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -276,7 +278,7 @@ NARRATION: Drill: Executing the zapateo at 192 bpm.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: ta-tan-tan-tan-tan-tan · repetitions: 3
+COUNTS: 1-2-3-1-2-3-4-5-6 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Zapateo: The man stomps his feet in rapid succession, imitating a horse's gallop.
@@ -285,7 +287,7 @@ NARRATION: Drill: Coordinating complex hand turns during the escobillao.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: ta-tan-tan-tan-tan-tan · repetitions: 3
+COUNTS: 1-2-3-1-2-3-4-5-6 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -298,6 +300,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lifting the feet too high during the valsiao; avoid losing the 3-against-2 rhythmic tension.
+NARRATION: Teachers of this dance warn against: the teacher notes that the girl should start by dragging with her right foot, just like the man
 NARRATION: Teachers of this dance warn against: las niñas van a botar el escobillado hacia arriba
 NARRATION: Teachers of this dance warn against: algunas academias marcan hacia adentro el pie
 ON SCREEN: Side-by-side: source-supported correction
@@ -306,7 +309,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the escobillao (sweeping) and zapateo (tapping) while seated, focusing on ankle mobility. · For children: The 'Horse Gallop' game: children must match their zapateo to the speed of the 'horse' (the music). (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: ta-tan-tan-tan-tan-tan.
+NARRATION: Count-in: 1-2-3-1-2-3-4-5-6.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples move in a circular path (waltz turns) or stay in place for footwork displays.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 152 bpm
@@ -345,10 +348,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: ta-tan-tan-tan-tan-tan
-Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full
-Cues: hay que cantarlo tocarlo y aplicarlo; siempre en punta de pies; debe sonar
-Common mistakes the studied teachers name: las niñas van a botar el escobillado hacia arriba; algunas academias marcan hacia adentro el pie
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 1-2-3-1-2-3-4-5-6
+Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full
+Cues: arrastro; marco; hay que cantarlo tocarlo y aplicarlo; siempre en punta de pies; debe sonar
+Common mistakes the studied teachers name: the teacher notes that the girl should start by dragging with her right foot, just like the man; las niñas van a botar el escobillado hacia arriba; algunas academias marcan hacia adentro el pie
 
 Sources (7): https://en.wikipedia.org/wiki/Joropo; https://www.wikidata.org/wiki/Q1202208; https://es.wikipedia.org/wiki/Joropo; https://fr.wikipedia.org/wiki/Joropo; https://de.wikipedia.org/wiki/Joropo; https://it.wikipedia.org/wiki/Joropo; https://ich.unesco.org/en/RL/02092

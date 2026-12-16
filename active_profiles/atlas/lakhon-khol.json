@@ -1,13 +1,54 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Pin Peat orchestra"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "ritual",
+        "classical",
+        "dramatic"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Played by a classical Pin Peat orchestra alongside storytellers reciting episodes of the Reamker.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "melodious recitation by storytellers"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "7d7956ada63f28c18f857b3070a85ca8f804e4726d5927875a4f54e27397576e",
+  "fingerprint": "adfe0b64aa1ea6f07630bab6751bfa4d8d0974cb7c88c7910ec9ef7be57de9b0",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +56,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
       "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the exact step counts and body postures associated with each of the four character types? Evidence needed: Field manuals or training curricula from the University of Fine Arts in Phnom Penh."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +86,18 @@
   ],
   "music_options": [],
   "name": "Lakhon Khol",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "40ed5f86ef10a2e7",
+      "next_evidence": "Field manuals or training curricula from the University of Fine Arts in Phnom Penh.",
+      "question": "What are the exact step counts and body postures associated with each of the four character types?",
+      "source": "https://en.wikipedia.org/wiki/Lakhon_Khol",
+      "status": "candidate_unreviewed",
+      "why_needed": "Current documentation lists character categories and general history but lacks granular choreography instructions."
+    }
+  ],
+  "research_file": "research_results/lakhon-khol.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +108,9 @@
   },
   "slug": "lakhon-khol",
   "sources": [
-    "https://ich.unesco.org/en/USL/lkhon-khol-wat-svay-andet-01374",
-    "https://en.wikipedia.org/wiki/Dance_in_Cambodia"
+    "https://en.wikipedia.org/wiki/Lakhon_Khol",
+    "https://www.wikidata.org/wiki/Q61132934"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

@@ -340,7 +340,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-1-2 / 7-y-1-2
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
-Cues: flexin de rodillas; movimiento de cadera; lado lado; pasitos pasitos; se baila con la punta del pie; sacudir; el quiebre; flat-footed; beat-step; even it out; move forward; move back
-Common mistakes the studied teachers name: exagerar el movimiento de cadera; llevar todo el peso del cuerpo; moverse demasiado arriba; doing circular hip movements instead of side-to-side; keeping hands stiff instead of moving naturally; dancing on tiptoes instead of flat-footed
+Cues: flexin de rodillas; movimiento de cadera; lado lado; pasitos pasitos; flat-footed; beat-step; even it out; move forward; move back; se baila con la punta del pie; sacudir; el quiebre
+Common mistakes the studied teachers name: exagerar el movimiento de cadera; llevar todo el peso del cuerpo; moverse demasiado arriba; dancing on tiptoes instead of flat-footed; doing circular hip movements instead of side-to-side; keeping hands stiff instead of moving naturally
 
 Sources (5): https://en.wikipedia.org/wiki/Punta; https://www.wikidata.org/wiki/Q283405; https://es.wikipedia.org/wiki/Punta_(música); https://fr.wikipedia.org/wiki/Punta_(musique); https://de.wikipedia.org/wiki/Punta

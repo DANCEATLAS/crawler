@@ -30,10 +30,117 @@
    "outside_the_stretch": 0,
    "limits": "This stretch does not show the long-term process of how these movements are refined or integrated into a full performance.",
    "on": "2026-12-16"
+  },
+  {
+   "start": 0,
+   "end": 254,
+   "status": "read",
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 6,
+   "outside_the_stretch": 0,
+   "limits": "The stretch does not show full step-by-step physical conditioning routines or long rehearsal sessions in detail.",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "said elsewhere",
+    "invented"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-16"
   }
  ],
- "moves": [],
+ "moves": [
+  {
+   "t": "1:02",
+   "who": "Polly Bennett",
+   "kind": "studying_the_mover",
+   "says": "She investigates where the person is from, their upbringing, and what was in their body to understand what gets elevated on stage.",
+   "cue": "",
+   "case": "Elvis",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "2:04",
+   "who": "Polly Bennett",
+   "kind": "other",
+   "says": "She has actors walk across the room to get the specific swagger or strut of the character.",
+   "cue": "scuffing your feet",
+   "case": "Bohemian Rhapsody",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "2:25",
+   "who": "Polly Bennett",
+   "kind": "image_or_cue",
+   "says": "She uses the imagery of crowds looking at the character from different layers to teach actors how to handle attention.",
+   "cue": "everyone's looking at you",
+   "case": "The Crown",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "2:36",
+   "who": "Polly Bennett",
+   "kind": "where_it_starts",
+   "says": "She establishes that signature movements start from the knees rather than the hips.",
+   "cue": "",
+   "case": "Elvis",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "2:41",
+   "who": "Polly Bennett",
+   "kind": "image_or_cue",
+   "says": "She has performers separate their feet and turn their knees in using an imagery prompt to find the dance posture.",
+   "cue": "little mosquito on the back of your leg",
+   "case": "Elvis",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "3:21",
+   "who": "Savannah Guthrie",
+   "kind": "no_dance_background",
+   "says": "She describes taking an actor outside onto a busy street to stride and hold their arm up in the air to overcome inhibitions.",
+   "cue": "strut down Oxford Street holding your arm in the air",
+   "case": "Bohemian Rhapsody",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  }
+ ],
  "tries": {
   "0": 0
- }
+ },
+ "read_to": 254,
+ "speakers": [
+  {
+   "name": "Polly Bennett",
+   "role": "movement coach"
+  },
+  {
+   "name": "Austin Butler",
+   "role": "actor"
+  },
+  {
+   "name": "Savannah Guthrie",
+   "role": "host"
+  },
+  {
+   "name": "Al Roker",
+   "role": "host"
+  }
+ ],
+ "people_of_the_craft": [
+  "Polly Bennett"
+ ]
 }

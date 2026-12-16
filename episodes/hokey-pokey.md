@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Hokey Pokey: More Than Just a Party Trick
 NARRATION: This is Hokey Pokey. 19th century to present.
-ON SCREEN: Hero video, first 10 seconds (CMHU2RxFgD4)
+ON SCREEN: Hero video, first 10 seconds (JU-CPcadgsQ)
 ON SCREEN: Title card: Hokey Pokey · United Kingdom · 19th century to present
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: Participants stand in a circle.
 NARRATION: On the instruction of a specific body part, they move it into the center and then out.
 NARRATION: The body part is shaken, followed by a full-body turn.
 NARRATION: Watch for The Shake, The Turn.
-ON SCREEN: Hero video full screen, 30–45 s (CMHU2RxFgD4)
+ON SCREEN: Hero video full screen, 30–45 s (JU-CPcadgsQ)
 ON SCREEN: Captions name each signature move as it appears
 MUSIC: diegetic (the video's own sound), underscore under narration
 
@@ -316,7 +316,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'CMHU2RxFgD4', 'checked_by_vision_model': False, 'title': 'Hokey Pokey (1953 Original - Jo Ann Greer) MR DICKIE BOWS DANCE SCHOOL (ROSE) NEW YEARS EVE 2018'}
+Hero video: {'youtube_id': 'JU-CPcadgsQ', 'checked_by_vision_model': False, 'title': 'Dancing the Hokey Pokey With Sophie From United Kingdom BabyTV '}
 Images: 1 licensed — Bryan Ledgard / Wikimedia Commons / CC BY 2.0 (CC BY 2.0)
 Footage: Drew's Famous Step By Step Party Dances [Full VHS] — https://archive.org/details/drews-famous-step-by-step-party-dances-full-vhs; Pocoyo Dance The Hokey Cokey From The Adventures Of Gracie Lou — https://archive.org/details/pocoyo-dance-the-hokey-cokey-from-the-adventures-of-gracie-lou
 Motifs: Vintage sheet music, Circle of dancers, Archival footage of 1940s dance halls
@@ -326,9 +326,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 339 tutorial(s) of the folk-circle family studied · videos studied: 339
+Source: 364 tutorial(s) of the folk-circle family studied · videos studied: 364
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; let's go; step kick step kick; putar; hop back; un dos tres; 1 2 3 4 5 6; step together step
+Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; 1 2 3 4 5 6; step kick step kick; hop back; un dos tres; let's go; putar; adentro
 
 Sources (3): https://en.wikipedia.org/wiki/Hokey_Cokey; https://www.wikidata.org/wiki/Q3643110; https://it.wikipedia.org/wiki/Hokey_Pokey_(danza)

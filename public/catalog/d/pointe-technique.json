@@ -576,6 +576,119 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "hMcXXGL5--s",
+   "url": "https://www.youtube.com/watch?v=hMcXXGL5--s",
+   "title": "| POINTE WORK TIPS |",
+   "channel": "Claudia Dean World",
+   "analysed_on": "2026-12-16",
+   "level": "intermediate",
+   "language": "English",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:21",
+     "seconds": 21,
+     "segment": "intro",
+     "note": "The teacher introduces herself and the student, and explains the purpose of the tutorial."
+    },
+    {
+     "t": "1:20",
+     "seconds": 80,
+     "segment": "breakdown",
+     "note": "The teacher introduces the first exercise using a TheraBand."
+    },
+    {
+     "t": "3:10",
+     "seconds": 190,
+     "segment": "slow_practice",
+     "note": "The teacher guides the student through the first exercise, focusing on calf raises with resistance."
+    },
+    {
+     "t": "5:06",
+     "seconds": 306,
+     "segment": "breakdown",
+     "note": "The teacher explains the second exercise, focusing on proper relevé technique in first position."
+    },
+    {
+     "t": "7:54",
+     "seconds": 474,
+     "segment": "music_practice",
+     "note": "The student performs the second exercise with music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Calf raises with TheraBand",
+     "counts": "1-2-3",
+     "description": "Calf raises with resistance to strengthen ankles and calves."
+    },
+    {
+     "name": "Relevé in first position",
+     "counts": "1-2-3",
+     "description": "Rising onto the tips of the toes in first position with a focus on smooth, controlled movement."
+    }
+   ],
+   "cues": [
+    "Slide up",
+    "Resist and squeeze",
+    "Don't squash the grape"
+   ],
+   "images": [
+    "Imagine there's a grape underneath your heel"
+   ],
+   "common_mistakes": [
+    "Jumping onto pointe instead of sliding up",
+    "Heels hitting the floor too hard"
+   ],
+   "safety": [
+    "Ensure the barre or support is secure"
+   ],
+   "teacher_style": "The teacher is encouraging and provides clear, step-by-step instructions. She uses a combination of verbal cues and physical demonstrations to ensure the student understands the technique.",
+   "distinctive_method": "The teacher uses a TheraBand to provide resistance for calf raises, which is a specific and effective way to build strength for pointe work.",
+   "what_works": [
+    "Clear verbal cues",
+    "Visual demonstrations",
+    "Focus on common mistakes"
+   ],
+   "what_hinders": [
+    "None identified"
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The student performs a series of ballet movements on pointe, including turns and extensions.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 120,
+     "end_s": 130,
+     "topic": "teaching",
+     "observation": "The teacher holds a TheraBand and explains its use for the upcoming exercise.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 310,
+     "end_s": 320,
+     "topic": "movement",
+     "observation": "The student performs calf raises while the teacher observes and provides feedback.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "episodes": {
@@ -587,6 +700,6 @@
   "polished": false,
   "file": "episodes/pointe-technique.json"
  },
- "fingerprint": "564066d411024d4a",
- "updated": "2026-12-11"
+ "fingerprint": "757fe0178e2123fa",
+ "updated": "2026-12-16"
 }

@@ -2,7 +2,7 @@
  "slug": "lezginka",
  "name": "Lezginka",
  "pack_version": "e2",
- "built_at": "2026-12-02T09:33:42Z",
+ "built_at": "2026-12-16T22:32:06Z",
  "researched_at": "2026-12-02T07:51:03Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -822,28 +822,37 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3-4 / 1-and-2-and",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, side",
+   "views used by most teachers: front, side, mirror",
    "tempo progression: slow → full",
    "repetitions per step: about 4"
   ],
   "cues": [
    "fix them",
    "keep your fingers like this",
-   "fix your posture"
+   "fix your posture",
+   "bend your knees",
+   "keep your back straight",
+   "pull your stomach in",
+   "keep your shoulders down"
   ],
   "common_mistakes": [
    "dropping or not fixing the fingers",
    "moving shoulders, neck, and head instead of isolating the upper body",
-   "moving arms too fast or bouncing around"
+   "moving arms too fast or bouncing around",
+   "not bending the knees",
+   "taking steps that are too large",
+   "leaning the head forward",
+   "placing the point too far forward or backward"
   ],
   "segment_order": [
    "intro",
    "breakdown",
+   "context",
    "layering",
    "music_practice"
   ],
@@ -857,6 +866,16 @@
     "name": "Arm Port de Bras",
     "counts": "1-2-3-4",
     "description": "Soft fluid arm and elbow movement leading the hands"
+   },
+   {
+    "name": "Basic step",
+    "counts": "1-2",
+    "description": "A simple step where you step with the right foot and then the left."
+   },
+   {
+    "name": "Step-point",
+    "counts": "1-2",
+    "description": "A step followed by a point with the other foot."
    }
   ]
  },
@@ -874,6 +893,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "d5b781c640fbaa4897c66cde886e8e53e7231be472317a3ff26d51901314f1b9",
+ "input_fingerprint": "da994d618e229f83b487165c8e7f5bd61cd5795009cb35d1240f4c004bdc86b0",
  "hero_checked": "pass"
 }
