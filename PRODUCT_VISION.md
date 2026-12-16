@@ -18,6 +18,14 @@ Two messages that morning, in Hebrew (translated, a little shortened). The short
 
 **10:22.** "And of course everything I have told you here now has to enter the AI's ledger, where we work; it has to appear there comprehensively. Every insight I gave here that you see as important to the solution we offer must go in, so that every platform that works on top of this vision understands it completely: what we are doing is the vision, and it is a much bigger vision than being an online dance workshop, as you understand."
 
+**12:52, the same day** (translated). "I want to believe that you are working on this in an absolute way, that you understand the vision in an absolute way, and that as a result you know how to bring all the parts that made up the product. That is my hope, and that there will in fact be less need for me, and that you will understand completely where this product has to develop in the knowledge about the dances and about everything around the culture, and how to teach the dance. All of this is of course tied to understanding the user, which means how to begin the interaction, how to drive an interaction, and it means following all the technologies that develop in this field of behaviour with AI, natural behaviour, making a natural contact with AI.
+
+"And of course to go on updating this vision, so that it is clear that the product is a tool that is meant to produce a kind of layer that will insulate the harmful effects of AI, in that people will be able to go through something that is exciting and creates a kind of longing to come back and use it, yet that same process also develops their muscles, their neurology, and produces positive moods, and in the end also a feeling of community and of sharing with other people, and self-confidence and self-love of course: that is the derivative of this whole process.
+
+"So my wish is to understand that you are in a process of architecture, of recruiting all the existing resources, and all the time researching what exists, what is renewed, how the process can be improved, without us talking about it and without my asking you questions about what is missing and what is not. We have the checklist and we have the vision, and every time we talk you go back there, read it in full, and know how to infer, in a way that improves every time because your abilities improve, how the vision can be brought closer to the product."
+
+(What this asked of the work is at the head of `LEDGER.md`: points 9 and 10, rule 19, open item 47. His words "muscles" and "neurology" are claims: the studies read that day are of older adults in classes.)
+
 ## Owner update — 13 December 2026: the stage of the launch; the checklist; how an answer is given
 
 Three messages that day. The first (10:31, in English: the red team, the three levels, the person) is recorded under 7 December below. The two that followed, in Hebrew (translated, a little shortened):
