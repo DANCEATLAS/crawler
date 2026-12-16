@@ -1,6 +1,6 @@
 {
  "youtube_id": "F4BJst5d9Ac",
- "version": 1,
+ "version": 2,
  "title": "10 Mins Easy Weight Loss Zumba Dance Workout For Beginners At Home🔥Best Home Workout For Weight Loss",
  "channel": "Get Fit With Natasha Mohan",
  "seconds": 625,
@@ -14,18 +14,13 @@
   {
    "start": 0,
    "end": 625,
-   "status": "no reader",
-   "on": "2026-12-15"
-  },
-  {
-   "start": 0,
-   "end": 625,
    "status": "read",
+   "without_the_learner_named": 0,
    "reader": "gemini-3.5-flash-lite",
-   "proposed": 5,
+   "proposed": 3,
    "outside_the_stretch": 0,
-   "limits": "This stretch does not show any modifications for injuries or alternative seated options during the workout.",
-   "made_for": "Beginners at home wanting weight loss through easy zumba with no jumping",
+   "limits": "This stretch shows a continuous Zumba dance workout for beginners without any pauses or breaks.",
+   "made_for": "beginners",
    "checker": "gemini-3.1-flash-lite",
    "controls": [
     "said elsewhere",
@@ -33,28 +28,18 @@
    ],
    "not_said": 0,
    "said_otherwise": 0,
+   "said_to_anyone": 0,
    "on": "2026-12-16"
   }
  ],
  "moves": [
   {
-   "t": "0:01",
+   "t": "0:12",
    "who": "",
    "kind": "who_it_is_for",
-   "says": "The teacher states this zumba dance workout is specifically for beginners who can do it anywhere in their home with just four feet of space.",
-   "cue": "for beginners",
-   "case": "beginners at home",
-   "reader": "gemini-3.5-flash-lite",
-   "checker": "gemini-3.1-flash-lite",
-   "stretch": 0
-  },
-  {
-   "t": "0:13",
-   "who": "",
-   "kind": "because_of_who",
-   "says": "The teacher highlights that there is no jumping and the workout lasts only ten minutes, keeping it accessible for beginners.",
-   "cue": "no jumping so easy only ten minutes",
-   "case": "beginners",
+   "says": "The teacher states that all you need is a four-feet space and no jumping to begin.",
+   "cue": "no jumping",
+   "case": "only need is a four feet space",
    "reader": "gemini-3.5-flash-lite",
    "checker": "gemini-3.1-flash-lite",
    "stretch": 0
@@ -63,20 +48,9 @@
    "t": "0:24",
    "who": "",
    "kind": "when_it_is_hard",
-   "says": "If the steps feel too complicated and the learner cannot catch on, they are instructed to stay in one position and keep moving because the only rule is no stopping.",
+   "says": "The teacher offers an alternative option: if the steps are too complicated and you cannot catch on, stay in one position and keep moving because the only rule for Zumba is no stopping.",
    "cue": "stay in one position",
-   "case": "if you feel the steps are too complicated",
-   "reader": "gemini-3.5-flash-lite",
-   "checker": "gemini-3.1-flash-lite",
-   "stretch": 0
-  },
-  {
-   "t": "0:32",
-   "who": "",
-   "kind": "safety",
-   "says": "The teacher establishes the only rule for zumba is no stopping, requiring learners to keep moving continuously.",
-   "cue": "no stopping",
-   "case": "",
+   "case": "if the steps are too complicated",
    "reader": "gemini-3.5-flash-lite",
    "checker": "gemini-3.1-flash-lite",
    "stretch": 0
@@ -85,19 +59,17 @@
    "t": "0:38",
    "who": "",
    "kind": "about_them",
-   "says": "The teacher encourages learners not to worry, promising that in three days' time they will be doing it better than her.",
+   "says": "The teacher encourages the learners by promising that in three days' time they will be doing it better than her.",
    "cue": "you will be doing it better than me",
-   "case": "",
+   "case": "in three days time",
    "reader": "gemini-3.5-flash-lite",
    "checker": "gemini-3.1-flash-lite",
    "stretch": 0
   }
  ],
- "tries": {
-  "0": 0
- },
+ "tries": {},
  "read_to": 625,
  "speakers": [],
  "people_of_the_craft": [],
- "made_for": "Beginners at home wanting weight loss through easy zumba with no jumping"
+ "made_for": "beginners"
 }

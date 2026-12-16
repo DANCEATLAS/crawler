@@ -1,14 +1,14 @@
 {
  "contract": "da_machine_v1",
- "generated_at": "2026-12-15T07:52:17Z",
+ "generated_at": "2026-12-16T04:04:49Z",
  "last_night": {
   "date": "2026-12-15",
   "started": "2026-12-15T06:47:44Z",
-  "finished": "2026-12-15T07:52:15Z",
-  "minutes": 65,
-  "questions": 364,
-  "unanswered": 24,
-  "stages": 19,
+  "finished": "2026-12-15T07:54:40Z",
+  "minutes": 67,
+  "questions": 367,
+  "unanswered": 27,
+  "stages": 37,
   "errors": [],
   "trouble": [
    "research: model trouble: waited_seconds 135, overloaded 14, unusable_answer 8, day_quota_used_up 5, model_gone 2, timeout_or_network 1",
@@ -24,13 +24,6 @@
   ]
  },
  "nights": [
-  {
-   "date": "2026-12-03",
-   "minutes": 180,
-   "questions": 414,
-   "unanswered": 16,
-   "errors": 0
-  },
   {
    "date": "2026-12-04",
    "minutes": 189,
@@ -110,9 +103,9 @@
   },
   {
    "date": "2026-12-15",
-   "minutes": 65,
-   "questions": 364,
-   "unanswered": 24,
+   "minutes": 67,
+   "questions": 367,
+   "unanswered": 27,
    "errors": 0
   }
  ],
@@ -861,45 +854,52 @@
   "verified_at": "2026-12-13"
  },
  "study": {
-  "topics": 112,
+  "topics": 133,
   "topics_read": 95,
   "first": {
-   "topics": 46,
+   "topics": 67,
    "read": 36
   },
-  "papers_read": 58,
-  "lessons_studied": 310,
-  "teachers_studied": 290,
-  "findings_checked": 441,
+  "next": [
+   "finding_what_a_person_likes_by_showing",
+   "signs_of_interest_in_a_person",
+   "reading_a_feeling_from_a_face",
+   "the_smallest_reactions",
+   "reading_a_feeling_from_a_voice",
+   "rapport_with_a_figure_on_a_screen"
+  ],
+  "papers_read": 62,
+  "lessons_studied": 320,
+  "teachers_studied": 299,
+  "findings_checked": 450,
   "practices": 43,
   "practices_in_dna": 38
  },
  "last_crawl": {
-  "at": "2026-12-15T05:52:15Z",
+  "at": "2026-12-16T03:56:42Z",
   "hero": {
-   "to_try": 90,
-   "tried": 90,
-   "found": 57,
+   "to_try": 78,
+   "tried": 78,
+   "found": 50,
    "once_more_under_the_new_search": 40,
-   "still_waiting_for_it": 230,
-   "looked_for_with_a_name_in_its_own_language": 17,
-   "found_as_a_small_film": 30,
+   "still_waiting_for_it": 178,
+   "looked_for_with_a_name_in_its_own_language": 37,
+   "found_as_a_small_film": 25,
    "videos_left_out_by_reason": {
-    "its title and description do not name the dance": 937,
-    "fewer than 5 likes": 41,
-    "few likes or no comments, and its title does not name the dance": 36,
-    "few likes for its views": 23,
-    "a music video, a song or a film": 42,
-    "may not be shown inside a page": 1,
-    "too short or too long": 1
+    "its title and description do not name the dance": 745,
+    "few likes for its views": 21,
+    "a music video, a song or a film": 137,
+    "fewer than 5 likes": 37,
+    "few likes or no comments, and its title does not name the dance": 22,
+    "too short or too long": 8
    }
   },
   "lessons": {
-   "due": 32,
-   "looked_at": 32,
-   "found": 9,
-   "second_looks": 2,
-   "one_more_lesson": 7,
+   "due": 11,
+   "looked_at": 11,
+   "found": 8,
+   "second_looks": 9,
+   "one_more_lesson": 1,
    "without_a_wider_articles_names": 0
   },
   "viral": {

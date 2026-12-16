@@ -1,6 +1,6 @@
 {
  "youtube_id": "55ZnsTGQ9rE",
- "version": 1,
+ "version": 2,
  "title": "1 simple tip to make your dancing look less awkward",
  "channel": "Beyond The Moves",
  "seconds": 888,
@@ -14,18 +14,24 @@
   {
    "start": 0,
    "end": 600,
-   "status": "no second reader",
-   "reader": "gemini-3.1-flash-lite",
-   "proposed": 3,
+   "status": "the checker failed the control: said elsewhere",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 1,
    "outside_the_stretch": 0,
-   "limits": "This stretch does not show the teacher providing specific, step-by-step instructions for the learners to follow.",
-   "made_for": "any dancers at any level",
+   "limits": "The stretch does not include physical demonstrations of beginner footwork drills.",
+   "made_for": "any dancers at any levels",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "said elsewhere",
+    "invented"
+   ],
    "on": "2026-12-16"
   }
  ],
  "moves": [],
  "tries": {
-  "0": 0
+  "0": 1
  },
- "made_for": "any dancers at any level"
+ "made_for": "any dancers at any levels"
 }

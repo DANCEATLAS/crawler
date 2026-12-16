@@ -36,23 +36,23 @@ The checklist: every element that BDF and Dance Atlas depend on, as one tree. Ke
 
 | Part of the product | Rests on | Do not work | In part | Work | Questions | Lines by hand under it that nobody examined or where nothing exists |
 | --- | --- | --- | --- | --- | --- | --- |
-| **L0.1** The best teacher | 218 lines | 47 | 163 | 8 | 34 | T3.8, T3.7, T3.6, T3.4, T6, T12, T11, T14, T15, T16, T18, V9, V10, V11 |
+| **L0.1** The best teacher | 239 lines | 68 | 163 | 8 | 35 | T3.8, T3.7, T3.6, T3.4, T6, T12, T11, T14, T15, T16, T18, V9, V10, V11 |
 | **L0.2** The widest knowledge | 223 lines | 124 | 79 | 20 | 72 | V3, A8, A11.19, A11.18, A11.17, A11.16, A11.15, A11.14, A11.13, A11.12, A11.11, A11.10, A11.9, A11.8 |
-| **L0.3** Its behaviour fitted to each person | 99 lines | 68 | 27 | 4 | 32 | P2, P2.m2, P2.m1, P4, P4.5, P4.3, P4.2, P4.1, P8, E5, P5, P6, P10, P11 |
-| **L0.4** People want to keep using it | 55 lines | 45 | 8 | 2 | 21 | R1, R1.m2, R1.m1, R5, R5.1, R6, K1, R4, R7.1, R8, R9, R10, R10.m1, R11 |
+| **L0.3** Its behaviour fitted to each person | 105 lines | 73 | 28 | 4 | 44 | P2, P2.m2, P2.m1, P2.5, P2.4, P2.3, P2.1, P4, P4.5, P4.3, P4.2, P4.1, P8, E5 |
+| **L0.4** People want to keep using it | 58 lines | 48 | 8 | 2 | 25 | R1, R1.m2, R1.m1, R5, R5.1, R6, K1, R4, R7.1, R8, R9, R10, R10.m1, R11 |
 
 | Condition of the launch gate | Rests on | Do not work | In part | Work | Questions | Lines by hand under it that nobody examined or where nothing exists |
 | --- | --- | --- | --- | --- | --- | --- |
-| **L1.1** A device exists on which the experience can be given whole: talk answered at the speed of talk, places and people shown, music played, a person seen standing up and stepping | 12 lines | 11 | 1 | 0 | 3 | C1, C1.m3, C1.m2, C1.m1, P4.1, F6 |
+| **L1.1** A device exists on which the experience can be given whole: talk answered at the speed of talk, places and people shown, music played, a person seen standing up and stepping | 12 lines | 11 | 1 | 0 | 4 | C1, C1.m3, C1.m2, C1.m1, P4.1, F6 |
 | **L1.2** The picture is good enough that a person wants to stay in it: a figure standing in the room, seen with both eyes, wide and bright | 9 lines | 7 | 2 | 0 | 5 | B1, W11, W11.m1, B4, B9 |
 | **L1.3** A bored person turns to BDF where today they turn to short videos | 10 lines | 7 | 2 | 1 | 3 | R1, R1.m2, R1.m1, R4, R5, R5.1 |
 | **L1.4** Around each dance there are other people: to share it with, to learn it with | 5 lines | 5 | 0 | 0 | 2 | K1, K5, K6 |
-| **L1.5** BDF's body dances any dance well enough that a person enjoys watching it | 18 lines | 17 | 1 | 0 | 8 | B1, B10, B2, B3, B3.m3, B3.m2, B3.m1, B4, B5, B7, B8, B9 |
+| **L1.5** BDF's body dances any dance well enough that a person enjoys watching it | 19 lines | 18 | 1 | 0 | 9 | B1, B10, B2, B3, B3.m3, B3.m2, B3.m1, B4, B5, B7, B8, B9, B11 |
 | **L1.6** BDF sees and hears the person well enough to answer what they did | 11 lines | 11 | 0 | 0 | 2 | E3, E2, E4, E9, V13 |
 | **L1.7** Music plays with the lesson, lawfully and in time with the figure | 27 lines | 16 | 11 | 0 | 2 | M12, M6.2, M6.1, M.go.7, M.go.6, M.go.5, M.go.4, M.go.3, M.go.2, M.go.1, M13, M14, B5 |
 | **L1.8** A person's first five minutes succeed with no help | 3 lines | 2 | 1 | 0 | 0 | R4, R13 |
 | **L1.9** The cost of one hour of BDF for one person is known and can be paid from grants | 7 lines | 5 | 0 | 2 | 2 | O3, O1, O2, B9 |
-| **L1.10** The law of the first countries allows it: children, machines that befriend, privacy, music | 24 lines | 17 | 5 | 2 | 3 | C1, C1.m3, C1.m2, C1.m1, C3, C5, C8, C10, C12, D6 |
+| **L1.10** The law of the first countries allows it: children, machines that befriend, privacy, music | 24 lines | 17 | 5 | 2 | 4 | C1, C1.m3, C1.m2, C1.m1, C3, C5, C8, C10, C12, D6 |
 | **L1.11** The library is locked in: enough dances stand ready on every line | 29 lines | 3 | 22 | 4 | 6 | X14.2 |
 | **L1.12** A written test says when the gate is open, and who decides | 16 lines | 16 | 0 | 0 | 3 | T12 |
 | **L1.13** Reachable by as many people as possible around the world (the owner, 7 December) | 8 lines | 4 | 2 | 2 | 1 | D7, O1 |
@@ -62,29 +62,29 @@ The checklist: every element that BDF and Dance Atlas depend on, as one tree. Ke
 
 *Read from the list's own records every night, with no model (`pipeline/shield.py`). Each number is a question to the session that reads it, never a verdict. The leanings themselves are the lines under X15.*
 
-### The weakest links (169 lines where nothing exists and a part of the launch rests on them; the first 15)
+### The weakest links (173 lines where nothing exists and a part of the launch rests on them; the first 15)
 
 | Line | State | Parts of the product and conditions of the gate that rest on it, directly or through one line between | Lines that need it | Lines under it |
 | --- | --- | --- | --- | --- |
-| **C1** Children and machines that befriend: the law of each place, a parent's tools, the age assured | nothing | 7: L0.1, L0.3, L0.4, L1.1, L1.3, L1.10, L1.13 | 10 | 6 |
+| **C1** Children and machines that befriend: the law of each place, a parent's tools, the age assured | nothing | 7: L0.1, L0.3, L0.4, L1.1, L1.3, L1.10, L1.13 | 13 | 6 |
+| **B1** A figure that can dance any dance | nothing | 6: L0.1, L0.2, L0.3, L1.2, L1.5, L1.13 | 9 | 3 |
 | **E3** From the sensors to 'you were late on three': the reader of movement, and where it runs | nothing | 6: L0.1, L0.2, L0.3, L1.6, L1.10, L1.13 | 8 | 1 |
 | **C5** The rights in a choreography | nothing | 6: L0.2, L0.3, L0.4, L1.5, L1.10, L1.12 | 7 | 2 |
 | **K5** Safety between people: adults and minors, harassment, who watches over it | nothing | 6: L0.4, L1.1, L1.4, L1.10, L1.12, L1.14 | 7 | 0 |
-| **V3** The universal map: each step written as part of the body, action, direction, timing, effort | nothing | 5: L0.1, L0.2, L0.3, L1.2, L1.5 | 8 | 10 |
-| **B1** A figure that can dance any dance | nothing | 5: L0.1, L0.2, L1.2, L1.5, L1.13 | 7 | 3 |
-| **P2** The conversation that finds what fits without questioning the person: showing, not asking | nothing | 4: L0.2, L0.3, L0.4, L1.3 | 8 | 3 |
-| **R1** The feed: BDF shows and offers without being asked; moving between styles costs no effort | nothing | 4: L0.2, L0.3, L0.4, L1.3 | 8 | 6 |
-| **C3** Privacy of a body, a voice, a home: what leaves the device | nothing | 4: L0.3, L0.4, L1.6, L1.10 | 5 | 0 |
+| **V3** The universal map: each step written as part of the body, action, direction, timing, effort | nothing | 5: L0.1, L0.2, L0.3, L1.2, L1.5 | 9 | 10 |
+| **W2** The place as a scene a maker of worlds can build: setting, light, buildings, ground | nothing | 5: L0.2, L0.3, L0.4, L1.2, L1.13 | 7 | 0 |
+| **T6** Speaking: when to speak, the open microphone, silence, not repeating itself, being interrupted | nothing | 5: L0.1, L0.3, L1.5, L1.6, L1.13 | 6 | 4 |
+| **R1** The feed: BDF shows and offers without being asked; moving between styles costs no effort | nothing | 4: L0.2, L0.3, L0.4, L1.3 | 9 | 6 |
+| **P2** The conversation that finds what fits without questioning the person: showing, not asking | nothing | 4: L0.2, L0.3, L0.4, L1.3 | 8 | 8 |
+| **C3** Privacy of a body, a voice, a home: what leaves the device | nothing | 4: L0.3, L0.4, L1.6, L1.10 | 7 | 0 |
+| **R15** The moment a person who is sitting and watching decides to dance and stands up: what brings it, how BDF knows it has come, what BDF does next | nothing | 4: L0.3, L0.4, L1.1, L1.13 | 6 | 0 |
+| **C10** A person in distress: what BDF does, and what it never does | nothing | 4: L0.1, L0.3, L0.4, L1.10 | 5 | 0 |
+| **M12** Sound and figure in time on the device: the delay of wireless sound, of the picture | nothing | 4: L0.3, L1.5, L1.7, L1.13 | 5 | 0 |
 | **P4** Ages: for each age what the body can do, how long attention lasts, what is safe, what the law says | nothing | 4: L0.3, L1.1, L1.10, L1.13 | 5 | 7 |
-| **P10** Level and progress: what a beginner is in each dance, how progress is seen | nothing | 4: L0.1, L0.2, L0.3, L0.4 | 5 | 0 |
-| **T12** The examination: a bank of conversations that any future BDF must pass before it meets a person | nothing | 4: L0.1, L0.2, L1.1, L1.12 | 5 | 3 |
-| **W2** The place as a scene a maker of worlds can build: setting, light, buildings, ground | nothing | 4: L0.2, L0.4, L1.2, L1.13 | 5 | 0 |
-| **C10** A person in distress: what BDF does, and what it never does | nothing | 4: L0.1, L0.3, L0.4, L1.10 | 4 | 0 |
-| **M12** Sound and figure in time on the device: the delay of wireless sound, of the picture | nothing | 4: L0.3, L1.5, L1.7, L1.13 | 4 | 0 |
 
 ### What he said, by what has become of it
 
-Of 123 things the owner said, **38 stand on lines where nothing exists**, 82 on lines of which something exists in part, 3 on lines that all work. The oldest that stands at nothing is 35 days old.
+Of 132 things the owner said, **44 stand on lines where nothing exists**, 85 on lines of which something exists in part, 3 on lines that all work. The oldest that stands at nothing is 35 days old.
 
 - 2026-11-11 · **W2** V01 Welcoming, conversational discovery *(lines: P2)*
 - 2026-11-11 · **W6** V05 Lifelong, age-appropriate participation *(lines: P4)*
@@ -101,11 +101,11 @@ Of 123 things the owner said, **38 stand on lines where nothing exists**, 82 on 
 - 2026-11-21 · **W110** The best feeling of ease and openness to learning; learning joined with movement; an activity with a side of study and a side of company *(lines: T21, T4, K11)*
 - 2026-11-30 · **W34** Which other abilities does a mentor have that no single teacher has? *(lines: T15)*
 - 2026-11-30 · **W36** The intelligence picture *(lines: A11)*
-- and 23 more, newer.
+- and 29 more, newer.
 
 ### The chat, message by message
 
-63 messages of the owner are indexed (the last on 2026-12-16): 41 with words, 19 that are a step of the work only, 3 documents he passed on. **0 are carried by no entry of what he said.** 0 were last compared with the list more than 30 days ago; the last comparison was on 2026-12-16.
+65 messages of the owner are indexed (the last on 2026-12-16): 43 with words, 19 that are a step of the work only, 3 documents he passed on. **0 are carried by no entry of what he said.** 0 were last compared with the list more than 30 days ago; the last comparison was on 2026-12-16.
 Entries of what he said that no message is named for: W38.
 
 ### What only the owner can decide, and waits (5: 1 put to him, 4 never put)
@@ -124,23 +124,23 @@ The night feeds 314 lines (counted by the machine and standing at least in part)
 
 | Domain | Lines | Do not work | Fed by the night | Rose in 30 days |
 | --- | --- | --- | --- | --- |
-| **B** The mentor's body | 18 | 94% | 1 | 0 |
-| **E** The mentor's eyes and ears | 13 | 92% | 0 | 0 |
-| **K** Community | 21 | 86% | 1 | 0 |
-| **L** The launch: the stage at which we go to market | 91 | 86% | 0 | 2 |
+| **B** The mentor's body | 19 | 95% | 1 | 0 |
+| **E** The mentor's eyes and ears | 14 | 93% | 0 | 0 |
+| **K** Community | 22 | 86% | 1 | 0 |
+| **L** The launch: the stage at which we go to market | 96 | 85% | 0 | 2 |
 | **F** Foresight | 49 | 84% | 4 | 6 |
-| **R** Returning: boredom, the feed, staying | 29 | 79% | 5 | 0 |
+| **R** Returning: boredom, the feed, staying | 31 | 81% | 5 | 0 |
 | **V** The movement: the dance itself | 29 | 76% | 5 | 0 |
 | **C** Care and law | 25 | 72% | 3 | 0 |
 | **W** The worlds | 37 | 70% | 8 | 0 |
-| **P** The person | 86 | 67% | 21 | 1 |
+| **P** The person | 91 | 68% | 21 | 1 |
 | **D** Devices and platforms | 17 | 65% | 2 | 1 |
-| **N** The machine | 159 | 65% | 45 | 1 |
-| **X** Truth | 106 | 64% | 9 | 3 |
+| **N** The machine | 160 | 65% | 45 | 2 |
+| **X** Truth | 107 | 64% | 9 | 3 |
 | **M** The music school | 90 | 57% | 33 | 0 |
 | **A** The library | 89 | 46% | 17 | 0 |
 | **O** Money and organisation | 48 | 29% | 2 | 0 |
-| **T** The mentor: how dancing is taught | 213 | 20% | 158 | 12 |
+| **T** The mentor: how dancing is taught | 234 | 27% | 158 | 12 |
 
 ### The oldest definition beside the newest
 
@@ -177,32 +177,32 @@ Lines written by hand that are said to work, or to work in part, where nothing i
 - **L.months.10** What takes months: The names and the body: whether "Dance Atlas" and "BDF" are free to use, and the legal form. Not started
 - **L.months.11** What takes months: People: a first circle that tries it and a community take months to gather, and by rule nothing gathers them now
 
-### Ties that can be judged today (110; the first 12)
+### Ties that can be judged today (117; the first 12)
 
 Both ends exist at least in part and nobody wrote what makes the tie hold or why it does not fit. A session, not the machine, writes that.
 
 - **L1.1.2 ↔ D1.** A figure at full height standing in the room, seen with both eyes. By geometry a figure of 1.75 metres needs about 45 degrees of height from two metres. Read 13 December 2026: see-through glasses of 51 and of 70 degrees are on sale, and a pair of 70 degrees that shows the room through cameras is set for spring 2027 ↔ The list of devices and what each can do today, kept current
 - **L1.12.8.1 ↔ D1.** The watch that says 'now': by search, at every session, against the list of what a platform must be able to do (L1.1.1 to L1.1.11) ↔ The list of devices and what each can do today, kept current
+- **M6 ↔ C4.** Teaching music of our own: orders, levels, the gate, the line, what the go day needs ↔ The rights in music: recordings, compositions, what a maker's terms allow
+- **P2.2 ↔ W1.** What is offered: the parts of the world and the regions in them; the kind of movement (from the hip, the feet, the shoulders); what the music is of (love, heroism); and whatever else tells the dances apart ↔ Where and when the dance belongs, by two witnesses
 - **P14 ↔ X1.** The cut by person: for each kind of person (where they are, what they wish, what they need, what they can do), the lessons made for them and what was read in those lessons, what such learners say, what teachers do for them and what studies say (the owner, 15 December) ↔ Nothing is put before a person on one witness (rule 12)
 - **F8.1.1 ↔ X1.** The newest studies on the five subjects studies can answer, each read by one model in its own words and checked against its abstract by a second, with a false claim among them ↔ Nothing is put before a person on one witness (rule 12)
-- **M6 ↔ C4.** Teaching music of our own: orders, levels, the gate, the line, what the go day needs ↔ The rights in music: recordings, compositions, what a maker's terms allow
+- **P2.2 ↔ M1.** What is offered: the parts of the world and the regions in them; the kind of movement (from the hip, the feet, the shoulders); what the music is of (love, heroism); and whatever else tells the dances apart ↔ The music a dance is danced to, by its own name, with two witnesses
 - **L0.2 ↔ X1.** The widest knowledge ↔ Nothing is put before a person on one witness (rule 12)
 - **L6 ↔ X1.** What takes months is started now: nothing of that kind is found on the day of launch ↔ Nothing is put before a person on one witness (rule 12)
+- **P2.2 ↔ P1.** What is offered: the parts of the world and the regions in them; the kind of movement (from the hip, the feet, the shoulders); what the music is of (love, heroism); and whatever else tells the dances apart ↔ The map of needs: what a person may ask for, and the dances that answer
 - **P3 ↔ T2.** Minds differ: attention, memory, pace, fear of being watched, how one learns ↔ The science of learning movement: topics read of topics listed
 - **A7 ↔ A6.** Lessons found in every language a dance is taught in, and by who the lesson is for ↔ The names of each dance in every language
-- **M11 ↔ M1.** The canon: the songs, performers, albums and recordings of a style ↔ The music a dance is danced to, by its own name, with two witnesses
-- **P14 ↔ P3.** The cut by person: for each kind of person (where they are, what they wish, what they need, what they can do), the lessons made for them and what was read in those lessons, what such learners say, what teachers do for them and what studies say (the owner, 15 December) ↔ Minds differ: attention, memory, pace, fear of being watched, how one learns
-- **P14 ↔ T8.** The cut by person: for each kind of person (where they are, what they wish, what they need, what they can do), the lessons made for them and what was read in those lessons, what such learners say, what teachers do for them and what studies say (the owner, 15 December) ↔ Correcting: what goes wrong and how to say it so that the person goes on
 
 ## The picture on 2026-12-16
 
-- **1120 lines**: 473 written by hand, 636 counted by the machine, 11 proposed by the machine and confirmed by a second model. The list grew by 5 since 2026-12-15.
-- **645 do not work, 377 work in part, 98 work.** By state: nightly 67, kept 31, partial 377, unknown 108, nothing 305, paper 84, gap 148.
-- **373 questions nobody has answered** are written on the lines by sessions; 31 more were asked by the machine.
-- **The list works on itself:** 7 nights so far, the last on 2026-12-15; 20 lines gone over, 4 documents read, 11 of the red team's candidates judged; its checker failed the control 1 times. In the last seven days 26 lines moved up, 11 fell back, 169 are new, 7 are gone.
-- **Ties: 768 declared. 12 hold, with what made them hold. 36 do not fit. 720 are open.** In 264 of the open ones a line is ahead of the line it needs. 96 lines written by hand are tied to nothing.
+- **1158 lines**: 490 written by hand, 657 counted by the machine, 11 proposed by the machine and confirmed by a second model. The list grew by 43 since 2026-12-15.
+- **680 do not work, 379 work in part, 99 work.** By state: nightly 68, kept 31, partial 379, unknown 108, nothing 339, paper 85, gap 148.
+- **405 questions nobody has answered** are written on the lines by sessions; 31 more were asked by the machine.
+- **The list works on itself:** 7 nights so far, the last on 2026-12-15; 20 lines gone over, 4 documents read, 11 of the red team's candidates judged; its checker failed the control 1 times. In the last seven days 27 lines moved up, 11 fell back, 207 are new, 7 are gone.
+- **Ties: 853 declared. 12 hold, with what made them hold. 37 do not fit. 804 are open.** In 274 of the open ones a line is ahead of the line it needs. 96 lines written by hand are tied to nothing.
 - **Every line is reached from a line of the launch.** That says which part of the product or which condition of the gate a line serves. It does not say that the tie holds.
-- **708 lines were never gone over by a session**; 0 were gone over more than 30 days ago; 292 are still one line; 100 say nothing of what is not understood.
+- **729 lines were never gone over by a session**; 0 were gone over more than 30 days ago; 307 are still one line; 101 say nothing of what is not understood.
 - **Documents: 35 in the repository; 9 read for this list, 19 never read for it, 7 made by the machine.** Outside the repository 3 were never read for it.
 - **From outside: of the watch's 11 subjects, 0 were answered by a search of the web, 3 are read in studies, and no open index answers 6.** 9 readings of studies are kept, bearing on 6 lines: 0 speak against a line, 0 are about something the list lacks.
 - **Forecasts: 11 made, 0 due.** The next comes due on 2027-02-20.
@@ -213,25 +213,25 @@ Both ends exist at least in part and nobody wrote what makes the tie hold or why
 
 | Domain | Lines | By hand | Do not work | Partly | Work | Questions | Not reached from the launch |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| **B** The mentor's body | 18 | 13 | 17 (94%) | 1 | 0 | 8 | 0 |
-| **E** The mentor's eyes and ears | 13 | 8 | 12 (92%) | 1 | 0 | 4 | 0 |
-| **K** Community | 21 | 12 | 18 (86%) | 3 | 0 | 7 | 0 |
-| **L** The launch: the stage at which we go to market | 91 | 75 | 78 (86%) | 12 | 1 | 74 | 0 |
+| **B** The mentor's body | 19 | 14 | 18 (95%) | 1 | 0 | 9 | 0 |
+| **E** The mentor's eyes and ears | 14 | 9 | 13 (93%) | 1 | 0 | 7 | 0 |
+| **K** Community | 22 | 13 | 19 (86%) | 3 | 0 | 9 | 0 |
+| **L** The launch: the stage at which we go to market | 96 | 80 | 82 (85%) | 13 | 1 | 85 | 0 |
 | **F** Foresight | 49 | 33 | 41 (84%) | 8 | 0 | 21 | 0 |
-| **R** Returning: boredom, the feed, staying | 29 | 21 | 23 (79%) | 4 | 2 | 16 | 0 |
+| **R** Returning: boredom, the feed, staying | 31 | 23 | 25 (81%) | 4 | 2 | 18 | 0 |
 | **V** The movement: the dance itself | 29 | 17 | 22 (76%) | 6 | 1 | 7 | 0 |
-| **C** Care and law | 25 | 15 | 18 (72%) | 5 | 2 | 3 | 0 |
+| **C** Care and law | 25 | 15 | 18 (72%) | 5 | 2 | 4 | 0 |
 | **W** The worlds | 37 | 16 | 26 (70%) | 8 | 3 | 7 | 0 |
-| **P** The person | 86 | 27 | 58 (67%) | 25 | 3 | 25 | 0 |
+| **P** The person | 91 | 32 | 62 (68%) | 26 | 3 | 33 | 0 |
 | **D** Devices and platforms | 17 | 12 | 11 (65%) | 4 | 2 | 8 | 0 |
-| **N** The machine | 159 | 18 | 104 (65%) | 26 | 29 | 20 | 0 |
-| **X** Truth | 106 | 53 | 68 (64%) | 34 | 4 | 66 | 0 |
+| **N** The machine | 160 | 19 | 104 (65%) | 26 | 30 | 21 | 0 |
+| **X** Truth | 107 | 54 | 69 (64%) | 34 | 4 | 68 | 0 |
 | **M** The music school | 90 | 25 | 51 (57%) | 37 | 2 | 6 | 0 |
 | **A** The library | 89 | 66 | 41 (46%) | 34 | 14 | 55 | 0 |
 | **O** Money and organisation | 48 | 44 | 14 (29%) | 7 | 27 | 14 | 0 |
-| **T** The mentor: how dancing is taught | 213 | 29 | 43 (20%) | 162 | 8 | 32 | 0 |
+| **T** The mentor: how dancing is taught | 234 | 29 | 64 (27%) | 162 | 8 | 33 | 0 |
 
-## Where the ties do not fit (36)
+## Where the ties do not fit (37)
 
 - **L1.1 ↔ P4.1.** The gate asks for glasses with every child. Makers allow headsets from ten with a parent's account and most devices from thirteen, and a child of five cannot wear one. A kindergarten is on the owner's own list of needs. *(L1.1: A device exists on which the experience can be given whole: talk answered at the speed of talk, places and people shown, music played, a person seen standing up and stepping. P4.1: A child of three to six (kindergarten). Found 2026-12-13.)*
 - **L1.13 ↔ L1.2.** The aim is as many people as possible around the world. The picture that makes a person want to stay exists today on one device at about 2,200 dollars. *(L1.13: Reachable by as many people as possible around the world (the owner, 7 December). L1.2: The picture is good enough that a person wants to stay in it: a figure standing in the room, seen with both eyes, wide and bright. Found 2026-12-13.)*
@@ -268,6 +268,7 @@ Both ends exist at least in part and nobody wrote what makes the tie hold or why
 - **A16.4 ↔ A9.** A film found by the wider search stands on the dance's page the same night. The check that looks at it runs later and on a budget: of 89 it looked at on 14 December, 20 were wrong (J19). *(A16.4: A film for the dances that have none: looked for by the dance's own-language name; the small film whose own title names the dance; the reason each video is left out, written. A9: The films each dance rests on: still there, how old, the moments to show. Found 2026-12-14.)*
 - **O5 ↔ X10.6.** He is asked only when the work cannot go on without him. Six decisions that are his wait on 14 December, four of them never put to him, and the work goes on around them on a session's reading. *(O5: The owner's part: told in the chat, in Hebrew, large and short; one step at a time; no documents; asked only when the work cannot go on without him. X10.6: What only the owner can decide is kept as a list of its own, by age: put to him or never put. Found 2026-12-14.)*
 - **T1 ↔ P14.** The mentor's research finds its lessons dance by dance and keeps what it reads by practice and by difficulty. The cut needs the same research by who the learner is: of 300 lessons studied, 34 are lessons made for a kind of person, and fifteen kinds of person have none. *(T1: The crowd wisdom of the best teachers: lessons studied, practices drawn, the mavericks found. P14: The cut by person: for each kind of person (where they are, what they wish, what they need, what they can do), the lessons made for them and what was read in those lessons, what such learners say, what teachers do for them and what studies say (the owner, 15 December). Found 2026-12-15.)*
+- **R1 ↔ L12.1.** The lines of returning ask that a person come back and open BDF again all the time. The purpose asks that BDF cannot harm. In the one study read on 16 December, the people who used a talking chatbot more each day were the lonelier and the more dependent. Nothing in the list says what makes coming back to BDF different. *(R1: The feed: BDF shows and offers without being asked; moving between styles costs no effort. L12.1: It cannot harm: built into what a visit does, and shown. Not assumed from dancing being good. Found 2026-12-16.)*
 - **K8 ↔ T4.** While T4 focuses on warmth without dependency, K8 specifically targets peer comparison and healthy group belonging. *(K8: Belonging that helps, without comparison that hurts. T4: The person BDF is: friend, mentor, 'even spiritual'; warm without making a person depend on it. Found 2026-12-13; proposed by gemini-3.5-flash-lite and confirmed by gemini-3.1-flash-lite, no session has looked at it.)*
 
 ## Ties that hold, and what made them hold (12)
@@ -285,9 +286,9 @@ Both ends exist at least in part and nobody wrote what makes the tie hold or why
 - **A16.4 ↔ A6.** The search for a film asks under the dance's names in its own language (crawler.pick_hero, 14 December). In its first run 92 dances got a film where a day had given 7; the film check then sent 20 of the 89 it looked at back to the search. *(since 2026-12-14)*
 - **A16.1 ↔ A1.** A new name is read by two cheap readers from its own article before the writer is asked (screen.py, 14 December). Of 200 read in two runs 107 were taken out; all 107 were read by eye and none was a dance. *(since 2026-12-14)*
 
-Every other tie is open: 720 of them. A tie is not taken to hold because both of its ends look well.
+Every other tie is open: 804 of them. A tie is not taken to hold because both of its ends look well.
 
-### A line ahead of the line it needs (264)
+### A line ahead of the line it needs (274)
 
 - **D1** (partial) needs **L1.1** (nothing): The list of devices and what each can do today, kept current ← A device exists on which the experience can be given whole: talk answered at the speed of talk, places and people shown, music played, a person seen standing up and stepping
 - **L1.1.1** (partial) needs **L1.12.5** (nothing): Talk answered at the speed of talk, in the person's language, that can be interrupted and can speak first. Read 13 December 2026: a platform open to any developer answers in about four tenths of a second, in 70 languages, and can be interrupted; speaking first is a preview ← It answers: so responsive that the person feels they are travelling the world through it
@@ -323,6 +324,7 @@ Every other tie is open: 720 of them. A tie is not taken to hold because both of
 - **D4** (partial) needs **L5** (paper): Independence: moving to another platform with the data, the look, the interactions and the history of conversations ← What the nearest product teaches: a fitness service in a headset, with coaches, music, scenery and a community, stood at the top of its store; the platform's owner stopped its new content in January 2026, its makers took it back in June, and it returned as an independent service in October at 20 dollars a month
 - **R7** (partial) needs **L5** (paper): Something new every day: new dances, what spreads this week, the season ← What the nearest product teaches: a fitness service in a headset, with coaches, music, scenery and a community, stood at the top of its store; the platform's owner stopped its new content in January 2026, its makers took it back in June, and it returned as an independent service in October at 20 dollars a month
 - **M6** (partial) needs **L5** (paper): Teaching music of our own: orders, levels, the gate, the line, what the go day needs ← What the nearest product teaches: a fitness service in a headset, with coaches, music, scenery and a community, stood at the top of its store; the platform's owner stopped its new content in January 2026, its makers took it back in June, and it returned as an independent service in October at 20 dollars a month
+- **P14** (partial) needs **P2** (nothing): The cut by person: for each kind of person (where they are, what they wish, what they need, what they can do), the lessons made for them and what was read in those lessons, what such learners say, what teachers do for them and what studies say (the owner, 15 December) ← The conversation that finds what fits without questioning the person: showing, not asking
 - **P7** (partial) needs **V17** (nothing): Reasons and occasions: a wedding, a journey, one's roots, fitness, company, a child's activity, a stage, a competition ← How long the first steps take a beginner
 - **D4** (partial) needs **P8** (nothing): Independence: moving to another platform with the data, the look, the interactions and the history of conversations ← Remembering the person: what is kept, with consent, and carried to another platform
 - **P9** (partial) needs **T9** (paper): The person's language and manners: the mother tongue; praise and correction differ between cultures ← The voice over the music: the count, the call, the sung instruction, in the learner's language
@@ -534,7 +536,6 @@ Every other tie is open: 720 of them. A tie is not taken to hold because both of
 - **X15.8** (partial) needs **X15.16** (paper): Not asking: he is asked only when the work cannot go on, so a decision that is his is taken by a session's reading and stands as if it were his ← A question for the research is put to the owner: the session took dance teaching for his field
 - **P14** (partial) needs **P4** (nothing): The cut by person: for each kind of person (where they are, what they wish, what they need, what they can do), the lessons made for them and what was read in those lessons, what such learners say, what teachers do for them and what studies say (the owner, 15 December) ← Ages: for each age what the body can do, how long attention lasts, what is safe, what the law says
 - **P14** (partial) needs **P5** (nothing): The cut by person: for each kind of person (where they are, what they wish, what they need, what they can do), the lessons made for them and what was read in those lessons, what such learners say, what teachers do for them and what studies say (the owner, 15 December) ← Bodies: seated, limited movement, pregnancy, injury, pain
-- **P14** (partial) needs **P2** (nothing): The cut by person: for each kind of person (where they are, what they wish, what they need, what they can do), the lessons made for them and what was read in those lessons, what such learners say, what teachers do for them and what studies say (the owner, 15 December) ← The conversation that finds what fits without questioning the person: showing, not asking
 - **X1** (partial) needs **P14.3** (nothing): Nothing is put before a person on one witness (rule 12) ← Each item of the research is placed under a kind of person by a reading, not by its words
 - **T5** (partial) needs **P14.4** (nothing): The shape of a lesson: the first five minutes, a win at once, small pieces, a recap, the next visit ← For each kind of person, a way of teaching them: what is said first, the pace, how a mistake is answered, what is never done; each part with its witnesses
 - **T8** (partial) needs **P14.4** (nothing): Correcting: what goes wrong and how to say it so that the person goes on ← For each kind of person, a way of teaching them: what is said first, the pace, how a mistake is answered, what is never done; each part with its witnesses
@@ -553,9 +554,58 @@ Every other tie is open: 720 of them. A tie is not taken to hold because both of
 - **K12** (partial) needs **K8** (unknown): How a lesson joins its learners to each other: seen in 18 of the 300 lessons studied, the thinnest practice the research holds ← Belonging that helps, without comparison that hurts
 - **K12** (partial) needs **R18** (nothing): How a lesson joins its learners to each other: seen in 18 of the 300 lessons studied, the thinnest practice the research holds ← What the research already holds about why a learner comes back, cut out of it as the cut by person is: a reason to return given in 115 of the lessons studied, 18 studies on staying, habit, flow and belonging, what lessons meant to their learners
 - **N15** (partial) needs **N1.3** (nothing): The workflows that run by themselves ← Two runs can wait at once: a run that waits is not cancelled when another comes to wait
+- **T5** (partial) needs **L12.2** (nothing): The shape of a lesson: the first five minutes, a win at once, small pieces, a recap, the next visit ← A visit leads to the body and to other people, and it ends: movement, then community and a feeling of connection, then a greater ability to cope
+- **P14** (partial) needs **L12.3** (nothing): The cut by person: for each kind of person (where they are, what they wish, what they need, what they can do), the lessons made for them and what was read in those lessons, what such learners say, what teachers do for them and what studies say (the owner, 15 December) ← Every person: also the one who does not move. 'Even a person who weighs 150 kilos will say: I will get up from the sofa and move ten steps today'
+- **L12.4** (partial) needs **R17** (nothing): What dancing does to a person, each claim with its witnesses: pain, troubles of the mind, sleep, how a person sees themselves, one healthy habit that opens the door to others ← What it does to the person: the nervous system comes to rest; calm, pleasure, a feeling of being in harmony (the owner, 13 December)
+- **L12.4** (partial) needs **R18** (nothing): What dancing does to a person, each claim with its witnesses: pain, troubles of the mind, sleep, how a person sees themselves, one healthy habit that opens the door to others ← What the research already holds about why a learner comes back, cut out of it as the cut by person is: a reason to return given in 115 of the lessons studied, 18 studies on staying, habit, flow and belonging, what lessons meant to their learners
+- **P2.2** (partial) needs **V3** (nothing): What is offered: the parts of the world and the regions in them; the kind of movement (from the hip, the feet, the shoulders); what the music is of (love, heroism); and whatever else tells the dances apart ← The universal map: each step written as part of the body, action, direction, timing, effort
+- **P2.2** (partial) needs **P14.5** (unknown): What is offered: the parts of the world and the regions in them; the kind of movement (from the hip, the feet, the shoulders); what the music is of (love, heroism); and whatever else tells the dances apart ← The kinds of person come from what people ask and write, not from a session's list
+- **C6** (partial) needs **P2.4** (nothing): The rights in films and pictures: a film only through its platform's player ← The person does not have to dance: 'sit, watch: we have films here, demonstrations, music'
+- **C4** (partial) needs **P2.4** (nothing): The rights in music: recordings, compositions, what a maker's terms allow ← The person does not have to dance: 'sit, watch: we have films here, demonstrations, music'
+- **P14** (partial) needs **P2.5** (nothing): The cut by person: for each kind of person (where they are, what they wish, what they need, what they can do), the lessons made for them and what was read in those lessons, what such learners say, what teachers do for them and what studies say (the owner, 15 December) ← The profile is built all the time: from what the person chooses, and from their reactions
+- **P14.1** (partial) needs **R20** (nothing): Lessons made for a kind of person are found, in every language: a class for people of seventy, for children of five, for people who dance seated, for a couple before a wedding ← The first step of a person who does not move: gets up from the sofa, ten steps today, every encouragement
 
 ## What moved (the newest first)
 
+- 2026-12-16 · **T.topic.one_habit_opens_the_door_to_others** is new (by what the machine counts). The science of learning movement: one habit opens the door to others
+- 2026-12-16 · **T.topic.speaking_without_pressure** is new (by what the machine counts). The science of learning movement: speaking without pressure
+- 2026-12-16 · **T.topic.moving_in_a_heavy_body** is new (by what the machine counts). The science of learning movement: moving in a heavy body
+- 2026-12-16 · **T.topic.a_first_step_for_a_person_who_does_not_move** is new (by what the machine counts). The science of learning movement: a first step for a person who does not move
+- 2026-12-16 · **T.topic.what_keeps_people_from_dancing** is new (by what the machine counts). The science of learning movement: what keeps people from dancing
+- 2026-12-16 · **T.topic.dance_and_how_a_person_sees_themselves** is new (by what the machine counts). The science of learning movement: dance and how a person sees themselves
+- 2026-12-16 · **T.topic.dance_and_sleep** is new (by what the machine counts). The science of learning movement: dance and sleep
+- 2026-12-16 · **T.topic.dance_and_troubles_of_the_mind** is new (by what the machine counts). The science of learning movement: dance and troubles of the mind
+- 2026-12-16 · **T.topic.dancing_together_and_pain** is new (by what the machine counts). The science of learning movement: dancing together and pain
+- 2026-12-16 · **T.topic.answering_to_another_person** is new (by what the machine counts). The science of learning movement: answering to another person
+- 2026-12-16 · **T.topic.bonds_with_one_side_only** is new (by what the machine counts). The science of learning movement: bonds with one side only
+- 2026-12-16 · **T.topic.dependence_on_a_machine_that_talks** is new (by what the machine counts). The science of learning movement: dependence on a machine that talks
+- 2026-12-16 · **T.topic.machines_that_befriend_and_loneliness** is new (by what the machine counts). The science of learning movement: machines that befriend and loneliness
+- 2026-12-16 · **T.topic.a_figure_almost_human** is new (by what the machine counts). The science of learning movement: a figure almost human
+- 2026-12-16 · **T.topic.how_a_figure_moves_when_it_talks** is new (by what the machine counts). The science of learning movement: how a figure moves when it talks
+- 2026-12-16 · **T.topic.rapport_with_a_figure_on_a_screen** is new (by what the machine counts). The science of learning movement: rapport with a figure on a screen
+- 2026-12-16 · **T.topic.reading_a_feeling_from_a_voice** is new (by what the machine counts). The science of learning movement: reading a feeling from a voice
+- 2026-12-16 · **T.topic.the_smallest_reactions** is new (by what the machine counts). The science of learning movement: the smallest reactions
+- 2026-12-16 · **T.topic.reading_a_feeling_from_a_face** is new (by what the machine counts). The science of learning movement: reading a feeling from a face
+- 2026-12-16 · **T.topic.signs_of_interest_in_a_person** is new (by what the machine counts). The science of learning movement: signs of interest in a person
+- 2026-12-16 · **T.topic.finding_what_a_person_likes_by_showing** is new (by what the machine counts). The science of learning movement: finding what a person likes by showing
+- 2026-12-16 · **X15.19** is new (by a session). What the owner is sure of is written as if it were shown
+- 2026-12-16 · **N11.3** is new (by a session). What it is for stands at the head of what every AI and every agent reads first: the ledger, the instructions for an AI, the vision, the brief, the door of the library (the owner, 16 December: 'so that every platform that works on top of this vision understands it completely')
+- 2026-12-16 · **K13** is new (by a session). Answering to other people: 'we take better care of ourselves when we feel that we are also responsible for other people'; a human illusion has no sociality and no accountability (the owner, 16 December)
+- 2026-12-16 · **R20** is new (by a session). The first step of a person who does not move: gets up from the sofa, ten steps today, every encouragement
+- 2026-12-16 · **R19** is new (by a session). Coming back with no pressure: 'we are always here to give you this possibility. There is no pressure here. From now on this is here, in your life. We are for you' (the owner, 16 December)
+- 2026-12-16 · **B11** is new (by a session). The figure moves as it speaks: gesture, look, answering with the body. 'I am not going to teach that movement: I need us to know how to realise it' (the owner, 16 December)
+- 2026-12-16 · **E5.1** is new (by a session). Reactions and micro-reactions: what today's technology reads from a face, a voice and a body, how surely, and what the law lets it read (the owner, 16 December: 'the kinds of AI that learn people from their reactions, their micro-reactions')
+- 2026-12-16 · **P2.5** is new (by a session). The profile is built all the time: from what the person chooses, and from their reactions
+- 2026-12-16 · **P2.4** is new (by a session). The person does not have to dance: 'sit, watch: we have films here, demonstrations, music'
+- 2026-12-16 · **P2.3** is new (by a session). 'If you want us to change direction, just say: change direction', and the experience opens anew
+- 2026-12-16 · **P2.2** is new (by a session). What is offered: the parts of the world and the regions in them; the kind of movement (from the hip, the feet, the shoulders); what the music is of (love, heroism); and whatever else tells the dances apart
+- 2026-12-16 · **P2.1** is new (by a session). A choice is shown, not asked: a very short demonstration and a very short question. BDF moves, BDF sings, and the scene around it changes with the answer (the owner, 16 December)
+- 2026-12-16 · **L12.4** is new (by a session). What dancing does to a person, each claim with its witnesses: pain, troubles of the mind, sleep, how a person sees themselves, one healthy habit that opens the door to others
+- 2026-12-16 · **L12.3** is new (by a session). Every person: also the one who does not move. 'Even a person who weighs 150 kilos will say: I will get up from the sofa and move ten steps today'
+- 2026-12-16 · **L12.2** is new (by a session). A visit leads to the body and to other people, and it ends: movement, then community and a feeling of connection, then a greater ability to cope
+- 2026-12-16 · **L12.1** is new (by a session). It cannot harm: built into what a visit does, and shown. Not assumed from dancing being good
+- 2026-12-16 · **L12** is new (by a session). What it is for: a human-like AI that has no ability to harm, which brings a person to their own body and through movement to other people; for every person in the world (the owner, 16 December: 'a much bigger vision than an online dance workshop')
+- 2026-12-16 · **N.stage.fit** moved up: partial → nightly. The night's stage: fit
 - 2026-12-16 · **N.open.45** is new (by what the machine counts). Open work 45: Two nights in one day of the provider
 - 2026-12-16 · **N.hole.J28** is new (by what the machine counts). Two nights in one day of the provider: the second gets nothing from the cheap models.
 - 2026-12-16 · **N1.3** is new (by a session). Two runs can wait at once: a run that waits is not cancelled when another comes to wait
@@ -577,45 +627,6 @@ Every other tie is open: 720 of them. A tie is not taken to hold because both of
 - 2026-12-15 · **P14.1** is new (by a session). Lessons made for a kind of person are found, in every language: a class for people of seventy, for children of five, for people who dance seated, for a couple before a wedding
 - 2026-12-15 · **P14** is new (by a session). The cut by person: for each kind of person (where they are, what they wish, what they need, what they can do), the lessons made for them and what was read in those lessons, what such learners say, what teachers do for them and what studies say (the owner, 15 December)
 - 2026-12-15 · **T.topic.the_musical_phrase** moved up: nothing → partial. The science of learning movement: the musical phrase
-- 2026-12-15 · **T.topic.saying_the_cue_oneself** moved up: nothing → partial. The science of learning movement: saying the cue oneself
-- 2026-12-15 · **N.stage.health** fell back: nightly → partial. The night's stage: health
-- 2026-12-15 · **N16.m1** is new (by the machine's proposal). A weekly pass playbook and log recording weekly editorial decisions, health, and next steps must run.
-- 2026-12-15 · **P2.m2** is new (by the machine's proposal). Implicit preference indicators gathered continuously from tiny physical adjustments.
-- 2026-12-15 · **P2.m1** is new (by the machine's proposal). Visual demonstration triggers that present immediate options without asking the learner for verbal input.
-- 2026-12-15 · **R1.m2** is new (by the machine's proposal). A standard transition format that bridges disparate dance styles seamlessly.
-- 2026-12-15 · **R1.m1** is new (by the machine's proposal). An automated queue that selects the next dance offer based on recent movement.
-- 2026-12-15 · **X.chair.physiotherapist** moved up: nothing → partial. The red team's chair: physiotherapist
-- 2026-12-15 · **T.topic.music_taught_through_movement** moved up: nothing → partial. The science of learning movement: music taught through movement
-- 2026-12-15 · **T.topic.call_and_response** moved up: nothing → partial. The science of learning movement: call and response
-- 2026-12-15 · **T.topic.songs_that_time_the_work** moved up: nothing → partial. The science of learning movement: songs that time the work
-- 2026-12-15 · **T.topic.mouth_music_for_dancing** moved up: nothing → partial. The science of learning movement: mouth music for dancing
-- 2026-12-15 · **P.need.a_workout** moved up: nothing → partial. A person asks for: a workout (it is danced as exercise)
-- 2026-12-15 · **F.watch.teaching_with_devices** moved up: nothing → partial. The watch: teaching with devices
-- 2026-12-15 · **N.open.42** is new (by what the machine counts). Open work 42: The craft of teaching movement
-- 2026-12-15 · **L.months.12** is new (by what the machine counts). What takes months: The craft of teaching movement, read methodically, for years. Begun 14 December 2026
-- 2026-12-15 · **T.hole.J25** is new (by what the machine counts). A talk read with a lesson's questions.
-- 2026-12-15 · **N.stage.craft** is new (by what the machine counts). The night's stage: craft
-- 2026-12-15 · **X15.16** is new (by a session). A question for the research is put to the owner: the session took dance teaching for his field
-- 2026-12-15 · **T3.8** is new (by a session). The learner's side of that teaching: what the performers say it was like to be taught so
-- 2026-12-15 · **T3.7** is new (by a session). What several people of the craft say alike is joined into a way of teaching, each part with the talks it came from
-- 2026-12-15 · **T3.6** is new (by a session). What she and her craft say in writing and in sound only: interviews in newspapers and magazines, podcasts on other platforms, seminars with no recording, her own posts, books
-- 2026-12-15 · **T3.5** is new (by a session). Every talk of the movement director he named, and of the people of her craft, is found and read to its end with questions made for such a talk
-- 2026-12-15 · **T3.4** is new (by a session). How movement is taught so that it is neither mechanical nor without form; how a dance with no fixed steps is taught (the owner, 14 December)
-- 2026-12-14 · **N10.m1** is new (by the machine's proposal). Database growth suppression ensuring unchanged producer updates are measured and suppressed.
-- 2026-12-14 · **N1.m1** is new (by the machine's proposal). Failure visibility rules ensuring daily stage exceptions return nonzero and are not falsely reported as success.
-- 2026-12-14 · **O14.m1** is new (by the machine's proposal). A strict policy blocking spending unless explicit credentials and model allowances are granted.
-- 2026-12-14 · **C1.m3** is new (by the machine's proposal). Clear guidelines on what data concerning a child may leave the device.
-- 2026-12-14 · **C1.m2** is new (by the machine's proposal). Tools for parents to grant, monitor, and revoke permission for the child.
-- 2026-12-14 · **C1.m1** is new (by the machine's proposal). A reliable way to verify the user's age before access is granted.
-- 2026-12-14 · **N.open.41** is new (by what the machine counts). Open work 41: The shield's first reading
-- 2026-12-14 · **N.rule.18** is new (by what the machine counts). The ledger's rule 18: The shield is read before the answer, and a state is raised only with what shows it
-- 2026-12-14 · **X.hole.J24** is new (by what the machine counts). Nothing says what is good enough.
-- 2026-12-14 · **X.hole.J23** is new (by what the machine counts). States on the word of a session.
-- 2026-12-14 · **X.hole.J22** is new (by what the machine counts). The library leans to where lessons are filmed and written in English.
-- 2026-12-14 · **X.hole.J21** is new (by what the machine counts). 'Ready' is the oldest definition.
-- 2026-12-14 · **X.hole.J20** is new (by what the machine counts). A title in place of what was said.
-- 2026-12-14 · **L.months.11** is new (by what the machine counts). What takes months: People: a first circle that tries it and a community take months to gather, and by rule nothing gathers them now
-- 2026-12-14 · **L.months.10** is new (by what the machine counts). What takes months: The names and the body: whether "Dance Atlas" and "BDF" are free to use, and the legal form. Not started
 
 ## What the watch read outside (9 readings of studies; the newest first)
 
@@ -690,7 +701,7 @@ Each is one model's reading of one abstract, checked against it by a second mode
 - the window's platform, the project instructions saved there: read for this list; carried by N11.1. read on 13 December: it held the revision of 21 November; replaced the same day by the revision of 13 December
 - this chat, everything the owner wrote before 7 December: **never read for this list**; carried by X14. known through PRODUCT_VISION.md and the session's own summaries, not from the chat itself
 
-## What the owner said, and the lines that carry it (123)
+## What the owner said, and the lines that carry it (132)
 
 - 2026-11-11 · Active Profiles and human BDFs (the vision of 11 November) → A5, K9
 - 2026-11-11 · V01 Welcoming, conversational discovery → P2
@@ -815,6 +826,15 @@ Each is one model's reading of one abstract, checked against it by a second mode
 - 2026-12-15 · A report on one thing that was done is not what he looks for: he is to see that the data, the best source of information the product needs, is being built, and that the needs of the future are seen; the stories of one source are not for him → X15.17, X15.14, O5, X10
 - 2026-12-15 · In the database of how dance is taught: the cut, in the most extreme way, of how to communicate with each client by where he is, his wishes, his needs and his abilities → P14, P14.1, P14.2, P14.3, P14.4, P14.5, P14.6, A7, L0.3
 - 2026-12-15 · What the product is to reach: BDF teaches best and gives the most convincing experience to return to; the learning of a dance gets results; it becomes shared with a community, very educational, and inspiring in spirit and soul → L0.1, L0.4, K1, T4, R18, K12
+- 2026-12-16 · How BDF comes to know its client is research to be done and never finished: the kinds of AI that learn people from their reactions and micro-reactions, and the science of how to produce an interaction with human beings → E5.1, P2, P2.5, B11
+- 2026-12-16 · In BDF it is a conversation of very short demonstrations and very short questions, like a multiple-choice questionnaire that is shown: parts of the world and their regions, the kind of movement, what the music is of; BDF moves, BDF sings, the scene changes with the answer; the profile is built all the time; 'change direction' opens the experience anew; the person need not dance at once → P2.1, P2.2, P2.3, P2.4, P2.5
+- 2026-12-16 · A human-like figure speaks on the screen and has to move as it speaks; he will not teach that movement, we have to know how to realise it, toward the person coming back and opening it again: the best dance friend → B11, R19
+- 2026-12-16 · No pressure: 'we are always here to give you this possibility; from now on this is in your life; we are for you'; even a person who weighs 150 kilos gets up from the sofa and moves ten steps today, with every encouragement → R19, R20, L12.3
+- 2026-12-16 · A human AI that has no ability to harm is the most important thing in the product; when an artificial personality cannot be told from a natural one BDF is to be the strongest product on the market; every person in the world is to have a BDF, and with it the possibility of leaving any human-like AI that can harm them → L12, L12.1, T4, C1, C9
+- 2026-12-16 · Everything in it leads to movement, then to community, a feeling of connection and a greater ability to cope; a human illusion has no sociality and no accountability, and we take better care of ourselves when we are also responsible for other people → L12.2, K13, K9
+- 2026-12-16 · What dancing does: it lowers pain, lessens troubles of the mind, deepens sleep, betters self-image; it is spiritual, physical, health, community, learning; one main healthy habit opens the door to others and to control over the unhealthy ones; 'our system cannot be made negative' → L12.4, L12.1, X15.19, R17
+- 2026-12-16 · Dance is the most significant portal and the hardest to reach: an invitation to dance, music one loves, a good setting, and for many alcohol; engineered whole into a human AI it is a medicine the world needs (from his own years of writing on how a person builds their spiritual world) → L12, P2.1, R15
+- 2026-12-16 · All of it enters the AI's ledger, comprehensively, so that every platform that works on this vision understands it completely: a much bigger vision than an online dance workshop → N11.3, L12, N11
 
 ## The lines
 
@@ -822,11 +842,11 @@ Each is one model's reading of one abstract, checked against it by a second mode
 
 ### L. The launch: the stage at which we go to market
 
-The owner, 13 December: the stage that matters is the one where the experience itself makes people stay. Nothing else in this list has a date without it. At 15:35 he gave the gate: a device on which the experience, tried, makes a person give up passive apps. *91 lines: 78 do not work, 12 in part, 1 work; 74 questions.*
+The owner, 13 December: the stage that matters is the one where the experience itself makes people stay. Nothing else in this list has a date without it. At 15:35 he gave the gate: a device on which the experience, tried, makes a person give up passive apps. *96 lines: 82 do not work, 13 in part, 1 work; 85 questions.*
 
 - [ ] **L0** The product, as the owner defined it on 13 December: the best teacher, with the widest knowledge, able to fit its behaviour to each person, in a product people want to keep using — *nothing*
   - ? Each of the four is a claim about people. Nothing held is evidence for any of them with a real person.
-  - with: L0.1, L0.2, L0.3, L0.4
+  - with: L0.1, L0.2, L0.3, L0.4, L12
   - [~] **L0.1** The best teacher — *partial*
     - ? Best by whose judgement? The mentor's system is drawn from teachers nobody has ranked by what their learners learned.
     - with: T1, T2, T3, T4, T5, T6, T7, T8, T12, T9, T10, T11, T13, T14, T15, T16, T17, T18, T19, T20, V9, V10, V11, V17, E7, T21
@@ -835,7 +855,7 @@ The owner, 13 December: the stage that matters is the one where the experience i
   - [ ] **L0.3** Its behaviour fitted to each person — *nothing*
     - with: P1, P2, P3, P4, P8, E5, P5, P6, P7, P9, P10, P11, P12, P13, E8, M9, V14, C2, T4, T8, R12, D9, P14
   - [ ] **L0.4** People want to keep using it — *nothing*
-    - with: L1.3, R1, R5, R6, K1, L4, L5, R4, R7, R8, R9, R10, R11, R13, K2, K3, K4, K8, K9, K10, K11, W9, W13, M7, M15, M16, A14, R14, R15, R16, R17, R18, K12
+    - with: L1.3, R1, R5, R6, K1, L4, L5, R4, R7, R8, R9, R10, R11, R13, K2, K3, K4, K8, K9, K10, K11, W9, W13, M7, M15, M16, A14, R14, R15, R16, R17, R18, K12, R19, R20, K13
 - [ ] **L1** The launch gate: every condition that must hold on the day we go to market — *nothing*
   - ? The gate itself is in the owner's words since 13 December, 15:35 (L1.12 and the lines under it): not the best device and not a device everyone has, but the first device on which the experience, tried, makes a person give up passive apps. The other conditions are still the session's reading of his words, not his.
   - [ ] **L1.1** A device exists on which the experience can be given whole: talk answered at the speed of talk, places and people shown, music played, a person seen standing up and stepping — *nothing*
@@ -886,7 +906,7 @@ The owner, 13 December: the stage that matters is the one where the experience i
     - ? A community needs people who keep it safe and alive; the company is to stay lean. Who?
     - with: K1, K5, K6
   - [ ] **L1.5** BDF's body dances any dance well enough that a person enjoys watching it — *nothing*
-    - with: B1, B10, B2, B3, B4, B5, B6, B7, B8, B9
+    - with: B1, B10, B2, B3, B4, B5, B6, B7, B8, B9, B11
   - [ ] **L1.6** BDF sees and hears the person well enough to answer what they did — *nothing*
     - with: E1, E3, E2, E4, E9, V13
   - [ ] **L1.7** Music plays with the lesson, lawfully and in time with the figure — *nothing*
@@ -957,6 +977,27 @@ The owner, 13 December: the stage that matters is the one where the experience i
   - ? (the machine asks) How does an AI distinguish a descriptive statement from an executable instruction within the list syntax?
   - ? (the machine asks) What validation prevents ambiguous phrasing from breaking the agent's interpretation across different platform files?
   - with: L0, X11, X12, D3, A10
+- [ ] **L12** What it is for: a human-like AI that has no ability to harm, which brings a person to their own body and through movement to other people; for every person in the world (the owner, 16 December: 'a much bigger vision than an online dance workshop') — *nothing*
+  - ? His words stand at the head of the ledger. Nothing in the machine or the library shows that BDF cannot harm, or that a visit leads a person to other people.
+  - ? The moment he names for going to market is the one at which an artificial personality cannot be told from a natural one. The gate of 13 December (L1.12) is the first device on which the experience makes a person give up passive apps. Are they the same moment? Not asked.
+  - with: L1.12, T4, C1, K9
+  - [ ] **L12.1** It cannot harm: built into what a visit does, and shown. Not assumed from dancing being good — *nothing*
+    - ? Read on 16 December: in a four-week randomised study of 981 people with a talking chatbot (MIT Media Lab and OpenAI, 2025), those who used it more each day were lonelier and more dependent on it, whatever kind they were given. What brings a person back every day is what his vision stands against in other products, and what R1 to R13 of this list ask of BDF.
+    - ? What would show it? Not time spent (L4). His words point to what happened to the person: they moved, the visit ended, they met people. No measure, no trial, nobody to ask.
+    - ? The owner: 'our system cannot be made negative.' Dancing can hurt a body that is pressed (C2), a comparison can hurt (K8), a friend that is a machine can stand in for people (T4). Each is a line here and none is shown.
+    - with: L4, R5, C1, C2, C10, T4, K8
+  - [ ] **L12.2** A visit leads to the body and to other people, and it ends: movement, then community and a feeling of connection, then a greater ability to cope — *nothing*
+    - ? Nothing in the library is a way from BDF to a person: where to dance nearby (K3), people who love the same dance (K1), human BDFs (K9) all stand at nothing.
+    - with: K1, K3, K9, K11, R17, T5
+  - [ ] **L12.3** Every person: also the one who does not move. 'Even a person who weighs 150 kilos will say: I will get up from the sofa and move ten steps today' — *nothing*
+    - ? The library holds no lesson made for a heavier body or for a person who sits (P14.1), and no study read on a first step for a person who does not move. Both were added to the research on 16 December; neither has run.
+    - ? Ten steps for a person of 150 kilos is a matter of health too: BDF never prescribes (C2). What it may say, and when it sends a person to a doctor, is not written.
+    - with: P14, P5, C2, R15, R16
+  - [~] **L12.4** What dancing does to a person, each claim with its witnesses: pain, troubles of the mind, sleep, how a person sees themselves, one healthy habit that opens the door to others — *partial*
+    - ? Read on 16 December by search, outside the library. Pain: dancing in time with other people raised the threshold of pain and brought strangers closer (Tarr, Launay, Cohen and Dunbar, 2015; 264 young people, groups of three). The mind: in a review of 218 trials of exercise for depression, the reductions for dance were large, from 15 trials of dance; larger trials are asked for (The BMJ, 2024). Sleep, self-image and the habit that opens the door: not read.
+    - ? Both findings are of dancing among people. Whether dancing in time with a figure on a screen does the same is not known.
+    - ? None of it is in the library's own research: five subjects of study were added that day and none has been read.
+    - with: T2, R17, K12, R18
 - [ ] **L2** The stages before the gate, and what each may be used for without being a launch — *nothing*
   - ? The owner said the present stage is not the launch. Whether anything is done in public before the gate is his decision, not written yet.
   - [ ] **L2.1** Today's display glasses: a voice, music, a small picture in one lens, adults only — *paper*
@@ -1050,7 +1091,7 @@ The owner, 13 December: the stage that matters is the one where the experience i
 
 ### P. The person
 
-Every person is different: who is dancing, what for, in which body, mind and mood. The mentor finds what fits and changes with the person. *86 lines: 58 do not work, 25 in part, 3 work; 25 questions.*
+Every person is different: who is dancing, what for, in which body, mind and mood. The mentor finds what fits and changes with the person. *91 lines: 62 do not work, 26 in part, 3 work; 33 questions.*
 
 - [~] **P1** The map of needs: what a person may ask for, and the dances that answer — *partial*
   - ? The 44 needs are the owner's examples and the session's additions. What do real people ask for? Nothing in the library comes from a person's own words.
@@ -1093,8 +1134,10 @@ Every person is different: who is dancing, what for, in which body, mind and moo
     - ? The 22 kinds are the owner's examples of 13 December, the lines of this list and a session's reading of what learners write under lessons. No person's own question is in the library (P1).
     - with: P1, X13
   - [ ] **P14.6** What the teacher does because of who the learner is, read in the lessons made for them: one model reads ten minutes, a second confirms each statement, with controls — *paper*
-    - ? Ran once, on the second night of 15 December, and read nothing: the cheap models that watch video were spent for the day, since two whole nights ran in one day of the provider (J28). One question went out; 23 stretches were counted as asked and 23 empty records written. Corrected on 16 December: with nobody to ask, nothing is asked, counted or written.
-    - ? A control is a statement kept from a lesson made for another kind of person. Such a statement can be true of this lesson too (go at your own pace): then a true reading is thrown out. The first readings are to be read by eye, against the lesson itself.
+    - ? Read by eye on 16 December after its first reading, by hand that morning (9 lessons, 78 of 646 minutes, 45 statements). The second model confirmed every one of the 45 and refused both controls in the 7 stretches that had two. About half of the statements were how a step is done, said as to any class, and under 'safety' stood corrections of how a step looks. The second model had been asked only whether a thing is in the film.
+    - ? Since that day the reader must say whom a thing is done for, a statement that does not say is dropped, and the second model says whether a thing is done for these learners or said to anyone. The first readings are made again. What the second form gives is not known before it is read by eye.
+    - ? Six of the 15 stretches of that morning lost their first question: the second reader was resting for a minute and was taken for missing. A stretch now waits for it.
+    - ? A control is a statement kept from a lesson made for another kind of person. Such a statement can be true of this lesson too (go at your own pace): then a true reading is thrown out. Not seen in the first reading.
     - ? The lessons are lessons of the internet: what a teacher does with a person in the room, whom the teacher sees, is not in them.
     - with: P14.1, T3.5, X6, E5
   - [ ] **P.hole.J26** The research was gathered dance by dance, and only by chance person by person. — *gap*; a named gap of the register (VULNERABILITIES.md, J26)
@@ -1103,7 +1146,23 @@ Every person is different: who is dancing, what for, in which body, mind and moo
   - ? How does it read an answer that is not words: silence, a look, a body that starts to move?
   - ? (the machine asks) What signals instantly tell BDF a demonstrated style fits the person?
   - ? (the machine asks) How does BDF transition from a silent demonstration to a shared conversation?
-  - with: T6, E5, R1
+  - with: T6, E5, R1, P2.1, P14
+  - [ ] **P2.1** A choice is shown, not asked: a very short demonstration and a very short question. BDF moves, BDF sings, and the scene around it changes with the answer (the owner, 16 December) — *nothing*
+    - ? BDF has no body that moves and no voice that sings (B1, T9). Until it has, a demonstration is a moment of someone's film: the library holds one for 174 of the 188 dances on the line, and a song that may be played for none.
+    - ? How short is very short? Nothing says how many seconds of a dance let a person know whether it speaks to them.
+    - with: B1, T7, T9, M12, R14, W2
+  - [~] **P2.2** What is offered: the parts of the world and the regions in them; the kind of movement (from the hip, the feet, the shoulders); what the music is of (love, heroism); and whatever else tells the dances apart — *partial*
+    - ? Nothing says which choice to show next: the one that splits what is left most evenly, or the one this person will enjoy most. It was tried on nobody.
+    - ? The needs are the owner's examples and the session's additions (P1). 'Music of love' and 'music of heroism' are read as the needs sensual and powerful: his words may mean more than that.
+    - with: P1, V3, M1, W1, P14.5
+  - [ ] **P2.3** 'If you want us to change direction, just say: change direction', and the experience opens anew — *nothing*
+    - with: T6, R1
+  - [ ] **P2.4** The person does not have to dance: 'sit, watch: we have films here, demonstrations, music' — *nothing*
+    - ? A film is shown only through its own platform (C6) and no song may be played (C4): what BDF can put before a person who only sits and watches is a list of links.
+    - with: C6, C4, R15, W2
+  - [ ] **P2.5** The profile is built all the time: from what the person chooses, and from their reactions — *nothing*
+    - ? Nothing is designed: which facts, how a choice becomes a kind of person (P14), where they are kept, who may delete them (P8).
+    - with: P8, P14, P14.2, E5, C3
   - [ ] **P2.m1** Visual demonstration triggers that present immediate options without asking the learner for verbal input. — *unknown*; proposed by gemini-3.5-flash-lite, confirmed by gemini-3.1-flash-lite, 2026-12-15; no session has looked at it
   - [ ] **P2.m2** Implicit preference indicators gathered continuously from tiny physical adjustments. — *unknown*; proposed by gemini-3.5-flash-lite, confirmed by gemini-3.1-flash-lite, 2026-12-15; no session has looked at it
   - [ ] **P.board.conversation** BDF asks and suggests in conversation — *paper*; the board: level 1; no fact written
@@ -1148,7 +1207,7 @@ Every person is different: who is dancing, what for, in which body, mind and moo
 
 ### T. The mentor: how dancing is taught
 
-The DNA of BDF: the research into how the best teachers teach, and the conversation it holds. *213 lines: 43 do not work, 162 in part, 8 work; 32 questions.*
+The DNA of BDF: the research into how the best teachers teach, and the conversation it holds. *234 lines: 64 do not work, 162 in part, 8 work; 33 questions.*
 
 - [~] **T1** The crowd wisdom of the best teachers: lessons studied, practices drawn, the mavericks found — *partial*
   - with: R10
@@ -1190,7 +1249,7 @@ The DNA of BDF: the research into how the best teachers teach, and the conversat
   - with: T2, T13
 - [~] **T2** The science of learning movement: topics read of topics listed — *partial*
   - [x] **T.board.science** Research on how movement is taught — *nightly*; the board: level 3; 75 of 90 topics read, 29 papers
-  - 112 lines counted by the machine (topic): 13 do not work, 99 in part, 0 work. Those that do not: adaptive tutors; human tutoring; learning in the first language; life skills that transfer; mentoring; movement direction; music with a part left out; non dancers learning to move; online dance learning; peer tutoring of movement; self compassion; teacher enthusiasm; virtual coaches.
+  - 133 lines counted by the machine (topic): 34 do not work, 99 in part, 0 work. Those that do not: a figure almost human; a first step for a person who does not move; adaptive tutors; answering to another person; bonds with one side only; dance and how a person sees themselves; dance and sleep; dance and troubles of the mind; dancing together and pain; dependence on a machine that talks; finding what a person likes by showing; how a figure moves when it talks; human tutoring; learning in the first language; life skills that transfer; machines that befriend and loneliness; mentoring; movement direction; moving in a heavy body; music with a part left out; non dancers learning to move; one habit opens the door to others; online dance learning; peer tutoring of movement; rapport with a figure on a screen; reading a feeling from a face; reading a feeling from a voice; self compassion; signs of interest in a person; speaking without pressure; teacher enthusiasm; the smallest reactions; virtual coaches; what keeps people from dancing.
 - [ ] **T20** Dancing taught as a universal language (17 November) — *paper*
   - with: V3
 - [ ] **T21** Ease and openness to learning: what puts a person at ease before the first step; learning joined with movement; a side of study and a side of company (the owner, 21 November) — *unknown*
@@ -1217,7 +1276,7 @@ The DNA of BDF: the research into how the best teachers teach, and the conversat
     - ? The people of the craft are taken from the talks read: a person nobody names in a talk is not found.
     - ? The first run, 15 December: 23 talks found, nine of them hers, 378 minutes; 40 minutes of one talk read, 16 statements kept. Five were read by eye against the talk's own captions: all five are said at the minute given; one named the wrong work. The checker had found all sixteen and refused only the invented statement: from that day a statement kept from another stretch is set among them too, and the checker is shown whom a statement is about.
     - ? The reader listed actors and film directors as people of the craft. From 15 December a person is of the craft only when the talk calls them so.
-    - ? 16 December: the readings made under the first form of the questions (74 of 385 minutes, among them the 40 minutes read by eye on 15 December) are made again under the second form, and the first night of the second form read nothing: the cheap models were spent for the day (J28). The public file says 0 of 422 minutes. The earlier readings are in the repository's history, not in its files.
+    - ? 16 December: the readings made under the first form of the questions are made again under the second. Its first reading, by hand that morning: 7 stretches, 70 of 422 minutes, 16 statements, each confirmed by the second model, which refused the invented statement in every stretch and the statement kept from elsewhere in the four stretches that had one. Not read by eye against the films. The earlier readings (among them the 40 minutes read by eye on 15 December) are in the repository's history, not in its files.
     - with: A7, K7
   - [ ] **T3.6** What she and her craft say in writing and in sound only: interviews in newspapers and magazines, podcasts on other platforms, seminars with no recording, her own posts, books — *nothing*
     - ? Nothing here reads them. His brief of 30 November lists nine interviews in writing, two seminars, the outline of a workshop and a podcast. A session with a reader can read some of them, one at a time; a site that declines the reader is not read another way.
@@ -1236,6 +1295,7 @@ The DNA of BDF: the research into how the best teachers teach, and the conversat
   - ? How does one character fit itself to every person and stay honest?
   - ? Where does warmth end and what the law calls building emotional dependence begin?
   - ? 13 December (16:08): the technology will make the illusion of a friend, a person beside you. BDF says it is a machine (C9) and behaves like a friend: what it answers when a person asks whether it is their friend is not written.
+  - ? 16 December: the owner names the moment at which an artificial personality cannot be told from a natural one. BDF says it is a machine (C9); the laws of 2026 ask the same wherever a person could be misled. How a figure that cannot be told from a person says so without breaking what it is to the person is not written.
   - with: C1, C10
   - [x] **T.board.persona** How a mentor sounds, and what it says in a hard moment — *nightly*; the board: level 3; no fact written
 - [~] **T5** The shape of a lesson: the first five minutes, a win at once, small pieces, a recap, the next visit — *partial*
@@ -1502,7 +1562,7 @@ The realities and environments BDF creates: the place, the dress, the people and
 
 ### B. The mentor's body
 
-The figure that shows every move. *18 lines: 17 do not work, 1 in part, 0 work; 8 questions.*
+The figure that shows every move. *19 lines: 18 do not work, 1 in part, 0 work; 9 questions.*
 
 - [ ] **B1** A figure that can dance any dance — *nothing*
   - ? The research says its makers are short of data and hold a genre only loosely. Which dances of ours could any of them dance today? Not tried.
@@ -1515,6 +1575,9 @@ The figure that shows every move. *18 lines: 17 do not work, 1 in part, 0 work; 
 - [ ] **B10** A made movement is kept only when a measure that is not its maker's agrees with the dance: the gate, as for music — *nothing*
   - ? Against what is a made dance measured? The films checked for each dance are the only witness held, and they are films, not motion.
   - with: X2
+- [ ] **B11** The figure moves as it speaks: gesture, look, answering with the body. 'I am not going to teach that movement: I need us to know how to realise it' (the owner, 16 December) — *nothing*
+  - ? Two subjects of study were added on 16 December (how a figure on a screen moves when it talks; rapport with such a figure; a figure almost human). None has run. The makers of motion that the watch follows make a figure dance, not talk.
+  - with: B7, B4, T6, B1
 - [ ] **B2** The words that drive the figure: the map of movement in the makers' own syntax — *nothing*
   - with: V3
   - [ ] **B.hole.I7** The mentor's body will be driven by words and music. — *gap*; a named gap of the register (VULNERABILITIES.md, I7)
@@ -1546,7 +1609,7 @@ The figure that shows every move. *18 lines: 17 do not work, 1 in part, 0 work; 
 
 ### E. The mentor's eyes and ears
 
-How BDF perceives the person: movement, voice, state. *13 lines: 12 do not work, 1 in part, 0 work; 4 questions.*
+How BDF perceives the person: movement, voice, state. *14 lines: 13 do not work, 1 in part, 0 work; 7 questions.*
 
 - [ ] **E1** What each device senses: cameras that look outward, movement of the head, the microphone; the phone, the watch, the earbuds — *paper*
   - ? Read from papers, not from any device's own documents.
@@ -1568,6 +1631,11 @@ How BDF perceives the person: movement, voice, state. *13 lines: 12 do not work,
 - [ ] **E5** Reading the person's state: tired, bored, discouraged, in pain — *nothing*
   - ? The signs, and the right to read them. For a child: who is told?
   - with: C1, C10, C3
+  - [ ] **E5.1** Reactions and micro-reactions: what today's technology reads from a face, a voice and a body, how surely, and what the law lets it read (the owner, 16 December: 'the kinds of AI that learn people from their reactions, their micro-reactions') — *nothing*
+    - ? Not read. Five subjects of study were added on 16 December (what a face, a voice and a body show; the smallest reactions; signs of interest); none has run. What can be read most surely may be what a person does: what they choose, how long they watch, whether the body begins to move.
+    - ? Read on 16 December: in the European Union a person must be told when a system reads their emotions (Article 50 of the AI Act, applied since 2 August 2026), and reading emotions is prohibited at work and in schools (Article 5). Whether a child's lesson at school with BDF falls under that was not asked of anyone.
+    - ? The owner: 'you too have intelligence in this field that should bring results already today.' A model reads a person from their words today. From a face in real time, on the devices of L1.1: not tried.
+    - with: P2.5, C3, C1, E1, L1.1.6
 - [~] **E7** When to say it: during the move or after — *partial*
 - [ ] **E8** The room: where the furniture is, what is safe — *nothing*
   - ? Named by two models on the first night of the red team; nothing held.
@@ -1616,7 +1684,7 @@ Where BDF runs, and how the library stays free of any one platform. *17 lines: 1
 
 ### K. Community
 
-People who share a love of a dance, or learn together. *21 lines: 18 do not work, 3 in part, 0 work; 7 questions.*
+People who share a love of a dance, or learn together. *22 lines: 19 do not work, 3 in part, 0 work; 9 questions.*
 
 - [ ] **K1** People who love one dance find each other — *nothing*
   - [ ] **K.board.groups** Continuing groups — *paper*; the board: level 1; no fact written
@@ -1631,6 +1699,10 @@ People who share a love of a dance, or learn together. *21 lines: 18 do not work
   - ? A lesson on video is watched alone. Where people learn a dance together at a distance (live classes, challenges, groups of one dance) was never looked at as a source.
   - ? The owner, 15 December: an experience that becomes shared with a community. Nothing in the research says how a teacher makes strangers into a group.
   - with: K1, K2, K8, R18
+- [ ] **K13** Answering to other people: 'we take better care of ourselves when we feel that we are also responsible for other people'; a human illusion has no sociality and no accountability (the owner, 16 December) — *nothing*
+  - ? BDF is itself a human-like AI. What in it gives a person someone to answer to: another learner, a human BDF (K9), a group of one dance (K1)? Nothing is designed, and the company is to stay lean (L1.4).
+  - ? A subject of study was added on 16 December (answering to another person, and staying with exercise). Not read.
+  - with: K9, K1, K11, K2, L12.2
 - [ ] **K2** Learning together from two places, with one BDF — *nothing*
   - with: D1
   - [ ] **K.board.classes** A shared class, each from home — *paper*; the board: level 1; no fact written
@@ -1660,7 +1732,7 @@ People who share a love of a dance, or learn together. *21 lines: 18 do not work
 
 ### R. Returning: boredom, the feed, staying
 
-Why a bored person turns to BDF and not to short videos, and comes back. *29 lines: 23 do not work, 4 in part, 2 work; 16 questions.*
+Why a bored person turns to BDF and not to short videos, and comes back. *31 lines: 25 do not work, 4 in part, 2 work; 18 questions.*
 
 - [ ] **R1** The feed: BDF shows and offers without being asked; moving between styles costs no effort — *nothing*
   - ? (the machine asks) How does the feed determine the exact moment to present a new offer without breaking concentration?
@@ -1704,6 +1776,12 @@ Why a bored person turns to BDF and not to short videos, and comes back. *29 lin
   - ? Counted on 15 December from the mentor's research; nothing gathers it or sets it beside the lines of this part. All of it is about a lesson on video: the next lesson, a series, a challenge. None of it is from a person who came back to BDF: nobody uses it yet (R6).
   - ? Where is wanting to return to be learned? Not from the owner (X15.16). Candidates, none read: studies of why learners leave a dance class (R10); the teachers whose learners write that they return every day; what the laws call a manipulative technique (R5).
   - with: R10, R5, R6, P14, T8
+- [ ] **R19** Coming back with no pressure: 'we are always here to give you this possibility. There is no pressure here. From now on this is here, in your life. We are for you' (the owner, 16 December) — *nothing*
+  - ? He asks for both: that the person come back and open it again all the time, and that nothing press them. R9 (reminded without being nagged) and R5 (a pull that is healthy) stand at nothing: no line says what BDF does on a day the person does not come.
+  - with: R5, R9, T4, L12.1
+- [ ] **R20** The first step of a person who does not move: gets up from the sofa, ten steps today, every encouragement — *nothing*
+  - ? Nothing read. Three subjects of study were added on 16 December (a first step for a person who does not move; moving in a heavy body; speaking without pressure).
+  - with: R15, R16, L12.3, P14.1, C2
 - [ ] **R4** The first second: what is there when the glasses go on — *nothing*
   - with: L1.8
 - [ ] **R5** A pull that is healthy: the line between inspiring a person and holding them — *nothing*
@@ -1730,7 +1808,7 @@ Why a bored person turns to BDF and not to short videos, and comes back. *29 lin
 
 ### X. Truth
 
-How anything said to a person is made true: witnesses, identity, sources, and the hunt for what is missing. *106 lines: 68 do not work, 34 in part, 4 work; 66 questions.*
+How anything said to a person is made true: witnesses, identity, sources, and the hunt for what is missing. *107 lines: 69 do not work, 34 in part, 4 work; 68 questions.*
 
 - [~] **X1** Nothing is put before a person on one witness (rule 12) — *partial*
   - [~] **X.board.by_rule** Cross-reference by rule: how teachers count, and how fast the music is — *partial*; the board: level 2; built 7 December (rule 12): 70 dances counted the same by two teachers; 16 tempos held by the research and a measure; the dissent is named
@@ -1867,6 +1945,10 @@ How anything said to a person is made true: witnesses, identity, sources, and th
     - ? On 15 December the false sentence was written in six files and a pull request (87), merged, and found false an hour later, when the code that finds lessons was read for the next step. The records were corrected the same day (88); the repository's history keeps the first form.
     - ? Nothing in the shield catches this. A sentence that says 'never' or 'nothing' about the machine is checked by nothing but the session that writes it.
     - with: X15.9, X15.4, X6
+  - [ ] **X15.19** What the owner is sure of is written as if it were shown — *paper*
+    - ? 16 December: 'our system cannot be made negative... there is only good here.' On 7 December he said not to be taken at his word only. The ledger holds the sentence as his, and beside it what it asks of the work (L12.1); the door of the library says the same in 'what_this_asks'.
+    - ? Nothing but a session keeps the two apart. A platform that reads only his words will read a promise.
+    - with: L12.1, X15.14, X6
   - [ ] **X.hole.J20** A title in place of what was said. — *gap*; a named gap of the register (VULNERABILITIES.md, J20)
   - [ ] **X.hole.J21** 'Ready' is the oldest definition. — *gap*; a named gap of the register (VULNERABILITIES.md, J21)
   - [ ] **X.hole.J22** The library leans to where lessons are filmed and written in English. — *gap*; a named gap of the register (VULNERABILITIES.md, J22)
@@ -1920,9 +2002,10 @@ How anything said to a person is made true: witnesses, identity, sources, and th
 
 ### C. Care and law
 
-Children, health, privacy, rights, the peoples the dances belong to. *25 lines: 18 do not work, 5 in part, 2 work; 3 questions.*
+Children, health, privacy, rights, the peoples the dances belong to. *25 lines: 18 do not work, 5 in part, 2 work; 4 questions.*
 
 - [ ] **C1** Children and machines that befriend: the law of each place, a parent's tools, the age assured — *nothing*
+  - ? Read on 16 December by search: California's law on companion chatbots in force since 1 January 2026, with a right for a person to sue; New York's since 5 November 2025; by July 2026 fifteen American states had passed laws on chatbots, ten of them in 2026, most with protections for minors; California passed a further package for children in September 2026. In the European Union, Article 50 of the AI Act (a person is told they are talking with an AI) applies since 2 August 2026. Read in law firms' and a news service's summaries, not in the laws themselves.
   - ? (the machine asks) How does the system ensure a parent's approval cannot be easily bypassed by a child?
   - ? (the machine asks) What specific local laws dictate machine friendship restrictions in the first launch countries?
   - with: P4, K5
@@ -1961,6 +2044,7 @@ Children, health, privacy, rights, the peoples the dances belong to. *25 lines: 
 - [ ] **C8** Who answers when someone is hurt; the terms a person accepts — *nothing*
   - with: O8
 - [ ] **C9** BDF says it is a machine, and says what it does not know — *paper*
+  - with: T4, L12.1
 
 ### O. Money and organisation
 
@@ -2042,7 +2126,7 @@ Grants and no investors, costs, continuity, the handover from one AI to the next
 
 ### N. The machine
 
-The nightly work, its engines, its window, its records. *159 lines: 104 do not work, 26 in part, 29 work; 20 questions.*
+The nightly work, its engines, its window, its records. *160 lines: 104 do not work, 26 in part, 30 work; 21 questions.*
 
 - [~] **N1** The night runs by itself; a failure is seen and said — *partial*
   - [~] **N1.1** The record of runs holds real runs and nothing else — *partial*
@@ -2075,7 +2159,7 @@ The nightly work, its engines, its window, its records. *159 lines: 104 do not w
   - [ ] **N.hole.J19** A film is shown and counted before anything has watched it. — *gap*; a named gap of the register (VULNERABILITIES.md, J19)
   - [ ] **N.hole.J27** A waiting run is cancelled when a second one comes to wait. — *gap*; a named gap of the register (VULNERABILITIES.md, J27)
   - [ ] **N.hole.J28** Two nights in one day of the provider: the second gets nothing from the cheap models. — *gap*; a named gap of the register (VULNERABILITIES.md, J28)
-  - 41 lines counted by the machine (stage): 4 do not work, 13 in part, 24 work. Those that do not: activation; bootstrap; door; readiness.
+  - 41 lines counted by the machine (stage): 4 do not work, 12 in part, 25 work. Those that do not: activation; bootstrap; door; readiness.
 - [ ] **N10** The records stay short enough to be read — *nothing*
   - ? Nothing limits them; they only grow.
   - with: O7, X10
@@ -2092,6 +2176,9 @@ The nightly work, its engines, its window, its records. *159 lines: 104 do not w
     - [ ] **N.hole.J4** The window's instructions were of 21 November. — *gap*; a named gap of the register (VULNERABILITIES.md, J4)
   - [ ] **N11.2** The mirror of the record in the database (11 November) — *unknown*
     - ? Not looked at since. Is it still written? Is it still needed?
+  - [~] **N11.3** What it is for stands at the head of what every AI and every agent reads first: the ledger, the instructions for an AI, the vision, the brief, the door of the library (the owner, 16 December: 'so that every platform that works on top of this vision understands it completely') — *partial*
+    - ? The site and the knowledge file kept in Lovable do not carry it: a message to Lovable costs credits (LOVABLE_BATCHES.md). The door carries it from the first night after 16 December; not yet read there.
+    - with: N11, D5
   - [ ] **N.board.board_on_site** This board on the site — *nothing*; the board: level 0; no fact written
 - [ ] **N12** The open work written in the ledger (36 items) is tied to the lines of this list — *nothing*
   - ? Not tied yet: the ledger's items and this list are two lists.

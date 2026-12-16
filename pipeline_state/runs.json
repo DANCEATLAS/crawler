@@ -1,93 +1,5 @@
 [
  {
-  "stage": "music",
-  "started": "2026-12-03T14:15:55Z",
-  "finished": "2026-12-03T14:22:08Z",
-  "counters": {
-   "dances_that_name_recordings": 423,
-   "recordings_named": 734,
-   "asked": 81,
-   "found": 43,
-   "performer_only": 19,
-   "not_found": 19,
-   "waiting_for_another_night": 114,
-   "requests": 150,
-   "found_so_far": 276,
-   "dances_with_a_recording_to_hear_so_far": 184,
-   "withheld_dances_not_offered": 5
-  },
-  "notes": [],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "free_music",
-  "started": "2026-12-03T14:22:08Z",
-  "finished": "2026-12-03T14:22:32Z",
-  "counters": {
-   "asked": 40,
-   "with_a_candidate_tonight": 12,
-   "dances_that_may_be_taught": 592,
-   "asked_so_far": 190,
-   "waiting_for_another_night": 402,
-   "dances_with_a_candidate_so_far": 60,
-   "candidates_so_far": 215,
-   "candidates_read_so_far": 0,
-   "offered_to_learners": 0
-  },
-  "notes": [],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "episodes",
-  "started": "2026-12-03T14:22:32Z",
-  "finished": "2026-12-03T14:33:24Z",
-  "counters": {
-   "built": 668,
-   "polished": 1,
-   "status_draft": 646,
-   "unchanged": 206,
-   "polish_rejected": 3,
-   "status_withheld-chapters": 227,
-   "status_complete": 1,
-   "llm_calls": 15,
-   "llm_failures": 13,
-   "llm_requests": 4,
-   "llm_unanswered": 3,
-   "llm_unserved": 2
-  },
-  "notes": [
-   "model trouble: waited_seconds 607, overloaded 10, model_gone 2, unusable_answer 1",
-   "episode packs: 874 (1 complete, 6 polished); gaps for 872 packs"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "translate",
-  "started": "2026-12-03T14:33:24Z",
-  "finished": "2026-12-03T14:41:56Z",
-  "counters": {
-   "translated": 2,
-   "scenes_translated": 66,
-   "scenes_master_kept": 8,
-   "failed": 4,
-   "llm_calls": 15,
-   "llm_failures": 12,
-   "llm_requests": 6,
-   "llm_unanswered": 4,
-   "llm_unserved": 4
-  },
-  "notes": [
-   "languages: es,fr,de,pt,it,ja,zh,ko,ar,hi,ru,id · translations to make: 6 (budget 6)",
-   "translations on file for the current masters: 2 across 12 languages",
-   "model trouble: waited_seconds 449, overloaded 10, model_gone 2, no_model_available 2"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
   "stage": "near",
   "started": "2026-12-03T14:41:59Z",
   "finished": "2026-12-03T14:42:00Z",
@@ -10075,6 +9987,145 @@
   "notes": [
    "weakest links: C1 (7 parts of the launch rest on it); E3 (6 parts of the launch rest on it); C5 (6 parts of the launch rest on it)",
    "weakest domains: B The mentor's body (17 of 18 lines do not work); E The mentor's eyes and ears (12 of 13 lines do not work); K Community (18 of 21 lines do not work)"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "for_whom",
+  "started": "2026-12-16T04:00:41Z",
+  "finished": "2026-12-16T04:04:49Z",
+  "counters": {
+   "lessons_taken_in": 0,
+   "lessons_under_such_a_topic_whose_title_does_not_say_whom_they_are_for": 34,
+   "stretches_asked": 13,
+   "stretches_read": 11,
+   "moves_proposed": 26,
+   "moves_kept_tonight": 25,
+   "moves_the_checker_did_not_find": 0,
+   "moves_said_to_anyone": 1,
+   "moves_without_the_learner_named": 0,
+   "stretches_not_read": 2,
+   "control_failed": 2,
+   "lessons_made_for_a_kind_of_person": 49,
+   "lessons_begun": 11,
+   "lessons_read_as_far_as_they_are_read": 6,
+   "minutes_read": 102,
+   "minutes_to_read": 646,
+   "statements_kept": 25,
+   "kinds_of_person_searched_for": 21,
+   "kinds_with_a_lesson": 11,
+   "kinds_with_a_lesson_read": 11,
+   "questions_asked": 23,
+   "llm_calls": 27,
+   "llm_failures": 3,
+   "llm_requests": 23,
+   "llm_unanswered": 0
+  },
+  "notes": [
+   "lessons made for a kind of person: 49 kept (11 of 21 kinds have one), 102 of 646 minutes read, 25 statements kept; no lesson yet for: a_heavier_or_unfit_body, a_stage, a_teenager, a_wedding, coming_back, experienced, hearing_or_sight, limited_movement, pain_or_injury, pregnancy",
+   "model trouble: waited_seconds 77, overloaded 2, model_gone 1"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "fit",
+  "started": "2026-12-16T04:04:49Z",
+  "finished": "2026-12-16T04:04:49Z",
+  "counters": {
+   "kinds_of_person": 22,
+   "spoken_to_by_two_kinds_of_witness_or_more": 14,
+   "spoken_to_by_one_kind_of_witness": 4,
+   "spoken_to_by_nothing": 4,
+   "kinds_with_a_lesson_made_for_them": 11,
+   "kinds_with_such_a_lesson_read": 11,
+   "lessons_made_for_a_kind_of_person": 52,
+   "of_them_read_for_what_is_done_for_them": 12,
+   "minutes_of_them_read": 110,
+   "of_them_read_for_how_they_teach": 35,
+   "things_done_for_them_confirmed_by_a_second_model": 30,
+   "items_of_the_research": 938,
+   "items_under_a_kind_of_person": 246
+  },
+  "notes": [
+   "the cut by person: of 22 kinds, 14 are spoken to by two kinds of witness, 4 by one, 4 by nothing (experienced, a_wedding, pregnancy, hearing_or_sight); 11 have a lesson made for them, 11 have one read; no lesson for: coming_back, experienced, a_wedding, roots, a_stage, a_teenager, pain_or_injury, limited_movement, a_heavier_or_unfit_body, pregnancy, hearing_or_sight"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "returns",
+  "started": "2026-12-16T04:04:49Z",
+  "finished": "2026-12-16T04:04:49Z",
+  "counters": {
+   "stages_read": 14,
+   "stages_that_gave_little": 12
+  },
+  "notes": [
+   "canon: a song is held for 51 of 700 dances asked; for 542 the music has another name or none in the catalogue",
+   "craft: of 27 talks of movement directors found, 1 are read to the end (70 of 422 minutes); 16 things said about how movement is taught are kept; of the 10 talks of the person the owner named, 1 are read to the end; her interviews in writing and her podcasts outside the video platform are read by nothing",
+   "crossref: the count is held by two teachers for 94 dances; for 263 one teacher counts and no second was found",
+   "episodes: 6 of 1197 episode packs are complete",
+   "for_whom: of 49 lessons made for a kind of person, 102 of 646 minutes are read; 25 things done for such learners are kept; tonight: 23 questions, 26 statements proposed, 1 of them said to any class and 0 that named no learner, 2 readings thrown out by a control",
+   "free_music: 568 free recordings gathered for 158 dances; 0 read; 0 offered to a learner",
+   "health: the night asked 457 questions of all kinds; about 1000 cheap ones are free each day; 349 lessons found wait to be watched",
+   "hero_qc: 293 listed dances have no film; 115 of them were looked for under the newest search; the videos left out, by reason: its title and description do not name the dance 3302, a music video, a song or a film 296, fewer than 5 likes 102, few likes or no comments, and its title does not name the dance 86",
+   "moves: of 2254 steps teachers named, 1916 carry a name no other lesson uses; 85 words are shared by five dances",
+   "pedagogy: 349 lessons found wait to be watched; last night 0 were watched and 0 of them were not lessons",
+   "research: of 214 new candidates the writer researched in 7 days, 53 were published; 83 were not dances and 73 were second pages of listed dances; last night two readers took 29 out of the queue before the writer and 1 wait to be read; 3 candidates are queued; 184 listed dances were never researched",
+   "tempo: a tempo is measured for 141 of 645 recordings found"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "checklist",
+  "started": "2026-12-16T04:04:49Z",
+  "finished": "2026-12-16T04:04:49Z",
+  "counters": {
+   "lines": 1158,
+   "written_by_hand": 490,
+   "proposed_by_the_machine": 11,
+   "moved_in_7_days_better": 27,
+   "moved_in_7_days_worse": 11,
+   "moved_in_7_days_new": 207,
+   "moved_in_7_days_gone": 7,
+   "do_not_work": 680,
+   "work_in_part": 379,
+   "work": 99,
+   "questions_nobody_has_answered": 405,
+   "ties_declared": 853,
+   "ties_that_hold": 12,
+   "ties_that_do_not_fit": 37,
+   "ties_open": 804,
+   "never_gone_over_by_a_session": 729,
+   "still_one_line": 307,
+   "not_reached_from_the_launch": 0,
+   "documents_never_read_for_the_list": 19,
+   "not_on_the_list": 0,
+   "bound_to_something_that_is_gone": 0,
+   "forecasts_due": 0,
+   "faults_of_the_source": 0,
+   "shield_weakest_links": 173,
+   "shield_said_and_every_line_at_nothing": 44,
+   "shield_oldest_said_at_nothing_days": 35,
+   "shield_messages_of_the_chat": 65,
+   "shield_messages_carried_by_no_entry": 0,
+   "shield_messages_compared_long_ago": 0,
+   "shield_asked_of_the_owner_and_open": 5,
+   "shield_decisions_of_his_never_put_to_him": 4,
+   "shield_weak_domains_the_night_feeds_nothing_in": 2,
+   "shield_states_on_the_word_of_a_session": 98,
+   "shield_launch_lines_with_no_measure_of_good_enough": 16,
+   "shield_dances_that_answer_the_whole_scene": 0,
+   "shield_long_lead_items_not_begun": 6,
+   "shield_ties_that_can_be_judged_today": 117,
+   "grew_by": 43
+  },
+  "notes": [
+   "weakest links: C1 (7 parts of the launch rest on it); B1 (6 parts of the launch rest on it); E3 (6 parts of the launch rest on it)",
+   "weakest domains: B The mentor's body (18 of 19 lines do not work); E The mentor's eyes and ears (13 of 14 lines do not work); K Community (19 of 22 lines do not work)"
   ],
   "errors": [],
   "version": "v3.3"

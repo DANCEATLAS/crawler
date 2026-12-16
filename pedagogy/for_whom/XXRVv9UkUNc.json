@@ -1,6 +1,6 @@
 {
  "youtube_id": "XXRVv9UkUNc",
- "version": 1,
+ "version": 2,
  "title": "20 Club Dance Moves ANYBODY Can Do in 2022",
  "channel": "Lord Hec",
  "seconds": 1303,
@@ -14,18 +14,51 @@
   {
    "start": 0,
    "end": 600,
-   "status": "no second reader",
-   "reader": "gemini-3.1-flash-lite",
-   "proposed": 6,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 2,
    "outside_the_stretch": 0,
-   "limits": "The stretch does not show any specific modifications for physical limitations or injuries.",
-   "made_for": "anybody",
+   "limits": "The stretch does not show any modifications for injuries or sitting learners, nor does it include rest breaks.",
+   "made_for": "ANYBODY",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "invented",
+    "said elsewhere"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
    "on": "2026-12-16"
   }
  ],
- "moves": [],
- "tries": {
-  "0": 0
- },
- "made_for": "anybody"
+ "moves": [
+  {
+   "t": "0:04",
+   "who": "",
+   "kind": "who_it_is_for",
+   "says": "The instructor states that these club dance moves are designed for anyone to do.",
+   "cue": "ANYBODY Can Do",
+   "case": "anybody can do",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "0:20",
+   "who": "",
+   "kind": "about_them",
+   "says": "The instructor reassures learners of any age, even a baby, that they can do this simple step.",
+   "cue": "even a baby",
+   "case": "even a baby",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  }
+ ],
+ "tries": {},
+ "read_to": 600,
+ "speakers": [],
+ "people_of_the_craft": [],
+ "made_for": "ANYBODY"
 }

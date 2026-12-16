@@ -1,7 +1,7 @@
 {
  "contract": "da_returns_v1",
  "what_this_is": "What each automation gave back for what it spent, read by rule from the machine's own records every night. A stage marked weak ran without error and gave little for what it spent; the mark says where to look and is not a measure of quality. The checklist shows the sentence beside the stage.",
- "updated": "2026-12-16T03:52:16Z",
+ "updated": "2026-12-16T04:04:49Z",
  "stages": {
   "research": {
    "says": "of 214 new candidates the writer researched in 7 days, 53 were published; 83 were not dances and 73 were second pages of listed dances; last night two readers took 29 out of the queue before the writer and 1 wait to be read; 3 candidates are queued; 184 listed dances were never researched",
@@ -17,10 +17,10 @@
    }
   },
   "pedagogy": {
-   "says": "335 lessons found wait to be watched; last night 0 were watched and 0 of them were not lessons",
+   "says": "349 lessons found wait to be watched; last night 0 were watched and 0 of them were not lessons",
    "weak": true,
    "figures": {
-    "lessons_waiting": 335,
+    "lessons_waiting": 349,
     "watched_last_night": 0,
     "not_lessons": 0,
     "steps_asked": 0,
@@ -30,19 +30,19 @@
    }
   },
   "hero_qc": {
-   "says": "317 listed dances have no film; 87 of them were looked for under the newest search; the videos left out, by reason: its title and description do not name the dance 2557, a music video, a song or a film 159, fewer than 5 likes 65, few likes or no comments, and its title does not name the dance 64",
+   "says": "293 listed dances have no film; 115 of them were looked for under the newest search; the videos left out, by reason: its title and description do not name the dance 3302, a music video, a song or a film 296, fewer than 5 likes 102, few likes or no comments, and its title does not name the dance 86",
    "weak": true,
    "figures": {
-    "without_a_film": 317,
-    "looked_for_under_the_newest_search": 87,
+    "without_a_film": 293,
+    "looked_for_under_the_newest_search": 115,
     "left_out_by_reason": {
-     "its title and description do not name the dance": 2557,
-     "a music video, a song or a film": 159,
-     "fewer than 5 likes": 65,
-     "few likes or no comments, and its title does not name the dance": 64,
-     "few likes for its views": 29,
-     "may not be shown inside a page": 7,
-     "too short or too long": 6
+     "its title and description do not name the dance": 3302,
+     "a music video, a song or a film": 296,
+     "fewer than 5 likes": 102,
+     "few likes or no comments, and its title does not name the dance": 86,
+     "few likes for its views": 50,
+     "too short or too long": 14,
+     "may not be shown inside a page": 7
     }
    }
   },
@@ -111,30 +111,30 @@
    }
   },
   "fit": {
-   "says": "of 22 kinds of person, 11 have a lesson made for them and 10 have one read for what is done for them (52 lessons, 10 read, 50 things confirmed by a second model); 14 kinds are spoken to by two kinds of witness, 4 by nothing",
-   "weak": true,
+   "says": "of 22 kinds of person, 11 have a lesson made for them and 11 have one read for what is done for them (52 lessons, 12 read, 30 things confirmed by a second model); 14 kinds are spoken to by two kinds of witness, 4 by nothing",
+   "weak": false,
    "figures": {
     "kinds_of_person": 22,
     "kinds_with_a_lesson": 11,
-    "kinds_with_a_lesson_read": 10,
+    "kinds_with_a_lesson_read": 11,
     "lessons": 52,
-    "lessons_read": 10,
-    "things_confirmed": 50,
+    "lessons_read": 12,
+    "things_confirmed": 30,
     "by_two_kinds_of_witness": 14,
     "by_nothing": 4
    }
   },
   "for_whom": {
-   "says": "of 49 lessons made for a kind of person, 78 of 646 minutes are read; 45 things done for such learners are kept; tonight: 23 questions, 45 statements proposed, 0 readings thrown out by a control",
+   "says": "of 49 lessons made for a kind of person, 102 of 646 minutes are read; 25 things done for such learners are kept; tonight: 23 questions, 26 statements proposed, 1 of them said to any class and 0 that named no learner, 2 readings thrown out by a control",
    "weak": true,
    "figures": {
     "lessons": 49,
-    "minutes_read": 78,
+    "minutes_read": 102,
     "minutes_to_read": 646,
-    "statements_kept": 45,
+    "statements_kept": 25,
     "questions": 23,
-    "proposed_tonight": 45,
-    "control_failed_tonight": 0
+    "proposed_tonight": 26,
+    "control_failed_tonight": 2
    }
   },
   "experience": {
@@ -174,12 +174,12 @@
    }
   },
   "health": {
-   "says": "the night asked 434 questions of all kinds; about 1000 cheap ones are free each day; 335 lessons found wait to be watched",
+   "says": "the night asked 457 questions of all kinds; about 1000 cheap ones are free each day; 349 lessons found wait to be watched",
    "weak": true,
    "figures": {
-    "questions_asked_last_night": 434,
+    "questions_asked_last_night": 457,
     "cheap_questions_free_a_day": 1000,
-    "lessons_waiting": 335
+    "lessons_waiting": 349
    }
   }
  },
@@ -216,9 +216,9 @@
   }
  },
  "the_free_day": {
-  "questions_asked_last_night": 434,
+  "questions_asked_last_night": 457,
   "cheap_questions_free_a_day": 1000,
-  "lessons_waiting": 335
+  "lessons_waiting": 349
  },
  "history": [
   {
@@ -268,7 +268,6 @@
     "craft",
     "crossref",
     "episodes",
-    "fit",
     "for_whom",
     "free_music",
     "health",
@@ -279,9 +278,9 @@
     "tempo"
    ],
    "ready": 188,
-   "lessons_waiting": 335,
-   "questions": 434,
-   "without_a_film": 317
+   "lessons_waiting": 349,
+   "questions": 457,
+   "without_a_film": 293
   }
  ]
 }

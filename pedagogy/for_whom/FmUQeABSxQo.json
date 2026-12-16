@@ -1,6 +1,6 @@
 {
  "youtube_id": "FmUQeABSxQo",
- "version": 1,
+ "version": 2,
  "title": "CHOREOGRAPHY: Pick Up + Retention | Dancer Tips w/ Antoine Troupe",
  "channel": "Antoine Troupe",
  "seconds": 594,
@@ -14,18 +14,51 @@
   {
    "start": 0,
    "end": 594,
-   "status": "no second reader",
-   "reader": "gemini-3.1-flash-lite",
-   "proposed": 6,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 2,
    "outside_the_stretch": 0,
-   "limits": "This stretch does not show the teacher demonstrating any dance steps or providing feedback on the learners' performance.",
-   "made_for": "fellow dancers",
+   "limits": "The stretch does not show any actual dance steps being taught or practiced physically.",
+   "made_for": "fellow dancers out there",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "invented",
+    "said elsewhere"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
    "on": "2026-12-16"
   }
  ],
- "moves": [],
- "tries": {
-  "0": 0
- },
- "made_for": "fellow dancers"
+ "moves": [
+  {
+   "t": "0:39",
+   "who": "",
+   "kind": "who_it_is_for",
+   "says": "The teacher addresses fellow dancers who are taking classes, training, or in rehearsals.",
+   "cue": "fellow dancers out there",
+   "case": "they are taking classes, training or in rehearsals",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "1:31",
+   "who": "",
+   "kind": "because_of_who",
+   "says": "The teacher tells dancers not to worry about mistakes they just made or how much more choreography they need to learn.",
+   "cue": "the move they just messed up",
+   "case": "they're thinking about the move they just messed up",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  }
+ ],
+ "tries": {},
+ "read_to": 594,
+ "speakers": [],
+ "people_of_the_craft": [],
+ "made_for": "fellow dancers out there"
 }

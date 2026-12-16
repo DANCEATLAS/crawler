@@ -1,6 +1,6 @@
 {
  "youtube_id": "rvu7iNIrNa8",
- "version": 1,
+ "version": 2,
  "title": "Latin Dance Workout for Beginners & Seniors // Fun 20 minute Cardio Boost!",
  "channel": "SeniorShape Fitness",
  "seconds": 1210,
@@ -14,25 +14,21 @@
   {
    "start": 0,
    "end": 600,
-   "status": "no reader",
-   "on": "2026-12-15"
-  },
-  {
-   "start": 0,
-   "end": 600,
    "status": "read",
+   "without_the_learner_named": 0,
    "reader": "gemini-3.5-flash-lite",
-   "proposed": 1,
+   "proposed": 2,
    "outside_the_stretch": 0,
-   "limits": "The teacher does not show modifications for sitting or specific injuries in this stretch.",
+   "limits": "The stretch does not show any learners other than the instructor, nor does it show modifications for sitting or specific injuries.",
    "made_for": "Beginners & Seniors",
    "checker": "gemini-3.1-flash-lite",
    "controls": [
-    "invented",
-    "said elsewhere"
+    "said elsewhere",
+    "invented"
    ],
    "not_said": 0,
    "said_otherwise": 0,
+   "said_to_anyone": 0,
    "on": "2026-12-16"
   }
  ],
@@ -41,17 +37,26 @@
    "t": "0:14",
    "who": "",
    "kind": "who_it_is_for",
-   "says": "The teacher tells the learners they do not need any equipment and that all the moves are low-impact.",
-   "cue": "You don't need any equipment, all moves are low impact",
-   "case": "",
+   "says": "The teacher states that no equipment is needed and all moves are low impact.",
+   "cue": "You don't need any equipment",
+   "case": "they don't need equipment",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "0:17",
+   "who": "",
+   "kind": "who_it_is_for",
+   "says": "The teacher reassures the learners that all moves are low impact.",
+   "cue": "all moves are low impact",
+   "case": "all moves are low impact",
    "reader": "gemini-3.5-flash-lite",
    "checker": "gemini-3.1-flash-lite",
    "stretch": 0
   }
  ],
- "tries": {
-  "0": 0
- },
+ "tries": {},
  "read_to": 600,
  "speakers": [],
  "people_of_the_craft": [],

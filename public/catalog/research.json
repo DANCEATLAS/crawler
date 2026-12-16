@@ -2,26 +2,33 @@
  "contract": "da_research_v1",
  "what_this_is": "The reading list of the mentor's study. A finding is shown only when the words quoted for it were found in the source. Most studies are about learning movement in general, not dance. Read by a machine, not yet checked by a person.",
  "counts": {
-  "topics": 112,
+  "topics": 133,
   "read": 95,
-  "next": 0,
-  "waiting": 0,
+  "next": 6,
+  "waiting": 15,
   "thin": 17,
   "no_sources": 0,
   "unanswered": 0,
-  "owner_topics": 46,
+  "owner_topics": 67,
   "owner_read": 36,
-  "papers": 58,
-  "papers_shown": 58,
-  "findings_checked": 441,
+  "papers": 62,
+  "papers_shown": 62,
+  "findings_checked": 450,
   "searches": 58,
-  "searches_asked": 34
+  "searches_asked": 35
  },
  "a_night": {
   "topics": 6,
   "papers": 4
  },
- "next": [],
+ "next": [
+  "finding_what_a_person_likes_by_showing",
+  "signs_of_interest_in_a_person",
+  "reading_a_feeling_from_a_face",
+  "the_smallest_reactions",
+  "reading_a_feeling_from_a_voice",
+  "rapport_with_a_figure_on_a_screen"
+ ],
  "groups": [
   {
    "key": "ease",
@@ -1907,6 +1914,190 @@
        "authors": "Wikipedia contributors",
        "journal": "Wikipedia"
       }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "person",
+   "name": "Knowing the person, and doing a person good",
+   "owner": true,
+   "topics": [
+    {
+     "key": "finding_what_a_person_likes_by_showing",
+     "name": "finding what a person likes by showing",
+     "state": "next",
+     "tags": [
+      "autonomy",
+      "demo_first"
+     ]
+    },
+    {
+     "key": "signs_of_interest_in_a_person",
+     "name": "signs of interest in a person",
+     "state": "next",
+     "tags": [
+      "checks_in"
+     ]
+    },
+    {
+     "key": "reading_a_feeling_from_a_face",
+     "name": "reading a feeling from a face",
+     "state": "next",
+     "tags": [
+      "names_the_feeling"
+     ]
+    },
+    {
+     "key": "the_smallest_reactions",
+     "name": "the smallest reactions",
+     "state": "next",
+     "tags": [
+      "names_the_feeling"
+     ]
+    },
+    {
+     "key": "reading_a_feeling_from_a_voice",
+     "name": "reading a feeling from a voice",
+     "state": "next",
+     "tags": [
+      "names_the_feeling"
+     ]
+    },
+    {
+     "key": "rapport_with_a_figure_on_a_screen",
+     "name": "rapport with a figure on a screen",
+     "state": "next",
+     "tags": [
+      "checks_in",
+      "social_connection"
+     ]
+    },
+    {
+     "key": "how_a_figure_moves_when_it_talks",
+     "name": "how a figure moves when it talks",
+     "state": "waiting",
+     "tags": [
+      "mirror_view"
+     ]
+    },
+    {
+     "key": "a_figure_almost_human",
+     "name": "a figure almost human",
+     "state": "waiting",
+     "tags": [
+      "character_and_attitude"
+     ]
+    },
+    {
+     "key": "machines_that_befriend_and_loneliness",
+     "name": "machines that befriend and loneliness",
+     "state": "waiting",
+     "tags": [
+      "social_connection"
+     ]
+    },
+    {
+     "key": "dependence_on_a_machine_that_talks",
+     "name": "dependence on a machine that talks",
+     "state": "waiting",
+     "tags": [
+      "autonomy"
+     ]
+    },
+    {
+     "key": "bonds_with_one_side_only",
+     "name": "bonds with one side only",
+     "state": "waiting",
+     "tags": [
+      "social_connection"
+     ]
+    },
+    {
+     "key": "answering_to_another_person",
+     "name": "answering to another person",
+     "state": "waiting",
+     "tags": [
+      "social_connection",
+      "reason_to_return"
+     ]
+    },
+    {
+     "key": "dancing_together_and_pain",
+     "name": "dancing together and pain",
+     "state": "waiting",
+     "tags": [
+      "social_connection",
+      "fun_and_energy"
+     ]
+    },
+    {
+     "key": "dance_and_troubles_of_the_mind",
+     "name": "dance and troubles of the mind",
+     "state": "waiting",
+     "tags": [
+      "rest_and_kindness"
+     ]
+    },
+    {
+     "key": "dance_and_sleep",
+     "name": "dance and sleep",
+     "state": "waiting",
+     "tags": [
+      "rest_and_kindness"
+     ]
+    },
+    {
+     "key": "dance_and_how_a_person_sees_themselves",
+     "name": "dance and how a person sees themselves",
+     "state": "waiting",
+     "tags": [
+      "learner_as_dancer"
+     ]
+    },
+    {
+     "key": "what_keeps_people_from_dancing",
+     "name": "what keeps people from dancing",
+     "state": "waiting",
+     "tags": [
+      "dance_is_for_everyone",
+      "normalise_mistakes"
+     ]
+    },
+    {
+     "key": "a_first_step_for_a_person_who_does_not_move",
+     "name": "a first step for a person who does not move",
+     "state": "waiting",
+     "tags": [
+      "quick_win",
+      "regression"
+     ]
+    },
+    {
+     "key": "moving_in_a_heavy_body",
+     "name": "moving in a heavy body",
+     "state": "waiting",
+     "tags": [
+      "body_adaptation",
+      "dance_is_for_everyone"
+     ]
+    },
+    {
+     "key": "speaking_without_pressure",
+     "name": "speaking without pressure",
+     "state": "waiting",
+     "tags": [
+      "autonomy",
+      "rest_and_kindness"
+     ]
+    },
+    {
+     "key": "one_habit_opens_the_door_to_others",
+     "name": "one habit opens the door to others",
+     "state": "waiting",
+     "tags": [
+      "reason_to_return",
+      "long_road"
      ]
     }
    ]
@@ -5226,6 +5417,176 @@
  ],
  "papers": [
   {
+   "key": "paper-med-32695306",
+   "title": "Effect of Exercise on Quality of Life in Parkinson's Disease: A Systematic Review and Meta-Analysis",
+   "on": "2026-12-16",
+   "tags": [
+    "reason_to_return",
+    "repetition"
+   ],
+   "authors": "Chen K, Tan Y, Lu Y, Wu J, Liu X, Zhao Y.",
+   "year": "2020",
+   "journal": "Parkinson's disease",
+   "url": "https://europepmc.org/article/MED/32695306",
+   "cited_by": 43,
+   "principle": "Regular exercise, including dance, significantly improves the quality of life for individuals with Parkinson's disease when practiced over a sustained period.",
+   "for_the_teacher": [
+    "Encourage students to commit to a consistent practice schedule of at least 12 weeks to experience the full benefits of the program.",
+    "Structure the curriculum to include regular, ongoing sessions that support long-term engagement rather than one-off classes."
+   ],
+   "when_it_does_not_apply": "The findings specifically refer to patients with Parkinson's disease.",
+   "findings": [
+    {
+     "finding": "Exercise interventions such as dance are effective in enhancing the quality of life for patients with Parkinson's disease.",
+     "quote": "Exercise interventions, especially aerobic exercise, dance, and Tai Chi, significantly improve QoL in PD patients.",
+     "source": "https://europepmc.org/article/MED/32695306"
+    },
+    {
+     "finding": "A minimum duration of 12 weeks of consistent exercise is required to achieve measurable improvements.",
+     "quote": "At least 12 weeks of exercise is needed to bring about significant benefits.",
+     "source": "https://europepmc.org/article/MED/32695306"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/32695306",
+     "title": "Effect of Exercise on Quality of Life in Parkinson's Disease: A Systematic Review and Meta-Analysis",
+     "authors": "Chen K, Tan Y, Lu Y, Wu J, Liu X, Zhao Y.",
+     "year": "2020",
+     "journal": "Parkinson's disease"
+    }
+   ]
+  },
+  {
+   "key": "paper-med-30008444",
+   "title": "Sport and dance interventions for healthy young people (15-24 years) to promote subjective well-being: a systematic review",
+   "on": "2026-12-16",
+   "tags": [
+    "social_connection",
+    "praise_and_expectancy",
+    "normalise_mistakes"
+   ],
+   "authors": "Mansfield L, Kay T, Meads C, Grigsby-Duffy L, Lane J, John A, Daykin N, Dolan P, Testoni S, Julier G, Payne A, Tomlinson A, Victor C.",
+   "year": "2018",
+   "journal": "BMJ open",
+   "url": "https://europepmc.org/article/MED/30008444",
+   "cited_by": 47,
+   "principle": "Group-based or peer-supported movement activities have the potential to improve subjective well-being in young people, though feelings of low competency can sometimes arise.",
+   "for_the_teacher": [
+    "Foster a sense of community by encouraging peer interaction or group-based practice sessions.",
+    "Address potential feelings of low competency by normalizing mistakes and celebrating small, achievable wins.",
+    "Incorporate meditative elements or mindful movement to support the well-being benefits of the dance practice."
+   ],
+   "when_it_does_not_apply": "The findings are specific to healthy young people aged 15-24 years and do not apply to paid professionals, elite athletes, or clinical dance therapy settings.",
+   "findings": [
+    {
+     "finding": "Group and peer-supported activities are associated with improved well-being.",
+     "quote": "Published literature suggests meditative physical activity (yoga and Baduanjin Qigong) and group-based or peer-supported sport and dance has some potential to improve subjective well-being.",
+     "source": "https://europepmc.org/article/MED/30008444"
+    },
+    {
+     "finding": "Participants may experience negative feelings regarding their own ability during these interventions.",
+     "quote": "Grey literature suggests sport and dance improve subjective well-being but identify negative feelings of competency and capability.",
+     "source": "https://europepmc.org/article/MED/30008444"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/30008444",
+     "title": "Sport and dance interventions for healthy young people (15-24 years) to promote subjective well-being: a systematic review",
+     "authors": "Mansfield L, Kay T, Meads C, Grigsby-Duffy L, Lane J, John A, Daykin N, Dolan P, Testoni S, Julier G, Payne A, Tomlinson A, Victor C.",
+     "year": "2018",
+     "journal": "BMJ open"
+    }
+   ]
+  },
+  {
+   "key": "paper-med-30219460",
+   "title": "\"Dance Therapy\" as a psychotherapeutic movement intervention in Parkinson's disease",
+   "on": "2026-12-16",
+   "tags": [
+    "fun_and_energy",
+    "reason_to_return",
+    "body_adaptation"
+   ],
+   "authors": "Michels K, Dubaz O, Hornthal E, Bega D.",
+   "year": "2018",
+   "journal": "Complementary therapies in medicine",
+   "url": "https://europepmc.org/article/MED/30219460",
+   "cited_by": 83,
+   "principle": "Dance therapy serves as an effective and enjoyable mind-body intervention that supports physical, emotional, and social well-being for individuals with Parkinson's disease.",
+   "for_the_teacher": [
+    "Design movement sequences that integrate physical, emotional, and cognitive elements to support holistic well-being.",
+    "Ensure the dance program is structured as a consistent, long-term intervention to maintain feasibility and engagement.",
+    "Focus on movements that specifically target motor function improvements while maintaining an enjoyable, non-clinical atmosphere."
+   ],
+   "when_it_does_not_apply": "The study notes that further research is needed with larger groups and participants matched for disease severity to confirm efficacy.",
+   "findings": [
+    {
+     "finding": "Dance therapy is a safe and feasible intervention that participants find enjoyable and beneficial.",
+     "quote": "DT is introduced as an enjoyable mind-body intervention for PD. Further studies powered for efficacy and with groups matched for disease severity are warranted.",
+     "source": "https://europepmc.org/article/MED/30219460"
+    },
+    {
+     "finding": "Participants in dance therapy programs showed improvements in motor function measures.",
+     "quote": "The greatest improvement in motor measures was in MDS-UPDRS III (-4.12 (dance) vs. -1.75 (control)).",
+     "source": "https://europepmc.org/article/MED/30219460"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/30219460",
+     "title": "\"Dance Therapy\" as a psychotherapeutic movement intervention in Parkinson's disease",
+     "authors": "Michels K, Dubaz O, Hornthal E, Bega D.",
+     "year": "2018",
+     "journal": "Complementary therapies in medicine"
+    }
+   ]
+  },
+  {
+   "key": "paper-med-24936965",
+   "title": "Physiotherapy for Parkinson's disease: a comparison of techniques",
+   "on": "2026-12-16",
+   "tags": [
+    "repetition"
+   ],
+   "authors": "Tomlinson CL, Herd CP, Clarke CE, Meek C, Patel S, Stowe R, Deane KH, Shah L, Sackley CM, Wheatley K, Ives N.",
+   "year": "2014",
+   "journal": "The Cochrane database of systematic reviews",
+   "url": "https://europepmc.org/article/MED/24936965",
+   "cited_by": 115,
+   "principle": "Physiotherapy techniques for movement rehabilitation in Parkinson's disease vary widely, but there is insufficient evidence to show that one specific intervention is more effective than another.",
+   "for_the_teacher": [
+    "Focus movement rehabilitation on maximizing functional ability and supporting overall wellbeing."
+   ],
+   "findings": [
+    {
+     "finding": "Physiotherapy for Parkinson's disease aims to maximize functional ability and minimize secondary complications through movement rehabilitation.",
+     "quote": "The role of physiotherapy is to maximise functional ability and minimise secondary complications through movement rehabilitation within a context of education and support for the whole person.",
+     "source": "https://europepmc.org/article/MED/24936965"
+    },
+    {
+     "finding": "Trials evaluating various physiotherapy interventions, including exercise, treadmill training, cueing, dance, and martial arts, feature small patient numbers and wide methodological variations.",
+     "quote": "Trials were classified into the following intervention comparisons: general physiotherapy, exercise, treadmill training, cueing, dance and martial arts. A total of 43 trials were identified with 1673 participants. All trials used small patient numbers",
+     "source": "https://europepmc.org/article/MED/24936965"
+    },
+    {
+     "finding": "The content and delivery of physiotherapy interventions varied widely across the reviewed trials.",
+     "quote": "The content and delivery of the physiotherapy interventions varied widely in the trials included within this review, so no quantitative meta-analysis could be performed.",
+     "source": "https://europepmc.org/article/MED/24936965"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/24936965",
+     "title": "Physiotherapy for Parkinson's disease: a comparison of techniques",
+     "authors": "Tomlinson CL, Herd CP, Clarke CE, Meek C, Patel S, Stowe R, Deane KH, Shah L, Sackley CM, Wheatley K, Ives N.",
+     "year": "2014",
+     "journal": "The Cochrane database of systematic reviews"
+    }
+   ]
+  },
+  {
    "key": "paper-med-33262716",
    "title": "A Device for Children's Instrumental Creativity and Learning: An Overview of the MIROR Platform",
    "on": "2026-12-15",
@@ -7692,6 +8053,6 @@
    ]
   }
  ],
- "fingerprint": "05cb96ae4506415a",
- "updated": "2026-12-15"
+ "fingerprint": "6575c12eddd8cfe9",
+ "updated": "2026-12-16"
 }
