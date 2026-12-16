@@ -163,12 +163,24 @@ def measure(root=".", today=None):
             by_two_kinds_of_witness=two, by_nothing=none)
     c = _c(last, "for_whom")
     if c:
-        lessons, minutes, whole, kept, asked, proposed, failed, anyone, unnamed = (int(c.get(k) or 0) for k in (
+        lessons, minutes, whole, kept, asked, proposed, failed, anyone, unnamed, title = (int(c.get(k) or 0) for k in (
             "lessons_made_for_a_kind_of_person", "minutes_read", "minutes_to_read", "statements_kept", "questions_asked", "moves_proposed", "control_failed",
-            "moves_said_to_anyone", "moves_without_the_learner_named"))
-        put("for_whom", "of %d lessons made for a kind of person, %d of %d minutes are read; %d things done for such learners are kept; tonight: %d questions, %d statements proposed, %d of them said to any class and %d that named no learner, %d readings thrown out by a control" % (
-            lessons, minutes, whole, kept, asked, proposed, anyone, unnamed, failed), not kept or minutes * 4 < whole, lessons=lessons, minutes_read=minutes, minutes_to_read=whole, statements_kept=kept,
+            "moves_said_to_anyone", "moves_without_the_learner_named", "moves_that_only_repeat_the_title"))
+        put("for_whom", "of %d lessons made for a kind of person, %d of %d minutes are read; %d things done for such learners are kept; tonight: %d questions, %d statements reached the second model, "
+                        "%d of them said to any class; before it %d gave no fact about the learners as their reason and %d only repeated the title; %d readings thrown out by a control" % (
+            lessons, minutes, whole, kept, asked, proposed, anyone, unnamed, title, failed), not kept or minutes * 4 < whole, lessons=lessons, minutes_read=minutes, minutes_to_read=whole, statements_kept=kept,
             questions=asked, proposed_tonight=proposed, control_failed_tonight=failed)
+
+    c = _c(last, "choices")
+    if c:
+        n, shown, danced, nothing, places, with_one, ready, ready_danced, waits, read = (int(c.get(k) or 0) for k in (
+            "choices", "choices_with_a_moment_to_show", "choices_with_the_dance_danced", "choices_with_nothing_to_show", "places", "places_with_a_ready_dance", "ready_dances", "ready_with_the_dance_danced",
+            "subjects_of_study_it_waits_for", "of_them_read"))
+        put("choices", "of %d choices a mentor can put before a person, %d have a ready dance with a moment of a lesson to show, %d one in which the dance is danced, and %d have nothing to show; %d of %d places have a ready dance; "
+                       "of %d ready dances %d hold the dance danced; the mentor can move, sing and play nothing itself; no moment was looked at for whether it shows the thing chosen; "
+                       "which choice is shown first is not known (%d of %d subjects of study read)" % (n, shown, danced, nothing, with_one, places, ready, ready_danced, read, waits),
+            nothing * 4 > n or ready_danced * 2 < ready or not read, choices=n, with_a_moment_to_show=shown, with_the_dance_danced=danced, with_nothing_to_show=nothing, places=places,
+            places_with_a_ready_dance=with_one, ready_dances=ready, ready_with_the_dance_danced=ready_danced)
 
     # the line: what the dances on the way lack
     line = (_j(root, "pipeline_state", "active_ready.json", default={}) or {}).get("profiles") or {}

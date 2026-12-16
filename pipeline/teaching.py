@@ -610,6 +610,26 @@ def says_whom(slug, title):
     words, title = _SAYS_WHOM.get(slug), str(title or "")
     return bool(words and words.search(title) and (slug in NAMED_BY_THEIR_DANCE or _DANCING.search(title) or (slug in CALLED_MOVEMENT and _MOVING.search(title))))
 
+# Read by eye on 16 December 2026: a lesson for a couple before their wedding had been found by a search for a party and stood
+# under "an evening out", while "a wedding" showed no lesson; a class "for Beginners & Seniors" stood under older people only.
+# A title that says who the learner is says so wherever the lesson was found. Only two topics are trusted that far: the words of
+# the others are also in the names of songs and bands ("blind", "teen", "child") or say how a lesson feels ("slow", "step by
+# step"), and count only where the search itself was aimed at such a person.
+NAMES_THE_PERSON = ("first-steps", "for-a-wedding")
+
+
+def kinds_named(slug, title):
+    """The kinds of person a lesson kept under the topic `slug` is made for, by its own title: the kinds of its topic, and those of a
+    topic in NAMES_THE_PERSON whose words the title says. () when the title does not say whom the lesson is for."""
+    if not says_whom(slug, title):
+        return ()
+    out = list(MADE_FOR.get(slug) or ())
+    for other in NAMES_THE_PERSON:
+        if other != slug and _SAYS_WHOM[other].search(str(title or "")):
+            out += [k for k in MADE_FOR[other] if k not in out]
+    return tuple(out)
+
+
 def people_searches():
     """Every search for lessons made for a kind of person: each kind's first search before any kind's second."""
     rows = [(n, i, slug, q) for i, (slug, _, _, _, qs) in enumerate(FOR_PEOPLE) for n, q in enumerate(qs)]

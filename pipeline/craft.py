@@ -277,20 +277,27 @@ def moves_of(answer, start, end, kinds=None):
     return out[:MOVES_A_STRETCH], outside
 
 
-def with_the_controls(yid, start, moves, elsewhere=(), tries=0, false=None):
+def with_the_controls(yid, start, moves, elsewhere=(), tries=0, false=None, general=None):
     """The moves with the controls set among them at places the checker cannot guess. A control is a statement this stretch
     does not make: one that no talk of the craft makes, and, when the readings hold one, a statement kept from ANOTHER stretch
     (a checker that asks itself only whether a statement sounds like the craft says yes to that one). Seen on 15 December:
     the first checker found all sixteen statements of four stretches and refused the invented one each time, which shows that
-    it does not say yes to everything and nothing more. A control carries "control": what it is. Another try, another control."""
+    it does not say yes to everything and nothing more. A control carries "control": what it is. Another try, another control.
+    general: for a reading that asks whom a thing is done for (for_whom.py), statements of what a teacher says to any class, each
+    with the reason it is given under: a checker that calls one of them done for these learners does not tell the two apart."""
     false = FALSE if false is None else false
     h = int(hashlib.sha1(("%s|%s|%s" % (yid, start, tries)).encode("utf-8")).hexdigest(), 16)
     at = lambda n: moves[(h // n) % len(moves)]["t"] if moves else clock(start)
-    controls = [{"t": at(1), "says": false[h % len(false)], "cue": "", "case": "", "control": "invented"}]
+    invented = false[h % len(false)]
+    says, case = (invented, "") if isinstance(invented, str) else invented       # a reading whose statements each carry a reason gives its invented ones a reason too
+    controls = [{"t": at(1), "says": says, "cue": "", "case": case, "control": "invented"}]
     pool = [m for m in elsewhere if m.get("says") and all(m["says"] != x["says"] for x in moves)]
     if pool:
         e = pool[(h // 11) % len(pool)]
         controls.append({"t": at(5), "says": e["says"], "cue": e.get("cue") or "", "case": e.get("case") or "", "control": "said elsewhere"})
+    if general:
+        said, why = general[(h // 13) % len(general)]
+        controls.append({"t": at(7), "says": said, "cue": "", "case": why, "control": "said to anyone"})
     listed = list(moves)
     for n, c in enumerate(controls):
         listed.insert((h // (3 + 4 * n)) % (len(listed) + 1), c)
@@ -306,10 +313,12 @@ def readers(llm):
     return writers, ask(video=True, avoid=writers)
 
 
-def read_stretch(llm, yid, talk, start, end, elsewhere=(), tries=0, read=None, check=None, false=None, kinds=None, what="TALK", needs_case=False):
+def read_stretch(llm, yid, talk, start, end, elsewhere=(), tries=0, read=None, check=None, false=None, kinds=None, what="TALK", needs_case=False, general=None):
     """One stretch read by one model and checked by a different one. Two questions at most.
     -> {"start", "end", "status", "reader", "checker", "proposed", "kept": [...], ...}; status 'read' moves the talk on.
-    read, check, false, kinds, what: another reading's own questions, controls and kinds (for_whom.py reads lessons with this reader)."""
+    read, check, false, kinds, what: another reading's own questions, controls and kinds (for_whom.py reads lessons with this reader).
+    needs_case: True, or the reading's own sieve (move, talk) -> None to keep the statement, else the name under which it is counted
+    and dropped before any checker sees it. general: see with_the_controls."""
     read, check = read or READ, check or CHECK
     ask = dict(strong=False, temperature=0.1, max_tokens=3000, video_url="https://www.youtube.com/watch?v=%s" % yid, video_seconds=end - start, video_start=start)
     where = "THE %s: %s (channel: %s).\nTHE STRETCH: from %s to %s of the video." % (what, talk.get("title") or "", talk.get("channel") or "", clock(start), clock(end))
@@ -328,8 +337,16 @@ def read_stretch(llm, yid, talk, start, end, elsewhere=(), tries=0, read=None, c
         return out
     moves, outside = moves_of(answer, start, end, kinds)
     if needs_case:                                           # for_whom.py: a statement that does not say whom it is done for is not a statement about a kind of person
-        named = [m for m in moves if m["case"]]
-        out["without_the_learner_named"] = len(moves) - len(named)
+        sieve = needs_case if callable(needs_case) else (lambda m, _talk: None if m["case"] else "without_the_learner_named")
+        named, dropped = [], Counter()
+        for m in moves:
+            why = sieve(m, talk)
+            if why:
+                dropped[why] += 1
+            else:
+                named.append(m)
+        out["without_the_learner_named"] = 0
+        out.update(dropped)
         moves = named
     out.update(reader=reader, proposed=len(moves), outside_the_stretch=outside, kept=[], limits=" ".join(str(answer.get("limits") or "").split())[:240],
                speakers=[{"name": a_name(s.get("name")), "role": str(s.get("role") or "").strip().lower()[:40]} for s in answer.get("speakers") or [] if isinstance(s, dict) and a_name(s.get("name"))][:8],
@@ -343,7 +360,7 @@ def read_stretch(llm, yid, talk, start, end, elsewhere=(), tries=0, read=None, c
     if not (getattr(llm, "wait_until_askable", None) or llm.askable)(video=True, avoid=writers + [reader]):
         out["status"] = "no second reader"
         return out
-    listed = with_the_controls(yid, start, moves, elsewhere, tries, false)
+    listed = with_the_controls(yid, start, moves, elsewhere, tries, false, general)
     statements = "\n".join("%d. [%s] %s%s%s" % (n, m["t"], m["says"], (" (the cue given: %s)" % m["cue"]) if m["cue"] else "", (" (about: %s)" % m["case"]) if m["case"] else "")
                            for n, m in enumerate(listed, 1))
     out["questions"] = 2
@@ -416,6 +433,7 @@ def read_a_talk(llm, yid, talk, rec, budget, day, rep, others=(), far=None, **ho
             rep.inc("moves_the_checker_did_not_find", got.get("not_said", 0) + got.get("said_otherwise", 0))
             rep.inc("moves_said_to_anyone", got.get("said_to_anyone", 0))
             rep.inc("moves_without_the_learner_named", got.get("without_the_learner_named", 0))
+            rep.inc("moves_that_only_repeat_the_title", got.get("only_the_title", 0))
             rec["stretches"].append({k: v for k, v in got.items() if k not in ("kept", "speakers", "people_of_the_craft")})
         else:
             rep.inc("stretches_not_read")

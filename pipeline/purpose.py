@@ -38,5 +38,6 @@ PURPOSE = OrderedDict((
         "Time spent is not the measure of success (the owner, 13 December 2026): what happened to the person is.",
         "BDF says it is a machine, also when it cannot be told from a person.",
         "A person's reactions are read only with their knowledge. Nothing here is medical advice."]),
-    ("read_more", "LEDGER.md, 'What this is for'; PRODUCT_VISION.md, the owner's update of 16 December 2026; CHECKLIST.md, the lines L12 and P2"),
+    ("read_more", "LEDGER.md, 'What this is for'; PRODUCT_VISION.md, the owner's update of 16 December 2026; CHECKLIST.md, the lines L12 and P2; "
+                  "choices.json: the choices that can be put before a person and what can be shown for each today (it decides nothing and says what is not known)"),
 ))
