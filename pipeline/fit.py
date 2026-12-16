@@ -250,9 +250,11 @@ def run(root="."):
         rep.note("the mentor's research is not written yet: nothing to cut")
         return rep.finish()
     from . import teaching
+    from .for_whom import VERSION as READ_AS
     by_video = lambda folder: {r.get("youtube_id"): r for r in teaching._records(os.path.join(root, folder)).values() if isinstance(r, dict) and r.get("youtube_id")}
     out = build(system, jload(os.path.join(root, "public", "catalog", "person.json"), {}) or {}, jload(os.path.join(root, "public", "catalog", "craft.json"), {}) or {},
-                (jload(os.path.join(root, "pedagogy", "foundation_lessons.json"), {}) or {}).get("topics") or {}, by_video(teaching.METHODS_DIR), by_video(os.path.join("pedagogy", "for_whom")))
+                (jload(os.path.join(root, "pedagogy", "foundation_lessons.json"), {}) or {}).get("topics") or {}, by_video(teaching.METHODS_DIR),
+                {yid: r for yid, r in by_video(os.path.join("pedagogy", "for_whom")).items() if r.get("version") == READ_AS})       # a reading made under an older form of the questions is made again, and is not shown meanwhile
     save_if_changed(os.path.join(root, "public", "catalog", "fit.json"), out, day)
     for k, v in out["counts"].items():
         rep.inc(k, v)

@@ -20,7 +20,9 @@ A_SET = {"youtube_id": "ASET0000001", "title": "ECSTATIC DANCE deep house journe
 TOPICS = {"older-beginners": {"lessons": [SENIORS, NOT_SAID]}, "children": {"lessons": [KIDS]}, "arriving": {"lessons": [A_SET]}}
 MOVES = [{"t": "0:20", "who": "", "kind": "who_it_is_for", "says": "The teacher says the class is for people over sixty who have not danced for years, and that no experience is needed.", "cue": "", "case": "people over sixty"},
          {"t": "3:10", "who": "", "kind": "safety", "says": "The teacher tells them to keep a chair beside them and to hold its back whenever they turn.", "cue": "hold the chair", "case": "anyone unsure of their balance"},
-         {"t": "2:00", "who": "", "kind": "a kind nobody listed", "says": "A statement of a kind that is not among the kinds this reading asks for.", "cue": "", "case": ""}]
+         {"t": "2:00", "who": "", "kind": "a kind nobody listed", "says": "A statement of a kind that is not among the kinds this reading asks for.", "cue": "", "case": "x"},
+         {"t": "4:00", "who": "", "kind": "pace_and_rest", "says": "The teacher counts the step slowly, eight counts at a time, before the music is put on.", "cue": "", "case": ""},
+         {"t": "5:00", "who": "", "kind": "safety", "says": "The teacher tells them to bend the knees slightly with every heel movement so the legs do not look stiff.", "cue": "", "case": "they are older"}]
 FOR_KIDS = [{"t": "1:00", "who": "", "kind": "first_words", "says": "The teacher greets the children by asking each of them to show the biggest jump they have, before anything is taught.", "cue": "show me your jump", "case": "the children"}]
 LENGTHS = {"SENIORS0001": 2400, "KIDS0000001": 500}
 
@@ -28,7 +30,8 @@ LENGTHS = {"SENIORS0001": 2400, "KIDS0000001": 500}
 def honest(not_said=()):
     def answer(user):
         lines = [l for l in user.split("THE STATEMENTS:\n", 1)[1].splitlines() if l.strip()]
-        return {"verdicts": [{"n": n, "verdict": "not said" if any(f in l for f in W.FALSE) or any(w in l for w in not_said) else "said"} for n, l in enumerate(lines, 1)]}
+        return {"verdicts": [{"n": n, "verdict": "not said" if any(f in l for f in W.FALSE) or any(w in l for w in not_said) else "to anyone" if "bend the knees" in l else "said"}
+                             for n, l in enumerate(lines, 1)]}
     return answer
 
 
@@ -118,11 +121,15 @@ class Night(Base):
             got = json.load(fh)
         self.assertEqual(([m["kind"] for m in got["moves"]], got["moves"][0]["reader"], got["moves"][0]["checker"], got["read_to"], got["seconds"], got["made_for"], got["kinds"]),
                          (["who_it_is_for", "safety"], "lite-a", "lite-b", 600, 1800, "people over sixty", ["an_older_person"]))
+        # the statement that names no learner never reached the checker; the one about how a step looks reached it and was said to be for any class
+        first = got["stretches"][0]
+        self.assertEqual((first["proposed"], first["without_the_learner_named"], first["said_to_anyone"], c["moves_said_to_anyone"], c["moves_without_the_learner_named"], got["version"]), (3, 1, 1, 1, 1, 2))
+        self.assertNotIn("eight counts at a time", llm.asked[1][3])
         self.assertEqual((c["statements_kept"], c["minutes_read"], c["minutes_to_read"], c["kinds_with_a_lesson"], c["kinds_with_a_lesson_read"], c["questions_asked"]), (3, 18, 38, 2, 2, 4))
         # among the children's statements two controls are set: an invented one, and one kept from the older people's lesson (of a kind that belongs to its learners).
         # The older people's lesson, read first, had only the invented one: no other lesson was read yet
         statements = lambda user: [l for l in user.split("THE STATEMENTS:\n", 1)[1].splitlines() if l.strip()]
-        self.assertEqual((len(statements(llm.asked[1][3])), len(statements(llm.asked[3][3])), sum("over sixty" in l or "hold its back" in l for l in statements(llm.asked[3][3]))), (3, 3, 1))
+        self.assertEqual((len(statements(llm.asked[1][3])), len(statements(llm.asked[3][3])), sum("over sixty" in l or "hold its back" in l for l in statements(llm.asked[3][3]))), (4, 3, 1))
         with open(os.path.join(root, "pedagogy", "for_whom", "KIDS0000001.json"), encoding="utf-8") as fh:
             kids = json.load(fh)
         self.assertEqual(([m["kind"] for m in kids["moves"]], kids["read_to"], sorted(kids["stretches"][0]["controls"])), (["first_words"], 500, ["invented", "said elsewhere"]))

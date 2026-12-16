@@ -554,6 +554,24 @@ class LLM:
         return [m for p, m in self._order(strong, video, avoid=avoid)
                 if m not in self.dead and self._rest.get(m, 0) <= time.time() and self.allowance.permitted(p)]
 
+    def alive(self, strong=False, video=False, avoid=None):
+        """The models a question could still go to in this run: the resting ones too, the retired ones not."""
+        if not self.enabled:
+            return []
+        self.dead.update(m for m, back in LLM.SPENT_UNTIL.items() if back > time.time())
+        return [m for p, m in self._order(strong, video, avoid=avoid) if m not in self.dead and self.allowance.permitted(p)]
+
+    def wait_until_askable(self, strong=False, video=False, avoid=None):
+        """The models a question could go to now, after waiting for one that only rests (the bounded wait of json itself).
+        16 December 2026: a second reader that rested for a minute was taken for a missing one, and 6 of 15 stretches of the
+        first reading of lessons made for a kind of person were lost after their first question had been asked."""
+        able = self.askable(strong, video, avoid)
+        if able or not self.enabled:
+            return able
+        if self._wait_for_rested(self._order(strong, video, avoid=avoid)):
+            return self.askable(strong, video, avoid)
+        return []
+
     def json(self, system, user, strong=False, temperature=0.2, max_tokens=4000, image_b64=None, prefer=None, video_url=None, video_seconds=480,
              video_start=0, avoid=None):
         """Return parsed JSON from the first provider/model that works. None if all fail.
