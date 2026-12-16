@@ -837,3 +837,17 @@ The owner: "open." (the browser). The second night of 15 December (06:47 to 07:5
 
 422 tests.
 
+## 16 December 2026, later: what this is for
+
+The owner, 10:21 and 10:22: how BDF comes to know its client; a human-like AI that has no ability to harm; "everything I have told you here now has to enter the AI's ledger... a much bigger vision than being an online dance workshop".
+
+**Written where every AI reads first.** `LEDGER.md`, a section at its head, "What this is for": his eight points, then what they ask of the work. `AGENTS.md` and `AI_BRIEF.md`: a first paragraph that sends there. `PRODUCT_VISION.md`: the two messages, translated. `pipeline/purpose.py`: the same in short, carried by `manifest.json` and `mentor_brief.json` under `what_it_is_for`, so that an agent that reads only the open files reads it.
+
+**The standing research he asked for.** `pipeline/teaching.py`: 21 subjects of study, read first, in a seventh strand ("Knowing the person, and doing a person good"), with their Hebrew names in `public/catalog/site.json`: finding what a person likes by showing; signs of interest; a feeling read from a face, from a voice; the smallest reactions; rapport with a figure on a screen; how a figure moves when it talks; a figure almost human; machines that befriend and loneliness; dependence on a machine that talks; bonds with one side only; answering to another person; dancing together and pain; dance and troubles of the mind; dance and sleep; dance and how a person sees themselves; what keeps people from dancing; a first step for a person who does not move; moving in a heavy body; speaking without pressure; one habit that opens the door to others.
+
+**Read by search that day, for what the vision asks** (five searches; summaries by law firms, a news service, the studies' own pages): the laws on companion chatbots in force; Article 50 and Article 5 of the European AI Act; the four-week randomised study of 981 people with a talking chatbot; the review of 218 trials of exercise for depression; the study of dancing in time and the threshold of pain.
+
+**The list.** L12 to L12.4 (what it is for; it cannot harm, shown and not assumed), P2.1 to P2.5 (the conversation of choices that are shown), E5.1, B11, R19, R20, K13, N11.3, the lean X15.19 (what the owner is sure of is written as if shown), W124 to W132, messages 146 and 147, a tie that does not fit (R1 and L12.1).
+
+**Not done.** Nothing gathers the choices and what can be shown for each into one file for a mentor. Nothing reads a person. No subject of the new strand has been read. 424 tests.
+

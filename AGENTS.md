@@ -4,6 +4,7 @@
 
 ## The owner, December 2026 (what this file did not say until 13 December)
 
+- **What this is for (16 December):** not an online dance workshop. BDF is to be the human-like AI that has no ability to harm: it brings a person to their own body and, through movement, to other people; it comes to know a person by showing, not by questioning; it never presses. Read "What this is for" at the head of `LEDGER.md` before any work, all of it. That BDF cannot harm is built and shown, never assumed; BDF says it is a machine.
 - **The product:** the best teacher, with the widest knowledge, fitted to each person, in a product people want to keep using. **The launch:** not an app; at the stage of the technology at which the experience itself makes people stay (glasses of augmented reality common among children; a bored person turning to BDF and not to short videos). All work is toward that (`LEDGER.md`, "The product and its launch").
 - **The checklist** (`CHECKLIST.md`; source `pipeline_state/checklist.json`) holds every element BDF and Dance Atlas depend on. It is read first, it grows at every update, and nothing enters the machine or the records without a line in it (rule 14).
 - **How he is answered:** in Hebrew, in the chat, short and large. The picture from the checklist: what does not work, what does not work together, what is not understood, where to look and why. Never a show of what was done; no apology; no prototype; no documents to open.

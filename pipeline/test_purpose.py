@@ -1,0 +1,30 @@
+"""What BDF is for, in the owner's words of 16 December 2026: the door of the library and the mentor's brief carry it, so
+that an agent that reads only the open files reads it too."""
+import json
+import unittest
+
+from . import door
+from .purpose import PURPOSE, SAID_ON
+
+
+class Purpose(unittest.TestCase):
+    def test_the_purpose_says_what_bdf_is_and_what_it_is_not(self):
+        self.assertEqual(SAID_ON, "2026-12-16")
+        self.assertEqual(list(PURPOSE), ["said_by", "it_is_not", "the_time_it_is_made_for", "what_bdf_is", "why_dance", "what_dancing_does_in_his_words",
+                                         "how_bdf_comes_to_know_a_person", "how_bdf_is_with_a_person", "what_this_asks", "read_more"])
+        self.assertIn("online dance workshop", PURPOSE["it_is_not"])
+        self.assertIn("no ability to harm", PURPOSE["what_bdf_is"])
+        self.assertTrue(any("change direction" in line for line in PURPOSE["how_bdf_comes_to_know_a_person"]))
+        self.assertTrue(any("No pressure" in line for line in PURPOSE["how_bdf_is_with_a_person"]))
+        # his claims are marked as his, and what they ask of the work is said: that it cannot harm is shown, not assumed
+        self.assertTrue(PURPOSE["what_dancing_does_in_his_words"] and any("says it is a machine" in line for line in PURPOSE["what_this_asks"]))
+        self.assertTrue(any("not given by dancing being good" in line for line in PURPOSE["what_this_asks"]))
+        json.dumps(PURPOSE)
+
+    def test_the_mentors_brief_carries_it(self):
+        brief = door.mentor_brief({"dna": [{"theme": "See it", "do": "Show the whole thing once before breaking it down.", "evidence_kinds": 2}], "mentor": {}, "counts": {}})
+        self.assertEqual(brief["what_it_is_for"]["what_bdf_is"], PURPOSE["what_bdf_is"])
+
+
+if __name__ == "__main__":
+    unittest.main()

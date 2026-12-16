@@ -2,6 +2,10 @@
 
 **Current direction — 16 November 2026: read `LEDGER.md` first.** The 14 November pause was lifted on the owner's direction the day it went live: the writing engine runs on Google Gemini's free tier only (`pipeline_state/spending_policy.json`), OpenAI stays off, and budgets are sized to the free limits (`.github/workflows/atlas_daily.yml`). The mission is the starting line: many thousands of active-ready profiles (`ACTIVE_READY.md`, `pipeline/readiness.py`). Where older text below disagrees about spending, budgets or models, `LEDGER.md` and the workflow file govern. All of V01–V18 remain in force. Mark a verified owner-only request **ACTION NEEDED** and necessary awareness **PLEASE NOTE**. No purchases, paid models, Lovable builds or launch.
 
+## Owner update — 16 December 2026: what this is for
+
+Not an online dance workshop. BDF is to be the human-like AI that has no ability to harm, the one that brings a person to their body and to other people, for every person in the world. It comes to know a person by showing (a very short demonstration and a very short question), and it never presses. Read "What this is for" at the head of `LEDGER.md`, and the owner's update of the same date in `PRODUCT_VISION.md`, before anything in this file.
+
 ## Owner update — 11 November 2026: Active Profiles and human BDFs
 
 The destination is **Active Profile** readiness for an exceptional interactive platform, not movie production. Prepare many thousands of profiles, ultimately every living dance with meaningful variants, while retaining the full Atlas and Viral vision below. The first AI BDF guides learners into multiple consenting human BDF relationships matched to their musical and social desires: shared experiences, learning, synchronized movement and belonging. Support split-screen, live on-camera/shared-screen participation and optional future AR.
