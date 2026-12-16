@@ -239,9 +239,69 @@
      "on": "2026-12-15"
     }
    ]
+  },
+  {
+   "id": "R17",
+   "what": "Joint stress metrics for seventy-year-olds with prosthetic hips performing lateral twists",
+   "why": "The mentor will give a seventy-year-old with a new hip a dance that dislocates it because joint loads are unmapped.",
+   "fill": "Orthopedic recovery clearance data from geriatric physical therapy archives",
+   "count": "145 movements tested on artificial joints",
+   "named_by": [
+    {
+     "chair": "older_beginner",
+     "part": "person",
+     "model": "gemini-3.5-flash-lite",
+     "on": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "R18",
+   "what": "A database of medication-specific movement restrictions for the elderly, mapping common prescriptions to prohibited joint ranges or balance-heavy maneuvers.",
+   "why": "A seventy-year-old on blood thinners or beta-blockers faces severe injury or dizziness; the mentor could suggest a dangerous movement without knowing the pharmacological profile.",
+   "fill": "An integration of standard drug-side-effect databases with dance-movement-load profiles.",
+   "count": "342 common medications linked to movement safety.",
+   "named_by": [
+    {
+     "chair": "older_beginner",
+     "part": "person",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "R19",
+   "what": "A 'Time-to-Fatigue' metric specifically calibrated for sedentary seniors to prevent overexertion during initial sessions.",
+   "why": "Without a baseline for deconditioned muscles, the mentor risks causing muscle strain or heart stress, leading the user to abandon the project permanently.",
+   "fill": "A baseline test of seated movement duration compared to the user's reported activity levels.",
+   "count": "150 baseline movement patterns for geriatric deconditioning.",
+   "named_by": [
+    {
+     "chair": "older_beginner",
+     "part": "person",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "R20",
+   "what": "A 'Proprioceptive Drift' calibration for AR glasses used by seniors with vision or balance changes.",
+   "why": "If the glasses delay the visual representation of the dance floor, it creates a sensory mismatch that causes immediate falls for those with inner-ear issues.",
+   "fill": "A latency-compensation rule for display devices used in motion-based guidance.",
+   "count": "5 milliseconds maximum allowed input-to-display latency.",
+   "named_by": [
+    {
+     "chair": "older_beginner",
+     "part": "person",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-16"
+    }
+   ]
   }
  ],
- "last_id": 16,
+ "last_id": 20,
  "chairs_named_as_missing": [
   {
    "by": "parent_of_a_small_child",
@@ -278,13 +338,33 @@
    "model": "gemini-3.1-flash-lite",
    "on": "2026-12-15",
    "who": "A public health epidemiologist focused on long-term musculoskeletal wellness."
+  },
+  {
+   "by": "older_beginner",
+   "model": "gemini-3.5-flash-lite",
+   "on": "2026-12-16",
+   "who": "A physical therapist specializing in geriatric joint replacements"
+  },
+  {
+   "by": "older_beginner",
+   "model": "gemini-3.1-flash-lite",
+   "on": "2026-12-16",
+   "who": "A geriatric physical therapist specializing in home-safety modifications."
   }
  ],
- "said_to_be_wrong": [],
- "turn": 3,
+ "said_to_be_wrong": [
+  {
+   "chair": "older_beginner",
+   "model": "gemini-3.1-flash-lite",
+   "on": "2026-12-16",
+   "says": "The existing list fails to distinguish between 'beginner' and 'geriatric beginner'; a seventy-year-old's 'beginner' is not the same as a thirty-year-old's."
+  }
+ ],
+ "turn": 4,
  "sat": {
   "parent_of_a_small_child": 1,
   "kindergarten_teacher": 1,
-  "physiotherapist": 1
+  "physiotherapist": 1,
+  "older_beginner": 1
  }
 }

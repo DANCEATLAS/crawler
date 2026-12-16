@@ -519,13 +519,9 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
@@ -536,6 +532,7 @@
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "rhythm": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
@@ -683,6 +680,106 @@
    }
   },
   {
+   "youtube_id": "de4vH8mwSC0",
+   "url": "https://www.youtube.com/watch?v=de4vH8mwSC0",
+   "title": "Ukrainian Dance Tutorial: Mastering the Small Tynok",
+   "channel": "USDANCER",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:03",
+     "seconds": 3,
+     "segment": "intro",
+     "note": "Introduction and origin of the word tynok"
+    },
+    {
+     "t": "0:15",
+     "seconds": 15,
+     "segment": "breakdown",
+     "note": "Step 1 leg work breakdown"
+    },
+    {
+     "t": "0:48",
+     "seconds": 48,
+     "segment": "slow_practice",
+     "note": "Legs practice at speed"
+    },
+    {
+     "t": "0:59",
+     "seconds": 59,
+     "segment": "breakdown",
+     "note": "Step 2 arm positions breakdown"
+    },
+    {
+     "t": "1:30",
+     "seconds": 90,
+     "segment": "slow_practice",
+     "note": "Arms practice at speed"
+    },
+    {
+     "t": "1:40",
+     "seconds": 100,
+     "segment": "breakdown",
+     "note": "Step 3 combining legs and arms"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Small Tynok - Legs",
+     "counts": "1-2-3-4"
+    },
+    {
+     "name": "Small Tynok - Arms",
+     "counts": "1-2-3-4"
+    }
+   ],
+   "cues": [
+    "Prepare your right leg for the ront",
+    "Open your arms to the first position"
+   ],
+   "images": [
+    "resembles jumping over a wattle fence",
+    "you are holding a big ball"
+   ],
+   "teacher_style": "The teacher explains the origin of the move and breaks it down into clear numbered steps for legs and arms. He alternates between verbal explanation, slow demonstration, and faster practice clips.",
+   "distinctive_method": "Explaining the cultural and etymological background of the dance step name before physical instruction.",
+   "what_works": [
+    "Numbered step-by-step breakdown",
+    "Visual text overlays for counts and step titles"
+   ],
+   "what_hinders": [
+    "Lack of multiple camera angles for footwork"
+   ],
+   "evidence": [
+    {
+     "start_s": 4,
+     "end_s": 15,
+     "topic": "teaching",
+     "observation": "Teacher speaks directly to camera explaining word etymology.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 15,
+     "end_s": 22,
+     "topic": "movement",
+     "observation": "Demonstrating foot preparation for tynok step 1.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "p4MDkNvJvnQ",
    "url": "https://www.youtube.com/watch?v=p4MDkNvJvnQ",
    "title": "Ukrainian Dance Tutorial: Master the Povzunets Trick Step-by-Step",
@@ -780,6 +877,6 @@
   "polished": false,
   "file": "episodes/ukrainian-dance.json"
  },
- "fingerprint": "74f902fc59447616",
- "updated": "2026-12-15"
+ "fingerprint": "b55f0517a0a3d83b",
+ "updated": "2026-12-16"
 }

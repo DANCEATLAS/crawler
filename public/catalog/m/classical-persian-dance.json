@@ -1,37 +1,37 @@
 {
  "contract": "da_music_card_v1",
- "slug": "canary-dance",
- "name": "Canary dance",
+ "slug": "classical-persian-dance",
+ "name": "Classical Persian Dance",
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 7,
-  "missing": 22
+  "one_witness": 5,
+  "missing": 24
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
    "state": "missing",
-   "the_catalogues_were_asked": true
+   "the_catalogues_were_asked": false
   },
   "tradition": {
    "state": "one witness",
-   "value": "historical",
+   "value": "living",
    "witnesses": [
     "the dance's research"
    ]
   },
   "belongs_to": {
    "state": "one witness",
-   "value": "Spain / France / Italy, Europe",
+   "value": "Iran, Middle East",
    "witnesses": [
     "the dance's research"
    ]
   },
   "described": {
    "state": "one witness",
-   "value": "A rapid, driving instrumental movement driven by sharp, short bow strokes or plucked strings, defined by an energetic dotted rhythm and an insistent repeating melodic or bass cell.",
+   "value": "The music originates from an acoustic chamber setting of one or two melodic instruments accompanied by a single hand drum. In modern performance contexts, the music expands into a full orchestra that provides a dynamic, theatrical backdrop for concert choreography.",
    "witnesses": [
     "the dance's research"
    ]
@@ -42,21 +42,13 @@
    "state": "missing"
   },
   "meter": {
-   "state": "one witness",
-   "value": "binary (early) or ternary 3/4, 6/8, 6/4 (Baroque)",
-   "witnesses": [
-    "the dance's research"
-   ]
+   "state": "missing"
   },
   "counted": {
    "state": "missing"
   },
   "rhythm_cell": {
-   "state": "one witness",
-   "value": "dotted notes with an upbeat (anacrusis) consisting of a sixteenth and eighth, or eighth and quarter",
-   "witnesses": [
-    "the dance's research"
-   ]
+   "state": "missing"
   },
   "rhythm_as_a_grid": {
    "state": "missing"
@@ -72,11 +64,9 @@
   "instruments": {
    "state": "one witness",
    "value": [
-    "chitarrone",
-    "Spanish baroque guitar",
-    "strings/violin",
-    "lute",
-    "harpsichord"
+    "melodic instruments",
+    "drum",
+    "orchestral instruments"
    ],
    "witnesses": [
     "the dance's research"
@@ -99,7 +89,7 @@
  "form": {
   "form": {
    "state": "one witness",
-   "value": "instrumental suite section, balletto sequence, or ostinato variations",
+   "value": "Small-ensemble chamber arrangements expanded into 20th-century orchestral suites",
    "witnesses": [
     "the dance's research"
    ]
@@ -149,8 +139,8 @@
   }
  },
  "care": {
-  "the_tradition_is_named": "Spain / France / Italy, Europe",
+  "the_tradition_is_named": "Iran, Middle East",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-08"
+ "updated": "2026-12-16"
 }

@@ -373,9 +373,73 @@
    "arms": "performance",
    "formation": "performance",
    "signature_moves": "performance",
-   "study_video": "performance"
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "JMHv3mVPARE",
+   "url": "https://www.youtube.com/watch?v=JMHv3mVPARE",
+   "title": "Aprendamos los pasos principales del \"Taquirari\"",
+   "channel": "Villa Alemana en casa",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "Spanish",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "intro",
+     "note": "Teacher introduces herself and the new dance topic"
+    },
+    {
+     "t": "0:37",
+     "seconds": 37,
+     "segment": "context",
+     "note": "Teacher explains the origin, context, and nature of the Taquirari dance"
+    },
+    {
+     "t": "0:55",
+     "seconds": 55,
+     "segment": "full_demo",
+     "note": "Video footage showing couples dancing Taquirari in traditional settings"
+    }
+   ],
+   "teacher_style": "The instructor introduces folkloric dances through conversational lectures and video demonstrations. She speaks warmly and contextualizes the dance historically and culturally before teaching specific steps.",
+   "distinctive_method": "Combining classroom-style lecture on folklore with documentary footage of regional dancers to introduce choreography.",
+   "what_works": [
+    "Clear cultural and geographical introduction"
+   ],
+   "what_hinders": [
+    "No actual step breakdown in this introductory segment"
+   ],
+   "evidence": [
+    {
+     "start_s": 5,
+     "end_s": 36,
+     "topic": "teaching",
+     "observation": "Teacher speaking directly to the camera in indoor setting",
+     "viewpoint": "front",
+     "cannot_infer": "unknown",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 98,
+     "end_s": 126,
+     "topic": "movement",
+     "observation": "Dancers in traditional attire performing partner steps outdoors",
+     "viewpoint": "front",
+     "cannot_infer": "weight transfer",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "bxaRvhcvVWc",
@@ -452,6 +516,6 @@
   "polished": false,
   "file": "episodes/taquirari.json"
  },
- "fingerprint": "7865a9bcee305ca8",
- "updated": "2026-12-15"
+ "fingerprint": "9bedb206d4f290f4",
+ "updated": "2026-12-16"
 }

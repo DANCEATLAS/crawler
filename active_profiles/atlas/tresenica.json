@@ -1,13 +1,69 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Dancers hold hands.",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "Semicircle.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "Steady and proud with careful balance of the body.",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "2/4",
+      "mood_keywords": [
+        "steady",
+        "proud"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "Semicircle",
+      "level_notes": "not described in sources",
+      "rhythm": "2/4"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "4acc175f79a28c97e219134797bec5b4f11a55b9252c5a81d5d33a16dd9d7b00",
+  "fingerprint": "523d16150ced0080f08155870da74bac3cce051505fd5361f854d8a3ab2a2c5e",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +71,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, what_to_avoid",
+      "music_structure: rhythm_pattern, sound_description",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific footwork patterns for the four versions of Tresenica? Evidence needed: Consult Dimovski, Mihailo. (1977:46-51). Macedonian folk dances."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +101,18 @@
   ],
   "music_options": [],
   "name": "Tresenica",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "d07fb28df4dabbad",
+      "next_evidence": "Consult Dimovski, Mihailo. (1977:46-51). Macedonian folk dances.",
+      "question": "What are the specific footwork patterns for the four versions of Tresenica?",
+      "source": "https://en.wikipedia.org/wiki/Tresenica",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current sources only describe the posture and formation, not the actual dance steps."
+    }
+  ],
+  "research_file": "research_results/tresenica.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +124,7 @@
   "slug": "tresenica",
   "sources": [
     "https://en.wikipedia.org/wiki/Tresenica",
-    "Source: Tresenica on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Tresenica"
+    "https://www.wikidata.org/wiki/Q7838769"
   ],
   "state": "researching",
   "video_evidence": []

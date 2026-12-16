@@ -1,13 +1,86 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex mythological nuances",
+          "Heavy traditional ornaments that may cause tripping"
+        ],
+        "counts": "Basic 1-2-3-4 rhythmic steps",
+        "duration_minutes": "15",
+        "game_version": "The 'Golden Trunk' relay: children move in dance patterns to 'deliver' a symbolic trunk across the circle."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid directional changes",
+          "Extended periods of standing without support"
+        ],
+        "counts": "Simple 4-count walking steps",
+        "seated_version": "Focus on the narrative arm gestures and upper body swaying while seated in a circle to mimic the courtyard formation.",
+        "standing_version": "Slow-tempo walking patterns with hand gestures, using a chair for balance during the longer narrative sequences.",
+        "tempo_and_range": "Reduced tempo to focus on the storytelling aspect rather than the 'powerful' stepping."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      " what_to_avoid": "Avoid disconnected movements that do not align with the narrative song lyrics",
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "Moving in patterns that reflect emotion and storytelling",
+      "formation_and_space": "Open courtyards, often at the house of the village head",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "None; community-based group performance",
+      "posture": "Graceful yet powerful",
+      "signature_moves": [
+        {
+          "description": "Movement sequences that correspond to specific plot points in the Sorathi folklore",
+          "name": "Narrative Patterning"
+        }
+      ],
+      "tempo_feel": "Rhythmic and narrative-driven",
+      "what_to_avoid": ""
+    },
+    "music_profile": {
+      "instruments": [
+        "Traditional drums",
+        "Traditional musical instruments (unspecified)"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "devotional",
+        "celebratory",
+        "narrative",
+        "rhythmic"
+      ],
+      "musical_form": "Song-driven folklore with distinct scenes",
+      "reference_recordings": [],
+      "rhythm_pattern": "Rhythmic drumbeats that set the tone for specific narrative scenes",
+      "sound_description": "The sound is characterized by a continuous rhythmic drumming that supports a vocal retelling of the Sorathi legend. The music shifts in tone to match the emotional arc of the story, from the sadness of the abandoned baby to the joy of the royal reunion.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Narrative singing that tells the story of Queen Sorathi"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Enter the courtyard in a processional formation",
+        "Establish the rhythmic pulse following the lead drummer",
+        "Execute graceful arm movements to signal the start of the narrative",
+        "Transition into powerful stepping patterns to depict dramatic scenes",
+        "Circle the performance space to engage the gathered community"
+      ],
+      "formation": "Open courtyard circle or semi-circle",
+      "level_notes": "Requires stamina for two-week festival periods and the ability to synchronize movements with complex storytelling.",
+      "rhythm": "Rhythmic drumbeats synchronized with narrative songs"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "3d04bfd2223f3c6d9a26296fd09bd3f2d4dbfe5b61af0e49121521622180f881",
+  "fingerprint": "f0d8bad2defdfc91ec43dfb3b077c4a7298c7dcdf0d17c396554d25e9887a50e",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +88,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific gender roles in the dance, particularly for the roles of the 15 queens or the King? Evidence needed: https://en.wikipedia.org/wiki/Sorathi_Nritya"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +107,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific footwork patterns used to distinguish the 'graceful' vs 'powerful' movements mentioned? Evidence needed: https://en.wikipedia.org/wiki/Sorathi_Nritya"
     ]
   },
   "id": "atlas:sorathi-nritya",
@@ -45,8 +119,27 @@
   ],
   "music_options": [],
   "name": "Sorathi Nritya",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "0e817a9bf59a42e5",
+      "next_evidence": "https://en.wikipedia.org/wiki/Sorathi_Nritya",
+      "question": "What are the specific footwork patterns used to distinguish the 'graceful' vs 'powerful' movements mentioned?",
+      "source": "https://en.wikipedia.org/wiki/Sorathi_Nritya",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate instructional drills for the movement profile."
+    },
+    {
+      "domain": "research",
+      "id": "b23ebfcedb3c8524",
+      "next_evidence": "https://en.wikipedia.org/wiki/Sorathi_Nritya",
+      "question": "Are there specific gender roles in the dance, particularly for the roles of the 15 queens or the King?",
+      "source": "https://en.wikipedia.org/wiki/Sorathi_Nritya",
+      "status": "candidate_unreviewed",
+      "why_needed": "To clarify the social format and partnering rules for learners."
+    }
+  ],
+  "research_file": "research_results/sorathi-nritya.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +151,8 @@
   "slug": "sorathi-nritya",
   "sources": [
     "https://en.wikipedia.org/wiki/Sorathi_Nritya",
-    "Source: Sorathi Nritya on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Sorathi_Nritya"
+    "https://www.wikidata.org/wiki/Q136659421"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

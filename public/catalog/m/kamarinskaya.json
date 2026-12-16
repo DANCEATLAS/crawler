@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 2,
-  "one_witness": 5,
-  "missing": 22
+  "one_witness": 7,
+  "missing": 20
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -20,7 +20,11 @@
    ]
   },
   "tradition": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
   },
   "belongs_to": {
    "state": "one witness",
@@ -31,7 +35,7 @@
   },
   "described": {
    "state": "one witness",
-   "value": "A quick, driving instrumental melody characterized by a three-bar phrase structure that repeats indefinitely, creating a sense of perpetual motion.",
+   "value": "A rapid, driving instrumental melody constructed of three-bar phrases repeated in moto perpetuo fashion over balalaika, fiddle, or concertina. The music maintains a hypnotic, static harmonic foundation while varying instrumental textures and ornamentation as the dancer sustains the movement.",
    "witnesses": [
     "the dance's research"
    ]
@@ -49,7 +53,7 @@
   },
   "rhythm_cell": {
    "state": "one witness",
-   "value": "Three-bar phrase lengths played in moto perpetuo.",
+   "value": "Three-bar phrase lengths played in endless moto perpetuo variations",
    "witnesses": [
     "the dance's research"
    ]
@@ -78,7 +82,11 @@
    "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
   },
   "voice": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "Instrumental dance tune (naigrish), historically associated with folk song",
+   "witnesses": [
+    "the dance's research"
+   ]
   },
   "key_and_mode": {
    "state": "missing"
@@ -93,7 +101,7 @@
  "form": {
   "form": {
    "state": "one witness",
-   "value": "Ostinato-based dance tune.",
+   "value": "Ostinato dance theme repeated continuously with varied timbre and counterpoint",
    "witnesses": [
     "the dance's research"
    ]
@@ -161,5 +169,5 @@
   "the_tradition_is_named": "Russia, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-12"
+ "updated": "2026-12-16"
 }

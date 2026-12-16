@@ -1,6 +1,6 @@
 # Hora (Israeli folk dance) — episode pack
 
-*Status: draft · built 2026-12-15 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed reference footage; the costume & setting section; what to avoid / common mistakes
 
@@ -79,7 +79,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Form a circle holding hands or interlocking arms behind backs or on shoulders.
 NARRATION: Step forward toward the left with the right foot.
-NARRATION: Count it: count the triple meter (3/8) leading into duple meter (freylekh or bulgar) bar out loud, then in pairs of bars.
+NARRATION: Count it: 6-7-8 and 1-2-3-4.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -106,7 +106,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the triple meter (3/8) leading into duple meter (freylekh or bulgar) bar out loud, then in pairs of bars. The meter is triple meter (3/8) leading into duple meter (freylekh or bulgar).
+NARRATION: Count: 6-7-8 and 1-2-3-4. The meter is triple meter (3/8) leading into duple meter (freylekh or bulgar).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -121,7 +121,7 @@ NARRATION: Drill: Join hands in a circle with peers.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the triple meter (3/8) leading into duple meter (freylekh or bulgar) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 6-7-8 and 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Follow with the left foot.
@@ -129,7 +129,7 @@ NARRATION: Step 4: Bring the right foot back.
 NARRATION: Drill: Practice posture and spacing in a stationary ring.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: count the triple meter (3/8) leading into duple meter (freylekh or bulgar) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 6-7-8 and 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -147,7 +147,7 @@ OPTIONS: Seated or supported option: Perform the foot weight-shifts and upper bo
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the triple meter (3/8) leading into duple meter (freylekh or bulgar) bar out loud, then in pairs of bars.
+NARRATION: Count-in: 6-7-8 and 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -176,7 +176,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the triple meter (3/8) leading into duple meter (freylekh or bulgar) bar out loud, then in pairs of bars. The meter is triple meter (3/8) leading into duple meter (freylekh or bulgar).
+NARRATION: Count: 6-7-8 and 1-2-3-4. The meter is triple meter (3/8) leading into duple meter (freylekh or bulgar).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -189,7 +189,7 @@ NARRATION: Drill: Step left with the right foot, follow with the left foot.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the triple meter (3/8) leading into duple meter (freylekh or bulgar) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 6-7-8 and 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Hora Circle Step: Stepping left with the right foot, following with the left, stepping back with the right, and following with the left while circling.
@@ -198,7 +198,7 @@ NARRATION: Drill: Step back with the right foot, follow with the left foot.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the triple meter (3/8) leading into duple meter (freylekh or bulgar) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 6-7-8 and 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -217,7 +217,7 @@ OPTIONS: Seated or supported option: Perform the foot weight-shifts and upper bo
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the triple meter (3/8) leading into duple meter (freylekh or bulgar) bar out loud, then in pairs of bars.
+NARRATION: Count-in: 6-7-8 and 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circle, large spiral formation, or several concentric circles.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -246,7 +246,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the triple meter (3/8) leading into duple meter (freylekh or bulgar) bar out loud, then in pairs of bars. The meter is triple meter (3/8) leading into duple meter (freylekh or bulgar).
+NARRATION: Count: 6-7-8 and 1-2-3-4. The meter is triple meter (3/8) leading into duple meter (freylekh or bulgar).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -260,7 +260,7 @@ NARRATION: Drill: Rotate the circle to the left while maintaining the step seque
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the triple meter (3/8) leading into duple meter (freylekh or bulgar) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 6-7-8 and 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Hora Circle Step: Stepping left with the right foot, following with the left, stepping back with the right, and following with the left while circling.
@@ -269,7 +269,7 @@ NARRATION: Drill: Practice transitioning into spiral and concentric formations.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the triple meter (3/8) leading into duple meter (freylekh or bulgar) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 6-7-8 and 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -287,7 +287,7 @@ OPTIONS: Seated or supported option: Perform the foot weight-shifts and upper bo
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the triple meter (3/8) leading into duple meter (freylekh or bulgar) bar out loud, then in pairs of bars.
+NARRATION: Count-in: 6-7-8 and 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circle, large spiral formation, or several concentric circles.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -326,9 +326,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 326 tutorial(s) of the folk-circle family studied · videos studied: 326
-Counting: count the triple meter (3/8) leading into duple meter (freylekh or bulgar) bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; hop back; 1 2 3 4 5 6; let's go; putar; un dos tres; hajmo zajedno; don't forget to breathe
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 6-7-8 and 1-2-3-4
+Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 4
+Cues: open and close to the right; running to the center; mime step; stamp up
 
 Sources (5): https://en.wikipedia.org/wiki/Hora_(dance); https://www.wikidata.org/wiki/Q653485; https://es.wikipedia.org/wiki/Hora_(baile); https://fr.wikipedia.org/wiki/Hora_(danse); https://de.wikipedia.org/wiki/Horo_(Tanz)

@@ -1,13 +1,106 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "High partner-wrist pressure",
+          "Fast spinning on hard floors"
+        ],
+        "counts": "1 count per step in a steady marching stride.",
+        "duration_minutes": "15",
+        "game_version": "Follow-the-leader spiraling walk game where dancers shrink the circle until performing a dramatic group freeze-dip."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid 360-degree whirls",
+          "Deep dips",
+          "Extreme toe-height balancing"
+        ],
+        "counts": "Step on count 1, hold or pause on count 2.",
+        "seated_version": "Perform rhythmic upper-body frame holds and tap toes in a straight-knee forward projection on alternating counts.",
+        "standing_version": "Walk forward and backward at a moderate tempo without rising high on toes or doing rapid spins.",
+        "tempo_and_range": "Slower tempo with reduced stride length and gentle turns instead of rapid whirls."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Forward toe-first strut in straight-knee posture with supporting foot pivot.",
+          "source": "https://en.wikipedia.org/wiki/Castle_Walk"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Leader's right arm encircles follower just under her arm; follower's left hand rests on leader's right arm. Joined hands (leader's left, follower's right) held high.",
+      "difficulty": "intermediate",
+      "footwork": "Leader advances forward planting foot in fourth position, toe down so the ball of the foot strikes first; follower steps backward on toes. Pivoting on supporting foot creates a sharp twist per step.",
+      "formation_and_space": "Closed partner hold; travels in straight paths, figure-eight, zig-zag, or a tightening spiral circle.",
+      "hips_and_torso": "Body kept firm without hip rocking; sharp twist punctuating each step via supporting foot pivot.",
+      "levels_and_jumps": "Upright on toes; no jumps; ends in a low dip.",
+      "partnering": "Leader moves continuously forward; follower moves backward.",
+      "posture": "Erect, firm body with shoulders held level; knees held straight on the advancing foot.",
+      "signature_moves": [
+        {
+          "description": "Couples trace a spiraling circle that gradually shrinks, ending in three rapid 360-degree spins executed at one revolution per musical beat.",
+          "name": "Tightening Circle and Three Whirls"
+        },
+        {
+          "description": "Forward toe-first walking step with straight knees and a subtle supporting-foot pivot twist.",
+          "name": "Castle Walk Strut"
+        }
+      ],
+      "tempo_feel": "Brisk, strutting walk matching one beat per step.",
+      "what_to_avoid": "Avoid moving shoulders or swinging hips; avoid letting heels strike first when advancing."
+    },
+    "music_profile": {
+      "instruments": [
+        "orchestral brass",
+        "reeds",
+        "strings",
+        "percussion"
+      ],
+      "meter": "2/4 or 4/4",
+      "mood_keywords": [
+        "lively",
+        "strutting",
+        "syncopated",
+        "energetic"
+      ],
+      "musical_form": "Trot and one-step sectional form",
+      "reference_recordings": [
+        {
+          "artist": "Europe's Society Orchestra",
+          "title": "Castle Walk"
+        },
+        {
+          "artist": "Prince's Band",
+          "title": "Castle Walk"
+        }
+      ],
+      "rhythm_pattern": "Half-measure syncopation",
+      "sound_description": "A brisk ragtime-era brass band and society orchestra arrangement marked by crisp half-measure syncopation, driving upbeat percussion, and rhythmic momentum tailored for fast walking steps.",
+      "tempo_bpm": "",
+      "vocal_style": "Instrumental dance music"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Leader steps forward with left foot, landing on the ball of foot in fourth position with knee straight and toe down.",
+        "Follower steps backward with right foot on toes, matching the leader's direct step.",
+        "Pivot on supporting foot to create a sharp twist at each step while keeping shoulders level.",
+        "Describe a large floor circle that gradually spirals smaller.",
+        "Perform three rapid whirls (one complete revolution per musical beat) and conclude with a dip."
+      ],
+      "formation": "Closed partner hold with high joined hands and tight waist encircling.",
+      "level_notes": "Beginners focus on straight-legged toe walks before attempting the high-speed concluding whirls.",
+      "rhythm": "One step to each count of the music, with half-measure syncopation in the score."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "b4fe8474dfb551af12df30fa457680e32e3d4b768d2b7f0c8eec1272d919ee8e",
+  "fingerprint": "5a4517e9f603883416848b64b329d7febfbe981da34d51a1df78ef75995aac7d",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +108,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: feedback_rules, social_formats, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,7 +135,7 @@
   "music_options": [],
   "name": "Castle Walk",
   "open_questions": [],
-  "research_file": null,
+  "research_file": "research_results/castle-walk.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,7 +147,8 @@
   "slug": "castle-walk",
   "sources": [
     "https://en.wikipedia.org/wiki/Castle_Walk",
-    "Source: Castle Walk on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Castle_Walk"
+    "https://www.wikidata.org/wiki/Q5050339",
+    "https://archive.org/details/danceman161"
   ],
   "state": "researching",
   "video_evidence": [

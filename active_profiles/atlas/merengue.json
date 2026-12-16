@@ -1,13 +1,119 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Rigid close partner holds",
+          "Complicated arm wraps",
+          "Long sustained sessions without play breaks"
+        ],
+        "counts": "Count aloud 'Left, Right, Left, Right' on beats 1 and 2.",
+        "duration_minutes": "20",
+        "game_version": "The Soldier March Game: Children march in pairs like playful soldiers to the 1-2 beat of the tambora, freezing when the accordion stops."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid pivoting turns",
+          "Deep knee bending",
+          "Sudden directional changes"
+        ],
+        "counts": "Steady 1-2, 1-2 marching count.",
+        "seated_version": "Perform alternating seated foot stamps or taps on beats 1 and 2, gently swaying the shoulders and ribcage to emulate the hip drop.",
+        "standing_version": "Execute a gentle stationary march with hands resting lightly on a partner or stable barre, keeping steps low and grounded.",
+        "tempo_and_range": "Perform to moderate or slower pambiche tempos (110-120 bpm) with small steps."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Closed ballroom framing with lead's right hand on follower's back and clasped hands held stable; arm turns remain compact without forcing distance.",
+      "difficulty": "beginner",
+      "footwork": "One foot marks the beat while the other steps or drags along the floor, executing one step per beat with continuous weight shifts.",
+      "formation_and_space": "Couples navigating circular travel around the social floor.",
+      "hips_and_torso": "Marked, alternating hip motion directly resulting from natural bending and straightening of the knees on each weight change.",
+      "levels_and_jumps": "Strictly grounded social floor dance; no aerials, acrobatics, or jumping.",
+      "partnering": "Continuous close partner hold ('el hombre y la mujer no se sueltan nunca'), moving as a single coordinated unit.",
+      "posture": "Upright yet relaxed, with soft knees allowing natural pelvic articulation; partners held closely intertwined in closed position.",
+      "signature_moves": [
+        {
+          "description": "Continuous weight transfers on every beat (1-2) with a dragging or stepping foot, producing natural lateral hip drop.",
+          "name": "Paso básico (Basic March)"
+        },
+        {
+          "description": "A stately, relaxed promenade walk performed during the introductory musical phrase.",
+          "name": "Paseo (Promenade)"
+        },
+        {
+          "description": "A synchronized rotational turn for the follower executed over multiple counts while retaining partner hand contact.",
+          "name": "Lady's Turn / Vuelta cerrada"
+        }
+      ],
+      "tempo_feel": "Brisk, grounded, unhurried upper body contrasting with fast, marching footwork.",
+      "what_to_avoid": "Avoid exaggerated forced hip wiggling disconnected from knee action; avoid breaking apart into loose open figures that disconnect the couple."
+    },
+    "music_profile": {
+      "instruments": [
+        "Diatonic accordion",
+        "Tambora (two-headed drum)",
+        "Güira (metal scraper)",
+        "Saxophone",
+        "Bass guitar",
+        "Brass section (trumpet, trombone)",
+        "Piano"
+      ],
+      "meter": "2/4",
+      "mood_keywords": [
+        "energetic",
+        "infectious",
+        "celebratory",
+        "rhythmic",
+        "driving",
+        "playful"
+      ],
+      "musical_form": "Two-part structure: a melodic verse section (often preceded by a paseo) transitioning into an up-tempo, improvisational jaleo (mambo) section",
+      "reference_recordings": [
+        {
+          "artist": "Luis Alberti",
+          "title": "Compadre Pedro Juan"
+        },
+        {
+          "artist": "Juan Luis Guerra",
+          "title": "Ojalá que llueva Café"
+        },
+        {
+          "artist": "Elvis Crespo",
+          "title": "Suavemente"
+        },
+        {
+          "artist": "Toño Abreu / Hipólito Martínez",
+          "title": "Caña Brava"
+        }
+      ],
+      "rhythm_pattern": "Straight marching pulse on every beat, quintillo five-hit syncopation on tambora, scraping downbeats with 'and-a' subdivisions on güira",
+      "sound_description": "A relentless, driving percussive churn powered by the scraping bite of the metal güira and the woody slap-and-thud of the tambora drum. Piercing, rapid-fire runs of the diatonic accordion or punchy brass horn lines soar overhead, alternating between lyrical couplets and hard-driving call-and-response syncopations.",
+      "tempo_bpm": "120-180 bpm",
+      "vocal_style": "High-energy, playful, conversational call-and-response with décima or copla verses, witty commentary, and rhythmic jaleo vocal shouts"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Stand facing partner in closed ballroom hold, knees slightly soft.",
+        "Step on the spot or slightly side-to-side on count 1, shifting full weight to the stepping foot.",
+        "Step on the opposite foot on count 2, shifting weight and allowing natural, alternating hip settle.",
+        "Maintain a steady marching cadence with one foot marking tempo and the other tracking smoothly along the floor.",
+        "Progress the partnership smoothly in circular paths around the floor without breaking frame."
+      ],
+      "formation": "Couples in closed partner embrace moving circularly around the room.",
+      "level_notes": "Beginners master the continuous weight shift and rhythmic marching on each beat before attempting circular movement or turns.",
+      "rhythm": "2/4 time (also written as 4/4 marching time), with an accent and step on every beat."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "267d0e4cfa5b95e5f9e0c0b5a2b1dea6026911665e1607e0d5383cb098dff111",
+  "fingerprint": "f3c73201301a09c7a6516138bf8a26935fb4ad0b12d44c01611a414262b10c05",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +121,6 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +137,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How do native dancers in the Cibao Valley articulate the dragging foot and hip settling across different tempos? Evidence needed: Direct multi-angle motion capture and video documentation of traditional perico ripiao social dancers in Santiago de los Caballeros."
     ]
   },
   "id": "atlas:merengue",
@@ -45,8 +149,18 @@
   ],
   "music_options": [],
   "name": "Merengue",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "3f7bb5c66cbe2c9a",
+      "next_evidence": "Direct multi-angle motion capture and video documentation of traditional perico ripiao social dancers in Santiago de los Caballeros.",
+      "question": "How do native dancers in the Cibao Valley articulate the dragging foot and hip settling across different tempos?",
+      "source": "https://en.wikipedia.org/wiki/Merengue_music",
+      "status": "candidate_unreviewed",
+      "why_needed": "To configure accurate automated computer-vision motion analysis and instruction for hip-drop mechanics without forcing unnatural pelvic movement."
+    }
+  ],
+  "research_file": "research_results/merengue.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +171,14 @@
   },
   "slug": "merengue",
   "sources": [
-    "https://ich.unesco.org/en/RL/music-and-dance-of-the-merengue-in-the-dominican-republic-01162",
-    "https://en.wikipedia.org/wiki/Merengue_music"
+    "https://en.wikipedia.org/wiki/Merengue_music",
+    "https://www.wikidata.org/wiki/Q282131",
+    "https://es.wikipedia.org/wiki/Merengue_(género_musical)",
+    "https://fr.wikipedia.org/wiki/Merengue",
+    "https://pt.wikipedia.org/wiki/Merengue",
+    "https://de.wikipedia.org/wiki/Merengue",
+    "https://ich.unesco.org/en/RL/01162",
+    "https://archive.org/details/ERIC_ED146720"
   ],
   "state": "researching",
   "video_evidence": [

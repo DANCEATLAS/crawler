@@ -1,0 +1,141 @@
+{
+ "youtube_id": "SeqDOHtpCgQ",
+ "slug": "kemusan",
+ "dance": "Kemusan",
+ "title": "💃舞蹈：科目三，好看舞蹈，正背面完整版+教學",
+ "channel": "甜甜CP",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-16T06:39:21Z",
+ "url": "https://www.youtube.com/watch?v=SeqDOHtpCgQ",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor demonstrates full routines from both front and back angles in a studio setting, followed by a structured count-by-count breakdown. She explains the routine by dividing it into four lettered groups with specific counts.",
+  "language": "Chinese",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "full_demo",
+    "note": "Demonstration of the full dance routine from the front"
+   },
+   {
+    "t": "2:45",
+    "segment": "full_demo",
+    "note": "Demonstration of the full dance routine from the back in front of a mirror"
+   },
+   {
+    "t": "5:31",
+    "segment": "context",
+    "note": "Overview of the four groups of movements and their counts"
+   },
+   {
+    "t": "5:34",
+    "segment": "breakdown",
+    "note": "Detailed count-by-count breakdown of group A"
+   },
+   {
+    "t": "6:04",
+    "segment": "breakdown",
+    "note": "Detailed count-by-count breakdown of group B"
+   },
+   {
+    "t": "6:50",
+    "segment": "breakdown",
+    "note": "Detailed count-by-count breakdown of group C"
+   },
+   {
+    "t": "7:11",
+    "segment": "breakdown",
+    "note": "Detailed count-by-count breakdown of group D"
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5-6-7-8",
+  "cues": [],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "back",
+    "mirror"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "A组",
+    "counts": "四个八拍+四拍",
+    "description": "First group of choreography steps"
+   },
+   {
+    "name": "B组",
+    "counts": "八个八拍",
+    "description": "Second group of choreography steps"
+   },
+   {
+    "name": "C组",
+    "counts": "四个八拍",
+    "description": "Third group of choreography steps"
+   },
+   {
+    "name": "D组",
+    "counts": "八个八拍",
+    "description": "Fourth group of choreography steps"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear visual demonstration from multiple angles",
+    "Structured breakdown divided into labeled groups"
+   ],
+   "what_hinders": [
+    "Lacks verbal instruction during the breakdown phase, relying solely on counting"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "5:34",
+    "text": "今天我们学的舞叫做科目三"
+   },
+   {
+    "t": "7:55",
+    "text": "这就是所有的动作"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 5,
+    "topic": "movement",
+    "observation": "Instructor dancing facing forward, performing arm and leg movements",
+    "viewpoint": "front",
+    "cannot_infer": "exact foot placement and weight distribution",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 245,
+    "end_s": 250,
+    "topic": "movement",
+    "observation": "Instructor dancing with back to camera, reflected in a mirror",
+    "viewpoint": "back",
+    "cannot_infer": "hidden details due to mirror angle",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Breaking down a viral dance routine into categorized letter groups (A, B, C, D) with explicit total counts before teaching step-by-step."
+ },
+ "attempts": 1
+}

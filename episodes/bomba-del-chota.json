@@ -2,7 +2,7 @@
  "slug": "bomba-del-chota",
  "name": "Bomba del Chota",
  "pack_version": "e2",
- "built_at": "2026-12-15T07:52:14Z",
+ "built_at": "2026-12-16T07:15:26Z",
  "researched_at": "2026-12-15T07:16:52Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -280,7 +280,7 @@
       "Drill: Rhythmic walking to the beat"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -425,7 +425,7 @@
       "Step 2: Engage in rhythmic hip movement."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -570,7 +570,7 @@
       "Step 2: Follow the leader in a line formation (train style)."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -765,23 +765,28 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
    "views used by most teachers: front, side",
    "tempo progression: slow → full",
-   "repetitions per step: about 2"
+   "repetitions per step: about 4"
   ],
   "cues": [
    "otra vez repito",
    "vamos a hacerlo ms seguido",
-   "excelente"
+   "excelente",
+   "hacia el frente",
+   "hacia atrs",
+   "media punta",
+   "caderas"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
+   "context",
    "breakdown",
    "full_demo"
   ],
@@ -810,6 +815,21 @@
     "name": "Paso N°5",
     "counts": "1-8",
     "description": "Circular step pattern with arms"
+   },
+   {
+    "name": "Paso 1",
+    "counts": "1-8",
+    "description": "Step forward with one leg, then return, alternating legs with hip movement."
+   },
+   {
+    "name": "Paso 2",
+    "counts": "1-8",
+    "description": "Step forward and back with one leg, then the other, with hip movement."
+   },
+   {
+    "name": "Paso 3",
+    "counts": "1-8",
+    "description": "Walk forward with small steps, then turn."
    }
   ]
  },
@@ -830,6 +850,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "ac600995dd7b05f6abbb59b742937a8ded7d383574b232afdfd83a6a69c12d4d",
+ "input_fingerprint": "7b0effbacf55e8182a0c830cc477f8ccab98e4e9958e708c96000ecd614b976e",
  "hero_checked": "pass"
 }

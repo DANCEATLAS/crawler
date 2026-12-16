@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 7,
-  "missing": 22
+  "one_witness": 3,
+  "missing": 26
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -16,7 +16,11 @@
    "the_catalogues_were_asked": true
   },
   "tradition": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "revived",
+   "witnesses": [
+    "the dance's research"
+   ]
   },
   "belongs_to": {
    "state": "one witness",
@@ -26,11 +30,7 @@
    ]
   },
   "described": {
-   "state": "one witness",
-   "value": "Music ranges from classical to experimental percussion, often emphasizing rhythm and mood to support expressive, improvisational movement.",
-   "witnesses": [
-    "the dance's research"
-   ]
+   "state": "missing"
   }
  },
  "time": {
@@ -38,21 +38,13 @@
    "state": "missing"
   },
   "meter": {
-   "state": "one witness",
-   "value": "variable",
-   "witnesses": [
-    "the dance's research"
-   ]
+   "state": "missing"
   },
   "counted": {
    "state": "missing"
   },
   "rhythm_cell": {
-   "state": "one witness",
-   "value": "often irregular or free rhythm; percussion-based",
-   "witnesses": [
-    "the dance's research"
-   ]
+   "state": "missing"
   },
   "rhythm_as_a_grid": {
    "state": "missing"
@@ -69,10 +61,8 @@
    "state": "one witness",
    "value": [
     "drums",
-    "sistrum",
-    "xylophone",
-    "percussion",
-    "classical instruments"
+    "xylophones",
+    "rhythm instruments"
    ],
    "witnesses": [
     "the dance's research"
@@ -80,11 +70,7 @@
    "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
   },
   "voice": {
-   "state": "one witness",
-   "value": "not specified",
-   "witnesses": [
-    "the dance's research"
-   ]
+   "state": "missing"
   },
   "key_and_mode": {
    "state": "missing"
@@ -98,11 +84,7 @@
  },
  "form": {
   "form": {
-   "state": "one witness",
-   "value": "varied; some dances performed without music",
-   "witnesses": [
-    "the dance's research"
-   ]
+   "state": "missing"
   },
   "length": {
    "state": "missing"
@@ -152,5 +134,5 @@
   "the_tradition_is_named": "Germany, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-10"
+ "updated": "2026-12-16"
 }

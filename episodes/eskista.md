@@ -1,6 +1,6 @@
 # Eskista — episode pack
 
-*Status: draft · built 2026-12-15 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; two or more connections
 
@@ -136,6 +136,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: stiff shoulders
 NARRATION: Teachers of this dance warn against: moving the face while dancing
+NARRATION: Teachers of this dance warn against: shoulders not moving to the correct beat
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -206,6 +207,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: stiff shoulders
 NARRATION: Teachers of this dance warn against: moving the face while dancing
+NARRATION: Teachers of this dance warn against: shoulders not moving to the correct beat
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -274,6 +276,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: stiff shoulders
 NARRATION: Teachers of this dance warn against: moving the face while dancing
+NARRATION: Teachers of this dance warn against: shoulders not moving to the correct beat
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -317,10 +320,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2
-Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: say the count before the move; name the body part, then the direction; one correction at a time
-Common mistakes the studied teachers name: stiff shoulders; moving the face while dancing
+Demonstration: views used by most teachers: front, side; tempo progression: slow → full
+Cues: shake your shoulders; to the beat; side to side
+Common mistakes the studied teachers name: stiff shoulders; moving the face while dancing; shoulders not moving to the correct beat; knees bent too much or posture issues
 
 Sources (3): https://en.wikipedia.org/wiki/Eskista; https://www.wikidata.org/wiki/Q12409005; https://de.wikipedia.org/wiki/Eskista

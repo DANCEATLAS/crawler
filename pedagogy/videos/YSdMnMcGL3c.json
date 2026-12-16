@@ -1,0 +1,132 @@
+{
+ "youtube_id": "YSdMnMcGL3c",
+ "slug": "hora-israeli",
+ "dance": "Hora (Israeli folk dance)",
+ "title": "Hora Medura - IFD Israeli folk dancing for beginners",
+ "channel": "Gadi Bitton - גדי ביטון",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-16T06:56:49Z",
+ "url": "https://www.youtube.com/watch?v=YSdMnMcGL3c",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor demonstrates steps clearly while facing forward and counting aloud. He uses verbal cues and physical imagery to explain the movement quality.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:06",
+    "segment": "intro",
+    "note": "Introduction and naming the dance."
+   },
+   {
+    "t": "0:13",
+    "segment": "breakdown",
+    "note": "Step-by-step breakdown of the first part."
+   },
+   {
+    "t": "0:43",
+    "segment": "breakdown",
+    "note": "Breakdown of the second part with mime and stamp steps."
+   },
+   {
+    "t": "1:22",
+    "segment": "music_practice",
+    "note": "Practicing the steps with music."
+   },
+   {
+    "t": "2:06",
+    "segment": "follow_along",
+    "note": "Group demonstration of the dance in a circle."
+   }
+  ],
+  "counting_scheme": "6-7-8 and 1-2-3-4",
+  "cues": [
+   "open and close to the right",
+   "running to the center",
+   "mime step",
+   "stamp up"
+  ],
+  "metaphors": [
+   "like in the fire camp"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "back"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": 4
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Side steps to the right and center running",
+    "counts": "4 + 4",
+    "description": "Open and close stepping to the right, then running forward and backward from center."
+   },
+   {
+    "name": "Mime and stamp step",
+    "counts": "4 + 4",
+    "description": "Mime walking step down followed by stamp up motions."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear verbal counting and repetition of steps",
+    "Demonstration from multiple angles"
+   ],
+   "what_hinders": [
+    "Lack of slow-motion breakdown for footwork details"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:06",
+    "text": "Hello, the dance is Hora Medura, okay?"
+   },
+   {
+    "t": "0:17",
+    "text": "walking to the right side facing the center, four time open close"
+   },
+   {
+    "t": "0:57",
+    "text": "Like in the fire camp, it's Hora Medura."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 13,
+    "end_s": 25,
+    "topic": "movement",
+    "observation": "Teacher demonstrates stepping side to side facing the front with hands raised.",
+    "viewpoint": "front, unknown mirror",
+    "cannot_infer": "exact foot weight distribution",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 47,
+    "end_s": 60,
+    "topic": "movement",
+    "observation": "Teacher demonstrates mime steps bending forward and stepping.",
+    "viewpoint": "front, unknown mirror",
+    "cannot_infer": "group formation dynamics",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Combining theatrical mime imagery like 'fire camp' with traditional folk steps."
+ },
+ "attempts": 2
+}

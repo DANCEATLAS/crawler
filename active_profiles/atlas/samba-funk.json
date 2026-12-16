@@ -1,13 +1,106 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex partner holds",
+          "Over-extension of the spine during isolations"
+        ],
+        "counts": "Simple 1-2-3-4 funk counts.",
+        "duration_minutes": "20",
+        "game_version": "Musical Statues: Dancers must strike a 'photograph' pose whenever the music hits a break."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid torso twists",
+          "Sudden weight shifts that challenge balance",
+          "Deep knee bends"
+        ],
+        "counts": "Focus on the 1 and 3 for pauses to ensure stability.",
+        "seated_version": "Focus on upper body 'funkeado' isolations and rhythmic arm pauses while seated.",
+        "standing_version": "Perform the 'broken' walk with reduced range of motion, using a chair for balance during pauses.",
+        "tempo_and_range": "Use slower 90 BPM tracks; limit the depth of the 'quebrada' bends."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Ballroom frame that breaks into expressive, soul-influenced gestures during pauses",
+      "difficulty": "advanced",
+      "footwork": "Based on samba de gafieira but with syncopated 'breaks' and pauses",
+      "formation_and_space": "Partnered ballroom dance moving through the dance floor, but with frequent static pauses",
+      "hips_and_torso": "Funkeado body movement involving isolations and 'quebrada' (broken) transitions",
+      "levels_and_jumps": "Primarily grounded with level changes through knee flexions; no major jumps described",
+      "partnering": "Lead and follow based on gafieira technique but adapted for funk timing",
+      "posture": "Upright but flexible, allowing for sudden 'broken' isolations and hip-hop influenced weight shifts",
+      "signature_moves": [
+        {
+          "description": "A sudden temporal pause in movement that mimics a still photo",
+          "name": "Photograph pause"
+        },
+        {
+          "description": "A broken body movement influenced by hip-hop and soul aesthetics",
+          "name": "Movimento funkeado"
+        }
+      ],
+      "tempo_feel": "Syncopated and punctuated; smooth transitions interrupted by sharp freezes",
+      "what_to_avoid": "Avoid continuous, fluid motion without the characteristic 'breaks' or pauses"
+    },
+    "music_profile": {
+      "instruments": [
+        "Rhodes electric piano",
+        "Clavinet",
+        "Moog synthesizer",
+        "Oberheim synthesizer",
+        "Electric guitar with wah-wah",
+        "Electric bass",
+        "Drums",
+        "Percussion"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "contagious",
+        "hybrid",
+        "gritty",
+        "urban",
+        "syncopated"
+      ],
+      "musical_form": "Verse-chorus with extended instrumental breaks for dancing",
+      "reference_recordings": [
+        {
+          "artist": "Dom Salvador e Grupo Abolição",
+          "title": "Som, Sangue e Raça"
+        },
+        {
+          "artist": "Banda Black Rio",
+          "title": "Maria Fumaça"
+        }
+      ],
+      "rhythm_pattern": "A blend of binary samba syncopation and quaternary funk backbeats",
+      "sound_description": "A dense, groovy mix of 1970s analog synthesizers and sharp electric guitar wah-wah, driven by a bass line that oscillates between Brazilian swing and American funk.",
+      "tempo_bpm": "90-115",
+      "vocal_style": "Soulful, rhythmic, often featuring call-and-response or gritty delivery"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Establish a samba de gafieira frame with a partner",
+        "Execute a 'broken' walk, incorporating hip-hop-influenced body isolations",
+        "Identify a 'break' or temporal pause in the music",
+        "Freeze the body movement instantly to create a 'photograph' effect",
+        "Resume movement by transitioning the weight through a funkeado body roll"
+      ],
+      "formation": "Partner ballroom dance",
+      "level_notes": "Requires high coordination for body isolations and precise timing for the 'photograph' pauses.",
+      "rhythm": "A blend of binary (samba) and quaternary (funk) measures"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "5a0ed7b1940d986ac5d525fa03193502b71c839a46eedb48949598a57b0ea2cc",
+  "fingerprint": "ac3a3545b7fb218610de951fe798379f841f0f12b4d0a9f350d47e8ee514fe8e",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +108,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: How do the 'broken' movements of samba-funkeado differ technically from the 'ginga' of traditional samba? Evidence needed: https://fr.wikipedia.org/wiki/Samba_funk"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +125,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific lead-and-follow cues used to signal the 'photograph' pause in samba-funkeado? Evidence needed: https://pt.wikipedia.org/wiki/Samba-funk"
     ]
   },
   "id": "atlas:samba-funk",
@@ -45,8 +137,27 @@
   ],
   "music_options": [],
   "name": "Samba funk",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "19277b89a7fe8689",
+      "next_evidence": "https://pt.wikipedia.org/wiki/Samba-funk",
+      "question": "What are the specific lead-and-follow cues used to signal the 'photograph' pause in samba-funkeado?",
+      "source": "https://pt.wikipedia.org/wiki/Samba-funk",
+      "status": "candidate_unreviewed",
+      "why_needed": "To teach the dance interactively, the system needs to recognize the physical signal that initiates the freeze."
+    },
+    {
+      "domain": "research",
+      "id": "87127f45cc3ed5d1",
+      "next_evidence": "https://fr.wikipedia.org/wiki/Samba_funk",
+      "question": "How do the 'broken' movements of samba-funkeado differ technically from the 'ginga' of traditional samba?",
+      "source": "https://fr.wikipedia.org/wiki/Samba_funk",
+      "status": "candidate_unreviewed",
+      "why_needed": "Choreographic precision requires understanding if the weight distribution remains on the balls of the feet or shifts to the heels as in funk."
+    }
+  ],
+  "research_file": "research_results/samba-funk.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +168,10 @@
   },
   "slug": "samba-funk",
   "sources": [
-    "https://en.wikipedia.org/wiki/Banda_Black_Rio",
-    "https://en.wikipedia.org/wiki/Dom_Salvador"
+    "https://en.wikipedia.org/wiki/Samba_funk",
+    "https://www.wikidata.org/wiki/Q10367221",
+    "https://pt.wikipedia.org/wiki/Samba-funk",
+    "https://fr.wikipedia.org/wiki/Samba_funk"
   ],
   "state": "researching",
   "video_evidence": []

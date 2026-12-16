@@ -1,22 +1,66 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Gestures and use of implements/props representing epic characters",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "Group performance; often spontaneous in rural areas or within religious precincts",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "None; group-based",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Dancers take on roles of characters from the Ramayana or Mahabharata using specific props.",
+          "name": "Theatrical Reenactment"
+        }
+      ],
+      "tempo_feel": "Lively and rhythmic",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "khaijadi"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "devotional",
+        "lively",
+        "joyful",
+        "rhythmic"
+      ],
+      "musical_form": "Narrative-driven songs based on epics like the Ramayana and Mahabharata",
+      "reference_recordings": [],
+      "rhythm_pattern": "Rhythmic foundation provided by the khaijadi drum",
+      "sound_description": "The sound is dominated by the sharp, rhythmic pulse of the khaijadi drum, accompanied by communal vocal chanting of bhajans. The music follows a narrative structure, with the tempo and intensity shifting to match the dramatic beats of the epic stories being told.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Group singing of bhajans and devotional songs"
+    },
     "teaching": {
       "basic_steps": [
-        "Step in sequence with the pulse of the khaijadi drum while maintaining group formation.",
-        "Join the collective vocal refrain of the bhajan while stepping to the rhythm.",
-        "Incorporate theatrical hand gestures representing the roles or implements of the deity being narrated."
+        "Gather in a group with a khaijadi drummer",
+        "Begin singing bhajans in a rhythmic meter",
+        "Move in a synchronized rhythmic order following the drum",
+        "Incorporate theatrical gestures representing epic characters",
+        "Maintain a lively and joyful group formation"
       ],
-      "formation": "Group formation",
-      "level_notes": "Beginners focus on matching basic footwork to the drumbeat and contributing to the choral singing before taking on specific theatrical roles.",
-      "rhythm": "Rhythmic, driven by the steady beat of the khaijadi drum"
+      "formation": "Group formation, often spontaneous or in ritual spaces",
+      "level_notes": "Accessible to community members; requires knowledge of epic narratives and bhajan lyrics.",
+      "rhythm": "Rhythmic order based on the khaijadi drum and bhajan meter"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "2004f0364cfe518c8487fb45f040a5492b7c57e3c3fa6659731825e82bd700a6",
+  "fingerprint": "7a21efb25d401588f2959c4f3a2f7cdb869d70d45cfaa726553956f3737a413d",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -24,9 +68,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific rhythmic patterns (talas) played on the khaijadi for different epics? Evidence needed: https://en.wikipedia.org/wiki/Baalan_Dance"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -42,7 +87,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific footwork patterns and hand gestures used to represent characters like Ram or Krishna? Evidence needed: https://en.wikipedia.org/wiki/Baalan_Dance"
     ]
   },
   "id": "atlas:baalan-dance",
@@ -53,7 +99,26 @@
   ],
   "music_options": [],
   "name": "Baalan Dance",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "c7fdd4ff38ccdf16",
+      "next_evidence": "https://en.wikipedia.org/wiki/Baalan_Dance",
+      "question": "What are the specific footwork patterns and hand gestures used to represent characters like Ram or Krishna?",
+      "source": "https://en.wikipedia.org/wiki/Baalan_Dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate instructional material for the movement profile."
+    },
+    {
+      "domain": "research",
+      "id": "9ea4852cc135b863",
+      "next_evidence": "https://en.wikipedia.org/wiki/Baalan_Dance",
+      "question": "Are there specific rhythmic patterns (talas) played on the khaijadi for different epics?",
+      "source": "https://en.wikipedia.org/wiki/Baalan_Dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "To accurately describe the music profile and rhythm pattern."
+    }
+  ],
   "research_file": "research_results/baalan-dance.json",
   "runtime_active": false,
   "scope": {

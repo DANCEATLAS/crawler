@@ -35,14 +35,14 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Hoodening",
   "wikidata_qid": "Q5897568",
   "unesco": false,
-  "hero_video_youtube_id": "ZciSac0uhfw",
+  "hero_video_youtube_id": "Db_U3zYVT2Y",
   "video_stack": [
    {
-    "youtube_id": "ZciSac0uhfw",
+    "youtube_id": "Db_U3zYVT2Y",
     "role": "hero",
-    "title": "East Kent Morris Dance The Bell, Adderbury in Canterbury Cathedral 2023",
-    "channel": "John Sweeney",
-    "hd": false
+    "title": "hoodening 2008",
+    "channel": "lennylegg",
+    "hd": true
    }
   ],
   "tier": "content_ready",
@@ -126,13 +126,11 @@
   ],
   "movie_ready": false,
   "tradition_status": "revived",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_small",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-05T19:34:41Z",
-   "soft_fail": [
-    "hd"
-   ]
+   "verdict": "pass",
+   "checked_at": "2026-12-16T05:56:34Z",
+   "soft_fail": []
   },
   "related_slugs": [
    "hobby-horse",
@@ -388,7 +386,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -400,10 +398,6 @@
     "label": "tempo, meter or the teacher's count"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
@@ -413,11 +407,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 5,
+  "gaps": 4,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/hoodening.json"
  },
- "fingerprint": "be3d1611a3394d0b",
- "updated": "2026-12-05"
+ "fingerprint": "c5f62a89d049817c",
+ "updated": "2026-12-16"
 }

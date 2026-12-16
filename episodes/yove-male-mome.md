@@ -1,8 +1,8 @@
 # Yove male mome — episode pack
 
-*Status: draft · built 2026-12-15 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An exacting, warm Balkan dance master who makes asymmetric compound meters accessible through clear rhythmic chanting and solid belt-hold alignment.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The 18-Count Rhythm of Shopluk
 NARRATION: This is Yove male mome. 20th century.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (mBZnRu3glq0)
 ON SCREEN: Title card: Yove male mome · Bulgaria · 20th century
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: The dance is performed as a fast, complicated line dance arranged in 
 NARRATION: Dancers link together by holding their neighbours by the belt, or by the hands if belts are not worn.
 NARRATION: Structurally, one common version consists of seven patterns containing four bars each.
 NARRATION: Watch for Belt-hold line travel, Seven-pattern sequence.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (mBZnRu3glq0)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Curved line or open circle travelling as an ensemble.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -323,7 +323,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The dance takes place in social and recreational settings in a curved line or open circle. In traditional contexts, dancers wear belts, which are essential for the traditional grip where each dancer holds their neighbours by the belt; handholds are used when belts are absent.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'mBZnRu3glq0', 'checked_by_vision_model': True, 'title': 'Jove Malaj Mome  - Reviewed and danced by Susie Shoaf'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Close-up of fingers gripping woven traditional belts, Serpentine curve of the open circle viewed from above, The vibrating chanter and drone of the gaida bagpipe
@@ -333,9 +333,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 326 tutorial(s) of the folk-circle family studied · videos studied: 326
+Source: 339 tutorial(s) of the folk-circle family studied · videos studied: 339
 Counting: count the 18/16 (7/16 + 11/16) bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; hop back; 1 2 3 4 5 6; let's go; putar; un dos tres; hajmo zajedno; don't forget to breathe
+Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; let's go; step kick step kick; putar; hop back; un dos tres; 1 2 3 4 5 6; step together step
 
 Sources (2): https://en.wikipedia.org/wiki/Yove_male_mome; https://www.wikidata.org/wiki/Q8059399

@@ -1,0 +1,164 @@
+{
+ "youtube_id": "9wEt_yAqLq0",
+ "slug": "zamba-music",
+ "dance": "Zamba (music)",
+ "title": "Bailemos la Zamba (Tucumán) - Tutorial 5 de 23",
+ "channel": "Canal Siete",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-16T06:37:22Z",
+ "url": "https://www.youtube.com/watch?v=9wEt_yAqLq0",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor introduces the dance steps clearly with a professional partner demonstration, breaking down each segment by counts and trajectory. The instruction combines overhead graphic map overlays with voiceover explanations and close-ups on footwork and handkerchief handling.",
+  "language": "Spanish",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:06",
+    "segment": "intro",
+    "note": "Instructor introduces himself and the dance zamba"
+   },
+   {
+    "t": "0:25",
+    "segment": "breakdown",
+    "note": "Demonstration and breakdown of zamba figures like vuelta entera and arrestos"
+   },
+   {
+    "t": "3:11",
+    "segment": "breakdown",
+    "note": "Detailed breakdown of the basic step: paso caminado and sobrepaso"
+   },
+   {
+    "t": "4:27",
+    "segment": "breakdown",
+    "note": "Explanation of handkerchief grips and movements in different regional styles"
+   }
+  ],
+  "counting_scheme": "8 compases / 4 compases",
+  "cues": [
+   "Vuelta entera",
+   "Arresto simple",
+   "Media vuelta",
+   "Arresto doble",
+   "Paso caminado",
+   "Sobrepaso o paso de zamba",
+   "Pañuelo"
+  ],
+  "metaphors": [
+   "el movimiento más clásico es el que dibuja un ocho en el aire"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "back",
+    "mirror"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Paso caminado",
+    "counts": "1 compás",
+    "description": "Dos movimientos en un compás iniciando con el pie izquierdo cruzando sobre el derecho"
+   },
+   {
+    "name": "Sobrepaso o paso de zamba",
+    "counts": "1/2 compás",
+    "description": "Dos movimientos en medio compás con desplazamiento lateral cruzado"
+   },
+   {
+    "name": "Vuelta entera",
+    "counts": "8 compases",
+    "description": "Full circular trajectory starting and ending in one's own spot"
+   },
+   {
+    "name": "Media vuelta",
+    "counts": "4 compases",
+    "description": "Half-turn switching opposite places across a semicircle"
+   },
+   {
+    "name": "Arresto simple",
+    "counts": "4 compases",
+    "description": "Central encounter where partners circle and change positions"
+   },
+   {
+    "name": "Arresto doble",
+    "counts": "8 compases",
+    "description": "Extended arresto with weight and position changes returning to opposite bases"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear graphic text on screen indicating dance figures and counts",
+    "Footwork close-ups accompanied by voiceover explanations",
+    "Demonstration with traditional costume and handkerchief"
+   ],
+   "what_hinders": [
+    "Fast transitions between full dance demonstrations and spoken explanations"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:06",
+    "text": "Hola, soy Ricky Pashkus y hoy vamos a bailar la Zamba."
+   },
+   {
+    "t": "0:10",
+    "text": "Es una danza de pareja suelta, independiente y de movimiento pausado."
+   },
+   {
+    "t": "3:18",
+    "text": "El paso caminado está formado por dos movimientos que entran en un compás."
+   },
+   {
+    "t": "4:38",
+    "text": "El revoleo o enarbolamiento del pañuelo es una de las figuras más comunes."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 7,
+    "end_s": 25,
+    "topic": "movement",
+    "observation": "Dancers perform zamba choreography with handkerchiefs in a studio setting",
+    "viewpoint": "front",
+    "cannot_infer": "weight transfer",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 318,
+    "end_s": 335,
+    "topic": "teaching",
+    "observation": "Close-up shot on dancer's feet demonstrating paso caminado footwork",
+    "viewpoint": "front",
+    "cannot_infer": "exact weight distribution",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 432,
+    "end_s": 455,
+    "topic": "teaching",
+    "observation": "Instructor demonstrates handkerchief grip and waving pattern close to camera",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The lesson integrates studio dance performance with synchronized graphic text overlays and detailed close-ups on footwork and handkerchief techniques."
+ },
+ "attempts": 1
+}

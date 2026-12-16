@@ -1,6 +1,6 @@
 # Plena — episode pack
 
-*Status: draft · built 2026-12-15 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): the hero video's vision check; licensed images (3 needed)
 
@@ -146,6 +146,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid the complex dancer-drummer dialogue characteristic of Bomba; Plena is more rhythmically steady.
+NARRATION: Teachers of this dance warn against: stiff legs (the teacher advises keeping a slight bend in the knees)
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the 2/4 pulse using hand-clapping or tapping on knees while seated. · For children: A 'news-reporting' game where children make up a rhyme about their day to the Plena beat.
 MUSIC: silence
@@ -220,6 +221,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid the complex dancer-drummer dialogue characteristic of Bomba; Plena is more rhythmically steady.
+NARRATION: Teachers of this dance warn against: stiff legs (the teacher advises keeping a slight bend in the knees)
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the 2/4 pulse using hand-clapping or tapping on knees while seated. · For children: A 'news-reporting' game where children make up a rhyme about their day to the Plena beat.
 MUSIC: silence
@@ -292,6 +294,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid the complex dancer-drummer dialogue characteristic of Bomba; Plena is more rhythmically steady.
+NARRATION: Teachers of this dance warn against: stiff legs (the teacher advises keeping a slight bend in the knees)
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the 2/4 pulse using hand-clapping or tapping on knees while seated. · For children: A 'news-reporting' game where children make up a rhyme about their day to the Plena beat.
 MUSIC: silence
@@ -337,9 +340,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-1-2 / 1-1-2-3
-Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: contar en nuestra mente; arriba la msica
+Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full
+Cues: contar en nuestra mente; arriba la msica; un dos; abre cierra; al frente atrs
+Common mistakes the studied teachers name: stiff legs (the teacher advises keeping a slight bend in the knees)
 
 Sources (6): https://en.wikipedia.org/wiki/Plena; https://www.wikidata.org/wiki/Q2715398; https://es.wikipedia.org/wiki/Plena_(Puerto_Rico); https://fr.wikipedia.org/wiki/Plena; https://pt.wikipedia.org/wiki/Plena; https://it.wikipedia.org/wiki/Plena

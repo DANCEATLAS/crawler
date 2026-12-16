@@ -37,6 +37,30 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Belarusian_folk_dance",
   "wikidata_qid": "Q4082728",
   "unesco": false,
+  "hero_video_youtube_id": "HCtVuFTZthA",
+  "video_stack": [
+   {
+    "youtube_id": "HCtVuFTZthA",
+    "role": "hero",
+    "title": "Белорусский народный танец «Веселуха»",
+    "channel": "Александр Пакаев",
+    "hd": true
+   },
+   {
+    "youtube_id": "-Uqw-XA6jZU",
+    "role": "rendition",
+    "title": "Хореография для детей \"Белорусский народный танец Полька - Янка\"",
+    "channel": "МАРТЭ школа танцев",
+    "hd": true
+   },
+   {
+    "youtube_id": "HFSJuuB2NAY",
+    "role": "rendition",
+    "title": "Белорусский народный танец",
+    "channel": "Sumaya Evgeniya Logvina",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -107,6 +131,14 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-16T06:02:13Z",
+   "soft_fail": [
+    "not_talking_head"
+   ]
+  },
   "related_slugs": [
    "trasukha",
    "polka"
@@ -380,7 +412,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -390,10 +422,6 @@
    {
     "key": "posture",
     "label": "posture"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    },
    {
     "key": "study_video",
@@ -406,11 +434,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 5,
+  "gaps": 4,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/belarusian-folk-dance.json"
  },
- "fingerprint": "312303970998296e",
- "updated": "2026-12-04"
+ "fingerprint": "b88b39f0f23c34d7",
+ "updated": "2026-12-16"
 }

@@ -434,7 +434,7 @@
   "via": {
    "posture": "performance",
    "arms": "performance",
-   "rhythm": "performance",
+   "rhythm": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -472,6 +472,61 @@
      "observation": "Instructor performs full dance choreography with fans to traditional Sundanese music",
      "viewpoint": "back",
      "cannot_infer": "exact footwork details due to camera angle",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "pcmXR3rhQ1Q",
+   "url": "https://www.youtube.com/watch?v=pcmXR3rhQ1Q",
+   "title": "Learn to Sundanese Dance (Tarian Sunda)  TK Al - Falahiyah",
+   "channel": "Muhammad Dinul haq",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "Indonesian",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "follow_along",
+     "note": "Teacher leads children in practicing dance movements in a classroom."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Arm and Body Movements",
+     "counts": "1-4",
+     "description": "Flowing arm gestures coordinated with upper body and head movement."
+    }
+   ],
+   "cues": [
+    "atas kanan",
+    "atas kiri",
+    "kanan kiri",
+    "ke bawah"
+   ],
+   "teacher_style": "The teacher leads young children in a classroom setting through enthusiastic group practice. She demonstrates the choreography facing away from the group while calling out directional and positional cues.",
+   "distinctive_method": "Teaching dance to young children in a preschool classroom environment using call-and-response style verbal prompts.",
+   "what_works": [
+    "Clear verbal direction by the teacher guiding the steps"
+   ],
+   "what_hinders": [
+    "Children moving at different paces and some distractions in the classroom"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "Teacher facing the back of the room leading children in arm movements.",
+     "viewpoint": "back, mirrored",
+     "cannot_infer": "exact footwork details due to wide classroom view",
      "verification": "model_candidate"
     }
    ],
@@ -542,6 +597,6 @@
   "polished": false,
   "file": "episodes/sundanese-dance.json"
  },
- "fingerprint": "69049f50c73241b0",
- "updated": "2026-12-14"
+ "fingerprint": "c275d82f29e8c851",
+ "updated": "2026-12-16"
 }

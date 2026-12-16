@@ -1,0 +1,121 @@
+{
+ "youtube_id": "rPiWo1ay080",
+ "slug": "kwassa-kwassa",
+ "dance": "Kwassa kwassa",
+ "title": "Kwassa Kwassa dance energizer before starting the class",
+ "channel": "Ariel Casimero Grijaldo Jr.",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-16T06:57:45Z",
+ "url": "https://www.youtube.com/watch?v=rPiWo1ay080",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher uses an energetic and engaging classroom approach, splitting students into groups to perform while he calls out instructions from an elevated position. He combines interactive quiz questions about the dance's background with group participation routines.",
+  "language": "Filipino",
+  "level": "mixed",
+  "lesson_structure": [
+   {
+    "t": "0:05",
+    "segment": "intro",
+    "note": "Teacher greets the class and reviews yesterday's discussion about Kwassa kwassa."
+   },
+   {
+    "t": "0:43",
+    "segment": "warmup",
+    "note": "Teacher explains that they will dance first to energize before the proper lesson."
+   },
+   {
+    "t": "0:59",
+    "segment": "follow_along",
+    "note": "Class dances together following the teacher's counts."
+   },
+   {
+    "t": "1:28",
+    "segment": "other",
+    "note": "Teacher divides the class into columns for group performances."
+   },
+   {
+    "t": "3:17",
+    "segment": "music_practice",
+    "note": "Students practice the dance to music in groups."
+   }
+  ],
+  "counting_scheme": "4-3-2-1",
+  "cues": [
+   "Hips back and forth",
+   "Lower down",
+   "Higher higher"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Kwassa kwassa",
+    "counts": "4-3-2-1",
+    "description": "Hips back-and-forth with arms following the movement"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Engaging group division and interactive Q&A before dancing"
+   ],
+   "what_hinders": [
+    "Crowded classroom space restricting full movement"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:14",
+    "text": "From the discussion yesterday sinong nakakaalala sa Kwassa kwassa?"
+   },
+   {
+    "t": "0:43",
+    "text": "Sumayaw muna tayu before we proceed to the proper lesson"
+   },
+   {
+    "t": "2:30",
+    "text": "Naa ta gi tawag na no man is an island meaning we cannot stand alone"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 1,
+    "end_s": 4,
+    "topic": "movement",
+    "observation": "Students in classroom performing hip and arm movements facing front",
+    "viewpoint": "front, unknown",
+    "cannot_infer": "exact footwork due to student grouping blockage",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 60,
+    "end_s": 65,
+    "topic": "teaching",
+    "observation": "Teacher standing on an elevated ledge counting down and demonstrating while students dance",
+    "viewpoint": "front, unknown",
+    "cannot_infer": "full body view of teacher's lower half",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Dividing the large classroom of students into specific column groups to take turns performing the dance while others watch or sit."
+ },
+ "attempts": 1
+}

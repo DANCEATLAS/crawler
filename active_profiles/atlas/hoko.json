@@ -1,13 +1,60 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "not described in sources",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "97600aef30231122d2261278be20c666ffe1af7d8274063cee4f9703b41e5c62",
+  "fingerprint": "d51299414a97e65d245238c4487b33091f96a309a7179da7010bc443d175a18f",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +62,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
       "movement: footwork, posture, formation_and_space, what_to_avoid",
       "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic and movement patterns that define the Hoko? Evidence needed: Ethnographic field studies or video documentation of Rapa Nui cultural performances."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +92,18 @@
   ],
   "music_options": [],
   "name": "Hoko",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "36901da0f066a329",
+      "next_evidence": "Ethnographic field studies or video documentation of Rapa Nui cultural performances.",
+      "question": "What are the specific rhythmic and movement patterns that define the Hoko?",
+      "source": "https://en.wikipedia.org/wiki/Hoko_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current sources describe the function of the dance but lack the technical detail required for an interactive platform."
+    }
+  ],
+  "research_file": "research_results/hoko.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +115,8 @@
   "slug": "hoko",
   "sources": [
     "https://en.wikipedia.org/wiki/Hoko_(dance)",
-    "Source: Hoko (dance) on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Hoko_(dance)"
+    "https://www.wikidata.org/wiki/Q21064844",
+    "https://es.wikipedia.org/wiki/Hoko_(Rapa_Nui)"
   ],
   "state": "researching",
   "video_evidence": []

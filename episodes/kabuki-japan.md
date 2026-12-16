@@ -1,8 +1,8 @@
 # Kabuki — episode pack
 
-*Status: draft · built 2026-12-15 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; two or more connections; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A senior Kabuki practitioner or theatre historian.
@@ -29,7 +29,7 @@ MUSIC: underscore
 NARRATION: Plays typically focus on historical events, moral conflicts, and romantic struggles.
 NARRATION: Historically, performances were day-long social events in urban pleasure districts.
 NARRATION: Today it is a living tradition.
-ON SCREEN: Footage — MISSING (use images)
+ON SCREEN: Footage: File:Kabukiza - Tokyo - 2025-06-02.webm (https://upload.wikimedia.org/wikipedia/commons/c/c0/Kabukiza_-_Tokyo_-_2025-06-02.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
@@ -309,7 +309,7 @@ Care: every element traceable to the costume notes or a licensed image; nothing 
 
 Hero video: {'youtube_id': 'jVDUcFOnVKk', 'checked_by_vision_model': True, 'title': None}
 Images: 8 licensed — Wikimedia Commons / Public domain (Public domain); Unknown authorUnknown author / Wikimedia Commons / Public domain (Public domain); 三代目歌川豐國 / Toyokuni Utagawa III / Wikimedia Commons / Public domain (Public domain); Utagawa Kunisada / Wikimedia Commons / Public domain (Public domain); 西光亭芝國・春好齋北洲 / Shibakuni Saikōtei &amp; Hokushū Shunkōsai / Wikimedia Commons / Public domain (Public domain)
-Footage: MISSING
+Footage: File:Kabukiza - Tokyo - 2025-06-02.webm — https://upload.wikimedia.org/wikipedia/commons/c/c0/Kabukiza_-_Tokyo_-_2025-06-02.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; Yoshi No Yama — https://archive.org/details/yoshinoyama; Sahomi Tachibana American Legacy Of A Japanese Dancer — https://archive.org/details/sahomi-tachibana
 Motifs: Kumadori makeup patterns, The hanamichi runway, Revolving stage mechanisms
 Costume notes: Costumes are lavish and highly decorated. Performers use kumadori makeup, which uses specific colors and patterns to indicate character types. The stage is equipped with revolving platforms and trapdoors.
 
@@ -317,9 +317,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 58 tutorial(s) of the classical-court family studied · videos studied: 58
+Source: 60 tutorial(s) of the classical-court family studied · videos studied: 60
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two; sindhet; shoulders down; 1; 2; 3; 4; 5; 6; left foot forward; left foot back; bend both of your knees
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
+Cues: shoulders down; sindhet; one two; 1 2 3 start; grab some space; start with a nice tandu devant; rise onto the ball of the foot; straighten both legs; slide the right foot along; come down into first position; left foot forward; left foot back
 
 Sources (8): https://en.wikipedia.org/wiki/Kabuki; https://www.wikidata.org/wiki/Q199701; https://es.wikipedia.org/wiki/Kabuki; https://fr.wikipedia.org/wiki/Kabuki; https://pt.wikipedia.org/wiki/Kabuki; https://de.wikipedia.org/wiki/Kabuki; https://ich.unesco.org/en/RL/00163; https://archive.org/details/ERIC_ED236712

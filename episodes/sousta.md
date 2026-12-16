@@ -1,6 +1,6 @@
 # Sousta — episode pack
 
-*Status: draft · built 2026-12-15 · judge 8.5 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 8.5 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; teaching steps written out; what to avoid / common mistakes
 
@@ -78,7 +78,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Two jump-steps forward
 NARRATION: One jump-step backward
-NARRATION: Count it: count the 7/8, 8/8, 2/4, 3/4 bar out loud, then in pairs of bars.
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -105,7 +105,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 7/8, 8/8, 2/4, 3/4 bar out loud, then in pairs of bars. The meter is 7/8, 8/8, 2/4, 3/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 7/8, 8/8, 2/4, 3/4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -117,16 +117,16 @@ NARRATION: Step 1: Two jump-steps forward
 NARRATION: Step 2: One jump-step backward
 NARRATION: Footwork from the sources: Two jump-steps forward and one jump-step backward.
 NARRATION: Drill: Practice two small hops forward
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 7/8, 8/8, 2/4, 3/4 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Drill: Practice one small hop backward
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: count the 7/8, 8/8, 2/4, 3/4 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
@@ -144,7 +144,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 7/8, 8/8, 2/4, 3/4 bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -173,7 +173,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 7/8, 8/8, 2/4, 3/4 bar out loud, then in pairs of bars. The meter is 7/8, 8/8, 2/4, 3/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 7/8, 8/8, 2/4, 3/4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -183,17 +183,17 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Two jump-steps forward
 NARRATION: Step 2: One jump-step backward
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 7/8, 8/8, 2/4, 3/4 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Jump-step: A hopping motion resembling a recoiling spring.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the 7/8, 8/8, 2/4, 3/4 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -209,7 +209,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 7/8, 8/8, 2/4, 3/4 bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Pairs dancing opposite or a single row following a male leader.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -237,7 +237,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 7/8, 8/8, 2/4, 3/4 bar out loud, then in pairs of bars. The meter is 7/8, 8/8, 2/4, 3/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 7/8, 8/8, 2/4, 3/4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -247,17 +247,17 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Two jump-steps forward
 NARRATION: Step 2: One jump-step backward
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 7/8, 8/8, 2/4, 3/4 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Jump-step: A hopping motion resembling a recoiling spring.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the 7/8, 8/8, 2/4, 3/4 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -273,7 +273,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 7/8, 8/8, 2/4, 3/4 bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Pairs dancing opposite or a single row following a male leader.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -310,9 +310,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 326 tutorial(s) of the folk-circle family studied · videos studied: 326
-Counting: count the 7/8, 8/8, 2/4, 3/4 bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; hop back; 1 2 3 4 5 6; let's go; putar; un dos tres; hajmo zajedno; don't forget to breathe
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4-5-6-7-8
+Demonstration: views used by most teachers: front; tempo progression: full
+Cues: say the count before the move; name the body part, then the direction; one correction at a time
 
 Sources (2): https://en.wikipedia.org/wiki/Sousta; https://www.wikidata.org/wiki/Q7565251

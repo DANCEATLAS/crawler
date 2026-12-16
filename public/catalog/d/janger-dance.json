@@ -30,6 +30,30 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Janger_dance",
   "wikidata_qid": "Q1195657",
   "unesco": false,
+  "hero_video_youtube_id": "Biwf4rO_beY",
+  "video_stack": [
+   {
+    "youtube_id": "Biwf4rO_beY",
+    "role": "hero",
+    "title": "TARI JANGER",
+    "channel": "DNJ Production",
+    "hd": true
+   },
+   {
+    "youtube_id": "6g-7qRcRpoo",
+    "role": "rendition",
+    "title": "TARIAN INDONESIA TAMPIL DI JERMAN | Tari Janger Bali",
+    "channel": "Indonesia Tari",
+    "hd": true
+   },
+   {
+    "youtube_id": "5qrbLs0_Fd8",
+    "role": "rendition",
+    "title": "Jangi Janger dance- Bali team- IACS 2018",
+    "channel": "ANN NGUYỄN Official",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -133,6 +157,12 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-16T05:59:33Z",
+   "soft_fail": []
+  },
   "tutorials": [
    {
     "youtube_id": "ttkP2gW6DHg",
@@ -466,7 +496,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 9,
   "of": 15,
   "missing": [
    {
@@ -490,10 +520,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
@@ -503,11 +529,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 8,
+  "gaps": 7,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/janger-dance.json"
  },
- "fingerprint": "55fdcae38c650085",
- "updated": "2026-12-14"
+ "fingerprint": "21b445122096a3e5",
+ "updated": "2026-12-16"
 }

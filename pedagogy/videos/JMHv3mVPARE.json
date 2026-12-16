@@ -1,0 +1,99 @@
+{
+ "youtube_id": "JMHv3mVPARE",
+ "slug": "taquirari",
+ "dance": "Taquirari",
+ "title": "Aprendamos los pasos principales del \"Taquirari\"",
+ "channel": "Villa Alemana en casa",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-16T06:48:05Z",
+ "url": "https://www.youtube.com/watch?v=JMHv3mVPARE",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor introduces folkloric dances through conversational lectures and video demonstrations. She speaks warmly and contextualizes the dance historically and culturally before teaching specific steps.",
+  "language": "Spanish",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:05",
+    "segment": "intro",
+    "note": "Teacher introduces herself and the new dance topic"
+   },
+   {
+    "t": "0:37",
+    "segment": "context",
+    "note": "Teacher explains the origin, context, and nature of the Taquirari dance"
+   },
+   {
+    "t": "0:55",
+    "segment": "full_demo",
+    "note": "Video footage showing couples dancing Taquirari in traditional settings"
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [],
+  "absorbability": {
+   "what_works": [
+    "Clear cultural and geographical introduction"
+   ],
+   "what_hinders": [
+    "No actual step breakdown in this introductory segment"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:37",
+    "text": "El Taquirari es una danza del norte de nuestro país"
+   },
+   {
+    "t": "0:45",
+    "text": "Esta es una danza de pareja con figuras"
+   },
+   {
+    "t": "3:47",
+    "text": "El Taquirari es una danza adaptada porque se adoptó desde Bolivia"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 5,
+    "end_s": 36,
+    "topic": "teaching",
+    "observation": "Teacher speaking directly to the camera in indoor setting",
+    "viewpoint": "front",
+    "cannot_infer": "unknown",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 98,
+    "end_s": 126,
+    "topic": "movement",
+    "observation": "Dancers in traditional attire performing partner steps outdoors",
+    "viewpoint": "front",
+    "cannot_infer": "weight transfer",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Combining classroom-style lecture on folklore with documentary footage of regional dancers to introduce choreography."
+ },
+ "attempts": 1
+}

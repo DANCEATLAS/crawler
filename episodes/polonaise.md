@@ -1,8 +1,8 @@
 # Polonaise — episode pack
 
-*Status: draft · built 2026-12-15 · judge 10.0 · 21/22 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 10.0 · 21/22 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): licensed reference footage; what to avoid / common mistakes
+**Gaps** (handed to the research queue): what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A poised dance master with classical ballroom expertise and cultural knowledge of Polish traditions
@@ -30,7 +30,7 @@ NARRATION: The polonaise is danced at major public events, New Year's balls, nat
 NARRATION: Today, it is inextricably linked with the studniówka, the high-school prom held approximately one hundred days before final exams.
 NARRATION: UNESCO recognizes the tradition as a form of joint celebration that commemorates family and community moments, symbolizing cooperation, reconciliation, and equality.
 NARRATION: Today it is a living tradition.
-ON SCREEN: Footage — MISSING (use images)
+ON SCREEN: Footage: Sundays (https://archive.org/details/EsmeValkSundays_0)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
@@ -327,7 +327,7 @@ Care: every element traceable to the costume notes or a licensed image; nothing 
 
 Hero video: {'youtube_id': 'o3e1OH1BpjA', 'checked_by_vision_model': True, 'title': None}
 Images: 4 licensed — Teofil Kwiatkowski / Wikimedia Commons / Public domain (Public domain); Korneli Szlegel / Wikimedia Commons / Public domain (Public domain); Jean-Pierre Norblin de La Gourdaine / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Hoesick, Ferdynand Wilhelm / Wikimedia Commons / Public domain (Public domain)
-Footage: MISSING
+Footage: Sundays — https://archive.org/details/EsmeValkSundays_0; Sundays — https://archive.org/details/EsmeValkSundays; 2011 Seattle Polish Pierogi Festival — https://archive.org/details/scm-35450-2011seattlepolishpierogifestiv; Polonaise - Traditional Polish Dance (War and Peace 1968 Version) — https://archive.org/details/youtube-LC5yCpO8-gM; Wspolne Wykonanie POLONEZA — https://archive.org/details/wspolne-wykonanie-poloneza
 Motifs: Formal evening wear and historic student prom attire, Winding lines of pairs holding hands across a grand ballroom, Raised arms forming arched bridges for dancers to pass through, Dignified head bows between partners during pauses
 Costume notes: During its peak in the noble courts, men wore the kontusz, a long coat with fur-lined sleeves secured by a decorated satin and silk belt known as a pas słucki, alongside high boots and feathered fur hats. Women wore split-sleeved kontusz garments over long skirts, accompanied by jeweled headwear and boots. Later periods saw military-influenced uniforms and sabres under Napoleon, while today participants typically wear regional folk costumes or formal evening attire for events like proms.
 
@@ -335,9 +335,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 71 tutorial(s) of the ritual-sacred family studied · videos studied: 71
+Source: 73 tutorial(s) of the ritual-sacred family studied · videos studied: 73
 Counting: 1-2-3, 2-2-3 (three counts a bar)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: deong-ttakki-deongtta-eolssu; uno dos; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop
+Cues: deong-ttakki-deongtta-eolssu; 1-2-3-4; uno dos; dong-gi-dong; dong-dong-dong; dong-ta-dong; loosen those hips; connect with the earth; knees have to be bent; arms and your hands are free; satu dua tiga empat; always smile
 
 Sources (9): https://en.wikipedia.org/wiki/Polonaise; https://www.wikidata.org/wiki/Q203478; https://es.wikipedia.org/wiki/Polonesa; https://fr.wikipedia.org/wiki/Polonaise_(danse); https://pt.wikipedia.org/wiki/Polonesa; https://de.wikipedia.org/wiki/Polonaise; https://ich.unesco.org/en/RL/01982; https://archive.org/details/danceman201

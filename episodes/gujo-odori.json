@@ -2,7 +2,7 @@
  "slug": "gujo-odori",
  "name": "Gujō Odori",
  "pack_version": "e2",
- "built_at": "2026-12-15T07:52:14Z",
+ "built_at": "2026-12-16T07:15:26Z",
  "researched_at": "2026-11-28T17:58:26Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Gujō Odori. 17th century (1624–1644) to present."
     ],
     "on_screen": [
-     "Hero video, first 10 seconds (sw2bBbEf2ok)",
+     "Hero video, first 10 seconds (qbUZUpUJ_EM)",
      "Title card: Gujō Odori · Japan · 17th century (1624–1644) to present"
     ],
     "music": "theme (30 s)"
@@ -110,7 +110,7 @@
      "Watch for Kawasaki, Harukoma, Matsusaka."
     ],
     "on_screen": [
-     "Hero video full screen, 30–45 s (sw2bBbEf2ok)",
+     "Hero video full screen, 30–45 s (qbUZUpUJ_EM)",
      "Captions name each signature move as it appears",
      "Formation: Circular motion around a center stage in the streets"
     ],
@@ -321,7 +321,8 @@
      "duration_s": 60,
      "narration": [
       "Teachers of this dance warn against: upper and lower body movements becoming uncoordinated",
-      "Teachers of this dance warn against: moving in the wrong direction"
+      "Teachers of this dance warn against: moving in the wrong direction",
+      "Teachers of this dance warn against: moving the hands too much"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -468,7 +469,8 @@
      "duration_s": 60,
      "narration": [
       "Teachers of this dance warn against: upper and lower body movements becoming uncoordinated",
-      "Teachers of this dance warn against: moving in the wrong direction"
+      "Teachers of this dance warn against: moving in the wrong direction",
+      "Teachers of this dance warn against: moving the hands too much"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -614,7 +616,8 @@
      "duration_s": 60,
      "narration": [
       "Teachers of this dance warn against: upper and lower body movements becoming uncoordinated",
-      "Teachers of this dance warn against: moving in the wrong direction"
+      "Teachers of this dance warn against: moving in the wrong direction",
+      "Teachers of this dance warn against: moving the hands too much"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -711,9 +714,9 @@
  },
  "visual_brief": {
   "hero_video": {
-   "youtube_id": "sw2bBbEf2ok",
-   "checked_by_vision_model": false,
-   "title": "Nishimonai Bon Odori: Music and Dance for the Spirits of the Departed | Nippon.com: Japan in Video"
+   "youtube_id": "qbUZUpUJ_EM",
+   "checked_by_vision_model": true,
+   "title": "郡上徹夜踊り「春駒」濡れた夜の幻想 Harukoma, Gujo odori"
   },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
@@ -795,8 +798,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3-4",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -806,11 +809,13 @@
   "cues": [
    "1-2-3-4",
    "yamamiraki",
-   "chon-chon"
+   "chon-chon",
+   "migi hidari migi hidari"
   ],
   "common_mistakes": [
    "upper and lower body movements becoming uncoordinated",
-   "moving in the wrong direction"
+   "moving in the wrong direction",
+   "moving the hands too much"
   ],
   "segment_order": [
    "intro",
@@ -829,6 +834,11 @@
     "name": "Chon-chon",
     "counts": "1-2",
     "description": "A rhythmic clapping and stepping movement."
+   },
+   {
+    "name": "Neko-no-ko",
+    "counts": "1-2-3-4",
+    "description": "A rhythmic step involving alternating foot movements and hand gestures."
    }
   ]
  },
@@ -837,7 +847,6 @@
   "meter",
   "instruments",
   "a verified recording to listen to",
-  "the hero video's vision check",
   "licensed reference footage",
   "posture, arms and hands",
   "notable figures",
@@ -850,6 +859,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "c0b551962b0dc1a7001c1a13f3f871612190fbb36af115a55d2c04d5e32b530a",
- "hero_checked": "fail"
+ "input_fingerprint": "ae0d853e280427c4b5485ea8b18dcaff529355fb241b84c18068a2951a3184c7",
+ "hero_checked": "pass"
 }

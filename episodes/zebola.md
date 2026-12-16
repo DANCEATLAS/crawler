@@ -1,6 +1,6 @@
 # Zebola — episode pack
 
-*Status: withheld-chapters · built 2026-12-15 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-16 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; signature moves; the costume & setting section
 
@@ -105,9 +105,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 59 tutorial(s) of the african-diaspora family studied · videos studied: 59
+Source: 63 tutorial(s) of the african-diaspora family studied · videos studied: 63
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: rock step; bend your knees; quick quick slow; 1-2-3; y cierra; y uno dos tres cuatro cinco seis siete ocho; side step; have fun; 5-6-7-8-hold; lets build it up; now put them together; bend the knees
+Cues: rock step; have fun; 1-2-3; bend your knees; quick quick slow; keep your legs bent; engage your glutes; hit each point; just step step steps; keep body in a vertical alignment; one two; just like that
 
 Sources (3): https://en.wikipedia.org/wiki/Atalaku; https://www.wikidata.org/wiki/Q131160620; https://fr.wikipedia.org/wiki/Atalaku

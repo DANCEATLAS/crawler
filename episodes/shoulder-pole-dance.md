@@ -1,8 +1,8 @@
 # Shoulder Pole Dance — episode pack
 
-*Status: draft · built 2026-12-15 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A knowledgeable folk arts educator rooted in Guangxi cultural traditions.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Beats of the Harvest: The Shoulder Pole Dance
 NARRATION: This is Shoulder Pole Dance. Traditional / 20th century revival.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (8gnNkvE3yNU)
 ON SCREEN: Title card: Shoulder Pole Dance · China · Traditional / 20th century revival
 MUSIC: theme (30 s)
 
@@ -32,7 +32,7 @@ MUSIC: underscore
 ### 4. Watch it (75 s) · `watch`
 NARRATION: The dance is performed with even numbers of dancers, with performers standing on both sides of a bench, holding shoulder poles and striking benches or each other's poles.
 NARRATION: Watch for Planting Rice Strike, Diagonal Crossing Beat.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (8gnNkvE3yNU)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Even numbers of dancers arranged on opposite sides of a central bench.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -315,7 +315,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Performers wear daily clothes worn by Zhuang women, featuring a flowered headscarf, a slanted-collared top, traditional trousers, and a chest pocket.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': '8gnNkvE3yNU', 'checked_by_vision_model': True, 'title': 'shoulder pole dance of Zhuang ethnic'}
 Images: 1 licensed — JialiangGao www.peace-on-earth.org / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Flowered headscarves and slanted-collared tops, Sturdy bamboo shoulder poles striking wooden benches, Traditional gongs, drums, and cymbals
@@ -325,9 +325,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 326 tutorial(s) of the folk-circle family studied · videos studied: 326
+Source: 339 tutorial(s) of the folk-circle family studied · videos studied: 339
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; hop back; 1 2 3 4 5 6; let's go; putar; un dos tres; hajmo zajedno; don't forget to breathe
+Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; let's go; step kick step kick; putar; hop back; un dos tres; 1 2 3 4 5 6; step together step
 
 Sources (2): https://en.wikipedia.org/wiki/Shoulder_Pole_dance; https://www.wikidata.org/wiki/Q11075574

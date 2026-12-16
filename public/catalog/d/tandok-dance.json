@@ -30,6 +30,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Tandok_dance",
   "wikidata_qid": "Q111167927",
   "unesco": false,
+  "hero_video_youtube_id": "oMcdDmmYzb4",
+  "video_stack": [
+   {
+    "youtube_id": "oMcdDmmYzb4",
+    "role": "hero",
+    "title": "Tari Tandok (Sumatra Utara)",
+    "channel": "three heiz",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -122,6 +132,12 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-16T06:04:28Z",
+   "soft_fail": []
+  },
   "tutorials": [
    {
     "youtube_id": "SIGO_2_imp4",
@@ -406,33 +422,115 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 14,
   "of": 15,
   "missing": [
    {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
     "key": "posture",
     "label": "posture"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "rhythm": "lesson",
+   "mistakes": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
  },
  "lessons": [
+  {
+   "youtube_id": "MHUlkPUJhmk",
+   "url": "https://www.youtube.com/watch?v=MHUlkPUJhmk",
+   "title": "Belajar Tari Tandok utk anak2 sanggar Zhenna.",
+   "channel": "Sanggar Zhenna",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "Indonesian",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "follow_along",
+     "note": "The teacher and students perform the dance together."
+    },
+    {
+     "t": "1:19",
+     "seconds": 79,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates a specific hand movement while counting."
+    },
+    {
+     "t": "2:19",
+     "seconds": 139,
+     "segment": "follow_along",
+     "note": "The group practices a sequence of steps while holding the tandok."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Hand movement",
+     "counts": "1-2-3-4",
+     "description": "A rhythmic hand gesture mimicking the gathering of rice."
+    },
+    {
+     "name": "Walking with tandok",
+     "counts": "1-2-3-4",
+     "description": "Walking while balancing or holding the tandok container."
+    }
+   ],
+   "cues": [
+    "Tangan dikuatkan",
+    "Tangan diayun",
+    "Tangan diayun ke depan"
+   ],
+   "common_mistakes": [
+    "The teacher corrects the students' hand movements to be stronger."
+   ],
+   "teacher_style": "The teacher leads the group by demonstrating the movements while counting aloud. She provides verbal corrections and encouragement to the students throughout the session.",
+   "distinctive_method": "The teacher uses a repetitive counting method combined with constant verbal encouragement to keep the students in rhythm.",
+   "what_works": [
+    "The teacher demonstrates the movements clearly while counting."
+   ],
+   "what_hinders": [
+    "The video is a continuous performance without a clear breakdown of individual steps."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The teacher and students are performing a dance with hand gestures while holding a tandok container.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 119,
+     "end_s": 129,
+     "topic": "teaching",
+     "observation": "The teacher demonstrates a hand movement while counting aloud to guide the students.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 219,
+     "end_s": 229,
+     "topic": "movement",
+     "observation": "The group performs a sequence of steps while holding the tandok.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "SIGO_2_imp4",
    "url": "https://www.youtube.com/watch?v=SIGO_2_imp4",
@@ -555,11 +653,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 8,
+  "gaps": 6,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/tandok-dance.json"
  },
- "fingerprint": "b033537859daa799",
- "updated": "2026-12-15"
+ "fingerprint": "b5bf6a4eb9a65181",
+ "updated": "2026-12-16"
 }

@@ -1,0 +1,858 @@
+{
+ "slug": "fandango-jarocho-mexico",
+ "name": "Fandango Jarocho",
+ "pack_version": "e2",
+ "built_at": "2026-12-16T07:15:26Z",
+ "researched_at": "2026-12-16T05:28:30Z",
+ "qc_score": 9.65,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A seasoned 'sonero' who emphasizes that the feet are part of the band.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Fandango Jarocho",
+   "fandango veracruzano",
+   "son jarocho",
+   "zapateado jarocho",
+   "huapango"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Fandango Jarocho",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Drum Beneath Your Feet",
+     "This is Fandango Jarocho. 18th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (Qc-ieoSvHzA)",
+     "Title card: Fandango Jarocho · Mexico · 18th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The tradition evolved over the last 250 years in the coastal regions of southern Tamaulipas and Veracruz.",
+     "It is a mestizo genre combining elements of indigenous Huastecan music, Baroque music from Southern Spain, and West African music from enslaved populations brought to the Caribbean.",
+     "Early 19th-century records show its practice extending from the Nautla River to Tabasco and northern Oaxaca."
+    ],
+    "on_screen": [
+     "Map: Mexico · North America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The fandango is a participatory celebration used for religious festivals, such as the Virgin of Candlemas in Tlacotalpan, as well as secular social gatherings.",
+     "It serves as a platform for 'la versada,' where singers exchange improvised or memorized décimas.",
+     "The event is a space for community bonding, where humorous, romantic, or social commentary is shared through song and dance.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: UCLA Ethnomusicology Spring Festival of World Music 2026: Son Jarocho Ensemble (https://archive.org/details/calauem_200201_omvf0000704_pt1_ac)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is centered on the tarima, where dancers perform zapateado.",
+     "The choreography follows the musical structure: during instrumental 'figuras,' dancers perform 'redobles' (stamping patterns), and during the 'pregón' (singing), they perform 'mudanzas' (changing steps).",
+     "Sones are classified by participants: 'sones de montón' are for groups of women, 'sones de pareja' for a man and a woman, and 'sones mixtos' for one man and two or more women.",
+     "Watch for Redobles, Mudanzas."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (Qc-ieoSvHzA)",
+     "Captions name each signature move as it appears",
+     "Formation: Dancers occupy the limited space of the tarima, often facing a partner or in a line of women."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The 'conjunto jarocho' ensemble features the jarana jarocha (harmonic guitar), requinto jarocho (plucked with a cow-horn pick), and the arpa jarocha (diatonic harp).",
+     "Percussion includes the tarima (wooden platform), quijada (donkey jawbone), pandero (octagonal tambourine), and sometimes the marimbol (plucked key box) or cajón.",
+     "Listen for the jarana jarocha, requinto jarocho, arpa jarocha, tarima.",
+     "The pulse is 6/8 and 3/4 at about 120 beats a minute.",
+     "A bright, driving acoustic sound dominated by the rhythmic strumming of jaranas and the sharp, percussive stamps of feet on wood. The harp provides melodic flourishes while the quijada adds a rattling texture."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: La Bamba — Los Cojolites; El Siquisirí — Mono Blanco; Sembrando flores — Los Cojolites (2012)",
+     "Waveform or rhythm-pattern graphic: 1/8 - 1/4 - 1/4 - 1/8 (café con pan)"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Fandangos traditionally take place in public squares or community spaces around the tarima.",
+     "While specific folk costumes are often seen in stage performances (white lace dresses for women and guayaberas for men), the community fandango is a social event where participants wear regional festive attire.",
+     "The tarima is often made of resonant woods like cedar or spring wood to enhance the percussive sound of the heels."
+    ],
+    "on_screen": [
+     "Image gallery: 4 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key figures include harpist Fermin Herrera, who spread the tradition in the US, and groups like Mono Blanco, Los Cojolites (Grammy nominees), and Son de Madera.",
+     "Contemporary artists such as Natalia Lafourcade and Los Lobos have also integrated son jarocho into their work.",
+     "Variants exist across the Sotavento region, including Tlacotalpan (known for the pandero), Los Tuxtlas, and the Papaloapan basin in Oaxaca.",
+     "It is part of the 'son mexicano' family and is closely related to son huasteco, son jaliscience, and son chiapaneco."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Fandango Jarocho is sibling of Son Huasteco: Shares the zapateado and mestizo origins but uses different instrumentation like the violin.",
+     "Fandango Jarocho is sibling of Joropo: A South American relative sharing the 6/8 meter and Baroque harp/guitar roots."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Step onto the tarima to establish the percussive base",
+     "Execute the 'café con pan' rhythm with the heels and soles",
+     "Count it: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover the Mexican celebration where the dance floor is the lead instrument and every step tells a story.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the basic 'café con pan' rhythm",
+   "level": "The Pulse",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the basic 'café con pan' rhythm.",
+      "Level: The Pulse. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A seasoned 'sonero' who emphasizes that the feet are part of the band."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but relaxed, with weight centered over the balls of the feet for rapid footwork.",
+      "Generally held naturally at the sides or used to slightly lift the skirt (for women).",
+      "Stable torso to allow for isolated, rapid leg movements."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8 and 3/4.",
+      "Rhythm pattern: 1/8 - 1/4 - 1/4 - 1/8 (café con pan).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 84 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step onto the tarima to establish the percussive base",
+      "Step 2: Execute the 'café con pan' rhythm with the heels and soles",
+      "Footwork from the sources: Percussive zapateado using heels and soles to create rhythmic patterns like 'café con pan'.",
+      "Drill: Clapping the 6/8 pattern"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Perform 'mudanzas' (softer traveling steps) during the vocal pregón",
+      "Step 4: Execute 'redobles' (loud percussive stamps) during instrumental figures",
+      "Drill: Walking the rhythm on the floor"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Adding the heel strike on the final beat"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid over-dancing during the vocal sections (pregones) to respect the singer's verses."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 'café con pan' rhythm using palms on thighs or feet while seated. · For children: The 'Iguana' game: dancers mimic the animal's movements on the floor during the chorus."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 'café con pan' rhythm using palms on thighs or feet while seated.",
+      "For children: The 'Iguana' game: dancers mimic the animal's movements on the floor during the chorus."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 120 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the basic 'café con pan' rhythm.",
+      "The fandango is a participatory celebration used for religious festivals, such as the Virgin of Candlemas in Tlacotalpan, as well as secular social gatherings.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Distinguish between mudanzas and redobles",
+   "level": "The Dialogue",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Distinguish between mudanzas and redobles.",
+      "Level: The Dialogue. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A seasoned 'sonero' who emphasizes that the feet are part of the band."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but relaxed, with weight centered over the balls of the feet for rapid footwork.",
+      "Generally held naturally at the sides or used to slightly lift the skirt (for women).",
+      "Stable torso to allow for isolated, rapid leg movements."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8 and 3/4.",
+      "Rhythm pattern: 1/8 - 1/4 - 1/4 - 1/8 (café con pan).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 84 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Maintain a dialogue with the jarana player's strumming",
+      "Drill: Soft stepping during a vocal track"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Redobles: Rapid, loud percussive stamps performed during instrumental breaks.",
+      "Mudanzas: Lighter, traveling steps used while the singer is performing verses.",
+      "Drill: Switching to stamps when the harp solos"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Maintaining posture while increasing speed"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid over-dancing during the vocal sections (pregones) to respect the singer's verses."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 'café con pan' rhythm using palms on thighs or feet while seated. · For children: The 'Iguana' game: dancers mimic the animal's movements on the floor during the chorus."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 'café con pan' rhythm using palms on thighs or feet while seated.",
+      "For children: The 'Iguana' game: dancers mimic the animal's movements on the floor during the chorus."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Dancers occupy the limited space of the tarima, often facing a partner or in a line of women."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 120 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Distinguish between mudanzas and redobles.",
+      "Key figures include harpist Fermin Herrera, who spread the tradition in the US, and groups like Mono Blanco, Los Cojolites (Grammy nominees), and Son de Madera.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Fandango Jarocho",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Fandango Jarocho.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A seasoned 'sonero' who emphasizes that the feet are part of the band."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but relaxed, with weight centered over the balls of the feet for rapid footwork.",
+      "Generally held naturally at the sides or used to slightly lift the skirt (for women).",
+      "Stable torso to allow for isolated, rapid leg movements."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8 and 3/4.",
+      "Rhythm pattern: 1/8 - 1/4 - 1/4 - 1/8 (café con pan).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 84 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Execute 'redobles' (loud percussive stamps) during instrumental figures",
+      "Step 2: Maintain a dialogue with the jarana player's strumming"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Redobles: Rapid, loud percussive stamps performed during instrumental breaks.",
+      "Mudanzas: Lighter, traveling steps used while the singer is performing verses."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid over-dancing during the vocal sections (pregones) to respect the singer's verses."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 'café con pan' rhythm using palms on thighs or feet while seated. · For children: The 'Iguana' game: dancers mimic the animal's movements on the floor during the chorus."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 'café con pan' rhythm using palms on thighs or feet while seated.",
+      "For children: The 'Iguana' game: dancers mimic the animal's movements on the floor during the chorus."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Dancers occupy the limited space of the tarima, often facing a partner or in a line of women."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 120 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Fandango Jarocho.",
+      "It is part of the 'son mexicano' family and is closely related to son huasteco, son jaliscience, and son chiapaneco.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 120,
+  "meter": "6/8 and 3/4",
+  "rhythm_pattern": "1/8 - 1/4 - 1/4 - 1/8 (café con pan)",
+  "instruments": [
+   "jarana jarocha",
+   "requinto jarocho",
+   "arpa jarocha",
+   "tarima",
+   "quijada",
+   "marimbol"
+  ],
+  "vocal_style": "High-pitched falsetto and call-and-response pregones",
+  "musical_form": "Alternation of instrumental figures and vocal pregones",
+  "mood": [
+   "festive",
+   "rhythmic",
+   "communal",
+   "improvised"
+  ],
+  "sound_description": "A bright, driving acoustic sound dominated by the rhythmic strumming of jaranas and the sharp, percussive stamps of feet on wood. The harp provides melodic flourishes while the quijada adds a rattling texture.",
+  "listen_before_composing": [
+   "La Bamba — Los Cojolites",
+   "El Siquisirí — Mono Blanco",
+   "Sembrando flores — Los Cojolites (2012)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Fandango Jarocho (Mexico). Meter 6/8 and 3/4. Tempo about 120 bpm. Rhythm pattern: 1/8 - 1/4 - 1/4 - 1/8 (café con pan). Instruments: jarana jarocha, requinto jarocho, arpa jarocha, tarima, quijada, marimbol. Vocal style: High-pitched falsetto and call-and-response pregones. Form: Alternation of instrumental figures and vocal pregones. Mood: festive, rhythmic, communal, improvised. It should sound like this: A bright, driving acoustic sound dominated by the rhythmic strumming of jaranas and the sharp, percussive stamps of feet on wood. The harp provides melodic flourishes while the quijada adds a rattling texture. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 84
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 120
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "Qc-ieoSvHzA",
+   "checked_by_vision_model": false,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Fandangos traditionally take place in public squares or community spaces around the tarima. While specific folk costumes are often seen in stage performances (white lace dresses for women and guayaberas for men), the community fandango is a social event where participants wear regional festive attire. The tarima is often made of resonant woods like cedar or spring wood to enhance the percussive sound of the heels.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AMariachi_singer%2C_Chicago%2C_Illinois%2C_USA_-_20060814.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AZarahuato09.JPG",
+    "https://commons.wikimedia.org/wiki/File%3ASon_Jarocho_en_el_Centro_Cultural_Universitario_Tlatelolco.JPG"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Mariachi_singer%2C_Chicago%2C_Illinois%2C_USA_-_20060814.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Mariachi_singer%2C_Chicago%2C_Illinois%2C_USA_-_20060814.jpg/1280px-Mariachi_singer%2C_Chicago%2C_Illinois%2C_USA_-_20060814.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Codo . / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMariachi_singer%2C_Chicago%2C_Illinois%2C_USA_-_20060814.jpg",
+    "description": "A mariachi singer in Chicago, Illinois, USA."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Zarahuato09.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Zarahuato09.JPG/1280px-Zarahuato09.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Thelmadatter / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AZarahuato09.JPG",
+    "description": "Son Jarocho group Zarahuato performing at the Museo de Arte Popular in Mexico City"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Son_Jarocho_en_el_Centro_Cultural_Universitario_Tlatelolco.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Son_Jarocho_en_el_Centro_Cultural_Universitario_Tlatelolco.JPG/1280px-Son_Jarocho_en_el_Centro_Cultural_Universitario_Tlatelolco.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Wotancito / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASon_Jarocho_en_el_Centro_Cultural_Universitario_Tlatelolco.JPG",
+    "description": "Representación del baile tradicional en el Centro Cultural Universitario Tlatelolco."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/LosCojolitesTeatro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a5/LosCojolitesTeatro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "CuriosityModifier / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALosCojolitesTeatro.jpg",
+    "description": "Los Cojolites en el Teatro de la Ciudad"
+   }
+  ],
+  "footage": [
+   {
+    "title": "UCLA Ethnomusicology Spring Festival of World Music 2026: Son Jarocho Ensemble",
+    "url": "https://archive.org/details/calauem_200201_omvf0000704_pt1_ac",
+    "year": 2026,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Close-ups of vibrating wood on the tarima",
+   "The cow-horn pick striking the requinto strings",
+   "Dust rising from the rhythmic stamping",
+   "The circular gathering of the community"
+  ],
+  "costume_notes": "Fandangos traditionally take place in public squares or community spaces around the tarima. While specific folk costumes are often seen in stage performances (white lace dresses for women and guayaberas for men), the community fandango is a social event where participants wear regional festive attire. The tarima is often made of resonant woods like cedar or spring wood to enhance the percussive sound of the heels.",
+  "setting_notes": "The fandango is a participatory celebration used for religious festivals, such as the Virgin of Candlemas in Tlacotalpan, as well as secular social gatherings. It serves as a platform for 'la versada,' where singers exchange improvised or memorized décimas. The event is a space for community bonding, where humorous, romantic, or social commentary is shared through song and dance.",
+  "map": {
+   "country": "Mexico",
+   "region": "North America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "339 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 339,
+  "counting": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3",
+   "1 2 3 4",
+   "1-2-3-4-5-6-7-8",
+   "5-6-7-8",
+   "let's go",
+   "step kick step kick",
+   "putar",
+   "hop back",
+   "un dos tres",
+   "1 2 3 4 5 6",
+   "step together step"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "the hero video's vision check"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Son_jarocho",
+  "https://www.wikidata.org/wiki/Q1797650",
+  "https://es.wikipedia.org/wiki/Son_jarocho",
+  "https://fr.wikipedia.org/wiki/Son_jarocho",
+  "https://pt.wikipedia.org/wiki/Son_jarocho",
+  "https://it.wikipedia.org/wiki/Son_jarocho"
+ ],
+ "claims_verified": 5,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "a98cf3bab740e41793d65df4f8c96e0c94961d4a3d1bb419a7ab67ed350041aa",
+ "hero_checked": "fail"
+}

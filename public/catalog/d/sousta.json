@@ -260,7 +260,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -274,18 +274,109 @@
    {
     "key": "lesson_plan",
     "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
    "posture": "performance",
-   "study_video": "performance"
+   "mistakes": "lesson",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "DbljgQ3jA5U",
+   "url": "https://www.youtube.com/watch?v=DbljgQ3jA5U",
+   "title": "Cypriot Folk Dances | Lesson 2: Sousta",
+   "channel": "University of Nicosia",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:01",
+     "seconds": 1,
+     "segment": "intro",
+     "note": "Instructor introduces herself and the lesson topic of Sousta"
+    },
+    {
+     "t": "0:25",
+     "seconds": 25,
+     "segment": "context",
+     "note": "Instructor explains the history, origins, functions, and cultural context of Sousta"
+    },
+    {
+     "t": "1:41",
+     "seconds": 101,
+     "segment": "other",
+     "note": "Instructor gives safety advice regarding footwear, hydration, and dancing space"
+    },
+    {
+     "t": "2:31",
+     "seconds": 151,
+     "segment": "other",
+     "note": "Instructor introduces the two student demonstrators"
+    },
+    {
+     "t": "2:52",
+     "seconds": 172,
+     "segment": "breakdown",
+     "note": "Students demonstrate basic steps and choreography breakdown"
+    }
+   ],
+   "steps": [
+    {
+     "name": "basic step of sousta",
+     "counts": "1-8",
+     "description": "Step-hop sequence starting with right foot crossing over"
+    }
+   ],
+   "cues": [
+    "αρχίζουμε με δεξί πόδι",
+    "πάμε να κάνουμε ανίδια βήματα"
+   ],
+   "safety": [
+    "Wear shoes or dance barefoot on a floor you cannot slip on",
+    "Have a bottle of water next to you",
+    "Ensure no furniture around that you can get hurt on"
+   ],
+   "teacher_style": "The lead instructor delivers a comprehensive historical and safety introduction while sitting on the floor, followed by two demonstrating students who break down the footwork step-by-step with counts in Greek. The breakdown progresses methodically through individual directions and variations with verbal counting.",
+   "distinctive_method": "The lead instructor lectures seated on the floor for the entire introductory and safety portion before introducing student demonstrators who conduct the movement tutorial entirely in Greek.",
+   "what_works": [
+    "Clear verbal counting accompanying the demonstration",
+    "Demonstrators perform facing front with clear visibility"
+   ],
+   "what_hinders": [
+    "No slow tempo practice or side/back angle demonstrations provided in the clip"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 15,
+     "topic": "teaching",
+     "observation": "Instructor sitting on dance studio floor introducing the lesson",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 321,
+     "end_s": 334,
+     "topic": "movement",
+     "observation": "Two demonstrators standing side by side performing footwork to counts",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "6RQnZyypGUs",
@@ -336,6 +427,6 @@
   "polished": false,
   "file": "episodes/sousta.json"
  },
- "fingerprint": "383e88810f91ac43",
- "updated": "2026-12-15"
+ "fingerprint": "4e7f3129ff743801",
+ "updated": "2026-12-16"
 }

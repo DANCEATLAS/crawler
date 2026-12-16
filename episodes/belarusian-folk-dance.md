@@ -1,8 +1,8 @@
 # Belarusian folk dance — episode pack
 
-*Status: draft · built 2026-12-15 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed reference footage; teaching steps written out
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic national ensemble ballet master who balances strict geometric precision with vibrant village humor.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Village Square on the National Stage
 NARRATION: This is Belarusian folk dance. 14th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (HCtVuFTZthA)
 ON SCREEN: Title card: Belarusian folk dance · Belarus · 14th century to present
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: The dance is performed as a group dynamic art, commonly structured in
 NARRATION: Traditional dances are often set in 2/4 meter and feature repeated core figures executed at a quick, lively tempo.
 NARRATION: Dancers utilize hand movements to underline emotional states and plotlines, incorporating theatrical facial expressions, jumps, whirling, and chasing games depending on whether the dance is ornamental, illustrative, or game-based.
 NARRATION: Watch for Kryzhachok bird imitation, Playful chase.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (HCtVuFTZthA)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Geometric ornamental shapes, circles, lines, columns, gates, and squares executed across the room or stage
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -313,7 +313,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'HCtVuFTZthA', 'checked_by_vision_model': True, 'title': 'Белорусский народный танец «Веселуха»'}
 Images: 5 licensed — Unknown authorUnknown author / Wikimedia Commons / Public domain (Public domain); Unknown authorUnknown author / Wikimedia Commons / Public domain (Public domain); post of Belarus / Wikimedia Commons / Public domain (Public domain); Unknown authorUnknown author / Wikimedia Commons / Public domain (Public domain); Star61 / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Woven Belarusian folk costumes adorned with flowers, Traditional musical trio playing bagpipe, cymbals, and violin, Interlocking hands carving circles, columns, and gates
@@ -323,9 +323,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 326 tutorial(s) of the folk-circle family studied · videos studied: 326
+Source: 339 tutorial(s) of the folk-circle family studied · videos studied: 339
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; hop back; 1 2 3 4 5 6; let's go; putar; un dos tres; hajmo zajedno; don't forget to breathe
+Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; let's go; step kick step kick; putar; hop back; un dos tres; 1 2 3 4 5 6; step together step
 
 Sources (2): https://en.wikipedia.org/wiki/Belarusian_folk_dance; https://www.wikidata.org/wiki/Q4082728

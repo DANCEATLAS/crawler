@@ -35,13 +35,34 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Harlem_shake_(dance)",
   "wikidata_qid": "Q5169794",
   "unesco": false,
-  "hero_video_youtube_id": "yh5gSEBNIHc",
+  "hero_video_youtube_id": "vRuHRsoAOZc",
   "video_stack": [
    {
-    "youtube_id": "yh5gSEBNIHc",
+    "youtube_id": "vRuHRsoAOZc",
     "role": "hero",
-    "title": "Harlem Shake v3 ( MEXICAN EDITION )",
-    "channel": "Lil Moco",
+    "title": "Harlem Shake (on a Plane)",
+    "channel": "PCT Cheer & Tumble",
+    "hd": false
+   },
+   {
+    "youtube_id": "ae8lpll7qeQ",
+    "role": "rendition",
+    "title": "Brock University - Harlem Shake [OFFICIAL]",
+    "channel": "Brock Harlem",
+    "hd": true
+   },
+   {
+    "youtube_id": "G14djvYhcls",
+    "role": "rendition",
+    "title": "World Record Harlem Shake! 35000 people in Sweden, Gothia Cup",
+    "channel": "Msnoobtv",
+    "hd": true
+   },
+   {
+    "youtube_id": "iXCl0fY-HfQ",
+    "role": "rendition",
+    "title": "Office Harlem Shake | National Geographic",
+    "channel": "National Geographic",
     "hd": true
    }
   ],
@@ -118,8 +139,10 @@
   "hero_source": "crawler:qc_failed_pending_recrawl",
   "hero_qc": {
    "verdict": "fail",
-   "checked_at": "2026-12-15T07:31:47Z",
-   "soft_fail": []
+   "checked_at": "2026-12-16T05:54:19Z",
+   "soft_fail": [
+    "hd"
+   ]
   },
   "tutorials": [
    {
@@ -673,6 +696,6 @@
   "polished": false,
   "file": "episodes/harlem-shake.json"
  },
- "fingerprint": "01fd07652f8c5586",
- "updated": "2026-12-15"
+ "fingerprint": "4ca52a96a883e046",
+ "updated": "2026-12-16"
 }

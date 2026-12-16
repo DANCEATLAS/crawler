@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "sorathi-nritya",
  "name": "Sorathi Nritya",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "NP"
@@ -11,10 +11,21 @@
   "slug": "sorathi-nritya",
   "name": "Sorathi Nritya",
   "country": "Nepal",
+  "country_code": "NP",
+  "flag_emoji": "🇳🇵",
   "region": "South Asia",
-  "tagline": "Nepal — traditional dances of the Magar community in Nepal and Sikkim",
-  "profile": "Sorathi dance is a traditional dances of the Magar community in Nepal and Sikkim. It is performed as part of the larger Sorathi folklore, which combines song, music, and storytelling. The dance is believed to be prehistoric and deeply rooted in Magar cultural traditions.",
-  "insight": "Sorathi dance is a traditional dances of the Magar community in Nepal and Sikkim.",
+  "family": "folk-circle",
+  "era": "Prehistoric origin; documented through modern era",
+  "tagline": "Nepal — The prehistoric narrative dance of the Magar community",
+  "profile": "Sorathi Nritya is a traditional narrative dance of the Magar community in Nepal and Sikkim, performed as a synthesis of song, music, and storytelling. Rooted in prehistoric traditions, the dance dramatizes the folklore of Queen Sorathi, specifically during the Tihar festival period between Laxmi Puja and Thuli Ekadashi. While originating with the Magar people, the tradition has been adopted by Gurung, Tharu, Darai, and Kumal ethnic groups. The performance typically unfolds in open village courtyards, guided by the rhythmic pulse of traditional drums and the vocal retelling of a king's redemption.",
+  "insight": "During the Tihar festival, Magar dancers perform for two weeks to recount the saga of a princess cast into a river in a golden trunk and raised by a fisherman before her royal reunion.",
+  "aliases": [
+   "Nachanya",
+   "Karang Dance",
+   "Maruni",
+   "Nachari",
+   "Pangdure"
+  ],
   "related": [
    "Dance in Nepal",
    "jatjatin-dance",
@@ -24,7 +35,8 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Sorathi_Nritya",
-   "Source: Sorathi Nritya on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Sorathi_Nritya"
+   "Source: Sorathi Nritya on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Sorathi_Nritya",
+   "https://www.wikidata.org/wiki/Q136659421"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Sorathi_Nritya",
   "wikidata_qid": "Q136659421",
@@ -39,8 +51,29 @@
     "viral_score": 0
    }
   ],
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 9.7,
+  "last_researched_at": "2026-12-16T05:37:40Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Sorathi Nritya represents a prehistoric cultural pillar for the Magar community, functioning as a multi-disciplinary performance that merges choreography with oral history. The dance is not merely an aesthetic display but a ritualized storytelling medium that preserves the legend of Queen Sorathi. Historically, the performance is tied to the lunar calendar, commencing on Laxmi Puja during the Tihar festival and concluding on Thuli Ekadashi, typically falling in November. These performances are communal events, traditionally staged in the open courtyards of village heads, transforming domestic spaces into theatrical arenas where the entire community gathers to witness the narrative arc of their ancestors.\n\nThe historical and mythological core of Sorathi Nritya centers on King Jayasinge and his quest for an heir. After marrying fifteen queens, his youngest, Heamaiti, gave birth to a daughter. However, a bribed soothsayer named Jaishi falsely predicted that the child would bring ruin to the kingdom. This led to the central tragedy of the story: the infant was sealed in a golden trunk and cast into a river. The dance portrays the child's rescue by a fisherman named Kumale, who named her Sunrupa. The climax of the performance depicts the eventual meeting between the king and his daughter sixteen years later during a hunting trip, where the truth is revealed, and the princess is restored to her rightful place as Queen Sorathi.\n\nIn terms of movement and execution, the dance is characterized by graceful yet powerful patterns. Dancers utilize specific Magar costumes and ornaments that signify their roles within the folklore. The coordination between the dancers and the musicians is precise, as the drumbeats and songs dictate the emotional tone of each scene. While the Magar people are the primary custodians of the dance, regional variations have emerged as it spread to the Gurung, Tharu, Darai, and Kumal communities. In these different contexts, the dance may be referred to by names such as Nachanya, Karang, Maruni, Nachari, or Pangdure, each reflecting localized shifts in rhythm and stylistic emphasis.\n\nThe musical landscape of Sorathi Nritya is dominated by traditional instruments and rhythmic drumbeats that provide the structural framework for the storytelling. The songs are not incidental; they are the narrative engine that guides the dancers through the complex history of King Jayasinge’s court. The setting of the dance—often the house of a village head—underscores its role in social cohesion and the reinforcement of community hierarchy and shared identity. By blending celebration with cultural remembrance, Sorathi Nritya remains a vital living link to the prehistoric traditions of the Himalayan foothills.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Magar_sorathi_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Magar_sorathi_dance.jpg/1280px-Magar_sorathi_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1300,
+    "height": 750,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "attribution": "Yournightmare2025 / Wikimedia Commons / CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMagar_sorathi_dance.jpg",
+    "description": "Magar sorathi"
+   }
+  ],
+  "publish_gate": "publish",
+  "movie_ready": true,
+  "tradition_status": "living",
   "related_slugs": [
    "nepalese-dance",
    "jatjatin-dance",
@@ -49,6 +82,258 @@
    "kathak"
   ]
  },
- "fingerprint": "10f51feef4e541a8",
- "updated": "2026-11-21"
+ "profile": {
+  "sections": {
+   "origins_and_history": "The dance is considered prehistoric and is deeply embedded in the cultural traditions of the Magar people. It centers on the myth of King Jayasinge of Baidame and his daughter, Sunrupa (Queen Sorathi). The narrative involves themes of royal succession, betrayal by a soothsayer, and the eventual reunion of a lost child with her father.",
+   "how_it_is_danced": "Dancers move in patterns described as both graceful and powerful, designed to reflect the emotions of the storytelling. The performance is a coordinated effort between dancers, singers, and musicians. It is traditionally performed in open courtyards, particularly at the residences of village leaders.",
+   "music_and_instruments": "The performance is accompanied by traditional musical instruments and rhythmic drumbeats. Songs are integral to the dance, as they set the tone for individual scenes and carry the narrative of the Queen Sorathi folklore.",
+   "costume_and_setting": "Performers wear colorful Magar costumes and traditional ornaments. The setting is typically an open courtyard or the house of a village head during the Tihar festival, specifically from Laxmi Puja to Thuli Ekadashi.",
+   "occasions_and_meaning": "Sorathi Nritya is performed for approximately two weeks in November. It serves as a medium for cultural remembrance and celebration, reinforcing the identity of the Magar community and other participating ethnic groups.",
+   "notable_figures": "The narrative features King Jayasinge, Queen Heamaiti, the soothsayer Jaishi, the minister Sujan, and the fisherman Kumale who raised the princess.",
+   "regional_variants": "The dance is known by several names depending on the region and ethnic group: Nachanya, Karang Dance, Maruni, Nachari, and Pangdure. These variants exist among the Gurung, Tharu, Darai, and Kumal peoples.",
+   "lineage": "While rooted in Magar tradition, the dance has branched out into various ethnic interpretations across Nepal and Sikkim, maintaining the core story of Sorathi while adapting to local rhythmic styles."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Enter the courtyard in a processional formation",
+    "Establish the rhythmic pulse following the lead drummer",
+    "Execute graceful arm movements to signal the start of the narrative",
+    "Transition into powerful stepping patterns to depict dramatic scenes",
+    "Circle the performance space to engage the gathered community"
+   ],
+   "rhythm": "Rhythmic drumbeats synchronized with narrative songs",
+   "formation": "Open courtyard circle or semi-circle",
+   "level_notes": "Requires stamina for two-week festival periods and the ability to synchronize movements with complex storytelling."
+  },
+  "claims": [
+   {
+    "text": "Sorathi dance is a traditional dance of the Magar community in Nepal and Sikkim.",
+    "source": "https://en.wikipedia.org/wiki/Sorathi_Nritya"
+   },
+   {
+    "text": "The dance is believed to be prehistoric and deeply rooted in Magar cultural traditions.",
+    "source": "https://en.wikipedia.org/wiki/Sorathi_Nritya"
+   },
+   {
+    "text": "Performances occur from Laxmi Puja until Thuli Ekadashi, usually in November.",
+    "source": "https://en.wikipedia.org/wiki/Sorathi_Nritya"
+   },
+   {
+    "text": "The dance follows the narrative of Queen Sorathi and uses traditional instruments.",
+    "source": "https://en.wikipedia.org/wiki/Sorathi_Nritya"
+   },
+   {
+    "text": "Dancers move in graceful yet powerful patterns to reflect emotion and storytelling.",
+    "source": "https://en.wikipedia.org/wiki/Sorathi_Nritya"
+   },
+   {
+    "text": "The tradition is also practiced by Gurungs, Tharus, Darais, and Kumals.",
+    "source": "https://en.wikipedia.org/wiki/Sorathi_Nritya"
+   },
+   {
+    "text": "The dance is known by various names including Maruni and Pangdure.",
+    "source": "https://en.wikipedia.org/wiki/Sorathi_Nritya"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Magar sorathi dance.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Magar_sorathi_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Magar_sorathi_dance.jpg/1280px-Magar_sorathi_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1300,
+    "height": 750,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Yournightmare2025",
+    "description": "Magar sorathi",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMagar_sorathi_dance.jpg",
+    "attribution": "Yournightmare2025 / Wikimedia Commons / CC0"
+   }
+  ],
+  "gaps": [
+   "Specific technical names for footwork steps are not provided in the sources.",
+   "The exact time signature or BPM of the drumbeats is not specified.",
+   "Specific details on the 'colorful Magar costumes' (e.g., fabric types, specific ornament names) are missing."
+  ],
+  "confidence": 0.9,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "Rhythmic drumbeats that set the tone for specific narrative scenes",
+   "instruments": [
+    "Traditional drums",
+    "Traditional musical instruments (unspecified)"
+   ],
+   "vocal_style": "Narrative singing that tells the story of Queen Sorathi",
+   "musical_form": "Song-driven folklore with distinct scenes",
+   "mood_keywords": [
+    "devotional",
+    "celebratory",
+    "narrative",
+    "rhythmic"
+   ],
+   "reference_recordings": [],
+   "sound_description": "The sound is characterized by a continuous rhythmic drumming that supports a vocal retelling of the Sorathi legend. The music shifts in tone to match the emotional arc of the story, from the sadness of the abandoned baby to the joy of the royal reunion."
+  },
+  "movement_profile": {
+   "posture": "Graceful yet powerful",
+   "footwork": "Moving in patterns that reflect emotion and storytelling",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Open courtyards, often at the house of the village head",
+   "partnering": "None; community-based group performance",
+   "tempo_feel": "Rhythmic and narrative-driven",
+   "signature_moves": [
+    {
+     "name": "Narrative Patterning",
+     "description": "Movement sequences that correspond to specific plot points in the Sorathi folklore"
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "intermediate",
+   "what_to_avoid": ""
+  },
+  "episode_brief": {
+   "title_hook": "The Golden Trunk on the River",
+   "logline": "Witness the prehistoric Magar tradition that turns a village courtyard into a royal court through two weeks of dance and song.",
+   "beats": [
+    "The arrival of dancers at the village head's house during Laxmi Puja",
+    "The rhythmic introduction of the drums and the start of the King Jayasinge saga",
+    "A dance sequence depicting the birth of the princess and the soothsayer's betrayal",
+    "The symbolic floating of the 'golden trunk' through choreographed movement",
+    "The fisherman's discovery and the raising of Sunrupa",
+    "The climactic hunting trip encounter and the revelation of identity",
+    "The final celebration of Queen Sorathi's return"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "1",
+     "goal": "Master the basic rhythmic pulse",
+     "drills": [
+      "Walking to the beat of the traditional drum",
+      "Maintaining a 'graceful yet powerful' posture while moving in a circle"
+     ]
+    },
+    {
+     "level": "2",
+     "goal": "Narrative synchronization",
+     "drills": [
+      "Matching footwork patterns to specific song cues",
+      "Expressing basic emotions (joy, sadness) through stylized movement"
+     ]
+    },
+    {
+     "level": "3",
+     "goal": "Performance stamina",
+     "drills": [
+      "Executing a full narrative scene without breaking rhythm",
+      "Coordinating with other dancers in the courtyard space"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Colorful Magar ornaments",
+    "The golden trunk (symbolic or prop)",
+    "The open village courtyard at dusk",
+    "Traditional drum skin close-ups"
+   ],
+   "instructor_persona": "A community elder or lead dancer who emphasizes the weight of the prehistoric story",
+   "music_cue": "The transition from a somber drumbeat during the abandonment scene to a celebratory rhythm for the reunion"
+  },
+  "connections": [
+   {
+    "name": "Maruni",
+    "relation": "variant",
+    "note": "Sorathi is known as Maruni in some regions and ethnic groups."
+   },
+   {
+    "name": "Pangdure",
+    "relation": "variant",
+    "note": "A regional name for the Sorathi dance tradition."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Focus on the narrative arm gestures and upper body swaying while seated in a circle to mimic the courtyard formation.",
+    "standing_version": "Slow-tempo walking patterns with hand gestures, using a chair for balance during the longer narrative sequences.",
+    "tempo_and_range": "Reduced tempo to focus on the storytelling aspect rather than the 'powerful' stepping.",
+    "counts": "Simple 4-count walking steps",
+    "avoid": [
+     "Rapid directional changes",
+     "Extended periods of standing without support"
+    ]
+   },
+   "children": {
+    "game_version": "The 'Golden Trunk' relay: children move in dance patterns to 'deliver' a symbolic trunk across the circle.",
+    "duration_minutes": "15",
+    "counts": "Basic 1-2-3-4 rhythmic steps",
+    "avoid": [
+     "Complex mythological nuances",
+     "Heavy traditional ornaments that may cause tripping"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-16T05:37:40Z",
+  "qc_score": 9.7
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 7,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "posture",
+    "label": "posture"
+   },
+   {
+    "key": "arms",
+    "label": "arms and hands"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "rhythm",
+    "label": "tempo, meter or the teacher's count"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
+   }
+  ],
+  "ritual_context": true
+ },
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 7,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/sorathi-nritya.json"
+ },
+ "fingerprint": "3470e562a21e0b80",
+ "updated": "2026-12-16"
 }

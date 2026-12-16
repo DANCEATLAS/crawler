@@ -1,13 +1,67 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "not described in sources",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "wind band",
+        "flute",
+        "drum"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "ceremonial",
+        "dramatic"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "The music is characterized by the use of wind instruments and percussion, blending Spanish and pre-Hispanic influences.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "4bbd65cf49e40c1a40b76ce13098ef078e078684beda999e3873cb6cb12f5c66",
+  "fingerprint": "acb096b6c25306514baf3c0c7ce594f55313665f089740ad638f06831ba7d676",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +69,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
       "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific footwork patterns and rhythmic counts used in the Danza de la Pluma? Evidence needed: Ethnographic field studies or instructional manuals from Oaxacan dance schools."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +99,18 @@
   ],
   "music_options": [],
   "name": "Danza de la Pluma",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "74a74bb5bc291626",
+      "next_evidence": "Ethnographic field studies or instructional manuals from Oaxacan dance schools.",
+      "question": "What are the specific footwork patterns and rhythmic counts used in the Danza de la Pluma?",
+      "source": "https://es.wikipedia.org/wiki/Danza_de_la_Pluma",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current sources describe the costumes and characters but lack the technical movement data required for instruction."
+    }
+  ],
+  "research_file": "research_results/danza-de-la-pluma.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -56,7 +120,11 @@
     "session_modes": []
   },
   "slug": "danza-de-la-pluma",
-  "sources": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mar%C3%ADa_La_Ribot",
+    "https://www.wikidata.org/wiki/Q5799167",
+    "https://es.wikipedia.org/wiki/Danza_de_la_Pluma"
+  ],
   "state": "researching",
   "video_evidence": []
 }

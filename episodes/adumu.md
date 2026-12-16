@@ -1,6 +1,6 @@
 # Adumu — episode pack
 
-*Status: draft · built 2026-12-15 · judge 9.6 · 6/6 claims verified · narration polished by the model and verified*
+*Status: draft · built 2026-12-16 · judge 9.6 · 6/6 claims verified · narration polished by the model and verified*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; notable figures
 
@@ -11,41 +11,41 @@
 ## Episode 1 · Meet Adumu · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: The warriors who touch the sky.
-NARRATION: This is Adumu. It is traditional.
+NARRATION: The Warriors Who Touch the Sky.
+NARRATION: This is Adumu. Traditional.
 ON SCREEN: Hero video, first 10 seconds (SzTyn3qxi8s)
 ON SCREEN: Title card: Adumu · Kenya and Tanzania · Traditional
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
-NARRATION: The dance likely began as a training method for Maasai warriors to prepare for combat and hunting.
-NARRATION: It started as a practical exercise to hone leaping and stamina. It evolved into a ritualized dance for cultural events like weddings and religious ceremonies.
+NARRATION: The dance is thought to have developed as a training method for Maasai warriors to prepare for combat and hunting.
+NARRATION: Originally used to hone leaping abilities and display stamina, it evolved from a practical exercise into an organized, ritualized dance performed at major cultural events like weddings and religious ceremonies.
 ON SCREEN: Map: Kenya and Tanzania · Africa
 ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
-NARRATION: Adumu is performed at ceremonies such as weddings and the Eunoto rite of passage.
-NARRATION: It represents the strength, agility, and bravery of the warriors. It serves as a symbol of Maasai identity and honors ancestral traditions.
-NARRATION: It is a living tradition today.
+NARRATION: Adumu is performed during significant ceremonies such as weddings and the Eunoto rite of passage.
+NARRATION: It represents the strength, agility, and bravery of the warriors, serving as a symbol of Maasai cultural identity and a reminder of ancestral traditions.
+NARRATION: Today it is a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-NARRATION: Dancers stand in a circle and take turns jumping.
-NARRATION: The goal is to jump as high as possible while keeping the body straight and upright.
-NARRATION: This is a competitive performance. Warriors are judged on jump height and movement dexterity.
-NARRATION: Watch for the vertical leap.
+NARRATION: Dancers stand in a circle and take turns jumping in the air.
+NARRATION: The primary objective is to jump as high as possible while keeping the body straight and upright.
+NARRATION: It is a competitive performance where warriors are judged on the height of their jumps and the dexterity of their movements.
+NARRATION: Watch for The Vertical Leap.
 ON SCREEN: Hero video full screen, 30–45 s (SzTyn3qxi8s)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Dancers stand in a circle; individuals or small groups move to the center to perform their jumps.
 MUSIC: diegetic (the video's own sound), underscore under narration
 
 ### 5. Listen (70 s) · `music`
-NARRATION: Traditional Maasai songs and chants accompany the dance.
-NARRATION: Drums, rattles, and horns provide the rhythmic and melodic foundation.
-NARRATION: Listen for the drums, rattles, and horns.
-NARRATION: Deep, rhythmic vocal chanting defines the sound. Drums and rattles punctuate the rhythm. The pitch and intensity rise with the height of the jumps.
+NARRATION: The dance is accompanied by traditional Maasai songs and chants.
+NARRATION: Instruments used include drums, rattles, and horns, which provide the rhythmic and melodic foundation.
+NARRATION: Listen for the Drums, Rattles, Horns.
+NARRATION: The sound is defined by deep, rhythmic vocal chanting from the circle of warriors, punctuated by the sounds of drums and rattles. The pitch and intensity often rise to match the height of the jumps.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Rhythmic accompaniment provided by drums, rattles, and vocal chanting
@@ -53,31 +53,31 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 NEEDS: tempo, meter
 
 ### 6. The costume and the setting (60 s) · `costume`
-NARRATION: Participants wear traditional shukas, which are colorful cloths often in red.
-NARRATION: They wear beaded jewelry, including necklaces and earrings made of beads and cowrie shells.
-NARRATION: Warriors carry spears and shields during the performance.
+NARRATION: Participants wear traditional shukas wrapped in a specific way.
+NARRATION: They are adorned with beaded jewelry, including necklaces and earrings made of beads and cowrie shells.
+NARRATION: Warriors also carry spears and shields during the performance.
 ON SCREEN: Image gallery: 2 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: images
 
 ### 7. The people (60 s) · `people`
-NARRATION: Maasai communities in Kenya and Tanzania practice this dance.
-NARRATION: Adumu is linked to the Enkipaata and Eunoto ceremonies.
+NARRATION: The dance is practiced by Maasai communities across both Kenya and Tanzania, though specific regional stylistic differences are not detailed in the sources.
+NARRATION: Adumu is closely linked to the Enkipaata and Eunoto ceremonies.
 ON SCREEN: Names on screen as they are spoken
 ON SCREEN: Variant names as a small list
 MUSIC: underscore
 NEEDS: notable_figures
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Adumu is a central performance within the Eunoto coming-of-age ceremony.
-NARRATION: Adumu is a variant of Enkipaata, sometimes used as an alternative name or related context for the jumping dance.
+NARRATION: Adumu is parent of Eunoto: The Adumu is a central performance within the larger Eunoto coming-of-age ceremony.
+NARRATION: Adumu is variant of Enkipaata: Sometimes used as an alternative name or related ceremonial context for the jumping dance.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, try one step. Form a circle with other participants.
-NARRATION: Stand with feet close together. Put your weight on the balls of your feet.
+NARRATION: Before we go, one step. Form a circle with other participants.
+NARRATION: Stand with feet close together, weight on the balls of the feet.
 NARRATION: Count it: .
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
@@ -85,7 +85,7 @@ ON SCREEN: Count on screen
 MUSIC: lesson_slow
 
 ### 10. Until next time (25 s) · `close`
-NARRATION: In the heart of the savannah, Maasai warriors compete in a display of strength. The highest jump defines a man's status.
+NARRATION: In the heart of the savannah, Maasai warriors compete in a gravity-defying display of strength where the highest jump defines a man's status.
 NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
@@ -100,9 +100,9 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Keep the body straight and upright. It must remain as rigid as possible during the jump.
-NARRATION: Hands are often held at the sides or used to grip spears and shields.
-NARRATION: Keep the torso tense and vertical. Do not bend at the waist during the leap.
+NARRATION: Straight and upright; the body must remain as rigid as possible during the jump.
+NARRATION: Often held at the sides or used to grip spears and shields.
+NARRATION: Torso is kept tense and vertical; no bending at the waist during the leap.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -116,18 +116,18 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Form a circle with other participants
-NARRATION: Step 2: Stand with feet close together, weight on the balls of the feet
+NARRATION: Step 1: Form a circle with other participants.
+NARRATION: Step 2: Stand with feet close together, weight on the balls of the feet.
 NARRATION: Footwork from the sources: Vertical jumping from the balls of the feet; heels should not touch the ground.
-NARRATION: Drill: Practice standing on the balls of the feet with a straight spine
+NARRATION: Drill: Practice standing on the balls of the feet with a straight spine.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Keep your torso and legs rigid and upright.
-NARRATION: Step 4: Spring vertically into the air using your calves.
-NARRATION: Drill: Keep your core and legs tense while maintaining steady breathing.
+NARRATION: Step 3: Keep the torso and legs rigid and upright.
+NARRATION: Step 4: Spring vertically into the air using the calves.
+NARRATION: Drill: Tensing the core and legs while maintaining steady breathing.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -140,7 +140,7 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid bending your knees excessively or leaning forward. Do not let your heels strike the ground hard.
+NARRATION: Avoid bending the knees excessively or leaning forward; avoid letting the heels strike the ground hard.
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on rhythmic upper body swaying and arm movements while seated, mimicking the pulse of the chant. · For children: A 'highest jump' contest where children try to touch a suspended ribbon while keeping their bodies straight.
 MUSIC: silence
@@ -154,8 +154,8 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now master the rigid posture.
-NARRATION: Adumu is performed during significant ceremonies like weddings and the Eunoto rite of passage.
+NARRATION: You can now: Master the rigid posture.
+NARRATION: Adumu is performed during significant ceremonies such as weddings and the Eunoto rite of passage.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -171,9 +171,9 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Keep the body straight and upright. It must remain as rigid as possible during the jump.
-NARRATION: Hands are often held at the sides or used to grip spears and shields.
-NARRATION: Keep the torso tense and vertical. Do not bend at the waist during the leap.
+NARRATION: Straight and upright; the body must remain as rigid as possible during the jump.
+NARRATION: Often held at the sides or used to grip spears and shields.
+NARRATION: Torso is kept tense and vertical; no bending at the waist during the leap.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -187,16 +187,16 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Land softly on the balls of your feet. Do not let your heels touch the ground.
-NARRATION: Step 2: Maintain a straight posture during flight and landing.
-NARRATION: Drill: Perform small, repetitive vertical hops without letting your heels touch the floor.
+NARRATION: Step 1: Land softly on the balls of the feet without letting heels touch the ground.
+NARRATION: Step 2: Maintain a straight posture throughout the flight and landing.
+NARRATION: Drill: Small, repetitive vertical hops without letting heels touch the floor.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: The vertical leap is a high, straight-bodied jump from a standing start.
-NARRATION: Drill: Maintain a straight line from head to toe during the hop.
+NARRATION: The Vertical Leap: A high, straight-bodied jump performed from a standing start.
+NARRATION: Drill: Maintaining a straight line from head to toe during the hop.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +210,7 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid bending your knees excessively or leaning forward. Do not let your heels strike the ground hard.
+NARRATION: Avoid bending the knees excessively or leaning forward; avoid letting the heels strike the ground hard.
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on rhythmic upper body swaying and arm movements while seated, mimicking the pulse of the chant. · For children: A 'highest jump' contest where children try to touch a suspended ribbon while keeping their bodies straight.
 MUSIC: silence
@@ -224,7 +224,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now develop calf power.
+NARRATION: You can now: Develop calf power.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -240,9 +240,9 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Keep the body straight and upright. It must remain as rigid as possible during the jump.
-NARRATION: Hands are often held at the sides or used to grip spears and shields.
-NARRATION: Keep the torso tense and vertical. Do not bend at the waist during the leap.
+NARRATION: Straight and upright; the body must remain as rigid as possible during the jump.
+NARRATION: Often held at the sides or used to grip spears and shields.
+NARRATION: Torso is kept tense and vertical; no bending at the waist during the leap.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -256,16 +256,16 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Land softly on the balls of your feet. Do not let your heels touch the ground.
-NARRATION: Step 2: Maintain a straight posture during flight and landing.
-NARRATION: Drill: Perform explosive vertical jumps from a standing start.
+NARRATION: Step 1: Land softly on the balls of the feet without letting heels touch the ground.
+NARRATION: Step 2: Maintain a straight posture throughout the flight and landing.
+NARRATION: Drill: Explosive vertical jumps from a standing start.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: The vertical leap is a high, straight-bodied jump from a standing start.
-NARRATION: Drill: Land silently and immediately prepare for the next leap.
+NARRATION: The Vertical Leap: A high, straight-bodied jump performed from a standing start.
+NARRATION: Drill: Landing silently and immediately preparing for the next leap.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -279,7 +279,7 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid bending your knees excessively or leaning forward. Do not let your heels strike the ground hard.
+NARRATION: Avoid bending the knees excessively or leaning forward; avoid letting the heels strike the ground hard.
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on rhythmic upper body swaying and arm movements while seated, mimicking the pulse of the chant. · For children: A 'highest jump' contest where children try to touch a suspended ribbon while keeping their bodies straight.
 MUSIC: silence
@@ -293,8 +293,8 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now perform the full Adumu leap.
-NARRATION: Adumu is linked to the Enkipaata and Eunoto ceremonies.
+NARRATION: You can now: The Full Adumu Leap.
+NARRATION: Adumu is closely linked to the Enkipaata and Eunoto ceremonies.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -323,9 +323,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 326 tutorial(s) of the folk-circle family studied · videos studied: 326
+Source: 339 tutorial(s) of the folk-circle family studied · videos studied: 339
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; hop back; 1 2 3 4 5 6; let's go; putar; un dos tres; hajmo zajedno; don't forget to breathe
+Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; let's go; step kick step kick; putar; hop back; un dos tres; 1 2 3 4 5 6; step together step
 
 Sources (6): https://en.wikipedia.org/wiki/Adumu; https://www.wikidata.org/wiki/Q64144927; https://es.wikipedia.org/wiki/Adumu; https://fr.wikipedia.org/wiki/Adumu; https://de.wikipedia.org/wiki/Adumu; https://it.wikipedia.org/wiki/Adumu

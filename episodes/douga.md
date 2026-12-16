@@ -1,6 +1,6 @@
 # Douga — episode pack
 
-*Status: withheld-chapters · built 2026-12-15 · judge 8.2 · 5/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-16 · judge 8.2 · 5/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; signature moves; the costume & setting section; two or more connections
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Dance of the Vultures
 NARRATION: This is Douga. Traditional / 20th century recorded.
-ON SCREEN: Hero video, first 10 seconds (Nyc-qh6Le3s)
+ON SCREEN: Hero video, first 10 seconds (bPFXOHwMxI8)
 ON SCREEN: Title card: Douga · Guinea · Traditional / 20th century recorded
 MUSIC: theme (30 s)
 
@@ -32,7 +32,7 @@ ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-ON SCREEN: Hero video full screen, 30–45 s (Nyc-qh6Le3s)
+ON SCREEN: Hero video full screen, 30–45 s (bPFXOHwMxI8)
 ON SCREEN: Signature moves — MISSING
 MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: how_it_is_danced, signature_moves
@@ -95,7 +95,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'Nyc-qh6Le3s', 'checked_by_vision_model': False, 'title': '【代々木】Bad Apple!! Dance 【ハレオフ】'}
+Hero video: {'youtube_id': 'bPFXOHwMxI8', 'checked_by_vision_model': False, 'title': '【東方】 「妖夢ちゃん福袋」 Myon Myon Meme Douga'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Gold smelting and jewelry craftsmanship, Guinean landscapes and archival vinyl records, Traditional Mande textiles
@@ -105,9 +105,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 71 tutorial(s) of the ritual-sacred family studied · videos studied: 71
+Source: 73 tutorial(s) of the ritual-sacred family studied · videos studied: 73
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: deong-ttakki-deongtta-eolssu; uno dos; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop
+Cues: deong-ttakki-deongtta-eolssu; 1-2-3-4; uno dos; dong-gi-dong; dong-dong-dong; dong-ta-dong; loosen those hips; connect with the earth; knees have to be bent; arms and your hands are free; satu dua tiga empat; always smile
 
 Sources (2): https://en.wikipedia.org/wiki/Douga; https://www.wikidata.org/wiki/Q97366876

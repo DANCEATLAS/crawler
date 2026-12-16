@@ -5,9 +5,9 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 1,
-  "one_witness": 15,
-  "missing": 13
+  "held": 3,
+  "one_witness": 14,
+  "missing": 12
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -61,9 +61,10 @@
    ]
   },
   "counted": {
-   "state": "one witness",
+   "state": "held",
    "value": "teachers count it aloud to two, four or eight",
    "witnesses": [
+    "the teacher Canal Siete, in a filmed lesson",
     "the teacher Eliana Bessone Folk, in a filmed lesson"
    ],
    "count": 8,
@@ -80,28 +81,47 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
-     "step": "Caminado",
-     "counts": "1-2-3-4",
-     "teacher": "Eliana Bessone Folk",
-     "lesson": "LkeFFPCBx7k"
+     "step": "Paso caminado",
+     "counts": "1 compás",
+     "teacher": "Canal Siete",
+     "lesson": "9wEt_yAqLq0"
     },
     {
-     "step": "Picado",
-     "counts": "1-and-2-and-3-and-4-and-5-and-6-and-7-8",
-     "teacher": "Eliana Bessone Folk",
-     "lesson": "LkeFFPCBx7k"
+     "step": "Sobrepaso o paso de zamba",
+     "counts": "1/2 compás",
+     "teacher": "Canal Siete",
+     "lesson": "9wEt_yAqLq0"
     },
     {
-     "step": "Quedo",
-     "counts": "7-8",
-     "teacher": "Eliana Bessone Folk",
-     "lesson": "LkeFFPCBx7k"
+     "step": "Vuelta entera",
+     "counts": "8 compases",
+     "teacher": "Canal Siete",
+     "lesson": "9wEt_yAqLq0"
+    },
+    {
+     "step": "Media vuelta",
+     "counts": "4 compases",
+     "teacher": "Canal Siete",
+     "lesson": "9wEt_yAqLq0"
+    },
+    {
+     "step": "Arresto simple",
+     "counts": "4 compases",
+     "teacher": "Canal Siete",
+     "lesson": "9wEt_yAqLq0"
+    },
+    {
+     "step": "Arresto doble",
+     "counts": "8 compases",
+     "teacher": "Canal Siete",
+     "lesson": "9wEt_yAqLq0"
     }
    ],
    "witnesses": [
+    "the teacher Canal Siete, in a filmed lesson",
     "the teacher Eliana Bessone Folk, in a filmed lesson"
    ]
   },
@@ -237,11 +257,31 @@
      "teachers": 1
     },
     {
+     "call": "Arresto doble",
+     "teachers": 1
+    },
+    {
+     "call": "Arresto simple",
+     "teachers": 1
+    },
+    {
      "call": "caminado",
      "teachers": 1
     },
     {
      "call": "cruza",
+     "teachers": 1
+    },
+    {
+     "call": "Media vuelta",
+     "teachers": 1
+    },
+    {
+     "call": "Paso caminado",
+     "teachers": 1
+    },
+    {
+     "call": "Pañuelo",
      "teachers": 1
     },
     {
@@ -266,7 +306,13 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
   },
   "by_those_who_know": {
    "state": "missing"
@@ -279,5 +325,5 @@
   "the_tradition_is_named": "Argentina, South America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-16"
 }

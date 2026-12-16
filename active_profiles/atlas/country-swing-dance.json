@@ -1,23 +1,72 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "0",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "quick, quick, slow",
+      "formation_and_space": "stationary, rotational partner dance in a small space",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "incorporates aerial lifts",
+      "partnering": "incorporates partner lifts into the air",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Movements where the partner is lifted into the air",
+          "name": "Lifts"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "energetic",
+        "social"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "0",
+      "vocal_style": "not described in sources"
+    },
     "teaching": {
       "basic_steps": [
-        "Step quickly with the first foot",
-        "Step quickly with the second foot",
-        "Take a slow, stabilizing step",
-        "Rotate around a central axis with your partner"
+        "Quick step",
+        "Quick step",
+        "Slow step"
       ],
-      "formation": "Stationary partner dance",
-      "level_notes": "Beginners focus on the 'quick, quick, slow' footwork; advanced dancers incorporate 'lifts' (aerials).",
-      "rhythm": "Quick, quick, slow"
+      "formation": "partner dance in a small, stationary, rotational footprint",
+      "level_notes": "not described in sources",
+      "rhythm": "quick, quick, slow"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "cd6f99c3900d644076f392212174cc8e408df8cceece7080ff3aedc17bb2de6f",
+  "fingerprint": "909a7ec91c5a9a97e4c99de61c60acfae12cd278312c636e2732983bfadf0483",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -25,9 +74,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
+      "movement: posture, what_to_avoid",
       "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific Western swing artists or reference recordings are formally documented as central to Country Swing accompaniment? Evidence needed: Musicology field surveys or contemporary genre instructional liner notes."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -53,7 +103,17 @@
   ],
   "music_options": [],
   "name": "Country Swing",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "3bbd7a1c1e60168a",
+      "next_evidence": "Musicology field surveys or contemporary genre instructional liner notes.",
+      "question": "What specific Western swing artists or reference recordings are formally documented as central to Country Swing accompaniment?",
+      "source": "https://en.wikipedia.org/wiki/Country_Swing_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current text notes Western swing accompaniment generally but lacks named artists or albums."
+    }
+  ],
   "research_file": "research_results/country-swing-dance.json",
   "runtime_active": false,
   "scope": {

@@ -1,8 +1,8 @@
 # Anglaise (dance) — episode pack
 
-*Status: draft · built 2026-12-15 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a hero video; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An authoritative historical dance master emphasizing clarity of path, poise, and absolute rhythmic precision.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The English Craze at Versailles
 NARRATION: This is Anglaise (dance). Late 17th to 18th century.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (-l2h9LgZP8s)
 ON SCREEN: Title card: Anglaise (dance) · France · Late 17th to 18th century
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: The anglaise was performed by multiple couples arranged in circular o
 NARRATION: In French practice, strict social rules applied: dancers were required to memorize the specific steps, hand holds, and passes of an anglaise before attending a ball, and only knowledgeable dancers were permitted onto the floor.
 NARRATION: The footwork combined traditional English folk passes with refined French court styling, demanding precise timing to execute complex group progressions down the set.
 NARRATION: Watch for Hand Pass, Longways Progression.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (-l2h9LgZP8s)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Longways double lines or circular group arrangements navigating structured set pathways.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -324,7 +324,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The dance was performed in aristocratic ballrooms and courtly settings across Europe, including the French court at Versailles and grand ballrooms in Vienna. Dancers wore late 17th- and 18th-century court attire, adapted to allow the fluid movement required for energetic group progressions and hand passes across lines.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': '-l2h9LgZP8s', 'checked_by_vision_model': True, 'title': 'Napoleonic Ball - Contredanse Anglaise 3'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Candlelit Baroque ballrooms with parallel lines of dancers, Harpsichord hands accenting the first beat of each measure, Intricate floor paths showing interweaving lines of couples
@@ -334,9 +334,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 326 tutorial(s) of the folk-circle family studied · videos studied: 326
+Source: 339 tutorial(s) of the folk-circle family studied · videos studied: 339
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; hop back; 1 2 3 4 5 6; let's go; putar; un dos tres; hajmo zajedno; don't forget to breathe
+Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; let's go; step kick step kick; putar; hop back; un dos tres; 1 2 3 4 5 6; step together step
 
 Sources (2): https://en.wikipedia.org/wiki/Anglaise_(dance); https://www.wikidata.org/wiki/Q141353903

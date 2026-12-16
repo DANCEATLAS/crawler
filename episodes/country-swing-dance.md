@@ -1,49 +1,44 @@
 # Country Swing — episode pack
 
-*Status: draft · built 2026-12-15 · judge 9.0 · 5/5 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; signature moves; notable figures; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); posture, arms and hands; notable figures
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+**Instructor:** Social dance instructor
 **Say it:** Country Swing
 
 ## Episode 1 · Meet Country Swing · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: Unlike the traveling Two-Step, Country Swing is a stationary, rotational dance designed for crowded bars, where simple footwork allows for complex, acrobatic 'lifts'.
+NARRATION: The Barroom Swing with Gravity-Defying Lifts
 NARRATION: This is Country Swing. 20th to 21st century.
 ON SCREEN: Hero video, first 10 seconds (rP7vsrc5o8g)
 ON SCREEN: Title card: Country Swing · United States · 20th to 21st century
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
-NARRATION: Country Swing's movements originate from mainstream swing dancing, specifically the Jitterbug and East Coast Swing.
-NARRATION: It evolved as a country-style adaptation of these forms, tailored for the music and social environments of Western-themed venues.
-NARRATION: While it shares a name with the Western Swing music genre, the dance is a specific stylistic branch that prioritizes stationary rotation over the traveling patterns seen in other country dances.
+NARRATION: Country Swing movements originate from swing dancing and the Jitterbug tradition.
 ON SCREEN: Map: United States · North America
 ON SCREEN: Image — MISSING
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
-NARRATION: It is a social, recreational dance used for entertainment and partner interaction.
-NARRATION: It serves as a high-energy alternative to the more structured Two-Step, allowing for greater individual expression through acrobatic moves.
+NARRATION: It functions as a popular social partner dance connected to viral phenomena and club nightlife.
 NARRATION: Today it is a living tradition.
-ON SCREEN: Footage — MISSING (use images)
+ON SCREEN: Footage: DANCING WITH THE LOCAL STARS - Gwen Chambers & Armando Aseneta: Country Swing - May 2024 - WHHITV (https://archive.org/details/whhisc-DANCING_WITH_THE_LOCAL_STARS_Gwen_Chambers_Armando_Aseneta_-_Country_Swing_May_2024_WHHITV)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-NARRATION: The dance is performed in a small, stationary space.
-NARRATION: The footwork is a simplified 'quick, quick, slow' pattern.
-NARRATION: It is a rotational dance where partners move around a central axis rather than traveling across the floor.
+NARRATION: It is a stationary, rotational partner dance performed in a small space using a quick, quick, slow footwork pattern and improvisational lifts.
+NARRATION: Watch for Lifts.
 ON SCREEN: Hero video full screen, 30–45 s (rP7vsrc5o8g)
-ON SCREEN: Signature moves — MISSING
+ON SCREEN: Captions name each signature move as it appears
+ON SCREEN: Formation: stationary, rotational partner dance in a small space
 MUSIC: diegetic (the video's own sound), underscore under narration
-NEEDS: signature_moves
 
 ### 5. Listen (70 s) · `music`
-NARRATION: The dance is primarily performed to Western swing music, though it is adaptable to various country-western genres.
-NARRATION: The rhythm typically supports the 'quick, quick, slow' stepping pattern.
+NARRATION: It is danced mostly, but not exclusively, to Western swing music.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: 
@@ -51,45 +46,46 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 NEEDS: tempo, meter
 
 ### 6. The costume and the setting (60 s) · `costume`
-NARRATION: Country Swing is most commonly found in bars, clubs, and social dance halls.
-NARRATION: The setting is often crowded, which dictates the dance's compact, stationary nature.
-NARRATION: Attire is generally casual country-western wear, suitable for the physical demands of lifts and fast rotations.
+NARRATION: It is danced in small, often crowded spaces such as bars and clubs.
 ON SCREEN: Images — MISSING
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: images
 
 ### 7. The people (60 s) · `people`
-NARRATION: Derived from Jitterbug and East Coast Swing; distinct from Country Two-Step.
+NARRATION: Derived from swing dancing, Jitterbug, East Coast Swing, and Western swing.
 ON SCREEN: Names on screen as they are spoken
 MUSIC: underscore
 NEEDS: notable_figures
 
 ### 8. Family tree (40 s) · `family`
-ON SCREEN: Connections — MISSING
+NARRATION: Country Swing is parent of Jitterbug: Country Swing uses the same body movements as the Jitterbug.
+NARRATION: Country Swing is parent of East Coast Swing: Derived from East Coast Swing via a four-step version.
+NARRATION: Country Swing is sibling of Two-Step: Shares similarity in country settings but contrasts as a stationary rather than traveling dance.
+ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
-NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Step quickly with the first foot
-NARRATION: Step quickly with the second foot
-NARRATION: Count it: 1-2-3-4.
+NARRATION: Before we go, one step. Quick step
+NARRATION: Quick step
+NARRATION: Count it: 1-2.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
 
 ### 10. Until next time (25 s) · `close`
+NARRATION: Discover how Country Swing replaces complex footwork with stationary turns and high-flying partner lifts.
 NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — the first steps of Country Swing · 13 min
+## Chapter 1 · First steps — Master the footwork rhythm · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: the first steps of Country Swing.
-NARRATION: Level: beginner. 
-NARRATION: Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+NARRATION: Chapter 1 — First steps. Today: Master the footwork rhythm.
+NARRATION: Level: Basic. Difficulty of the dance overall: intermediate.
+NARRATION: Your instructor: Social dance instructor
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -99,7 +95,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4.
+NARRATION: Count: 1-2.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -107,19 +103,19 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Step quickly with the first foot
-NARRATION: Step 2: Step quickly with the second foot
+NARRATION: Step 1: Quick step
+NARRATION: Step 2: Quick step
+NARRATION: Drill: Practice quick, quick, slow timing in place
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Take a slow, stabilizing step
-NARRATION: Step 4: Rotate around a central axis with your partner
+NARRATION: Step 3: Slow step
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -130,22 +126,22 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: dropping the hand instead of keeping it connected
 NARRATION: Teachers of this dance warn against: being too rigid or super floppy in connection
 NARRATION: Teachers of this dance warn against: throwing partner out instead of keeping them close
-NARRATION: Teachers of this dance warn against: straightening the bottom leg during the dip
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: 1-2.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: the first steps of Country Swing.
-NARRATION: It is a social, recreational dance used for entertainment and partner interaction.
+NARRATION: You can now: Master the footwork rhythm.
+NARRATION: It functions as a popular social partner dance connected to viral phenomena and club nightlife.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -155,8 +151,8 @@ MUSIC: theme (10 s)
 
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Country Swing.
-NARRATION: Level: intermediate. 
-NARRATION: Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Your instructor: Social dance instructor
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -166,7 +162,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4.
+NARRATION: Count: 1-2.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -174,19 +170,20 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Step quickly with the first foot
-NARRATION: Step 2: Step quickly with the second foot
+NARRATION: Step 1: Quick step
+NARRATION: Step 2: Quick step
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Take a slow, stabilizing step
-NARRATION: Step 4: Rotate around a central axis with your partner
+NARRATION: Step 3: Slow step
+NARRATION: Lifts: Movements where the partner is lifted into the air
 ON SCREEN: Instructor front and back view; slow, then half tempo
+ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -197,15 +194,15 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: dropping the hand instead of keeping it connected
 NARRATION: Teachers of this dance warn against: being too rigid or super floppy in connection
 NARRATION: Teachers of this dance warn against: throwing partner out instead of keeping them close
-NARRATION: Teachers of this dance warn against: straightening the bottom leg during the dip
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
-NARRATION: Full tempo, the whole sequence, twice.
+NARRATION: Count-in: 1-2.
+NARRATION: Full tempo, the whole sequence, twice. Formation: stationary, rotational partner dance in a small space
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
@@ -221,8 +218,8 @@ MUSIC: theme (10 s)
 
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Country Swing.
-NARRATION: Level: advanced. 
-NARRATION: Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Your instructor: Social dance instructor
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -232,7 +229,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4.
+NARRATION: Count: 1-2.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -240,18 +237,19 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Take a slow, stabilizing step
-NARRATION: Step 2: Rotate around a central axis with your partner
+NARRATION: Step 1: Quick step
+NARRATION: Step 2: Slow step
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Lifts: Movements where the partner is lifted into the air
 ON SCREEN: Instructor front and back view; slow, then half tempo
+ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
-NEEDS: signature moves
+COUNTS: 1-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -262,22 +260,22 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: dropping the hand instead of keeping it connected
 NARRATION: Teachers of this dance warn against: being too rigid or super floppy in connection
 NARRATION: Teachers of this dance warn against: throwing partner out instead of keeping them close
-NARRATION: Teachers of this dance warn against: straightening the bottom leg during the dip
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
-NARRATION: Full tempo, the whole sequence, twice.
+NARRATION: Count-in: 1-2.
+NARRATION: Full tempo, the whole sequence, twice. Formation: stationary, rotational partner dance in a small space
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
 NARRATION: You can now: the dancing it fully of Country Swing.
-NARRATION: Derived from Jitterbug and East Coast Swing; distinct from Country Two-Step.
+NARRATION: Derived from swing dancing, Jitterbug, East Coast Swing, and Western swing.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -285,7 +283,7 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Country Swing (United States). New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Country Swing (United States). Mood: energetic, social. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
 Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
@@ -293,23 +291,23 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 
 ## Visual brief
 
-Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Country Swing is most commonly found in bars, clubs, and social dance halls. The setting is often crowded, which dictates the dance's compact, stationary nature. Attire is generally casual country-western wear, suitable for the physical demands of lifts and fast rotations.
+Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: It is danced in small, often crowded spaces such as bars and clubs.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'rP7vsrc5o8g', 'checked_by_vision_model': True, 'title': 'Hard To Love Country Swing'}
 Images: 0 licensed
-Footage: MISSING
-
-Costume notes: Country Swing is most commonly found in bars, clubs, and social dance halls. The setting is often crowded, which dictates the dance's compact, stationary nature. Attire is generally casual country-western wear, suitable for the physical demands of lifts and fast rotations.
+Footage: DANCING WITH THE LOCAL STARS - Gwen Chambers & Armando Aseneta: Country Swing - May 2024 - WHHITV — https://archive.org/details/whhisc-DANCING_WITH_THE_LOCAL_STARS_Gwen_Chambers_Armando_Aseneta_-_Country_Swing_May_2024_WHHITV; Wiley Hicks Partner Dancing The Country Way Volume 2 — https://archive.org/details/wiley-hicks-partner-dancing-the-country-way-volume-2
+Motifs: Crowded bar floor, Rotational partner turn, Partner lift
+Costume notes: It is danced in small, often crowded spaces such as bars and clubs.
 
 Rules: Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen. No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe. Licensed images and footage are shown with their attribution and licence text.
 
 ## Teaching formula
 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3-4
+Counting: 1-2
 Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 3
-Cues: tuck your elbows into your sides; keep your partner close to you; step to the left; keep this hand connected; bring this hand across your face; pull her straight forward; catch her hips
-Common mistakes the studied teachers name: being too rigid or super floppy in connection; throwing partner out instead of keeping them close; straightening the bottom leg during the dip; dropping the hand instead of keeping it connected
+Cues: keep this hand connected; bring this hand across your face; pull her straight forward; catch her hips; tuck your elbows into your sides; keep your partner close to you; step to the left
+Common mistakes the studied teachers name: dropping the hand instead of keeping it connected; being too rigid or super floppy in connection; throwing partner out instead of keeping them close; straightening the bottom leg during the dip
 
 Sources (3): https://en.wikipedia.org/wiki/Country_Swing_(dance); https://www.wikidata.org/wiki/Q139913079; https://de.wikipedia.org/wiki/Country_Swing

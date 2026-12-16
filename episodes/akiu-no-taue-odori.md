@@ -1,8 +1,8 @@
 # Akiu no Taue Odori — episode pack
 
-*Status: draft · built 2026-12-15 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A local elder from Akiu who emphasizes the connection between the physical labor of the ancestors and the grace of the dance.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Dance of the Rice Fields
 NARRATION: This is Akiu no Taue Odori. 17th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (xQQ-gDRcBf8)
 ON SCREEN: Title card: Akiu no Taue Odori · Japan · 17th century to present
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: Ten female dancers form the core of the performance, typically aligni
 NARRATION: They perform a series of movements that evoke the gestures of the rice cycle, specifically the act of bending and placing seedlings into water.
 NARRATION: The dancers use fans or bells to mark the rhythm.
 NARRATION: Watch for Taue simulation.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (xQQ-gDRcBf8)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Dancers align themselves in one or two rows
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -314,7 +314,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'xQQ-gDRcBf8', 'checked_by_vision_model': True, 'title': 'Akiu no Taue Odori'}
 Images: 1 licensed — Wikimedia Commons / Public domain (Public domain)
 Footage: MISSING
 Motifs: Ornate floral headdresses, Flooded rice paddies, Vibrant kimono patterns, Wooden yokobue flutes
@@ -324,9 +324,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 326 tutorial(s) of the folk-circle family studied · videos studied: 326
+Source: 339 tutorial(s) of the folk-circle family studied · videos studied: 339
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; hop back; 1 2 3 4 5 6; let's go; putar; un dos tres; hajmo zajedno; don't forget to breathe
+Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; let's go; step kick step kick; putar; hop back; un dos tres; 1 2 3 4 5 6; step together step
 
 Sources (4): https://en.wikipedia.org/wiki/Akiu_no_Taue_Odori; https://www.wikidata.org/wiki/Q2829083; https://fr.wikipedia.org/wiki/Akiu_no_Taue_Odori; https://ich.unesco.org/en/RL/00273

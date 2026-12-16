@@ -1,0 +1,164 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "The 'Foo' Breath: Coordinating the sharp exhale with a hand clap.",
+          "source": "https://en.wikipedia.org/wiki/Fugdi"
+        },
+        {
+          "description": "The Kalashi Resonance: Blowing into a vessel to create a rhythmic drone.",
+          "source": "https://en.wikipedia.org/wiki/Fugdi"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Circular group formation for communal singing and dancing.",
+          "source": "https://en.wikipedia.org/wiki/Fugdi"
+        },
+        {
+          "description": "Facing pairs for high-speed spinning (Maharashtrian style).",
+          "source": "https://en.wikipedia.org/wiki/Fugdi"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Clapping hands or holding hands with a partner while leaning back to spin.",
+      "difficulty": "intermediate",
+      "footwork": "Spinning in circles; specific footwork patterns are not described in sources.",
+      "formation_and_space": "Circular formation or pairs facing each other.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Includes 'Bas fugdi' which is performed at a low level (squatting).",
+      "partnering": "In the Maharashtrian style, two women hold hands and spin together.",
+      "posture": "Upright while spinning, or squatting in the 'Bas fugdi' variant.",
+      "signature_moves": [
+        {
+          "description": "A rapid spinning motion.",
+          "name": "Girki"
+        },
+        {
+          "description": "Rhythmic blowing of air while dancing.",
+          "name": "Phoo-phoo"
+        }
+      ],
+      "tempo_feel": "Starts slow and builds to a very fast, climactic speed.",
+      "what_to_avoid": "Dizziness during high-speed spinning; ensure a firm grip when dancing in pairs."
+    },
+    "music_profile": {
+      "instruments": [
+        "Ghumat (in tribal variants)",
+        "Mhadle (in tribal variants)",
+        "Kansalem (in tribal variants)",
+        "Coconut shells (Katti variant)",
+        "Water pots (Kalashi variant)"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "energetic",
+        "devotional",
+        "communal",
+        "rhythmic"
+      ],
+      "musical_form": "Call and response or unison singing that accelerates in tempo.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Hand-clapping and rhythmic 'phoo-phoo' blowing.",
+      "sound_description": "A percussive soundscape created by the absence of melodic instruments, featuring sharp hand claps, the hollow 'phoo' of breath into pots, or the clacking of coconut shells, accompanied by high-energy female choral singing.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Group singing, often focusing on domestic themes or hymns."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Stand in a circular formation with other participants.",
+        "Begin singing a rhythmic folk song while clapping hands.",
+        "Start spinning in place or around the circle at a slow tempo.",
+        "Incorporate the 'foo' blowing sound in coordination with the movement.",
+        "Increase the speed of the spin as the song reaches its climax."
+      ],
+      "formation": "Circular or facing pairs.",
+      "level_notes": "Beginners should focus on maintaining balance during the spin before increasing speed.",
+      "rhythm": "Maintained by hand claps and vocal 'foo' sounds; no fixed BPM but accelerates significantly."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "b819aa7c9821bdfed8b790c10ae96ce78179b68eea840eaf9746f9ddbcb8132f",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork",
+      "music_structure: meter",
+      "interaction: feedback_rules, prerequisites",
+      "Investigate: Are there specific song lyrics or melodic structures that dictate the change in tempo? Evidence needed: https://en.wikipedia.org/wiki/Fugdi"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific footwork patterns used to maintain balance during the high-speed 'Girki' spin? Evidence needed: https://en.wikipedia.org/wiki/Fugdi"
+    ]
+  },
+  "id": "atlas:fugdi-goa",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Fugdi",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "c789d76e5c6a145a",
+      "next_evidence": "https://en.wikipedia.org/wiki/Fugdi",
+      "question": "What are the specific footwork patterns used to maintain balance during the high-speed 'Girki' spin?",
+      "source": "https://en.wikipedia.org/wiki/Fugdi",
+      "status": "candidate_unreviewed",
+      "why_needed": "To teach the dance accurately, the exact stepping mechanism (pivot vs. step) must be known."
+    },
+    {
+      "domain": "research",
+      "id": "d7ce90fc2bb4ffc0",
+      "next_evidence": "https://en.wikipedia.org/wiki/Fugdi",
+      "question": "Are there specific song lyrics or melodic structures that dictate the change in tempo?",
+      "source": "https://en.wikipedia.org/wiki/Fugdi",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources mention songs are composed by women but do not provide the structural cues for acceleration."
+    }
+  ],
+  "research_file": "research_results/fugdi-goa.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "fugdi-goa",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Fugdi",
+    "https://www.wikidata.org/wiki/Q5507249"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

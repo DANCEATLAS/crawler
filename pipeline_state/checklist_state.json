@@ -37,12 +37,12 @@
    "day": "2026-12-15"
   },
   {
-   "lines": 1158,
+   "lines": 1162,
    "by_hand": 490,
-   "by_the_machine": 11,
+   "by_the_machine": 15,
    "questions": 405,
-   "questions_by_the_machine": 31,
-   "ties": 853,
+   "questions_by_the_machine": 39,
+   "ties": 855,
    "hold": 12,
    "do_not_fit": 37,
    "the_owner_said": 132,
@@ -287,7 +287,7 @@
   "F.watch.glasses": "nothing",
   "F.watch.assistants": "nothing",
   "F.watch.makers_of_motion": "partial",
-  "F.watch.makers_of_music": "nothing",
+  "F.watch.makers_of_music": "partial",
   "F.watch.children_and_the_law": "nothing",
   "F.watch.rights_in_a_dance": "nothing",
   "F.watch.funders": "nothing",
@@ -1037,7 +1037,7 @@
   "X.chair.parent_of_a_small_child": "partial",
   "X.chair.kindergarten_teacher": "partial",
   "X.chair.physiotherapist": "partial",
-  "X.chair.older_beginner": "nothing",
+  "X.chair.older_beginner": "partial",
   "X.chair.wheelchair_dancer": "nothing",
   "X.chair.deaf_learner": "nothing",
   "X.chair.blind_learner": "nothing",
@@ -1207,7 +1207,11 @@
   "R1.m2": "unknown",
   "P2.m1": "unknown",
   "P2.m2": "unknown",
-  "N16.m1": "unknown"
+  "N16.m1": "unknown",
+  "T6.m1": "unknown",
+  "T6.m2": "unknown",
+  "C3.m1": "unknown",
+  "L1.2.m1": "unknown"
  },
  "moved": [
   {
@@ -3050,6 +3054,48 @@
    "how": "new",
    "to": "nothing",
    "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "F.watch.makers_of_music",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "X.chair.older_beginner",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "T6.m1",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "T6.m2",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "C3.m1",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "L1.2.m1",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
   }
  ]
 }

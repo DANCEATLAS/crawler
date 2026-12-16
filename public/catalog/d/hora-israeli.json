@@ -117,6 +117,22 @@
     "camera_ok"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "dKZX8kuuiL8",
+    "title": "Hora Chadera - IFD Israeli folk dancing for beginners",
+    "channel": "Gadi Bitton - גדי ביטון",
+    "level": "beginner",
+    "pos": 2,
+    "neg": 0,
+    "ratio": 2.0,
+    "evidence": [
+     "Thank you so much. Can this dance can be for perform by a group of four?",
+     "Thank you so much for this great video. I sent it to other women and we learned it separately online and were able to perform at a festival this weekend togethe"
+    ],
+    "lesson_status": "in_review"
+   }
+  ],
   "related_slugs": [
    "hora",
    "freilekhs"
@@ -383,16 +399,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 11,
   "of": 15,
   "missing": [
    {
     "key": "story",
     "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
    },
    {
     "key": "posture",
@@ -405,13 +417,112 @@
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "YSdMnMcGL3c",
+   "url": "https://www.youtube.com/watch?v=YSdMnMcGL3c",
+   "title": "Hora Medura - IFD Israeli folk dancing for beginners",
+   "channel": "Gadi Bitton - גדי ביטון",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "6-7-8 and 1-2-3-4",
+   "parts": [
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "intro",
+     "note": "Introduction and naming the dance."
+    },
+    {
+     "t": "0:13",
+     "seconds": 13,
+     "segment": "breakdown",
+     "note": "Step-by-step breakdown of the first part."
+    },
+    {
+     "t": "0:43",
+     "seconds": 43,
+     "segment": "breakdown",
+     "note": "Breakdown of the second part with mime and stamp steps."
+    },
+    {
+     "t": "1:22",
+     "seconds": 82,
+     "segment": "music_practice",
+     "note": "Practicing the steps with music."
+    },
+    {
+     "t": "2:06",
+     "seconds": 126,
+     "segment": "follow_along",
+     "note": "Group demonstration of the dance in a circle."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Side steps to the right and center running",
+     "counts": "4 + 4",
+     "description": "Open and close stepping to the right, then running forward and backward from center."
+    },
+    {
+     "name": "Mime and stamp step",
+     "counts": "4 + 4",
+     "description": "Mime walking step down followed by stamp up motions."
+    }
+   ],
+   "cues": [
+    "open and close to the right",
+    "running to the center",
+    "mime step",
+    "stamp up"
+   ],
+   "images": [
+    "like in the fire camp"
+   ],
+   "teacher_style": "The instructor demonstrates steps clearly while facing forward and counting aloud. He uses verbal cues and physical imagery to explain the movement quality.",
+   "distinctive_method": "Combining theatrical mime imagery like 'fire camp' with traditional folk steps.",
+   "what_works": [
+    "Clear verbal counting and repetition of steps",
+    "Demonstration from multiple angles"
+   ],
+   "what_hinders": [
+    "Lack of slow-motion breakdown for footwork details"
+   ],
+   "evidence": [
+    {
+     "start_s": 13,
+     "end_s": 25,
+     "topic": "movement",
+     "observation": "Teacher demonstrates stepping side to side facing the front with hands raised.",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "exact foot weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 47,
+     "end_s": 60,
+     "topic": "movement",
+     "observation": "Teacher demonstrates mime steps bending forward and stepping.",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "group formation dynamics",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -421,6 +532,6 @@
   "polished": false,
   "file": "episodes/hora-israeli.json"
  },
- "fingerprint": "c115ec5a849f1df9",
- "updated": "2026-12-15"
+ "fingerprint": "03d90d4552650e55",
+ "updated": "2026-12-16"
 }

@@ -1,8 +1,8 @@
 # Welsh Morris dance — episode pack
 
-*Status: draft · built 2026-12-15 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An engaging folk dance historian and performer grounded in Welsh dance traditions.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Snowballs and Skiing Sticks: The Revived Dances of Wales
 NARRATION: This is Welsh Morris dance. 20th century (revival).
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (Ze_q7aZm7I8)
 ON SCREEN: Title card: Welsh Morris dance · Wales · 20th century (revival)
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: The core footwork consists of continuous double stepping, punctuated 
 NARRATION: The standard movement sequence follows two double steps followed by four capers.
 NARRATION: Arm movements raise straight up and down, switching to circular waist-level movements for capers.
 NARRATION: Watch for Chipping, Skiing Stick Clash, Snowball Roll Hand Wave.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (Ze_q7aZm7I8)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Parallel set lines or progressive processional moving along a path
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -325,7 +325,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'Ze_q7aZm7I8', 'checked_by_vision_model': True, 'title': 'WELSH MORRIS DANCERS.'}
 Images: 2 licensed — Tabulabells / Wikimedia Commons / CC0 (CC0); Ruth Sharville / Wikimedia Commons / CC BY-SA 2.0 (CC BY-SA 2.0)
 Footage: MISSING
 Motifs: Handkerchiefs waving in broad circular snowball motions, Wooden sticks raised in front of faces clashing in sync, Processional line moving down a street to old Welsh tunes
@@ -335,9 +335,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 326 tutorial(s) of the folk-circle family studied · videos studied: 326
+Source: 339 tutorial(s) of the folk-circle family studied · videos studied: 339
 Counting: count the Hornpipe time (4/4 or 2/4) or carol meter bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; hop back; 1 2 3 4 5 6; let's go; putar; un dos tres; hajmo zajedno; don't forget to breathe
+Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; let's go; step kick step kick; putar; hop back; un dos tres; 1 2 3 4 5 6; step together step
 
 Sources (2): https://en.wikipedia.org/wiki/Welsh_Morris_dance; https://www.wikidata.org/wiki/Q136129536

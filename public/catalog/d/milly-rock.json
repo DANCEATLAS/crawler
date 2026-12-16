@@ -273,7 +273,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -285,10 +285,6 @@
     "label": "posture"
    },
    {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
@@ -296,10 +292,152 @@
   "via": {
    "footwork_counts": "lesson",
    "signature_moves": "lesson",
+   "mistakes": "lesson",
    "study_video": "lesson"
   }
  },
  "lessons": [
+  {
+   "youtube_id": "7mDgxTJVtRw",
+   "url": "https://www.youtube.com/watch?v=7mDgxTJVtRw",
+   "title": "How To Milly Rock Dance | LIKE A PRO, Step by Step",
+   "channel": "GWest",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "the teacher does not use a formal counting scheme, instead u",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces himself and the dance."
+    },
+    {
+     "t": "0:16",
+     "seconds": 16,
+     "segment": "full_demo",
+     "note": "The teacher demonstrates the Milly Rock."
+    },
+    {
+     "t": "0:38",
+     "seconds": 38,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the basic steps."
+    },
+    {
+     "t": "0:57",
+     "seconds": 57,
+     "segment": "layering",
+     "note": "The teacher adds a twist to the basic steps."
+    },
+    {
+     "t": "2:19",
+     "seconds": 139,
+     "segment": "other",
+     "note": "The teacher introduces a reverse variation."
+    },
+    {
+     "t": "2:35",
+     "seconds": 155,
+     "segment": "other",
+     "note": "The teacher introduces a variation where he goes down while dancing."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic Milly Rock",
+     "description": "A two-step movement with arm gestures and a slight twist."
+    },
+    {
+     "name": "Reverse Milly Rock",
+     "description": "A variation of the basic step performed in reverse."
+    },
+    {
+     "name": "Low Milly Rock",
+     "description": "A variation where the dancer goes down while performing the steps."
+    }
+   ],
+   "cues": [
+    "step left",
+    "step right",
+    "add a little twist",
+    "all in one motion"
+   ],
+   "common_mistakes": [
+    "doing the reverse instead of the basic step"
+   ],
+   "teacher_style": "The teacher uses a casual, conversational tone to explain the steps. He encourages creativity and improvisation, emphasizing that the dance is about personal style.",
+   "distinctive_method": "The teacher focuses on the 'feel' of the dance rather than strict counts, encouraging the viewer to make the dance their own.",
+   "what_works": [
+    "The teacher breaks down the steps into small, manageable parts.",
+    "The teacher encourages the viewer to add their own style."
+   ],
+   "what_hinders": [
+    "The lack of a formal counting scheme might make it difficult for some to follow the rhythm."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher stands in front of the camera and speaks directly to the viewer.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 16,
+     "end_s": 25,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the basic Milly Rock, moving his arms and stepping from side to side.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 38,
+     "end_s": 45,
+     "topic": "teaching",
+     "observation": "The teacher breaks down the basic steps, focusing on footwork.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 57,
+     "end_s": 65,
+     "topic": "movement",
+     "observation": "The teacher adds a twist to the basic steps.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 219,
+     "end_s": 230,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the reverse variation of the Milly Rock.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 235,
+     "end_s": 245,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the low variation of the Milly Rock.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "XQBkpc6ZJCU",
    "url": "https://www.youtube.com/watch?v=XQBkpc6ZJCU",
@@ -448,11 +586,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 7,
+  "gaps": 6,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/milly-rock.json"
  },
- "fingerprint": "52c36652a2aa87ee",
- "updated": "2026-12-15"
+ "fingerprint": "b594716b85852f32",
+ "updated": "2026-12-16"
 }

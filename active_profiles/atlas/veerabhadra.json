@@ -1,25 +1,78 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Solo ritual dancer supported by a community procession and vocal chorus.",
+          "source": "https://en.wikipedia.org/wiki/Veerabhadra_(dance)"
+        }
+      ]
+    },
+    "movement_profile": {
+      " what_to_avoid": "Outsiders should not attempt to replicate the dance as it is a hereditary religious vow; avoid interfering with the dancer's path during the trance state.",
+      "arms_and_hands": "Wielding an unsheathed sword in each hand",
+      "difficulty": "advanced",
+      "footwork": "Specific cycles of the dance simulating a battle scene; details not described in sources",
+      "formation_and_space": "A linear procession from a distance that enters a temple mandap (enclosure)",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Ends with a full-body collapse to the ground",
+      "partnering": "Solo dancer supported by attendants who hold the prabhavall and torchbearers",
+      "posture": "Upright and fierce, supporting a heavy back-mounted bamboo structure",
+      "signature_moves": [
+        {
+          "description": "Moving the head in specific patterns while standing in place during traditional chants",
+          "name": "Horavani Response"
+        },
+        {
+          "description": "Dancing with swords into the temple enclosure to disperse theatrical actors",
+          "name": "Mandap Entry"
+        }
+      ],
+      "tempo_feel": "Stately during the proclamation, becoming intense and chaotic during the battle simulation",
+      "what_to_avoid": ""
+    },
+    "music_profile": {
+      "instruments": [
+        "Drums (unspecified types)",
+        "Traditional musical instruments"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "fierce",
+        "ritualistic",
+        "intense",
+        "divine"
+      ],
+      "musical_form": "Vocal introduction followed by instrumental accompaniment for the battle dance",
+      "reference_recordings": [],
+      "rhythm_pattern": "Call-and-response vocal chants followed by instrumental dance cycles",
+      "sound_description": "The soundscape begins with the rhythmic shouting of 'Horavani' proclamations by a leader, met by the thunderous 'Ha Udo' response from the crowd. This transitions into instrumental music that supports the sword-wielding dance cycles as the deity approaches the temple.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Proclamations (Horavani) by a leader with choral responses (Ha Udo)"
+    },
     "teaching": {
       "basic_steps": [
-        "Observe three-day fast and purification ritual",
-        "Assume the 'prabhavali' back-structure and dual swords",
-        "Execute head movements during the Horavani proclamation",
-        "Perform rhythmic battle cycles with swords upon entering the mandap",
-        "Simulate the destruction of the theatrical stage",
-        "Controlled collapse into the arms of attendants"
+        "Observe a three-day religious vow and fasting",
+        "Assume a supine position for ritual makeup application",
+        "Execute rhythmic head movements in response to Horavani chants",
+        "Perform dance cycles while wielding two unsheathed swords",
+        "Simulate a battle entry into the temple mandap",
+        "Controlled collapse at a designated spot"
       ],
-      "formation": "Processional leading to a solo temple performance",
-      "level_notes": "Requires high physical endurance and specific hereditary initiation.",
-      "rhythm": "Driven by vocal proclamations and traditional percussion"
+      "formation": "Processional movement leading into a temple enclosure (mandap)",
+      "level_notes": "Restricted to specific hereditary families; requires high physical endurance to carry the bamboo prabhavall.",
+      "rhythm": "Rhythmic cycles coordinated with vocal proclamations and instrumental accompaniment"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "92d3cb0bf51d18ef56b7ea6901da45941de7c0192b4779f21bc994f71ac323dd",
+  "fingerprint": "416ab42a8b28fb8233a816ca1417745c7e6b8808d66a72feef78d76b9a722142",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -27,9 +80,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, prerequisites",
+      "Investigate: Which specific families in Sanquelim and Sanguem hold the hereditary right to perform this dance? Evidence needed: https://en.wikipedia.org/wiki/Veerabhadra_(dance)"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,7 +99,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific rhythmic counts of the 'cycles' performed by the dancer upon entering the mandap? Evidence needed: https://en.wikipedia.org/wiki/Veerabhadra_(dance)"
     ]
   },
   "id": "atlas:veerabhadra",
@@ -56,7 +111,26 @@
   ],
   "music_options": [],
   "name": "Veerabhadra",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "7b3c08da8fba2c2d",
+      "next_evidence": "https://en.wikipedia.org/wiki/Veerabhadra_(dance)",
+      "question": "What are the specific rhythmic counts of the 'cycles' performed by the dancer upon entering the mandap?",
+      "source": "https://en.wikipedia.org/wiki/Veerabhadra_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To teach the dance accurately, the specific meter and step-count of the battle cycles must be known."
+    },
+    {
+      "domain": "research",
+      "id": "301028b1b25952f5",
+      "next_evidence": "https://en.wikipedia.org/wiki/Veerabhadra_(dance)",
+      "question": "Which specific families in Sanquelim and Sanguem hold the hereditary right to perform this dance?",
+      "source": "https://en.wikipedia.org/wiki/Veerabhadra_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure cultural sensitivity and proper attribution in a documentary or educational setting."
+    }
+  ],
   "research_file": "research_results/veerabhadra.json",
   "runtime_active": false,
   "scope": {

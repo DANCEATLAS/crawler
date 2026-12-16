@@ -1,6 +1,6 @@
 # Pravo Horo — episode pack
 
-*Status: draft · built 2026-12-15 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; two or more connections
 
@@ -76,7 +76,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Step R foot forward and slightly diagonally R
 NARRATION: Step L foot next to R
-NARRATION: Count it: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count it: 7-8 and 1-2-3-4-5.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -104,7 +104,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 6/8.
+NARRATION: Count: 7-8 and 1-2-3-4-5. The meter is 2/4 or 6/8.
 NARRATION: Rhythm pattern: Quick-quick-slow-slow (3 measures).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -117,10 +117,10 @@ NARRATION: Step 1: Step R foot forward and slightly diagonally R
 NARRATION: Step 2: Step L foot next to R
 NARRATION: Footwork from the sources: Quick-quick-slow-slow pattern with sliding motions on the first two steps.
 NARRATION: Drill: Practice the quick-quick-slow-slow rhythm in place
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 7-8 and 1-2-3-4-5 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step R foot forward and slightly diagonally R
@@ -128,7 +128,7 @@ NARRATION: Step 4: Step L foot forward and slightly diagonally to R
 NARRATION: Drill: Add the forward/backward step progression
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 7-8 and 1-2-3-4-5 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -147,7 +147,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the arm movements and upper body sway while seated. · For children: A follow-the-leader line game using the basic step. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 7-8 and 1-2-3-4-5.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -177,7 +177,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 6/8.
+NARRATION: Count: 7-8 and 1-2-3-4-5. The meter is 2/4 or 6/8.
 NARRATION: Rhythm pattern: Quick-quick-slow-slow (3 measures).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -188,10 +188,10 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Turn slightly L to face center
 NARRATION: Step 2: Step R foot straight back
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 7-8 and 1-2-3-4-5 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step L foot next to R
@@ -201,7 +201,7 @@ NARRATION: Chug: Scooting both heels forward while weight is shared on both feet
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 7-8 and 1-2-3-4-5 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -219,7 +219,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the arm movements and upper body sway while seated. · For children: A follow-the-leader line game using the basic step. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 7-8 and 1-2-3-4-5.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Concentric curving lines moving toward the center and back out while traveling to the right.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -248,7 +248,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 6/8.
+NARRATION: Count: 7-8 and 1-2-3-4-5. The meter is 2/4 or 6/8.
 NARRATION: Rhythm pattern: Quick-quick-slow-slow (3 measures).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -258,10 +258,10 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step L foot back and slightly to L
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 7-8 and 1-2-3-4-5 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Stamp: A small stamp added by the foot before steps on beats 1 and 2.
@@ -269,7 +269,7 @@ NARRATION: Chug: Scooting both heels forward while weight is shared on both feet
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 7-8 and 1-2-3-4-5 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -287,7 +287,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the arm movements and upper body sway while seated. · For children: A follow-the-leader line game using the basic step. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 7-8 and 1-2-3-4-5.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Concentric curving lines moving toward the center and back out while traveling to the right.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -324,9 +324,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 326 tutorial(s) of the folk-circle family studied · videos studied: 326
-Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; hop back; 1 2 3 4 5 6; let's go; putar; un dos tres; hajmo zajedno; don't forget to breathe
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 7-8 and 1-2-3-4-5
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
+Cues: 7-8 and 1-2-3-4-5; direction of our horo is to the right
 
 Sources (3): https://en.wikipedia.org/wiki/Pravo; https://www.wikidata.org/wiki/Q2108049; https://de.wikipedia.org/wiki/Pravo_Horo

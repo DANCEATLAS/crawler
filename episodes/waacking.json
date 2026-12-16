@@ -2,7 +2,7 @@
  "slug": "waacking",
  "name": "Waacking",
  "pack_version": "e2",
- "built_at": "2026-12-15T05:37:39Z",
+ "built_at": "2026-12-16T07:15:27Z",
  "researched_at": "2026-11-07T16:11:11Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -810,6 +810,9 @@
    "repetitions per step: about 4"
   ],
   "cues": [
+   "hold the position",
+   "hit the points",
+   "from the start",
    "down",
    "back",
    "out",
@@ -817,10 +820,7 @@
    "roll your arm up",
    "touch your hand to the shoulder",
    "push it away",
-   "hit the back of your shoulder",
-   "hold the position",
-   "hit the points",
-   "from the start"
+   "hit the back of your shoulder"
   ],
   "common_mistakes": [
    "going outwards instead of staying close to the ears"
@@ -837,16 +837,6 @@
   ],
   "steps_as_taught": [
    {
-    "name": "Lines and Overheads",
-    "counts": "5-6-7-8",
-    "description": "Rapid rotational arm sweeps and overhead arm placements."
-   },
-   {
-    "name": "Single Arm Roll",
-    "counts": "1-2-3-4",
-    "description": "A rotational arm movement that involves rolling the arm up and hitting the back of the shoulder."
-   },
-   {
     "name": "side step with arm hits",
     "counts": "1&2&",
     "description": "step side left and right with knees; arms strike outward on beats",
@@ -856,6 +846,16 @@
     "name": "Waacking pose and arm rolls",
     "counts": "1-2-3-4-5-6-7-8",
     "description": "Holding initial waist pose, shifting hands to shoulders, and performing rotational arm sweeps."
+   },
+   {
+    "name": "Lines and Overheads",
+    "counts": "5-6-7-8",
+    "description": "Rapid rotational arm sweeps and overhead arm placements."
+   },
+   {
+    "name": "Single Arm Roll",
+    "counts": "1-2-3-4",
+    "description": "A rotational arm movement that involves rolling the arm up and hitting the back of the shoulder."
    }
   ]
  },
@@ -873,6 +873,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "3c80cad7f5916d5185f37f7e134c4ee87fc8b332fd76bf001fbfc8fc4061133f",
+ "input_fingerprint": "cb10c53b26405a44ad81bbd2abccbbfc9de4a20c8d343a7ca856bad1c5c902ff",
  "hero_checked": "pass"
 }

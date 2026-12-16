@@ -40,14 +40,21 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Carioca_(1933_song)",
   "wikidata_qid": "Q2938825",
   "unesco": false,
-  "hero_video_youtube_id": "_WvLLfWhJow",
+  "hero_video_youtube_id": "i1tRy0fj4II",
   "video_stack": [
    {
-    "youtube_id": "_WvLLfWhJow",
+    "youtube_id": "i1tRy0fj4II",
     "role": "hero",
-    "title": "Ginger Rogers--The Carioca, 1978 TV Performance",
-    "channel": "Alan Eichler",
-    "hd": false
+    "title": "Fred Astaire & Ginger Rogers – «Carioca» («Flying Down to Rio»)",
+    "channel": "RetroPanorama",
+    "hd": true
+   },
+   {
+    "youtube_id": "nT1N5wumGCg",
+    "role": "rendition",
+    "title": "Carioca Run Samba | Tip#75 | Beginner Level | Image Ballroom Dance Academy | Dallas Texas",
+    "channel": "Image Ballroom Dance Academy",
+    "hd": true
    }
   ],
   "tier": "content_ready",
@@ -83,14 +90,11 @@
   ],
   "movie_ready": true,
   "tradition_status": "historical",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-08T00:36:37Z",
-   "soft_fail": [
-    "hd",
-    "camera_ok"
-   ]
+   "verdict": "pass",
+   "checked_at": "2026-12-16T05:56:44Z",
+   "soft_fail": []
   },
   "related_slugs": [
    "samba",
@@ -286,7 +290,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 10,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -298,28 +302,103 @@
     "label": "two or more signature moves"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "nT1N5wumGCg",
+   "url": "https://www.youtube.com/watch?v=nT1N5wumGCg",
+   "title": "Carioca Run Samba | Tip#75 | Beginner Level | Image Ballroom Dance Academy | Dallas Texas",
+   "channel": "Image Ballroom Dance Academy",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "a-1-a-2 / n-1-n-2",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "intro",
+     "note": "Rangel Spirov introduces the Carioca run in samba."
+    },
+    {
+     "t": "0:21",
+     "seconds": 21,
+     "segment": "breakdown",
+     "note": "Detailed footwork breakdown starting from the right leg."
+    },
+    {
+     "t": "1:33",
+     "seconds": 93,
+     "segment": "breakdown",
+     "note": "Timing and rhythm explanation."
+    },
+    {
+     "t": "3:03",
+     "seconds": 183,
+     "segment": "layering",
+     "note": "Basic mechanics and upper body positioning variations."
+    },
+    {
+     "t": "6:31",
+     "seconds": 391,
+     "segment": "layering",
+     "note": "Alternative version using 'and' counts for a flatter look."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Carioca Run",
+     "counts": "a-1-a-2",
+     "description": "Non-syllabus samba step alternating side steps and foot crosses with weight shifts."
+    }
+   ],
+   "cues": [
+    "Let's get going",
+    "Let's do it again"
+   ],
+   "teacher_style": "The instructor explains the footwork, timing, and mechanics step-by-step while demonstrating solo facing the mirror. He breaks down different stylistic variations and provides clear verbal counts throughout the routine.",
+   "distinctive_method": "Focuses heavily on two stylistic variations—one with high bounciness (samba style) and one flatter version using different counting schemes.",
+   "what_works": [
+    "Clear verbal counts accompanying each step",
+    "Breaking down the lesson into footwork, timing, and mechanics segments"
+   ],
+   "what_hinders": [
+    "Demonstrates solo in front of a mirror rather than showing partner connection or lead/follow dynamics"
+   ],
+   "evidence": [
+    {
+     "start_s": 35,
+     "end_s": 50,
+     "topic": "movement",
+     "observation": "Instructor demonstrates the footwork sequence facing the mirror, explaining weight distribution between right and left feet.",
+     "viewpoint": "front",
+     "cannot_infer": "partner connection",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 5,
+  "gaps": 4,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/carioca-dance.json"
  },
- "fingerprint": "de4da0a28aca3f90",
- "updated": "2026-12-08"
+ "fingerprint": "8e857bf5cad39979",
+ "updated": "2026-12-16"
 }

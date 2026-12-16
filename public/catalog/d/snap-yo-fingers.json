@@ -248,13 +248,9 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
@@ -269,10 +265,159 @@
    "rhythm": "lesson",
    "sound": "performance",
    "lesson_plan": "lesson",
+   "mistakes": "lesson",
    "study_video": "lesson"
   }
  },
  "lessons": [
+  {
+   "youtube_id": "BPjk_RFf2yc",
+   "url": "https://www.youtube.com/watch?v=BPjk_RFf2yc",
+   "title": "Beginner dance moves: Snap yo fingers",
+   "channel": "HAS Dance University",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2",
+   "parts": [
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "full_demo",
+     "note": "The teacher performs the full dance routine to the song."
+    },
+    {
+     "t": "0:27",
+     "seconds": 27,
+     "segment": "intro",
+     "note": "The teacher introduces himself and the dance."
+    },
+    {
+     "t": "1:47",
+     "seconds": 107,
+     "segment": "breakdown",
+     "note": "The teacher explains the basic weight shift and the 'trickle-down effect' of the movement."
+    },
+    {
+     "t": "2:04",
+     "seconds": 124,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the weight distribution and the basic step."
+    },
+    {
+     "t": "3:37",
+     "seconds": 217,
+     "segment": "slow_practice",
+     "note": "The teacher leads the student through the basic step five times on each side."
+    },
+    {
+     "t": "4:39",
+     "seconds": 279,
+     "segment": "music_practice",
+     "note": "The teacher practices the basic step with the music."
+    },
+    {
+     "t": "5:00",
+     "seconds": 300,
+     "segment": "layering",
+     "note": "The teacher adds the finger-snapping element to the basic step."
+    },
+    {
+     "t": "5:32",
+     "seconds": 332,
+     "segment": "slow_practice",
+     "note": "The teacher leads the student through the full move with snaps, ten times on each side."
+    },
+    {
+     "t": "7:00",
+     "seconds": 420,
+     "segment": "layering",
+     "note": "The teacher adds the arm movement to the routine."
+    },
+    {
+     "t": "7:52",
+     "seconds": 472,
+     "segment": "recap",
+     "note": "The teacher summarizes the full routine."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic Step",
+     "counts": "1-2",
+     "description": "Shift weight from side to side while bending the knees and popping the opposite toe."
+    },
+    {
+     "name": "Snap",
+     "counts": "1-2",
+     "description": "Snap fingers while sitting into the weight shift."
+    },
+    {
+     "name": "Arm Drag",
+     "counts": "1-2",
+     "description": "Drag the outside arm behind the shoulder while transitioning between sides."
+    }
+   ],
+   "cues": [
+    "Up, sit",
+    "Snap your fingers",
+    "Lead with your shoulder"
+   ],
+   "images": [
+    "trickle-down effect",
+    "the bones of this move"
+   ],
+   "common_mistakes": [
+    "not keeping the knees bent"
+   ],
+   "safety": [
+    "keep those knees bent"
+   ],
+   "teacher_style": "The teacher is energetic and encouraging, frequently using positive reinforcement to keep the student engaged. He breaks down the movements into simple, manageable parts, emphasizing the foundational weight shifts before adding the signature arm movements.",
+   "distinctive_method": "The teacher uses a 'trickle-down effect' concept to explain how the movement starts from the weight shift and flows through the rest of the body.",
+   "what_works": [
+    "The teacher breaks down the movement into small, logical steps.",
+    "The teacher uses clear, repetitive cues.",
+    "The teacher provides a slow-tempo practice before moving to full speed."
+   ],
+   "what_hinders": [
+    "The teacher's baggy clothing makes it difficult to see the precise knee and foot movements."
+   ],
+   "evidence": [
+    {
+     "start_s": 2,
+     "end_s": 5,
+     "topic": "movement",
+     "observation": "The teacher performs the dance, showing the weight shift and finger snaps.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 210,
+     "end_s": 215,
+     "topic": "teaching",
+     "observation": "The teacher explains the importance of weight distribution.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 330,
+     "end_s": 335,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the knee bend while snapping.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "rjMd-Cxl0tk",
    "url": "https://www.youtube.com/watch?v=rjMd-Cxl0tk",
@@ -538,11 +683,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 10,
+  "gaps": 9,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/snap-yo-fingers.json"
  },
- "fingerprint": "f6706e460b21a3ed",
- "updated": "2026-12-15"
+ "fingerprint": "e28e9d226a6cd46f",
+ "updated": "2026-12-16"
 }

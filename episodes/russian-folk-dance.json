@@ -1,0 +1,917 @@
+{
+ "slug": "russian-folk-dance",
+ "name": "Russian folk dance",
+ "pack_version": "e2",
+ "built_at": "2026-12-16T07:15:27Z",
+ "researched_at": "2026-12-16T05:32:15Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A vigorous and disciplined lead dancer from a traditional ensemble, emphasizing both the 'gentle' grace and 'furious' power.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Russian folk dance",
+   "Russian traditional dance",
+   "Русский народный танец"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Russian folk dance",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Red Boots of Russia",
+     "This is Russian folk dance. 10th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (rBWtWGUk22U)",
+     "Title card: Russian folk dance · Russia · 10th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Many Russian dances have been documented since the 10th century.",
+     "The tradition developed through a Eurasian cultural mix resulting from Russia's size, location, and history of invasions, migration, and trade.",
+     "Historically, these dances were practiced by the lower classes, while the upper classes typically watched the performers rather than participating."
+    ],
+    "on_screen": [
+     "Map: Russia · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Dances are often based on specific events such as holidays.",
+     "The traditions play an important role in the culture and reflect the interaction between Russia's many ethnic groups.",
+     "The color red and specific headdresses like the kokoshnik carry deep traditional meanings related to beauty and festive status.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Kalinka - Russian folk dance.webm (https://upload.wikimedia.org/wikipedia/commons/2/26/Kalinka_-_Russian_folk_dance.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance features a mix of 'furious' and 'gentle' movements.",
+     "Men perform squat work (knee bending), stomping, and acrobatic tricks like split jumps.",
+     "They also engage in percussive body striking, hitting the soles, thighs, knees, and chest with flat hands.",
+     "Watch for Prisiadka, Russian Split Jump, Body Striking."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (rBWtWGUk22U)",
+     "Captions name each signature move as it appears",
+     "Formation: Circular formations (Horovod) and open space for acrobatic jumps"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The music is characterized by its range from gentle to furious.",
+     "It often features an expeditious tempo that changes during the performance.",
+     "The music is characterized by a dual nature, shifting between soft, lyrical melodies and intense, high-speed rhythmic sections that drive the dancers' percussive stomps and claps."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Changes over time, often accelerating"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Costumes are highly detailed and vary by event.",
+     "Women wear embroidered shirts, belts, ornamented aprons, and the kokoshnik headdress, often carrying a pocket square.",
+     "Men wear shirts, belts, narrow trousers, and high red boots."
+    ],
+    "on_screen": [
+     "Image gallery: 7 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "The sources mention the Ballets Russes as a significant entity that invoked Russian folk dances and music in their artistic pieces, though individual folk dancers are not named.",
+     "The sources list several specific dances including Barynya, Beryozka, Kamarinskaya, Khorovod, Prisiadki, Troika, Tropak, Tsyganochka, and Yablochko.",
+     "Russian folk dance is a subclass of East-Slavic folk dance."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Russian folk dance is variant of Horovod: The ancient Slavic circle dance that forms a core part of the Russian repertoire.",
+     "Russian folk dance is influence of Schuhplattler: Shares the technique of striking the body and soles with hands, though the Russian version is faster.",
+     "Russian folk dance is influence of Ballets Russes: Professional ballet company that incorporated Russian folk elements into stage performances."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Prisiadka (squatting and extending one leg)",
+     "Stomping in rhythm with the music",
+     "Count it: 1-2-3-4-5-6-7-8.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "From 10th-century village squares to the world's grandest stages, discover the high-velocity acrobatics and ancient circle traditions of Russian folk dance.",
+     "Sources: 4 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the basic stomp and clap",
+   "level": "beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the basic stomp and clap.",
+      "Level: beginner. Difficulty of the dance overall: advanced.",
+      "Your instructor: A vigorous and disciplined lead dancer from a traditional ensemble, emphasizing both the 'gentle' grace and 'furious' power."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright for processional walks; deep knee-bends for male squat work",
+      "Clapping and striking the thighs, knees, and chest with flat hands; women often hold a pocket square"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4-5-6-7-8.",
+      "Rhythm pattern: Changes over time, often accelerating.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Prisiadka (squatting and extending one leg)",
+      "Step 2: Stomping in rhythm with the music",
+      "Footwork from the sources: Stomping, striking the sole and front of the foot, and knee-bending squats",
+      "Drill: Rhythmic stomping in place"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Body striking (palms hitting thighs and chest)",
+      "Step 4: Split jumps (leaping with legs extended horizontally)",
+      "Drill: Flat-palm clapping on the beat"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Walking in a steady Horovod circle"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid slow, static movements during the 'furious' musical sections; ensure flat palms when striking the body"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the body striking (chest and thighs) and rhythmic clapping while seated; use arm gestures to mimic the Horovod's circular flow. · For children: A 'follow the leader' Horovod where the leader introduces a new clap or stomp that everyone must copy."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the body striking (chest and thighs) and rhythmic clapping while seated; use arm gestures to mimic the Horovod's circular flow.",
+      "For children: A 'follow the leader' Horovod where the leader introduces a new clap or stomp that everyone must copy."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4-5-6-7-8.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the basic stomp and clap.",
+      "Dances are often based on specific events such as holidays.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Introduction to squat work and body strikes",
+   "level": "intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Introduction to squat work and body strikes.",
+      "Level: intermediate. Difficulty of the dance overall: advanced.",
+      "Your instructor: A vigorous and disciplined lead dancer from a traditional ensemble, emphasizing both the 'gentle' grace and 'furious' power."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright for processional walks; deep knee-bends for male squat work",
+      "Clapping and striking the thighs, knees, and chest with flat hands; women often hold a pocket square"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4-5-6-7-8.",
+      "Rhythm pattern: Changes over time, often accelerating.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Horovod (walking in a circular formation)",
+      "Drill: Half-squat pulses to build leg strength"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Prisiadka: Russian squat work involving deep knee bending and leg extensions",
+      "Russian Split Jump: A jump where the dancer performs a horizontal split in mid-air",
+      "Drill: Sequential striking of thighs then chest"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Coordinating a stomp with a thigh strike"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid slow, static movements during the 'furious' musical sections; ensure flat palms when striking the body"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the body striking (chest and thighs) and rhythmic clapping while seated; use arm gestures to mimic the Horovod's circular flow. · For children: A 'follow the leader' Horovod where the leader introduces a new clap or stomp that everyone must copy."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the body striking (chest and thighs) and rhythmic clapping while seated; use arm gestures to mimic the Horovod's circular flow.",
+      "For children: A 'follow the leader' Horovod where the leader introduces a new clap or stomp that everyone must copy."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4-5-6-7-8.",
+      "Full tempo, the whole sequence, twice. Formation: Circular formations (Horovod) and open space for acrobatic jumps"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Introduction to squat work and body strikes.",
+      "The sources mention the Ballets Russes as a significant entity that invoked Russian folk dances and music in their artistic pieces, though individual folk dancers are not named.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Acrobatic jumps and full prisiadka",
+   "level": "advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Acrobatic jumps and full prisiadka.",
+      "Level: advanced. Difficulty of the dance overall: advanced.",
+      "Your instructor: A vigorous and disciplined lead dancer from a traditional ensemble, emphasizing both the 'gentle' grace and 'furious' power."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright for processional walks; deep knee-bends for male squat work",
+      "Clapping and striking the thighs, knees, and chest with flat hands; women often hold a pocket square"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4-5-6-7-8.",
+      "Rhythm pattern: Changes over time, often accelerating.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Split jumps (leaping with legs extended horizontally)",
+      "Step 2: Horovod (walking in a circular formation)",
+      "Drill: Full deep-knee bend extensions"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Body Striking: Rhythmic hitting of the chest, thighs, and boots with flat palms",
+      "Drill: Practice for the Russian split jump landing"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: High-speed combination of all percussive elements"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid slow, static movements during the 'furious' musical sections; ensure flat palms when striking the body"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the body striking (chest and thighs) and rhythmic clapping while seated; use arm gestures to mimic the Horovod's circular flow. · For children: A 'follow the leader' Horovod where the leader introduces a new clap or stomp that everyone must copy."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the body striking (chest and thighs) and rhythmic clapping while seated; use arm gestures to mimic the Horovod's circular flow.",
+      "For children: A 'follow the leader' Horovod where the leader introduces a new clap or stomp that everyone must copy."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4-5-6-7-8.",
+      "Full tempo, the whole sequence, twice. Formation: Circular formations (Horovod) and open space for acrobatic jumps"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Acrobatic jumps and full prisiadka.",
+      "Russian folk dance is a subclass of East-Slavic folk dance.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Changes over time, often accelerating",
+  "instruments": [],
+  "vocal_style": null,
+  "musical_form": "Alternates between gentle and furious sections",
+  "mood": [
+   "furious",
+   "gentle",
+   "energetic",
+   "festive"
+  ],
+  "sound_description": "The music is characterized by a dual nature, shifting between soft, lyrical melodies and intense, high-speed rhythmic sections that drive the dancers' percussive stomps and claps.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Russian folk dance (Russia). Rhythm pattern: Changes over time, often accelerating. Form: Alternates between gentle and furious sections. Mood: furious, gentle, energetic, festive. It should sound like this: The music is characterized by a dual nature, shifting between soft, lyrical melodies and intense, high-speed rhythmic sections that drive the dancers' percussive stomps and claps. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "rBWtWGUk22U",
+   "checked_by_vision_model": false,
+   "title": "Россия Русский народ Русский дух. Хор Пятницкого Ой со вечора Russian people Pyatnitsky Choir Superb"
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Costumes are highly detailed and vary by event. Women wear embroidered shirts, belts, ornamented aprons, and the kokoshnik headdress, often carrying a pocket square. Men wear shirts, belts, narrow trousers, and high red boots. Red is a primary color due to its association with beauty in Russian tradition.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3A%D0%9F%D0%BB%D1%8F%D1%81%D0%BA%D0%B0.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ARussian_dancer_at_the_Imagine_Cup.jpg",
+    "https://commons.wikimedia.org/wiki/File%3A%D0%A2%D0%B5%D0%B0%D1%82%D1%80_%D1%82%D0%B0%D0%BD%D1%86%D0%B0_%22%D0%93%D0%B6%D0%B5%D0%BB%D1%8C%22.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/%D0%9F%D0%BB%D1%8F%D1%81%D0%BA%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/%D0%9F%D0%BB%D1%8F%D1%81%D0%BA%D0%B0.jpg/1280px-%D0%9F%D0%BB%D1%8F%D1%81%D0%BA%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Klavdy Lebedev / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%D0%9F%D0%BB%D1%8F%D1%81%D0%BA%D0%B0.jpg",
+    "description": "Пляска. 1900. Холст, масло. 26x31 см.   Государственный музей искусств им. А.Кастеева Республики Казахстан, Алматы"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Russian_dancer_at_the_Imagine_Cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Russian_dancer_at_the_Imagine_Cup.jpg/1280px-Russian_dancer_at_the_Imagine_Cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "ImagineCup / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARussian_dancer_at_the_Imagine_Cup.jpg",
+    "description": "Russian dancer at the Imagine Cup"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/%D0%A2%D0%B5%D0%B0%D1%82%D1%80_%D1%82%D0%B0%D0%BD%D1%86%D0%B0_%22%D0%93%D0%B6%D0%B5%D0%BB%D1%8C%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/%D0%A2%D0%B5%D0%B0%D1%82%D1%80_%D1%82%D0%B0%D0%BD%D1%86%D0%B0_%22%D0%93%D0%B6%D0%B5%D0%BB%D1%8C%22.jpg/1280px-%D0%A2%D0%B5%D0%B0%D1%82%D1%80_%D1%82%D0%B0%D0%BD%D1%86%D0%B0_%22%D0%93%D0%B6%D0%B5%D0%BB%D1%8C%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Aril888 / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%D0%A2%D0%B5%D0%B0%D1%82%D1%80_%D1%82%D0%B0%D0%BD%D1%86%D0%B0_%22%D0%93%D0%B6%D0%B5%D0%BB%D1%8C%22.jpg",
+    "description": "ГБУК г. Москвы «Московский государственный академический театр танца «Гжель»"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/%D0%A2%D0%B5%D0%B0%D1%82%D1%80_%D1%82%D0%B0%D0%BD%D1%86%D0%B0_%22%D0%93%D0%B6%D0%B5%D0%BB%D1%8C%225.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/bf/%D0%A2%D0%B5%D0%B0%D1%82%D1%80_%D1%82%D0%B0%D0%BD%D1%86%D0%B0_%22%D0%93%D0%B6%D0%B5%D0%BB%D1%8C%225.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Aril888 / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%D0%A2%D0%B5%D0%B0%D1%82%D1%80_%D1%82%D0%B0%D0%BD%D1%86%D0%B0_%22%D0%93%D0%B6%D0%B5%D0%BB%D1%8C%225.jpg",
+    "description": "Театр танца \"Гжель\""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Fonar.tv_%D0%A3%D0%B7%D0%BE%D1%80%D0%BD%D1%8B%D0%B9_%D1%85%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D0%B4_2015_44.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Fonar.tv_%D0%A3%D0%B7%D0%BE%D1%80%D0%BD%D1%8B%D0%B9_%D1%85%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D0%B4_2015_44.jpg/1280px-Fonar.tv_%D0%A3%D0%B7%D0%BE%D1%80%D0%BD%D1%8B%D0%B9_%D1%85%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D0%B4_2015_44.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "fonar.tv / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFonar.tv_%D0%A3%D0%B7%D0%BE%D1%80%D0%BD%D1%8B%D0%B9_%D1%85%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D0%B4_2015_44.jpg",
+    "description": "Фестиваль «Узорный хоровод 2015» 2 мая 2015 в городе Грайворон Белгородской области. Мировой рекорд — в узорном хороводе участвовал 2511 человек — это самый массовый танец на планете."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Russian_dancers%2C_%288-29-22%29_LOC_npcc.06898.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Russian_dancers%2C_%288-29-22%29_LOC_npcc.06898.jpg/1280px-Russian_dancers%2C_%288-29-22%29_LOC_npcc.06898.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "National Photo Company Collection / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARussian_dancers%2C_%288-29-22%29_LOC_npcc.06898.jpg",
+    "description": "Title: Russian dancers, [8/29/22]\nAbstract/medium: National Photo Company Collection (Library of Congress)\n\nPhysical description: 1 negative :"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/%D0%9F%D0%B5%D1%81%D0%BD%D0%B8_%D0%90.%D0%92._%D0%9A%D0%BE%D0%BB%D1%8C%D1%86%D0%BE%D0%B2%D0%B0_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/57/%D0%9F%D0%B5%D1%81%D0%BD%D0%B8_%D0%90.%D0%92._%D0%9A%D0%BE%D0%BB%D1%8C%D1%86%D0%BE%D0%B2%D0%B0_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%D0%9F%D0%B5%D1%81%D0%BD%D0%B8_%D0%90.%D0%92._%D0%9A%D0%BE%D0%BB%D1%8C%D1%86%D0%BE%D0%B2%D0%B0_crop.jpg",
+    "description": "1900-е Песни А.В. Кольцова. — Москва Литография Т-ва И.Д. Сытина"
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Kalinka - Russian folk dance.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Kalinka_-_Russian_folk_dance.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 3.0",
+    "attribution": "Set Dance / Wikimedia Commons / CC BY 3.0"
+   },
+   {
+    "title": "Allen Public Library Presents : Russian Music and Dance",
+    "url": "https://archive.org/details/Allen_Public_Library_Presents_-_Russian_Music_and_Dance",
+    "year": 2010,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Henrico Learning Today - Chamberlayne Elementary",
+    "url": "https://archive.org/details/hcpsva-Henrico_Learning_Today_-_Chamberlayne_Elementary",
+    "year": 2019,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Russian Traditional Dance Berezka (Берёзка)",
+    "url": "https://archive.org/details/youtube-uE35L5zkJ1U",
+    "year": 2018,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Red boots striking the floor",
+   "The spinning of floral embroidered skirts",
+   "The geometric patterns of the kokoshnik",
+   "Dust rising from a fast stomp"
+  ],
+  "costume_notes": "Costumes are highly detailed and vary by event. Women wear embroidered shirts, belts, ornamented aprons, and the kokoshnik headdress, often carrying a pocket square. Men wear shirts, belts, narrow trousers, and high red boots. Red is a primary color due to its association with beauty in Russian tradition.",
+  "setting_notes": "Dances are often based on specific events such as holidays. The traditions play an important role in the culture and reflect the interaction between Russia's many ethnic groups. The color red and specific headdresses like the kokoshnik carry deep traditional meanings related to beauty and festive status.",
+  "map": {
+   "country": "Russia",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3-4-5-6-7-8",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front",
+   "tempo progression: slow → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "walk forward for four steps",
+   "turn",
+   "here we go"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "breakdown",
+   "music_practice"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Walk Forward & Back",
+    "counts": "1-8",
+    "description": "Walk forward four steps with a jump on four, then walk backward four steps."
+   },
+   {
+    "name": "Grapevine & Turn",
+    "counts": "1-8",
+    "description": "Grapevine step to the side followed by a turn."
+   },
+   {
+    "name": "Open & Close with Triple Step",
+    "counts": "1-3",
+    "description": "Arms open and close while feet perform a triple step."
+   },
+   {
+    "name": "Jump Rope",
+    "counts": "1-8",
+    "description": "Leg lifts out to the side into a passé while stepping behind yourself repeatedly."
+   },
+   {
+    "name": "Toe, Heel, Jump X 3",
+    "counts": "1-8",
+    "description": "Touch toe, touch heel, followed by three jumps on the same foot."
+   }
+  ]
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "instruments",
+  "a verified recording to listen to",
+  "the hero video's vision check"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Russian_folk_dance",
+  "https://www.wikidata.org/wiki/Q17053025",
+  "https://es.wikipedia.org/wiki/Danza_folclórica_rusa",
+  "https://it.wikipedia.org/wiki/Danza_popolare_russa"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "04940024be26694ee0643a989989aabd0f73980aeb6bae4e6d2cb6f1b573fc66",
+ "hero_checked": null
+}

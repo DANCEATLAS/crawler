@@ -1,8 +1,8 @@
 # Legong — episode pack
 
-*Status: draft · built 2026-12-15 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A master Balinese dancer and conservatory instructor with lifelong lineage training in classical court repertoire.
@@ -30,7 +30,7 @@ NARRATION: Legong is classified under the balih-balihan category of secular ente
 NARRATION: It is performed during public and private celebrations, village festivals, and tourist exhibitions.
 NARRATION: Historically, it embodied the celestial ballet of divine nymphs and symbolized supreme feminine grace within royal court culture.
 NARRATION: Today it is a living tradition.
-ON SCREEN: Footage — MISSING (use images)
+ON SCREEN: Footage: Legong Dancers [1928, Bali] (https://archive.org/details/46786-ca-object-representations-media-2268-original)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
@@ -318,7 +318,7 @@ Care: every element traceable to the costume notes or a licensed image; nothing 
 
 Hero video: {'youtube_id': '8AVLwWfGju4', 'checked_by_vision_model': True, 'title': None}
 Images: 8 licensed — Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); P. (Paul) Spies (Fotograaf/photographer). / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Gerard Pieter Adolfs / Wikimedia Commons / CC BY-SA 3.0 de (CC BY-SA 3.0 de); Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
-Footage: MISSING
+Footage: Legong Dancers [1928, Bali] — https://archive.org/details/46786-ca-object-representations-media-2268-original; GongKetewel | Peliatan | LegongTopengSakral 2015-10-13 — https://archive.org/details/GongKetewelPeliatanLegongTopengSakral2015-10-13
 Motifs: Golden headdresses adorned with frangipani flowers, Richly patterned silk and prada costumes, Colorful hand fans opening and closing in unison, Intricate finger close-ups against temple backdrops
 Costume notes: Dancers wear luxurious costumes of colored silk and Balinese prada fabric featuring detailed gold ornamentation. Their attire includes flower-garnished headdresses, symbolic accessories, and colorful hand fans. Faces are heavily made up to accentuate emotional expression. Performances take place in temple courtyards, palace pavilions (puri), and stages set up for public festivals or tourists.
 
@@ -326,9 +326,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 71 tutorial(s) of the ritual-sacred family studied · videos studied: 71
+Source: 73 tutorial(s) of the ritual-sacred family studied · videos studied: 73
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: deong-ttakki-deongtta-eolssu; uno dos; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop
+Cues: deong-ttakki-deongtta-eolssu; 1-2-3-4; uno dos; dong-gi-dong; dong-dong-dong; dong-ta-dong; loosen those hips; connect with the earth; knees have to be bent; arms and your hands are free; satu dua tiga empat; always smile
 
 Sources (7): https://en.wikipedia.org/wiki/Legong; https://www.wikidata.org/wiki/Q1209720; https://es.wikipedia.org/wiki/Legong; https://fr.wikipedia.org/wiki/Legong; https://de.wikipedia.org/wiki/Legong_(Tanz); https://it.wikipedia.org/wiki/Legong; https://archive.org/details/20131117program

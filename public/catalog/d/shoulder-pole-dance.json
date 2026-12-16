@@ -31,6 +31,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Shoulder_Pole_dance",
   "wikidata_qid": "Q11075574",
   "unesco": false,
+  "hero_video_youtube_id": "8gnNkvE3yNU",
+  "video_stack": [
+   {
+    "youtube_id": "8gnNkvE3yNU",
+    "role": "hero",
+    "title": "shoulder pole dance of Zhuang ethnic",
+    "channel": "Discover Guangxi, China",
+    "hd": true
+   },
+   {
+    "youtube_id": "87tkDTqdGLQ",
+    "role": "rendition",
+    "title": "23《壮族扁担舞》《Zhuang shoulder pole dancing》",
+    "channel": "Zhuang Folk Songs Festival in China 中国壮乡歌会",
+    "hd": true
+   },
+   {
+    "youtube_id": "BmSug_P9Ap8",
+    "role": "rendition",
+    "title": "苏里南华人时事之中华梦想艺术学校：华人来苏165周年晚会-壮家娃娃扁担舞-学校儿童班同学努力苦练数月展现给观众一支原生态少数民族原创舞蹈，节奏感强，难度系数大",
+    "channel": "andy liu",
+    "hd": true
+   },
+   {
+    "youtube_id": "quK14D7tJdE",
+    "role": "rendition",
+    "title": "舞蹈《壮族扁担舞》 表演：广西艺术学院舞蹈学院2016级表演与教育专业女班 [舞蹈世界] | CCTV综艺",
+    "channel": "第艺流",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -56,7 +87,13 @@
    }
   ],
   "movie_ready": true,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-16T06:03:41Z",
+   "soft_fail": []
+  }
  },
  "profile": {
   "sections": {
@@ -253,7 +290,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -265,10 +302,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
@@ -278,11 +311,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 7,
+  "gaps": 6,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/shoulder-pole-dance.json"
  },
- "fingerprint": "14288e96f19010cc",
- "updated": "2026-11-28"
+ "fingerprint": "87f3fe9092eec5d8",
+ "updated": "2026-12-16"
 }

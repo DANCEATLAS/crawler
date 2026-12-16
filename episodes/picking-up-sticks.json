@@ -2,7 +2,7 @@
  "slug": "picking-up-sticks",
  "name": "Picking Up Sticks",
  "pack_version": "e2",
- "built_at": "2026-12-15T05:37:39Z",
+ "built_at": "2026-12-16T07:15:27Z",
  "researched_at": "2026-11-24T20:41:04Z",
  "qc_score": 8.95,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Picking Up Sticks. 17th century."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (z9TQNKRdbYE)",
      "Title card: Picking Up Sticks · England · 17th century"
     ],
     "music": "theme (30 s)"
@@ -105,7 +105,7 @@
      "Dancers execute set figures reconstructed from Playford's 1651 notation by researchers including Greg Lindahl."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (z9TQNKRdbYE)",
      "Signature moves — MISSING",
      "Formation: Three couples arranged in a line"
     ],
@@ -693,7 +693,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "z9TQNKRdbYE",
+   "checked_by_vision_model": false,
+   "title": "Picking up Sticks"
+  },
   "wardrobe": {
    "policy": "neutral dress: the sources do not describe the costume yet",
    "dress_the_narrator": false,
@@ -727,8 +731,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "326 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 326,
+  "source": "339 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 339,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -742,13 +746,13 @@
    "1 2 3 4",
    "1-2-3-4-5-6-7-8",
    "5-6-7-8",
-   "hop back",
-   "1 2 3 4 5 6",
    "let's go",
+   "step kick step kick",
    "putar",
+   "hop back",
    "un dos tres",
-   "hajmo zajedno",
-   "don't forget to breathe"
+   "1 2 3 4 5 6",
+   "step together step"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -767,7 +771,7 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
+  "the hero video's vision check",
   "licensed images (3 needed)",
   "licensed reference footage",
   "posture, arms and hands",
@@ -784,6 +788,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "5ad96a39d1c97f829e4bba99a92fcbfae9a3c0de7a09ebf1500c9be5b89066af",
- "hero_checked": null
+ "input_fingerprint": "214b3cb5c8e35f27d048d7611398acfd5a22fb300207bc9f4ae83071670c4573",
+ "hero_checked": "fail"
 }

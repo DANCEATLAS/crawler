@@ -1,6 +1,6 @@
 # Kwassa kwassa — episode pack
 
-*Status: draft · built 2026-12-15 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check; licensed images (3 needed); licensed reference footage; what to avoid / common mistakes
 
@@ -80,7 +80,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Establish a rhythmic back-and-forth sway in the hips
 NARRATION: Bring hands up to waist level
-NARRATION: Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count it: 4-3-2-1.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -109,7 +109,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 4-3-2-1. The meter is 4/4.
 NARRATION: Rhythm pattern: Fast-paced soukous beat with frequent guitar solos.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -121,10 +121,10 @@ NEEDS: tempo
 NARRATION: Step 1: Establish a rhythmic back-and-forth sway in the hips
 NARRATION: Step 2: Bring hands up to waist level
 NARRATION: Drill: Practice a rhythmic back-and-forth pelvic tilt
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 4-3-2-1 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Move hands in synchronization with the hip sway, following the pelvic motion
@@ -132,7 +132,7 @@ NARRATION: Step 4: Increase tempo to match the soukous 'seben' (fast section)
 NARRATION: Drill: Maintain a steady 4/4 pulse
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 4-3-2-1 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -150,7 +150,7 @@ OPTIONS: Seated or supported option: Perform the rhythmic back-and-forth hip til
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 4-3-2-1.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -181,7 +181,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 4-3-2-1. The meter is 4/4.
 NARRATION: Rhythm pattern: Fast-paced soukous beat with frequent guitar solos.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -193,10 +193,10 @@ NEEDS: tempo
 NARRATION: Step 1: Establish a rhythmic back-and-forth sway in the hips
 NARRATION: Step 2: Bring hands up to waist level
 NARRATION: Drill: Place hands near the hips
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 4-3-2-1 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Move hands in synchronization with the hip sway, following the pelvic motion
@@ -206,7 +206,7 @@ NARRATION: Drill: Coordinate hand movement to track the hip sway exactly
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 4-3-2-1 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -224,7 +224,7 @@ OPTIONS: Seated or supported option: Perform the rhythmic back-and-forth hip til
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 4-3-2-1.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Often performed in bars, ngandas, or for television/music video stages
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -255,7 +255,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 4-3-2-1. The meter is 4/4.
 NARRATION: Rhythm pattern: Fast-paced soukous beat with frequent guitar solos.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -267,10 +267,10 @@ NEEDS: tempo
 NARRATION: Step 1: Move hands in synchronization with the hip sway, following the pelvic motion
 NARRATION: Step 2: Increase tempo to match the soukous 'seben' (fast section)
 NARRATION: Drill: Increase tempo to 'saccadée' (jerky) speed
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 4-3-2-1 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Gearshift: A mechanical hip and hand coordination mimicking the use of a vehicle's gear lever
@@ -278,7 +278,7 @@ NARRATION: Drill: Apply the movement to a fast soukous seben track
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 4-3-2-1 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -296,7 +296,7 @@ OPTIONS: Seated or supported option: Perform the rhythmic back-and-forth hip til
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 4-3-2-1.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Often performed in bars, ngandas, or for television/music video stages
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -335,9 +335,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 178 tutorial(s) of the street-urban family studied · videos studied: 178
-Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: 5-6-7-8; let's go; hit; one two three four; bend your knees; cross; step touch; out; in; drop; right left right; one and two
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 4-3-2-1
+Demonstration: views used by most teachers: front; tempo progression: full
+Cues: hips back and forth; lower down; higher higher
 
 Sources (3): https://en.wikipedia.org/wiki/Kwassa_kwassa; https://www.wikidata.org/wiki/Q3200833; https://fr.wikipedia.org/wiki/Kwassa_kwassa_(Comores)

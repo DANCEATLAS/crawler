@@ -2,7 +2,7 @@
  "slug": "plena",
  "name": "Plena",
  "pack_version": "e2",
- "built_at": "2026-12-15T05:37:39Z",
+ "built_at": "2026-12-16T07:15:27Z",
  "researched_at": "2026-12-08T00:12:43Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -319,7 +319,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Avoid the complex dancer-drummer dialogue characteristic of Bomba; Plena is more rhythmically steady."
+      "Avoid the complex dancer-drummer dialogue characteristic of Bomba; Plena is more rhythmically steady.",
+      "Teachers of this dance warn against: stiff legs (the teacher advises keeping a slight bend in the knees)"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -468,7 +469,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Avoid the complex dancer-drummer dialogue characteristic of Bomba; Plena is more rhythmically steady."
+      "Avoid the complex dancer-drummer dialogue characteristic of Bomba; Plena is more rhythmically steady.",
+      "Teachers of this dance warn against: stiff legs (the teacher advises keeping a slight bend in the knees)"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -615,7 +617,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Avoid the complex dancer-drummer dialogue characteristic of Bomba; Plena is more rhythmically steady."
+      "Avoid the complex dancer-drummer dialogue characteristic of Bomba; Plena is more rhythmically steady.",
+      "Teachers of this dance warn against: stiff legs (the teacher advises keeping a slight bend in the knees)"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -790,26 +793,32 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-1-2 / 1-1-2-3",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front",
+   "views used by most teachers: front, mirror",
    "tempo progression: slow → full"
   ],
   "cues": [
    "contar en nuestra mente",
-   "arriba la msica"
+   "arriba la msica",
+   "un dos",
+   "abre cierra",
+   "al frente atrs"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "stiff legs (the teacher advises keeping a slight bend in the knees)"
+  ],
   "segment_order": [
    "intro",
-   "context",
+   "warmup",
    "full_demo",
+   "context",
    "breakdown",
-   "music_practice",
    "layering",
+   "music_practice",
    "recap"
   ],
   "steps_as_taught": [
@@ -817,6 +826,21 @@
     "name": "Paso básico de la plena",
     "counts": "1-1-2",
     "description": "Basic step where the woman starts to the right with two steps and one to the left, and the man does the opposite."
+   },
+   {
+    "name": "Marcha",
+    "counts": "1-2",
+    "description": "A basic marching step with a slight knee bend."
+   },
+   {
+    "name": "Abre y cierra",
+    "counts": "1-2",
+    "description": "A side-to-side step with arm movements."
+   },
+   {
+    "name": "Paso clásico",
+    "counts": "1-2",
+    "description": "A step moving forward and backward."
    }
   ]
  },
@@ -835,6 +859,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "e4ed606ccd9b757d81b75f85daa57f19dd2f5518b22503ff60f5d15d2e0e96a0",
+ "input_fingerprint": "080b11275f24b766547bed5c55388db84447d6eb76d673371cbf6cc92a085a8e",
  "hero_checked": null
 }

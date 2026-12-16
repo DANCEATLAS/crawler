@@ -1,0 +1,84 @@
+{
+ "youtube_id": "tG1t22MHEjA",
+ "slug": "atsiagbekor",
+ "dance": "Atsiagbekor",
+ "title": "class Atsiagbekor 2010",
+ "channel": "Rubba",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-16T06:58:01Z",
+ "url": "https://www.youtube.com/watch?v=tG1t22MHEjA",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor leads primarily through live drumming and rhythmic demonstration rather than verbal instruction. The class environment integrates drumming accompaniment with traditional dance practice.",
+  "language": "English",
+  "level": "mixed",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Instructor playing a master drum and leading drum ensemble"
+   },
+   {
+    "t": "0:56",
+    "segment": "full_demo",
+    "note": "Instructor demonstrating Atsiagbekor choreography in front of a mirror"
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "mirror"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [],
+  "absorbability": {
+   "what_works": [
+    "Live drumming provides clear rhythmic cues for the dancers."
+   ],
+   "what_hinders": [
+    "Lack of verbal explanation or step-by-step breakdown makes it difficult for beginners to follow along."
+   ]
+  },
+  "quotes": [],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "teaching",
+    "observation": "Instructor is playing a drum while standing in a studio with seated participants.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "exact rhythm or specific drumming technique",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 56,
+    "end_s": 150,
+    "topic": "movement",
+    "observation": "A dancer in a colorful tank top performs traditional Atsiagbekor movements across the studio floor in front of a large mirror.",
+    "viewpoint": "back and mirror view, unmirrored",
+    "cannot_infer": "exact footwork details or weight transfer during fast turns",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Combining live master drumming accompaniment directly in the dance class setting to guide the traditional movements."
+ },
+ "attempts": 1
+}

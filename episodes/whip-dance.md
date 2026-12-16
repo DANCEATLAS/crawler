@@ -1,6 +1,6 @@
 # Whip (dance) — episode pack
 
-*Status: draft · built 2026-12-15 · judge 9.6 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 9.6 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): meter; instruments; a verified recording to listen to; a hero video; licensed reference footage
 
@@ -119,7 +119,7 @@ NARRATION: Step 1: Establish partner connection in closed or open position along
 NARRATION: Step 2: Execute double resistance rock step
 NARRATION: Footwork from the sources: double resistance/rock step along a slot
 NARRATION: Drill: Linear slot walking drill maintaining parallel paths
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -187,7 +187,7 @@ NEEDS: meter
 NARRATION: Step 1: Establish partner connection in closed or open position along a linear slot
 NARRATION: Step 2: Execute double resistance rock step
 NARRATION: Drill: Slotted pass drill with lead-follow connection
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -258,7 +258,7 @@ NEEDS: meter
 NARRATION: Step 1: Lead or follow slotted pass with intricate arm work
 NARRATION: Step 2: Anchor or complete return along the slot
 NARRATION: Drill: Slow Whip timing drill at 60 BPM
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -323,9 +323,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 178 tutorial(s) of the street-urban family studied · videos studied: 178
+Source: 187 tutorial(s) of the street-urban family studied · videos studied: 187
 Counting: 
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: 5-6-7-8; let's go; hit; one two three four; bend your knees; cross; step touch; out; in; drop; right left right; one and two
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
+Cues: 5-6-7-8; one two three four; let's go; bend your knees; hit; cross; step left; anchor in place; shoulders back; 1-2-3-4; one and two; step touch
 
 Sources (6): https://en.wikipedia.org/wiki/Swing_(dance); https://www.wikidata.org/wiki/Q123704; https://es.wikipedia.org/wiki/Swing_(baile); https://fr.wikipedia.org/wiki/Swing_(danse); https://pt.wikipedia.org/wiki/Swing_(dança); https://de.wikipedia.org/wiki/Swing_(Tanz)

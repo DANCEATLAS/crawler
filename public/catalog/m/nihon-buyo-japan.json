@@ -6,14 +6,14 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 5,
-  "missing": 24
+  "one_witness": 6,
+  "missing": 23
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
    "state": "missing",
-   "the_catalogues_were_asked": false
+   "the_catalogues_were_asked": true
   },
   "tradition": {
    "state": "one witness",
@@ -116,7 +116,28 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "三角形",
+     "teachers": 1
+    },
+    {
+     "call": "伏せる",
+     "teachers": 1
+    },
+    {
+     "call": "受ける",
+     "teachers": 1
+    },
+    {
+     "call": "握り持ち",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -140,5 +161,5 @@
   "the_tradition_is_named": "Japan, East Asia",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-16"
 }

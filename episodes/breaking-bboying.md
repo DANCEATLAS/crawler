@@ -1,6 +1,6 @@
 # Breaking (B-boying) — episode pack
 
-*Status: draft · built 2026-12-15 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to
 
@@ -118,7 +118,7 @@ NARRATION: Step 1: Toprock (standing rhythm steps)
 NARRATION: Step 2: Drop (transition to the floor)
 NARRATION: Footwork from the sources: Toprock involves two-step patterns; Downrock (footwork) uses hands as pivots while legs move in circular patterns (e.g., 6-step)
 NARRATION: Drill: The 2-step toprock rhythm
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -190,7 +190,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Toprock (standing rhythm steps)
 NARRATION: Step 2: Drop (transition to the floor)
 NARRATION: Drill: The 6-step circular pattern
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -265,7 +265,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Six-step (foundational floor footwork pattern)
 NARRATION: Step 2: Freeze (ending pose)
 NARRATION: Drill: Backspin entry and momentum
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -335,9 +335,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 178 tutorial(s) of the street-urban family studied · videos studied: 178
+Source: 187 tutorial(s) of the street-urban family studied · videos studied: 187
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: 5-6-7-8; let's go; hit; one two three four; bend your knees; cross; step touch; out; in; drop; right left right; one and two
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
+Cues: 5-6-7-8; one two three four; let's go; bend your knees; hit; cross; step left; anchor in place; shoulders back; 1-2-3-4; one and two; step touch
 
 Sources (6): https://en.wikipedia.org/wiki/Breakdancing; https://www.wikidata.org/wiki/Q169737; https://es.wikipedia.org/wiki/Breakdance; https://fr.wikipedia.org/wiki/Breakdance; https://pt.wikipedia.org/wiki/Breakdance; https://de.wikipedia.org/wiki/Breakdance

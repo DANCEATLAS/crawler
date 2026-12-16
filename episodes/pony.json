@@ -2,7 +2,7 @@
  "slug": "pony",
  "name": "Pony",
  "pack_version": "e2",
- "built_at": "2026-12-15T07:52:14Z",
+ "built_at": "2026-12-16T07:15:27Z",
  "researched_at": "2026-11-20T18:42:09Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Pony. 1960s."
     ],
     "on_screen": [
-     "Hero video, first 10 seconds (l3LFMClw_Hw)",
+     "Hero video, first 10 seconds (YOxkg-2pLkw)",
      "Title card: Pony · United States · 1960s"
     ],
     "music": "theme (30 s)"
@@ -107,7 +107,7 @@
      "Watch for Horse-riding bounce."
     ],
     "on_screen": [
-     "Hero video full screen, 30–45 s (l3LFMClw_Hw)",
+     "Hero video full screen, 30–45 s (YOxkg-2pLkw)",
      "Captions name each signature move as it appears",
      "Formation: Couples generally face each other without touching; open floor with no line-of-dance; turns and chase positions allowed."
     ],
@@ -269,7 +269,7 @@
       "Drill: Count 1&2, 3&4 aloud while bouncing softly on both feet."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -312,7 +312,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Avoid touching partner or sticking strictly to a rigid line-of-dance."
+      "Avoid touching partner or sticking strictly to a rigid line-of-dance.",
+      "Teachers of this dance warn against: hips have to be evenly high and don't sag at one hip",
+      "Teachers of this dance warn against: land on the balls of your feet and don't land on the heel or flat-footed"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -414,7 +416,7 @@
       "Drill: Add hand motions simulating holding reins."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -457,7 +459,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Avoid touching partner or sticking strictly to a rigid line-of-dance."
+      "Avoid touching partner or sticking strictly to a rigid line-of-dance.",
+      "Teachers of this dance warn against: hips have to be evenly high and don't sag at one hip",
+      "Teachers of this dance warn against: land on the balls of your feet and don't land on the heel or flat-footed"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -560,7 +564,7 @@
       "Drill: Perform full turns while keeping the 1&2, 3&4 bounce."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -603,7 +607,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Avoid touching partner or sticking strictly to a rigid line-of-dance."
+      "Avoid touching partner or sticking strictly to a rigid line-of-dance.",
+      "Teachers of this dance warn against: hips have to be evenly high and don't sag at one hip",
+      "Teachers of this dance warn against: land on the balls of your feet and don't land on the heel or flat-footed"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -709,9 +715,9 @@
  },
  "visual_brief": {
   "hero_video": {
-   "youtube_id": "l3LFMClw_Hw",
+   "youtube_id": "YOxkg-2pLkw",
    "checked_by_vision_model": false,
-   "title": "My Little Pony - Awesome As I Wanna Be / EQG RainbowDash Cosplay Dance"
+   "title": "Pink Pony Club Gets New Twist From Military Vet Benjamin Hightower on AGT"
   },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
@@ -747,23 +753,34 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-and-2-3-and-4",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
    "views used by most teachers: front, back, side",
-   "tempo progression: slow → full"
+   "tempo progression: slow → full",
+   "repetitions per step: about 4"
   ],
   "cues": [
    "right left right left right left",
    "pop or hitch",
-   "right left right"
+   "right left right",
+   "tip toe with your toes up",
+   "land softly onto the right foot",
+   "keep your hips even",
+   "land on the balls of your feet"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "hips have to be evenly high and don't sag at one hip",
+   "land on the balls of your feet and don't land on the heel or flat-footed"
+  ],
   "segment_order": [
    "intro",
+   "context",
+   "count_in",
    "breakdown",
+   "slow_practice",
    "recap"
   ],
   "steps_as_taught": [
@@ -771,6 +788,11 @@
     "name": "Pony Step",
     "counts": "1-and-2, 3-and-4",
     "description": ""
+   },
+   {
+    "name": "Gallop Step / Pony Step",
+    "counts": "and-1 and-2 and-3 and-4",
+    "description": "Lift with one leg and fall onto the other leg while keeping feet close and parallel"
    }
   ]
  },
@@ -790,6 +812,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "7664be0ce8c70512b0dd6751de64fa087a215d3eade54a82b7ed1704499e3ca2",
+ "input_fingerprint": "d98103384a6eeb63d82428c65ddcfc69e40bc3694a018f78fdacd989c519809b",
  "hero_checked": "fail"
 }

@@ -1,8 +1,8 @@
 # Kailao — episode pack
 
-*Status: draft · built 2026-12-15 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A Tongan cultural practitioner
@@ -29,7 +29,7 @@ MUSIC: underscore
 NARRATION: The dance serves as a demonstration of the dancers' discipline, obedience, and skill with weapons.
 NARRATION: It is a war dance that emulates the intensity of combat.
 NARRATION: Today it is a living tradition.
-ON SCREEN: Footage — MISSING (use images)
+ON SCREEN: Footage: File:Sipi Tau of ʻIkale Tahi.webm (https://upload.wikimedia.org/wikipedia/commons/2/28/Sipi_Tau_of_%CA%BBIkale_Tahi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
@@ -309,7 +309,7 @@ Care: every element traceable to the costume notes or a licensed image; nothing 
 
 Hero video: {'youtube_id': 'Vwrq3xSbhAQ', 'checked_by_vision_model': True, 'title': None}
 Images: 5 licensed — user:S19991002 / Wikimedia Commons / CC BY 3.0 (CC BY 3.0); paddynapper / Wikimedia Commons / CC BY-SA 2.0 (CC BY-SA 2.0); paddynapper / Wikimedia Commons / CC BY-SA 2.0 (CC BY-SA 2.0); Mike Cable / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); Fleets / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
-Footage: MISSING
+Footage: File:Sipi Tau of ʻIkale Tahi.webm — https://upload.wikimedia.org/wikipedia/commons/2/28/Sipi_Tau_of_%CA%BBIkale_Tahi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; File:Sipi Tau vs Siva Tau.webm — https://upload.wikimedia.org/wikipedia/commons/2/2e/Sipi_Tau_vs_Siva_Tau.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 Motifs: Stylized wooden clubs, Slit drum, Group formation
 Costume notes: Dancers carry stylized wooden clubs known as pate kailao. The dance is performed in public and private ceremonies.
 
@@ -317,9 +317,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 71 tutorial(s) of the ritual-sacred family studied · videos studied: 71
+Source: 73 tutorial(s) of the ritual-sacred family studied · videos studied: 73
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: deong-ttakki-deongtta-eolssu; uno dos; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop
+Cues: deong-ttakki-deongtta-eolssu; 1-2-3-4; uno dos; dong-gi-dong; dong-dong-dong; dong-ta-dong; loosen those hips; connect with the earth; knees have to be bent; arms and your hands are free; satu dua tiga empat; always smile
 
 Sources (6): https://en.wikipedia.org/wiki/Kailao; https://www.wikidata.org/wiki/Q2540967; https://es.wikipedia.org/wiki/Kailao; https://fr.wikipedia.org/wiki/Kailao; https://pt.wikipedia.org/wiki/Kailao; https://it.wikipedia.org/wiki/Kailao

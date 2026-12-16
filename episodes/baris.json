@@ -1,0 +1,444 @@
+{
+ "slug": "baris",
+ "name": "Baris",
+ "pack_version": "e2",
+ "built_at": "2026-12-16T07:15:26Z",
+ "researched_at": "2026-12-16T05:39:26Z",
+ "qc_score": 9.3,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A knowledgeable Balinese dance researcher or practitioner grounded in traditional temple practices.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Baris",
+   "Baris dance",
+   "Tari Baris",
+   "Baris Tunggal",
+   "Baris Gede"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Baris",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Shaking Shell Headdress of Bali's Warrior Dancers",
+     "This is Baris. Pre-19th century; documented from the 19th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (CBjVU6vNQ6E)",
+     "Title card: Baris · Indonesia · Pre-19th century; documented from the 19th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Baris derives its name from bebarisan, meaning line or file formation, referring to soldiers who served the ancient rajas of Bali.",
+     "The baris demang dates back to the 19th century, documented when a drawing of a performance was acquired by Herman Neubronner van der Tuuk while in Bali."
+    ],
+    "on_screen": [
+     "Map: Indonesia · Southeast Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The dances depict a young warrior's feelings prior to battle, glorify the triumphant Balinese warrior, and display his commanding presence.",
+     "Ritual group baris dances are considered sacral and are used for religious ceremonies and events.",
+     "Baris biasa is generally performed in the morning following temple activities, while baris demang is usually performed during the Pemayun ritual.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Gamelan Semara Ratih at Konya Mystic Music Festival 2010 (https://archive.org/details/GamelanSemaraRatihAtKonyaMysticMusicFestival2010)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The non-ritual dance is performed by a solo male dancer, often as the first dance a budding dancer learns.",
+     "Group dances involve participants imitating warrior movements, sometimes engaging in masesraman playfighting where wooden spears are knocked against each other.",
+     "Watch for Masesraman."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (CBjVU6vNQ6E)",
+     "Captions name each signature move as it appears",
+     "Formation: Line or file formation (bebarisan), solo for baris tunggal, or group formats"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Baris dances are accompanied by gamelan.",
+     "Different types of group baris dances are accompanied by different types of music.",
+     "Listen for the gamelan.",
+     "Accompanied by gamelan, with different types of group baris dances accompanied by different types of music."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "A baris tunggal dancer wears white leggings (celana), ankle coverings (setewel), a belt (setagen) with a tucked keris, fabric panels (awiran) hanging from the body, a chest panel, a circular beaded or plain collar (badong), and a triangular headdress made of shells on springs that shake.",
+     "In baris biasa, dancers wear normal headgear and cloth rather than special costumes.",
+     "In baris demang, dancers wear costumes similar to the demang in gambuh performances and carry wooden knives."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Baris presi is common throughout northern and southern Bali."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore",
+    "needs": [
+     "notable_figures",
+     "lineage"
+    ]
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Baris is influence of gambuh: Baris demang dancers wear costumes similar to those worn by the demang in gambuh performances.",
+     "Baris is parent of Balinese dance: Baris is categorized under the broader umbrella of Balinese dance."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Baris is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Explore the traditional war dances of Bali, from the solo baris tunggal to sacred weapon-carrying group rituals.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [
+   "gamelan"
+  ],
+  "vocal_style": null,
+  "musical_form": null,
+  "mood": [
+   "warrior",
+   "triumphant",
+   "commanding"
+  ],
+  "sound_description": "Accompanied by gamelan, with different types of group baris dances accompanied by different types of music.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Baris (Indonesia). Instruments: gamelan. Mood: warrior, triumphant, commanding. It should sound like this: Accompanied by gamelan, with different types of group baris dances accompanied by different types of music. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "CBjVU6vNQ6E",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "A baris tunggal dancer wears white leggings (celana), ankle coverings (setewel), a belt (setagen) with a tucked keris, fabric panels (awiran) hanging from the body, a chest panel, a circular beaded or plain collar (badong), and a triangular headdress made of shells on springs that shake. In baris biasa, dancers wear normal headgear and cloth rather than special costumes. In baris demang, dancers wear costumes similar to the demang in gambuh performances and carry wooden knives.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0705a.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0710a.jpg",
+    "https://commons.wikimedia.org/wiki/File%3A17_Years_of_Sekar_Jepun_2014-11-01_01.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Bali-Danse_0705a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Bali-Danse_0705a.jpg/1280px-Bali-Danse_0705a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0705a.jpg",
+    "description": "Bali Ubud Jeune danseur"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bali-Danse_0710a.jpg/1280px-Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0710a.jpg",
+    "description": "bali ubud danseur"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/17_Years_of_Sekar_Jepun_2014-11-01_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/17_Years_of_Sekar_Jepun_2014-11-01_01.jpg/1280px-17_Years_of_Sekar_Jepun_2014-11-01_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Crisco 1492 / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A17_Years_of_Sekar_Jepun_2014-11-01_01.jpg",
+    "description": "Sanata Dharma University's Sekar Jepun, a Balinese dance troupe, celebrates its 17th anniversary. Shown here is poet Monika N. Arundhati, who danced the Legong Bapang Saba."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/17_Years_of_Sekar_Jepun_2014-11-01_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/17_Years_of_Sekar_Jepun_2014-11-01_11.jpg/1280px-17_Years_of_Sekar_Jepun_2014-11-01_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Crisco 1492 / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A17_Years_of_Sekar_Jepun_2014-11-01_11.jpg",
+    "description": "Sanata Dharma University's Sekar Jepun, a Balinese dance troupe, celebrates its 17th anniversary. Here the Baris dance is being performed."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Tari_Lengger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Tari_Lengger.jpg/1280px-Tari_Lengger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Haridi123 / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATari_Lengger.jpg",
+    "description": "kesenian khas kabupaten wonosobo salah satunya adalah Tari lengger. kesenian ini hampir dimainkan di dalam berbagai acara budaya di setiap daerah di Wonosobo"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Seni_Tari_Piring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Seni_Tari_Piring.jpg/1280px-Seni_Tari_Piring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Goverment of Jakarta Special Capital Region / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASeni_Tari_Piring.jpg",
+    "description": "Seni Tari Piring"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Sendratari_gandrung_sewu_banyuwangi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Sendratari_gandrung_sewu_banyuwangi.jpg/1280px-Sendratari_gandrung_sewu_banyuwangi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Ferry pepenk / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASendratari_gandrung_sewu_banyuwangi.jpg",
+    "description": "Tari Gandrung sendiri merupakan tarian khas Banyuwangi yang telah ditetapkan sebagai Warisan Budaya Tak Benda Indonesia. Disebut Gandrung Sewu karena dibawakan oleh seribu lebih penari Gandrung. \nEvent ini masuk dalam \"10 Best Calendar of Event Wonderful Indonesia\" Kemenpar. Artinya, Gandrung Sewu dinilai layak menjadi satu dari 10 terbaik atraksi wisata Indonesia.\nPada saat ini Gandrung Sewu suda"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Tari_Saman_di_TMII.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Tari_Saman_di_TMII.jpg/1280px-Tari_Saman_di_TMII.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Herusutimbul / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATari_Saman_di_TMII.jpg",
+    "description": "Tari Saman yg merupakan Tari dari daerah Aceh diperagakan pelajar Jakarta dalam peringatan Ulang tahun TMII"
+   }
+  ],
+  "footage": [
+   {
+    "title": "Gamelan Semara Ratih at Konya Mystic Music Festival 2010",
+    "url": "https://archive.org/details/GamelanSemaraRatihAtKonyaMysticMusicFestival2010",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "MASTERS | A.A.Gde Anom Putra | Baris Tunggal",
+    "url": "https://archive.org/details/20150825SemaraRatihKutuhBaris",
+    "year": 2015,
+    "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Triangular headdress made of shells on springs",
+   "Circular beaded badong collar",
+   "Wooden spears knocking during masesraman playfighting"
+  ],
+  "costume_notes": "A baris tunggal dancer wears white leggings (celana), ankle coverings (setewel), a belt (setagen) with a tucked keris, fabric panels (awiran) hanging from the body, a chest panel, a circular beaded or plain collar (badong), and a triangular headdress made of shells on springs that shake. In baris biasa, dancers wear normal headgear and cloth rather than special costumes. In baris demang, dancers wear costumes similar to the demang in gambuh performances and carry wooden knives.",
+  "setting_notes": "The dances depict a young warrior's feelings prior to battle, glorify the triumphant Balinese warrior, and display his commanding presence. Ritual group baris dances are considered sacral and are used for religious ceremonies and events. Baris biasa is generally performed in the morning following temple activities, while baris demang is usually performed during the Pemayun ritual.",
+  "map": {
+   "country": "Indonesia",
+   "region": "Southeast Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "73 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 73,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "deong-ttakki-deongtta-eolssu",
+   "1-2-3-4",
+   "uno dos",
+   "dong-gi-dong",
+   "dong-dong-dong",
+   "dong-ta-dong",
+   "loosen those hips",
+   "connect with the earth",
+   "knees have to be bent",
+   "arms and your hands are free",
+   "satu dua tiga empat",
+   "always smile"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "notable figures",
+  "lineage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Baris_dance",
+  "https://www.wikidata.org/wiki/Q2196176",
+  "https://pt.wikipedia.org/wiki/Baris_(dança)"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "3736f99eec353fa3e834906ddea12444d471980ea59bc9f6232b4fca2263de2a",
+ "hero_checked": "pass"
+}

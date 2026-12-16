@@ -1,8 +1,8 @@
 # Apsara Dance — episode pack
 
-*Status: draft · built 2026-12-15 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; signature moves; two or more connections; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); the how-it-is-danced section; signature moves; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A senior member of the Royal Ballet of Cambodia.
@@ -27,7 +27,7 @@ MUSIC: underscore
 ### 3. When it is danced (60 s) · `occasion`
 NARRATION: It is a national symbol of Cambodia, performed at royal ceremonies, festivals, and cultural events.
 NARRATION: Today it is a living tradition.
-ON SCREEN: Footage — MISSING (use images)
+ON SCREEN: Footage: Plae Pakaa Apsara Dance @ the National Museum, Phnom Penh (https://archive.org/details/Flickr-8528449691)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
@@ -275,7 +275,7 @@ Care: every element traceable to the costume notes or a licensed image; nothing 
 
 Hero video: {'youtube_id': 'Erbp1Isk96M', 'checked_by_vision_model': True, 'title': 'Sai Pallavi Dance💖😍|| Apsara Aali-Marathi Song #shortsfeed #shorts #short #shortvideos'}
 Images: 2 licensed — Léon Busy / Wikimedia Commons / Public domain (Public domain); The White House / Wikimedia Commons / Public domain (Public domain)
-Footage: MISSING
+Footage: Plae Pakaa Apsara Dance @ the National Museum, Phnom Penh — https://archive.org/details/Flickr-8528449691; Plae Pakaa Apsara Dance @ the National Museum, Phnom Penh — https://archive.org/details/Flickr-8524260632
 Motifs: Angkorian stone carvings, Gold-colored copper jewelry, Silk sampot sarabap
 Costume notes: Dancers wear a sampot sarabap (silk brocade skirt), a skin-colored bodice, and an elaborate three-pointed headdress (mokot). Jewelry includes the srang kar collar, krorsang-inspired earrings, and various gold-colored copper wrist and ankle ornaments.
 
@@ -283,9 +283,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 58 tutorial(s) of the classical-court family studied · videos studied: 58
+Source: 60 tutorial(s) of the classical-court family studied · videos studied: 60
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two; sindhet; shoulders down; 1; 2; 3; 4; 5; 6; left foot forward; left foot back; bend both of your knees
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
+Cues: shoulders down; sindhet; one two; 1 2 3 start; grab some space; start with a nice tandu devant; rise onto the ball of the foot; straighten both legs; slide the right foot along; come down into first position; left foot forward; left foot back
 
 Sources (2): https://en.wikipedia.org/wiki/Apsara_Dance; https://www.wikidata.org/wiki/Q7340705

@@ -31,6 +31,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Koftos",
   "wikidata_qid": "Q6425740",
   "unesco": false,
+  "hero_video_youtube_id": "vDQHoHM3wCY",
+  "video_stack": [
+   {
+    "youtube_id": "vDQHoHM3wCY",
+    "role": "hero",
+    "title": "PALAMAKIA KOFTOS  Greek Dance with Maurice PERETZ",
+    "channel": "Maurice Perez",
+    "hd": true
+   },
+   {
+    "youtube_id": "IeVSZ3_iVXw",
+    "role": "rendition",
+    "title": "Koftos",
+    "channel": "St. Anthony Greek Dancers",
+    "hd": true
+   },
+   {
+    "youtube_id": "gkVYYrUok7Q",
+    "role": "rendition",
+    "title": "Learn the Greek Koftos dance from St. Sophia’s festival dancers near Syracuse",
+    "channel": "syracuse.com",
+    "hd": true
+   },
+   {
+    "youtube_id": "bobjVEQZjI8",
+    "role": "rendition",
+    "title": "KOFTOS GREEK DANCE",
+    "channel": "DANCING2181",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -44,6 +75,12 @@
   "profile_long": "ORIGINS AND HISTORY\nKoftos is a traditional Greek folk dance typical of Thessaly, Epirus, and the regions of central Greece. The name 'Koftos' originates directly from the Greek verb meaning 'to cut', referencing the distinctive musical structure that drives the choreography. Historically derived as a faster variant of the widespread Syrtos family, it serves as a spirited social dance across rural and festive gatherings throughout the mainland regions.\n\nHOW IT IS DANCED\nThe dance relies on a two-measure (sta dio) rhythmic structure, adapting the fundamental stepping pattern of a fast Syrtos. Dancers form an open circle or line, joining hands to traverse the space. The movement progression can adapt to traveling sideways, moving backwards and forwards, or splitting into partner formations. The signature performance feature occurs during periodic musical breaks: as the music suddenly cuts off, dancers instantly stop, shouting 'Hey!' while optionally raising their arms up, bringing them down, or clapping in unison before resuming the step sequence when the music restarts.\n\nMUSIC AND INSTRUMENTS\nMusic for Koftos is characterized by a quick tempo and sharp, periodic structural interruptions in the tune. Played on regional Greek instruments traditional to Epirus and Thessaly, the melody proceeds as a swift Syrtos until the musicians abruptly hit a silence. During these exact musical stops, vocalizations from the dancers—specifically a sharp shout of 'Hey!'—fill the void, providing a rhythmic and dramatic accent before the instrumental tune cuts back in.\n\nCOSTUME AND SETTING\nCostume and setting details for Koftos are not described in sources. However, as a traditional dance of Thessaly, Epirus, and central Greece, it is traditionally performed at community celebrations, festive gatherings, and social events where line dances take place.\n\nOCCASIONS AND MEANING\nKoftos functions as a lively social and celebratory dance. Its meaning is tightly tied to the playfulness of its rhythm; the term itself emphasizes the abrupt 'cutting' of the melody. The spontaneous vocal response and hand gestures during the music breaks emphasize group synchronization, responsiveness, and communal joy.\n\nNOTABLE FIGURES\nNotable figures associated with Koftos are not described in sources.\n\nREGIONAL VARIANTS\nWhile Koftos is generally identified across Thessaly, Epirus, and central Greece, specific regional variation details in step patterns or musical accompaniment are not described in sources.\n\nLINEAGE\nKoftos is a direct offshoot of the broader Syrtos family of Greek dances. It specifically represents a faster, interrupted modification of the standard Syrtos, sharing close cultural and structural links with other regional Greek dances like Kalamatianos and Sousta.",
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-16T06:03:05Z",
+   "soft_fail": []
+  },
   "tutorials": [
    {
     "youtube_id": "dCeqdPj9unU",
@@ -256,7 +293,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -266,10 +303,6 @@
    {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    },
    {
     "key": "picture",
@@ -512,11 +545,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 9,
+  "gaps": 8,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/koftos.json"
  },
- "fingerprint": "88957996e4aca436",
- "updated": "2026-12-10"
+ "fingerprint": "43e29495f16cb8b0",
+ "updated": "2026-12-16"
 }

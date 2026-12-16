@@ -2,7 +2,7 @@
  "slug": "chicago-stepping",
  "name": "Chicago stepping",
  "pack_version": "e2",
- "built_at": "2026-12-15T05:37:38Z",
+ "built_at": "2026-12-16T07:15:26Z",
  "researched_at": "2026-12-02T07:40:55Z",
  "qc_score": 9.55,
  "status": "draft",
@@ -318,9 +318,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: thinking the dance is complicated",
       "Teachers of this dance warn against: stepping on the wrong foot",
-      "Teachers of this dance warn against: not turning at the right count"
+      "Teachers of this dance warn against: not turning at the right count",
+      "Teachers of this dance warn against: not keeping the rhythm"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -461,9 +461,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: thinking the dance is complicated",
       "Teachers of this dance warn against: stepping on the wrong foot",
-      "Teachers of this dance warn against: not turning at the right count"
+      "Teachers of this dance warn against: not turning at the right count",
+      "Teachers of this dance warn against: not keeping the rhythm"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -605,9 +605,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: thinking the dance is complicated",
       "Teachers of this dance warn against: stepping on the wrong foot",
-      "Teachers of this dance warn against: not turning at the right count"
+      "Teachers of this dance warn against: not turning at the right count",
+      "Teachers of this dance warn against: not keeping the rhythm"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -762,23 +762,23 @@
    "repetitions per step: about 3"
   ],
   "cues": [
-   "left foot is 1",
-   "right foot is 2",
-   "pause",
-   "left right left",
    "1-2-3 4-5-6 7-8",
    "cross step",
    "boomerang right here",
    "left foot all the time",
    "left right left right left right",
-   "remember there's a pause"
+   "remember there's a pause",
+   "left foot is 1",
+   "right foot is 2",
+   "pause",
+   "left right left"
   ],
   "common_mistakes": [
-   "thinking the dance is complicated",
    "stepping on the wrong foot",
    "not turning at the right count",
    "not keeping the rhythm",
-   "not staying in the correct position"
+   "not staying in the correct position",
+   "thinking the dance is complicated"
   ],
   "segment_order": [
    "intro",
@@ -787,16 +787,6 @@
    "slow_practice"
   ],
   "steps_as_taught": [
-   {
-    "name": "Basic #1 (Basic)",
-    "counts": "1-8",
-    "description": "The foundational eight-step move starting on the left foot."
-   },
-   {
-    "name": "Basic #2 (Front)",
-    "counts": "1-8",
-    "description": "The second basic move focusing on front-and-back spatial patterns."
-   },
    {
     "name": "Cross step",
     "counts": "1-2-3 4-5-6 7-8",
@@ -826,6 +816,16 @@
     "name": "Fake step",
     "counts": "1-2-3-4-5-6-7-8",
     "description": "A step involving a left foot step back."
+   },
+   {
+    "name": "Basic #1 (Basic)",
+    "counts": "1-8",
+    "description": "The foundational eight-step move starting on the left foot."
+   },
+   {
+    "name": "Basic #2 (Front)",
+    "counts": "1-8",
+    "description": "The second basic move focusing on front-and-back spatial patterns."
    }
   ]
  },
@@ -845,6 +845,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "06235adc55c495a9382a34b247cfc546b95ef07fc494adb49ad1e4856c693ecb",
+ "input_fingerprint": "07ecf99947431cc96cd841403abbec3d8abe6ab288346650d829e6709cb737d0",
  "hero_checked": null
 }

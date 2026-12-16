@@ -1,6 +1,6 @@
 {
  "slug": "passinho-do-jamal",
- "qc_at": "2026-11-02T14:49:08Z",
+ "qc_at": "2026-12-16T05:50:02Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -14,37 +14,37 @@
   {
    "gate": "tagline_len",
    "ok": true,
-   "detail": "88"
+   "detail": "73"
   },
   {
    "gate": "insight_len",
    "ok": true,
-   "detail": "144"
+   "detail": "184"
   },
   {
    "gate": "insight_concrete",
    "ok": true,
-   "detail": "Created in a backyard in Recife as a joke among friends, this syncopated urban d"
+   "detail": "Created in a Santo Amaro backyard in 2020 as a joke among friends, this syncopat"
   },
   {
    "gate": "profile_len",
    "ok": true,
-   "detail": "447"
+   "detail": "509"
   },
   {
    "gate": "profile_long_len",
    "ok": true,
-   "detail": "2075"
+   "detail": "2425"
   },
   {
    "gate": "sections_filled",
    "ok": true,
-   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,notable_figures"
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,notable_figures,regional_variants,lineage"
   },
   {
    "gate": "citations",
    "ok": true,
-   "detail": "5/5 rate=1.0"
+   "detail": "7/7 rate=1.0"
   },
   {
    "gate": "sources",
@@ -64,7 +64,7 @@
   {
    "gate": "banned_phrasing",
    "ok": true,
-   "detail": "foundational"
+   "detail": ""
   },
   {
    "gate": "ai_tells",
@@ -74,7 +74,7 @@
   {
    "gate": "no_repetition",
    "ok": true,
-   "detail": "4 paras"
+   "detail": "5 paras"
   },
   {
    "gate": "not_duplicate",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=['offering']"
+   "detail": "sacred=False cues=[] read=None"
   }
  ],
  "judge": {
@@ -98,20 +98,22 @@
   "duplicate_suspicion": null,
   "insight_ok": true,
   "album_doubt": [],
+  "adaptations_safe": true,
   "overall": 10,
   "verdict": "publish",
-  "notes": "Extremely thorough, precise, and verified against all provided evidence."
+  "notes": "Profile is exceptionally well-researched, accurate to the evidence, and meets all cultural and technical criteria."
  },
- "judge_reused": true,
+ "judge_reused": false,
  "duplicate_of": null,
  "is_sacred": false,
+ "restriction": null,
  "reasons": [
   "judge_score=10.0"
  ],
  "citation": {
-  "claims": 5,
-  "supported": 5,
+  "claims": 7,
+  "supported": 7,
   "rate": 1.0
  },
- "researched_at": "2026-10-29T02:40:47Z"
+ "researched_at": "2026-12-16T05:24:44Z"
 }

@@ -128,6 +128,22 @@
    "checked_at": "2026-11-10T19:15:46Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "Sv1pYDb2sUM",
+    "title": "Japanese traditional dance Lesson 1",
+    "channel": "Channel WA-League",
+    "level": "general",
+    "pos": 2,
+    "neg": 0,
+    "ratio": 2.0,
+    "evidence": [
+     "Thank you so much! I have learned Kimono dressing and will learn how to move graceful and dance with a fan. Thank you ❤",
+     "Thank you so much for this lesson! Amazing teacher!"
+    ],
+    "lesson_status": "in_review"
+   }
+  ],
   "related_slugs": [
    "kabuki",
    "noh"
@@ -379,7 +395,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -391,32 +407,134 @@
     "label": "posture"
    },
    {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
     "key": "rhythm",
     "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "signature_moves": "lesson",
+   "mistakes": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "Sv1pYDb2sUM",
+   "url": "https://www.youtube.com/watch?v=Sv1pYDb2sUM",
+   "title": "Japanese traditional dance Lesson 1",
+   "channel": "Channel WA-League",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "Japanese",
+   "parts": [
+    {
+     "t": "0:15",
+     "seconds": 15,
+     "segment": "intro",
+     "note": "Instructor introduces the lesson on sitting, standing, fan handling, and bowing."
+    },
+    {
+     "t": "0:32",
+     "seconds": 32,
+     "segment": "breakdown",
+     "note": "Explanation of bowing posture and placing the fan."
+    },
+    {
+     "t": "2:05",
+     "seconds": 125,
+     "segment": "breakdown",
+     "note": "Explanation and demonstration of opening the fan."
+    },
+    {
+     "t": "3:48",
+     "seconds": 228,
+     "segment": "breakdown",
+     "note": "Explanation and demonstration of putting away the fan."
+    },
+    {
+     "t": "4:30",
+     "seconds": 270,
+     "segment": "breakdown",
+     "note": "Explanation of standing up from a sitting position."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Ojigi (Bow)",
+     "description": "Bowing in a kneeling position with hands forming a triangle on the floor."
+    },
+    {
+     "name": "Osuzu (Fan handling)",
+     "description": "Opening, closing, tucking, and placing the folding fan."
+    }
+   ],
+   "cues": [
+    "三角形",
+    "受ける",
+    "伏せる",
+    "握り持ち"
+   ],
+   "images": [
+    "一指し指と親指が三角形になるように"
+   ],
+   "common_mistakes": [
+    "背中が猫背にならないように",
+    "このようなお辞儀にならないように"
+   ],
+   "teacher_style": "The instructor demonstrates posture and prop handling meticulously while explaining body alignment step-by-step. She provides both front and side view demonstrations to clarify precise positioning.",
+   "distinctive_method": "Detailed anatomical posture guidance combined with precise prop handling rules for traditional fan and kimono etiquette.",
+   "what_works": [
+    "Clear breakdown of movements from different angles",
+    "Detailed verbal description of hand and body placement"
+   ],
+   "what_hinders": [
+    "Lack of rhythmic counting or musical accompaniment"
+   ],
+   "evidence": [
+    {
+     "start_s": 32,
+     "end_s": 45,
+     "topic": "teaching",
+     "observation": "Instructor demonstrates proper sitting posture and hand placement for bowing.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact pressure distribution of knees on floor",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 211,
+     "end_s": 230,
+     "topic": "teaching",
+     "observation": "Instructor explains fan opening technique with close-up hand demonstration.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact tension in fingers",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 430,
+     "end_s": 447,
+     "topic": "teaching",
+     "observation": "Instructor shows side view of tucking the fan into the obi.",
+     "viewpoint": "side, unknown",
+     "cannot_infer": "exact depth of fan insertion",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 5,
+  "gaps": 3,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/nihon-buyo-japan.json"
  },
- "fingerprint": "4e7fd615658b124d",
- "updated": "2026-12-15"
+ "fingerprint": "79d4897d96bd3157",
+ "updated": "2026-12-16"
 }

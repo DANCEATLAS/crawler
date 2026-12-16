@@ -2,9 +2,9 @@
  "slug": "country-swing-dance",
  "name": "Country Swing",
  "pack_version": "e2",
- "built_at": "2026-12-15T05:37:38Z",
- "researched_at": "2026-10-28T16:24:58Z",
- "qc_score": 9.0,
+ "built_at": "2026-12-16T07:15:26Z",
+ "researched_at": "2026-12-16T05:30:20Z",
+ "qc_score": 9.3,
  "status": "draft",
  "release_status": "not_validated",
  "sacred": false,
@@ -45,7 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes",
+   "persona": "Social dance instructor",
    "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
   },
   "pronunciation": [
@@ -60,7 +60,7 @@
     "title": "Cold open",
     "duration_s": 35,
     "narration": [
-     "Unlike the traveling Two-Step, Country Swing is a stationary, rotational dance designed for crowded bars, where simple footwork allows for complex, acrobatic 'lifts'.",
+     "The Barroom Swing with Gravity-Defying Lifts",
      "This is Country Swing. 20th to 21st century."
     ],
     "on_screen": [
@@ -74,9 +74,7 @@
     "title": "Where and when",
     "duration_s": 70,
     "narration": [
-     "Country Swing's movements originate from mainstream swing dancing, specifically the Jitterbug and East Coast Swing.",
-     "It evolved as a country-style adaptation of these forms, tailored for the music and social environments of Western-themed venues.",
-     "While it shares a name with the Western Swing music genre, the dance is a specific stylistic branch that prioritizes stationary rotation over the traveling patterns seen in other country dances."
+     "Country Swing movements originate from swing dancing and the Jitterbug tradition."
     ],
     "on_screen": [
      "Map: United States · North America",
@@ -89,12 +87,11 @@
     "title": "When it is danced",
     "duration_s": 60,
     "narration": [
-     "It is a social, recreational dance used for entertainment and partner interaction.",
-     "It serves as a high-energy alternative to the more structured Two-Step, allowing for greater individual expression through acrobatic moves.",
+     "It functions as a popular social partner dance connected to viral phenomena and club nightlife.",
      "Today it is a living tradition."
     ],
     "on_screen": [
-     "Footage — MISSING (use images)"
+     "Footage: DANCING WITH THE LOCAL STARS - Gwen Chambers & Armando Aseneta: Country Swing - May 2024 - WHHITV (https://archive.org/details/whhisc-DANCING_WITH_THE_LOCAL_STARS_Gwen_Chambers_Armando_Aseneta_-_Country_Swing_May_2024_WHHITV)"
     ],
     "music": "underscore"
    },
@@ -103,26 +100,22 @@
     "title": "Watch it",
     "duration_s": 75,
     "narration": [
-     "The dance is performed in a small, stationary space.",
-     "The footwork is a simplified 'quick, quick, slow' pattern.",
-     "It is a rotational dance where partners move around a central axis rather than traveling across the floor."
+     "It is a stationary, rotational partner dance performed in a small space using a quick, quick, slow footwork pattern and improvisational lifts.",
+     "Watch for Lifts."
     ],
     "on_screen": [
      "Hero video full screen, 30–45 s (rP7vsrc5o8g)",
-     "Signature moves — MISSING"
+     "Captions name each signature move as it appears",
+     "Formation: stationary, rotational partner dance in a small space"
     ],
-    "music": "diegetic (the video's own sound), underscore under narration",
-    "needs": [
-     "signature_moves"
-    ]
+    "music": "diegetic (the video's own sound), underscore under narration"
    },
    {
     "code": "music",
     "title": "Listen",
     "duration_s": 70,
     "narration": [
-     "The dance is primarily performed to Western swing music, though it is adaptable to various country-western genres.",
-     "The rhythm typically supports the 'quick, quick, slow' stepping pattern."
+     "It is danced mostly, but not exclusively, to Western swing music."
     ],
     "on_screen": [
      "Instrument names on screen as each is mentioned",
@@ -140,9 +133,7 @@
     "title": "The costume and the setting",
     "duration_s": 60,
     "narration": [
-     "Country Swing is most commonly found in bars, clubs, and social dance halls.",
-     "The setting is often crowded, which dictates the dance's compact, stationary nature.",
-     "Attire is generally casual country-western wear, suitable for the physical demands of lifts and fast rotations."
+     "It is danced in small, often crowded spaces such as bars and clubs."
     ],
     "on_screen": [
      "Images — MISSING",
@@ -158,7 +149,7 @@
     "title": "The people",
     "duration_s": 60,
     "narration": [
-     "Derived from Jitterbug and East Coast Swing; distinct from Country Two-Step."
+     "Derived from swing dancing, Jitterbug, East Coast Swing, and Western swing."
     ],
     "on_screen": [
      "Names on screen as they are spoken"
@@ -172,23 +163,24 @@
     "code": "family",
     "title": "Family tree",
     "duration_s": 40,
-    "narration": [],
-    "on_screen": [
-     "Connections — MISSING"
+    "narration": [
+     "Country Swing is parent of Jitterbug: Country Swing uses the same body movements as the Jitterbug.",
+     "Country Swing is parent of East Coast Swing: Derived from East Coast Swing via a four-step version.",
+     "Country Swing is sibling of Two-Step: Shares similarity in country settings but contrasts as a stationary rather than traveling dance."
     ],
-    "music": "underscore",
-    "needs": [
-     "connections"
-    ]
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
    },
    {
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
     "narration": [
-     "Before we go, one step. Step quickly with the first foot",
-     "Step quickly with the second foot",
-     "Count it: 1-2-3-4.",
+     "Before we go, one step. Quick step",
+     "Quick step",
+     "Count it: 1-2.",
      "Chapter 1 takes it slowly from here."
     ],
     "on_screen": [
@@ -202,6 +194,7 @@
     "title": "Until next time",
     "duration_s": 25,
     "narration": [
+     "Discover how Country Swing replaces complex footwork with stationary turns and high-flying partner lifts.",
      "Sources: 3 references are listed with the profile."
     ],
     "on_screen": [
@@ -216,17 +209,17 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "the first steps of Country Swing",
-   "level": null,
+   "goal": "Master the footwork rhythm",
+   "level": "Basic",
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: the first steps of Country Swing.",
-      "Level: beginner. ",
-      "Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes"
+      "Chapter 1 — First steps. Today: Master the footwork rhythm.",
+      "Level: Basic. Difficulty of the dance overall: intermediate.",
+      "Your instructor: Social dance instructor"
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -251,7 +244,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: 1-2-3-4.",
+      "Count: 1-2.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -269,15 +262,16 @@
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Step quickly with the first foot",
-      "Step 2: Step quickly with the second foot"
+      "Step 1: Quick step",
+      "Step 2: Quick step",
+      "Drill: Practice quick, quick, slow timing in place"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4",
+     "counts": "1-2",
      "repetitions": 3
     },
     {
@@ -285,14 +279,13 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Take a slow, stabilizing step",
-      "Step 4: Rotate around a central axis with your partner"
+      "Step 3: Slow step"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4",
+     "counts": "1-2",
      "repetitions": 3
     },
     {
@@ -315,9 +308,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
+      "Teachers of this dance warn against: dropping the hand instead of keeping it connected",
       "Teachers of this dance warn against: being too rigid or super floppy in connection",
-      "Teachers of this dance warn against: throwing partner out instead of keeping them close",
-      "Teachers of this dance warn against: straightening the bottom leg during the dip"
+      "Teachers of this dance warn against: throwing partner out instead of keeping them close"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -331,7 +324,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: 1-2-3-4.",
+      "Count-in: 1-2.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -345,8 +338,8 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: the first steps of Country Swing.",
-      "It is a social, recreational dance used for entertainment and partner interaction.",
+      "You can now: Master the footwork rhythm.",
+      "It functions as a popular social partner dance connected to viral phenomena and club nightlife.",
       "Next: Chapter 2."
      ],
      "on_screen": [
@@ -369,8 +362,8 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Country Swing.",
-      "Level: intermediate. ",
-      "Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes"
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: Social dance instructor"
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -395,7 +388,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: 1-2-3-4.",
+      "Count: 1-2.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -413,15 +406,15 @@
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Step quickly with the first foot",
-      "Step 2: Step quickly with the second foot"
+      "Step 1: Quick step",
+      "Step 2: Quick step"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4",
+     "counts": "1-2",
      "repetitions": 3
     },
     {
@@ -429,14 +422,15 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Take a slow, stabilizing step",
-      "Step 4: Rotate around a central axis with your partner"
+      "Step 3: Slow step",
+      "Lifts: Movements where the partner is lifted into the air"
      ],
      "on_screen": [
-      "Instructor front and back view; slow, then half tempo"
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4",
+     "counts": "1-2",
      "repetitions": 3
     },
     {
@@ -459,9 +453,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
+      "Teachers of this dance warn against: dropping the hand instead of keeping it connected",
       "Teachers of this dance warn against: being too rigid or super floppy in connection",
-      "Teachers of this dance warn against: throwing partner out instead of keeping them close",
-      "Teachers of this dance warn against: straightening the bottom leg during the dip"
+      "Teachers of this dance warn against: throwing partner out instead of keeping them close"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -475,8 +469,8 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: 1-2-3-4.",
-      "Full tempo, the whole sequence, twice."
+      "Count-in: 1-2.",
+      "Full tempo, the whole sequence, twice. Formation: stationary, rotational partner dance in a small space"
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
@@ -512,8 +506,8 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Country Swing.",
-      "Level: advanced. ",
-      "Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes"
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: Social dance instructor"
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -538,7 +532,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: 1-2-3-4.",
+      "Count: 1-2.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -556,31 +550,31 @@
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Take a slow, stabilizing step",
-      "Step 2: Rotate around a central axis with your partner"
+      "Step 1: Quick step",
+      "Step 2: Slow step"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4",
+     "counts": "1-2",
      "repetitions": 3
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [],
+     "narration": [
+      "Lifts: Movements where the partner is lifted into the air"
+     ],
      "on_screen": [
-      "Instructor front and back view; slow, then half tempo"
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4",
-     "repetitions": 3,
-     "needs": [
-      "signature moves"
-     ]
+     "counts": "1-2",
+     "repetitions": 3
     },
     {
      "code": "combine",
@@ -602,9 +596,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
+      "Teachers of this dance warn against: dropping the hand instead of keeping it connected",
       "Teachers of this dance warn against: being too rigid or super floppy in connection",
-      "Teachers of this dance warn against: throwing partner out instead of keeping them close",
-      "Teachers of this dance warn against: straightening the bottom leg during the dip"
+      "Teachers of this dance warn against: throwing partner out instead of keeping them close"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -618,8 +612,8 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: 1-2-3-4.",
-      "Full tempo, the whole sequence, twice."
+      "Count-in: 1-2.",
+      "Full tempo, the whole sequence, twice. Formation: stationary, rotational partner dance in a small space"
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
@@ -633,7 +627,7 @@
      "duration_s": 40,
      "narration": [
       "You can now: the dancing it fully of Country Swing.",
-      "Derived from Jitterbug and East Coast Swing; distinct from Country Two-Step.",
+      "Derived from swing dancing, Jitterbug, East Coast Swing, and Western swing.",
       "You know the dance. Go and dance it with people."
      ],
      "on_screen": [
@@ -655,10 +649,13 @@
   "instruments": [],
   "vocal_style": null,
   "musical_form": null,
-  "mood": [],
+  "mood": [
+   "energetic",
+   "social"
+  ],
   "sound_description": null,
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Country Swing (United States). New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Country Swing (United States). Mood: energetic, social. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -700,7 +697,7 @@
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
    "restricted_attire": false,
-   "from_sources": "Country Swing is most commonly found in bars, clubs, and social dance halls. The setting is often crowded, which dictates the dance's compact, stationary nature. Attire is generally casual country-western wear, suitable for the physical demands of lifts and fast rotations.",
+   "from_sources": "It is danced in small, often crowded spaces such as bars and clubs.",
    "reference_images": [],
    "care": [
     "every element traceable to the costume notes or a licensed image; nothing added for effect",
@@ -710,10 +707,29 @@
    ]
   },
   "images": [],
-  "footage": [],
-  "motifs": [],
-  "costume_notes": "Country Swing is most commonly found in bars, clubs, and social dance halls. The setting is often crowded, which dictates the dance's compact, stationary nature. Attire is generally casual country-western wear, suitable for the physical demands of lifts and fast rotations.",
-  "setting_notes": "It is a social, recreational dance used for entertainment and partner interaction. It serves as a high-energy alternative to the more structured Two-Step, allowing for greater individual expression through acrobatic moves.",
+  "footage": [
+   {
+    "title": "DANCING WITH THE LOCAL STARS - Gwen Chambers & Armando Aseneta: Country Swing - May 2024 - WHHITV",
+    "url": "https://archive.org/details/whhisc-DANCING_WITH_THE_LOCAL_STARS_Gwen_Chambers_Armando_Aseneta_-_Country_Swing_May_2024_WHHITV",
+    "year": 2024,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Wiley Hicks Partner Dancing The Country Way Volume 2",
+    "url": "https://archive.org/details/wiley-hicks-partner-dancing-the-country-way-volume-2",
+    "year": 1993,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Crowded bar floor",
+   "Rotational partner turn",
+   "Partner lift"
+  ],
+  "costume_notes": "It is danced in small, often crowded spaces such as bars and clubs.",
+  "setting_notes": "It functions as a popular social partner dance connected to viral phenomena and club nightlife.",
   "map": {
    "country": "United States",
    "region": "North America",
@@ -728,7 +744,7 @@
  "teaching_formula": {
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
-  "counting": "1-2-3-4",
+  "counting": "1-2",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
    "views used by most teachers: front",
@@ -736,19 +752,19 @@
    "repetitions per step: about 3"
   ],
   "cues": [
-   "tuck your elbows into your sides",
-   "keep your partner close to you",
-   "step to the left",
    "keep this hand connected",
    "bring this hand across your face",
    "pull her straight forward",
-   "catch her hips"
+   "catch her hips",
+   "tuck your elbows into your sides",
+   "keep your partner close to you",
+   "step to the left"
   ],
   "common_mistakes": [
+   "dropping the hand instead of keeping it connected",
    "being too rigid or super floppy in connection",
    "throwing partner out instead of keeping them close",
-   "straightening the bottom leg during the dip",
-   "dropping the hand instead of keeping it connected"
+   "straightening the bottom leg during the dip"
   ],
   "segment_order": [
    "intro",
@@ -757,6 +773,16 @@
    "full_demo"
   ],
   "steps_as_taught": [
+   {
+    "name": "Move #1",
+    "counts": "1-2",
+    "description": "A variation of the back slide where the lead keeps the hand connected and creates a window."
+   },
+   {
+    "name": "Move #2",
+    "counts": "1-2",
+    "description": "A move that builds on the back slide, involving a hand-shake grip and a straight-line pull."
+   },
    {
     "name": "The Basic Step",
     "counts": "1-2",
@@ -776,16 +802,6 @@
     "name": "Slow Dancing",
     "counts": "1-2-3-4",
     "description": "Quarter turns and rock steps in a casual slow embrace."
-   },
-   {
-    "name": "Move #1",
-    "counts": "1-2",
-    "description": "A variation of the back slide where the lead keeps the hand connected and creates a window."
-   },
-   {
-    "name": "Move #2",
-    "counts": "1-2",
-    "description": "A move that builds on the back slide, involving a hand-shake grip and a straight-line pull."
    }
   ]
  },
@@ -795,20 +811,17 @@
   "instruments",
   "a verified recording to listen to",
   "licensed images (3 needed)",
-  "licensed reference footage",
   "posture, arms and hands",
-  "signature moves",
-  "notable figures",
-  "two or more connections"
+  "notable figures"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Country_Swing_(dance)",
   "https://www.wikidata.org/wiki/Q139913079",
   "https://de.wikipedia.org/wiki/Country_Swing"
  ],
- "claims_verified": 5,
- "claims": 5,
+ "claims_verified": 6,
+ "claims": 6,
  "polished": false,
- "input_fingerprint": "a36eb29e32d7ba5369623d9cc6bbb53cc118ba325e3c8045ee7b38ba51490c5a",
+ "input_fingerprint": "bdd4e8adc13078e89570293e22ac862f24957cad943b514d9d7cc15b2eee5771",
  "hero_checked": "pass"
 }

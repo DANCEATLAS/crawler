@@ -1,8 +1,8 @@
 # Kachchhi Ghodi dance — episode pack
 
-*Status: draft · built 2026-12-15 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; notable figures; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic Rajasthani folk master guiding students through both theatrical prop work and precise group geometry.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Riders of Rajasthan: The Mock Horse Dancers of Shekhawati
 NARRATION: This is Kachchhi Ghodi dance. Traditional / Historical origin.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (dKvnOzu_xwA)
 ON SCREEN: Title card: Kachchhi Ghodi dance · India · Traditional / Historical origin
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: Performers step inside a novelty horse frame secured around the waist
 NARRATION: In group formations, dancers stand on opposite sides holding swords and run back and forth quickly.
 NARRATION: When viewed from above, this rapid back-and-forth movement creates the visual illusion of flowers opening and closing.
 NARRATION: Watch for Opening flower formation.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (dKvnOzu_xwA)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Opposite rows of dancers running back and forth in coordinated lines
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -317,7 +317,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'dKvnOzu_xwA', 'checked_by_vision_model': True, 'title': 'kachhi ghodi dance//कच्छी घोड़ी शानदार डांस/Rajasthani Kacchi Ghodi Dance'}
 Images: 2 licensed — Kumarrajendran at en.wikipedia / Wikimedia Commons / Public domain (Public domain); shankar s. from sharjah, united arab emirates / Wikimedia Commons / CC BY 2.0 (CC BY 2.0)
 Footage: MISSING
 Motifs: Shisha mirror-work twinkling on brightly colored costume fabric, Overhead camera view of opposing lines creating an opening flower motif, Ghungroo bells jingling around ankles during fast footwork
@@ -327,9 +327,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 326 tutorial(s) of the folk-circle family studied · videos studied: 326
+Source: 339 tutorial(s) of the folk-circle family studied · videos studied: 339
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; hop back; 1 2 3 4 5 6; let's go; putar; un dos tres; hajmo zajedno; don't forget to breathe
+Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; let's go; step kick step kick; putar; hop back; un dos tres; 1 2 3 4 5 6; step together step
 
 Sources (2): https://en.wikipedia.org/wiki/Kachchhi_Ghodi_dance; https://www.wikidata.org/wiki/Q19800918

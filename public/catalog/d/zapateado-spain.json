@@ -329,13 +329,9 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 10,
+  "have": 12,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "posture",
     "label": "posture"
@@ -345,20 +341,147 @@
     "label": "arms and hands"
    },
    {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
   }
  },
  "lessons": [
+  {
+   "youtube_id": "FlphNPEp1Nk",
+   "url": "https://www.youtube.com/watch?v=FlphNPEp1Nk",
+   "title": "Tabla de zapateado - Iniciación - TUTORIALES FLAMENCO",
+   "channel": "Estudio Flamenco Sevilla",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "intro",
+     "note": "Introduction to basic zapateado techniques"
+    },
+    {
+     "t": "0:20",
+     "seconds": 20,
+     "segment": "breakdown",
+     "note": "Explanation of knee flexion and weight placement on the ball of the foot"
+    },
+    {
+     "t": "0:51",
+     "seconds": 51,
+     "segment": "breakdown",
+     "note": "Demonstration of single strikes (golpe)"
+    },
+    {
+     "t": "2:29",
+     "seconds": 149,
+     "segment": "breakdown",
+     "note": "Demonstration of the ball of the foot strike (planta)"
+    },
+    {
+     "t": "3:58",
+     "seconds": 238,
+     "segment": "breakdown",
+     "note": "Combining planta, tacón, tacón"
+    },
+    {
+     "t": "4:24",
+     "seconds": 264,
+     "segment": "breakdown",
+     "note": "Golpe, tacón, tacón sequence"
+    },
+    {
+     "t": "5:00",
+     "seconds": 300,
+     "segment": "follow_along",
+     "note": "Practicing the full sequence of basic strikes"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Golpe",
+     "counts": "1",
+     "description": "Full foot strike on the floor"
+    },
+    {
+     "name": "Planta",
+     "counts": "1",
+     "description": "Strike with the ball of the foot"
+    },
+    {
+     "name": "Tacón",
+     "counts": "1",
+     "description": "Heel strike"
+    }
+   ],
+   "cues": [
+    "Hay que pisar con todo el pie",
+    "Trabajar de cintura para abajo",
+    "Planta, tacón y tacón"
+   ],
+   "images": [
+    "Como si quisiéramos darnos una patadita en el culo"
+   ],
+   "common_mistakes": [
+    "Bouncing the upper body instead of keeping movement from the waist down",
+    "Shifting weight incorrectly on strike sequences"
+   ],
+   "safety": [
+    "Mantener las rodillas un poco flexionadas"
+   ],
+   "teacher_style": "The teacher is encouraging and methodical, explaining foundational footwork with clear demonstrations. She breaks down each zapateado technique slowly before combining them into routines.",
+   "distinctive_method": "Isolating upper body movement by emphasizing that all action comes from the waist down during footwork practice.",
+   "what_works": [
+    "Slow breakdown of each individual foot sound",
+    "Side angle views to check leg and knee position"
+   ],
+   "what_hinders": [
+    "No background music to practice timing against"
+   ],
+   "evidence": [
+    {
+     "start_s": 24,
+     "end_s": 44,
+     "topic": "movement",
+     "observation": "Teacher stands sideways showing knee flexion and weight distribution on the balls of the feet",
+     "viewpoint": "side",
+     "cannot_infer": "exact weight pressure distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 51,
+     "end_s": 65,
+     "topic": "movement",
+     "observation": "Teacher demonstrates lifting the leg upward and striking the floor with the entire foot",
+     "viewpoint": "side",
+     "cannot_infer": "exact muscle tension in the standing leg",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 110,
+     "end_s": 120,
+     "topic": "teaching",
+     "observation": "Teacher demonstrates repetitive golpe strikes facing the front mirror",
+     "viewpoint": "front",
+     "cannot_infer": "acoustic quality of the floor",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "MNhax1i24Wg",
    "url": "https://www.youtube.com/watch?v=MNhax1i24Wg",
@@ -454,6 +577,6 @@
   "polished": false,
   "file": "episodes/zapateado-spain.json"
  },
- "fingerprint": "f90c904a127948ea",
- "updated": "2026-12-15"
+ "fingerprint": "566930556e810899",
+ "updated": "2026-12-16"
 }

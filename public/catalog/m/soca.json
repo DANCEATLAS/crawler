@@ -5,15 +5,19 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 2,
-  "one_witness": 12,
-  "missing": 15
+  "held": 9,
+  "one_witness": 13,
+  "missing": 7
  },
- "a_first_piece_could_be_asked_for": false,
+ "a_first_piece_could_be_asked_for": true,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "held",
+   "value": "Soca",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "performers whom MusicBrainz users tag with it"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -39,16 +43,19 @@
  },
  "time": {
   "tempo": {
-   "state": "one witness",
+   "state": "held",
    "value": "its music runs at 110-163",
    "witnesses": [
-    "the dance's research"
+    "the dance's research",
+    "a measure of Last Drop, Kevin Lyttle"
    ],
    "beats_a_minute": [
     110,
     163
    ],
-   "measured": [],
+   "measured": [
+    107.0
+   ],
    "say_otherwise": 0
   },
   "meter": {
@@ -63,7 +70,8 @@
    "value": "teachers count it aloud to two, four or eight",
    "witnesses": [
     "the teacher Bizzy Boom, in a filmed lesson",
-    "the teacher Zaiah Arts, in a filmed lesson"
+    "the teacher Zaiah Arts, in a filmed lesson",
+    "the teacher and8 Fitness, in a filmed lesson"
    ],
    "count": 8,
    "say_otherwise": 0
@@ -88,6 +96,12 @@
      "lesson": "C9-xOePvqlY"
     },
     {
+     "step": "Jumping Jack Reach",
+     "counts": "5-6-7-8",
+     "teacher": "and8 Fitness",
+     "lesson": "FR9-E9ZGNf8"
+    },
+    {
      "step": "wine",
      "counts": "1-2-3-4",
      "teacher": "Zaiah Arts",
@@ -96,11 +110,19 @@
    ],
    "witnesses": [
     "the teacher Bizzy Boom, in a filmed lesson",
-    "the teacher Zaiah Arts, in a filmed lesson"
+    "the teacher Zaiah Arts, in a filmed lesson",
+    "the teacher and8 Fitness, in a filmed lesson"
    ]
   },
   "beat_grids": {
-   "state": "missing"
+   "state": "one witness",
+   "value": 1,
+   "witnesses": [
+    "a measure of the sound of 1 recordings by 1 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "c237e254-2912-42bd-9e47-7fa10ee99876"
+   ]
   }
  },
  "sound": {
@@ -126,7 +148,17 @@
    ]
   },
   "key_and_mode": {
-   "state": "missing"
+   "state": "one witness",
+   "value": {
+    "major": 0,
+    "minor": 1,
+    "keys": {
+     "F minor": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 1 recordings (AcousticBrainz)"
+   ]
   },
   "harmony": {
    "state": "missing"
@@ -144,21 +176,231 @@
    ]
   },
   "length": {
-   "state": "missing"
+   "state": "one witness",
+   "value": {
+    "shortest": 201,
+    "middle": 201,
+    "longest": 201
+   },
+   "witnesses": [
+    "the length of 1 real recordings"
+   ]
   }
  },
  "canon": {
   "songs": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Turn Me On",
+     "by": "Kevin Lyttle",
+     "year": "2003",
+     "wikidata": "Q7883601",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Soca Dance",
+     "by": "Charles D. Lewis",
+     "year": "1990",
+     "wikidata": "Q7550259",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Last Drop",
+     "by": "Kevin Lyttle",
+     "year": "2004",
+     "wikidata": "Q18922786",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Tempted to Touch",
+     "by": "Rupee",
+     "year": "2004",
+     "wikidata": "Q7699051",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Iron Love",
+     "by": "Nailah Blackman",
+     "year": "2019",
+     "wikidata": "Q125145394",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
   },
   "performers": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "name": "Alison Hinds",
+     "musicbrainz": "4b03d5b0-e5e7-4ce8-9fbb-e09fc17f45f6",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Bunji Garlin",
+     "musicbrainz": "41efa16f-03e8-4a59-b925-6c6685ad148f",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Kevin Lyttle",
+     "musicbrainz": "94cb9444-aa8e-43cf-9816-839d90023a44",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Machel Montano",
+     "musicbrainz": "cf5ffa07-4fb4-47a1-9d61-8721ae9af576",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Nailah Blackman",
+     "musicbrainz": "8a3a6fd2-7601-44ac-a716-69c55101b4b0",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Rupee",
+     "musicbrainz": "72cbb076-2053-4649-ba52-eb4fe8826dd0",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "J Prince",
+     "musicbrainz": "05c36395-70f0-4d59-a6d7-6dd7a0af90f2",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Mical Teja",
+     "musicbrainz": "532514f5-74c3-4403-81d7-d34d467edfc4",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Patrice Roberts",
+     "musicbrainz": "52774301-185b-41e0-bcea-f7057278f266",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Aldo Ranks",
+     "musicbrainz": "8a398d05-ac52-4ab7-a912-c4572866364a",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Alyssa Joseph",
+     "musicbrainz": "bdb770da-ac7d-4e77-b033-c9b92afe3ce9",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Ayanah Gordon‐Wallace",
+     "musicbrainz": "12c6c395-8355-4754-883d-de9a4a68203b",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Baron",
+     "musicbrainz": "c5e14063-36b2-4099-a535-4b5e1749822d",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Biggie Irie",
+     "musicbrainz": "22a2f902-2fd1-468f-81a8-122a2376b294",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Blazer Dan",
+     "musicbrainz": "6992b3ef-d9c7-4cf4-9a91-ba457769c149",
+     "made_a_work_filed_under_the_style": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
   },
   "albums": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Kevin Lyttle",
+     "by": "Kevin Lyttle",
+     "year": "2004",
+     "wikidata": "Q3195745",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Fyah",
+     "by": "Kevin Lyttle",
+     "year": "2008",
+     "wikidata": "Q3755349",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Album 34",
+     "by": "Machel Montano",
+     "year": "2010",
+     "wikidata": "Q16241940",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Flame on",
+     "by": "Machel Montano",
+     "year": "2008",
+     "wikidata": "Q5457173",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Soca Queen",
+     "by": "Alison Hinds",
+     "year": "2007",
+     "wikidata": "Q7550261",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz",
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "The Book of Angels",
+     "by": "Machel Montano",
+     "year": "2007",
+     "wikidata": "Q4942994",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Global",
+     "by": "Bunji Garlin",
+     "year": "2007",
+     "wikidata": "Q5570068",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
   },
   "recordings": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
      "title": "Indrani",
@@ -173,10 +415,46 @@
      "musicbrainz": "5504f9af-0a88-4e24-868e-168b05fb5be9",
      "named_by": "the dance's research",
      "the_name_stands_in_a_checked_source": false
+    },
+    {
+     "title": "Turn Me On",
+     "performer": "Kevin Lyttle",
+     "musicbrainz": "7b452be8-7455-4ebe-bd59-ba86b8c753c0",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Soca Dance",
+     "performer": "Charles D. Lewis",
+     "musicbrainz": "6e28a1a9-c890-4bff-9eb6-1860d16e2d35",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Last Drop",
+     "performer": "Kevin Lyttle",
+     "musicbrainz": "c237e254-2912-42bd-9e47-7fa10ee99876",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Tempted to Touch",
+     "performer": "Rupee",
+     "musicbrainz": "e72d3086-af45-4658-b066-c392667ce364",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Iron Love",
+     "performer": "Nailah Blackman & Laventille Rhythm Section",
+     "musicbrainz": "fc6c78d0-6079-4940-932e-339a6cb4ef25",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
     }
    ],
    "witnesses": [
-    "MusicBrainz, where each was found"
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
    ]
   },
   "free_recordings": {
@@ -188,6 +466,10 @@
   "calls": {
    "state": "one witness",
    "value": [
+    {
+     "call": "Have fun",
+     "teachers": 1
+    },
     {
      "call": "Jump on it",
      "teachers": 1
@@ -213,13 +495,23 @@
    "state": "missing"
   },
   "what_goes_wrong_with_the_music": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "says": "Start out too fast",
+     "teacher": "and8 Fitness"
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   }
  },
  "judgement": {
   "by_measure": {
-   "state": "one witness",
+   "state": "held",
    "value": [
+    "its tempo lies in the span the style holds",
     "it is counted as teachers count the dance"
    ],
    "witnesses": [
@@ -237,5 +529,5 @@
   "the_tradition_is_named": "Trinidad and Tobago, Caribbean",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-14"
+ "updated": "2026-12-16"
 }

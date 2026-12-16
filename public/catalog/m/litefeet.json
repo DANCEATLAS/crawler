@@ -5,9 +5,9 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 1,
+  "held": 2,
   "one_witness": 9,
-  "missing": 19
+  "missing": 18
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -55,12 +55,13 @@
    "state": "missing"
   },
   "counted": {
-   "state": "one witness",
-   "value": "teachers count it aloud to three or six",
+   "state": "held",
+   "value": "teachers count it aloud to two, four or eight",
    "witnesses": [
-    "the teacher Step x Step Dance, in a filmed lesson"
+    "the teacher Litefeetjones, in a filmed lesson",
+    "the teacher ワンムーブチャンネル, in a filmed lesson"
    ],
-   "count": 3,
+   "count": 8,
    "say_otherwise": 1
   },
   "rhythm_cell": {
@@ -95,15 +96,28 @@
      "lesson": "TfL6ZcpVc9s"
     },
     {
-     "step": "Lock In",
-     "counts": "1-2-3",
-     "teacher": "Step x Step Dance",
-     "lesson": "r_Iw6hLlPBs"
+     "step": "Step 1",
+     "counts": "5-6-7-8-and-1-2-3-4",
+     "teacher": "ワンムーブチャンネル",
+     "lesson": "b4rFubN9xcY"
+    },
+    {
+     "step": "Step 2",
+     "counts": "1-2-3-4",
+     "teacher": "ワンムーブチャンネル",
+     "lesson": "b4rFubN9xcY"
+    },
+    {
+     "step": "Step 3",
+     "counts": "1-2-3-4-5-6-7-8",
+     "teacher": "ワンムーブチャンネル",
+     "lesson": "b4rFubN9xcY"
     }
    ],
    "witnesses": [
     "the teacher Litefeetjones, in a filmed lesson",
-    "the teacher Step x Step Dance, in a filmed lesson"
+    "the teacher Step x Step Dance, in a filmed lesson",
+    "the teacher ワンムーブチャンネル, in a filmed lesson"
    ]
   },
   "beat_grids": {
@@ -187,6 +201,26 @@
     {
      "call": "tell a friend",
      "teachers": 1
+    },
+    {
+     "call": "つま先かかとを使ってキュッ!としてもいいと思います",
+     "teachers": 1
+    },
+    {
+     "call": "ジャンプして空中でタッチするイメージ",
+     "teachers": 1
+    },
+    {
+     "call": "両手を前!!軸足を後ろに下げ、右足を前に出す",
+     "teachers": 1
+    },
+    {
+     "call": "両手を開き、左足を上げる",
+     "teachers": 1
+    },
+    {
+     "call": "体をしっかり倒し、思いっきりそる",
+     "teachers": 1
     }
    ],
    "witnesses": [
@@ -202,7 +236,13 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
   },
   "by_those_who_know": {
    "state": "missing"
@@ -215,5 +255,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-16"
 }

@@ -1,8 +1,8 @@
 # Gujō Odori — episode pack
 
-*Status: draft · built 2026-12-15 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed reference footage; posture, arms and hands; notable figures; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed reference footage; posture, arms and hands; notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A local Gujō resident who emphasizes that 'there is no audience, only dancers.'
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Town That Never Sleeps: 32 Nights of Gujō Odori
 NARRATION: This is Gujō Odori. 17th century (1624–1644) to present.
-ON SCREEN: Hero video, first 10 seconds (sw2bBbEf2ok)
+ON SCREEN: Hero video, first 10 seconds (qbUZUpUJ_EM)
 ON SCREEN: Title card: Gujō Odori · Japan · 17th century (1624–1644) to present
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: Dancers move in a circular motion around a center stage.
 NARRATION: The tradition includes 10 different kinds of dances.
 NARRATION: All are traditional Japanese line dances.
 NARRATION: Watch for Kawasaki, Harukoma, Matsusaka.
-ON SCREEN: Hero video full screen, 30–45 s (sw2bBbEf2ok)
+ON SCREEN: Hero video full screen, 30–45 s (qbUZUpUJ_EM)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Circular motion around a center stage in the streets
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -140,6 +140,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: upper and lower body movements becoming uncoordinated
 NARRATION: Teachers of this dance warn against: moving in the wrong direction
+NARRATION: Teachers of this dance warn against: moving the hands too much
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the rhythmic arm gestures of 'Kawasaki' while seated in a circle. · For children: Follow-the-leader in a circle, mimicking the horse-riding movements of 'Harukoma'.
 MUSIC: silence
@@ -208,6 +209,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: upper and lower body movements becoming uncoordinated
 NARRATION: Teachers of this dance warn against: moving in the wrong direction
+NARRATION: Teachers of this dance warn against: moving the hands too much
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the rhythmic arm gestures of 'Kawasaki' while seated in a circle. · For children: Follow-the-leader in a circle, mimicking the horse-riding movements of 'Harukoma'.
 MUSIC: silence
@@ -275,6 +277,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: upper and lower body movements becoming uncoordinated
 NARRATION: Teachers of this dance warn against: moving in the wrong direction
+NARRATION: Teachers of this dance warn against: moving the hands too much
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the rhythmic arm gestures of 'Kawasaki' while seated in a circle. · For children: Follow-the-leader in a circle, mimicking the horse-riding movements of 'Harukoma'.
 MUSIC: silence
@@ -308,7 +311,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The dance takes place in the streets of the Gujō Hachiman district in Gujō, Gifu. It is a summer festival where participants typically wear traditional summer attire. The setting is outdoors, utilizing the public streets as a communal dance floor.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'sw2bBbEf2ok', 'checked_by_vision_model': False, 'title': 'Nishimonai Bon Odori: Music and Dance for the Spirits of the Departed | Nippon.com: Japan in Video'}
+Hero video: {'youtube_id': 'qbUZUpUJ_EM', 'checked_by_vision_model': True, 'title': '郡上徹夜踊り「春駒」濡れた夜の幻想 Harukoma, Gujo odori'}
 Images: 5 licensed — 丸山徹 / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Jialiang Gao www.peace-on-earth.org / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); tsuda / Wikimedia Commons / CC BY-SA 2.0 (CC BY-SA 2.0); 郡上市観光課 / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); 丸山徹（虹博）http://kantan-blog.net/city/snap007/ / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: MISSING
 Motifs: Wooden geta sandals striking stone streets, The central wooden yagura stage illuminated by lanterns, A sea of yukata-clad dancers moving in a perfect circle, The narrow, historic waterways of Gujō Hachiman
@@ -318,10 +321,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4
 Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: 1-2-3-4; yamamiraki; chon-chon
-Common mistakes the studied teachers name: upper and lower body movements becoming uncoordinated; moving in the wrong direction
+Cues: 1-2-3-4; yamamiraki; chon-chon; migi hidari migi hidari
+Common mistakes the studied teachers name: upper and lower body movements becoming uncoordinated; moving in the wrong direction; moving the hands too much
 
 Sources (2): https://en.wikipedia.org/wiki/Guj%C5%8D_Odori; https://www.wikidata.org/wiki/Q6430768

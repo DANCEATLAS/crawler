@@ -1,0 +1,227 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "merengue",
+ "name": "Merengue",
+ "on_the_starting_line": true,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 0,
+  "one_witness": 13,
+  "missing": 16
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "missing",
+   "the_catalogues_were_asked": false
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "Dominican Republic, Caribbean",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "A relentless, driving percussive churn powered by the scraping bite of the metal güira and the woody slap-and-thud of the tambora drum. Piercing, rapid-fire runs of the diatonic accordion or punchy brass horn lines soar overhead, alternating between lyrical couplets and hard-driving call-and-response syncopations.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "one witness",
+   "value": "its music runs at 120-180 bpm",
+   "witnesses": [
+    "the dance's research"
+   ],
+   "beats_a_minute": [
+    120,
+    180
+   ],
+   "measured": [],
+   "say_otherwise": 0
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "2/4",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Kennedy Center Education Digital Learning, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "Straight marching pulse on every beat, quintillo five-hit syncopation on tambora, scraping downbeats with 'and-a' subdivisions on güira",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Basic Merengue Steps",
+     "counts": "5-6-7-8",
+     "teacher": "Kennedy Center Education Digital Learning",
+     "lesson": "daaHi0jtHlw"
+    },
+    {
+     "step": "Basic Turn",
+     "counts": "5-6-7-8",
+     "teacher": "Kennedy Center Education Digital Learning",
+     "lesson": "daaHi0jtHlw"
+    }
+   ],
+   "witnesses": [
+    "the teacher Kennedy Center Education Digital Learning, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "missing"
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "Diatonic accordion",
+    "Tambora (two-headed drum)",
+    "Güira (metal scraper)",
+    "Saxophone",
+    "Bass guitar",
+    "Brass section (trumpet, trombone)",
+    "Piano"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "High-energy, playful, conversational call-and-response with décima or copla verses, witty commentary, and rhythmic jaleo vocal shouts",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "missing"
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "Two-part structure: a melodic verse section (often preceded by a paseo) transitioning into an up-tempo, improvisational jaleo (mambo) section",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "missing"
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "one witness",
+   "value": [
+    {
+     "title": "Ojalá que llueva café",
+     "performer": "Juan Luis Guerra",
+     "musicbrainz": "23b89788-485a-4573-a325-ea7cab6f7634",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    },
+    {
+     "title": "Suavemente",
+     "performer": "Elvis Crespo",
+     "musicbrainz": "75f0ca93-a12c-492f-827b-597c11454760",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 0
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "drag your feet",
+     "teachers": 1
+    },
+    {
+     "call": "keep elbows down",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "missing"
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "Dominican Republic, Caribbean",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-16"
+}

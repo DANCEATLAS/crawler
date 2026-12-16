@@ -1,13 +1,92 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex styling",
+          "Long durations"
+        ],
+        "counts": "1, 2, 3, 4",
+        "duration_minutes": "3",
+        "game_version": "The 'Follow the Kehagia' game where children mimic the lead dancer's proud walk."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid turns",
+          "Sudden weight shifts"
+        ],
+        "counts": "1, 2, 3, 4",
+        "seated_version": "Perform the 4-count rhythm with foot taps while seated, using arm gestures to mimic the 'proud' posture.",
+        "standing_version": "Perform the circle walk at a reduced pace with a handhold for balance if needed.",
+        "tempo_and_range": "Slower tempo; smaller steps to maintain balance."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Free hold; arms may be slightly raised or held naturally at the sides",
+      "difficulty": "beginner",
+      "footwork": "Walking steps that stay close to the ground, reflecting a steady gait",
+      "formation_and_space": "Open circle moving counter-clockwise",
+      "hips_and_torso": "Stable torso with minimal hip sway",
+      "levels_and_jumps": "Low levels; no significant jumps",
+      "partnering": "None; individual expression within the circle",
+      "posture": "Upright and proud (perifanos), with a slight tension in the torso",
+      "signature_moves": [
+        {
+          "description": "A proud, deliberate step-close-step sequence that defines the dance's pace.",
+          "name": "The Kehagia Stride"
+        }
+      ],
+      "tempo_feel": "Deliberate and grounded",
+      "what_to_avoid": "Avoid overly bouncy steps or excessive arm swinging which detracts from the 'proud' character."
+    },
+    "music_profile": {
+      "instruments": [
+        "Violin",
+        "Lute",
+        "Guitar",
+        "Pithkiavli"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "Proud",
+        "Pastoral",
+        "Steady",
+        "Communal"
+      ],
+      "musical_form": "Strophic song with repeating melody",
+      "reference_recordings": [
+        {
+          "artist": "Traditional",
+          "title": "Vre Kehagia Perifane"
+        }
+      ],
+      "rhythm_pattern": "Steady, walking-paced syrtos rhythm",
+      "sound_description": "A driving 4/4 rhythm led by a melodic violin, accompanied by the rhythmic strumming of a lute. The vocals are central, delivering the story of the Kehagia.",
+      "tempo_bpm": "100",
+      "vocal_style": "Narrative, clear, and assertive"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step forward with the right foot",
+        "Bring the left foot to meet the right",
+        "Step forward with the right foot again",
+        "Lift or touch the left foot slightly",
+        "Step back or side with the left foot to reset the weight"
+      ],
+      "formation": "Open circle with free handhold",
+      "level_notes": "The basic step is accessible to beginners, but the 'proud' posture and specific Lemnian styling require observation of local dancers.",
+      "rhythm": "2/4 or 4/4 meter"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "05d9de181fe123667cd15fb8b89f07df80c7b58d4806e31725ff011dbed42ca9",
+  "fingerprint": "6db6858f22c65593fa6ea79d347bdcc5358e1a311b846306ad20a7b1b4f79d9e",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +94,6 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +110,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific footwork counts and weight shifts for the Kechagiadikos as performed by Lemnian locals? Evidence needed: https://www.wikidata.org/wiki/Q16897878"
     ]
   },
   "id": "atlas:kechagiadikos",
@@ -45,8 +122,18 @@
   ],
   "music_options": [],
   "name": "Kechagiadikos",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "fadaba31691b4706",
+      "next_evidence": "https://www.wikidata.org/wiki/Q16897878",
+      "question": "What are the specific footwork counts and weight shifts for the Kechagiadikos as performed by Lemnian locals?",
+      "source": "https://www.wikidata.org/wiki/Q16897878",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current description of 'walking steps' is too generic for high-fidelity interactive teaching."
+    }
+  ],
+  "research_file": "research_results/kechagiadikos.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +144,7 @@
   },
   "slug": "kechagiadikos",
   "sources": [
-    "https://en.wikipedia.org/wiki/Kechagiadikos",
-    "Source: Kechagiadikos on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Kechagiadikos"
+    "https://www.wikidata.org/wiki/Q16897878"
   ],
   "state": "researching",
   "video_evidence": []

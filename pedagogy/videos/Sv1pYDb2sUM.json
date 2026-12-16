@@ -1,0 +1,147 @@
+{
+ "youtube_id": "Sv1pYDb2sUM",
+ "slug": "nihon-buyo-japan",
+ "dance": "Nihon Buyo",
+ "title": "Japanese traditional dance Lesson 1",
+ "channel": "Channel WA-League",
+ "viewer_ratio": 2.0,
+ "analysed_at": "2026-12-16T06:57:24Z",
+ "url": "https://www.youtube.com/watch?v=Sv1pYDb2sUM",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor demonstrates posture and prop handling meticulously while explaining body alignment step-by-step. She provides both front and side view demonstrations to clarify precise positioning.",
+  "language": "Japanese",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:15",
+    "segment": "intro",
+    "note": "Instructor introduces the lesson on sitting, standing, fan handling, and bowing."
+   },
+   {
+    "t": "0:32",
+    "segment": "breakdown",
+    "note": "Explanation of bowing posture and placing the fan."
+   },
+   {
+    "t": "2:05",
+    "segment": "breakdown",
+    "note": "Explanation and demonstration of opening the fan."
+   },
+   {
+    "t": "3:48",
+    "segment": "breakdown",
+    "note": "Explanation and demonstration of putting away the fan."
+   },
+   {
+    "t": "4:30",
+    "segment": "breakdown",
+    "note": "Explanation of standing up from a sitting position."
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [
+   "三角形",
+   "受ける",
+   "伏せる",
+   "握り持ち"
+  ],
+  "metaphors": [
+   "一指し指と親指が三角形になるように"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "side"
+   ],
+   "tempo_progression": [
+    "slow"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "背中が猫背にならないように",
+   "このようなお辞儀にならないように"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Ojigi (Bow)",
+    "counts": "",
+    "description": "Bowing in a kneeling position with hands forming a triangle on the floor."
+   },
+   {
+    "name": "Osuzu (Fan handling)",
+    "counts": "",
+    "description": "Opening, closing, tucking, and placing the folding fan."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear breakdown of movements from different angles",
+    "Detailed verbal description of hand and body placement"
+   ],
+   "what_hinders": [
+    "Lack of rhythmic counting or musical accompaniment"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:32",
+    "text": "まずおじぎをする際には綺麗に正面向きに向いて正座をします。"
+   },
+   {
+    "t": "2:11",
+    "text": "扇子を開くときはまず右の親指で上の親骨を前に押し出すよう"
+   },
+   {
+    "t": "3:04",
+    "text": "扇子を開いた扇子まず持ち方です。"
+   },
+   {
+    "t": "6:14",
+    "text": "いっぺんに立つとグラつきますのでまず横から見ていただきますが"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 32,
+    "end_s": 45,
+    "topic": "teaching",
+    "observation": "Instructor demonstrates proper sitting posture and hand placement for bowing.",
+    "viewpoint": "front, unknown",
+    "cannot_infer": "exact pressure distribution of knees on floor",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 211,
+    "end_s": 230,
+    "topic": "teaching",
+    "observation": "Instructor explains fan opening technique with close-up hand demonstration.",
+    "viewpoint": "front, unknown",
+    "cannot_infer": "exact tension in fingers",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 430,
+    "end_s": 447,
+    "topic": "teaching",
+    "observation": "Instructor shows side view of tucking the fan into the obi.",
+    "viewpoint": "side, unknown",
+    "cannot_infer": "exact depth of fan insertion",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Detailed anatomical posture guidance combined with precise prop handling rules for traditional fan and kimono etiquette."
+ },
+ "attempts": 1
+}

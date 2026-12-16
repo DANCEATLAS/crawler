@@ -2,7 +2,7 @@
  "slug": "tandok-dance",
  "name": "Tandok dance",
  "pack_version": "e2",
- "built_at": "2026-12-15T07:52:15Z",
+ "built_at": "2026-12-16T07:15:27Z",
  "researched_at": "2026-11-11T17:42:07Z",
  "qc_score": 9.45,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Tandok dance. Traditional."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (oMcdDmmYzb4)",
      "Title card: Tandok dance · Indonesia · Traditional"
     ],
     "music": "theme (30 s)"
@@ -106,7 +106,7 @@
      "Watch for Rice gathering gesture, Tor Tor movement."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (oMcdDmmYzb4)",
      "Captions name each signature move as it appears",
      "Formation: Dancers form a formation with the tandok in the middle."
     ],
@@ -312,9 +312,11 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: the teacher corrects the students' hand movements to be stronger"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available",
+      "Side-by-side: source-supported correction",
       "Options card: Seated or supported option: Focus on the hand and arm gestures of the rice-gathering motion while seated. · For children: A game where children practice the 'gathering' motion to collect toy rice or props."
      ],
      "music": "silence",
@@ -322,10 +324,7 @@
       "Seated or supported option: Focus on the hand and arm gestures of the rice-gathering motion while seated.",
       "For children: A game where children practice the 'gathering' motion to collect toy rice or props."
      ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -460,9 +459,11 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: the teacher corrects the students' hand movements to be stronger"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available",
+      "Side-by-side: source-supported correction",
       "Options card: Seated or supported option: Focus on the hand and arm gestures of the rice-gathering motion while seated. · For children: A game where children practice the 'gathering' motion to collect toy rice or props."
      ],
      "music": "silence",
@@ -470,10 +471,7 @@
       "Seated or supported option: Focus on the hand and arm gestures of the rice-gathering motion while seated.",
       "For children: A game where children practice the 'gathering' motion to collect toy rice or props."
      ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -606,9 +604,11 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: the teacher corrects the students' hand movements to be stronger"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available",
+      "Side-by-side: source-supported correction",
       "Options card: Seated or supported option: Focus on the hand and arm gestures of the rice-gathering motion while seated. · For children: A game where children practice the 'gathering' motion to collect toy rice or props."
      ],
      "music": "silence",
@@ -616,10 +616,7 @@
       "Seated or supported option: Focus on the hand and arm gestures of the rice-gathering motion while seated.",
       "For children: A game where children practice the 'gathering' motion to collect toy rice or props."
      ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -707,7 +704,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "oMcdDmmYzb4",
+   "checked_by_vision_model": true,
+   "title": "Tari Tandok (Sumatra Utara)"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -803,8 +804,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "the teacher does not use a verbal counting scheme, relying i",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -812,14 +813,17 @@
    "tempo progression: full"
   ],
   "cues": [
-   "say the count before the move",
-   "name the body part, then the direction",
-   "one correction at a time"
+   "tangan dikuatkan",
+   "tangan diayun",
+   "tangan diayun ke depan"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "the teacher corrects the students' hand movements to be stronger"
+  ],
   "segment_order": [
    "intro",
    "breakdown",
+   "follow_along",
    "full_demo"
   ],
   "steps_as_taught": [
@@ -837,6 +841,16 @@
     "name": "Tandok handling",
     "counts": "",
     "description": "Using the tandok as a prop, moving it from the head to the hands and back."
+   },
+   {
+    "name": "Hand movement",
+    "counts": "1-2-3-4",
+    "description": "A rhythmic hand gesture mimicking the gathering of rice."
+   },
+   {
+    "name": "Walking with tandok",
+    "counts": "1-2-3-4",
+    "description": "Walking while balancing or holding the tandok container."
    }
   ]
  },
@@ -844,11 +858,9 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
   "licensed reference footage",
   "notable figures",
-  "two or more connections",
-  "what to avoid / common mistakes"
+  "two or more connections"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Tandok_dance",
@@ -857,6 +869,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "4fc9f0c7bbee97ce083f7d8201d3d08b5648907f52e12996259de98e681eacce",
- "hero_checked": null
+ "input_fingerprint": "f8f31b76242631acaa19e075acfeed466b19b24254e22f03e6d82d16536d0bd6",
+ "hero_checked": "pass"
 }

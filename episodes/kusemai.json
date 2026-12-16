@@ -2,7 +2,7 @@
  "slug": "kusemai",
  "name": "Kusemai",
  "pack_version": "e2",
- "built_at": "2026-12-15T07:52:14Z",
+ "built_at": "2026-12-16T07:15:26Z",
  "researched_at": "2026-11-24T21:13:50Z",
  "qc_score": 9.25,
  "status": "draft",
@@ -66,7 +66,7 @@
      "This is Kusemai. 14th-16th century."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (FTJii6yAlck)",
      "Title card: Kusemai · Japan · 14th-16th century"
     ],
     "music": "theme (30 s)"
@@ -105,7 +105,7 @@
     "duration_s": 75,
     "narration": [],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (FTJii6yAlck)",
      "Signature moves — MISSING"
     ],
     "music": "diegetic (the video's own sound), underscore under narration",
@@ -690,7 +690,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "FTJii6yAlck",
+   "checked_by_vision_model": false,
+   "title": "Kusemai Kata dihalaman Rumahku"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -725,8 +729,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "71 tutorial(s) of the ritual-sacred family studied",
-  "videos_studied": 71,
+  "source": "73 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 73,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -736,17 +740,17 @@
   ],
   "cues": [
    "deong-ttakki-deongtta-eolssu",
-   "uno dos",
    "1-2-3-4",
-   "call out strongly to your boys",
-   "count four times slap",
-   "show your muscles eyeball your foe",
-   "stretch one and two",
-   "lift three and four",
-   "shift your weight",
-   "tap body weight tap",
-   "keep it really basic",
-   "lift two three hop"
+   "uno dos",
+   "dong-gi-dong",
+   "dong-dong-dong",
+   "dong-ta-dong",
+   "loosen those hips",
+   "connect with the earth",
+   "knees have to be bent",
+   "arms and your hands are free",
+   "satu dua tiga empat",
+   "always smile"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -766,7 +770,7 @@
   "meter",
   "instruments",
   "a verified recording to listen to",
-  "a hero video",
+  "the hero video's vision check",
   "licensed images (3 needed)",
   "licensed reference footage",
   "posture, arms and hands",
@@ -783,6 +787,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "ccf273b31bf6960a30e6d4b987fa00f49d340c4e0dd820154897d66eb023ecd3",
- "hero_checked": null
+ "input_fingerprint": "417e708b9286055662a83f975fc13d838be28dd73e9c9e685646f278a11c3974",
+ "hero_checked": "fail"
 }

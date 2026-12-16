@@ -549,28 +549,144 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
   }
  },
  "lessons": [
+  {
+   "youtube_id": "GSe-m4L7hvQ",
+   "url": "https://www.youtube.com/watch?v=GSe-m4L7hvQ",
+   "title": "TUTORIAL TARI JAIPONG MOJANG PRIANGAN PART 1 || 10 MENIT AUTO BISA!!",
+   "channel": "Nira Andari",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "Indonesian",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Greeting and introduction to the tutorial"
+    },
+    {
+     "t": "0:38",
+     "seconds": 38,
+     "segment": "breakdown",
+     "note": "Orientation of right and left sides"
+    },
+    {
+     "t": "0:50",
+     "seconds": 50,
+     "segment": "breakdown",
+     "note": "Step 1 breakdown: head, hands, and feet"
+    },
+    {
+     "t": "1:56",
+     "seconds": 116,
+     "segment": "breakdown",
+     "note": "Step 2 breakdown: hand push and alternating steps"
+    },
+    {
+     "t": "4:52",
+     "seconds": 292,
+     "segment": "breakdown",
+     "note": "Step 3 breakdown: diagonal steps and arm swings"
+    },
+    {
+     "t": "6:13",
+     "seconds": 373,
+     "segment": "breakdown",
+     "note": "Step 4 breakdown: crouching posture and hip sway"
+    },
+    {
+     "t": "6:41",
+     "seconds": 401,
+     "segment": "breakdown",
+     "note": "Step 5 breakdown: sweeping arms and shoulder shimmies"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Step 1",
+     "counts": "1-8",
+     "description": "Head dips and sways combined with arm waves and back-and-forth foot taps."
+    },
+    {
+     "name": "Step 2",
+     "counts": "1-8",
+     "description": "Arm pushes and alternating front step touches with head turns."
+    },
+    {
+     "name": "Step 3",
+     "counts": "1-8",
+     "description": "Side steps with arm crossings and leg lifts with arm swings."
+    },
+    {
+     "name": "Step 4",
+     "counts": "1-8",
+     "description": "Crouching stance with hip sways and arm flourishes."
+    },
+    {
+     "name": "Step 5",
+     "counts": "1-8",
+     "description": "Extended arm sweeps, shoulder shimmies, and leg lifts."
+    }
+   ],
+   "cues": [
+    "Lakukan dengan tempo yang cepat",
+    "Yuk kita coba",
+    "Sekali lagi ya",
+    "Gabungkan dengan gerak-gerak sebelumnya"
+   ],
+   "teacher_style": "The teacher breaks down choreography step-by-step, isolating upper and lower body movements before combining them. She demonstrates at varying tempos and encourages learners with enthusiastic verbal prompts.",
+   "distinctive_method": "Isolating upper body gestures and footwork independently before synchronizing them into a full count phrase.",
+   "what_works": [
+    "Isolating upper and lower body before combining them",
+    "Counting aloud consistently",
+    "Repeating each section multiple times"
+   ],
+   "what_hinders": [
+    "Lacks verbal explanation of footwork weight shifts"
+   ],
+   "evidence": [
+    {
+     "start_s": 50,
+     "end_s": 60,
+     "topic": "teaching",
+     "observation": "Teacher demonstrates head movement in place while facing forward",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "exact neck tension",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 116,
+     "end_s": 131,
+     "topic": "movement",
+     "observation": "Teacher demonstrates foot tapping and stepping pattern",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "R8Ju_tm530w",
    "url": "https://www.youtube.com/watch?v=R8Ju_tm530w",
@@ -710,6 +826,6 @@
   "polished": false,
   "file": "episodes/jaipongan.json"
  },
- "fingerprint": "49166b0570362f36",
- "updated": "2026-12-15"
+ "fingerprint": "212b49061a2c9981",
+ "updated": "2026-12-16"
 }

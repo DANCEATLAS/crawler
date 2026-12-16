@@ -2,7 +2,7 @@
  "slug": "akiu-no-taue-odori",
  "name": "Akiu no Taue Odori",
  "pack_version": "e2",
- "built_at": "2026-12-15T07:52:14Z",
+ "built_at": "2026-12-16T07:15:26Z",
  "researched_at": "2026-12-15T06:55:54Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Akiu no Taue Odori. 17th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (xQQ-gDRcBf8)",
      "Title card: Akiu no Taue Odori · Japan · 17th century to present"
     ],
     "music": "theme (30 s)"
@@ -110,7 +110,7 @@
      "Watch for Taue simulation."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (xQQ-gDRcBf8)",
      "Captions name each signature move as it appears",
      "Formation: Dancers align themselves in one or two rows"
     ],
@@ -726,7 +726,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "xQQ-gDRcBf8",
+   "checked_by_vision_model": true,
+   "title": "Akiu no Taue Odori"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -773,8 +777,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "326 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 326,
+  "source": "339 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 339,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -788,13 +792,13 @@
    "1 2 3 4",
    "1-2-3-4-5-6-7-8",
    "5-6-7-8",
-   "hop back",
-   "1 2 3 4 5 6",
    "let's go",
+   "step kick step kick",
    "putar",
+   "hop back",
    "un dos tres",
-   "hajmo zajedno",
-   "don't forget to breathe"
+   "1 2 3 4 5 6",
+   "step together step"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -813,7 +817,6 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "two or more connections",
@@ -828,6 +831,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "35761cd7db87cfd02f52adb4b3e0e43fffd293031a223941f42d46ac691acc6c",
- "hero_checked": null
+ "input_fingerprint": "95d06286ac96249e32488deda1a8cbf27b867d7fd5c12352410482366a28a0c7",
+ "hero_checked": "pass"
 }

@@ -33,6 +33,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Loulouvikos",
   "wikidata_qid": "Q6689630",
   "unesco": false,
+  "hero_video_youtube_id": "R3cV1KE_gAA",
+  "video_stack": [
+   {
+    "youtube_id": "R3cV1KE_gAA",
+    "role": "hero",
+    "title": "Λουλουβίκος_Loulouvikos .m4v",
+    "channel": "Panayiotis Theodorou",
+    "hd": false
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -46,6 +56,14 @@
   "profile_long": "The Loulouvikos originates from Megara Attikis, a coastal town in Greece with a deep history of maritime culture and distinct local traditions. It is specifically categorized as a male dance, traditionally performed by the men of the community during the Apokries, or Greek Carnival season. This timing places the dance within a festive, often irreverent context where physical prowess and communal bonding are celebrated before the solemnity of Lent. The name of the dance is derived from the accompanying song, which addresses 'Loulouvikos'—widely understood by local tradition to be the name of a ship. The lyrics function as a plea, asking the vessel to return the young men it carried away from the village, reflecting the historical reality of maritime departure and the impact of the sea on Megaran families.\n\nIn terms of structure, the dance begins with a movement pattern similar to the 'Sta Tria' (In Three) style, a common Greek folk dance form. This initial phase establishes a rhythmic circle, allowing the participants to synchronize their steps to the melody. However, the Loulouvikos distinguishes itself during the chorus of the song. At this point, the dancers transition from walking steps into a demanding series of squats. Dancers move around the circle while maintaining these deep knee bends, sometimes performing up to 20 squats in a single sequence. This requires significant leg strength and stamina, turning the dance into a display of physical endurance that mirrors the rugged nature of life at sea.\n\nThe music and instruments for Loulouvikos are typical of the Attica region, though the sources focus primarily on the specific song of the same name. The song provides the structural cues for the dancers, signaling the shift from the walking 'Sta Tria' steps to the athletic squatting sections. The mood is described as playful, fitting its carnival setting, despite the underlying theme of the lyrics regarding the loss of the village's youth. The interaction between the vocal melody and the dancers' movements creates a call-and-response dynamic where the physical exertion of the men answers the lyrical pleas of the song.\n\nThe setting for the Loulouvikos is usually the public squares or communal gathering spaces of Megara during the pre-Lenten festivities. There is no specific sacred restriction mentioned, as it is a secular folk dance, but its performance is tied to the specific seasonal calendar of the Apokries. The dance often concludes with a competitive element. As the song reaches its end, the formal circle formation may break apart. The men engage in a playful pushing match, testing each other's balance to see who will 'fall' first. This final act of physical competition reinforces the dance's role as a rite of masculine strength and camaraderie within the Megaran community.",
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-16T06:00:18Z",
+   "soft_fail": [
+    "hd"
+   ]
+  },
   "related_slugs": [
    "syrtos"
   ]
@@ -238,7 +256,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 9,
   "of": 15,
   "missing": [
    {
@@ -258,10 +276,6 @@
     "label": "the instruments and what the music sounds like"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    },
@@ -275,11 +289,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 9,
+  "gaps": 8,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/loulouvikos.json"
  },
- "fingerprint": "1c30583c8c75e733",
- "updated": "2026-11-24"
+ "fingerprint": "7b95b3617799c03e",
+ "updated": "2026-12-16"
 }

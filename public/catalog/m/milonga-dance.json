@@ -5,9 +5,9 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 2,
-  "one_witness": 9,
-  "missing": 18
+  "held": 4,
+  "one_witness": 8,
+  "missing": 17
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -53,10 +53,11 @@
    ]
   },
   "counted": {
-   "state": "one witness",
+   "state": "held",
    "value": "teachers count it aloud to two, four or eight",
    "witnesses": [
-    "the teacher Los Rosales Tango, in a filmed lesson"
+    "the teacher Los Rosales Tango, in a filmed lesson",
+    "the teacher MIRIAM LEONARDO Tango, in a filmed lesson"
    ],
    "count": 4,
    "say_otherwise": 0
@@ -72,8 +73,26 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
+    {
+     "step": "Corrida",
+     "counts": "1 and 2",
+     "teacher": "MIRIAM LEONARDO Tango",
+     "lesson": "46YPFDSpzwc"
+    },
+    {
+     "step": "Rebotes with Cruzada",
+     "counts": "quick-quick-slow",
+     "teacher": "MIRIAM LEONARDO Tango",
+     "lesson": "46YPFDSpzwc"
+    },
+    {
+     "step": "Borracho Step",
+     "counts": "quick-quick-slow",
+     "teacher": "MIRIAM LEONARDO Tango",
+     "lesson": "46YPFDSpzwc"
+    },
     {
      "step": "Salida con avance",
      "counts": "1-2-3-4",
@@ -88,7 +107,8 @@
     }
    ],
    "witnesses": [
-    "the teacher Los Rosales Tango, in a filmed lesson"
+    "the teacher Los Rosales Tango, in a filmed lesson",
+    "the teacher MIRIAM LEONARDO Tango, in a filmed lesson"
    ]
   },
   "beat_grids": {
@@ -188,11 +208,23 @@
    "state": "one witness",
    "value": [
     {
+     "call": "Borracho step",
+     "teachers": 1
+    },
+    {
+     "call": "Corrida",
+     "teachers": 1
+    },
+    {
      "call": "Eje centralizado",
      "teachers": 1
     },
     {
      "call": "Espacio libre",
+     "teachers": 1
+    },
+    {
+     "call": "Rebotes with Cruzada",
      "teachers": 1
     }
    ],
@@ -209,7 +241,13 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
   },
   "by_those_who_know": {
    "state": "missing"
@@ -222,5 +260,5 @@
   "the_tradition_is_named": "Argentina, South America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-16"
 }

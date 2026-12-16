@@ -2,7 +2,7 @@
  "slug": "limbo-dance",
  "name": "Limbo (dance)",
  "pack_version": "e2",
- "built_at": "2026-12-15T05:37:38Z",
+ "built_at": "2026-12-16T07:15:26Z",
  "researched_at": "2026-12-08T21:59:06Z",
  "qc_score": 9.5,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Limbo (dance). mid-to-late 19th century."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (8T5DqYGHD6g)",
      "Title card: Limbo (dance) · Trinidad and Tobago · mid-to-late 19th century"
     ],
     "music": "theme (30 s)"
@@ -108,7 +108,7 @@
      "Watch for Limbo Arch."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (8T5DqYGHD6g)",
      "Captions name each signature move as it appears",
      "Formation: Single-file approach along a linear path passing directly beneath a horizontal bar."
     ],
@@ -710,7 +710,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "8T5DqYGHD6g",
+   "checked_by_vision_model": false,
+   "title": "Limbo By Daddy Yankee Zumba Choreo"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -790,8 +794,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "326 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 326,
+  "source": "339 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 339,
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -805,13 +809,13 @@
    "1 2 3 4",
    "1-2-3-4-5-6-7-8",
    "5-6-7-8",
-   "hop back",
-   "1 2 3 4 5 6",
    "let's go",
+   "step kick step kick",
    "putar",
+   "hop back",
    "un dos tres",
-   "hajmo zajedno",
-   "don't forget to breathe"
+   "1 2 3 4 5 6",
+   "step together step"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -827,7 +831,7 @@
   "steps_as_taught": []
  },
  "gaps": [
-  "a hero video"
+  "the hero video's vision check"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Limbo_(dance)",
@@ -840,6 +844,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "fadf31e9f96b550cb1e237b21dcd8259e6f3a991a1c7364911bb9abda81f046c",
- "hero_checked": null
+ "input_fingerprint": "1af2c494bfb42692a38df985288f8d40955098412eeb42808484f253b1dbf8b1",
+ "hero_checked": "fail"
 }

@@ -1,79 +1,86 @@
 # Baalan Dance — episode pack
 
-*Status: withheld-chapters · built 2026-12-15 · judge 9.45 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-16 · judge 9.45 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; signature moves; notable figures; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
-**Say it:** Baalan Dance, Balan Dance, Balan Naach
+**Instructor:** A respected elder from the Brahmin or Chhetri community who emphasizes the spiritual joy of the dance.
+**Say it:** Baalan Dance, Balan Naach, Balan Dance
 
 ## Episode 1 · Meet Baalan Dance · 8 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: Derived from concepts of divine childhood, Nepal's Baalan dance translates epics like the Ramayana into spontaneous village performances anchored by the khaijadi drum.
+NARRATION: The Dancing Epics of Nepal
 NARRATION: This is Baalan Dance. Traditional.
 ON SCREEN: Hero video, first 10 seconds (b2ViY5UIpKo)
 ON SCREEN: Title card: Baalan Dance · Nepal · Traditional
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
-NARRATION: The term 'Balan' stems from the Sanskrit word 'Balak' and Nepali 'Bala' meaning child, combined with 'Aayan' to suggest 'Balayan'—narratives of divine childhood.
-NARRATION: The tradition developed within Nepal's Brahmin and Chhetri communities as a dramatic medium to enact stories from epics like the Ramayana and Mahabharata, serving as a source of joy and spiritual reflection.
+NARRATION: The term Baalan is derived from the Sanskrit word 'Balak,' meaning child, and is linguistically linked to 'Bala' (childhood) and 'Aayan' (journey or story), similar to the structure of the word 'Ramayan.' It is traditionally practiced by the Brahmin and Chhetri (Kshatriya) communities of Nepal.
+NARRATION: The dance is viewed as a form of joy or pleasure specifically valued in old age, though it depicts the stories of divine figures.
 ON SCREEN: Map: Nepal · South Asia
 ON SCREEN: Image — MISSING
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
-NARRATION: Baalan is performed during holy days such as Ekadashi, Chandi Purnima, and Balachaturdashi, as well as ceremonies like Satyanarayan Puja and Bhagwat Puran.
-NARRATION: It acts as both an act of religious worship and a spontaneous social activity enjoyed during periods of rest from work.
+NARRATION: Baalan is performed as a religious offering and a means of cultural preservation.
+NARRATION: Key occasions include Ekadashi, Chandi Purnima, and Balachaturdashi.
+NARRATION: It is also central to specific pujas like the Satyanarayan Puja.
 NARRATION: Today it is a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-NARRATION: Danced in group formations, participants move in rhythmic alignment while singing devotional songs.
-NARRATION: Dancers enact dramatic roles from religious epics, using representative props and expressive gestures.
-NARRATION: A beginner begins by matching simple step patterns to the pulse of the khaijadi drum while joining the vocal chorus.
+NARRATION: The dance is performed in groups and follows a 'rhythmic order' that synchronizes with the singing of bhajans.
+NARRATION: Participants often take on theatrical roles, using specific implements or props that represent characters from Hindu epics.
+NARRATION: The movement is communal and lively, occurring both in formal religious settings and spontaneously in rural areas when people are free from work.
+NARRATION: Watch for Theatrical Reenactment.
 ON SCREEN: Hero video full screen, 30–45 s (b2ViY5UIpKo)
-ON SCREEN: Signature moves — MISSING
+ON SCREEN: Captions name each signature move as it appears
+ON SCREEN: Formation: Group performance; often spontaneous in rural areas or within religious precincts
 MUSIC: diegetic (the video's own sound), underscore under narration
-NEEDS: signature_moves
 
 ### 5. Listen (70 s) · `music`
-NARRATION: The musical core consists of devotional bhajans praising deities like Ram, Krishna, and Vishnu.
-NARRATION: Rhythmic structure is provided primarily by the khaijadi, a traditional drum, which guides both the tempo and the vocal cadence of the group.
+NARRATION: The primary musical instrument for Baalan is the khaijadi, a traditional Nepali drum that provides the rhythmic foundation.
+NARRATION: The music consists of bhajans and devotional songs dedicated to deities such as Krishna, Ram, and Vishnu.
+NARRATION: Listen for the khaijadi.
+NARRATION: The sound is dominated by the sharp, rhythmic pulse of the khaijadi drum, accompanied by communal vocal chanting of bhajans. The music follows a narrative structure, with the tempo and intensity shifting to match the dramatic beats of the epic stories being told.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
-ON SCREEN: Waveform or rhythm-pattern graphic: 
+ON SCREEN: Waveform or rhythm-pattern graphic: Rhythmic foundation provided by the khaijadi drum
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
 NEEDS: tempo, meter
 
 ### 6. The costume and the setting (60 s) · `costume`
-NARRATION: Performances occur in sacred settings like temple grounds and domestic courtyards during pujas, as well as open rural spaces.
-NARRATION: Dancers wear traditional regional dress and use specific implements corresponding to the epic characters they portray.
+NARRATION: Performances take place in various settings, ranging from rural village spaces to formal religious sites during festivals like Chandi Purnima and Balachaturdashi.
+NARRATION: It is a common feature of Satyanarayan Puja and Saptaha Puran ceremonies.
+NARRATION: While specific traditional costumes are not detailed, the sources mention the use of 'implements of the characters' from the epics, suggesting that props are used to identify the various deities and heroes being portrayed.
 ON SCREEN: Images — MISSING
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: images
 
 ### 7. The people (60 s) · `people`
-NARRATION: Maintained primarily by Brahmin and Chhetri communities in Nepal, who pass down the vocal repertoire, drumming patterns, and theatrical roles through religious gatherings and community participation.
+NARRATION: The dance is specifically associated with the Brahmin and Chhetri (Kshatriya) communities of Nepal, who have maintained the tradition as part of their folk and religious heritage.
 ON SCREEN: Names on screen as they are spoken
 MUSIC: underscore
 NEEDS: notable_figures
 
 ### 8. Family tree (40 s) · `family`
-ON SCREEN: Connections — MISSING
+NARRATION: Baalan Dance is shares music of Bhajan: Baalan dance is performed to the singing of bhajans.
+NARRATION: Baalan Dance is influence of Ramayana: The dance reenacts stories from this epic.
+ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
-NEEDS: connections
 
 ### 9. A respectful note (30 s) · `first_step`
-NARRATION: Performed as a religious offering during pujas and sacred festivals. Outsiders should observe respectfully during ritual ceremonies such as Satyanarayan Puja and avoid interrupting the devotional singing or sacred proceedings.
+NARRATION: Performed during religious ceremonies such as Satyanarayan Puja and Bhagwat Puran as a devotional offering.
 ON SCREEN: Calm wide shot, no demonstration
 MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
+NARRATION: In the villages of Nepal, the ancient stories of the Ramayana come to life through the rhythmic pulse of the khaijadi drum and the communal spirit of the Baalan dance.
 NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
@@ -82,7 +89,7 @@ MUSIC: theme (20 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Baalan Dance (Nepal). New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Baalan Dance (Nepal). Rhythm pattern: Rhythmic foundation provided by the khaijadi drum. Instruments: khaijadi. Vocal style: Group singing of bhajans and devotional songs. Form: Narrative-driven songs based on epics like the Ramayana and Mahabharata. Mood: devotional, lively, joyful, rhythmic. It should sound like this: The sound is dominated by the sharp, rhythmic pulse of the khaijadi drum, accompanied by communal vocal chanting of bhajans. The music follows a narrative structure, with the tempo and intensity shifting to match the dramatic beats of the epic stories being told. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
 Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
@@ -96,16 +103,16 @@ Care: every element traceable to the costume notes or a licensed image; nothing 
 Hero video: {'youtube_id': 'b2ViY5UIpKo', 'checked_by_vision_model': True, 'title': 'Khaijadi Bhajan | Old Nepali Balan Dance | खैजडी लोक भजन बालन नाच नारायण हरि हरि | Tasvirmanepal |'}
 Images: 0 licensed
 Footage: MISSING
-
-Costume notes: Performances occur in sacred settings like temple grounds and domestic courtyards during pujas, as well as open rural spaces. Dancers wear traditional regional dress and use specific implements corresponding to the epic characters they portray.
+Motifs: The khaijadi drum being played, Traditional props representing epic characters, Group of men dancing in a village courtyard, Religious icons during a puja ceremony
+Costume notes: Performances take place in various settings, ranging from rural village spaces to formal religious sites during festivals like Chandi Purnima and Balachaturdashi. It is a common feature of Satyanarayan Puja and Saptaha Puran ceremonies. While specific traditional costumes are not detailed, the sources mention the use of 'implements of the characters' from the epics, suggesting that props are used to identify the various deities and heroes being portrayed.
 
 Rules: Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen. No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe. Licensed images and footage are shown with their attribution and licence text.
 
 ## Teaching formula
 
-Source: 326 tutorial(s) of the folk-circle family studied · videos studied: 326
+Source: 339 tutorial(s) of the folk-circle family studied · videos studied: 339
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; hop back; 1 2 3 4 5 6; let's go; putar; un dos tres; hajmo zajedno; don't forget to breathe
+Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; let's go; step kick step kick; putar; hop back; un dos tres; 1 2 3 4 5 6; step together step
 
 Sources (2): https://en.wikipedia.org/wiki/Baalan_Dance; https://www.wikidata.org/wiki/Q136659443

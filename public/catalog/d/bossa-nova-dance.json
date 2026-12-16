@@ -38,6 +38,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Bossa_nova",
   "wikidata_qid": "Q486263",
   "unesco": false,
+  "hero_video_youtube_id": "Y-ZF89FnCkU",
+  "video_stack": [
+   {
+    "youtube_id": "Y-ZF89FnCkU",
+    "role": "hero",
+    "title": "SOUL BOSSA NOVA",
+    "channel": "Miranda Stück",
+    "hd": true
+   },
+   {
+    "youtube_id": "DWpKD4jTLFs",
+    "role": "rendition",
+    "title": "Bosa Nova line dance(Beginner/Intermediate) Phil Dennington",
+    "channel": "김기주라인댄스Linedancekijukim",
+    "hd": true
+   },
+   {
+    "youtube_id": "xfPzBIe2gRE",
+    "role": "rendition",
+    "title": "Bosa Nova Line Dance (Dance & teach / Démo & explications / French & English)",
+    "channel": "Stéphane Beauchamp",
+    "hd": true
+   },
+   {
+    "youtube_id": "RysT5PjSRjc",
+    "role": "rendition",
+    "title": "Fred Astaire and Rita Hayworth dancing on Bossa Nova Baby by Elvis Presley",
+    "channel": "DANCEwithMESocial",
+    "hd": false
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -104,6 +135,12 @@
   ],
   "movie_ready": true,
   "tradition_status": "historical",
+  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_qc": {
+   "verdict": "fail",
+   "checked_at": "2026-12-16T06:02:26Z",
+   "soft_fail": []
+  },
   "tutorials": [
    {
     "youtube_id": "7YFw6YrNCDA",
@@ -427,6 +464,6 @@
   "polished": false,
   "file": "episodes/bossa-nova-dance.json"
  },
- "fingerprint": "abac755441e1a327",
- "updated": "2026-12-12"
+ "fingerprint": "24dea9e8696456ed",
+ "updated": "2026-12-16"
 }

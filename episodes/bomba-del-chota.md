@@ -1,6 +1,6 @@
 # Bomba del Chota — episode pack
 
-*Status: draft · built 2026-12-15 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections; what to avoid / common mistakes
 
@@ -117,7 +117,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Maintain close proximity to partner (if dancing in pairs).
 NARRATION: Step 2: Engage in rhythmic hip movement.
 NARRATION: Drill: Rhythmic walking to the beat
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -185,7 +185,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Maintain close proximity to partner (if dancing in pairs).
 NARRATION: Step 2: Engage in rhythmic hip movement.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -253,7 +253,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Balance a bottle or basket on the head (advanced).
 NARRATION: Step 2: Follow the leader in a line formation (train style).
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -318,9 +318,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 2
-Cues: otra vez repito; vamos a hacerlo ms seguido; excelente
+Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 4
+Cues: otra vez repito; vamos a hacerlo ms seguido; excelente; hacia el frente; hacia atrs; media punta; caderas
 
 Sources (3): https://en.wikipedia.org/wiki/Bomba_(Ecuador); https://www.wikidata.org/wiki/Q4940448; https://es.wikipedia.org/wiki/Bomba_del_Chota

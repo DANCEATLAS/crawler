@@ -2,9 +2,9 @@
  "slug": "kamarinskaya",
  "name": "Kamarinskaya",
  "pack_version": "e2",
- "built_at": "2026-12-15T05:37:38Z",
- "researched_at": "2026-11-01T17:21:57Z",
- "qc_score": 9.3,
+ "built_at": "2026-12-16T07:15:26Z",
+ "researched_at": "2026-12-16T05:05:44Z",
+ "qc_score": 9.55,
  "status": "draft",
  "release_status": "not_validated",
  "sacred": false,
@@ -45,12 +45,13 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A musicologist or dance historian with a focus on Russian folk traditions.",
+   "persona": "An exacting Russian folk dance master and musical scholar who emphasizes both physical quadriceps endurance and musical appreciation of the naigrish form.",
    "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
   },
   "pronunciation": [
    "Kamarinskaya",
-   "Kamarinskaia"
+   "Kamarinskaïa",
+   "камаринская"
   ]
  },
  "episode_1": {
@@ -61,7 +62,7 @@
     "title": "Cold open",
     "duration_s": 35,
     "narration": [
-     "The Acorn of Russian Music",
+     "Seventy-Five Repetitions: The Dance That Built Russian Music",
      "This is Kamarinskaya. 19th century."
     ],
     "on_screen": [
@@ -75,8 +76,9 @@
     "title": "Where and when",
     "duration_s": 70,
     "narration": [
-     "Kamarinskaya originated as a traditional Russian folk dance and song.",
-     "Mikhail Glinka composed his orchestral version in 1848, which premiered in St. Petersburg on March 15, 1850, under the direction of K. N. Albrecht."
+     "Kamarinskaya is an authentic Russian folk dance and song belonging to the plyaska tradition.",
+     "The dance entered international concert history when composer Mikhail Glinka wrote his orchestral fantasy Kamarinskaya in 1848, which premiered on 15 March 1850.",
+     "Glinka took the traditional fast dance tune and paired it with a slow bridal song, 'Iz-za gor' (From beyond the mountains)."
     ],
     "on_screen": [
      "Map: Russia · Europe",
@@ -89,7 +91,9 @@
     "title": "When it is danced",
     "duration_s": 60,
     "narration": [
-     "The dance is a traditional folk form; Glinka’s orchestral interpretation uses a bridal song, 'Iz-za gor', as a contrasting theme to the dance melody."
+     "Traditionally danced at community celebrations as a vigorous display of physical endurance, Kamarinskaya carries deep national resonance.",
+     "Glinka's orchestral transcription elevated the folk dance into a foundational monument of Russian musical nationalism.",
+     "Today it is a living tradition."
     ],
     "on_screen": [
      "Footage — MISSING (use images)"
@@ -101,30 +105,32 @@
     "title": "Watch it",
     "duration_s": 75,
     "narration": [
-     "The dance is traditionally performed as a squatting dance, often referred to as a Kazatsky.",
-     "It is characterized by a quick, repetitive tune that dictates the dancer's movements, which continue in a perpetual motion fashion.",
      "Watch for Kazatsky squat."
     ],
     "on_screen": [
      "Hero video full screen, 30–45 s (93UeF2JMxYg)",
-     "Captions name each signature move as it appears"
+     "Captions name each signature move as it appears",
+     "Formation: Solo or informal group formation responding to an instrumentalist"
     ],
-    "music": "diegetic (the video's own sound), underscore under narration"
+    "music": "diegetic (the video's own sound), underscore under narration",
+    "needs": [
+     "how_it_is_danced"
+    ]
    },
    {
     "code": "music",
     "title": "Listen",
     "duration_s": 70,
     "narration": [
-     "Traditional accompaniment is provided by a fiddler, a balalaika player, or a concertina player.",
-     "The music is defined by three-bar phrase lengths and an ostinato melody.",
+     "Kamarinskaya is powered by a naigrish, a fast instrumental dance tune distinctive for its three-bar phrase lengths.",
+     "Traditional accompaniment is provided by a single fiddler, a balalaika player, or a concertina player, while modern concert arrangements feature ensembles such as a balalaika quartet.",
      "Listen for the Fiddle, Balalaika, Concertina.",
-     "A quick, driving instrumental melody characterized by a three-bar phrase structure that repeats indefinitely, creating a sense of perpetual motion."
+     "A rapid, driving instrumental melody constructed of three-bar phrases repeated in moto perpetuo fashion over balalaika, fiddle, or concertina. The music maintains a hypnotic, static harmonic foundation while varying instrumental textures and ornamentation as the dancer sustains the movement."
     ],
     "on_screen": [
      "Instrument names on screen as each is mentioned",
-     "Listen later: Kamarinskaya — Mikhail Glinka",
-     "Waveform or rhythm-pattern graphic: Three-bar phrase lengths played in moto perpetuo."
+     "Listen later: Kamarinskaya — Red Army Choir balalaika quartet",
+     "Waveform or rhythm-pattern graphic: Three-bar phrase lengths played in endless moto perpetuo variations"
     ],
     "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
     "needs": [
@@ -152,13 +158,12 @@
     "title": "The people",
     "duration_s": 60,
     "narration": [
-     "Mikhail Glinka (composer), Pyotr Ilyich Tchaikovsky (composer influenced by the work), Hector Berlioz (lauded the work), K. N. Albrecht (conductor of the premiere).",
-     "The dance is associated with the Kazatsky style, which has been linked in romantic fashion to Cossacks.",
-     "It is a type of Russian plyaska (folk dance)."
+     "Mikhail Glinka composed the landmark 1848 orchestral score.",
+     "Pyotr Ilyich Tchaikovsky drew on its compositional principles for his 1872 Second Symphony.",
+     "Kamarinskaya is classified as a subclass of the Russian plyaska."
     ],
     "on_screen": [
-     "Names on screen as they are spoken",
-     "Variant names as a small list"
+     "Names on screen as they are spoken"
     ],
     "music": "underscore"
    },
@@ -167,7 +172,7 @@
     "title": "Family tree",
     "duration_s": 40,
     "narration": [
-     "Kamarinskaya is variant of Kazatsky: A squatting dance style often performed to the Kamarinskaya tune."
+     "Kamarinskaya is parent of Russian plyaska: Kamarinskaya is classified as a specific subclass of traditional Russian plyaska dance."
     ],
     "on_screen": [
      "Graph: the connections with their relation labels"
@@ -181,24 +186,23 @@
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Squatting movements performed in rhythm with the music.",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
     "title": "Until next time",
     "duration_s": 25,
     "narration": [
-     "How a simple, repetitive folk dance became the foundation for an entire nation's symphonic identity.",
-     "Sources: 4 references are listed with the profile."
+     "Step inside the hypnotic, relentless world of Kamarinskaya, the folk squatting dance whose three-bar naigrish melody inspired Mikhail Glinka and Pyotr Ilyich Tchaikovsky to forge a national symphonic sound.",
+     "Sources: 3 references are listed with the profile."
     ],
     "on_screen": [
      "Credits: sources, image and footage licences, music provenance"
@@ -212,17 +216,17 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Understand the three-bar rhythm.",
-   "level": "Beginner",
+   "goal": "Internalize the three-bar phrase structure of the naigrish",
+   "level": "Level 1: Ear and Pulse",
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Understand the three-bar rhythm..",
-      "Level: Beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: A musicologist or dance historian with a focus on Russian folk traditions."
+      "Chapter 1 — First steps. Today: Internalize the three-bar phrase structure of the naigrish.",
+      "Level: Level 1: Ear and Pulse. Difficulty of the dance overall: advanced.",
+      "Your instructor: An exacting Russian folk dance master and musical scholar who emphasizes both physical quadriceps endurance and musical appreciation of the naigrish form."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -248,7 +252,7 @@
      "duration_s": 60,
      "narration": [
       "Count: .",
-      "Rhythm pattern: Three-bar phrase lengths played in moto perpetuo..",
+      "Rhythm pattern: Three-bar phrase lengths played in endless moto perpetuo variations.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -266,8 +270,7 @@
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Squatting movements performed in rhythm with the music.",
-      "Drill: Clapping the three-bar phrase."
+      "Drill: Clap the downbeat of each measure across three-bar cycles"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -275,13 +278,18 @@
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [],
+     "narration": [
+      "Drill: Track the beginning of each repeating melodic loop without losing the underlying pulse"
+     ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
@@ -299,7 +307,8 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Shift body weight in place across the three-bar phrase without descending"
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -313,10 +322,14 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Perform rhythmic foot taps and knee lifts from a stable chair, marking each measure of the three-bar phrase without squatting. · For children: Play an endurance freeze game: children dance in a low crouch as long as the balalaika naigrish plays, freezing the instant the music pauses."
      ],
      "music": "silence",
-     "options": [],
+     "options": [
+      "Seated or supported option: Perform rhythmic foot taps and knee lifts from a stable chair, marking each measure of the three-bar phrase without squatting.",
+      "For children: Play an endurance freeze game: children dance in a low crouch as long as the balalaika naigrish plays, freezing the instant the music pauses."
+     ],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -341,8 +354,8 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Understand the three-bar rhythm..",
-      "The dance is a traditional folk form; Glinka’s orchestral interpretation uses a bridal song, 'Iz-za gor', as a contrasting theme to the dance melody.",
+      "You can now: Internalize the three-bar phrase structure of the naigrish.",
+      "Traditionally danced at community celebrations as a vigorous display of physical endurance, Kamarinskaya carries deep national resonance.",
       "Next: Chapter 2."
      ],
      "on_screen": [
@@ -356,17 +369,17 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "the building the dance of Kamarinskaya",
-   "level": null,
+   "goal": "Condition the legs for low-level Kazatsky movements",
+   "level": "Level 2: Squat Transitions",
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: the building the dance of Kamarinskaya.",
-      "Level: intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: A musicologist or dance historian with a focus on Russian folk traditions."
+      "Chapter 2 — Building the dance. Today: Condition the legs for low-level Kazatsky movements.",
+      "Level: Level 2: Squat Transitions. Difficulty of the dance overall: advanced.",
+      "Your instructor: An exacting Russian folk dance master and musical scholar who emphasizes both physical quadriceps endurance and musical appreciation of the naigrish form."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -392,7 +405,7 @@
      "duration_s": 60,
      "narration": [
       "Count: .",
-      "Rhythm pattern: Three-bar phrase lengths played in moto perpetuo..",
+      "Rhythm pattern: Three-bar phrase lengths played in endless moto perpetuo variations.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -410,7 +423,7 @@
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Squatting movements performed in rhythm with the music."
+      "Drill: Lower into a supported squat and hold for one three-bar cycle"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -418,14 +431,18 @@
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Kazatsky squat: A deep, rhythmic squatting movement performed to the quick tempo of the music."
+      "Kazatsky squat: Squatting dance movement performed continuously to the ostinato naigrish melody",
+      "Drill: Practice alternating weight on the balls of the feet while maintaining low elevation"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -442,7 +459,8 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Execute single squat-and-rise pulses synchronized to the balalaika pulse"
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -456,10 +474,14 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Perform rhythmic foot taps and knee lifts from a stable chair, marking each measure of the three-bar phrase without squatting. · For children: Play an endurance freeze game: children dance in a low crouch as long as the balalaika naigrish plays, freezing the instant the music pauses."
      ],
      "music": "silence",
-     "options": [],
+     "options": [
+      "Seated or supported option: Perform rhythmic foot taps and knee lifts from a stable chair, marking each measure of the three-bar phrase without squatting.",
+      "For children: Play an endurance freeze game: children dance in a low crouch as long as the balalaika naigrish plays, freezing the instant the music pauses."
+     ],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -471,7 +493,7 @@
      "duration_s": 120,
      "narration": [
       "Count-in: .",
-      "Full tempo, the whole sequence, twice."
+      "Full tempo, the whole sequence, twice. Formation: Solo or informal group formation responding to an instrumentalist"
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
@@ -484,8 +506,8 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: the building the dance of Kamarinskaya.",
-      "Mikhail Glinka (composer), Pyotr Ilyich Tchaikovsky (composer influenced by the work), Hector Berlioz (lauded the work), K. N. Albrecht (conductor of the premiere).",
+      "You can now: Condition the legs for low-level Kazatsky movements.",
+      "Mikhail Glinka composed the landmark 1848 orchestral score.",
       "Next: Chapter 3."
      ],
      "on_screen": [
@@ -499,17 +521,17 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "the dancing it fully of Kamarinskaya",
-   "level": null,
+   "goal": "Sustain continuous squatting movement through multiple naigrish repetitions",
+   "level": "Level 3: Moto Perpetuo Endurance",
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Kamarinskaya.",
-      "Level: advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: A musicologist or dance historian with a focus on Russian folk traditions."
+      "Chapter 3 — Dancing it fully. Today: Sustain continuous squatting movement through multiple naigrish repetitions.",
+      "Level: Level 3: Moto Perpetuo Endurance. Difficulty of the dance overall: advanced.",
+      "Your instructor: An exacting Russian folk dance master and musical scholar who emphasizes both physical quadriceps endurance and musical appreciation of the naigrish form."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -535,7 +557,7 @@
      "duration_s": 60,
      "narration": [
       "Count: .",
-      "Rhythm pattern: Three-bar phrase lengths played in moto perpetuo..",
+      "Rhythm pattern: Three-bar phrase lengths played in endless moto perpetuo variations.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -553,7 +575,7 @@
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Squatting movements performed in rhythm with the music."
+      "Drill: Perform continuous low-level squats across 4 consecutive melody loops"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -561,14 +583,18 @@
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Kazatsky squat: A deep, rhythmic squatting movement performed to the quick tempo of the music."
+      "Kazatsky squat: Squatting dance movement performed continuously to the ostinato naigrish melody",
+      "Drill: Introduce directional travel during repeated three-bar cycles"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -585,7 +611,8 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Endure 12 full repetitions of the ostinato tune without breaking rhythm"
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -599,10 +626,14 @@
      "duration_s": 60,
      "narration": [],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Perform rhythmic foot taps and knee lifts from a stable chair, marking each measure of the three-bar phrase without squatting. · For children: Play an endurance freeze game: children dance in a low crouch as long as the balalaika naigrish plays, freezing the instant the music pauses."
      ],
      "music": "silence",
-     "options": [],
+     "options": [
+      "Seated or supported option: Perform rhythmic foot taps and knee lifts from a stable chair, marking each measure of the three-bar phrase without squatting.",
+      "For children: Play an endurance freeze game: children dance in a low crouch as long as the balalaika naigrish plays, freezing the instant the music pauses."
+     ],
      "derived_note": "options are derived teaching suggestions, not facts from the sources",
      "needs": [
       "what_to_avoid"
@@ -614,7 +645,7 @@
      "duration_s": 120,
      "narration": [
       "Count-in: .",
-      "Full tempo, the whole sequence, twice."
+      "Full tempo, the whole sequence, twice. Formation: Solo or informal group formation responding to an instrumentalist"
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
@@ -627,8 +658,8 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: the dancing it fully of Kamarinskaya.",
-      "It is a type of Russian plyaska (folk dance).",
+      "You can now: Sustain continuous squatting movement through multiple naigrish repetitions.",
+      "Kamarinskaya is classified as a subclass of the Russian plyaska.",
       "You know the dance. Go and dance it with people."
      ],
      "on_screen": [
@@ -646,24 +677,26 @@
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
   "tempo_bpm": null,
   "meter": null,
-  "rhythm_pattern": "Three-bar phrase lengths played in moto perpetuo.",
+  "rhythm_pattern": "Three-bar phrase lengths played in endless moto perpetuo variations",
   "instruments": [
    "Fiddle",
    "Balalaika",
    "Concertina"
   ],
-  "vocal_style": null,
-  "musical_form": "Ostinato-based dance tune.",
+  "vocal_style": "Instrumental dance tune (naigrish), historically associated with folk song",
+  "musical_form": "Ostinato dance theme repeated continuously with varied timbre and counterpoint",
   "mood": [
-   "Lively",
-   "Repetitive",
-   "Driving"
+   "relentless",
+   "quick",
+   "driving",
+   "static",
+   "energetic"
   ],
-  "sound_description": "A quick, driving instrumental melody characterized by a three-bar phrase structure that repeats indefinitely, creating a sense of perpetual motion.",
+  "sound_description": "A rapid, driving instrumental melody constructed of three-bar phrases repeated in moto perpetuo fashion over balalaika, fiddle, or concertina. The music maintains a hypnotic, static harmonic foundation while varying instrumental textures and ornamentation as the dancer sustains the movement.",
   "listen_before_composing": [
-   "Kamarinskaya — Mikhail Glinka"
+   "Kamarinskaya — Red Army Choir balalaika quartet"
   ],
-  "prompt": "Original instrumental composition in the musical world of Kamarinskaya (Russia). Rhythm pattern: Three-bar phrase lengths played in moto perpetuo.. Instruments: Fiddle, Balalaika, Concertina. Form: Ostinato-based dance tune.. Mood: Lively, Repetitive, Driving. It should sound like this: A quick, driving instrumental melody characterized by a three-bar phrase structure that repeats indefinitely, creating a sense of perpetual motion. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Kamarinskaya (Russia). Rhythm pattern: Three-bar phrase lengths played in endless moto perpetuo variations. Instruments: Fiddle, Balalaika, Concertina. Vocal style: Instrumental dance tune (naigrish), historically associated with folk song. Form: Ostinato dance theme repeated continuously with varied timbre and counterpoint. Mood: relentless, quick, driving, static, energetic. It should sound like this: A rapid, driving instrumental melody constructed of three-bar phrases repeated in moto perpetuo fashion over balalaika, fiddle, or concertina. The music maintains a hypnotic, static harmonic foundation while varying instrumental textures and ornamentation as the dancer sustains the movement. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -737,12 +770,13 @@
   ],
   "footage": [],
   "motifs": [
-   "Balalaika strings",
-   "Orchestral scores",
-   "Solo dancer in a traditional setting"
+   "Rapidly plucking fingers on a triangular balalaika",
+   "Low-angle shots of boots pounding the floor in deep squats",
+   "Facsimile pages of Glinka's 1848 orchestral score showing repeated variations",
+   "Acorn and oak tree imagery illustrating Tchaikovsky's famous quote"
   ],
   "costume_notes": null,
-  "setting_notes": "The dance is a traditional folk form; Glinka’s orchestral interpretation uses a bridal song, 'Iz-za gor', as a contrasting theme to the dance melody.",
+  "setting_notes": "Traditionally danced at community celebrations as a vigorous display of physical endurance, Kamarinskaya carries deep national resonance. Glinka's orchestral transcription elevated the folk dance into a foundational monument of Russian musical nationalism.",
   "map": {
    "country": "Russia",
    "region": "Europe",
@@ -755,8 +789,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "326 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 326,
+  "source": "339 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 339,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -770,13 +804,13 @@
    "1 2 3 4",
    "1-2-3-4-5-6-7-8",
    "5-6-7-8",
-   "hop back",
-   "1 2 3 4 5 6",
    "let's go",
+   "step kick step kick",
    "putar",
+   "hop back",
    "un dos tres",
-   "hajmo zajedno",
-   "don't forget to breathe"
+   "1 2 3 4 5 6",
+   "step together step"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -798,6 +832,7 @@
   "licensed images (3 needed)",
   "licensed reference footage",
   "posture, arms and hands",
+  "the how-it-is-danced section",
   "the costume & setting section",
   "two or more connections",
   "teaching steps written out",
@@ -806,12 +841,11 @@
  "sources": [
   "https://en.wikipedia.org/wiki/Kamarinskaya",
   "https://www.wikidata.org/wiki/Q1055478",
-  "https://fr.wikipedia.org/wiki/Kamarinskaïa",
-  "https://archive.org/details/31761037443744"
+  "https://fr.wikipedia.org/wiki/Kamarinskaïa"
  ],
- "claims_verified": 5,
- "claims": 5,
+ "claims_verified": 9,
+ "claims": 9,
  "polished": false,
- "input_fingerprint": "8eff687f2d0832b94bd74f2797db993d33a6818ac6e5d8af669d6d72a02330e4",
+ "input_fingerprint": "0c849868c73c714d7ce4e52ef2ed8d82e7066160c6a61018da5d54dc554c16a8",
  "hero_checked": "pass"
 }

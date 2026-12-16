@@ -1,13 +1,80 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "0",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "Circle dance (ronde)",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "2/4",
+      "mood_keywords": [
+        "lively",
+        "traditional"
+      ],
+      "musical_form": "Song with alternate endings derived from cossante/cosaute",
+      "reference_recordings": [
+        {
+          "artist": "Amália Rodrigues",
+          "title": "Malhão de Cinfães"
+        },
+        {
+          "artist": "Amália Rodrigues",
+          "title": "Malhão de Águeda"
+        },
+        {
+          "artist": "Roberto Leal",
+          "title": "O Malhão / Minha Terra"
+        },
+        {
+          "artist": "Linda de Suza",
+          "title": "Ò malhão malhão"
+        }
+      ],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "A two-time traditional Portuguese circle dance song featuring alternate endings rooted in medieval vocal forms, interpreted across acoustic folk and fado arrangements.",
+      "tempo_bpm": "0",
+      "vocal_style": "Traditional song and fado styling"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Circle dance (ronde)",
+      "level_notes": "not described in sources",
+      "rhythm": "Two-time meter"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "dc551795eb4964eb3623802aea46470d21b9e315498fdec3332cea45721f8a4b",
+  "fingerprint": "e237b8bc2da9a5016c7f6a32b33fcfd724283d8c59b263317ba6de19083c61cf",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +82,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific footwork steps and body postures characterize the circular movement of Malhão in northern Portuguese folk tradition? Evidence needed: Ethnomusicological field studies or regional Portuguese folk dance manuals detailing Minho and Douro choreography."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +112,18 @@
   ],
   "music_options": [],
   "name": "Malhao",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "3b1b3403a50c4933",
+      "next_evidence": "Ethnomusicological field studies or regional Portuguese folk dance manuals detailing Minho and Douro choreography.",
+      "question": "What specific footwork steps and body postures characterize the circular movement of Malhão in northern Portuguese folk tradition?",
+      "source": "https://en.wikipedia.org/wiki/Malh%C3%A3o",
+      "status": "candidate_unreviewed",
+      "why_needed": "Current sources confirm it is a circle dance in two-time but lack technical descriptions of footwork and posture for instructional use."
+    }
+  ],
+  "research_file": "research_results/malho.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +134,9 @@
   },
   "slug": "malho",
   "sources": [
-    "https://www.portugal.com/",
-    "https://sfdh.us/"
+    "https://en.wikipedia.org/wiki/Malh%C3%A3o",
+    "https://www.wikidata.org/wiki/Q6743258",
+    "https://fr.wikipedia.org/wiki/Malhão"
   ],
   "state": "researching",
   "video_evidence": []

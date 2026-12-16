@@ -5,29 +5,29 @@
   "topics": 133,
   "read": 95,
   "next": 6,
-  "waiting": 15,
-  "thin": 17,
+  "waiting": 9,
+  "thin": 23,
   "no_sources": 0,
   "unanswered": 0,
   "owner_topics": 67,
   "owner_read": 36,
-  "papers": 62,
-  "papers_shown": 62,
-  "findings_checked": 450,
+  "papers": 64,
+  "papers_shown": 64,
+  "findings_checked": 454,
   "searches": 58,
-  "searches_asked": 35
+  "searches_asked": 36
  },
  "a_night": {
   "topics": 6,
   "papers": 4
  },
  "next": [
-  "finding_what_a_person_likes_by_showing",
-  "signs_of_interest_in_a_person",
-  "reading_a_feeling_from_a_face",
-  "the_smallest_reactions",
-  "reading_a_feeling_from_a_voice",
-  "rapport_with_a_figure_on_a_screen"
+  "how_a_figure_moves_when_it_talks",
+  "a_figure_almost_human",
+  "machines_that_befriend_and_loneliness",
+  "dependence_on_a_machine_that_talks",
+  "bonds_with_one_side_only",
+  "answering_to_another_person"
  ],
  "groups": [
   {
@@ -1926,57 +1926,63 @@
     {
      "key": "finding_what_a_person_likes_by_showing",
      "name": "finding what a person likes by showing",
-     "state": "next",
+     "state": "thin",
      "tags": [
       "autonomy",
       "demo_first"
-     ]
+     ],
+     "on": "2026-12-16"
     },
     {
      "key": "signs_of_interest_in_a_person",
      "name": "signs of interest in a person",
-     "state": "next",
+     "state": "thin",
      "tags": [
       "checks_in"
-     ]
+     ],
+     "on": "2026-12-16"
     },
     {
      "key": "reading_a_feeling_from_a_face",
      "name": "reading a feeling from a face",
-     "state": "next",
+     "state": "thin",
      "tags": [
       "names_the_feeling"
-     ]
+     ],
+     "on": "2026-12-16"
     },
     {
      "key": "the_smallest_reactions",
      "name": "the smallest reactions",
-     "state": "next",
+     "state": "thin",
      "tags": [
       "names_the_feeling"
-     ]
+     ],
+     "on": "2026-12-16"
     },
     {
      "key": "reading_a_feeling_from_a_voice",
      "name": "reading a feeling from a voice",
-     "state": "next",
+     "state": "thin",
      "tags": [
       "names_the_feeling"
-     ]
+     ],
+     "on": "2026-12-16"
     },
     {
      "key": "rapport_with_a_figure_on_a_screen",
      "name": "rapport with a figure on a screen",
-     "state": "next",
+     "state": "thin",
      "tags": [
       "checks_in",
       "social_connection"
-     ]
+     ],
+     "on": "2026-12-16"
     },
     {
      "key": "how_a_figure_moves_when_it_talks",
      "name": "how a figure moves when it talks",
-     "state": "waiting",
+     "state": "next",
      "tags": [
       "mirror_view"
      ]
@@ -1984,7 +1990,7 @@
     {
      "key": "a_figure_almost_human",
      "name": "a figure almost human",
-     "state": "waiting",
+     "state": "next",
      "tags": [
       "character_and_attitude"
      ]
@@ -1992,7 +1998,7 @@
     {
      "key": "machines_that_befriend_and_loneliness",
      "name": "machines that befriend and loneliness",
-     "state": "waiting",
+     "state": "next",
      "tags": [
       "social_connection"
      ]
@@ -2000,7 +2006,7 @@
     {
      "key": "dependence_on_a_machine_that_talks",
      "name": "dependence on a machine that talks",
-     "state": "waiting",
+     "state": "next",
      "tags": [
       "autonomy"
      ]
@@ -2008,7 +2014,7 @@
     {
      "key": "bonds_with_one_side_only",
      "name": "bonds with one side only",
-     "state": "waiting",
+     "state": "next",
      "tags": [
       "social_connection"
      ]
@@ -2016,7 +2022,7 @@
     {
      "key": "answering_to_another_person",
      "name": "answering to another person",
-     "state": "waiting",
+     "state": "next",
      "tags": [
       "social_connection",
       "reason_to_return"
@@ -5417,6 +5423,84 @@
  ],
  "papers": [
   {
+   "key": "paper-med-28446864",
+   "title": "Neural Entrainment to Polyrhythms: A Comparison of Musicians and Non-musicians",
+   "on": "2026-12-16",
+   "tags": [
+    "counts_and_rhythm"
+   ],
+   "authors": "Stupacher J, Wood G, Witte M.",
+   "year": "2017",
+   "journal": "Frontiers in neuroscience",
+   "url": "https://europepmc.org/article/MED/28446864",
+   "cited_by": 31,
+   "principle": "Neural entrainment enables us to track rhythms and predict when sounds will occur, allowing the brain to maintain beat-related oscillations even during silent periods.",
+   "for_the_teacher": [
+    "Include short silent intervals in practice routines to encourage learners to maintain the internal pulse and rhythm."
+   ],
+   "findings": [
+    {
+     "finding": "Ongoing neural oscillations at beat-related frequencies are crucial for tracking and predicting musical rhythms.",
+     "quote": "ongoing neural oscillations at beat-related frequencies-i.e., neural entrainment-for tracking and predicting musical rhythms",
+     "source": "https://europepmc.org/article/MED/28446864"
+    },
+    {
+     "finding": "Top-down controlled endogenous neural oscillations can persist during periods of silence without any external stimulation.",
+     "quote": "beat-related top-down controlled neural oscillations can exist without external stimulation",
+     "source": "https://europepmc.org/article/MED/28446864"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/28446864",
+     "title": "Neural Entrainment to Polyrhythms: A Comparison of Musicians and Non-musicians",
+     "authors": "Stupacher J, Wood G, Witte M.",
+     "year": "2017",
+     "journal": "Frontiers in neuroscience"
+    }
+   ]
+  },
+  {
+   "key": "paper-med-15616133",
+   "title": "Action observation and acquired motor skills: an FMRI study with expert dancers",
+   "on": "2026-12-16",
+   "tags": [
+    "mirror_view",
+    "watch_the_masters",
+    "from_what_you_already_do"
+   ],
+   "authors": "Calvo-Merino B, Glaser DE, Grèzes J, Passingham RE, Haggard P.",
+   "year": "2005",
+   "journal": "Cerebral cortex (New York, N.Y. : 1991)",
+   "url": "https://europepmc.org/article/MED/15616133",
+   "cited_by": 1026,
+   "principle": "Brain activation during action observation is significantly modulated by the observer's personal motor repertoire and expertise.",
+   "for_the_teacher": [
+    "Leverage the learner's existing motor repertoire by relating new movements to styles or steps they already know how to perform."
+   ],
+   "findings": [
+    {
+     "finding": "Expert dancers show greater brain activation in specific regions when watching movements they are trained to perform compared to unfamiliar movements.",
+     "quote": "We found greater bilateral activations in premotor cortex and intraparietal sulcus, right superior parietal lobe and left posterior superior temporal sulcus when expert dancers viewed movements that they had been trained to perform compared to movements they had not.",
+     "source": "https://europepmc.org/article/MED/15616133"
+    },
+    {
+     "finding": "The human brain relies on motor simulation to process and understand observed actions based on trained experience.",
+     "quote": "Our results show that this 'mirror system' integrates observed actions of others with an individual's personal motor repertoire, and suggest that the human brain understands actions by motor simulation.",
+     "source": "https://europepmc.org/article/MED/15616133"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/15616133",
+     "title": "Action observation and acquired motor skills: an FMRI study with expert dancers",
+     "authors": "Calvo-Merino B, Glaser DE, Grèzes J, Passingham RE, Haggard P.",
+     "year": "2005",
+     "journal": "Cerebral cortex (New York, N.Y. : 1991)"
+    }
+   ]
+  },
+  {
    "key": "paper-med-32695306",
    "title": "Effect of Exercise on Quality of Life in Parkinson's Disease: A Systematic Review and Meta-Analysis",
    "on": "2026-12-16",
@@ -8053,6 +8137,6 @@
    ]
   }
  ],
- "fingerprint": "6575c12eddd8cfe9",
+ "fingerprint": "8e64ae0586a77bee",
  "updated": "2026-12-16"
 }

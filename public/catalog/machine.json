@@ -1,36 +1,29 @@
 {
  "contract": "da_machine_v1",
- "generated_at": "2026-12-16T04:04:49Z",
+ "generated_at": "2026-12-16T07:16:39Z",
  "last_night": {
-  "date": "2026-12-15",
-  "started": "2026-12-15T06:47:44Z",
-  "finished": "2026-12-15T07:54:40Z",
-  "minutes": 67,
-  "questions": 367,
-  "unanswered": 27,
-  "stages": 37,
+  "date": "2026-12-16",
+  "started": "2026-12-16T04:24:13Z",
+  "finished": "2026-12-16T07:16:37Z",
+  "minutes": 172,
+  "questions": 499,
+  "unanswered": 4,
+  "stages": 19,
   "errors": [],
   "trouble": [
-   "research: model trouble: waited_seconds 135, overloaded 14, unusable_answer 8, day_quota_used_up 5, model_gone 2, timeout_or_network 1",
-   "qc: model trouble: overloaded 2",
-   "hero_qc: model trouble: day_quota_used_up 1, model_gone 1",
-   "teaching: model trouble: model_gone 2, day_quota_used_up 1, no_model_available 1",
-   "craft: model trouble: model_gone 1",
-   "for_whom: model trouble: model_gone 1",
-   "pedagogy: model trouble: model_gone 2, no_model_available 2",
-   "footage: model trouble: model_gone 2, no_model_available 2",
-   "pictures: model trouble: model_gone 2, no_model_available 2",
-   "episodes: model trouble: no_model_available 3, model_gone 2"
+   "research: model trouble: overloaded 21, day_quota_used_up 5, timeout_or_network 2, model_gone 1",
+   "qc: model trouble: waited_seconds 90, overloaded 3, model_gone 1",
+   "hero_qc: model trouble: waited_seconds 159, overloaded 12, model_gone 2",
+   "teaching: model trouble: waited_seconds 45, overloaded 4, model_gone 2",
+   "craft: model trouble: waited_seconds 114, overloaded 2, model_gone 1, unusable_answer 1",
+   "for_whom: model trouble: waited_seconds 162, overloaded 3, model_gone 1",
+   "pedagogy: model trouble: waited_seconds 38, overloaded 7, model_gone 2, key_refused 2, no_model_available 2",
+   "footage: model trouble: overloaded 2",
+   "pictures: model trouble: overloaded 2",
+   "translate: model trouble: overloaded 1"
   ]
  },
  "nights": [
-  {
-   "date": "2026-12-04",
-   "minutes": 189,
-   "questions": 711,
-   "unanswered": 5,
-   "errors": 0
-  },
   {
    "date": "2026-12-05",
    "minutes": 159,
@@ -107,18 +100,25 @@
    "questions": 367,
    "unanswered": 27,
    "errors": 0
+  },
+  {
+   "date": "2026-12-16",
+   "minutes": 172,
+   "questions": 499,
+   "unanswered": 4,
+   "errors": 0
   }
  ],
  "counts": {
-  "listed": 1649,
-  "researched": 1354,
-  "published": 1189,
-  "active_ready": 188,
-  "one_short": 193,
-  "two_short": 120,
-  "three_to_five_short": 224,
-  "story_ready_teaching_withheld": 157,
-  "lessons_studied": 829,
+  "listed": 1665,
+  "researched": 1391,
+  "published": 1219,
+  "active_ready": 193,
+  "one_short": 199,
+  "two_short": 121,
+  "three_to_five_short": 231,
+  "story_ready_teaching_withheld": 169,
+  "lessons_studied": 864,
   "performances_observed": 884
  },
  "line": [
@@ -364,86 +364,95 @@
    "active_ready": 188,
    "lessons_studied": 829,
    "performances_observed": 884
+  },
+  {
+   "date": "2026-12-16",
+   "listed": 1665,
+   "researched": 1391,
+   "published": 1219,
+   "active_ready": 193,
+   "lessons_studied": 864,
+   "performances_observed": 884
   }
  ],
  "pace": {
   "days": 14,
   "per_night": {
-   "listed": 12.7,
-   "published": 28.7,
-   "active_ready": 8.4
+   "listed": 12.3,
+   "published": 27.2,
+   "active_ready": 6.9
   }
  },
  "blockers": [
   {
    "key": "footwork_counts",
    "label": "the steps with their counts",
-   "profiles": 557
+   "profiles": 562
   },
   {
    "key": "mistakes",
    "label": "what to avoid: common mistakes or safety",
-   "profiles": 342
+   "profiles": 340
   },
   {
    "key": "hero_video",
    "label": "a hero video that passed the vision check",
-   "profiles": 292
-  },
-  {
-   "key": "picture",
-   "label": "a licensed picture or licensed footage",
-   "profiles": 255
+   "profiles": 277
   },
   {
    "key": "study_video",
    "label": "a lesson or performance the machine studied, with timestamps",
-   "profiles": 254
+   "profiles": 261
+  },
+  {
+   "key": "picture",
+   "label": "a licensed picture or licensed footage",
+   "profiles": 258
   },
   {
    "key": "signature_moves",
    "label": "two or more signature moves",
-   "profiles": 191
+   "profiles": 193
   },
   {
    "key": "lesson_plan",
    "label": "ordered basic steps or a lesson ladder",
-   "profiles": 162
+   "profiles": 167
   },
   {
    "key": "posture",
    "label": "posture",
-   "profiles": 154
+   "profiles": 159
   },
   {
    "key": "rhythm",
    "label": "tempo, meter or the teacher's count",
-   "profiles": 138
+   "profiles": 146
   },
   {
    "key": "arms",
    "label": "arms and hands",
-   "profiles": 135
+   "profiles": 141
   },
   {
    "key": "sound",
    "label": "the instruments and what the music sounds like",
-   "profiles": 116
+   "profiles": 122
   },
   {
    "key": "story",
    "label": "origins, meaning and occasions, dress and setting — written from sources",
-   "profiles": 115
+   "profiles": 116
   },
   {
    "key": "formation",
    "label": "formation and use of space",
-   "profiles": 65
+   "profiles": 68
   },
   {
    "key": "status",
    "label": "known to be living, revived or historical",
-   "profiles": 9
+   "profiles": 7
   }
  ],
  "closest": [
@@ -628,13 +637,13 @@
    ]
   },
   {
-   "slug": "bomba-del-chota",
-   "name": "Bomba del Chota",
+   "slug": "boogaloo",
+   "name": "Boogaloo",
    "needs": [
-    "what to avoid: common mistakes or safety"
+    "a hero video that passed the vision check"
    ],
    "need_keys": [
-    "mistakes"
+    "hero_video"
    ]
   },
   {
@@ -861,17 +870,17 @@
    "read": 36
   },
   "next": [
-   "finding_what_a_person_likes_by_showing",
-   "signs_of_interest_in_a_person",
-   "reading_a_feeling_from_a_face",
-   "the_smallest_reactions",
-   "reading_a_feeling_from_a_voice",
-   "rapport_with_a_figure_on_a_screen"
+   "how_a_figure_moves_when_it_talks",
+   "a_figure_almost_human",
+   "machines_that_befriend_and_loneliness",
+   "dependence_on_a_machine_that_talks",
+   "bonds_with_one_side_only",
+   "answering_to_another_person"
   ],
-  "papers_read": 62,
-  "lessons_studied": 320,
-  "teachers_studied": 299,
-  "findings_checked": 450,
+  "papers_read": 64,
+  "lessons_studied": 330,
+  "teachers_studied": 307,
+  "findings_checked": 454,
   "practices": 43,
   "practices_in_dna": 38
  },

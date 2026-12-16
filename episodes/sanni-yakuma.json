@@ -1,0 +1,381 @@
+{
+ "slug": "sanni-yakuma",
+ "name": "Sanni Yakuma",
+ "pack_version": "e2",
+ "built_at": "2026-12-16T07:15:27Z",
+ "researched_at": "2026-12-16T04:44:08Z",
+ "qc_score": 10.0,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An elder yakadura from the southern coast sharing the theatrical and symbolic meaning of the tovil.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Sanni Yakuma",
+   "Daha ata sanniyas",
+   "Daha Ata Sanniya",
+   "Sanni Netuma"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Sanni Yakuma",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Eighteen Masks of Vaishali",
+     "This is Sanni Yakuma. Ancient origin, documented continuously into the modern era."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (O2gcuUUCaZg)",
+     "Title card: Sanni Yakuma · Sri Lanka · Ancient origin, documented continuously into the modern era"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Folklore places the origin of the eighteen sanni demons in Vaishali during the time of the Buddha.",
+     "The king of the Licchavis executed his queen on suspected adultery; her child survived on her corpse, became Kola Sanniya, and conjured eighteen poisoned demons to devastate the city until subdued by the Buddha.",
+     "The ritual has ancient roots and has been performed in the southern and western coastal regions of Sri Lanka since early times."
+    ],
+    "on_screen": [
+     "Map: Sri Lanka · South Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Known within Sri Lankan culture as a tovil (exorcism), the Sanni Yakuma is scheduled for an auspicious date and time when a yakadura determines that a patient is afflicted by demonic illness.",
+     "The ritual blends folk spirit beliefs with Buddhism, subordinating malevolent disease spirits under the moral order of the Buddha to restore health.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Sanni Yakuma: Sri Lankan Folklore (https://archive.org/details/dni.ncaa.ICCR-1343-VHS)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers enter the ritual space wearing masks and vibrant attire, executing swift, complex dance steps and rapid spins driven by low country drum rhythms.",
+     "Initial demonic entrances are frenzied and intimidating, but gradually transition into comic and dramatic enactments.",
+     "The lead drummer and the masked performer engage in sharp, humorous dialogues that humiliate the demon until the dancer removes the mask before the patient.",
+     "Watch for Frenzied entrance, Spins and swift steps, Mask removal."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (O2gcuUUCaZg)",
+     "Captions name each signature move as it appears",
+     "Formation: Circular or linear performance area directly before the seated patient and drummer."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Music is driven by rhythmical drum beats played on traditional Sri Lankan drums.",
+     "The drummer acts not only as musical accompanist but as an active theatrical participant, speaking comic and irreverent dialogue directly with the masked performers to deflate their demonic authority.",
+     "Listen for the drum.",
+     "Sharp drum patterns underpin frenzied footwork, alternating with pauses for spoken comedic banter and sharp exchanges between drummer and dancer."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Rhythmical drum beats structured around ceremonial entrances, dances, and dialogues."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The ritual takes place in an arena prepared from dusk to dawn before the patient and community.",
+     "Performers wear colorful attire and distinctive carved sanni masks representing specific ailments.",
+     "Masks vary regionally across southern and western Sri Lanka, while offerings such as charcoal (anguru), resin (dummala), water pots (kalas), and cloths (salu) are incorporated into the stage space."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "The ritual is directed by the yakadura (or edura), a village shaman healer who is traditionally a farmer, drummer, or fisherman outside ritual duty.",
+     "The dance belongs to the Pahatharata (low country) dance tradition of Sri Lanka.",
+     "Part of the classical Pahatharata tradition, Sanni Yakuma incorporates early folk spirit beliefs into an overarching Buddhist framework, transmitting the ritual through hereditary lineages of yakaduro and drummers."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Sanni Yakuma is parent of Pahatharata Dancing: Sanni Yakuma forms the primary masked ritual cycle within the southern low-country dance tradition.",
+     "Sanni Yakuma is sibling of Kolam: Shared coastal masked theatrical heritage in southern Sri Lanka."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "A traditional Sinhalese healing and exorcism ritual (tovil) invoking spiritual entities to relieve sickness; it carries profound religious and cosmological significance within local Buddhist and folk traditions."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "On Sri Lanka's southern coast, a shaman and a drummer face down eighteen masked demons to turn terror into laughter and illness into healing.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Rhythmical drum beats structured around ceremonial entrances, dances, and dialogues.",
+  "instruments": [
+   "drum"
+  ],
+  "vocal_style": "Dramatic, comic, and irreverent spoken dialogue between the drummer and the demon.",
+  "musical_form": "Sequential cycle moving through preliminary blessings (Ata Paliya) to the eighteen demon dances (Daha Ata Sanniya).",
+  "mood": [
+   "frenzied",
+   "rhythmical",
+   "humorous",
+   "theatrical",
+   "ceremonial"
+  ],
+  "sound_description": "Sharp drum patterns underpin frenzied footwork, alternating with pauses for spoken comedic banter and sharp exchanges between drummer and dancer.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Sanni Yakuma (Sri Lanka). Rhythm pattern: Rhythmical drum beats structured around ceremonial entrances, dances, and dialogues.. Instruments: drum. Vocal style: Dramatic, comic, and irreverent spoken dialogue between the drummer and the demon.. Form: Sequential cycle moving through preliminary blessings (Ata Paliya) to the eighteen demon dances (Daha Ata Sanniya).. Mood: frenzied, rhythmical, humorous, theatrical, ceremonial. It should sound like this: Sharp drum patterns underpin frenzied footwork, alternating with pauses for spoken comedic banter and sharp exchanges between drummer and dancer. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "O2gcuUUCaZg",
+   "checked_by_vision_model": false,
+   "title": "18 Sanniya Traditional Masked Dance"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "The ritual takes place in an arena prepared from dusk to dawn before the patient and community. Performers wear colorful attire and distinctive carved sanni masks representing specific ailments. Masks vary regionally across southern and western Sri Lanka, while offerings such as charcoal (anguru), resin (dummala), water pots (kalas), and cloths (salu) are incorporated into the stage space.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AMask_Museum%2C_Ambalangoda_0804.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Mask_Museum%2C_Ambalangoda_0804.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Mask_Museum%2C_Ambalangoda_0804.jpg/1280px-Mask_Museum%2C_Ambalangoda_0804.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Michael Gunther / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMask_Museum%2C_Ambalangoda_0804.jpg",
+    "description": "Maha Kola is the boss of 18 demons of illness that are represented in the Sanni Dance (devil dance). Holding victims in his hands and mouth, Maha Kola is surrounded by snakes and by the 18 Sanniyas - the demons of blindness, cholera, boils, and other pestilences, each of whom is given its own mask. As the curing ceremony proceeds, a ritual specialist propitiates the appropriate demon(s) on behalf "
+   }
+  ],
+  "footage": [
+   {
+    "title": "Sanni Yakuma: Sri Lankan Folklore",
+    "url": "https://archive.org/details/dni.ncaa.ICCR-1343-VHS",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Carved wooden sanni masks with exaggerated expressions",
+   "Glowing resin and charcoal smoke in the dark arena",
+   "Low country drum resting beside the seated lead drummer"
+  ],
+  "costume_notes": "The ritual takes place in an arena prepared from dusk to dawn before the patient and community. Performers wear colorful attire and distinctive carved sanni masks representing specific ailments. Masks vary regionally across southern and western Sri Lanka, while offerings such as charcoal (anguru), resin (dummala), water pots (kalas), and cloths (salu) are incorporated into the stage space.",
+  "setting_notes": "Known within Sri Lankan culture as a tovil (exorcism), the Sanni Yakuma is scheduled for an auspicious date and time when a yakadura determines that a patient is afflicted by demonic illness. The ritual blends folk spirit beliefs with Buddhism, subordinating malevolent disease spirits under the moral order of the Buddha to restore health.",
+  "map": {
+   "country": "Sri Lanka",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "73 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 73,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "deong-ttakki-deongtta-eolssu",
+   "1-2-3-4",
+   "uno dos",
+   "dong-gi-dong",
+   "dong-dong-dong",
+   "dong-ta-dong",
+   "loosen those hips",
+   "connect with the earth",
+   "knees have to be bent",
+   "arms and your hands are free",
+   "satu dua tiga empat",
+   "always smile"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "the hero video's vision check",
+  "licensed images (3 needed)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Sanni_Yakuma",
+  "https://www.wikidata.org/wiki/Q7418846"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "337fc7154d3f8573b2cc90f36fa52b8170d59073a83493a5163e189cdc1cde8e",
+ "hero_checked": null
+}

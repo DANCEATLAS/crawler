@@ -2,7 +2,7 @@
  "slug": "ceroc",
  "name": "Ceroc",
  "pack_version": "e2",
- "built_at": "2026-12-03T14:33:22Z",
+ "built_at": "2026-12-16T07:15:26Z",
  "researched_at": "2026-11-03T17:41:23Z",
  "qc_score": 9.2,
  "status": "draft",
@@ -67,7 +67,7 @@
      "This is Ceroc. 20th century."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (HZ3m1M_bqRQ)",
      "Title card: Ceroc · United Kingdom · 20th century"
     ],
     "music": "theme (30 s)"
@@ -111,7 +111,7 @@
      "Watch for Back Pass, Basket, Catapult."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (HZ3m1M_bqRQ)",
      "Captions name each signature move as it appears",
      "Formation: Rows facing a stage."
     ],
@@ -694,7 +694,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "HZ3m1M_bqRQ",
+   "checked_by_vision_model": true,
+   "title": "Robin Windsor and Gordana at Ceroc Escape Camber Bliss 2023"
+  },
   "wardrobe": {
    "policy": "neutral dress: the sources do not describe the costume yet",
    "dress_the_narrator": false,
@@ -872,7 +876,6 @@
   "meter",
   "instruments",
   "a verified recording to listen to",
-  "a hero video",
   "posture, arms and hands",
   "the costume & setting section"
  ],
@@ -884,6 +887,6 @@
  "claims_verified": 5,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "c5b011ade2cab547fcaf0a48fcde33737ae885594c7474ef6909a4ad2bd76cee",
- "hero_checked": null
+ "input_fingerprint": "25be553d80fe7a614feb6ad47d141c73fe72e57fd3b6cf95eb8fa8988c86a8a6",
+ "hero_checked": "pass"
 }

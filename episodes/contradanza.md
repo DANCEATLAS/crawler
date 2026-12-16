@@ -1,8 +1,8 @@
 # Contradanza — episode pack
 
-*Status: draft · built 2026-12-15 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; signature moves; the costume & setting section; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); posture, arms and hands; signature moves; the costume & setting section; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A musicologist and dance historian specializing in 19th-century Caribbean creolization.
@@ -29,7 +29,7 @@ MUSIC: underscore
 NARRATION: The contradanza was adopted across all classes of society during the 19th century, appearing in salons, dance halls, and concert settings.
 NARRATION: Outside Cuba, the style became known as the habanera and was incorporated into theatrical ballets, operas, and popular song forms.
 NARRATION: Today it is a revived tradition.
-ON SCREEN: Footage — MISSING (use images)
+ON SCREEN: Footage: 2. La Libertadora 1819. Silverio Añez. Arreglo: Blas Emilio Atehortua (https://archive.org/details/youtube-m-jd5Tyg_lA)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
@@ -304,7 +304,7 @@ Care: every element traceable to the costume notes or a licensed image; nothing 
 
 Hero video: {'youtube_id': '1AYZeGBTvRk', 'checked_by_vision_model': True, 'title': None}
 Images: 1 licensed — Étienne Carjat / Wikimedia Commons / Public domain (Public domain)
-Footage: MISSING
+Footage: 2. La Libertadora 1819. Silverio Añez. Arreglo: Blas Emilio Atehortua — https://archive.org/details/youtube-m-jd5Tyg_lA
 Motifs: Sheet music of 'San Pascual Bailón' from 1803, An orquesta típica performing with a güiro and contrabass, Dancers arranged in two parallel lines in a 19th-century salon
 
 
@@ -312,9 +312,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 27 tutorial(s) of the latin-caribbean family studied · videos studied: 27
+Source: 32 tutorial(s) of the latin-caribbean family studied · videos studied: 32
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: change your weight; change the angle; one two three five six seven; forward on one back on five; march on the spot; walk forward; do it again; to the side; turn; mujeres; exhibela; abajo
+Cues: vuelta; floreo; escobilla'o; zapateo; paseo; atrs cruza pisa; mujer pie derecho hombre pie izquierdo; tomamos pareja; let it go; open lunge; simple turn; illusion
 
 Sources (7): https://en.wikipedia.org/wiki/Contradanza; https://www.wikidata.org/wiki/Q1775526; https://es.wikipedia.org/wiki/Contradanza; https://fr.wikipedia.org/wiki/Contradanza; https://it.wikipedia.org/wiki/Contradanza; https://archive.org/details/danceman060; https://archive.org/details/trattatodelballo00dufo

@@ -388,7 +388,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -398,16 +398,13 @@
    {
     "key": "lesson_plan",
     "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
    "posture": "performance",
    "arms": "performance",
    "signature_moves": "performance",
+   "mistakes": "lesson",
    "study_video": "lesson"
   }
  },
@@ -460,6 +457,109 @@
      "observation": "Large group dancing in a studio with flags, led by an instructor in the center front",
      "viewpoint": "front, unknown mirror status",
      "cannot_infer": "exact footwork details due to wide group shot",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "FR9-E9ZGNf8",
+   "url": "https://www.youtube.com/watch?v=FR9-E9ZGNf8",
+   "title": "Caribbean Coolin: Soca & Dancehall Inspired Dance Workout // Full Body Cardio // and8 Fitness",
+   "channel": "and8 Fitness",
+   "analysed_on": "2026-12-16",
+   "level": "intermediate",
+   "language": "English",
+   "counting_scheme": "5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Two instructors introduce themselves and the and8 fitness workout."
+    },
+    {
+     "t": "0:21",
+     "seconds": 21,
+     "segment": "context",
+     "note": "Instructors mention breakdown tutorial video link and donation info."
+    },
+    {
+     "t": "0:43",
+     "seconds": 43,
+     "segment": "other",
+     "note": "Warmup and mindset encouragement for the workout."
+    },
+    {
+     "t": "1:00",
+     "seconds": 60,
+     "segment": "breakdown",
+     "note": "Detailed breakdown of the stepping and reaching movement."
+    },
+    {
+     "t": "1:33",
+     "seconds": 93,
+     "segment": "music_practice",
+     "note": "Full-body cardio workout practicing the dance to music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Jumping Jack Reach",
+     "counts": "5-6-7-8",
+     "description": "Jump with arms reaching across the body and stepping side to side."
+    }
+   ],
+   "cues": [
+    "Have fun!",
+    "Breathe when you need to!",
+    "Make it bigger with more hands!"
+   ],
+   "common_mistakes": [
+    "Start out too fast"
+   ],
+   "safety": [
+    "Breathe when you need to"
+   ],
+   "teacher_style": "The instructor guides the workout with high energy and positive encouragement, regularly providing modifications and technical tips. She uses verbal prompts to keep participants engaged and moving along with the beat.",
+   "distinctive_method": "Integrating quick verbal breakdown demonstrations right before launching into full high-energy music tracks.",
+   "what_works": [
+    "Clear breakdown of arm and leg movements before music starts",
+    "Energetic and encouraging presentation"
+   ],
+   "what_hinders": [
+    "Fast transitions between movements can be challenging for beginners"
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 5,
+     "topic": "teaching",
+     "observation": "Two instructors standing side by side in a studio addressing the camera.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact footwork",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 110,
+     "end_s": 115,
+     "topic": "movement",
+     "observation": "Instructors demonstrating jumping jacks with arm reaches counting in sequence.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 137,
+     "end_s": 142,
+     "topic": "movement",
+     "observation": "Instructors dancing to music with continuous hip movements and arm motions.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "precise foot placement",
      "verification": "model_candidate"
     }
    ],
@@ -596,11 +696,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 5,
+  "gaps": 4,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/soca.json"
  },
- "fingerprint": "cdadcbf0f3ebac06",
- "updated": "2026-12-15"
+ "fingerprint": "1e2e5e4bc2175d5e",
+ "updated": "2026-12-16"
 }

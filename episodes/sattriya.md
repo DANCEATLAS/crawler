@@ -1,6 +1,6 @@
 # Sattriya — episode pack
 
-*Status: withheld-chapters · built 2026-12-15 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-16 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to
 
@@ -114,9 +114,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 58 tutorial(s) of the classical-court family studied · videos studied: 58
+Source: 60 tutorial(s) of the classical-court family studied · videos studied: 60
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two; sindhet; shoulders down; 1; 2; 3; 4; 5; 6; left foot forward; left foot back; bend both of your knees
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
+Cues: shoulders down; sindhet; one two; 1 2 3 start; grab some space; start with a nice tandu devant; rise onto the ball of the foot; straighten both legs; slide the right foot along; come down into first position; left foot forward; left foot back
 
 Sources (6): https://en.wikipedia.org/wiki/Sattriya; https://www.wikidata.org/wiki/Q2724537; https://fr.wikipedia.org/wiki/Sattriya; https://archive.org/details/celebrationoflif0000pani; https://archive.org/details/sattriyadance00cent; https://archive.org/details/sgng.10418-an-analytical-and-critical-study-of-bharatanatyam-adavus-and-satt

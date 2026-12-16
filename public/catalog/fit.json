@@ -10,27 +10,24 @@
  },
  "counts": {
   "kinds_of_person": 22,
-  "spoken_to_by_two_kinds_of_witness_or_more": 14,
-  "spoken_to_by_one_kind_of_witness": 4,
-  "spoken_to_by_nothing": 4,
-  "kinds_with_a_lesson_made_for_them": 11,
-  "kinds_with_such_a_lesson_read": 11,
-  "lessons_made_for_a_kind_of_person": 52,
-  "of_them_read_for_what_is_done_for_them": 12,
-  "minutes_of_them_read": 110,
-  "of_them_read_for_how_they_teach": 35,
-  "things_done_for_them_confirmed_by_a_second_model": 30
+  "spoken_to_by_two_kinds_of_witness_or_more": 17,
+  "spoken_to_by_one_kind_of_witness": 2,
+  "spoken_to_by_nothing": 3,
+  "kinds_with_a_lesson_made_for_them": 13,
+  "kinds_with_such_a_lesson_read": 13,
+  "lessons_made_for_a_kind_of_person": 63,
+  "of_them_read_for_what_is_done_for_them": 21,
+  "minutes_of_them_read": 208,
+  "of_them_read_for_how_they_teach": 44,
+  "things_done_for_them_confirmed_by_a_second_model": 58
  },
  "spoken_to_by_nothing": [
   "experienced",
   "a_wedding",
-  "pregnancy",
   "hearing_or_sight"
  ],
  "spoken_to_by_one_kind_of_witness": [
   "coming_back",
-  "a_stage",
-  "a_child",
   "a_teenager"
  ],
  "no_lesson_made_for_them": [
@@ -40,32 +37,30 @@
   "roots",
   "a_stage",
   "a_teenager",
-  "pain_or_injury",
   "limited_movement",
   "a_heavier_or_unfit_body",
-  "pregnancy",
   "hearing_or_sight"
  ],
  "what_was_placed": {
   "what learners write under lessons": {
-   "items": 64,
-   "under_a_kind_of_person": 31
+   "items": 65,
+   "under_a_kind_of_person": 34
   },
   "what teachers do when something is hard": {
-   "items": 368,
-   "under_a_kind_of_person": 66
+   "items": 375,
+   "under_a_kind_of_person": 68
   },
   "how teachers answer a feeling": {
-   "items": 40,
-   "under_a_kind_of_person": 25
+   "items": 41,
+   "under_a_kind_of_person": 26
   },
   "what studies of learning say": {
-   "items": 450,
+   "items": 454,
    "under_a_kind_of_person": 121
   },
   "what people of the craft of movement say": {
-   "items": 16,
-   "under_a_kind_of_person": 3
+   "items": 45,
+   "under_a_kind_of_person": 11
   }
  },
  "not_done": [
@@ -88,7 +83,7 @@
     "kept_under_the_topic": 40,
     "whose_own_title_says_so": 20,
     "read_for_what_is_done_for_them": 1,
-    "minutes_read": 10,
+    "minutes_read": 13,
     "read_for_how_they_teach": 16
    },
    "done_for_them": [
@@ -144,6 +139,94 @@
      "lesson": "Как научиться танцевать дома. 5 ПРОСТЫХ ДВИЖЕНИЙ ДЛЯ НАЧИНАЮЩИХ.",
      "channel": "Rianna Bartuli",
      "url": "https://www.youtube.com/watch?v=Rs9j8ovR5ME&t=347s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher suggests closing your eyes if it helps you relax into the movement.",
+     "what": "their_choice",
+     "words_given": "Закрывайте глаза, если вам это помогает",
+     "meant_for": "if it helps you relax",
+     "lesson": "Как научиться танцевать дома. 5 ПРОСТЫХ ДВИЖЕНИЙ ДЛЯ НАЧИНАЮЩИХ.",
+     "channel": "Rianna Bartuli",
+     "url": "https://www.youtube.com/watch?v=Rs9j8ovR5ME&t=605s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher gives freedom of direction, showing that you can step not only forward but also to the side.",
+     "what": "their_choice",
+     "words_given": "Шагать можно не только вперед, можно делать движение в сторону",
+     "meant_for": "you can step not only forward",
+     "lesson": "Как научиться танцевать дома. 5 ПРОСТЫХ ДВИЖЕНИЙ ДЛЯ НАЧИНАЮЩИХ.",
+     "channel": "Rianna Bartuli",
+     "url": "https://www.youtube.com/watch?v=Rs9j8ovR5ME&t=669s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher encourages improvisation, telling learners they can step backward or anywhere else because it does not matter.",
+     "what": "their_choice",
+     "words_given": "Пробуйте импровизировать, можно сделать шаг назад",
+     "meant_for": "absolute not matter where you step",
+     "lesson": "Как научиться танцевать дома. 5 ПРОСТЫХ ДВИЖЕНИЙ ДЛЯ НАЧИНАЮЩИХ.",
+     "channel": "Rianna Bartuli",
+     "url": "https://www.youtube.com/watch?v=Rs9j8ovR5ME&t=688s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher reassures the learners that the exact direction of their steps is unimportant.",
+     "what": "about_them",
+     "words_given": "абсолютно не важно, куда вы шагаете",
+     "meant_for": "absolute not matter where you step",
+     "lesson": "Как научиться танцевать дома. 5 ПРОСТЫХ ДВИЖЕНИЙ ДЛЯ НАЧИНАЮЩИХ.",
+     "channel": "Rianna Bartuli",
+     "url": "https://www.youtube.com/watch?v=Rs9j8ovR5ME&t=694s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher advises starting always with a slow pace and gradually increasing the rhythm.",
+     "what": "pace_and_rest",
+     "words_given": "Начинайте всегда с медленного и потихонечку увеличивайте ритм",
+     "meant_for": "starting with a slow pace",
+     "lesson": "Как научиться танцевать дома. 5 ПРОСТЫХ ДВИЖЕНИЙ ДЛЯ НАЧИНАЮЩИХ.",
+     "channel": "Rianna Bartuli",
+     "url": "https://www.youtube.com/watch?v=Rs9j8ovR5ME&t=702s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher shows that hand movements can also be varied according to preference, such as rotating the wrists.",
+     "what": "their_choice",
+     "words_given": "крутить ручками можно вот таким образом",
+     "meant_for": "hands can be varied",
+     "lesson": "Как научиться танцевать дома. 5 ПРОСТЫХ ДВИЖЕНИЙ ДЛЯ НАЧИНАЮЩИХ.",
+     "channel": "Rianna Bartuli",
+     "url": "https://www.youtube.com/watch?v=Rs9j8ovR5ME&t=711s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher advises performing movements slowly if doing them quickly is difficult, until the muscles remember the trajectory.",
+     "what": "when_it_is_hard",
+     "words_given": "Не получается быстро, делайте медленно",
+     "meant_for": "not getting it fast",
+     "lesson": "Как научиться танцевать дома. 5 ПРОСТЫХ ДВИЖЕНИЙ ДЛЯ НАЧИНАЮЩИХ.",
+     "channel": "Rianna Bartuli",
+     "url": "https://www.youtube.com/watch?v=Rs9j8ovR5ME&t=781s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher encourages learners not to get upset if something is unclear, suggesting they simply rewind and rewatch the video.",
+     "what": "about_them",
+     "words_given": "Не расстраиваемся... перематывайте видео, просматривайте еще раз",
+     "meant_for": "if something is unclear",
+     "lesson": "Как научиться танцевать дома. 5 ПРОСТЫХ ДВИЖЕНИЙ ДЛЯ НАЧИНАЮЩИХ.",
+     "channel": "Rianna Bartuli",
+     "url": "https://www.youtube.com/watch?v=Rs9j8ovR5ME&t=797s",
      "read_by": "gemini-3.5-flash-lite",
      "confirmed_by": "gemini-3.1-flash-lite"
     }
@@ -215,40 +298,73 @@
      "lesson": "Salsa Beginners 1 - Salsa Basic Step for the Absolute Beginner - Detailed explanation",
      "channel": "Salsaventura",
      "url": "https://www.youtube.com/watch?v=wV8cDpJa2f4",
-     "how_it_goes": "The teacher breaks down the basic salsa step into small footwork counts without music, demonstrates from multiple angles including front and side views, and finally puts it together with music.",
+     "how_it_goes": "The teacher breaks the basic salsa step into two distinct parts, teaching each separately before combining them. He uses multiple camera angles to ensure the learner can follow along from both front and back perspectives. He also provides specific technical tips to refine the movement and improve the learner's overall form.",
      "first_words": [
       "The teacher introduces the first basic salsa step, emphasizing its importance for beginners."
      ],
-     "when_it_is_hard": [],
+     "when_it_is_hard": [
+      {
+       "when": "Taking very big steps.",
+       "does": "Make small steps."
+      },
+      {
+       "when": "Hanging hands, which looks like the dancer is bored.",
+       "does": "Keep hands centered."
+      },
+      {
+       "when": "Bouncing up and down with the music.",
+       "does": "Push off while moving forward and back, and stay on the same height."
+      }
+     ],
      "their_learners_write": [
       {
-       "says": "Making all mistakes mentioned, first class was terrible",
+       "says": "Difficulty with footwork and rhythm",
+       "comments": 5,
+       "what": "struggles"
+      },
+      {
+       "says": "Feeling uncoordinated or having two left feet",
+       "comments": 3,
+       "what": "struggles"
+      },
+      {
+       "says": "Confusion with hand and body placement",
        "comments": 2,
        "what": "struggles"
       },
       {
-       "says": "Feet never listen to brain to walk properly",
-       "comments": 1,
-       "what": "struggles"
+       "says": "Clear, slow, and detailed breakdown",
+       "comments": 12,
+       "what": "clicked"
       },
       {
-       "says": "Struggled with the whole thing until seeing foot stepping key",
-       "comments": 1,
-       "what": "struggles"
+       "says": "Multiple camera angles",
+       "comments": 3,
+       "what": "clicked"
       },
       {
-       "says": "Dyslexia making basic dance hard",
+       "says": "Music synced to the dance",
        "comments": 1,
-       "what": "struggles"
+       "what": "clicked"
       },
       {
-       "says": "Missed pause in step 4 and 8 changing rhythm",
+       "says": "Explanation for hip movement",
        "comments": 1,
-       "what": "struggles"
+       "what": "requests"
       },
       {
-       "says": "Inspired to try dancing despite having two left feet",
+       "says": "Clarification on the omitted count 4",
        "comments": 2,
+       "what": "requests"
+      },
+      {
+       "says": "Feeling inspired and capable of dancing",
+       "comments": 4,
+       "what": "meant"
+      },
+      {
+       "says": "Feeling like dancing with a friend",
+       "comments": 1,
        "what": "meant"
       }
      ],
@@ -551,6 +667,11 @@
      "says": "steps are too fast or difficult for complete beginners",
      "comments": 14,
      "about": "other"
+    },
+    {
+     "says": "feeling uncoordinated or having two left feet",
+     "comments": 8,
+     "about": "other"
     }
    ],
    "teachers_do": [
@@ -586,14 +707,44 @@
      "who": "Alexei Toliopoulos",
      "talk": "5t1X9AzJMsg",
      "t": "66:00"
+    },
+    {
+     "says": "To be involved in movement work, one must be curious, hugely curious, and spontaneous.",
+     "who": null,
+     "talk": "iTB0jI7tdPo",
+     "t": "17:30"
+    },
+    {
+     "says": "Approaching unfamiliar actors with high energy and enthusiasm helps break the ice and creates a joyful, connected environment.",
+     "who": null,
+     "talk": "iTB0jI7tdPo",
+     "t": "19:38"
+    },
+    {
+     "says": "To help performers get out of their comfort zone and find a groove, start with physical warm-ups using music.",
+     "who": null,
+     "talk": "iTB0jI7tdPo",
+     "t": "23:15"
+    },
+    {
+     "says": "When teaching performers with no dance training, let go of needing to learn traditional steps like waltz and instead build availability and imagination.",
+     "who": null,
+     "talk": "iTB0jI7tdPo",
+     "t": "34:43"
+    },
+    {
+     "says": "People without a dance background can enter the field through curiosity, an open mind, and a love for movement rather than formal training.",
+     "who": null,
+     "talk": "iTB0jI7tdPo",
+     "t": "57:48"
     }
    ],
    "dances_that_answer": {
     "needs": [
      "easy_to_begin"
     ],
-    "dances_held_by_two_witnesses": 121,
-    "dances_with_one_witness": 462
+    "dances_held_by_two_witnesses": 127,
+    "dances_with_one_witness": 469
    },
    "stands_on": "two kinds of witness or more",
    "spoken_to_by": [
@@ -605,14 +756,14 @@
    "witnesses": {
     "lessons_made_for_them": 20,
     "of_them_read_for_what_is_done_for_them": 1,
-    "things_done_for_them_confirmed_by_a_second_model": 5,
+    "things_done_for_them_confirmed_by_a_second_model": 13,
     "of_them_read_for_how_they_teach": 16,
-    "things_learners_say": 1,
-    "comments_behind_them": 14,
+    "things_learners_say": 2,
+    "comments_behind_them": 22,
     "things_teachers_do": 1,
     "teachers": 1,
     "findings_of_studies": 2,
-    "things_the_craft_says": 2
+    "things_the_craft_says": 7
    }
   },
   {
@@ -634,7 +785,7 @@
    "learners_say": [
     {
      "says": "returning after injuries, surgeries, or long breaks",
-     "comments": 61,
+     "comments": 72,
      "about": "body_adaptation"
     },
     {
@@ -657,7 +808,7 @@
     "things_done_for_them_confirmed_by_a_second_model": 0,
     "of_them_read_for_how_they_teach": 0,
     "things_learners_say": 2,
-    "comments_behind_them": 73,
+    "comments_behind_them": 84,
     "things_teachers_do": 0,
     "teachers": 0,
     "findings_of_studies": 0,
@@ -689,7 +840,7 @@
      "for_the_experienced"
     ],
     "dances_held_by_two_witnesses": 3,
-    "dances_with_one_witness": 160
+    "dances_with_one_witness": 165
    },
    "stands_on": "nothing",
    "spoken_to_by": [],
@@ -731,7 +882,7 @@
      "weddings"
     ],
     "dances_held_by_two_witnesses": 2,
-    "dances_with_one_witness": 146
+    "dances_with_one_witness": 147
    },
    "stands_on": "nothing",
    "spoken_to_by": [],
@@ -932,7 +1083,7 @@
      "social_evenings"
     ],
     "dances_held_by_two_witnesses": 0,
-    "dances_with_one_witness": 209
+    "dances_with_one_witness": 213
    },
    "stands_on": "two kinds of witness or more",
    "spoken_to_by": [
@@ -963,11 +1114,22 @@
     ],
     "kept_under_the_topic": 4,
     "whose_own_title_says_so": 3,
-    "read_for_what_is_done_for_them": 1,
-    "minutes_read": 10,
+    "read_for_what_is_done_for_them": 2,
+    "minutes_read": 20,
     "read_for_how_they_teach": 2
    },
    "done_for_them": [
+    {
+     "does": "The instructor welcomes everyone to the Zumba for beginners series.",
+     "what": "who_it_is_for",
+     "words_given": "Zumba for beginners series",
+     "meant_for": "Zumba for beginners series",
+     "lesson": "Zumba® 30-Minute Beginners Latin Dance Mini-Workout",
+     "channel": "Zumba",
+     "url": "https://www.youtube.com/watch?v=mZeFvX3ALKY&t=7s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
     {
      "does": "The teacher states that all you need is a four-feet space and no jumping to begin.",
      "what": "who_it_is_for",
@@ -1105,6 +1267,11 @@
      "says": "low coordination and struggling to find beginner workouts",
      "comments": 12,
      "about": "other"
+    },
+    {
+     "says": "difficulty staying consistent with workouts",
+     "comments": 4,
+     "about": "long_road"
     }
    ],
    "teachers_do": [
@@ -1149,6 +1316,13 @@
      "teacher": "MOVE Fitness",
      "dance": "Soca",
      "url": "https://www.youtube.com/watch?v=fSxbYZMleNw&t=145s"
+    },
+    {
+     "when": "the learner is joyful",
+     "does": "The teacher uses an upbeat, encouraging tone to foster a sense of joy and excitement throughout the workout.",
+     "teacher": "growwithjo",
+     "dance": "With pain or after an injury (basics)",
+     "url": "https://www.youtube.com/watch?v=tEFuwiJuanA&t=16s"
     }
    ],
    "studies_say": [
@@ -1184,7 +1358,7 @@
      "a_workout"
     ],
     "dances_held_by_two_witnesses": 1,
-    "dances_with_one_witness": 20
+    "dances_with_one_witness": 21
    },
    "stands_on": "two kinds of witness or more",
    "spoken_to_by": [
@@ -1194,13 +1368,13 @@
    ],
    "witnesses": {
     "lessons_made_for_them": 3,
-    "of_them_read_for_what_is_done_for_them": 1,
-    "things_done_for_them_confirmed_by_a_second_model": 3,
+    "of_them_read_for_what_is_done_for_them": 2,
+    "things_done_for_them_confirmed_by_a_second_model": 4,
     "of_them_read_for_how_they_teach": 2,
-    "things_learners_say": 1,
-    "comments_behind_them": 12,
-    "things_teachers_do": 6,
-    "teachers": 4,
+    "things_learners_say": 2,
+    "comments_behind_them": 16,
+    "things_teachers_do": 7,
+    "teachers": 5,
     "findings_of_studies": 5,
     "things_the_craft_says": 0
    }
@@ -1282,17 +1456,25 @@
      "key": "learning_climate"
     }
    ],
-   "the_craft_says": [],
+   "the_craft_says": [
+    {
+     "says": "Movement must stem from emotional and physical reality within the body rather than just reciting text on stage.",
+     "who": null,
+     "talk": "iTB0jI7tdPo",
+     "t": "13:13"
+    }
+   ],
    "dances_that_answer": {
     "needs": [
      "competitive"
     ],
     "dances_held_by_two_witnesses": 0,
-    "dances_with_one_witness": 161
+    "dances_with_one_witness": 163
    },
-   "stands_on": "one kind of witness",
+   "stands_on": "two kinds of witness or more",
    "spoken_to_by": [
-    "studies"
+    "studies",
+    "people of the craft"
    ],
    "witnesses": {
     "lessons_made_for_them": 0,
@@ -1304,7 +1486,7 @@
     "things_teachers_do": 0,
     "teachers": 0,
     "findings_of_studies": 3,
-    "things_the_craft_says": 0
+    "things_the_craft_says": 1
    }
   },
   {
@@ -1318,7 +1500,7 @@
     "kept_under_the_topic": 14,
     "whose_own_title_says_so": 8,
     "read_for_what_is_done_for_them": 1,
-    "minutes_read": 10,
+    "minutes_read": 11,
     "read_for_how_they_teach": 8
    },
    "done_for_them": [],
@@ -1800,7 +1982,7 @@
      "joyful"
     ],
     "dances_held_by_two_witnesses": 0,
-    "dances_with_one_witness": 460
+    "dances_with_one_witness": 472
    },
    "stands_on": "two kinds of witness or more",
    "spoken_to_by": [
@@ -1831,8 +2013,8 @@
     ],
     "kept_under_the_topic": 6,
     "whose_own_title_says_so": 3,
-    "read_for_what_is_done_for_them": 1,
-    "minutes_read": 9,
+    "read_for_what_is_done_for_them": 2,
+    "minutes_read": 17,
     "read_for_how_they_teach": 2
    },
    "done_for_them": [
@@ -2186,7 +2368,7 @@
    ],
    "witnesses": {
     "lessons_made_for_them": 3,
-    "of_them_read_for_what_is_done_for_them": 1,
+    "of_them_read_for_what_is_done_for_them": 2,
     "things_done_for_them_confirmed_by_a_second_model": 5,
     "of_them_read_for_how_they_teach": 2,
     "things_learners_say": 8,
@@ -2207,8 +2389,8 @@
     ],
     "kept_under_the_topic": 3,
     "whose_own_title_says_so": 3,
-    "read_for_what_is_done_for_them": 1,
-    "minutes_read": 10,
+    "read_for_what_is_done_for_them": 2,
+    "minutes_read": 14,
     "read_for_how_they_teach": 1
    },
    "done_for_them": [
@@ -2264,6 +2446,28 @@
      "lesson": "No Batidão STEP BY STEP Dance Tutorial (Explained) | Easy to Follow for Beginners",
      "channel": "Ana Bensig",
      "url": "https://www.youtube.com/watch?v=DBRoR68Iluk&t=423s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher welcomes viewers and introduces the channel focus as K-pop and global girl group dances.",
+     "what": "first_words",
+     "words_given": "I teach K-pop and global girl group dances",
+     "meant_for": "they teach K-pop",
+     "lesson": "KATSEYE - “Debut” chorus Dance tutorial (SLOW MUSIC + MIRROR) 💎",
+     "channel": "Miss Aneesa",
+     "url": "https://www.youtube.com/watch?v=-JDkPDYbAdc&t=21s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher points out ribbons wrapped around her right hand and leg to make the stance easier to learn.",
+     "what": "because_of_who",
+     "words_given": "ribbons wrapped around it just to make the stance easier to learn",
+     "meant_for": "ribbons wrapped around it",
+     "lesson": "KATSEYE - “Debut” chorus Dance tutorial (SLOW MUSIC + MIRROR) 💎",
+     "channel": "Miss Aneesa",
+     "url": "https://www.youtube.com/watch?v=-JDkPDYbAdc&t=34s",
      "read_by": "gemini-3.5-flash-lite",
      "confirmed_by": "gemini-3.1-flash-lite"
     }
@@ -2361,7 +2565,7 @@
     },
     {
      "says": "experts going too fast to learn in a day",
-     "comments": 1,
+     "comments": 4,
      "about": "long_road"
     }
    ],
@@ -2473,24 +2677,32 @@
     }
    ],
    "studies_say": [],
-   "the_craft_says": [],
+   "the_craft_says": [
+    {
+     "says": "Give performers a specific emotional context, such as having lost a child, to inform their physical gestures.",
+     "who": null,
+     "talk": "iTB0jI7tdPo",
+     "t": "28:10"
+    }
+   ],
    "dances_that_answer": null,
    "stands_on": "two kinds of witness or more",
    "spoken_to_by": [
     "learners themselves",
-    "teachers"
+    "teachers",
+    "people of the craft"
    ],
    "witnesses": {
     "lessons_made_for_them": 3,
-    "of_them_read_for_what_is_done_for_them": 1,
-    "things_done_for_them_confirmed_by_a_second_model": 5,
+    "of_them_read_for_what_is_done_for_them": 2,
+    "things_done_for_them_confirmed_by_a_second_model": 7,
     "of_them_read_for_how_they_teach": 1,
     "things_learners_say": 7,
-    "comments_behind_them": 66,
+    "comments_behind_them": 69,
     "things_teachers_do": 36,
     "teachers": 32,
     "findings_of_studies": 0,
-    "things_the_craft_says": 0
+    "things_the_craft_says": 1
    }
   },
   {
@@ -2503,8 +2715,8 @@
     ],
     "kept_under_the_topic": 3,
     "whose_own_title_says_so": 3,
-    "read_for_what_is_done_for_them": 1,
-    "minutes_read": 10,
+    "read_for_what_is_done_for_them": 2,
+    "minutes_read": 14,
     "read_for_how_they_teach": 1
    },
    "done_for_them": [
@@ -2560,6 +2772,28 @@
      "lesson": "No Batidão STEP BY STEP Dance Tutorial (Explained) | Easy to Follow for Beginners",
      "channel": "Ana Bensig",
      "url": "https://www.youtube.com/watch?v=DBRoR68Iluk&t=423s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher welcomes viewers and introduces the channel focus as K-pop and global girl group dances.",
+     "what": "first_words",
+     "words_given": "I teach K-pop and global girl group dances",
+     "meant_for": "they teach K-pop",
+     "lesson": "KATSEYE - “Debut” chorus Dance tutorial (SLOW MUSIC + MIRROR) 💎",
+     "channel": "Miss Aneesa",
+     "url": "https://www.youtube.com/watch?v=-JDkPDYbAdc&t=21s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher points out ribbons wrapped around her right hand and leg to make the stance easier to learn.",
+     "what": "because_of_who",
+     "words_given": "ribbons wrapped around it just to make the stance easier to learn",
+     "meant_for": "ribbons wrapped around it",
+     "lesson": "KATSEYE - “Debut” chorus Dance tutorial (SLOW MUSIC + MIRROR) 💎",
+     "channel": "Miss Aneesa",
+     "url": "https://www.youtube.com/watch?v=-JDkPDYbAdc&t=34s",
      "read_by": "gemini-3.5-flash-lite",
      "confirmed_by": "gemini-3.1-flash-lite"
     }
@@ -2679,8 +2913,8 @@
    ],
    "witnesses": {
     "lessons_made_for_them": 3,
-    "of_them_read_for_what_is_done_for_them": 1,
-    "things_done_for_them_confirmed_by_a_second_model": 5,
+    "of_them_read_for_what_is_done_for_them": 2,
+    "things_done_for_them_confirmed_by_a_second_model": 7,
     "of_them_read_for_how_they_teach": 1,
     "things_learners_say": 0,
     "comments_behind_them": 0,
@@ -2700,11 +2934,88 @@
     ],
     "kept_under_the_topic": 2,
     "whose_own_title_says_so": 2,
-    "read_for_what_is_done_for_them": 1,
-    "minutes_read": 9,
+    "read_for_what_is_done_for_them": 2,
+    "minutes_read": 19,
     "read_for_how_they_teach": 1
    },
    "done_for_them": [
+    {
+     "does": "Move to the front of the room near the teacher so you can see the movements clearly without getting lost behind others.",
+     "what": "because_of_who",
+     "words_given": "Don't stand in the back of the room, people",
+     "meant_for": "they have a hard time picking up movement",
+     "lesson": "How To Learn Choreography Faster I @MissAuti",
+     "channel": "BodyKinect by Kendall",
+     "url": "https://www.youtube.com/watch?v=5YygXXG5CMs&t=56s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "Avoid looking at other dancers to prevent distraction and picking up their bad habits.",
+     "what": "because_of_who",
+     "words_given": "Don't look at other dancers",
+     "meant_for": "they want to know if others are picking it up faster",
+     "lesson": "How To Learn Choreography Faster I @MissAuti",
+     "channel": "BodyKinect by Kendall",
+     "url": "https://www.youtube.com/watch?v=5YygXXG5CMs&t=90s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "Physically perform the movement full out instead of just watching the teacher, because kinesthetic learning is essential.",
+     "what": "because_of_who",
+     "words_given": "Do the movement",
+     "meant_for": "they have a thousand a-counts being thrown at you",
+     "lesson": "How To Learn Choreography Faster I @MissAuti",
+     "channel": "BodyKinect by Kendall",
+     "url": "https://www.youtube.com/watch?v=5YygXXG5CMs&t=147s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "Ask questions and request clarification when needed because everyone learns at different paces and in different ways.",
+     "what": "because_of_who",
+     "words_given": "It's okay to ask questions",
+     "meant_for": "they are not totally clear",
+     "lesson": "How To Learn Choreography Faster I @MissAuti",
+     "channel": "BodyKinect by Kendall",
+     "url": "https://www.youtube.com/watch?v=5YygXXG5CMs&t=257s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "Bounce around to different teachers' classes to strengthen your memory and pick-up skills.",
+     "what": "because_of_who",
+     "words_given": "Bounce around to other teachers' classes",
+     "meant_for": "memory and picking up choreography is a skill",
+     "lesson": "How To Learn Choreography Faster I @MissAuti",
+     "channel": "BodyKinect by Kendall",
+     "url": "https://www.youtube.com/watch?v=5YygXXG5CMs&t=309s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "Film class and rehearsals when appropriate to use video as a learning tool for practice at home.",
+     "what": "because_of_who",
+     "words_given": "Film when it's appropriate",
+     "meant_for": "videos are a learning tool",
+     "lesson": "How To Learn Choreography Faster I @MissAuti",
+     "channel": "BodyKinect by Kendall",
+     "url": "https://www.youtube.com/watch?v=5YygXXG5CMs&t=413s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "Get out of your head and stop negative thoughts about being the worst in class so you can focus on learning.",
+     "what": "about_them",
+     "words_given": "Get out of your head and into your body",
+     "meant_for": "they are nervous and compare themselves",
+     "lesson": "How To Learn Choreography Faster I @MissAuti",
+     "channel": "BodyKinect by Kendall",
+     "url": "https://www.youtube.com/watch?v=5YygXXG5CMs&t=509s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
     {
      "does": "The teacher addresses fellow dancers who are taking classes, training, or in rehearsals.",
      "what": "who_it_is_for",
@@ -2827,8 +3138,8 @@
    ],
    "witnesses": {
     "lessons_made_for_them": 2,
-    "of_them_read_for_what_is_done_for_them": 1,
-    "things_done_for_them_confirmed_by_a_second_model": 2,
+    "of_them_read_for_what_is_done_for_them": 2,
+    "things_done_for_them_confirmed_by_a_second_model": 9,
     "of_them_read_for_how_they_teach": 1,
     "things_learners_say": 0,
     "comments_behind_them": 0,
@@ -2849,10 +3160,33 @@
     "kept_under_the_topic": 1,
     "whose_own_title_says_so": 1,
     "read_for_what_is_done_for_them": 1,
-    "minutes_read": 10,
+    "minutes_read": 18,
     "read_for_how_they_teach": 0
    },
-   "done_for_them": [],
+   "done_for_them": [
+    {
+     "does": "The teacher suggests scaling back the movement to a simple step if the figure-eight hip action feels too difficult.",
+     "what": "when_it_is_hard",
+     "words_given": "If it's too much, just do a step",
+     "meant_for": "It's too much",
+     "lesson": "Beat Stress & Boost Your Mood | 18-Min Belly Dance Workout for Instant Joy!",
+     "channel": "BellyFIT by Leilah",
+     "url": "https://www.youtube.com/watch?v=GzBXcSIYzTY&t=801s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher lets learners choose their own alternation pattern for wrists and head direction during the final repetition.",
+     "what": "their_choice",
+     "words_given": "alternate however you want to",
+     "meant_for": "you can alternate however you want to",
+     "lesson": "Beat Stress & Boost Your Mood | 18-Min Belly Dance Workout for Instant Joy!",
+     "channel": "BellyFIT by Leilah",
+     "url": "https://www.youtube.com/watch?v=GzBXcSIYzTY&t=903s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    }
+   ],
    "in_their_lessons": [],
    "learners_say": [
     {
@@ -2909,12 +3243,13 @@
    "stands_on": "two kinds of witness or more",
    "spoken_to_by": [
     "learners themselves",
+    "teachers",
     "studies"
    ],
    "witnesses": {
     "lessons_made_for_them": 1,
     "of_them_read_for_what_is_done_for_them": 1,
-    "things_done_for_them_confirmed_by_a_second_model": 0,
+    "things_done_for_them_confirmed_by_a_second_model": 2,
     "of_them_read_for_how_they_teach": 0,
     "things_learners_say": 1,
     "comments_behind_them": 22,
@@ -2984,7 +3319,20 @@
      "key": "paper-med-28613107"
     }
    ],
-   "the_craft_says": [],
+   "the_craft_says": [
+    {
+     "says": "Give performers a specific emotional context, such as having lost a child, to inform their physical gestures.",
+     "who": null,
+     "talk": "iTB0jI7tdPo",
+     "t": "28:10"
+    },
+    {
+     "says": "Childhood ballet training provides lasting discipline, such as turning up on time and warming up before the warm-up.",
+     "who": null,
+     "talk": "iTB0jI7tdPo",
+     "t": "18:43"
+    }
+   ],
    "dances_that_answer": {
     "needs": [
      "young_children"
@@ -2992,9 +3340,10 @@
     "dances_held_by_two_witnesses": 0,
     "dances_with_one_witness": 5
    },
-   "stands_on": "one kind of witness",
+   "stands_on": "two kinds of witness or more",
    "spoken_to_by": [
-    "studies"
+    "studies",
+    "people of the craft"
    ],
    "witnesses": {
     "lessons_made_for_them": 1,
@@ -3006,7 +3355,7 @@
     "things_teachers_do": 0,
     "teachers": 0,
     "findings_of_studies": 28,
-    "things_the_craft_says": 0
+    "things_the_craft_says": 2
    }
   },
   {
@@ -3061,11 +3410,11 @@
     "topics": [
      "older-beginners"
     ],
-    "kept_under_the_topic": 8,
-    "whose_own_title_says_so": 3,
+    "kept_under_the_topic": 11,
+    "whose_own_title_says_so": 6,
     "read_for_what_is_done_for_them": 1,
-    "minutes_read": 10,
-    "read_for_how_they_teach": 2
+    "minutes_read": 20,
+    "read_for_how_they_teach": 4
    },
    "done_for_them": [
     {
@@ -3087,6 +3436,50 @@
      "lesson": "Latin Dance Workout for Beginners & Seniors // Fun 20 minute Cardio Boost!",
      "channel": "SeniorShape Fitness",
      "url": "https://www.youtube.com/watch?v=rvu7iNIrNa8&t=17s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher suggests popping the heels to achieve a better range of motion.",
+     "what": "because_of_who",
+     "words_given": "Pop those heels",
+     "meant_for": "better range of motion",
+     "lesson": "Latin Dance Workout for Beginners & Seniors // Fun 20 minute Cardio Boost!",
+     "channel": "SeniorShape Fitness",
+     "url": "https://www.youtube.com/watch?v=rvu7iNIrNa8&t=672s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher tells them to catch their breath and goes a little slower.",
+     "what": "pace_and_rest",
+     "words_given": "Catch your breath",
+     "meant_for": "a little slower",
+     "lesson": "Latin Dance Workout for Beginners & Seniors // Fun 20 minute Cardio Boost!",
+     "channel": "SeniorShape Fitness",
+     "url": "https://www.youtube.com/watch?v=rvu7iNIrNa8&t=815s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher tells them to cool it down.",
+     "what": "pace_and_rest",
+     "words_given": "Let's cool it down",
+     "meant_for": "cool it down",
+     "lesson": "Latin Dance Workout for Beginners & Seniors // Fun 20 minute Cardio Boost!",
+     "channel": "SeniorShape Fitness",
+     "url": "https://www.youtube.com/watch?v=rvu7iNIrNa8&t=967s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher instructs them to loosen up their lower back.",
+     "what": "safety",
+     "words_given": "Loosen up that lower back",
+     "meant_for": "loosen up that lower back",
+     "lesson": "Latin Dance Workout for Beginners & Seniors // Fun 20 minute Cardio Boost!",
+     "channel": "SeniorShape Fitness",
+     "url": "https://www.youtube.com/watch?v=rvu7iNIrNa8&t=1051s",
      "read_by": "gemini-3.5-flash-lite",
      "confirmed_by": "gemini-3.1-flash-lite"
     }
@@ -3186,12 +3579,122 @@
       }
      ],
      "how_they_are_left": "The teacher leaves the learner feeling energized, capable, and encouraged to enjoy moving at their own pace."
+    },
+    {
+     "lesson": "Line dances for Seniors and Beginners - Electric Slide, Cupid Shuffle, and more!",
+     "channel": "Jenny McClendon",
+     "url": "https://www.youtube.com/watch?v=uZXQuqPnp8g",
+     "how_it_goes": "The teacher breaks down each line dance step-by-step without music first, practises the sequence of moves repeatedly while calling out counts, and finally performs the complete routine with music.",
+     "first_words": [
+      "The teacher introduces the dance, explaining its purpose and encouraging the learner to follow along."
+     ],
+     "when_it_is_hard": [
+      {
+       "when": "The music speed or kick height might feel challenging",
+       "does": "Take your kicks higher or keep them low, adjust tempo as needed"
+      }
+     ],
+     "their_learners_write": [
+      {
+       "says": "Difficulty remembering a sequence of instructions as an older learner",
+       "comments": 1,
+       "what": "struggles"
+      },
+      {
+       "says": "Struggled with traditional ways of learning electric slide before",
+       "comments": 2,
+       "what": "struggles"
+      },
+      {
+       "says": "Clear, slow breakdown of steps made it finally understandable",
+       "comments": 15,
+       "what": "clicked"
+      },
+      {
+       "says": "Great mix of verbal instruction and physical gestures",
+       "comments": 2,
+       "what": "clicked"
+      },
+      {
+       "says": "Easy to follow for seniors and absolute beginners",
+       "comments": 10,
+       "what": "clicked"
+      },
+      {
+       "says": "More beginner level dance tutorials and exercise routines",
+       "comments": 3,
+       "what": "requests"
+      },
+      {
+       "says": "Provided fun exercise, weight loss help, and renewed joy in dancing at an older age",
+       "comments": 12,
+       "what": "meant"
+      }
+     ],
+     "how_they_are_left": "The teacher leaves the learner feeling capable and confident in their ability to learn and perform the dances."
+    },
+    {
+     "lesson": "Easy Dance Yoga for Elderly Senior Citizens | Seated Exercises for Seniors |  Yogalates with Rashmi",
+     "channel": "Yogalates With Rashmi",
+     "url": "https://www.youtube.com/watch?v=dF3j5X_fgf4",
+     "how_it_goes": "The teacher breaks down simple, seated movements into small, manageable chunks. She demonstrates each movement clearly, often with her grandmother, and encourages repetition to build muscle memory and confidence. The lesson concludes by integrating these movements into a fluid, rhythmic sequence.",
+     "first_words": [
+      "The teacher introduces a special seated dance routine for senior citizens and explains that steps will be broken down step by step."
+     ],
+     "when_it_is_hard": [
+      {
+       "when": "The cross-step movement may be difficult for some learners.",
+       "does": "The teacher suggests blaming her grandmother if the step is hard, adding a playful and encouraging tone."
+      },
+      {
+       "when": "Bending down to touch the floor may be difficult if the chair is too high.",
+       "does": "The teacher advises that this movement is best done on a chair that is not too high."
+      }
+     ],
+     "their_learners_write": [
+      {
+       "says": "Difficulty with certain movements initially",
+       "comments": 1,
+       "what": "struggles"
+      },
+      {
+       "says": "The teacher's sweet and respectful demeanor",
+       "comments": 4,
+       "what": "clicked"
+      },
+      {
+       "says": "The inclusion of the grandmother as a motivator",
+       "comments": 5,
+       "what": "clicked"
+      },
+      {
+       "says": "The practical and functional nature of the exercises",
+       "comments": 2,
+       "what": "clicked"
+      },
+      {
+       "says": "More chair yoga/dance videos with the grandmothers",
+       "comments": 1,
+       "what": "requests"
+      },
+      {
+       "says": "Feeling motivated and energized",
+       "comments": 3,
+       "what": "meant"
+      },
+      {
+       "says": "Enjoyment and joy in practicing",
+       "comments": 4,
+       "what": "meant"
+      }
+     ],
+     "how_they_are_left": "The teacher leaves learners feeling capable and encouraged to practice gentle movements at their own pace."
     }
    ],
    "learners_say": [
     {
      "says": "age-related challenges like being in 50s, 60s, or 70s",
-     "comments": 61,
+     "comments": 72,
      "about": "body_adaptation"
     },
     {
@@ -3205,7 +3708,15 @@
      "about": "body_adaptation"
     }
    ],
-   "teachers_do": [],
+   "teachers_do": [
+    {
+     "when": "The cross-step movement may be difficult for some learners.",
+     "does": "The teacher suggests blaming her grandmother if the step is hard, adding a playful and encouraging tone.",
+     "teacher": "Yogalates With Rashmi",
+     "dance": "Older beginners (basics)",
+     "url": "https://www.youtube.com/watch?v=dF3j5X_fgf4&t=405s"
+    }
+   ],
    "studies_say": [
     {
      "finding": "Older adults experience autonomy through lifelong passion, continuous learning, and self-directed engagement.",
@@ -3263,14 +3774,14 @@
     "studies"
    ],
    "witnesses": {
-    "lessons_made_for_them": 3,
+    "lessons_made_for_them": 6,
     "of_them_read_for_what_is_done_for_them": 1,
-    "things_done_for_them_confirmed_by_a_second_model": 2,
-    "of_them_read_for_how_they_teach": 2,
+    "things_done_for_them_confirmed_by_a_second_model": 6,
+    "of_them_read_for_how_they_teach": 4,
     "things_learners_say": 3,
-    "comments_behind_them": 81,
-    "things_teachers_do": 0,
-    "teachers": 0,
+    "comments_behind_them": 92,
+    "things_teachers_do": 1,
+    "teachers": 1,
     "findings_of_studies": 29,
     "things_the_craft_says": 0
    }
@@ -3283,23 +3794,229 @@
     "topics": [
      "for-sore-joints"
     ],
-    "kept_under_the_topic": 0,
-    "whose_own_title_says_so": 0,
-    "read_for_what_is_done_for_them": 0,
-    "minutes_read": 0,
-    "read_for_how_they_teach": 0
+    "kept_under_the_topic": 4,
+    "whose_own_title_says_so": 4,
+    "read_for_what_is_done_for_them": 2,
+    "minutes_read": 20,
+    "read_for_how_they_teach": 4
    },
    "done_for_them": [],
-   "in_their_lessons": [],
+   "in_their_lessons": [
+    {
+     "lesson": "Fun Dance Party Workout | Low Impact, Beginner Friendly Workout | growwithjo",
+     "channel": "growwithjo",
+     "url": "https://www.youtube.com/watch?v=tEFuwiJuanA",
+     "how_it_goes": "The teacher leads a continuous, follow-along dance workout. She demonstrates simple, repetitive movements to popular music, encouraging the learner to keep moving and maintain energy throughout the session. She uses positive reinforcement and clear visual cues to keep the learner engaged.",
+     "first_words": [
+      "The teacher welcomes the learner to a Dua Lipa dance party workout to channel inner fierceness."
+     ],
+     "when_it_is_hard": [],
+     "their_learners_write": [
+      {
+       "says": "difficulty staying consistent with workouts",
+       "comments": 3,
+       "what": "struggles"
+      },
+      {
+       "says": "fun, easy-to-follow dance moves",
+       "comments": 15,
+       "what": "clicked"
+      },
+      {
+       "says": "longer workouts or specific music mixes",
+       "comments": 2,
+       "what": "requests"
+      },
+      {
+       "says": "feeling happy, energized, and motivated",
+       "comments": 10,
+       "what": "meant"
+      }
+     ],
+     "how_they_are_left": "The teacher leaves the learner feeling energetic, strong, and confident."
+    },
+    {
+     "lesson": "🎶30 Min DIET DANCE WORKOUT🎶FAT BURNING CARDIO AEROBICS🎶KNEE FRIENDLY🎶NO JUMPING🎶LISS CARDIO WORKOUT🎶",
+     "channel": "BurpeeGirl",
+     "url": "https://www.youtube.com/watch?v=9LsRvoYd3BU",
+     "how_it_goes": "The teacher leads a continuous, low-impact cardio workout. She demonstrates each movement in a split-screen format, showing the exercise from three angles simultaneously. She uses a timer to structure the session, allowing for brief active breaks between rounds.",
+     "first_words": [],
+     "when_it_is_hard": [
+      {
+       "when": "High impact or jumping movements",
+       "does": "The teacher performs only low-impact, knee-friendly movements, keeping at least one foot on the ground at all times."
+      }
+     ],
+     "their_learners_write": [
+      {
+       "says": "Feeling discouraged when working out alone",
+       "comments": 1,
+       "what": "struggles"
+      },
+      {
+       "says": "Pain in leg muscles",
+       "comments": 1,
+       "what": "struggles"
+      },
+      {
+       "says": "The split-screen format makes it feel like a real class",
+       "comments": 1,
+       "what": "clicked"
+      },
+      {
+       "says": "The teacher's smile is highly motivating",
+       "comments": 2,
+       "what": "clicked"
+      },
+      {
+       "says": "The structure of the workout prevents feeling lost",
+       "comments": 1,
+       "what": "clicked"
+      },
+      {
+       "says": "More sit and standing exercises for seniors",
+       "comments": 1,
+       "what": "requests"
+      },
+      {
+       "says": "Feeling joyful and closer to feeling like themselves again",
+       "comments": 2,
+       "what": "meant"
+      }
+     ],
+     "how_they_are_left": null
+    },
+    {
+     "lesson": "🎶30 Min DIET DANCE WORKOUT🎶FAT BURNING CARDIO AEROBICS🎶KNEE FRIENDLY🎶NO JUMPING🎶LISS CARDIO WORKOUT🎶",
+     "channel": "BurpeeGirl",
+     "url": "https://www.youtube.com/watch?v=Gx6_QaJ_VR8",
+     "how_it_goes": "The teacher performs continuous low-impact cardio dance movements set to a timer without verbal instruction. The routine alternates between distinct movement patterns across timed intervals and rounds.",
+     "first_words": [
+      "The teacher greets the viewer with a title screen and immediately starts a knee-friendly dance cardio routine."
+     ],
+     "when_it_is_hard": [],
+     "their_learners_write": [
+      {
+       "says": "it was really difficult for me at first",
+       "comments": 1,
+       "what": "struggles"
+      },
+      {
+       "says": "easy to follow and fun",
+       "comments": 5,
+       "what": "clicked"
+      },
+      {
+       "says": "good for joints, knees, and back pain",
+       "comments": 3,
+       "what": "clicked"
+      },
+      {
+       "says": "helped with weight loss and feeling light",
+       "comments": 7,
+       "what": "clicked"
+      },
+      {
+       "says": "more senior-friendly low-impact workouts",
+       "comments": 2,
+       "what": "requests"
+      },
+      {
+       "says": "helped restart a healthy journey and improved overall well-being",
+       "comments": 4,
+       "what": "meant"
+      }
+     ],
+     "how_they_are_left": null
+    },
+    {
+     "lesson": "BURN FAT Walking Workout 🎵 Old School 🎵 Knee Friendly No Jumping Low Impact Diet Dance Cardio 15 MIN",
+     "channel": "Coach Angel",
+     "url": "https://www.youtube.com/watch?v=4aKTZLHAI0I",
+     "how_it_goes": "The teacher leads a continuous, low-impact walking-based cardio session. She uses simple, repetitive movements that are easy to follow and gentle on the joints. The workout is structured with a clear countdown timer to help learners pace themselves.",
+     "first_words": [
+      "The teacher welcomes the learner with an upbeat smile and ready posture to begin the low-impact workout."
+     ],
+     "when_it_is_hard": [
+      {
+       "when": "Knee bends can be uncomfortable for some.",
+       "does": "The teacher suggests doing something different during that specific interval."
+      }
+     ],
+     "their_learners_write": [
+      {
+       "says": "knee pain and joint discomfort",
+       "comments": 8,
+       "what": "struggles"
+      },
+      {
+       "says": "difficulty with specific movements like lunges",
+       "comments": 1,
+       "what": "struggles"
+      },
+      {
+       "says": "needing to stop to catch breath",
+       "comments": 1,
+       "what": "struggles"
+      },
+      {
+       "says": "no talking or extra chatter",
+       "comments": 7,
+       "what": "clicked"
+      },
+      {
+       "says": "knee-friendly and low impact",
+       "comments": 5,
+       "what": "clicked"
+      },
+      {
+       "says": "great music selection",
+       "comments": 8,
+       "what": "clicked"
+      },
+      {
+       "says": "simple and easy to follow",
+       "comments": 4,
+       "what": "clicked"
+      },
+      {
+       "says": "countdown timer helps with pacing",
+       "comments": 1,
+       "what": "clicked"
+      },
+      {
+       "says": "omit knee bends for purely knee-friendly workouts",
+       "comments": 1,
+       "what": "requests"
+      },
+      {
+       "says": "more workouts with this music style",
+       "comments": 1,
+       "what": "requests"
+      },
+      {
+       "says": "fast-paced workout with this music",
+       "comments": 1,
+       "what": "requests"
+      },
+      {
+       "says": "more oldies music",
+       "comments": 1,
+       "what": "requests"
+      }
+     ],
+     "how_they_are_left": "The teacher leaves the learner feeling energized and capable of exercising safely with low-impact movements."
+    }
+   ],
    "learners_say": [
     {
      "says": "returning after injuries, surgeries, or long breaks",
-     "comments": 61,
+     "comments": 72,
      "about": "body_adaptation"
     },
     {
-     "says": "physical limitations like bad knees or asthma",
-     "comments": 61,
+     "says": "knee pain and joint discomfort",
+     "comments": 72,
      "about": "body_adaptation"
     },
     {
@@ -3321,6 +4038,11 @@
      "says": "recovery from surgery or illness",
      "comments": 8,
      "about": "other"
+    },
+    {
+     "says": "knee pain and joint discomfort",
+     "comments": 8,
+     "about": "body_adaptation"
     },
     {
      "says": "physical limitations from disabilities, stroke recovery, and joint pain",
@@ -3356,11 +4078,11 @@
      "url": "https://www.youtube.com/watch?v=iq3sC5BxsrE&t=111s"
     },
     {
-     "when": "Having knee pain or feeling restricted on the floor",
-     "does": "Place your hips on a chair and do the stretching and warm-up there.",
-     "teacher": "TribalPro",
-     "dance": "Tribal Fusion Belly Dance",
-     "url": "https://www.youtube.com/watch?v=fbPJIHvtkvE&t=296s"
+     "when": "General physical discomfort or pain during exercise.",
+     "does": "Listen to your body and only do movement that feels safe for you and your baby.",
+     "teacher": "Pregnancy and Postpartum TV",
+     "dance": "During pregnancy (basics)",
+     "url": "https://www.youtube.com/watch?v=G9NVRZN_gp4&t=30s"
     },
     {
      "when": "Feeling pain",
@@ -3420,12 +4142,12 @@
     "studies"
    ],
    "witnesses": {
-    "lessons_made_for_them": 0,
-    "of_them_read_for_what_is_done_for_them": 0,
+    "lessons_made_for_them": 4,
+    "of_them_read_for_what_is_done_for_them": 2,
     "things_done_for_them_confirmed_by_a_second_model": 0,
-    "of_them_read_for_how_they_teach": 0,
-    "things_learners_say": 8,
-    "comments_behind_them": 186,
+    "of_them_read_for_how_they_teach": 4,
+    "things_learners_say": 9,
+    "comments_behind_them": 216,
     "things_teachers_do": 7,
     "teachers": 6,
     "findings_of_studies": 5,
@@ -3449,11 +4171,6 @@
    "done_for_them": [],
    "in_their_lessons": [],
    "learners_say": [
-    {
-     "says": "physical limitations like bad knees or asthma",
-     "comments": 61,
-     "about": "body_adaptation"
-    },
     {
      "says": "poor balance due to age, medical conditions, or injuries",
      "comments": 18,
@@ -3547,32 +4264,25 @@
      "url": "https://www.youtube.com/watch?v=iF60SihuJqk&t=413s"
     },
     {
-     "when": "Having hip or knee discomfort while sitting cross-legged on the floor",
-     "does": "Place a yoga block under your hips to make the seated position more comfortable.",
+     "when": "Problems with knees",
+     "does": "Place hips on a chair to do the stretching and warm-up there",
      "teacher": "TribalPro",
      "dance": "Tribal Fusion Belly Dance",
-     "url": "https://www.youtube.com/watch?v=fbPJIHvtkvE&t=284s"
+     "url": "https://www.youtube.com/watch?v=fbPJIHvtkvE&t=293s"
     },
     {
-     "when": "Having knee pain or feeling restricted on the floor",
-     "does": "Place your hips on a chair and do the stretching and warm-up there.",
+     "when": "Feeling uncomfortable in the seated cross-legged position",
+     "does": "Use a cube or any pillow underneath to be higher",
      "teacher": "TribalPro",
      "dance": "Tribal Fusion Belly Dance",
-     "url": "https://www.youtube.com/watch?v=fbPJIHvtkvE&t=296s"
+     "url": "https://www.youtube.com/watch?v=fbPJIHvtkvE&t=301s"
     },
     {
-     "when": "Feeling uncomfortable in the seated posture",
-     "does": "Use a block or any pillow underneath to lift yourself higher.",
+     "when": "Seated floor stretches being too difficult",
+     "does": "Sit on a chair to work more comfortably",
      "teacher": "TribalPro",
      "dance": "Tribal Fusion Belly Dance",
-     "url": "https://www.youtube.com/watch?v=fbPJIHvtkvE&t=302s"
-    },
-    {
-     "when": "Finding floor sitting difficult for mobility",
-     "does": "Sit on a chair so that it is more comfortable to work.",
-     "teacher": "TribalPro",
-     "dance": "Tribal Fusion Belly Dance",
-     "url": "https://www.youtube.com/watch?v=fbPJIHvtkvE&t=311s"
+     "url": "https://www.youtube.com/watch?v=fbPJIHvtkvE&t=312s"
     },
     {
      "when": "Uncomfortable seated position",
@@ -3580,6 +4290,13 @@
      "teacher": "Guided Dance Meditation",
      "dance": "Arriving and being at ease (basics)",
      "url": "https://www.youtube.com/watch?v=1HvcYfiarrU&t=63s"
+    },
+    {
+     "when": "Lack of back mobility when doing hip circles",
+     "does": "Over time you will be able to stabilize and stay at one level",
+     "teacher": "Lady L Fitness",
+     "dance": "Ura",
+     "url": "https://www.youtube.com/watch?v=3FX0PqatzDk&t=246s"
     }
    ],
    "studies_say": [
@@ -3608,10 +4325,10 @@
     "of_them_read_for_what_is_done_for_them": 0,
     "things_done_for_them_confirmed_by_a_second_model": 0,
     "of_them_read_for_how_they_teach": 0,
-    "things_learners_say": 5,
-    "comments_behind_them": 105,
+    "things_learners_say": 4,
+    "comments_behind_them": 44,
     "things_teachers_do": 22,
-    "teachers": 13,
+    "teachers": 14,
     "findings_of_studies": 1,
     "things_the_craft_says": 0
    }
@@ -3685,26 +4402,207 @@
     "topics": [
      "for-pregnancy"
     ],
-    "kept_under_the_topic": 0,
-    "whose_own_title_says_so": 0,
-    "read_for_what_is_done_for_them": 0,
-    "minutes_read": 0,
-    "read_for_how_they_teach": 0
+    "kept_under_the_topic": 4,
+    "whose_own_title_says_so": 4,
+    "read_for_what_is_done_for_them": 2,
+    "minutes_read": 20,
+    "read_for_how_they_teach": 3
    },
-   "done_for_them": [],
-   "in_their_lessons": [],
+   "done_for_them": [
+    {
+     "does": "The teacher tells the learners they do not need any dance experience and assures them that being perfect does not matter.",
+     "what": "who_it_is_for",
+     "words_given": "You don't have to have any dance experience",
+     "meant_for": "they have never danced",
+     "lesson": "Pregnancy Dance Cardio Workout | Day 14 - 30 Minute Low Impact Pregnancy Dance Workout!",
+     "channel": "Pregnancy and Postpartum TV",
+     "url": "https://www.youtube.com/watch?v=G9NVRZN_gp4&t=9s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher shows a safety message reminding learners to consult their doctor, listen to their body, and stop if they experience adverse symptoms.",
+     "what": "safety",
+     "words_given": "Listen to your body and only do movement that feels safe",
+     "meant_for": "their bodies may feel vulnerable",
+     "lesson": "Pregnancy Dance Cardio Workout | Day 14 - 30 Minute Low Impact Pregnancy Dance Workout!",
+     "channel": "Pregnancy and Postpartum TV",
+     "url": "https://www.youtube.com/watch?v=G9NVRZN_gp4&t=30s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    }
+   ],
+   "in_their_lessons": [
+    {
+     "lesson": "Pregnancy Dance Cardio Workout | Day 14 - 30 Minute Low Impact Pregnancy Dance Workout!",
+     "channel": "Pregnancy and Postpartum TV",
+     "url": "https://www.youtube.com/watch?v=G9NVRZN_gp4",
+     "how_it_goes": "The teacher leads a low-impact dance cardio workout designed for all stages of pregnancy. She guides the learner through a warm-up, a series of repetitive dance-based cardio movements, and a cool-down. Throughout the session, she emphasizes listening to one's body and maintaining a positive, joyful mindset.",
+     "first_words": [
+      "The teacher welcomes the learner to the final day of the challenge for a fun dance party workout."
+     ],
+     "when_it_is_hard": [
+      {
+       "when": "General physical discomfort or pain during exercise.",
+       "does": "Listen to your body and only do movement that feels safe for you and your baby."
+      }
+     ],
+     "their_learners_write": [
+      {
+       "says": "low energy and exhaustion",
+       "comments": 2,
+       "what": "struggles"
+      },
+      {
+       "says": "physical discomfort and body changes",
+       "comments": 2,
+       "what": "struggles"
+      },
+      {
+       "says": "feeling more active and energized",
+       "comments": 10,
+       "what": "clicked"
+      },
+      {
+       "says": "positive mood and emotional boost",
+       "comments": 8,
+       "what": "clicked"
+      },
+      {
+       "says": "feeling confident and strong",
+       "comments": 3,
+       "what": "clicked"
+      },
+      {
+       "says": "more dance and aerobics videos",
+       "comments": 4,
+       "what": "requests"
+      },
+      {
+       "says": "feeling accomplished and prepared for birth",
+       "comments": 5,
+       "what": "meant"
+      }
+     ],
+     "how_they_are_left": null
+    },
+    {
+     "lesson": "EASY DANCE CARDIO HOME WORKOUT - For all levels (Pregnancy/Baby bump friendly)",
+     "channel": "itschrysten",
+     "url": "https://www.youtube.com/watch?v=8ChVq4kIdL0",
+     "how_it_goes": "The teacher leads a warm-up of gentle stretches and movements to prepare the body. She then breaks down dance routines into small, manageable chunks, demonstrating each move clearly. Finally, she combines the moves into a continuous, follow-along dance flow.",
+     "first_words": [
+      "The teacher leads the learners through deep breathing exercises during the warm-up to prepare for the workout."
+     ],
+     "when_it_is_hard": [],
+     "their_learners_write": [
+      {
+       "says": "Physical discomfort like cramps or fatigue",
+       "comments": 3,
+       "what": "struggles"
+      },
+      {
+       "says": "Difficulty keeping up with the music",
+       "comments": 1,
+       "what": "struggles"
+      },
+      {
+       "says": "Fun, low-impact, and easy to follow",
+       "comments": 15,
+       "what": "clicked"
+      },
+      {
+       "says": "Great music selection",
+       "comments": 5,
+       "what": "clicked"
+      },
+      {
+       "says": "Helps with physical discomfort and stiffness",
+       "comments": 4,
+       "what": "clicked"
+      },
+      {
+       "says": "More pregnancy-friendly dance videos",
+       "comments": 10,
+       "what": "requests"
+      },
+      {
+       "says": "Make it a series",
+       "comments": 2,
+       "what": "requests"
+      },
+      {
+       "says": "Feeling empowered, happy, and energetic",
+       "comments": 6,
+       "what": "meant"
+      },
+      {
+       "says": "Feeling connected to the baby",
+       "comments": 2,
+       "what": "meant"
+      }
+     ],
+     "how_they_are_left": "The learner feels energized, supported, and confident in keeping active and dancing safely during pregnancy."
+    },
+    {
+     "lesson": "30 Min Sweaty Cardio Dance Pregnancy Workout | No Jumping | All Trimesters | No Repeat, Fun",
+     "channel": "Eleni Fit",
+     "url": "https://www.youtube.com/watch?v=DVoOim89tk0",
+     "how_it_goes": "The teacher leads a continuous, follow-along cardio dance workout designed for all trimesters of pregnancy. She demonstrates low-impact, standing movements that avoid jumping, ensuring safety while maintaining energy. The session is structured as a series of simple, repetitive dance steps performed to music.",
+     "first_words": [
+      "The teacher begins with an upbeat aerobic warm-up routine."
+     ],
+     "when_it_is_hard": [],
+     "their_learners_write": [
+      {
+       "says": "finding the right intensity",
+       "comments": 1,
+       "what": "struggles"
+      },
+      {
+       "says": "the teacher's energy and positivity",
+       "comments": 10,
+       "what": "clicked"
+      },
+      {
+       "says": "the workout is suitable for all fitness levels",
+       "comments": 4,
+       "what": "clicked"
+      },
+      {
+       "says": "the low-impact, no-jumping format",
+       "comments": 3,
+       "what": "clicked"
+      },
+      {
+       "says": "more pregnancy-specific workouts",
+       "comments": 2,
+       "what": "requests"
+      },
+      {
+       "says": "feeling motivated and supported",
+       "comments": 5,
+       "what": "meant"
+      }
+     ],
+     "how_they_are_left": "The learner feels energized and confident in their ability to stay active during pregnancy."
+    }
+   ],
    "learners_say": [],
    "teachers_do": [],
    "studies_say": [],
    "the_craft_says": [],
    "dances_that_answer": null,
-   "stands_on": "nothing",
-   "spoken_to_by": [],
+   "stands_on": "two kinds of witness or more",
+   "spoken_to_by": [
+    "learners themselves",
+    "teachers"
+   ],
    "witnesses": {
-    "lessons_made_for_them": 0,
-    "of_them_read_for_what_is_done_for_them": 0,
-    "things_done_for_them_confirmed_by_a_second_model": 0,
-    "of_them_read_for_how_they_teach": 0,
+    "lessons_made_for_them": 4,
+    "of_them_read_for_what_is_done_for_them": 2,
+    "things_done_for_them_confirmed_by_a_second_model": 2,
+    "of_them_read_for_how_they_teach": 3,
     "things_learners_say": 0,
     "comments_behind_them": 0,
     "things_teachers_do": 0,

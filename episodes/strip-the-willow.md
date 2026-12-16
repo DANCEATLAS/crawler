@@ -1,8 +1,8 @@
 # Strip the willow — episode pack
 
-*Status: draft · built 2026-12-15 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; two or more connections
+**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** Warm, energetic Scottish ceilidh caller focused on social fun and clear counting
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Spinning Down the Line: The Wild Energy of Strip the Willow
 NARRATION: This is Strip the willow. 18th century.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (FfnyC8IkJTo)
 ON SCREEN: Title card: Strip the willow · Scotland · 18th century
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ NARRATION: Dancers form longways sets of partners facing each other.
 NARRATION: The top couple spins for 16 beats, then the lady strips down the line alternating left-hand turns with opposing men and right-hand turns with her partner.
 NARRATION: The gentleman repeats the process up the line of ladies, followed by both stripping down the line together.
 NARRATION: Watch for The Willow Strip.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (FfnyC8IkJTo)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Longways set facing partner across a parallel aisle
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -310,7 +310,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: danced in everyday modern social wear or traditional Scottish attire like kilts in community halls, ballrooms, and ceilidh venues.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'FfnyC8IkJTo', 'checked_by_vision_model': True, 'title': 'Scottish Cèilidh Dancing. Strip The Willow'}
 Images: 1 licensed — Argyriou at English Wikipedia / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: MISSING
 Motifs: Interlocking elbows in fast circular motion, Parallel rows of dancers clapping and stepping in time, Overhead wide shot of longways lines weaving
@@ -320,9 +320,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 326 tutorial(s) of the folk-circle family studied · videos studied: 326
+Source: 339 tutorial(s) of the folk-circle family studied · videos studied: 339
 Counting: count the 9/8 or 6/8 bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; hop back; 1 2 3 4 5 6; let's go; putar; un dos tres; hajmo zajedno; don't forget to breathe
+Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; let's go; step kick step kick; putar; hop back; un dos tres; 1 2 3 4 5 6; step together step
 
 Sources (2): https://en.wikipedia.org/wiki/Strip_the_willow; https://www.wikidata.org/wiki/Q7624100

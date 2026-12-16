@@ -5,15 +5,19 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 13,
-  "missing": 16
+  "held": 5,
+  "one_witness": 12,
+  "missing": 12
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "held",
+   "value": "soukous",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "performers whom MusicBrainz users tag with it"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -143,16 +147,208 @@
  },
  "canon": {
   "songs": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Sweet Life (La vie est belle)",
+     "by": "Fally Ipupa",
+     "year": "2013",
+     "wikidata": "Q20747045",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
   },
   "performers": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "name": "Kanda Bongo Man",
+     "musicbrainz": "aee0642c-1d8b-4a64-9993-443f94242b2e",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Fally Ipupa",
+     "musicbrainz": "455a23c4-ec18-4e87-893d-db79514eb50b",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Koffi Olomidé",
+     "musicbrainz": "45d921dd-aaf9-4f72-9a8c-101ec24b9186",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Choc Stars",
+     "musicbrainz": "b55005e5-c161-4ad5-86f1-e162afc34580",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Empire Bakuba",
+     "musicbrainz": "1ec98222-34d9-4238-ab84-374b2ecd2423",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Madilu System",
+     "musicbrainz": "83f58e18-23d1-40df-818c-5d5d8c536df7",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Pépé Kallé",
+     "musicbrainz": "c2a1a86c-1219-4a03-b34b-e4db2506bcb0",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Quartier Latin",
+     "musicbrainz": "ecc46382-d9d6-406a-b3fe-2a261ded70fe",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Wenge Musica",
+     "musicbrainz": "14d41b29-0330-43df-84c4-a5b2ca0ee199",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Tabu Ley Rochereau",
+     "musicbrainz": "85a694a0-dde9-4d79-a3b5-11950be0f3de",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Bopol Mansiamina",
+     "musicbrainz": "f65d74ad-c56d-4be1-a07f-e08b7db0f2cf",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Dr. Nico",
+     "musicbrainz": "6d1c9e84-c1a7-47df-aef2-df8d78065827",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Franco",
+     "musicbrainz": "2bafab0b-b22f-44d7-a046-119fb1298a85",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Abeti Masikini",
+     "musicbrainz": "6a382acf-71a7-4c7b-8f2d-bb170905248f",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "African Fiesta",
+     "musicbrainz": "067fbe4f-0e2d-4e5b-884c-7eff793e5dc7",
+     "made_a_work_filed_under_the_style": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
   },
   "albums": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Droit Chemin",
+     "by": "Fally Ipupa",
+     "year": "2006",
+     "wikidata": "Q20813916",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Kin É Bougé",
+     "by": "Wenge Musica",
+     "year": "1991",
+     "wikidata": "Q25695011",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Kwasa Kwasa",
+     "by": "Pépé Kallé",
+     "year": "1987",
+     "wikidata": "Q25694933",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Kwassa Kwassa",
+     "by": "Kanda Bongo Man",
+     "year": "1989",
+     "wikidata": "Q6450254",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Pas de faux pas",
+     "by": "Koffi Olomide",
+     "year": "1992",
+     "wikidata": "Q3367131",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Sans commentaire",
+     "by": "Madilu System",
+     "year": "1993",
+     "wikidata": "Q16675595",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Abracadabra",
+     "by": "Koffi Olomide",
+     "year": "2012",
+     "wikidata": "Q2821799",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Best of Koffi Olomide",
+     "by": "Koffi Olomide",
+     "year": "2002",
+     "wikidata": "Q2373958",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Chante Lutumba Volume 1",
+     "by": "Koffi Olomide",
+     "year": "2011",
+     "wikidata": "Q3198250",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Chante Lutumba Volume 2",
+     "by": "Koffi Olomide",
+     "year": "2011",
+     "wikidata": "Q3198253",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
   },
   "recordings": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
      "title": "Marie Louise",
@@ -160,10 +356,18 @@
      "musicbrainz": "2ac3afd1-7a05-458a-8b93-dbd2caf5a7d9",
      "named_by": "the dance's research",
      "the_name_stands_in_a_checked_source": false
+    },
+    {
+     "title": "Sweet life (La vie est belle)",
+     "performer": "Fally Ipupa",
+     "musicbrainz": "1d34b439-6e52-4b70-8a32-5e6cfe2ae730",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
     }
    ],
    "witnesses": [
-    "MusicBrainz, where each was found"
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
    ]
   },
   "free_recordings": {
@@ -206,5 +410,5 @@
   "the_tradition_is_named": "Democratic Republic of the Congo, Africa",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-16"
 }

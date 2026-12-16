@@ -1,0 +1,393 @@
+{
+ "slug": "tamunangue",
+ "name": "Tamunangue",
+ "pack_version": "e2",
+ "built_at": "2026-12-16T07:15:27Z",
+ "researched_at": "2026-12-16T05:17:40Z",
+ "qc_score": 9.85,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A respectful, grounded master tamunanguero from Lara State who emphasizes spiritual devotion, precision in stick-fighting, and communal joy.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Tamunangue",
+   "sones de negro",
+   "son de negros",
+   "tamunangue larense"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Tamunangue",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Dancers of the Saint: The Sacred Suite of El Tocuyo",
+     "This is Tamunangue. 17th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (NCkUCTJ5sIo)",
+     "Title card: Tamunangue · Venezuela · 17th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The Tamunangue originated in the El Tocuyo valley of Lara State, Venezuela, with documented roots extending back to the 17th century.",
+     "Its establishment is closely tied to the 1609 founding of the Cofradía de San Antonio de Padua, a religious brotherhood based at the Convent of San Francisco specifically created for Afro-descendant morenos and enslaved workers."
+    ],
+    "on_screen": [
+     "Map: Venezuela · South America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "While centered on the June 12 víspera and June 13 feast day of Saint Anthony of Padua, Tamunangue can be executed on any day of the year to fulfill a religious vow (*promesa*).",
+     "Devotees invoke Saint Anthony to find lost objects, seeking partners, or praying for rain, bountiful harvests, and protection against disease.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The Tamunangue suite is structured around eight distinct segments known locally as sones, preceded by a ceremonial duel.",
+     "The suite begins with La Batalla, a slow, solemn stick-fencing movement executed with wooden rods (*varas*) by pairs of *capitanes batalladores* who move to the rhythm of coplas in front of Saint Anthony's image.",
+     "Following this martial opener, partners dance the sones: El Yiyivamos, La Bella, La Juruminga, La Perrendenga, El Poco a Poco, El Galerón, and El Seis Figureao.",
+     "Watch for Esgrima Ceremonial."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (NCkUCTJ5sIo)",
+     "Captions name each signature move as it appears",
+     "Formation: Processional paths, facing pairs, central altar arena, and six-person figure formations."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Musically, the suite is divided into two distinct structural sets executed by a *cantaduría* (group of singers and musicians).",
+     "The first set—comprising La Batalla, La Bella, El Galerón, and El Seis Figureao—features vocal duets moving in parallel melody, passing four-line stanzas (*cuartetas*) down a line of seated paired singers.",
+     "Listen for the cuatro, cinco, tambor cilíndrico.",
+     "A vibrant Afro-Venezuelan sacred suite where strummed cuatros and cincos entwine with rhythmic cylindrical drumming, supporting layered dual-voice harmonies and responsive chorus chants."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Cylindrical drum patterns paired with strummed cuatro and cinco harmonic cycles."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The ritual centers around the home altar and the parish church courtyard.",
+     "On the eve of June 12, devotions open with home *velorios* where altars are adorned with flowers, burning candles, the image of Saint Anthony, and wooden dance rods.",
+     "Following morning mass on June 13, a procession takes Saint Anthony through the streets led by musicians and stick-fighting captains."
+    ],
+    "on_screen": [
+     "Image gallery: 3 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Though consolidated in El Tocuyo, Tamunangue spread across Lara State, developing subtle regional variations in choreography and song structures.",
+     "Rooted in 17th-century Afro-Venezuelan brotherhoods (*cofradías*) and indigenous Jirajara interactions in El Tocuyo, the suite represents a tri-cultural syncretism (African, Spanish, Indigenous)."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore",
+    "needs": [
+     "notable_figures"
+    ]
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [],
+    "on_screen": [
+     "Connections — MISSING"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Performed primarily as a devotional promise (pago de promesa) in honor of Saint Anthony of Padua. When danced as a religious promise, execution occurs before the saint's image and dance rods must be taken directly from the altar."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "In Lara State, Venezuela, communities keep a 400-year-old Afro-Venezuelan vow alive through eight sacred dances and ceremonial stick-fencing.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Cylindrical drum patterns paired with strummed cuatro and cinco harmonic cycles.",
+  "instruments": [
+   "cuatro",
+   "cinco",
+   "tambor cilíndrico"
+  ],
+  "vocal_style": "Parallel two-part vocal duets passing stanzas down paired singers, alternating with solo lead call and two-voice chorus refrains.",
+  "musical_form": "An eight-part suite (La Batalla, El Yiyivamos, La Bella, La Juruminga, La Perrendenga, El Poco a Poco, El Galerón, El Seis Figureao).",
+  "mood": [
+   "devotional",
+   "festive",
+   "ceremonial",
+   "syncretic",
+   "joyful"
+  ],
+  "sound_description": "A vibrant Afro-Venezuelan sacred suite where strummed cuatros and cincos entwine with rhythmic cylindrical drumming, supporting layered dual-voice harmonies and responsive chorus chants.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Tamunangue (Venezuela). Rhythm pattern: Cylindrical drum patterns paired with strummed cuatro and cinco harmonic cycles.. Instruments: cuatro, cinco, tambor cilíndrico. Vocal style: Parallel two-part vocal duets passing stanzas down paired singers, alternating with solo lead call and two-voice chorus refrains.. Form: An eight-part suite (La Batalla, El Yiyivamos, La Bella, La Juruminga, La Perrendenga, El Poco a Poco, El Galerón, El Seis Figureao).. Mood: devotional, festive, ceremonial, syncretic, joyful. It should sound like this: A vibrant Afro-Venezuelan sacred suite where strummed cuatros and cincos entwine with rhythmic cylindrical drumming, supporting layered dual-voice harmonies and responsive chorus chants. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "NCkUCTJ5sIo",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "The ritual centers around the home altar and the parish church courtyard. On the eve of June 12, devotions open with home *velorios* where altars are adorned with flowers, burning candles, the image of Saint Anthony, and wooden dance rods. Following morning mass on June 13, a procession takes Saint Anthony through the streets led by musicians and stick-fighting captains. Upon returning to the church atrium, the saint's image is positioned for day-long adoration and promise-paying dance. Dancers in formal promise rituals carry wooden rods taken straight from the altar; in non-promissory festive performances, the captains carry the rods while the saint's statue is absent.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AEl_galeron.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ALa_Bella.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AEl_Poco_a_Poco.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/El_galeron.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/El_galeron.jpg/1280px-El_galeron.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Rodolfo pimentel / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AEl_galeron.jpg",
+    "description": "This photo has been taken in the country: Venezuela"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/La_Bella.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/La_Bella.jpg/1280px-La_Bella.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Rodolfo pimentel / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALa_Bella.jpg",
+    "description": "This photo has been taken in the country: Venezuela"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/El_Poco_a_Poco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/El_Poco_a_Poco.jpg/1280px-El_Poco_a_Poco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Rodolfo pimentel / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AEl_Poco_a_Poco.jpg",
+    "description": "This photo has been taken in the country: Venezuela"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Polished wooden rods striking rhythmically in front of flower-laden altars",
+   "Cuatro and cinco string instruments played in paired vocal formations",
+   "Procession of Saint Anthony moving through sunlit streets of Lara"
+  ],
+  "costume_notes": "The ritual centers around the home altar and the parish church courtyard. On the eve of June 12, devotions open with home *velorios* where altars are adorned with flowers, burning candles, the image of Saint Anthony, and wooden dance rods. Following morning mass on June 13, a procession takes Saint Anthony through the streets led by musicians and stick-fighting captains. Upon returning to the church atrium, the saint's image is positioned for day-long adoration and promise-paying dance. Dancers in formal promise rituals carry wooden rods taken straight from the altar; in non-promissory festive performances, the captains carry the rods while the saint's statue is absent.",
+  "setting_notes": "While centered on the June 12 víspera and June 13 feast day of Saint Anthony of Padua, Tamunangue can be executed on any day of the year to fulfill a religious vow (*promesa*). Devotees invoke Saint Anthony to find lost objects, seeking partners, or praying for rain, bountiful harvests, and protection against disease. Historically associated with hacienda communities and urban neighborhoods in Lara, the ritual transcended mere social entertainment to become a sacred expression of identity, faith, and communal solidarity.",
+  "map": {
+   "country": "Venezuela",
+   "region": "South America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "73 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 73,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "deong-ttakki-deongtta-eolssu",
+   "1-2-3-4",
+   "uno dos",
+   "dong-gi-dong",
+   "dong-dong-dong",
+   "dong-ta-dong",
+   "loosen those hips",
+   "connect with the earth",
+   "knees have to be bent",
+   "arms and your hands are free",
+   "satu dua tiga empat",
+   "always smile"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "licensed reference footage",
+  "notable figures",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Tamunangue",
+  "https://www.wikidata.org/wiki/Q5397405",
+  "https://es.wikipedia.org/wiki/Tamunangue"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "f26eed2a9256df751f01fa283e1efc3e7dedebac73fd39349686e159d932be3c",
+ "hero_checked": "pass"
+}

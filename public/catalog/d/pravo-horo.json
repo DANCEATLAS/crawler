@@ -250,9 +250,110 @@
   ],
   "via": {
    "sound": "performance",
-   "study_video": "performance"
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "V-w64qy76Cg",
+   "url": "https://www.youtube.com/watch?v=V-w64qy76Cg",
+   "title": "Pravo horo step by step (Bulgarian folklore dance)",
+   "channel": "SHEVITSA",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "7-8 and 1-2-3-4-5",
+   "parts": [
+    {
+     "t": "0:08",
+     "seconds": 8,
+     "segment": "intro",
+     "note": "Greeting and introduction of the teacher"
+    },
+    {
+     "t": "0:33",
+     "seconds": 33,
+     "segment": "context",
+     "note": "Explanation of what Pravo horo is and where it is danced"
+    },
+    {
+     "t": "1:09",
+     "seconds": 69,
+     "segment": "other",
+     "note": "Explanation of body posture and hand holding"
+    },
+    {
+     "t": "2:29",
+     "seconds": 149,
+     "segment": "breakdown",
+     "note": "Step-by-step breakdown of the basic step"
+    },
+    {
+     "t": "4:41",
+     "seconds": 281,
+     "segment": "music_practice",
+     "note": "Practicing the steps with music solo and with a group"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Pravo horo basic step",
+     "counts": "1-2-3-4-5",
+     "description": "Three steps traveling to the right followed by two ground taps starting with the left and right foot"
+    }
+   ],
+   "cues": [
+    "7-8 and 1-2-3-4-5",
+    "direction of our horo is to the right"
+   ],
+   "images": [
+    "you're just like walking"
+   ],
+   "teacher_style": "The teacher is encouraging and structured, breaking down steps into manageable parts while maintaining cultural context. She alternates between explaining posture, hand placement, and footwork, and demonstrating with and without music.",
+   "distinctive_method": "Breaking the dance into two distinct components (traveling steps and ground taps) before merging them together.",
+   "what_works": [
+    "clear counting before starting",
+    "breaking the dance into smaller parts and combining them"
+   ],
+   "what_hinders": [
+    "none noted"
+   ],
+   "evidence": [
+    {
+     "start_s": 229,
+     "end_s": 239,
+     "topic": "teaching",
+     "observation": "Teacher demonstrates footwork facing front while counting aloud",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "weight distribution details on fast steps",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 311,
+     "end_s": 316,
+     "topic": "movement",
+     "observation": "Teacher demonstrates steps in side profile view",
+     "viewpoint": "side, unmirrored",
+     "cannot_infer": "exact foot placement angle",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 441,
+     "end_s": 455,
+     "topic": "movement",
+     "observation": "Teacher dances full routine with music facing front",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "floor grip",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "ueLhAxJ6Ndg",
@@ -313,6 +414,6 @@
   "polished": false,
   "file": "episodes/pravo-horo.json"
  },
- "fingerprint": "caef494e958101a8",
- "updated": "2026-12-15"
+ "fingerprint": "34afd2222de861cc",
+ "updated": "2026-12-16"
 }

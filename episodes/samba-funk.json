@@ -1,0 +1,819 @@
+{
+ "slug": "samba-funk",
+ "name": "Samba funk",
+ "pack_version": "e2",
+ "built_at": "2026-12-16T07:15:27Z",
+ "researched_at": "2026-12-16T05:32:40Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An elegant but edgy Rio dance master who bridges the gap between traditional ballroom and street soul.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Samba funk",
+   "samba-funkeado",
+   "samba soul",
+   "sambalanço"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Samba funk",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "In 1969, pianist Dom Salvador refused to copy American funk records, instead filtering James Brown's quaternary measures through the binary prism of Brazilian samba.",
+     "This is Samba funk. Late 1960s to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (c4eIDxmVmCw)",
+     "Title card: Samba funk · Brazil · Late 1960s to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The genre originated in the late 1960s in Rio de Janeiro, spearheaded by pianist Dom Salvador.",
+     "It was born from a refusal to simply copy American imports; Salvador instead interpreted funk through the 'prism of samba' with his Grupo Abolição.",
+     "This musical shift occurred during the Brazilian military dictatorship as part of a countercultural reaction."
+    ],
+    "on_screen": [
+     "Map: Brazil · South America",
+     "Image — MISSING"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Originally a form of countercultural expression during the military dictatorship, it represents the cross-pollination of Afro-Brazilian and African-American cultures.",
+     "In a modern context, it is practiced in dance academies and social balls as a sophisticated, urban evolution of traditional samba.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance style, known as samba-funkeado, is a 'broken' (quebrada) form of ballroom dance.",
+     "It mixes the partner-work of samba de gafieira with the body movements of charme and hip-hop.",
+     "Dancers perform 'funkeado' body movements characterized by sharp breaks and temporal pauses.",
+     "Watch for Photograph pause, Movimento funkeado."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (c4eIDxmVmCw)",
+     "Captions name each signature move as it appears",
+     "Formation: Partnered ballroom dance moving through the dance floor, but with frequent static pauses"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Samba funk is built on a blend of binary samba measures and quaternary funk measures.",
+     "The instrumentation typically includes keyboards (Rhodes electric piano, clavinet), electric guitar with wah-wah effects, bass guitar, drums, and percussion.",
+     "Listen for the Rhodes electric piano, Clavinet, Moog synthesizer, Oberheim synthesizer.",
+     "The pulse is 4/4 at about 102 beats a minute.",
+     "A dense, groovy mix of 1970s analog synthesizers and sharp electric guitar wah-wah, driven by a bass line that oscillates between Brazilian swing and American funk."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Som, Sangue e Raça — Dom Salvador e Grupo Abolição; Maria Fumaça — Banda Black Rio; Maria Fumaça — Banda Black Rio (1977)",
+     "Waveform or rhythm-pattern graphic: A blend of binary samba syncopation and quaternary funk backbeats"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The dance is primarily found in ballroom settings (dança de salão) and urban dance clubs.",
+     "It is closely associated with the 'charme' culture of Rio de Janeiro.",
+     "While the sources do not specify a uniform, the setting is typically social and urban, reflecting its origins in the 1970s counterculture and modern ballroom schools."
+    ],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Dom Salvador is credited as the inventor of the musical genre.",
+     "Jimmy de Oliveira is the dance teacher who developed the samba-funkeado style.",
+     "While originating in Rio de Janeiro, the style has spread to other parts of Brazil; for example, the CIA de Dança Cabanos is noted for practicing samba-funkeado in Belém do Pará.",
+     "Samba funk is a subgenre of samba and funk."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Samba funk is parent of Samba de gafieira: Samba-funkeado is a direct evolution and variant of this ballroom style.",
+     "Samba funk is influence of Charme: The dance incorporates body movements from the Brazilian charme/hip-hop scene.",
+     "Samba funk is sibling of Samba-rock: Another fusion genre often associated with the same era of musical experimentation."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Establish a samba de gafieira frame with a partner",
+     "Execute a 'broken' walk, incorporating hip-hop-influenced body isolations",
+     "Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a 1960s musical rebellion transformed Rio's elegant ballroom samba into a sharp, syncopated street-influenced phenomenon.",
+     "Sources: 4 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the funk-samba rhythm",
+   "level": "1",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the funk-samba rhythm.",
+      "Level: 1. Difficulty of the dance overall: advanced.",
+      "Your instructor: An elegant but edgy Rio dance master who bridges the gap between traditional ballroom and street soul."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but flexible, allowing for sudden 'broken' isolations and hip-hop influenced weight shifts",
+      "Ballroom frame that breaks into expressive, soul-influenced gestures during pauses",
+      "Funkeado body movement involving isolations and 'quebrada' (broken) transitions"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: A blend of binary samba syncopation and quaternary funk backbeats.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 71 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Establish a samba de gafieira frame with a partner",
+      "Step 2: Execute a 'broken' walk, incorporating hip-hop-influenced body isolations",
+      "Footwork from the sources: Based on samba de gafieira but with syncopated 'breaks' and pauses",
+      "Drill: Clap the binary samba beat"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Identify a 'break' or temporal pause in the music",
+      "Step 4: Freeze the body movement instantly to create a 'photograph' effect",
+      "Drill: Clap the quaternary funk beat"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Step on the 'breaks' in a reference track"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid continuous, fluid motion without the characteristic 'breaks' or pauses"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on upper body 'funkeado' isolations and rhythmic arm pauses while seated. · For children: Musical Statues: Dancers must strike a 'photograph' pose whenever the music hits a break."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on upper body 'funkeado' isolations and rhythmic arm pauses while seated.",
+      "For children: Musical Statues: Dancers must strike a 'photograph' pose whenever the music hits a break."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 102 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the funk-samba rhythm.",
+      "Originally a form of countercultural expression during the military dictatorship, it represents the cross-pollination of Afro-Brazilian and African-American cultures.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "The Funkeado Isolation",
+   "level": "2",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: The Funkeado Isolation.",
+      "Level: 2. Difficulty of the dance overall: advanced.",
+      "Your instructor: An elegant but edgy Rio dance master who bridges the gap between traditional ballroom and street soul."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but flexible, allowing for sudden 'broken' isolations and hip-hop influenced weight shifts",
+      "Ballroom frame that breaks into expressive, soul-influenced gestures during pauses",
+      "Funkeado body movement involving isolations and 'quebrada' (broken) transitions"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: A blend of binary samba syncopation and quaternary funk backbeats.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 71 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Resume movement by transitioning the weight through a funkeado body roll",
+      "Drill: Torso isolations to the beat"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Photograph pause: A sudden temporal pause in movement that mimics a still photo",
+      "Movimento funkeado: A broken body movement influenced by hip-hop and soul aesthetics",
+      "Drill: Practice the 'broken' walk with a partner"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Weight shifts that mimic hip-hop 'charme' style"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid continuous, fluid motion without the characteristic 'breaks' or pauses"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on upper body 'funkeado' isolations and rhythmic arm pauses while seated. · For children: Musical Statues: Dancers must strike a 'photograph' pose whenever the music hits a break."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on upper body 'funkeado' isolations and rhythmic arm pauses while seated.",
+      "For children: Musical Statues: Dancers must strike a 'photograph' pose whenever the music hits a break."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Partnered ballroom dance moving through the dance floor, but with frequent static pauses"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 102 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: The Funkeado Isolation.",
+      "Dom Salvador is credited as the inventor of the musical genre.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "The Photograph Freeze",
+   "level": "3",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: The Photograph Freeze.",
+      "Level: 3. Difficulty of the dance overall: advanced.",
+      "Your instructor: An elegant but edgy Rio dance master who bridges the gap between traditional ballroom and street soul."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but flexible, allowing for sudden 'broken' isolations and hip-hop influenced weight shifts",
+      "Ballroom frame that breaks into expressive, soul-influenced gestures during pauses",
+      "Funkeado body movement involving isolations and 'quebrada' (broken) transitions"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: A blend of binary samba syncopation and quaternary funk backbeats.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 71 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Freeze the body movement instantly to create a 'photograph' effect",
+      "Step 2: Resume movement by transitioning the weight through a funkeado body roll",
+      "Drill: Dance a basic gafieira sequence"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Photograph pause: A sudden temporal pause in movement that mimics a still photo",
+      "Movimento funkeado: A broken body movement influenced by hip-hop and soul aesthetics",
+      "Drill: Freeze instantly on a random musical cue"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Hold a 'photograph' pose for 2 beats before resuming"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid continuous, fluid motion without the characteristic 'breaks' or pauses"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on upper body 'funkeado' isolations and rhythmic arm pauses while seated. · For children: Musical Statues: Dancers must strike a 'photograph' pose whenever the music hits a break."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on upper body 'funkeado' isolations and rhythmic arm pauses while seated.",
+      "For children: Musical Statues: Dancers must strike a 'photograph' pose whenever the music hits a break."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Partnered ballroom dance moving through the dance floor, but with frequent static pauses"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 102 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: The Photograph Freeze.",
+      "Samba funk is a subgenre of samba and funk.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 102,
+  "meter": "4/4",
+  "rhythm_pattern": "A blend of binary samba syncopation and quaternary funk backbeats",
+  "instruments": [
+   "Rhodes electric piano",
+   "Clavinet",
+   "Moog synthesizer",
+   "Oberheim synthesizer",
+   "Electric guitar with wah-wah",
+   "Electric bass",
+   "Drums",
+   "Percussion"
+  ],
+  "vocal_style": "Soulful, rhythmic, often featuring call-and-response or gritty delivery",
+  "musical_form": "Verse-chorus with extended instrumental breaks for dancing",
+  "mood": [
+   "contagious",
+   "hybrid",
+   "gritty",
+   "urban",
+   "syncopated"
+  ],
+  "sound_description": "A dense, groovy mix of 1970s analog synthesizers and sharp electric guitar wah-wah, driven by a bass line that oscillates between Brazilian swing and American funk.",
+  "listen_before_composing": [
+   "Som, Sangue e Raça — Dom Salvador e Grupo Abolição",
+   "Maria Fumaça — Banda Black Rio",
+   "Maria Fumaça — Banda Black Rio (1977)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Samba funk (Brazil). Meter 4/4. Tempo about 102 bpm. Rhythm pattern: A blend of binary samba syncopation and quaternary funk backbeats. Instruments: Rhodes electric piano, Clavinet, Moog synthesizer, Oberheim synthesizer, Electric guitar with wah-wah, Electric bass, Drums, Percussion. Vocal style: Soulful, rhythmic, often featuring call-and-response or gritty delivery. Form: Verse-chorus with extended instrumental breaks for dancing. Mood: contagious, hybrid, gritty, urban, syncopated. It should sound like this: A dense, groovy mix of 1970s analog synthesizers and sharp electric guitar wah-wah, driven by a bass line that oscillates between Brazilian swing and American funk. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 71
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 102
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "c4eIDxmVmCw",
+   "checked_by_vision_model": false,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "The dance is primarily found in ballroom settings (dança de salão) and urban dance clubs. It is closely associated with the 'charme' culture of Rio de Janeiro. While the sources do not specify a uniform, the setting is typically social and urban, reflecting its origins in the 1970s counterculture and modern ballroom schools.",
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [],
+  "motifs": [
+   "Analog synthesizers (Moog/Oberheim)",
+   "Still photography flash effects during dance pauses",
+   "The contrast between 1970s vinyl records and modern ballroom floors",
+   "Wah-wah pedal movement"
+  ],
+  "costume_notes": "The dance is primarily found in ballroom settings (dança de salão) and urban dance clubs. It is closely associated with the 'charme' culture of Rio de Janeiro. While the sources do not specify a uniform, the setting is typically social and urban, reflecting its origins in the 1970s counterculture and modern ballroom schools.",
+  "setting_notes": "Originally a form of countercultural expression during the military dictatorship, it represents the cross-pollination of Afro-Brazilian and African-American cultures. In a modern context, it is practiced in dance academies and social balls as a sophisticated, urban evolution of traditional samba.",
+  "map": {
+   "country": "Brazil",
+   "region": "South America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "40 tutorial(s) of the ballroom-partner family studied",
+  "videos_studied": 40,
+  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → full",
+   "repetitions per step: about 3"
+  ],
+  "cues": [
+   "slow slow quick quick",
+   "side",
+   "side close side",
+   "side together side",
+   "triple step",
+   "side step",
+   "one beat per step",
+   "five six seven and",
+   "push with the palm",
+   "use your right arm",
+   "slightly activate the arm",
+   "rock replace side together side"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "recap",
+   "music_practice"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "the hero video's vision check",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Samba_funk",
+  "https://www.wikidata.org/wiki/Q10367221",
+  "https://pt.wikipedia.org/wiki/Samba-funk",
+  "https://fr.wikipedia.org/wiki/Samba_funk"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "c05722df88c8b021df7b1e6853ca3c8f2272c349e4a1c025fa5d3fc5a6bbb749",
+ "hero_checked": "fail"
+}

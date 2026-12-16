@@ -1,0 +1,131 @@
+{
+ "youtube_id": "MHUlkPUJhmk",
+ "slug": "tandok-dance",
+ "dance": "Tandok dance",
+ "title": "Belajar Tari Tandok utk anak2 sanggar Zhenna.",
+ "channel": "Sanggar Zhenna",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-16T06:51:20Z",
+ "url": "https://www.youtube.com/watch?v=MHUlkPUJhmk",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher leads the group by demonstrating the movements while counting aloud. She provides verbal corrections and encouragement to the students throughout the session.",
+  "language": "Indonesian",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "follow_along",
+    "note": "The teacher and students perform the dance together."
+   },
+   {
+    "t": "1:19",
+    "segment": "breakdown",
+    "note": "The teacher demonstrates a specific hand movement while counting."
+   },
+   {
+    "t": "2:19",
+    "segment": "follow_along",
+    "note": "The group practices a sequence of steps while holding the tandok."
+   }
+  ],
+  "counting_scheme": "1-2-3-4",
+  "cues": [
+   "Tangan dikuatkan",
+   "Tangan diayun",
+   "Tangan diayun ke depan"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "The teacher corrects the students' hand movements to be stronger."
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Hand movement",
+    "counts": "1-2-3-4",
+    "description": "A rhythmic hand gesture mimicking the gathering of rice."
+   },
+   {
+    "name": "Walking with tandok",
+    "counts": "1-2-3-4",
+    "description": "Walking while balancing or holding the tandok container."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "The teacher demonstrates the movements clearly while counting."
+   ],
+   "what_hinders": [
+    "The video is a continuous performance without a clear breakdown of individual steps."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:06",
+    "text": "Tangannya dikuatkan"
+   },
+   {
+    "t": "1:25",
+    "text": "Naik, naik, naik, naik"
+   },
+   {
+    "t": "2:19",
+    "text": "Ayo, ayo, ayo, ayo, ayo, ayo, ayo, ayo, ayo, ayo, ayo, ayo, ayo, ayo, ayo"
+   },
+   {
+    "t": "2:45",
+    "text": "Tangannya dikuatkan, ayo, ayo, ayo, ayo, ayo, ayo, ayo, ayo, ayo, ayo, ayo, ayo, ayo, ayo, ayo"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "movement",
+    "observation": "The teacher and students are performing a dance with hand gestures while holding a tandok container.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 119,
+    "end_s": 129,
+    "topic": "teaching",
+    "observation": "The teacher demonstrates a hand movement while counting aloud to guide the students.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 219,
+    "end_s": 229,
+    "topic": "movement",
+    "observation": "The group performs a sequence of steps while holding the tandok.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher uses a repetitive counting method combined with constant verbal encouragement to keep the students in rhythm."
+ },
+ "attempts": 1
+}

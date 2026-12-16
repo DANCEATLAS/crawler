@@ -1,13 +1,53 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "not described in sources",
+      "footwork": "not described in sources",
+      "formation_and_space": "Groups of seven to thirteen dancers in seated or standing formations.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Rapa'i"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "religious",
+        "traditional"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "",
+      "vocal_style": "Singing of pantun verses containing religious teachings."
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Groups of seven to thirteen dancers in seated or standing formations.",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "52270c7a5b78ded91802c3dc605cf24400e920830eaa3b49d0bb72569c42def7",
+  "fingerprint": "9197f7baef7430890754828149e18dec21a5e433843ee5df58378d17998059a5",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +55,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
+      "movement: footwork, posture, what_to_avoid",
       "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic patterns used in the Rapa'i accompaniment for Indang? Evidence needed: Ethnomusicological field recordings or technical manuals of Minangkabau percussion."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +74,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the core seated or standing movement sequences that define the dance? Evidence needed: Visual documentation of traditional Indang performances in Pariaman."
     ]
   },
   "id": "atlas:indang",
@@ -45,8 +86,27 @@
   ],
   "music_options": [],
   "name": "Indang",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "cdf5751ce468e52e",
+      "next_evidence": "Ethnomusicological field recordings or technical manuals of Minangkabau percussion.",
+      "question": "What are the specific rhythmic patterns used in the Rapa'i accompaniment for Indang?",
+      "source": "https://en.wikipedia.org/wiki/Indang_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "To allow for accurate musical recreation as requested in the music_profile."
+    },
+    {
+      "domain": "video",
+      "id": "961905e9eb47b87f",
+      "next_evidence": "Visual documentation of traditional Indang performances in Pariaman.",
+      "question": "What are the core seated or standing movement sequences that define the dance?",
+      "source": "https://en.wikipedia.org/wiki/Indang_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide actionable movement instructions for the movement_profile."
+    }
+  ],
+  "research_file": "research_results/indang.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +118,8 @@
   "slug": "indang",
   "sources": [
     "https://en.wikipedia.org/wiki/Indang_dance",
-    "https://lagudaerah.com/en/badindin-english-meaning-lyrics-tari-indang-history/"
+    "https://www.wikidata.org/wiki/Q57609581"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

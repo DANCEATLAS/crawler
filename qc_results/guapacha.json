@@ -1,0 +1,123 @@
+{
+ "slug": "guapacha",
+ "qc_at": "2026-12-16T05:52:59Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "reject",
+ "qc_score": 8.4,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Guapacha"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "69"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "156"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "In competitive ballroom, 'Guapacha timing' is a mandatory syncopated rhythmic de"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "443"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "1935"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,costume_and_setting,occasions_and_meaning"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "5/6 rate=0.833"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "2"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Cuba"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "Caribbean"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": "codified"
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "3 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=['religious'] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 7,
+  "respect": 10,
+  "specificity": 9,
+  "teaching_value": 8,
+  "is_a_dance": false,
+  "factual_doubt": [
+   "The claim that Guapacha is a 'standalone genre' or 'social-dance style' in the 1960s is not supported by the provided evidence, which only confirms its existence as a competitive ballroom rhythmic device."
+  ],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": "Cha-Cha-Cha",
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 8,
+  "verdict": "publish",
+  "notes": "The profile correctly identifies that Guapacha is primarily a rhythmic device in modern competitive ballroom rather than a distinct dance. While the historical claims about 1960s Cuba are not fully supported by the provided evidence, the technical description of its use in the DSFR syllabus is accurate and well-documented."
+ },
+ "judge_reused": false,
+ "duplicate_of": null,
+ "is_sacred": false,
+ "restriction": null,
+ "reasons": [
+  "judge_score=8.4",
+  "doubts=1",
+  "not_a_dance"
+ ],
+ "citation": {
+  "claims": 6,
+  "supported": 5,
+  "rate": 0.833
+ },
+ "researched_at": "2026-12-16T05:45:24Z"
+}

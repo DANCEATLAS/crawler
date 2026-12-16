@@ -1,6 +1,6 @@
 # Angama — episode pack
 
-*Status: withheld-chapters · built 2026-12-15 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-16 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: When Spirits Speak: The Masked Ancestors of Yaeyama
 NARRATION: This is Angama. Edo period (1657) to present.
-ON SCREEN: Hero video, first 10 seconds (dR3thM8iLc0)
+ON SCREEN: Hero video, first 10 seconds (4u4vzvaQ36c)
 ON SCREEN: Title card: Angama · Japan · Edo period (1657) to present
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: In rural communities and remote islands, Angama is performed outdoors
 NARRATION: Male and female dancers circle around the central group, moving to the rhythmic pulse of drums, gongs, flutes, and sanshin while clapping along with the beat.
 NARRATION: In the samurai communities of Ishigaki Island, the performance takes place indoors.
 NARRATION: Watch for Nenbutsu Hand Clap, Ushumai and Nmi Dialogue.
-ON SCREEN: Hero video full screen, 30–45 s (dR3thM8iLc0)
+ON SCREEN: Hero video full screen, 30–45 s (4u4vzvaQ36c)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Circular formation surrounding musicians in open gardens (rural style) or indoor home arrangement facing spectators (samurai style)
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -104,7 +104,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'dR3thM8iLc0', 'checked_by_vision_model': False, 'title': 'Angama nalathu Pasuram-22 Margazhi Festival 2021 "Thirupavai Series" Natana Sangamam Dance'}
+Hero video: {'youtube_id': '4u4vzvaQ36c', 'checked_by_vision_model': False, 'title': 'Angamaly DiST College Dance 2k18 | South Indian Style | Kerala'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Expressive wooden masks of Ushumai (old man) and Nmi (old woman), Traditional home altars illuminated during the Sōrin festival, Concentric circular movement of dancers in moonlit village gardens, Sanshin player leading a parading procession through village paths
@@ -114,9 +114,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 71 tutorial(s) of the ritual-sacred family studied · videos studied: 71
+Source: 73 tutorial(s) of the ritual-sacred family studied · videos studied: 73
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: deong-ttakki-deongtta-eolssu; uno dos; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop
+Cues: deong-ttakki-deongtta-eolssu; 1-2-3-4; uno dos; dong-gi-dong; dong-dong-dong; dong-ta-dong; loosen those hips; connect with the earth; knees have to be bent; arms and your hands are free; satu dua tiga empat; always smile
 
 Sources (2): https://en.wikipedia.org/wiki/Angama_(dance); https://www.wikidata.org/wiki/Q2590839

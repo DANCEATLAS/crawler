@@ -1,0 +1,177 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex improvised décimas",
+          "Long periods of standing"
+        ],
+        "counts": "Use the phrase 'café con pan' to teach the rhythm.",
+        "duration_minutes": "15",
+        "game_version": "The 'Iguana' game: dancers mimic the animal's movements on the floor during the chorus."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid redobles",
+          "Jumping",
+          "Hard stamps on concrete"
+        ],
+        "counts": "1-2-3, 1-2-3 (simplified 6/8)",
+        "seated_version": "Perform the 'café con pan' rhythm using palms on thighs or feet while seated.",
+        "standing_version": "Hold the back of a chair for balance while performing light heel taps.",
+        "tempo_and_range": "Reduce tempo by 20%; focus on the rhythmic pattern rather than force."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Generally held naturally at the sides or used to slightly lift the skirt (for women).",
+      "difficulty": "intermediate",
+      "footwork": "Percussive zapateado using heels and soles to create rhythmic patterns like 'café con pan'.",
+      "formation_and_space": "Dancers occupy the limited space of the tarima, often facing a partner or in a line of women.",
+      "hips_and_torso": "Stable torso to allow for isolated, rapid leg movements.",
+      "levels_and_jumps": "Primarily low to the ground; no significant jumps.",
+      "partnering": "Non-contact; partners communicate through rhythmic exchange and eye contact.",
+      "posture": "Upright but relaxed, with weight centered over the balls of the feet for rapid footwork.",
+      "signature_moves": [
+        {
+          "description": "Rapid, loud percussive stamps performed during instrumental breaks.",
+          "name": "Redobles"
+        },
+        {
+          "description": "Lighter, traveling steps used while the singer is performing verses.",
+          "name": "Mudanzas"
+        }
+      ],
+      "tempo_feel": "Driving and syncopated, with a focus on the 'counter-time' (contratiempo).",
+      "what_to_avoid": "Avoid over-dancing during the vocal sections (pregones) to respect the singer's verses."
+    },
+    "music_profile": {
+      "instruments": [
+        "jarana jarocha",
+        "requinto jarocho",
+        "arpa jarocha",
+        "tarima",
+        "quijada",
+        "marimbol"
+      ],
+      "meter": "6/8 and 3/4",
+      "mood_keywords": [
+        "festive",
+        "rhythmic",
+        "communal",
+        "improvised"
+      ],
+      "musical_form": "Alternation of instrumental figures and vocal pregones",
+      "reference_recordings": [
+        {
+          "artist": "Los Cojolites",
+          "title": "La Bamba"
+        },
+        {
+          "artist": "Mono Blanco",
+          "title": "El Siquisirí"
+        }
+      ],
+      "rhythm_pattern": "1/8 - 1/4 - 1/4 - 1/8 (café con pan)",
+      "sound_description": "A bright, driving acoustic sound dominated by the rhythmic strumming of jaranas and the sharp, percussive stamps of feet on wood. The harp provides melodic flourishes while the quijada adds a rattling texture.",
+      "tempo_bpm": "120",
+      "vocal_style": "High-pitched falsetto and call-and-response pregones"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step onto the tarima to establish the percussive base",
+        "Execute the 'café con pan' rhythm with the heels and soles",
+        "Perform 'mudanzas' (softer traveling steps) during the vocal pregón",
+        "Execute 'redobles' (loud percussive stamps) during instrumental figures",
+        "Maintain a dialogue with the jarana player's strumming"
+      ],
+      "formation": "Couples or groups around and on a wooden platform (tarima)",
+      "level_notes": "Beginners focus on the 'café con pan' rhythm; advanced dancers improvise complex redobles.",
+      "rhythm": "Sesquiáltera (alternating 3/4 and 6/8)"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "479d897509e8606b433b79fa7c02b2a182e64603c1fc1f8142fa3ef0eae5eab2",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific 'mudanza' patterns that are exclusive to certain sones like 'La Bruja' or 'El Cascabel'? Evidence needed: https://es.wikipedia.org/wiki/Son_jarocho"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific visual cues for the transition between 'mudanzas' and 'redobles' in a community setting? Evidence needed: https://es.wikipedia.org/wiki/Son_jarocho"
+    ]
+  },
+  "id": "atlas:fandango-jarocho-mexico",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Fandango Jarocho",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "910bd9355b54de83",
+      "next_evidence": "https://es.wikipedia.org/wiki/Son_jarocho",
+      "question": "What are the specific visual cues for the transition between 'mudanzas' and 'redobles' in a community setting?",
+      "source": "https://es.wikipedia.org/wiki/Son_jarocho",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure the interactive system can accurately provide feedback on timing transitions."
+    },
+    {
+      "domain": "research",
+      "id": "45b4a7ba3de7d65f",
+      "next_evidence": "https://es.wikipedia.org/wiki/Son_jarocho",
+      "question": "Are there specific 'mudanza' patterns that are exclusive to certain sones like 'La Bruja' or 'El Cascabel'?",
+      "source": "https://es.wikipedia.org/wiki/Son_jarocho",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide son-specific instruction rather than generic footwork."
+    }
+  ],
+  "research_file": "research_results/fandango-jarocho-mexico.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "fandango-jarocho-mexico",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Son_jarocho",
+    "https://www.wikidata.org/wiki/Q1797650",
+    "https://es.wikipedia.org/wiki/Son_jarocho",
+    "https://fr.wikipedia.org/wiki/Son_jarocho",
+    "https://pt.wikipedia.org/wiki/Son_jarocho",
+    "https://it.wikipedia.org/wiki/Son_jarocho"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

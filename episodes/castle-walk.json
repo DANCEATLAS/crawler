@@ -1,0 +1,843 @@
+{
+ "slug": "castle-walk",
+ "name": "Castle Walk",
+ "pack_version": "e2",
+ "built_at": "2026-12-16T07:15:26Z",
+ "researched_at": "2026-12-16T05:27:56Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An elegant, precise vintage ballroom specialist detailing historical posture and footwork dynamics.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Castle Walk",
+   "The Castle Walk"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Castle Walk",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Strutting into the Ragtime Age: The Castle Walk",
+     "This is Castle Walk. 1910s."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (yp1qZZ0_Hl8)",
+     "Title card: Castle Walk · United States · 1910s"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The Castle Walk emerged in the United States during the craze for modern social dances in the early 1910s.",
+     "Originated and made famous by the husband-and-wife ballroom exhibition team of Vernon and Irene Castle, the dance took its moniker from their signature styling and led their 1913 touring stage show.",
+     "The movement was integrated into the One-Step and the Tango, gaining rapid popularity across American ballrooms."
+    ],
+    "on_screen": [
+     "Map: United States · North America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Though Caroline Walker observed in 1914 that the dance appeared \"very foolish\" to onlookers, she emphasized that it provided \"great fun for those doing it.\" It functioned as a highlight of social dance programs and exhibition routines, reflecting the shift away from older formal dances toward dynamic, syncopated partner dances.",
+     "Today it is a historical tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Executed in a closed partner hold, the leader moves continuously forward while the follower steps backward.",
+     "The hold requires the leader's arm to encircle the follower directly under her arm, while the follower's left hand rests on the leader's right arm; the joined hands (leader's left, follower's right) are held high.",
+     "The leader initiates forward on the left foot as the follower steps back on her right foot, gliding or strutting on the toes with one count of music assigned to each step.",
+     "Watch for Tightening Circle and Three Whirls, Castle Walk Strut."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (yp1qZZ0_Hl8)",
+     "Captions name each signature move as it appears",
+     "Formation: Closed partner hold; travels in straight paths, figure-eight, zig-zag, or a tightening spiral circle."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The dance's primary musical accompaniment, \"The Castle Walk\" (subtitled trot and one-step), was published by Jos.",
+     "W. Stern & Co. in 1914.",
+     "Listen for the orchestral brass, reeds, strings, percussion.",
+     "The pulse is 2/4 or 4/4.",
+     "A brisk ragtime-era brass band and society orchestra arrangement marked by crisp half-measure syncopation, driving upbeat percussion, and rhythmic momentum tailored for fast walking steps."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Castle Walk — Europe's Society Orchestra; Castle Walk — Prince's Band",
+     "Waveform or rhythm-pattern graphic: Half-measure syncopation"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Documented in 1910s manuals and stage show materials, the Castle Walk was performed in formal ballrooms and exhibition halls.",
+     "Men wore standard high-society evening tailcoats or suits, while women wore early 20th-century tea gowns or streamlined modern ballroom dresses that permitted uninhibited forward and backward walking strides."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Vernon and Irene Castle are the central originators who brought the dance to public prominence.",
+     "Musically, James Reese Europe and Ford Thompson Dabney are pivotal, having composed the signature piece commissioned by the Castles to accompany their social dancing ventures.",
+     "The Castle Walk developed as a stylized variation within the One-Step family and was frequently introduced into figures of the Tango."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Castle Walk is parent of One-Step: The Castle Walk originated as a specialized, highly popular variation of the One-Step.",
+     "Castle Walk is influence of Tango: The Castle Walk gained widespread popularity after being introduced into ballroom Tango sequences."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Leader steps forward with left foot, landing on the ball of foot in fourth position with knee straight and toe down.",
+     "Follower steps backward with right foot on toes, matching the leader's direct step.",
+     "Count it: 1-2-3-4-5-6-7-8.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Step back to 1913 as Vernon and Irene Castle revolutionize American ballroom dancing with high hands, straight knees, and rapid spins.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the forward toe-first walk in partner hold",
+   "level": "Basic",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the forward toe-first walk in partner hold.",
+      "Level: Basic. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An elegant, precise vintage ballroom specialist detailing historical posture and footwork dynamics."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Erect, firm body with shoulders held level; knees held straight on the advancing foot.",
+      "Leader's right arm encircles follower just under her arm; follower's left hand rests on leader's right arm. Joined hands (leader's left, follower's right) held high.",
+      "Body kept firm without hip rocking; sharp twist punctuating each step via supporting foot pivot."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4-5-6-7-8. The meter is 2/4 or 4/4.",
+      "Rhythm pattern: Half-measure syncopation.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Leader steps forward with left foot, landing on the ball of foot in fourth position with knee straight and toe down.",
+      "Step 2: Follower steps backward with right foot on toes, matching the leader's direct step.",
+      "Footwork from the sources: Leader advances forward planting foot in fourth position, toe down so the ball of the foot strikes first; follower steps backward on toes. Pivoting on supporting foot creates a sharp twist per step.",
+      "Drill: Practice forward steps landing on the ball of foot with straight knees."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Pivot on supporting foot to create a sharp twist at each step while keeping shoulders level.",
+      "Step 4: Describe a large floor circle that gradually spirals smaller.",
+      "Drill: Add the pivot twist on the supporting foot."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Connect in closed position with high hand hold."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid moving shoulders or swinging hips; avoid letting heels strike first when advancing."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform rhythmic upper-body frame holds and tap toes in a straight-knee forward projection on alternating counts. · For children: Follow-the-leader spiraling walk game where dancers shrink the circle until performing a dramatic group freeze-dip."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform rhythmic upper-body frame holds and tap toes in a straight-knee forward projection on alternating counts.",
+      "For children: Follow-the-leader spiraling walk game where dancers shrink the circle until performing a dramatic group freeze-dip."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4-5-6-7-8.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the forward toe-first walk in partner hold.",
+      "Though Caroline Walker observed in 1914 that the dance appeared \"very foolish\" to onlookers, she emphasized that it provided \"great fun for those doing it.\" It functioned as a highlight of social dance programs and exhibition routines, reflecting the shift away from older formal dances toward dynamic, syncopated partner dances.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Navigate spatial figures with the partner",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Navigate spatial figures with the partner.",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An elegant, precise vintage ballroom specialist detailing historical posture and footwork dynamics."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Erect, firm body with shoulders held level; knees held straight on the advancing foot.",
+      "Leader's right arm encircles follower just under her arm; follower's left hand rests on leader's right arm. Joined hands (leader's left, follower's right) held high.",
+      "Body kept firm without hip rocking; sharp twist punctuating each step via supporting foot pivot."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4-5-6-7-8. The meter is 2/4 or 4/4.",
+      "Rhythm pattern: Half-measure syncopation.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Perform three rapid whirls (one complete revolution per musical beat) and conclude with a dip.",
+      "Drill: Walk in direct lines down the room."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Tightening Circle and Three Whirls: Couples trace a spiraling circle that gradually shrinks, ending in three rapid 360-degree spins executed at one revolution per musical beat.",
+      "Castle Walk Strut: Forward toe-first walking step with straight knees and a subtle supporting-foot pivot twist.",
+      "Drill: Trace figure-eight patterns."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Execute the tightening spiral circle."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid moving shoulders or swinging hips; avoid letting heels strike first when advancing."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform rhythmic upper-body frame holds and tap toes in a straight-knee forward projection on alternating counts. · For children: Follow-the-leader spiraling walk game where dancers shrink the circle until performing a dramatic group freeze-dip."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform rhythmic upper-body frame holds and tap toes in a straight-knee forward projection on alternating counts.",
+      "For children: Follow-the-leader spiraling walk game where dancers shrink the circle until performing a dramatic group freeze-dip."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4-5-6-7-8.",
+      "Full tempo, the whole sequence, twice. Formation: Closed partner hold; travels in straight paths, figure-eight, zig-zag, or a tightening spiral circle."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Navigate spatial figures with the partner.",
+      "Vernon and Irene Castle are the central originators who brought the dance to public prominence.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Execute the high-speed whirls and dip",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Execute the high-speed whirls and dip.",
+      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An elegant, precise vintage ballroom specialist detailing historical posture and footwork dynamics."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Erect, firm body with shoulders held level; knees held straight on the advancing foot.",
+      "Leader's right arm encircles follower just under her arm; follower's left hand rests on leader's right arm. Joined hands (leader's left, follower's right) held high.",
+      "Body kept firm without hip rocking; sharp twist punctuating each step via supporting foot pivot."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4-5-6-7-8. The meter is 2/4 or 4/4.",
+      "Rhythm pattern: Half-measure syncopation.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Describe a large floor circle that gradually spirals smaller.",
+      "Step 2: Perform three rapid whirls (one complete revolution per musical beat) and conclude with a dip.",
+      "Drill: Practice single-beat full revolutions."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Tightening Circle and Three Whirls: Couples trace a spiraling circle that gradually shrinks, ending in three rapid 360-degree spins executed at one revolution per musical beat.",
+      "Castle Walk Strut: Forward toe-first walking step with straight knees and a subtle supporting-foot pivot twist.",
+      "Drill: Chain three rapid whirls continuously."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Transition smoothly into the final dip."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid moving shoulders or swinging hips; avoid letting heels strike first when advancing."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform rhythmic upper-body frame holds and tap toes in a straight-knee forward projection on alternating counts. · For children: Follow-the-leader spiraling walk game where dancers shrink the circle until performing a dramatic group freeze-dip."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform rhythmic upper-body frame holds and tap toes in a straight-knee forward projection on alternating counts.",
+      "For children: Follow-the-leader spiraling walk game where dancers shrink the circle until performing a dramatic group freeze-dip."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4-5-6-7-8.",
+      "Full tempo, the whole sequence, twice. Formation: Closed partner hold; travels in straight paths, figure-eight, zig-zag, or a tightening spiral circle."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute the high-speed whirls and dip.",
+      "The Castle Walk developed as a stylized variation within the One-Step family and was frequently introduced into figures of the Tango.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "2/4 or 4/4",
+  "rhythm_pattern": "Half-measure syncopation",
+  "instruments": [
+   "orchestral brass",
+   "reeds",
+   "strings",
+   "percussion"
+  ],
+  "vocal_style": "Instrumental dance music",
+  "musical_form": "Trot and one-step sectional form",
+  "mood": [
+   "lively",
+   "strutting",
+   "syncopated",
+   "energetic"
+  ],
+  "sound_description": "A brisk ragtime-era brass band and society orchestra arrangement marked by crisp half-measure syncopation, driving upbeat percussion, and rhythmic momentum tailored for fast walking steps.",
+  "listen_before_composing": [
+   "Castle Walk — Europe's Society Orchestra",
+   "Castle Walk — Prince's Band"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Castle Walk (United States). Meter 2/4 or 4/4. Rhythm pattern: Half-measure syncopation. Instruments: orchestral brass, reeds, strings, percussion. Vocal style: Instrumental dance music. Form: Trot and one-step sectional form. Mood: lively, strutting, syncopated, energetic. It should sound like this: A brisk ragtime-era brass band and society orchestra arrangement marked by crisp half-measure syncopation, driving upbeat percussion, and rhythmic momentum tailored for fast walking steps. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "yp1qZZ0_Hl8",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Documented in 1910s manuals and stage show materials, the Castle Walk was performed in formal ballrooms and exhibition halls. Men wore standard high-society evening tailcoats or suits, while women wore early 20th-century tea gowns or streamlined modern ballroom dresses that permitted uninhibited forward and backward walking strides.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AThe_Modern_Dances_-_How_to_Dance_Them_%281914%29_-_Illustration_10_HQ_-_Castle_Walk_%28cropped%29.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/The_Modern_Dances_-_How_to_Dance_Them_%281914%29_-_Illustration_10_HQ_-_Castle_Walk_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/50/The_Modern_Dances_-_How_to_Dance_Them_%281914%29_-_Illustration_10_HQ_-_Castle_Walk_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Archibald Studio, Chicago, published by Saul Brothers, Chicago / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AThe_Modern_Dances_-_How_to_Dance_Them_%281914%29_-_Illustration_10_HQ_-_Castle_Walk_%28cropped%29.jpg",
+    "description": "Illustration of a 1914 book about modern dances. Shows a couple dancing the Castle Walk."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "High clasped hands framed against classic ballroom backdrops.",
+   "Close-ups of toe-first foot placement striking the floor.",
+   "Overhead camera shots capturing spiraling floor patterns."
+  ],
+  "costume_notes": "Documented in 1910s manuals and stage show materials, the Castle Walk was performed in formal ballrooms and exhibition halls. Men wore standard high-society evening tailcoats or suits, while women wore early 20th-century tea gowns or streamlined modern ballroom dresses that permitted uninhibited forward and backward walking strides.",
+  "setting_notes": "Though Caroline Walker observed in 1914 that the dance appeared \"very foolish\" to onlookers, she emphasized that it provided \"great fun for those doing it.\" It functioned as a highlight of social dance programs and exhibition routines, reflecting the shift away from older formal dances toward dynamic, syncopated partner dances.",
+  "map": {
+   "country": "United States",
+   "region": "North America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3-4-5-6-7-8",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front",
+   "tempo progression: slow → full"
+  ],
+  "cues": [
+   "always begin on their left foot and ladies with their right",
+   "gents should be facing outside of the line of dance",
+   "pause on the fourth beat"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "recap",
+   "music_practice"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "16-step turn around the room",
+    "counts": "1 to 16",
+    "description": "Progressive traveling turn in waltz hold facing alternating directions."
+   },
+   {
+    "name": "Circle on the spot",
+    "counts": "32 beats",
+    "description": "Double time turning sequence on the spot."
+   },
+   {
+    "name": "Step pauses",
+    "counts": "1-2-3-4",
+    "description": "Basic steps with a hold on the fourth beat."
+   },
+   {
+    "name": "Sideways travel with pivot",
+    "counts": "1 to 4",
+    "description": "Sideways traveling step with partners pivoting on their feet."
+   },
+   {
+    "name": "Lady spin out",
+    "counts": "1 to 4",
+    "description": "Spinning the lady out and back into waltz hold."
+   }
+  ]
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Castle_Walk",
+  "https://www.wikidata.org/wiki/Q5050339",
+  "https://archive.org/details/danceman161"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "ef8dfe658e0eb3fed4dcd1b2e266a323b1a34fa47f35fe826b059597dcdad3fb",
+ "hero_checked": "pass"
+}

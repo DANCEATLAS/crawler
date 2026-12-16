@@ -1,8 +1,8 @@
 # Karagattam — episode pack
 
-*Status: withheld-chapters · built 2026-12-15 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-16 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
@@ -27,7 +27,7 @@ MUSIC: underscore
 NARRATION: It is performed at festivals and fairs to pray for rain.
 NARRATION: Sakthi Karagam is a spiritual offering in temples, while Aatta Karagam is for entertainment.
 NARRATION: Today it is a living tradition.
-ON SCREEN: Footage — MISSING (use images)
+ON SCREEN: Footage: Folk Dance Performance by Karagam Kavadi Dance Group (https://archive.org/details/dni.ncaa.ICCR-2277-VHS)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
@@ -102,7 +102,7 @@ Care: every element traceable to the costume notes or a licensed image; nothing 
 
 Hero video: {'youtube_id': 't1u8O3ENfHU', 'checked_by_vision_model': True, 'title': None}
 Images: 1 licensed — தகவலுழவன் / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
-Footage: MISSING
+Footage: Folk Dance Performance by Karagam Kavadi Dance Group — https://archive.org/details/dni.ncaa.ICCR-2277-VHS
 Motifs: Decorated clay pots, Neem leaves, Sari-clad dancers
 Costume notes: Traditionally, women wear saris. Men may join the performance wearing make-up as part of a storyline. In temple settings, the atmosphere is strictly ritualistic.
 
@@ -110,9 +110,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 71 tutorial(s) of the ritual-sacred family studied · videos studied: 71
+Source: 73 tutorial(s) of the ritual-sacred family studied · videos studied: 73
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: deong-ttakki-deongtta-eolssu; uno dos; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop
+Cues: deong-ttakki-deongtta-eolssu; 1-2-3-4; uno dos; dong-gi-dong; dong-dong-dong; dong-ta-dong; loosen those hips; connect with the earth; knees have to be bent; arms and your hands are free; satu dua tiga empat; always smile
 
 Sources (3): https://en.wikipedia.org/wiki/Karakattam; https://www.wikidata.org/wiki/Q2226132; https://fr.wikipedia.org/wiki/Karakattam

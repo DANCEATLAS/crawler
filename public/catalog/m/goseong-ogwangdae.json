@@ -5,8 +5,8 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 10,
+  "held": 1,
+  "one_witness": 9,
   "missing": 19
  },
  "a_first_piece_could_be_asked_for": false,
@@ -64,17 +64,36 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
      "step": "기본 스텝",
      "counts": "1-8",
      "teacher": "고성이바구TV",
      "lesson": "nRE1uiZvOf4"
+    },
+    {
+     "step": "기본무",
+     "counts": "다섯-여섯-일곱-여덟",
+     "teacher": "탈꾼 봉천이",
+     "lesson": "qQEkYUmcMD8"
+    },
+    {
+     "step": "통곡사",
+     "counts": "다섯-여섯-일곱-여덟",
+     "teacher": "탈꾼 봉천이",
+     "lesson": "qQEkYUmcMD8"
+    },
+    {
+     "step": "주감댁",
+     "counts": "다섯-여섯-일곱-여덟",
+     "teacher": "탈꾼 봉천이",
+     "lesson": "qQEkYUmcMD8"
     }
    ],
    "witnesses": [
-    "the teacher 고성이바구TV, in a filmed lesson"
+    "the teacher 고성이바구TV, in a filmed lesson",
+    "the teacher 탈꾼 봉천이, in a filmed lesson"
    ]
   },
   "beat_grids": {
@@ -150,7 +169,15 @@
      "teachers": 1
     },
     {
+     "call": "어이",
+     "teachers": 1
+    },
+    {
      "call": "찍어",
+     "teachers": 1
+    },
+    {
+     "call": "허이 더 허이",
      "teachers": 1
     }
    ],
@@ -180,5 +207,5 @@
   "the_tradition_is_named": "South Korea, East Asia",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-16"
 }

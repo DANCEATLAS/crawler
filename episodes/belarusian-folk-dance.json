@@ -2,7 +2,7 @@
  "slug": "belarusian-folk-dance",
  "name": "Belarusian folk dance",
  "pack_version": "e2",
- "built_at": "2026-12-15T05:37:37Z",
+ "built_at": "2026-12-16T07:15:26Z",
  "researched_at": "2026-11-19T18:46:34Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -66,7 +66,7 @@
      "This is Belarusian folk dance. 14th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (HCtVuFTZthA)",
      "Title card: Belarusian folk dance · Belarus · 14th century to present"
     ],
     "music": "theme (30 s)"
@@ -111,7 +111,7 @@
      "Watch for Kryzhachok bird imitation, Playful chase."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (HCtVuFTZthA)",
      "Captions name each signature move as it appears",
      "Formation: Geometric ornamental shapes, circles, lines, columns, gates, and squares executed across the room or stage"
     ],
@@ -724,7 +724,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "HCtVuFTZthA",
+   "checked_by_vision_model": true,
+   "title": "Белорусский народный танец «Веселуха»"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -804,8 +808,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "326 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 326,
+  "source": "339 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 339,
   "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -819,13 +823,13 @@
    "1 2 3 4",
    "1-2-3-4-5-6-7-8",
    "5-6-7-8",
-   "hop back",
-   "1 2 3 4 5 6",
    "let's go",
+   "step kick step kick",
    "putar",
+   "hop back",
    "un dos tres",
-   "hajmo zajedno",
-   "don't forget to breathe"
+   "1 2 3 4 5 6",
+   "step together step"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -843,7 +847,6 @@
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
-  "a hero video",
   "licensed reference footage",
   "teaching steps written out"
  ],
@@ -854,6 +857,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "4036b01ca9a6e16f37b6c67f0352f686964360aaa239e950eb9b530b57a86571",
- "hero_checked": null
+ "input_fingerprint": "47c5ce6297589d09f7f38403d84a996fa3d89b347f50ed762a1c915f5b54081c",
+ "hero_checked": "pass"
 }

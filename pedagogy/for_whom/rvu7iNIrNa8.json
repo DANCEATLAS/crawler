@@ -30,6 +30,26 @@
    "said_otherwise": 0,
    "said_to_anyone": 0,
    "on": "2026-12-16"
+  },
+  {
+   "start": 600,
+   "end": 1210,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 4,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not show any seated options or alternative modifications for balance issues.",
+   "made_for": "Beginners & Seniors",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "said elsewhere",
+    "invented"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-16"
   }
  ],
  "moves": [
@@ -54,10 +74,54 @@
    "reader": "gemini-3.5-flash-lite",
    "checker": "gemini-3.1-flash-lite",
    "stretch": 0
+  },
+  {
+   "t": "11:12",
+   "who": "",
+   "kind": "because_of_who",
+   "says": "The teacher suggests popping the heels to achieve a better range of motion.",
+   "cue": "Pop those heels",
+   "case": "better range of motion",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "13:35",
+   "who": "",
+   "kind": "pace_and_rest",
+   "says": "The teacher tells them to catch their breath and goes a little slower.",
+   "cue": "Catch your breath",
+   "case": "a little slower",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "16:07",
+   "who": "",
+   "kind": "pace_and_rest",
+   "says": "The teacher tells them to cool it down.",
+   "cue": "Let's cool it down",
+   "case": "cool it down",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "17:31",
+   "who": "",
+   "kind": "safety",
+   "says": "The teacher instructs them to loosen up their lower back.",
+   "cue": "Loosen up that lower back",
+   "case": "loosen up that lower back",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
   }
  ],
  "tries": {},
- "read_to": 600,
+ "read_to": 1210,
  "speakers": [],
  "people_of_the_craft": [],
  "made_for": "Beginners & Seniors"

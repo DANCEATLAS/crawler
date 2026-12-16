@@ -6,7 +6,7 @@
  "teacher": "Salsaventura",
  "teacher_key": "salsaventura",
  "teacher_score": 47.7,
- "analysed_at": "2026-11-23T02:35:51Z",
+ "analysed_at": "2026-12-16T06:17:05Z",
  "url": "https://www.youtube.com/watch?v=wV8cDpJa2f4",
  "comments_read": 60,
  "schema": 3,
@@ -17,51 +17,67 @@
   "human_verified": false
  },
  "method": {
-  "teacher_system": "The teacher breaks down the basic salsa step into small footwork counts without music, demonstrates from multiple angles including front and side views, and finally puts it together with music.",
-  "signature": "",
+  "teacher_system": "The teacher breaks the basic salsa step into two distinct parts, teaching each separately before combining them. He uses multiple camera angles to ensure the learner can follow along from both front and back perspectives. He also provides specific technical tips to refine the movement and improve the learner's overall form.",
+  "signature": "The teacher explicitly instructs the learner to keep their hands centered to avoid looking bored and to maintain a consistent height to avoid bouncing.",
   "screen": {
    "views": [
     "front",
     "back",
     "side"
    ],
-   "on_screen": [],
+   "on_screen": [
+    "step_names"
+   ],
    "editing": []
   },
   "practices": [
    {
     "tag": "chunking",
-    "t": "0:32",
-    "what": "The teacher introduces step number one, stepping forward with the left foot and back with the right foot slowly."
+    "t": "0:35",
+    "what": "The teacher breaks down the first part of the basic step, focusing on the left foot moving forward."
    },
    {
     "tag": "chunking",
-    "t": "1:01",
-    "what": "The teacher adds the second part of the basic step, stepping back with the right foot and transferring weight."
+    "t": "1:03",
+    "what": "The teacher introduces the second part of the basic step, focusing on the right foot moving backward."
    },
    {
-    "tag": "chunking",
+    "tag": "repetition",
     "t": "1:24",
-    "what": "The teacher combines both parts of the basic step together slowly without music."
-   },
-   {
-    "tag": "chunking",
-    "t": "1:50",
-    "what": "The teacher demonstrates the step from the side view while giving tips on making small steps."
+    "what": "The teacher combines both parts of the basic step and leads the learner through several repetitions."
    },
    {
     "tag": "music_early",
-    "t": "3:00",
-    "what": "The teacher leads the combined basic step along with live music accompaniment, practising repetitively."
+    "t": "3:01",
+    "what": "The teacher leads the learner through the full basic step while dancing along to music."
    }
   ],
-  "adaptations": [],
+  "adaptations": [
+   {
+    "t": "1:55",
+    "difficulty": "Taking very big steps.",
+    "adjustment": "Make small steps.",
+    "kind": "easier"
+   },
+   {
+    "t": "2:03",
+    "difficulty": "Hanging hands, which looks like the dancer is bored.",
+    "adjustment": "Keep hands centered.",
+    "kind": "mindset"
+   },
+   {
+    "t": "2:17",
+    "difficulty": "Bouncing up and down with the music.",
+    "adjustment": "Push off while moving forward and back, and stay on the same height.",
+    "kind": "mindset"
+   }
+  ],
   "entry_points": [
    "feet_first"
   ],
   "pace": {
    "talk_vs_move": "balanced",
-   "seconds_before_first_movement": 32,
+   "seconds_before_first_movement": 31,
    "pieces_taught": 2
   },
   "mentor": {
@@ -104,46 +120,68 @@
   "learner_voice": {
    "struggles": [
     {
-     "theme": "Making all mistakes mentioned, first class was terrible",
+     "theme": "Difficulty with footwork and rhythm",
+     "tag": "other",
+     "count": 5
+    },
+    {
+     "theme": "Feeling uncoordinated or having two left feet",
+     "tag": "other",
+     "count": 3
+    },
+    {
+     "theme": "Confusion with hand and body placement",
      "tag": "other",
      "count": 2
-    },
+    }
+   ],
+   "clicked": [
     {
-     "theme": "Feet never listen to brain to walk properly",
+     "theme": "Clear, slow, and detailed breakdown",
      "tag": "other",
-     "count": 1
+     "count": 12
     },
     {
-     "theme": "Struggled with the whole thing until seeing foot stepping key",
-     "tag": "other",
-     "count": 1
+     "theme": "Multiple camera angles",
+     "tag": "mirror_view",
+     "count": 3
     },
     {
-     "theme": "Dyslexia making basic dance hard",
-     "tag": "other",
-     "count": 1
-    },
-    {
-     "theme": "Missed pause in step 4 and 8 changing rhythm",
+     "theme": "Music synced to the dance",
      "tag": "other",
      "count": 1
     }
    ],
-   "clicked": [],
-   "requests": [],
-   "meant": [
+   "requests": [
     {
-     "theme": "Inspired to try dancing despite having two left feet",
+     "theme": "Explanation for hip movement",
+     "tag": "other",
+     "count": 1
+    },
+    {
+     "theme": "Clarification on the omitted count 4",
      "tag": "other",
      "count": 2
     }
+   ],
+   "meant": [
+    {
+     "theme": "Feeling inspired and capable of dancing",
+     "tag": "other",
+     "count": 4
+    },
+    {
+     "theme": "Feeling like dancing with a friend",
+     "tag": "other",
+     "count": 1
+    }
    ]
   },
-  "limits": "The video does not show partner holds or turns as it focuses entirely on solo basic footwork."
+  "limits": "The video does not explain the specific style of salsa being taught, nor does it provide a detailed breakdown of hip movement, which some learners requested."
  },
  "kind": "lesson",
  "status": "ok",
- "attempts": 1,
+ "attempts": 2,
  "mentor_look": {
   "at": "2026-11-23T02:38:38Z",
   "attempts": 1,

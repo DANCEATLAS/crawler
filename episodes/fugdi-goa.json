@@ -1,0 +1,377 @@
+{
+ "slug": "fugdi-goa",
+ "name": "Fugdi",
+ "pack_version": "e2",
+ "built_at": "2026-12-16T07:15:26Z",
+ "researched_at": "2026-12-16T05:29:07Z",
+ "qc_score": 10.0,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A village elder from the Sattari region who emphasizes the connection between breath and movement.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Fugdi",
+   "Foogdi",
+   "foo dance"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Fugdi",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Breath of the Konkan",
+     "This is Fugdi. Ancient to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (VAlO_NuFFOg)",
+     "Title card: Fugdi · India · Ancient to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Fugdi is an ancient folk tradition of the Konkan coast, historically performed on sacred ground known as 'maan'.",
+     "It has survived through various periods of Goan history, including the Portuguese colonial era, as a grassroots expression of female solidarity and religious devotion.",
+     "While its exact date of origin is not recorded, it is described as a traditional folk dance tied to the agricultural and lunar cycles of the region, specifically the Dhalo festival and Ganesh Chaturthi."
+    ],
+    "on_screen": [
+     "Map: India · South Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Fugdi is performed during the Dhalo festival, Ganesh Chaturthi, and the Hindu month of Ashwin.",
+     "It serves as a ritual offering to deities and a social gathering for women.",
+     "Historically, it was also performed as a 'vow' (Nagdi Fugdi) to seek blessings for children or relief from hardship.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance begins in a circular formation.",
+     "Participants clap their hands and sing while spinning.",
+     "In the Maharashtrian variant, two women face each other, hold hands, and spin in a tight circle.",
+     "Watch for Girki, Phoo-phoo."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (VAlO_NuFFOg)",
+     "Captions name each signature move as it appears",
+     "Formation: Circular formation or pairs facing each other."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Most Fugdi forms are performed without any musical instruments.",
+     "The rhythm is generated through hand-clapping and the 'phoo-phoo' sound made by the mouth.",
+     "Listen for the Ghumat (in tribal variants), Mhadle (in tribal variants), Kansalem (in tribal variants), Coconut shells (Katti variant).",
+     "A percussive soundscape created by the absence of melodic instruments, featuring sharp hand claps, the hollow 'phoo' of breath into pots, or the clacking of coconut shells, accompanied by high-energy female choral singing."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Hand-clapping and rhythmic 'phoo-phoo' blowing."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Dancers wear a nine-yard saree (navvari kapad) draped tightly in the kanshata style.",
+     "They adorn their hair with 'venis' (flower garlands), typically using Abolem flowers, and wear traditional gold ornaments.",
+     "The setting is usually the 'maan' (sacred ground) during the Dhalo festival or in front of a Ganesha idol during Ganesh Chaturthi."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "The sources do not name individual historical figures or famous dancers, as Fugdi is a communal folk tradition where compositions are collectively or anonymously authored by the participating women.",
+     "Primary variants include Saadi Fugdi (simple), Kalashi Fugdi (with water pots), and Katti Fugdi (with coconut shells).",
+     "Fugdi is categorized as an Indian folk dance of the Konkan region."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Fugdi is shares music of Dhalo: Fugdi is traditionally performed during the Dhalo festival.",
+     "Fugdi is variant of Zimma: Zimma is a Maharashtrian variant of the Fugdi dance."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Performed on sacred ground (maan) and in front of the deity Ganesha; historically included ritual vows for child-blessing."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover the Goan dance where the only instrument is the dancer's own breath and a spinning circle of solidarity.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Hand-clapping and rhythmic 'phoo-phoo' blowing.",
+  "instruments": [
+   "Ghumat (in tribal variants)",
+   "Mhadle (in tribal variants)",
+   "Kansalem (in tribal variants)",
+   "Coconut shells (Katti variant)",
+   "Water pots (Kalashi variant)"
+  ],
+  "vocal_style": "Group singing, often focusing on domestic themes or hymns.",
+  "musical_form": "Call and response or unison singing that accelerates in tempo.",
+  "mood": [
+   "energetic",
+   "devotional",
+   "communal",
+   "rhythmic"
+  ],
+  "sound_description": "A percussive soundscape created by the absence of melodic instruments, featuring sharp hand claps, the hollow 'phoo' of breath into pots, or the clacking of coconut shells, accompanied by high-energy female choral singing.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Fugdi (India). Rhythm pattern: Hand-clapping and rhythmic 'phoo-phoo' blowing.. Instruments: Ghumat (in tribal variants), Mhadle (in tribal variants), Kansalem (in tribal variants), Coconut shells (Katti variant), Water pots (Kalashi variant). Vocal style: Group singing, often focusing on domestic themes or hymns.. Form: Call and response or unison singing that accelerates in tempo.. Mood: energetic, devotional, communal, rhythmic. It should sound like this: A percussive soundscape created by the absence of melodic instruments, featuring sharp hand claps, the hollow 'phoo' of breath into pots, or the clacking of coconut shells, accompanied by high-energy female choral singing. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "VAlO_NuFFOg",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Dancers wear a nine-yard saree (navvari kapad) draped tightly in the kanshata style. They adorn their hair with 'venis' (flower garlands), typically using Abolem flowers, and wear traditional gold ornaments. The setting is usually the 'maan' (sacred ground) during the Dhalo festival or in front of a Ganesha idol during Ganesh Chaturthi.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AFugdi_Dancers_from_South_Goa.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Fugdi_Dancers_from_South_Goa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Fugdi_Dancers_from_South_Goa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Ramesh Lalwani / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFugdi_Dancers_from_South_Goa.jpg",
+    "description": "Fugdi is a Maharashtra and Goan folk dance performed by the women in the Konkan region during Hindu religious festivals like Ganesh Chaturthi and Vrata or towards the end of other dances like Dhalo.According to certain historical facts, this dance style is said to have been created from few ancient Goan traditions. In addition, this dance is mainly performed during the Hindu month of “Bhaadrapaada"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Whirling colorful sarees",
+   "Copper kalash pots",
+   "Abolem flower garlands",
+   "The sacred ground (maan)"
+  ],
+  "costume_notes": "Dancers wear a nine-yard saree (navvari kapad) draped tightly in the kanshata style. They adorn their hair with 'venis' (flower garlands), typically using Abolem flowers, and wear traditional gold ornaments. The setting is usually the 'maan' (sacred ground) during the Dhalo festival or in front of a Ganesha idol during Ganesh Chaturthi.",
+  "setting_notes": "Fugdi is performed during the Dhalo festival, Ganesh Chaturthi, and the Hindu month of Ashwin. It serves as a ritual offering to deities and a social gathering for women. Historically, it was also performed as a 'vow' (Nagdi Fugdi) to seek blessings for children or relief from hardship. It represents a space where women can express their domestic realities through song.",
+  "map": {
+   "country": "India",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "339 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 339,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3",
+   "1 2 3 4",
+   "1-2-3-4-5-6-7-8",
+   "5-6-7-8",
+   "let's go",
+   "step kick step kick",
+   "putar",
+   "hop back",
+   "un dos tres",
+   "1 2 3 4 5 6",
+   "step together step"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Fugdi",
+  "https://www.wikidata.org/wiki/Q5507249"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "e880a869528eea67e89bd60d53fa8ec96ecd96109b3a2eb1d8fccded63e78446",
+ "hero_checked": "pass"
+}

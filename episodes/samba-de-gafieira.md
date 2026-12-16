@@ -1,8 +1,8 @@
 # Samba de Gafieira — episode pack
 
-*Status: draft · built 2026-12-15 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): a verified recording to listen to; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A knowledgeable, elegant dancer from Rio de Janeiro with a focus on tradition and technique.
@@ -21,7 +21,7 @@ MUSIC: theme (30 s)
 NARRATION: The style originated from samba dancing in cabarets and gafieiras, primarily in districts of Botafogo, Catete and Centro of Rio de Janeiro.
 NARRATION: The term gained recognition in 1940s.
 ON SCREEN: Map: Brazil · South America
-ON SCREEN: Image — MISSING
+ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
@@ -53,10 +53,9 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Historically, the 'malandro' of Lapa wore a white suit, black and white or brown and white shoes, a striped shirt, and a Panama or straw hat.
 NARRATION: The dance is performed in 'gafieiras,' which are dance halls.
-ON SCREEN: Images — MISSING
+ON SCREEN: Image gallery: 3 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
-NEEDS: images
 
 ### 7. The people (60 s) · `people`
 NARRATION: Key figures include Jaime Aroxa, Maria Antonieta, Carlinhos de Jesus, João Carlos Ramos, Jimmy de Oliveira, Marcello Chocolate, and Sheila Aquino.
@@ -76,7 +75,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Passo Básico
 NARRATION: Saída Lateral
-NARRATION: Count it: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count it: 1-2-3 / 4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -105,7 +104,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 (binary).
+NARRATION: Count: 1-2-3 / 4-5-6-7-8. The meter is 2/4 (binary).
 NARRATION: Rhythm pattern: Division of the first beat into two half-beats, with the second beat marked..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -117,10 +116,10 @@ NARRATION: Step 1: Passo Básico
 NARRATION: Step 2: Saída Lateral
 NARRATION: Footwork from the sources: Passo basico involves lateral movements that are almost in place; Saída Lateral involves a cross-body lead.
 NARRATION: Drill: Weight transfer
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 / 4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Tirada ao lado
@@ -128,7 +127,7 @@ NARRATION: Step 4: Caminhada
 NARRATION: Drill: Rhythm counting
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 / 4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -141,11 +140,12 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Acrobatic steps where both feet leave the ground are excluded from the standard syllabus.
+NARRATION: Teachers of this dance warn against: opening the legs too much during the 's' step
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3 / 4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 90 bpm
@@ -176,7 +176,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 (binary).
+NARRATION: Count: 1-2-3 / 4-5-6-7-8. The meter is 2/4 (binary).
 NARRATION: Rhythm pattern: Division of the first beat into two half-beats, with the second beat marked..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -187,10 +187,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Giro da Dama
 NARRATION: Step 2: Puladinho
 NARRATION: Drill: Cross-body lead
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 / 4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Passo Básico: A basic step with a quick-quick-slow rhythm.
@@ -199,7 +199,7 @@ NARRATION: Drill: Foot placement
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 / 4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -212,11 +212,12 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Acrobatic steps where both feet leave the ground are excluded from the standard syllabus.
+NARRATION: Teachers of this dance warn against: opening the legs too much during the 's' step
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3 / 4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Pair dance, typically moving on a line.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 90 bpm
@@ -247,7 +248,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 (binary).
+NARRATION: Count: 1-2-3 / 4-5-6-7-8. The meter is 2/4 (binary).
 NARRATION: Rhythm pattern: Division of the first beat into two half-beats, with the second beat marked..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -258,10 +259,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Giro da Dama
 NARRATION: Step 2: Puladinho
 NARRATION: Drill: Dissociation exercises
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 / 4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Gancho: A hook step.
@@ -269,7 +270,7 @@ NARRATION: Drill: Complex turns
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 / 4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -282,11 +283,12 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Acrobatic steps where both feet leave the ground are excluded from the standard syllabus.
+NARRATION: Teachers of this dance warn against: opening the legs too much during the 's' step
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3 / 4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Pair dance, typically moving on a line.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 90 bpm
@@ -314,7 +316,7 @@ Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconst
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'jomyRaLPhyI', 'checked_by_vision_model': True, 'title': None}
-Images: 0 licensed
+Images: 3 licensed — "Samba de gafieira" by Shinagawa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/75062593@N00/11229198523 (CC BY 2.0); "Samba de gafieira" by Shinagawa is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/75062593@N00/11229198013 (CC BY 2.0); "Sambaweekend Dança! 8 mei 2010" by Dança! is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/28458337@N05/4601954239 (CC BY 2.0)
 Footage: MISSING
 Motifs: Striped shirts, Panama hats, Polished dance floors, Orchestra instruments
 Costume notes: Historically, the 'malandro' of Lapa wore a white suit, black and white or brown and white shoes, a striped shirt, and a Panama or straw hat. The dance is performed in 'gafieiras,' which are dance halls.
@@ -323,9 +325,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 37 tutorial(s) of the ballroom-partner family studied · videos studied: 37
-Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: slow slow quick quick; side step; side; side close side; side together side; triple step; heel heel ball ball flat; side together; gentlemen left lady right; step point step point; slow quick quick slow; rock step
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3 / 4-5-6-7-8
+Demonstration: views used by most teachers: front, side; tempo progression: slow → full
+Cues: 1-2-3 4-5-6-7-8; sada lateral; passo bsico
+Common mistakes the studied teachers name: opening the legs too much during the 's' step
 
 Sources (5): https://en.wikipedia.org/wiki/Samba_de_Gafieira; https://www.wikidata.org/wiki/Q3470688; https://pt.wikipedia.org/wiki/Samba_de_gafieira; https://es.wikipedia.org/wiki/Samba_de_Gafieira; https://fr.wikipedia.org/wiki/Samba_de_gafieira

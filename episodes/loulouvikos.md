@@ -1,8 +1,8 @@
 # Loulouvikos — episode pack
 
-*Status: draft · built 2026-12-15 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; notable figures; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A sturdy Megaran local who emphasizes strength, stamina, and the humor of the carnival.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Ship that Stole the Men
 NARRATION: This is Loulouvikos.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (R3cV1KE_gAA)
 ON SCREEN: Title card: Loulouvikos · Greece · not described in sources
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: It begins with a 'Sta Tria' step pattern in a circle.
 NARRATION: During the chorus, dancers perform up to 20 squats while continuing to move in the circle.
 NARRATION: It often ends with dancers pushing each other to see who falls.
 NARRATION: Watch for Loulouvikos Squats, The Fall.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (R3cV1KE_gAA)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Starts in a circle; ends with dancers breaking off into open space for pushing.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -307,7 +307,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Performed in Megara during the Apokries (carnival) season. Dancers are traditionally male, performing in communal festive settings.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'R3cV1KE_gAA', 'checked_by_vision_model': True, 'title': 'Λουλουβίκος_Loulouvikos .m4v'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: The rhythmic rising and falling of the circle, Traditional Megaran carnival attire, The sea in the background
@@ -317,9 +317,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 326 tutorial(s) of the folk-circle family studied · videos studied: 326
+Source: 339 tutorial(s) of the folk-circle family studied · videos studied: 339
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; hop back; 1 2 3 4 5 6; let's go; putar; un dos tres; hajmo zajedno; don't forget to breathe
+Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; let's go; step kick step kick; putar; hop back; un dos tres; 1 2 3 4 5 6; step together step
 
 Sources (2): https://en.wikipedia.org/wiki/Loulouvikos; https://www.wikidata.org/wiki/Q6689630

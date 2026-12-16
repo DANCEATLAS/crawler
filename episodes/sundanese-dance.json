@@ -2,7 +2,7 @@
  "slug": "sundanese-dance",
  "name": "Sundanese dance",
  "pack_version": "e2",
- "built_at": "2026-12-15T05:37:39Z",
+ "built_at": "2026-12-16T07:15:27Z",
  "researched_at": "2026-11-21T18:18:06Z",
  "qc_score": 9.3,
  "status": "draft",
@@ -187,7 +187,7 @@
     "narration": [
      "Before we go, one step. Flowing arm and hand gestures in sync with the kendang beat",
      "Ngibing couple stepping responding to drum rhythms",
-     "Count it: .",
+     "Count it: 1-2-3-4.",
      "Chapter 1 takes it slowly from here."
     ],
     "on_screen": [
@@ -251,7 +251,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: .",
+      "Count: 1-2-3-4.",
       "Rhythm pattern: kendang drum beat driven.",
       "Clap it first, then step it in place."
      ],
@@ -279,7 +279,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "1-2-3-4",
      "repetitions": 3
     },
     {
@@ -293,7 +293,7 @@
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "1-2-3-4",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -334,7 +334,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: .",
+      "Count-in: 1-2-3-4.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -398,7 +398,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: .",
+      "Count: 1-2-3-4.",
       "Rhythm pattern: kendang drum beat driven.",
       "Clap it first, then step it in place."
      ],
@@ -425,7 +425,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "1-2-3-4",
      "repetitions": 3
     },
     {
@@ -441,7 +441,7 @@
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "1-2-3-4",
      "repetitions": 3
     },
     {
@@ -479,7 +479,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: .",
+      "Count-in: 1-2-3-4.",
       "Full tempo, the whole sequence, twice. Formation: performed solo, in groups of female dancers, or between male and female couples"
      ],
      "on_screen": [
@@ -543,7 +543,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: .",
+      "Count: 1-2-3-4.",
       "Rhythm pattern: kendang drum beat driven.",
       "Clap it first, then step it in place."
      ],
@@ -570,7 +570,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "1-2-3-4",
      "repetitions": 3
     },
     {
@@ -586,7 +586,7 @@
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "1-2-3-4",
      "repetitions": 3
     },
     {
@@ -624,7 +624,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: .",
+      "Count-in: 1-2-3-4.",
       "Full tempo, the whole sequence, twice. Formation: performed solo, in groups of female dancers, or between male and female couples"
      ],
      "on_screen": [
@@ -806,18 +806,19 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
-  "counting": "",
-  "counting_basis": "missing",
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
+  "counting": "1-2-3-4",
+  "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
    "views used by most teachers: back",
    "tempo progression: full"
   ],
   "cues": [
-   "say the count before the move",
-   "name the body part, then the direction",
-   "one correction at a time"
+   "atas kanan",
+   "atas kiri",
+   "kanan kiri",
+   "ke bawah"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -831,7 +832,13 @@
    "music",
    "recap"
   ],
-  "steps_as_taught": []
+  "steps_as_taught": [
+   {
+    "name": "Arm and Body Movements",
+    "counts": "1-4",
+    "description": "Flowing arm gestures coordinated with upper body and head movement."
+   }
+  ]
  },
  "gaps": [
   "tempo (bpm)",
@@ -850,6 +857,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "c0a1fbf3268790c23abbfd632ecfbebb8d75ea198a1ec22ae008811759e1b118",
+ "input_fingerprint": "23eda19f07f235d14c0ab5124be985be760c8b872708dc62bc331e038e0537b7",
  "hero_checked": "pass"
 }

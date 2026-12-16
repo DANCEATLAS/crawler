@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 1,
-  "one_witness": 11,
-  "missing": 17
+  "one_witness": 10,
+  "missing": 18
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -31,7 +31,7 @@
   },
   "described": {
    "state": "one witness",
-   "value": "A wall of sound dominated by a deep, resonant barrel drum and piercing metallic crashes from cymbals and gongs.",
+   "value": "Vigorous, loud percussive ensembles featuring driving drumbeats punctuated by crashing brass cymbals and sharp gong strokes, creating an energetic sonic environment meant to ward off evil spirits.",
    "witnesses": [
     "the dance's research"
    ]
@@ -39,21 +39,11 @@
  },
  "time": {
   "tempo": {
-   "state": "one witness",
-   "value": "its music runs at Variable (80-160 BPM)",
-   "witnesses": [
-    "the dance's research"
-   ],
-   "beats_a_minute": [
-    80,
-    160
-   ],
-   "measured": [],
-   "say_otherwise": 0
+   "state": "missing"
   },
   "meter": {
    "state": "one witness",
-   "value": "4/4 or free-form ritual timing",
+   "value": "unpitched percussive meter",
    "witnesses": [
     "the dance's research"
    ]
@@ -69,7 +59,7 @@
   },
   "rhythm_cell": {
    "state": "one witness",
-   "value": "Heavy downbeats on the drum followed by rapid cymbal crashes",
+   "value": "dynamic percussive cues driving martial stances and cat-like expressions",
    "witnesses": [
     "the dance's research"
    ]
@@ -124,9 +114,9 @@
   "instruments": {
    "state": "one witness",
    "value": [
-    "Shigu (Large drum)",
-    "Cymbals",
-    "Gong"
+    "Chinese drum (Shigu)",
+    "Gongs",
+    "Cymbals"
    ],
    "witnesses": [
     "the dance's research"
@@ -135,7 +125,7 @@
   },
   "voice": {
    "state": "one witness",
-   "value": "Shouts or chants from the troupe (optional)",
+   "value": "unvoiced percussive accompaniment in modern forms; 140 singers in historical Tang court forms",
    "witnesses": [
     "the dance's research"
    ]
@@ -153,7 +143,7 @@
  "form": {
   "form": {
    "state": "one witness",
-   "value": "Sectional, following the lion's narrative (waking, eating, sleeping)",
+   "value": "sectional percussive cues responding to lion narrative beats",
    "witnesses": [
     "the dance's research"
    ]
@@ -231,5 +221,5 @@
   "the_tradition_is_named": "China, East Asia",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-13"
+ "updated": "2026-12-16"
 }

@@ -30,13 +30,34 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Guj%C5%8D_Odori",
   "wikidata_qid": "Q6430768",
   "unesco": false,
-  "hero_video_youtube_id": "sw2bBbEf2ok",
+  "hero_video_youtube_id": "qbUZUpUJ_EM",
   "video_stack": [
    {
-    "youtube_id": "sw2bBbEf2ok",
+    "youtube_id": "qbUZUpUJ_EM",
     "role": "hero",
-    "title": "Nishimonai Bon Odori: Music and Dance for the Spirits of the Departed | Nippon.com: Japan in Video",
-    "channel": "Nippon.com: Japan in Video",
+    "title": "郡上徹夜踊り「春駒」濡れた夜の幻想 Harukoma, Gujo odori",
+    "channel": "けやき亭富山駅前",
+    "hd": true
+   },
+   {
+    "youtube_id": "TiUvWckEC_c",
+    "role": "rendition",
+    "title": "【郡上おどり2022】ハマる人続出！４日間続く徹夜踊り！初心者でも当日踊れる講習有り！郡上おどりをわかり易く解説　の話",
+    "channel": "【世界旅12年の話】旅人マッサージ師マサシ（Massage Masashi）",
+    "hd": true
+   },
+   {
+    "youtube_id": "_2xXg2Tfit0",
+    "role": "rendition",
+    "title": "「私はおどり助平です」日本最長盆踊り“郡上おどり”の魅力は？　約30万人来場　全10曲を朝まで踊り明かす　踊りきっかけでカップル成立も　岐阜・郡上市｜旬感LIVE とれたてっ!〈カンテレNEWS〉",
+    "channel": "カンテレNEWS",
+    "hd": true
+   },
+   {
+    "youtube_id": "x7EtWz1gEcA",
+    "role": "rendition",
+    "title": "郡上おどりのクライマックス「徹夜おどり」 夜明けまで踊り続けて見えた「宝」とは？【大財の熱血 祭だ！Oh！宝】",
+    "channel": "ドデスカ ! ch",
     "hd": true
    }
   ],
@@ -110,13 +131,11 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_weak",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-29T19:38:30Z",
-   "soft_fail": [
-    "named"
-   ]
+   "verdict": "pass",
+   "checked_at": "2026-12-16T05:56:05Z",
+   "soft_fail": []
   },
   "tutorials": [
    {
@@ -392,7 +411,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -406,10 +425,6 @@
    {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    }
   ],
   "via": {
@@ -421,6 +436,79 @@
   "ritual_context": true
  },
  "lessons": [
+  {
+   "youtube_id": "48i1TQx8JO4",
+   "url": "https://www.youtube.com/watch?v=48i1TQx8JO4",
+   "title": "『郡上おどり』No.06 猫の子How to Gujo Odori (Neko-no-ko)【郡上踊り保存会主催講習会】（輪に加われない同志達に贈る）",
+   "channel": "kei eye's TV",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "Japanese",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:26",
+     "seconds": 26,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates the basic steps of Neko-no-ko."
+    },
+    {
+     "t": "1:49",
+     "seconds": 109,
+     "segment": "music_practice",
+     "note": "The group practices the dance with music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Neko-no-ko",
+     "counts": "1-2-3-4",
+     "description": "A rhythmic step involving alternating foot movements and hand gestures."
+    }
+   ],
+   "cues": [
+    "Migi, hidari, migi, hidari"
+   ],
+   "images": [
+    "The movement of a cat"
+   ],
+   "common_mistakes": [
+    "Moving the hands too much"
+   ],
+   "teacher_style": "The teacher leads a group of dancers in a gymnasium, providing verbal instructions while demonstrating the steps. The instruction is focused on group coordination and rhythmic movement.",
+   "distinctive_method": "The teacher uses a group-based approach, where the students follow the teacher's lead in a circular formation.",
+   "what_works": [
+    "The teacher demonstrates the steps clearly in a group setting."
+   ],
+   "what_hinders": [
+    "The video is a bit fast and lacks close-ups of the footwork."
+   ],
+   "evidence": [
+    {
+     "start_s": 26,
+     "end_s": 40,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the basic steps of Neko-no-ko, moving in a circular motion.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 149,
+     "end_s": 160,
+     "topic": "movement",
+     "observation": "The group practices the dance with music, following the teacher's lead.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "X7jZ273PPVA",
    "url": "https://www.youtube.com/watch?v=X7jZ273PPVA",
@@ -552,11 +640,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 9,
+  "gaps": 8,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/gujo-odori.json"
  },
- "fingerprint": "1cbe4ba420a651b1",
- "updated": "2026-12-15"
+ "fingerprint": "cdd3d0037642137e",
+ "updated": "2026-12-16"
 }

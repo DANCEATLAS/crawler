@@ -5,8 +5,8 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 13,
+  "held": 1,
+  "one_witness": 12,
   "missing": 16
  },
  "a_first_piece_could_be_asked_for": false,
@@ -68,7 +68,7 @@
     "the teacher Uru Plena, in a filmed lesson"
    ],
    "count": 3,
-   "say_otherwise": 0
+   "say_otherwise": 1
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -81,16 +81,35 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
      "step": "Paso básico de la plena",
      "counts": "1-1-2",
      "teacher": "Uru Plena",
      "lesson": "9vqokvlEL2I"
+    },
+    {
+     "step": "Marcha",
+     "counts": "1-2",
+     "teacher": "Gíbaro de Puerto Rico",
+     "lesson": "ItDK7locpNo"
+    },
+    {
+     "step": "Abre y cierra",
+     "counts": "1-2",
+     "teacher": "Gíbaro de Puerto Rico",
+     "lesson": "ItDK7locpNo"
+    },
+    {
+     "step": "Paso clásico",
+     "counts": "1-2",
+     "teacher": "Gíbaro de Puerto Rico",
+     "lesson": "ItDK7locpNo"
     }
    ],
    "witnesses": [
+    "the teacher Gíbaro de Puerto Rico, in a filmed lesson",
     "the teacher Uru Plena, in a filmed lesson"
    ]
   },
@@ -157,7 +176,7 @@
   },
   "free_recordings": {
    "state": "missing",
-   "candidates_not_read": 0
+   "candidates_not_read": 5
   }
  },
  "teaching": {
@@ -165,7 +184,19 @@
    "state": "one witness",
    "value": [
     {
+     "call": "Abre, cierra",
+     "teachers": 1
+    },
+    {
+     "call": "Al frente, atrás",
+     "teachers": 1
+    },
+    {
      "call": "Arriba la música",
+     "teachers": 1
+    },
+    {
+     "call": "Un, dos",
      "teachers": 1
     }
    ],
@@ -195,5 +226,5 @@
   "the_tradition_is_named": "Puerto Rico, Caribbean",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-16"
 }

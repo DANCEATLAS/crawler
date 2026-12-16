@@ -338,9 +338,99 @@
    }
   ],
   "via": {
-   "study_video": "performance"
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "2FgWJzlSWSg",
+   "url": "https://www.youtube.com/watch?v=2FgWJzlSWSg",
+   "title": "How to do the coupe decale dance",
+   "channel": "K 1",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "English",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The two teachers introduce themselves and the dance."
+    },
+    {
+     "t": "0:15",
+     "seconds": 15,
+     "segment": "context",
+     "note": "The teachers explain the four basic components of the dance."
+    },
+    {
+     "t": "0:51",
+     "seconds": 51,
+     "segment": "full_demo",
+     "note": "The teachers perform the dance to music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "waist movement",
+     "description": "rhythmic movement of the hips and waist"
+    },
+    {
+     "name": "hand gestures",
+     "description": "expressive hand movements"
+    },
+    {
+     "name": "expression",
+     "description": "facial expressions to convey the dance's attitude"
+    },
+    {
+     "name": "goofing around",
+     "description": "having fun and being playful while dancing"
+    }
+   ],
+   "cues": [
+    "feel the waist movement",
+    "have your hand gestures",
+    "give them that look"
+   ],
+   "images": [
+    "give them that look"
+   ],
+   "teacher_style": "The teachers are energetic and informal, focusing on the fun and social aspects of the dance. They break down the dance into four key components rather than specific steps.",
+   "distinctive_method": "The teachers define the dance by its attitude and components rather than by specific, repeatable steps.",
+   "what_works": [
+    "the teachers are enthusiastic and make the dance seem accessible"
+   ],
+   "what_hinders": [
+    "the lesson lacks a clear breakdown of specific steps or counts"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teachers stand in front of the camera and talk to the audience.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 51,
+     "end_s": 60,
+     "topic": "movement",
+     "observation": "The teachers perform a dance sequence with hip and hand movements.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "rIFSTWv-7Cs",
@@ -406,6 +496,6 @@
   "polished": false,
   "file": "episodes/coupe-decale.json"
  },
- "fingerprint": "a3427f98c842e171",
- "updated": "2026-12-15"
+ "fingerprint": "ea04d20bf6cc5063",
+ "updated": "2026-12-16"
 }

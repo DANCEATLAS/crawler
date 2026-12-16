@@ -26966,14 +26966,14 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-28T17:38:23Z",
   "slug": "malwa-punjab",
   "country_code": null,
   "region": null,
   "screen": {
    "version": 3,
-   "asked_at": "2026-12-15T03:29:05Z",
+   "asked_at": "2026-12-16T04:25:05Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -26981,11 +26981,20 @@
      "names": [],
      "what": "geographical region in Punjab, India",
      "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Malwa (IPA: [maːlʋaː]; Mālvā) is a geographical region in the south of Punjab state in India.",
+     "names": [],
+     "what": "geographical region in Punjab, India",
+     "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "one_reading",
+   "verdict": "not_a_dance",
    "tries": 2
-  }
+  },
+  "screened_out": "not a dance: geographical region in Punjab, India",
+  "screened_at": "2026-12-16T04:25:10Z"
  },
  "manjira": {
   "name": "Manjira",
@@ -34045,7 +34054,7 @@
   "via": [
    "unesco:1892"
   ],
-  "status": "queued",
+  "status": "researched",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "csardas-dance-tradition",
   "country_code": "HU",
@@ -34075,7 +34084,7 @@
    "tries": 0
   },
   "attempts": 1,
-  "researched_at": "2026-12-15T07:01:34Z"
+  "researched_at": "2026-12-16T04:25:17Z"
  },
  "polonaise-traditional-polish-dance": {
   "name": "Polonaise, traditional Polish dance",
@@ -34743,7 +34752,7 @@
   "via": [
    "cat:Asian dances"
   ],
-  "status": "queued",
+  "status": "researched",
   "found_at": "2026-12-08T21:27:05Z",
   "slug": "kinnari-and-kinnara-dance",
   "country_code": null,
@@ -34777,7 +34786,7 @@
    "tries": 0
   },
   "attempts": 1,
-  "researched_at": "2026-12-15T07:01:59Z"
+  "researched_at": "2026-12-16T04:28:40Z"
  },
  "hexentanz": {
   "name": "Hexentanz",
@@ -34865,5 +34874,43 @@
   },
   "duplicate_of": "sattriya",
   "score": 1.0
+ },
+ "hide-painting-of-the-sun-dance": {
+  "name": "Hide Painting of the Sun Dance",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Hide_Painting_of_the_Sun_Dance",
+  "wikidata_qid": null,
+  "country": null,
+  "via": [
+   "cat:Native American ritual dances"
+  ],
+  "status": "screened_out",
+  "found_at": "2026-12-16T04:24:40Z",
+  "slug": "hide-painting-of-the-sun-dance",
+  "country_code": null,
+  "region": null,
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-16T04:25:10Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Hide Painting of the Sun Dance, is a late 19th-century painting on elk hide attributed to Eastern Shoshone artist Cotsiogo",
+     "names": [],
+     "what": "a late 19th-century painting",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Hide Painting of the Sun Dance, is a late 19th-century painting on elk hide",
+     "names": [],
+     "what": "a late 19th-century painting",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: a late 19th-century painting",
+  "screened_at": "2026-12-16T04:25:14Z"
  }
 }

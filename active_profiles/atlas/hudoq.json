@@ -1,13 +1,54 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "harvest",
+        "ritual",
+        "spiritual"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "4b1d51ef7bcd800f311e20da17fcf59c9da846d93c138a9364d9cf87218fbc10",
+  "fingerprint": "21dab6b511d04325c1513b0f13821acc63cd38e65d01fd4555515b208b41fb6a",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +56,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
       "movement: footwork, posture, formation_and_space, what_to_avoid",
       "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Which specific musical instruments accompany the Hudoq dance across the different Bahau, Busang, Modang, Ao'heng, and Penihing communities? Evidence needed: Ethnomusicological surveys of East Kalimantan agricultural rituals."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +75,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific spatial formations and locomotor steps do Hudoq dancers employ during the 1-5 hour performance? Evidence needed: Detailed ethnomusicological or ethnographic field recordings documenting step-by-step Hudoq performance mechanics."
     ]
   },
   "id": "atlas:hudoq",
@@ -45,8 +87,27 @@
   ],
   "music_options": [],
   "name": "Hudoq",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "252be5513be0f4c1",
+      "next_evidence": "Detailed ethnomusicological or ethnographic field recordings documenting step-by-step Hudoq performance mechanics.",
+      "question": "What specific spatial formations and locomotor steps do Hudoq dancers employ during the 1-5 hour performance?",
+      "source": "https://en.wikipedia.org/wiki/Hudoq",
+      "status": "candidate_unreviewed",
+      "why_needed": "Essential for building the movement_profile and teaching modules when textual sources lack choreography details."
+    },
+    {
+      "domain": "research",
+      "id": "31da09e1f72293d0",
+      "next_evidence": "Ethnomusicological surveys of East Kalimantan agricultural rituals.",
+      "question": "Which specific musical instruments accompany the Hudoq dance across the different Bahau, Busang, Modang, Ao'heng, and Penihing communities?",
+      "source": "https://en.wikipedia.org/wiki/Hudoq",
+      "status": "candidate_unreviewed",
+      "why_needed": "Required to complete the music_profile and instruments array."
+    }
+  ],
+  "research_file": "research_results/hudoq.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +119,9 @@
   "slug": "hudoq",
   "sources": [
     "https://en.wikipedia.org/wiki/Hudoq",
-    "https://wwf.panda.org/wwf_news/?335790/Hudoq-the-ancestral-dance-from-Mahakam-Ulu="
+    "https://www.wikidata.org/wiki/Q1151165",
+    "https://es.wikipedia.org/wiki/Hudoq"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

@@ -2,9 +2,9 @@
  "slug": "lion-dance",
  "name": "Lion Dance",
  "pack_version": "e2",
- "built_at": "2026-12-15T05:37:38Z",
- "researched_at": "2026-12-08T22:15:35Z",
- "qc_score": 10.0,
+ "built_at": "2026-12-16T07:15:26Z",
+ "researched_at": "2026-12-16T04:42:54Z",
+ "qc_score": 9.85,
  "status": "draft",
  "release_status": "not_validated",
  "sacred": false,
@@ -45,7 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A seasoned Sifu (Master) from a traditional Kung Fu school",
+   "persona": "A seasoned martial arts master and lion dance head performer demonstrating structural precision.",
    "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
   },
   "pronunciation": [
@@ -64,12 +64,12 @@
     "title": "Cold open",
     "duration_s": 35,
     "narration": [
-     "The Spirit of the Lion",
-     "This is Lion Dance. Tang dynasty or earlier (by 3rd c. CE)."
+     "Awakening the Golden Lion",
+     "This is Lion Dance. Tang dynasty or earlier."
     ],
     "on_screen": [
      "Hero video, first 10 seconds (xSPc2UfneqU)",
-     "Title card: Lion Dance · China · Tang dynasty or earlier (by 3rd c. CE)"
+     "Title card: Lion Dance · China · Tang dynasty or earlier"
     ],
     "music": "theme (30 s)"
    },
@@ -78,9 +78,9 @@
     "title": "Where and when",
     "duration_s": 70,
     "narration": [
-     "The lion was introduced to China via Central Asia, with the earliest 'lion acts' recorded around the 3rd century AD.",
-     "During the Tang Dynasty, the 'Great Peace Music' featured five large lions of different colors, each led by two people on ropes.",
-     "The Southern Lion is a later development from Guangdong, often linked to the legend of the monster Nian."
+     "The lion dance holds a deep lineage in Chinese culture, despite lions not being native to China.",
+     "Ancient exorcism rituals from the Qin and Han dynasties involved masked performers imitating bears, fish, and dragons.",
+     "Historical evidence suggests that the lion itself, alongside its name shī (derived from the Persian šer), entered China via Central Asian emissaries and Silk Road trade routes."
     ],
     "on_screen": [
      "Map: China · East Asia",
@@ -93,8 +93,8 @@
     "title": "When it is danced",
     "duration_s": 60,
     "narration": [
-     "Performed during Lunar New Year, weddings, and business openings to ward off evil spirits and bring luck.",
-     "The 'Choy Chang' (plucking the greens) ritual symbolizes the acquisition of wealth and prosperity.",
+     "The lion dance is performed primarily during Lunar New Year celebrations, business grand openings, weddings, and traditional religious festivals to invite good fortune and expel malevolent spirits.",
+     "A central ritual practice is the 'choy chang' ('picking the greens'), wherein the lion approaches a bundle of lettuce containing a red envelope with money hung above a shop door.",
      "Today it is a living tradition."
     ],
     "on_screen": [
@@ -107,15 +107,15 @@
     "title": "Watch it",
     "duration_s": 75,
     "narration": [
-     "Performed by one or two dancers inside a costume.",
-     "The head dancer manipulates the eyes, ears, and mouth using internal strings, while the tail dancer remains bent at the waist, holding the head dancer's belt.",
-     "Movements are based on kung fu stances (Ma Bu).",
-     "Watch for Choy Chang, Jong Jumping."
+     "The dance is traditionally executed by two performers working in total synchronization inside a single costume.",
+     "The lead dancer holds the structure of the lion head, controlling the movement of the eyes, ears, and jaws, while the rear dancer bends forward to form the spine and tail.",
+     "Technique relies heavily on martial arts stances, requiring immense leg strength, balance, and spatial coordination.",
+     "Watch for Choy Chang, Head and Ear Twitches."
     ],
     "on_screen": [
      "Hero video full screen, 30–45 s (xSPc2UfneqU)",
      "Captions name each signature move as it appears",
-     "Formation: Fluid, moving through streets or around a central 'green' (lettuce)"
+     "Formation: Two-person single-entity alignment moving through streets, business entrances, or elevated platforms."
     ],
     "music": "diegetic (the video's own sound), underscore under narration"
    },
@@ -124,27 +124,30 @@
     "title": "Listen",
     "duration_s": 70,
     "narration": [
-     "The dance is driven by a percussive ensemble consisting of a large drum (Shigu), cymbals, and a gong.",
-     "The drummer leads the performance, with the lion's movements synchronized to specific rhythmic patterns that signal changes in mood or action.",
-     "Listen for the Shigu (Large drum), Cymbals, Gong.",
-     "The pulse is 4/4 or free-form ritual timing at about 120 beats a minute.",
-     "A wall of sound dominated by a deep, resonant barrel drum and piercing metallic crashes from cymbals and gongs."
+     "Musical accompaniment is essential to guiding the lion's narrative and rhythm.",
+     "Performances are driven by a loud, energetic percussion ensemble composed of a large Chinese drum (such as the shigu), brass cymbals, and gongs.",
+     "Listen for the Chinese drum (Shigu), Gongs, Cymbals.",
+     "The pulse is unpitched percussive meter.",
+     "Vigorous, loud percussive ensembles featuring driving drumbeats punctuated by crashing brass cymbals and sharp gong strokes, creating an energetic sonic environment meant to ward off evil spirits."
     ],
     "on_screen": [
      "Instrument names on screen as each is mentioned",
-     "Listen later: Traditional Lion Dance Music — Hong Luck Kung Fu Club",
-     "Waveform or rhythm-pattern graphic: Heavy downbeats on the drum followed by rapid cymbal crashes"
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: dynamic percussive cues driving martial stances and cat-like expressions"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
     "title": "The costume and the setting",
     "duration_s": 60,
     "narration": [
-     "Costumes feature a bamboo or aluminum frame head covered in papier-mâché and fur.",
-     "Southern lions have a single horn and a mirror on the forehead to reflect evil.",
-     "Northern lions have shaggy, long hair."
+     "The lion costume is built upon a lightweight frame, traditionally woven from bamboo and papier-mâché, though modern versions may utilize aluminum.",
+     "The Southern Lion features a prominent single horn on its head—associated with the legendary Nian beast—alongside wide eyes, a mirror on the forehead, and trim made of fur or bristles.",
+     "Northern Lions feature shaggy red, orange, and yellow fur with gold-painted heads, using colored bows to distinguish male (red bow) from female (green bow)."
     ],
     "on_screen": [
      "Image gallery: 8 licensed images with attribution",
@@ -157,10 +160,10 @@
     "title": "The people",
     "duration_s": 60,
     "narration": [
-     "Feng Gengzhang founded the Hok San style to mimic cat-like movements; Li Yi Sheng introduced this style to Singapore in the 1920s.",
-     "Historical figures like Liu Bei, Guan Gong, and Zhang Fei are represented by specific lion colors (yellow, red, and black).",
-     "Northern Lion (Bei Shi) focuses on acrobatics; Southern Lion (Nan Shi) focuses on symbolism.",
-     "The dance evolved from ancient masked animal dances and Buddhist processions."
+     "Key historical figures include Feng Gengzhang, the founder of the Hok San style who redesigned the lion head and movements to mimic a cat, and Li Yi Sheng, who brought Hok San to Singapore in the 1920s.",
+     "Martial arts master Gan De Yuan famously organized a symbolic Green Lion performance in Quanzhou after the fall of the Qing dynasty in 1912.",
+     "Major types include Northern Lion (Bei Shi) and Southern Lion (Nan Shi).",
+     "Originating from masked ancient exorcism rites and Silk Road animal imports, the dance developed into formal Tang court spectacles (Taiping yue) before splitting into Northern acrobatic forms and Southern Guangdong traditions, subsequently carried globally by the Chinese diaspora."
     ],
     "on_screen": [
      "Names on screen as they are spoken",
@@ -173,8 +176,8 @@
     "title": "Family tree",
     "duration_s": 40,
     "narration": [
-     "Lion Dance is sibling of Dragon Dance: Often performed at the same festivals but requires more dancers.",
-     "Lion Dance is parent of Kung Fu: Lion dance movements are fundamentally based on martial arts training."
+     "Lion Dance is sibling of Dragon Dance: Festive Chinese parade dance often performed alongside Lion Dance, though operated by many people holding poles rather than a two-person team.",
+     "Lion Dance is variant of Qilin Dance: Related Chinese masked mythical creature dance commonly performed by the Hakka people."
     ],
     "on_screen": [
      "Graph: the connections with their relation labels"
@@ -186,9 +189,9 @@
     "title": "Try one step",
     "duration_s": 60,
     "narration": [
-     "Before we go, one step. Ma Bu (Horse Stance): Low, wide stance for stability",
-     "Lion Walk: A rhythmic, heavy-footed step mimicking a predator",
-     "Count it: 1-2-3-4-5 / dun-da-da-dun.",
+     "Before we go, one step. Head manipulator adopts low kung fu stance while supporting lion head structure",
+     "Tail dancer hinges forward at waist, gripping lead dancer's belt or hips",
+     "Count it: 1-2-3-4-5-6-7-8.",
      "Chapter 1 takes it slowly from here."
     ],
     "on_screen": [
@@ -202,8 +205,8 @@
     "title": "Until next time",
     "duration_s": 25,
     "narration": [
-     "Discover how two dancers become one mythical beast to chase away evil and bring prosperity.",
-     "Sources: 8 references are listed with the profile."
+     "Step inside the bamboo and papier-mâché frame of the Chinese Lion Dance, where kung fu stances and percussive drumbeats bring an ancient guardian beast to life.",
+     "Sources: 7 references are listed with the profile."
     ],
     "on_screen": [
      "Credits: sources, image and footage licences, music provenance"
@@ -217,17 +220,17 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the Horse Stance",
-   "level": "1",
+   "goal": "Master fundamental martial stance alignment for lion work",
+   "level": "Beginner",
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the Horse Stance.",
-      "Level: 1. Difficulty of the dance overall: advanced.",
-      "Your instructor: A seasoned Sifu (Master) from a traditional Kung Fu school"
+      "Chapter 1 — First steps. Today: Master fundamental martial stance alignment for lion work.",
+      "Level: Beginner. Difficulty of the dance overall: advanced.",
+      "Your instructor: A seasoned martial arts master and lion dance head performer demonstrating structural precision."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -239,9 +242,9 @@
      "title": "Body and posture",
      "duration_s": 60,
      "narration": [
-      "Low-center of gravity, based on martial arts stances (Ma Bu)",
-      "Head dancer holds the frame; tail dancer holds the head dancer's waist",
-      "The tail dancer must mimic the lion's hindquarters through rhythmic swaying"
+      "Low martial arts stances (kung fu postures) for head dancer; bent-over forward hinge for tail dancer.",
+      "Lead dancer holds head frame overhead or at chest, manipulating string controls for eyes and ears.",
+      "Hinged spine and strong core alignment between front and rear partners."
      ],
      "on_screen": [
       "Instructor front then side view; freeze-frame on validated posture"
@@ -253,32 +256,35 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: 1-2-3-4-5 / dun-da-da-dun. The meter is 4/4 or free-form ritual timing.",
-      "Rhythm pattern: Heavy downbeats on the drum followed by rapid cymbal crashes.",
+      "Count: 1-2-3-4-5-6-7-8. The meter is unpitched percussive meter.",
+      "Rhythm pattern: dynamic percussive cues driving martial stances and cat-like expressions.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Ma Bu (Horse Stance): Low, wide stance for stability",
-      "Step 2: Lion Walk: A rhythmic, heavy-footed step mimicking a predator",
-      "Footwork from the sources: Heavy, deliberate steps; jumping between platforms (Jong) in advanced styles",
-      "Drill: Static Ma Bu hold"
+      "Step 1: Head manipulator adopts low kung fu stance while supporting lion head structure",
+      "Step 2: Tail dancer hinges forward at waist, gripping lead dancer's belt or hips",
+      "Footwork from the sources: Deep martial stances, low stepping, balancing on elevated platforms, high-wire steps, and jumping between jongs.",
+      "Drill: Practice static low horse stances holding weight overhead"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4-5 / dun-da-da-dun",
+     "counts": "1-2-3-4-5-6-7-8",
      "repetitions": 3
     },
     {
@@ -286,15 +292,15 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Head Shake: Rapid side-to-side movement to show alertness",
-      "Step 4: Blinking: Pulling internal strings to close the eyelids",
-      "Drill: Basic Lion Walk (3 steps forward, 1 back)"
+      "Step 3: Lead dancer pulls interior strings to blink eyes and operate jaw mechanisms in sync with drumbeat",
+      "Step 4: Pair steps in coordinated low stances to simulate stepping and searching motion",
+      "Drill: Synchronize stepping in tandem with a partner behind you"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4-5 / dun-da-da-dun",
+     "counts": "1-2-3-4-5-6-7-8",
      "repetitions": 3
     },
     {
@@ -304,8 +310,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Cymbal rhythm matching"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -318,20 +323,16 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Do not touch the lion's horn or mirror; do not cross the lion's path during a ritual",
+      "Avoid unsynchronized stepping between head and tail performers to maintain continuous lion body structure.",
+      "Teachers of this dance warn against: 鼓棒握法錯誤導致手很難整個舉起來",
       "Teachers of this dance warn against: being out of sync and falling",
-      "Teachers of this dance warn against: pushing from the back or arms instead of legs",
-      "Teachers of this dance warn against: keeping legs back and risking kicking the partner"
+      "Teachers of this dance warn against: pushing from the back or arms instead of legs"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Manipulate a smaller lion mask while seated to focus on arm and eye movements · For children: A 'follow the leader' game where children mimic the lion's curiosity"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Manipulate a smaller lion mask while seated to focus on arm and eye movements",
-      "For children: A 'follow the leader' game where children mimic the lion's curiosity"
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -339,12 +340,12 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: 1-2-3-4-5 / dun-da-da-dun.",
+      "Count-in: 1-2-3-4-5-6-7-8.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -353,8 +354,8 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the Horse Stance.",
-      "Performed during Lunar New Year, weddings, and business openings to ward off evil spirits and bring luck.",
+      "You can now: Master fundamental martial stance alignment for lion work.",
+      "The lion dance is performed primarily during Lunar New Year celebrations, business grand openings, weddings, and traditional religious festivals to invite good fortune and expel malevolent spirits.",
       "Next: Chapter 2."
      ],
      "on_screen": [
@@ -378,7 +379,7 @@
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Lion Dance.",
       "Level: intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: A seasoned Sifu (Master) from a traditional Kung Fu school"
+      "Your instructor: A seasoned martial arts master and lion dance head performer demonstrating structural precision."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -390,9 +391,9 @@
      "title": "Body and posture",
      "duration_s": 60,
      "narration": [
-      "Low-center of gravity, based on martial arts stances (Ma Bu)",
-      "Head dancer holds the frame; tail dancer holds the head dancer's waist",
-      "The tail dancer must mimic the lion's hindquarters through rhythmic swaying"
+      "Low martial arts stances (kung fu postures) for head dancer; bent-over forward hinge for tail dancer.",
+      "Lead dancer holds head frame overhead or at chest, manipulating string controls for eyes and ears.",
+      "Hinged spine and strong core alignment between front and rear partners."
      ],
      "on_screen": [
       "Instructor front then side view; freeze-frame on validated posture"
@@ -404,29 +405,33 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: 1-2-3-4-5 / dun-da-da-dun. The meter is 4/4 or free-form ritual timing.",
-      "Rhythm pattern: Heavy downbeats on the drum followed by rapid cymbal crashes.",
+      "Count: 1-2-3-4-5-6-7-8. The meter is unpitched percussive meter.",
+      "Rhythm pattern: dynamic percussive cues driving martial stances and cat-like expressions.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: The Bow: Lowering the head to show respect to elders or deities"
+      "Step 1: Head manipulator adopts low kung fu stance while supporting lion head structure",
+      "Step 2: Tail dancer hinges forward at waist, gripping lead dancer's belt or hips"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4-5 / dun-da-da-dun",
+     "counts": "1-2-3-4-5-6-7-8",
      "repetitions": 3
     },
     {
@@ -434,15 +439,17 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Choy Chang: The lion 'eats' greens and spits them out to spread luck",
-      "Jong Jumping: Leaping between high metal poles (Southern style)"
+      "Step 3: Lead dancer pulls interior strings to blink eyes and operate jaw mechanisms in sync with drumbeat",
+      "Step 4: Pair steps in coordinated low stances to simulate stepping and searching motion",
+      "Choy Chang: Approaching, evaluating, eating, and scattering lettuce greens to secure a red envelope.",
+      "Head and Ear Twitches: Pulling internal strings to blink eyes and twitch ears to mimic a curious animal."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4-5 / dun-da-da-dun",
+     "counts": "1-2-3-4-5-6-7-8",
      "repetitions": 3
     },
     {
@@ -465,20 +472,16 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Do not touch the lion's horn or mirror; do not cross the lion's path during a ritual",
+      "Avoid unsynchronized stepping between head and tail performers to maintain continuous lion body structure.",
+      "Teachers of this dance warn against: 鼓棒握法錯誤導致手很難整個舉起來",
       "Teachers of this dance warn against: being out of sync and falling",
-      "Teachers of this dance warn against: pushing from the back or arms instead of legs",
-      "Teachers of this dance warn against: keeping legs back and risking kicking the partner"
+      "Teachers of this dance warn against: pushing from the back or arms instead of legs"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Manipulate a smaller lion mask while seated to focus on arm and eye movements · For children: A 'follow the leader' game where children mimic the lion's curiosity"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Manipulate a smaller lion mask while seated to focus on arm and eye movements",
-      "For children: A 'follow the leader' game where children mimic the lion's curiosity"
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -486,12 +489,12 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: 1-2-3-4-5 / dun-da-da-dun.",
-      "Full tempo, the whole sequence, twice. Formation: Fluid, moving through streets or around a central 'green' (lettuce)"
+      "Count-in: 1-2-3-4-5-6-7-8.",
+      "Full tempo, the whole sequence, twice. Formation: Two-person single-entity alignment moving through streets, business entrances, or elevated platforms."
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -501,7 +504,7 @@
      "duration_s": 40,
      "narration": [
       "You can now: the building the dance of Lion Dance.",
-      "Feng Gengzhang founded the Hok San style to mimic cat-like movements; Li Yi Sheng introduced this style to Singapore in the 1920s.",
+      "Key historical figures include Feng Gengzhang, the founder of the Hok San style who redesigned the lion head and movements to mimic a cat, and Li Yi Sheng, who brought Hok San to Singapore in the 1920s.",
       "Next: Chapter 3."
      ],
      "on_screen": [
@@ -525,7 +528,7 @@
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Lion Dance.",
       "Level: advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: A seasoned Sifu (Master) from a traditional Kung Fu school"
+      "Your instructor: A seasoned martial arts master and lion dance head performer demonstrating structural precision."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -537,9 +540,9 @@
      "title": "Body and posture",
      "duration_s": 60,
      "narration": [
-      "Low-center of gravity, based on martial arts stances (Ma Bu)",
-      "Head dancer holds the frame; tail dancer holds the head dancer's waist",
-      "The tail dancer must mimic the lion's hindquarters through rhythmic swaying"
+      "Low martial arts stances (kung fu postures) for head dancer; bent-over forward hinge for tail dancer.",
+      "Lead dancer holds head frame overhead or at chest, manipulating string controls for eyes and ears.",
+      "Hinged spine and strong core alignment between front and rear partners."
      ],
      "on_screen": [
       "Instructor front then side view; freeze-frame on validated posture"
@@ -551,30 +554,33 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: 1-2-3-4-5 / dun-da-da-dun. The meter is 4/4 or free-form ritual timing.",
-      "Rhythm pattern: Heavy downbeats on the drum followed by rapid cymbal crashes.",
+      "Count: 1-2-3-4-5-6-7-8. The meter is unpitched percussive meter.",
+      "Rhythm pattern: dynamic percussive cues driving martial stances and cat-like expressions.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Blinking: Pulling internal strings to close the eyelids",
-      "Step 2: The Bow: Lowering the head to show respect to elders or deities"
+      "Step 1: Lead dancer pulls interior strings to blink eyes and operate jaw mechanisms in sync with drumbeat",
+      "Step 2: Pair steps in coordinated low stances to simulate stepping and searching motion"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4-5 / dun-da-da-dun",
+     "counts": "1-2-3-4-5-6-7-8",
      "repetitions": 3
     },
     {
@@ -582,15 +588,15 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Choy Chang: The lion 'eats' greens and spits them out to spread luck",
-      "Jong Jumping: Leaping between high metal poles (Southern style)"
+      "Choy Chang: Approaching, evaluating, eating, and scattering lettuce greens to secure a red envelope.",
+      "Head and Ear Twitches: Pulling internal strings to blink eyes and twitch ears to mimic a curious animal."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4-5 / dun-da-da-dun",
+     "counts": "1-2-3-4-5-6-7-8",
      "repetitions": 3
     },
     {
@@ -613,20 +619,16 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Do not touch the lion's horn or mirror; do not cross the lion's path during a ritual",
+      "Avoid unsynchronized stepping between head and tail performers to maintain continuous lion body structure.",
+      "Teachers of this dance warn against: 鼓棒握法錯誤導致手很難整個舉起來",
       "Teachers of this dance warn against: being out of sync and falling",
-      "Teachers of this dance warn against: pushing from the back or arms instead of legs",
-      "Teachers of this dance warn against: keeping legs back and risking kicking the partner"
+      "Teachers of this dance warn against: pushing from the back or arms instead of legs"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Manipulate a smaller lion mask while seated to focus on arm and eye movements · For children: A 'follow the leader' game where children mimic the lion's curiosity"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Manipulate a smaller lion mask while seated to focus on arm and eye movements",
-      "For children: A 'follow the leader' game where children mimic the lion's curiosity"
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -634,12 +636,12 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: 1-2-3-4-5 / dun-da-da-dun.",
-      "Full tempo, the whole sequence, twice. Formation: Fluid, moving through streets or around a central 'green' (lettuce)"
+      "Count-in: 1-2-3-4-5-6-7-8.",
+      "Full tempo, the whole sequence, twice. Formation: Two-person single-entity alignment moving through streets, business entrances, or elevated platforms."
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -649,7 +651,7 @@
      "duration_s": 40,
      "narration": [
       "You can now: the dancing it fully of Lion Dance.",
-      "The dance evolved from ancient masked animal dances and Buddhist processions.",
+      "Originating from masked ancient exorcism rites and Silk Road animal imports, the dance developed into formal Tang court spectacles (Taiping yue) before splitting into Northern acrobatic forms and Southern Guangdong traditions, subsequently carried globally by the Chinese diaspora.",
       "You know the dance. Go and dance it with people."
      ],
      "on_screen": [
@@ -665,27 +667,25 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 120,
-  "meter": "4/4 or free-form ritual timing",
-  "rhythm_pattern": "Heavy downbeats on the drum followed by rapid cymbal crashes",
+  "tempo_bpm": null,
+  "meter": "unpitched percussive meter",
+  "rhythm_pattern": "dynamic percussive cues driving martial stances and cat-like expressions",
   "instruments": [
-   "Shigu (Large drum)",
-   "Cymbals",
-   "Gong"
+   "Chinese drum (Shigu)",
+   "Gongs",
+   "Cymbals"
   ],
-  "vocal_style": "Shouts or chants from the troupe (optional)",
-  "musical_form": "Sectional, following the lion's narrative (waking, eating, sleeping)",
+  "vocal_style": "unvoiced percussive accompaniment in modern forms; 140 singers in historical Tang court forms",
+  "musical_form": "sectional percussive cues responding to lion narrative beats",
   "mood": [
+   "auspicious",
    "energetic",
    "festive",
-   "protective",
    "martial"
   ],
-  "sound_description": "A wall of sound dominated by a deep, resonant barrel drum and piercing metallic crashes from cymbals and gongs.",
-  "listen_before_composing": [
-   "Traditional Lion Dance Music — Hong Luck Kung Fu Club"
-  ],
-  "prompt": "Original instrumental composition in the musical world of Lion Dance (China). Meter 4/4 or free-form ritual timing. Tempo about 120 bpm. Rhythm pattern: Heavy downbeats on the drum followed by rapid cymbal crashes. Instruments: Shigu (Large drum), Cymbals, Gong. Vocal style: Shouts or chants from the troupe (optional). Form: Sectional, following the lion's narrative (waking, eating, sleeping). Mood: energetic, festive, protective, martial. It should sound like this: A wall of sound dominated by a deep, resonant barrel drum and piercing metallic crashes from cymbals and gongs. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "sound_description": "Vigorous, loud percussive ensembles featuring driving drumbeats punctuated by crashing brass cymbals and sharp gong strokes, creating an energetic sonic environment meant to ward off evil spirits.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Lion Dance (China). Meter unpitched percussive meter. Rhythm pattern: dynamic percussive cues driving martial stances and cat-like expressions. Instruments: Chinese drum (Shigu), Gongs, Cymbals. Vocal style: unvoiced percussive accompaniment in modern forms; 140 singers in historical Tang court forms. Form: sectional percussive cues responding to lion narrative beats. Mood: auspicious, energetic, festive, martial. It should sound like this: Vigorous, loud percussive ensembles featuring driving drumbeats punctuated by crashing brass cymbals and sharp gong strokes, creating an energetic sonic environment meant to ward off evil spirits. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -701,13 +701,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 84
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 120
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -727,7 +727,7 @@
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
    "restricted_attire": true,
-   "from_sources": "Costumes feature a bamboo or aluminum frame head covered in papier-mâché and fur. Southern lions have a single horn and a mirror on the forehead to reflect evil. Northern lions have shaggy, long hair. Settings include street parades, temple courtyards, and business entrances during Lunar New Year.",
+   "from_sources": "The lion costume is built upon a lightweight frame, traditionally woven from bamboo and papier-mâché, though modern versions may utilize aluminum. The Southern Lion features a prominent single horn on its head—associated with the legendary Nian beast—alongside wide eyes, a mirror on the forehead, and trim made of fur or bristles. Northern Lions feature shaggy red, orange, and yellow fur with gold-painted heads, using colored bows to distinguish male (red bow) from female (green bow). Performances occur in diverse settings, including public streets, temple courtyards, commercial doorways during business openings, and staged arenas equipped with tall wooden pillars (jongs).",
    "reference_images": [
     "https://commons.wikimedia.org/wiki/File%3AKorean_dance-Bukcheong_Saja_Noreum-01.jpg",
     "https://commons.wikimedia.org/wiki/File%3AKorean_mask_dance-Eunyul_talchum-07.jpg",
@@ -858,13 +858,12 @@
    }
   ],
   "motifs": [
-   "Exploding firecrackers",
-   "Vibrant silk tails",
-   "The mirror reflecting sunlight",
-   "Sweat-drenched dancers emerging from the costume"
+   "Blinking papier-mâché eyes and twitching fur ears",
+   "Explosion of lettuce leaves during Choy Chang",
+   "Vibrant red envelope hanging above a doorway"
   ],
-  "costume_notes": "Costumes feature a bamboo or aluminum frame head covered in papier-mâché and fur. Southern lions have a single horn and a mirror on the forehead to reflect evil. Northern lions have shaggy, long hair. Settings include street parades, temple courtyards, and business entrances during Lunar New Year.",
-  "setting_notes": "Performed during Lunar New Year, weddings, and business openings to ward off evil spirits and bring luck. The 'Choy Chang' (plucking the greens) ritual symbolizes the acquisition of wealth and prosperity.",
+  "costume_notes": "The lion costume is built upon a lightweight frame, traditionally woven from bamboo and papier-mâché, though modern versions may utilize aluminum. The Southern Lion features a prominent single horn on its head—associated with the legendary Nian beast—alongside wide eyes, a mirror on the forehead, and trim made of fur or bristles. Northern Lions feature shaggy red, orange, and yellow fur with gold-painted heads, using colored bows to distinguish male (red bow) from female (green bow). Performances occur in diverse settings, including public streets, temple courtyards, commercial doorways during business openings, and staged arenas equipped with tall wooden pillars (jongs).",
+  "setting_notes": "The lion dance is performed primarily during Lunar New Year celebrations, business grand openings, weddings, and traditional religious festivals to invite good fortune and expel malevolent spirits. A central ritual practice is the 'choy chang' ('picking the greens'), wherein the lion approaches a bundle of lettuce containing a red envelope with money hung above a shop door. The lion cautiously inspects, 'eats', and then scatters the lettuce leaves while keeping the monetary reward, symbolically bestowing prosperous trade and blessing upon the establishment.",
   "map": {
    "country": "China",
    "region": "East Asia",
@@ -879,29 +878,29 @@
  "teaching_formula": {
   "source": "3 tutorial(s) of this dance studied",
   "videos_studied": 3,
-  "counting": "1-2-3-4-5 / dun-da-da-dun",
+  "counting": "1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, side, mirror",
+   "views used by most teachers: front, mirror, overhead",
    "tempo progression: slow → full"
   ],
   "cues": [
-   "prep jump is just a little jump",
-   "straight up like a rocket",
-   "make sure your legs are in sync",
+   "1 2 3 4",
+   "r l r l r r l r l",
    "three bowls",
    "hec",
    "sam sing",
    "five star",
    "triplets",
-   "1 2 3 4",
-   "r l r l r r l r l"
+   "prep jump is just a little jump",
+   "straight up like a rocket",
+   "make sure your legs are in sync"
   ],
   "common_mistakes": [
+   "鼓棒握法錯誤導致手很難整個舉起來",
    "being out of sync and falling",
    "pushing from the back or arms instead of legs",
-   "keeping legs back and risking kicking the partner",
-   "鼓棒握法錯誤導致手很難整個舉起來"
+   "keeping legs back and risking kicking the partner"
   ],
   "segment_order": [
    "intro",
@@ -912,24 +911,9 @@
   ],
   "steps_as_taught": [
    {
-    "name": "Prep Jump",
-    "counts": "",
-    "description": "Small squat and jump together to prepare for larger lifts"
-   },
-   {
-    "name": "High Jump",
-    "counts": "",
-    "description": "Jumping vertically straight up while tail pushes up from waist"
-   },
-   {
-    "name": "Two Leg",
-    "counts": "",
-    "description": "Jump into the air with knees up like sitting in a chair"
-   },
-   {
-    "name": "One Leg",
-    "counts": "",
-    "description": "Lift one leg up while in arrow stance and jump"
+    "name": "進場節奏",
+    "counts": "1-2-3-4",
+    "description": "Lion dance entrance drumming rhythm coordinating hand and foot steps"
    },
    {
     "name": "Three Bowls",
@@ -952,13 +936,29 @@
     "description": "Five star beat combined with triplets"
    },
    {
-    "name": "進場節奏",
-    "counts": "1-2-3-4",
-    "description": "Lion dance entrance drumming rhythm coordinating hand and foot steps"
+    "name": "Prep Jump",
+    "counts": "",
+    "description": "Small squat and jump together to prepare for larger lifts"
+   },
+   {
+    "name": "High Jump",
+    "counts": "",
+    "description": "Jumping vertically straight up while tail pushes up from waist"
+   },
+   {
+    "name": "Two Leg",
+    "counts": "",
+    "description": "Jump into the air with knees up like sitting in a chair"
+   },
+   {
+    "name": "One Leg",
+    "counts": "",
+    "description": "Lift one leg up while in arrow stance and jump"
    }
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "the hero video's vision check"
  ],
@@ -969,12 +969,11 @@
   "https://fr.wikipedia.org/wiki/Danse_du_lion",
   "https://pt.wikipedia.org/wiki/Dança_do_leão",
   "https://de.wikipedia.org/wiki/Löwentanz",
-  "https://archive.org/details/chinesepapercutscatalogue",
-  "https://archive.org/details/19870404program"
+  "https://archive.org/details/chinesepapercutscatalogue"
  ],
- "claims_verified": 6,
- "claims": 6,
+ "claims_verified": 7,
+ "claims": 7,
  "polished": false,
- "input_fingerprint": "eee24336cfed31fa7e31879a5237b096dbf5a9ce534536d49d754fbba7925c87",
+ "input_fingerprint": "77e7f36d39cbb840948ae939e4f8835a7a59e718e172c0557d462b81c37eeb8f",
  "hero_checked": null
 }

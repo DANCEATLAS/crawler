@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "bomba-del-chota",
  "name": "Bomba del Chota",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "EC"
@@ -279,19 +279,14 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
    "arms": "performance",
    "signature_moves": "lesson",
    "rhythm": "lesson",
+   "mistakes": "lesson",
    "study_video": "lesson"
   }
  },
@@ -415,6 +410,92 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "KU-PdyJpl3s",
+   "url": "https://www.youtube.com/watch?v=KU-PdyJpl3s",
+   "title": "Bomba del Chota 👩🏽‍🦱 TUTORIAL 😃 *Paso a Paso* 👦🏾👣Baile",
+   "channel": "Ama el Folklore",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces the dance and its cultural significance."
+    },
+    {
+     "t": "4:03",
+     "seconds": 243,
+     "segment": "context",
+     "note": "The teacher explains the basic posture and the use of the bottle."
+    },
+    {
+     "t": "5:22",
+     "seconds": 322,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the first step."
+    },
+    {
+     "t": "6:44",
+     "seconds": 404,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the second step."
+    },
+    {
+     "t": "7:29",
+     "seconds": 449,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the third step."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Paso 1",
+     "counts": "1-8",
+     "description": "Step forward with one leg, then return, alternating legs with hip movement."
+    },
+    {
+     "name": "Paso 2",
+     "counts": "1-8",
+     "description": "Step forward and back with one leg, then the other, with hip movement."
+    },
+    {
+     "name": "Paso 3",
+     "counts": "1-8",
+     "description": "Walk forward with small steps, then turn."
+    }
+   ],
+   "cues": [
+    "hacia el frente",
+    "hacia atrás",
+    "media punta",
+    "caderas"
+   ],
+   "images": [
+    "la cabeza es redonda",
+    "hacer magia"
+   ],
+   "safety": [
+    "flexionar un poco las rodillas"
+   ],
+   "teacher_style": "The teacher is enthusiastic and uses a friendly, encouraging tone throughout the tutorial. She provides clear, step-by-step instructions while maintaining a focus on cultural context.",
+   "distinctive_method": "The teacher incorporates cultural storytelling and product promotion (local clothing) into the dance tutorial.",
+   "what_works": [
+    "The teacher breaks down the steps clearly and uses simple counting.",
+    "The teacher provides cultural context which helps in understanding the dance."
+   ],
+   "what_hinders": [
+    "The video is mostly a single angle, which can make it difficult to see the footwork clearly."
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -473,6 +554,6 @@
   "polished": false,
   "file": "episodes/bomba-del-chota.json"
  },
- "fingerprint": "be81f644cdc9e19f",
- "updated": "2026-12-15"
+ "fingerprint": "ff1b784ddef71912",
+ "updated": "2026-12-16"
 }

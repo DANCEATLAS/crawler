@@ -1,6 +1,6 @@
 # Morenada — episode pack
 
-*Status: draft · built 2026-12-15 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; the origins & history section; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; lineage; two or more connections
 
@@ -67,7 +67,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Processional heavy step forward
 NARRATION: Synchronized turn of the wooden matraca ratchet
-NARRATION: Count it: 1-2-3-4 / 1-2-3-4-5-6.
+NARRATION: Count it: the teacher does not use a standard count, but rather descri.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -96,7 +96,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 / 1-2-3-4-5-6. The meter is 2/4.
+NARRATION: Count: the teacher does not use a standard count, but rather descri. The meter is 2/4.
 NARRATION: Rhythm pattern: Heavy processional march beat accentuated by bass drum and matraca hand ratchets.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -111,14 +111,14 @@ NARRATION: Drill: Counted duple step forward
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / 1-2-3-4-5-6 · repetitions: 3
+COUNTS: the teacher does not use a standard count, but rather descri · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Rhythmic swaying of barrel skirt costume
 NARRATION: Drill: Side-to-side torso weight transfer
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / 1-2-3-4-5-6 · repetitions: 3
+COUNTS: the teacher does not use a standard count, but rather descri · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -136,7 +136,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform arm movements and handheld matraca spinning while seated in a rhythmic 2/4 tempo. · For children: Follow-the-leader processional march where children spin lightweight toy ratchets in beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 / 1-2-3-4-5-6.
+NARRATION: Count-in: the teacher does not use a standard count, but rather descri.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 90 bpm
@@ -166,7 +166,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 / 1-2-3-4-5-6. The meter is 2/4.
+NARRATION: Count: the teacher does not use a standard count, but rather descri. The meter is 2/4.
 NARRATION: Rhythm pattern: Heavy processional march beat accentuated by bass drum and matraca hand ratchets.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -180,7 +180,7 @@ NARRATION: Drill: Matraca spin on beat 1
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / 1-2-3-4-5-6 · repetitions: 3
+COUNTS: the teacher does not use a standard count, but rather descri · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Rhythmic swaying of barrel skirt costume
@@ -189,7 +189,7 @@ NARRATION: Drill: Synchronized march and ratchet turn in line
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / 1-2-3-4-5-6 · repetitions: 3
+COUNTS: the teacher does not use a standard count, but rather descri · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -207,7 +207,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform arm movements and handheld matraca spinning while seated in a rhythmic 2/4 tempo. · For children: Follow-the-leader processional march where children spin lightweight toy ratchets in beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 / 1-2-3-4-5-6.
+NARRATION: Count-in: the teacher does not use a standard count, but rather descri.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Massive parallel lines moving along designated urban parade routes.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 90 bpm
@@ -237,7 +237,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 / 1-2-3-4-5-6. The meter is 2/4.
+NARRATION: Count: the teacher does not use a standard count, but rather descri. The meter is 2/4.
 NARRATION: Rhythm pattern: Heavy processional march beat accentuated by bass drum and matraca hand ratchets.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -250,14 +250,14 @@ NARRATION: Step 2: Rhythmic swaying of barrel skirt costume
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / 1-2-3-4-5-6 · repetitions: 3
+COUNTS: the teacher does not use a standard count, but rather descri · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Matraca spin: Rhythmic mechanical rotation of a wooden hand-held ratchet synchronized with the brass bass drum beat.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / 1-2-3-4-5-6 · repetitions: 3
+COUNTS: the teacher does not use a standard count, but rather descri · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -275,7 +275,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform arm movements and handheld matraca spinning while seated in a rhythmic 2/4 tempo. · For children: Follow-the-leader processional march where children spin lightweight toy ratchets in beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 / 1-2-3-4-5-6.
+NARRATION: Count-in: the teacher does not use a standard count, but rather descri.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Massive parallel lines moving along designated urban parade routes.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 90 bpm
@@ -312,8 +312,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3-4 / 1-2-3-4-5-6
+Counting: the teacher does not use a standard count, but rather descri
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 4
-Cues: preparados; vuelta; adelante al medio atns; derecha izquierda; derecha izquierda derecha izquierda; cruce con el pie derecho; pie izquierdo cruza por delante; pie derecho pasa a la posicion de atras; pie izquierdo en paralelo del derecho
+Cues: derecha izquierda; derecha izquierda derecha izquierda; cruce con el pie derecho; pie izquierdo cruza por delante; pie derecho pasa a la posicion de atras; pie izquierdo en paralelo del derecho; preparados; vuelta; adelante al medio atns
 
 Sources (6): https://en.wikipedia.org/wiki/Morenada; https://www.wikidata.org/wiki/Q1640587; https://es.wikipedia.org/wiki/Morenada; https://fr.wikipedia.org/wiki/Morenada; https://pt.wikipedia.org/wiki/Morenada; https://it.wikipedia.org/wiki/Morenada

@@ -1,10 +1,10 @@
 {
  "slug": "matachines",
- "qc_at": "2026-11-02T14:47:02Z",
+ "qc_at": "2026-12-16T05:49:55Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
- "qc_score": 8.35,
+ "qc_score": 9.75,
  "gates": [
   {
    "gate": "has_name",
@@ -34,7 +34,7 @@
   {
    "gate": "profile_long_len",
    "ok": true,
-   "detail": "2560"
+   "detail": "2164"
   },
   {
    "gate": "sections_filled",
@@ -44,7 +44,7 @@
   {
    "gate": "citations",
    "ok": true,
-   "detail": "6/6 rate=1.0"
+   "detail": "7/7 rate=1.0"
   },
   {
    "gate": "sources",
@@ -74,7 +74,7 @@
   {
    "gate": "no_repetition",
    "ok": true,
-   "detail": "4 paras"
+   "detail": "3 paras"
   },
   {
    "gate": "not_duplicate",
@@ -84,35 +84,37 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['sacred', 'ceremon', 'ancestor', 'religious', 'priest']"
+   "detail": "sacred=True cues=['ritual', 'sacred', 'ceremon', 'ancestor', 'religious', 'priest'] read=None"
   }
  ],
  "judge": {
-  "accuracy": 9,
+  "accuracy": 10,
   "respect": 10,
   "specificity": 9,
-  "teaching_value": 3,
+  "teaching_value": 10,
   "is_a_dance": true,
   "factual_doubt": [],
   "harm_or_disrespect": [],
   "duplicate_suspicion": null,
   "insight_ok": true,
   "album_doubt": [],
-  "overall": 8,
+  "adaptations_safe": true,
+  "overall": 10,
   "verdict": "publish",
-  "notes": "The profile is well-researched and respectful of the sacred nature of the tradition. It correctly identifies the dance's complex colonial history. The teaching value is low because the physical technique is not described, which is appropriate given the sacred and localized nature of the practice."
+  "notes": "Excellent profile that accurately synthesizes the European origins and Indigenous/Mestizo adaptations of the Matachines dance tradition, handles sacred elements respectfully, and correctly withholds teaching adaptations due to the dance's sacred context."
  },
- "judge_reused": true,
+ "judge_reused": false,
  "duplicate_of": null,
  "is_sacred": true,
+ "restriction": null,
  "reasons": [
-  "judge_score=8.35",
+  "judge_score=9.75",
   "sacred"
  ],
  "citation": {
-  "claims": 6,
-  "supported": 6,
+  "claims": 7,
+  "supported": 7,
   "rate": 1.0
  },
- "researched_at": "2026-10-28T16:27:41Z"
+ "researched_at": "2026-12-16T05:41:26Z"
 }

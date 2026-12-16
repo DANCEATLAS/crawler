@@ -2,7 +2,7 @@
  "slug": "bossa-nova-dance",
  "name": "Bossa Nova (dance)",
  "pack_version": "e2",
- "built_at": "2026-12-15T07:52:14Z",
+ "built_at": "2026-12-16T07:15:26Z",
  "researched_at": "2026-12-05T18:29:48Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -65,7 +65,7 @@
      "This is Bossa Nova (dance). c. 1960–1965."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (Y-ZF89FnCkU)",
      "Title card: Bossa Nova (dance) · Brazil · c. 1960–1965"
     ],
     "music": "theme (30 s)"
@@ -109,7 +109,7 @@
      "Watch for Bossa 8-Beat Basic, Waistline Wave and Snap, Bossa Box Step."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (Y-ZF89FnCkU)",
      "Captions name each signature move as it appears",
      "Formation: Stationary to minimal travel across a social dance floor, danced solo or facing a partner."
     ],
@@ -729,7 +729,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "Y-ZF89FnCkU",
+   "checked_by_vision_model": false,
+   "title": "SOUL BOSSA NOVA"
+  },
   "wardrobe": {
    "policy": "neutral dress: the sources do not describe the costume yet",
    "dress_the_narrator": false,
@@ -776,8 +780,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "37 tutorial(s) of the ballroom-partner family studied",
-  "videos_studied": 37,
+  "source": "40 tutorial(s) of the ballroom-partner family studied",
+  "videos_studied": 40,
   "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -787,17 +791,17 @@
   ],
   "cues": [
    "slow slow quick quick",
-   "side step",
    "side",
    "side close side",
    "side together side",
    "triple step",
-   "heel heel ball ball flat",
-   "side together",
-   "gentlemen left lady right",
-   "step point step point",
-   "slow quick quick slow",
-   "rock step"
+   "side step",
+   "one beat per step",
+   "five six seven and",
+   "push with the palm",
+   "use your right arm",
+   "slightly activate the arm",
+   "rock replace side together side"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -812,7 +816,7 @@
  },
  "gaps": [
   "tempo (bpm)",
-  "a hero video",
+  "the hero video's vision check",
   "licensed images (3 needed)",
   "licensed reference footage",
   "the costume & setting section"
@@ -828,6 +832,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "00cdf9497cadb6c6e3ab51dca42770a22cce9a8ca5e5af0ecd8fcb915d412d1e",
- "hero_checked": null
+ "input_fingerprint": "489174e8411cdb5bccdb09911466c6d1b73a632680b4314354347811f146bf0d",
+ "hero_checked": "fail"
 }

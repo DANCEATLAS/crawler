@@ -1,24 +1,71 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Excessive repetitive strain on growing knee joints",
+          "Competitive overexertion without rest intervals"
+        ],
+        "counts": "Count groups of three beats matching the three-bar melody.",
+        "duration_minutes": "10",
+        "game_version": "Play an endurance freeze game: children dance in a low crouch as long as the balalaika naigrish plays, freezing the instant the music pauses."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Deep knee flexion beyond 45 degrees",
+          "Sudden unsupported drops to the floor",
+          "Rapid knee extensions"
+        ],
+        "counts": "Count three distinct measures per phrase (1-2-3, 2-2-3, 3-2-3) rather than accelerating with the instrumentalist.",
+        "seated_version": "Perform rhythmic foot taps and knee lifts from a stable chair, marking each measure of the three-bar phrase without squatting.",
+        "standing_version": "Hold onto a sturdy ballet barre or chair back, performing gentle mini-squats or knee bends rather than full deep squats.",
+        "tempo_and_range": "Reduce the tempo by half and limit downward knee flexion to a 15-to-30-degree range."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Verify that movement cycles match the three-bar phrase lengths of the ostinato melody; cameras cannot evaluate internal leg fatigue.",
+          "source": "https://en.wikipedia.org/wiki/Kamarinskaya"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Maintain low squatting movement synchronized to a repeating three-bar instrumental naigrish without breaking tempo.",
+          "source": "https://en.wikipedia.org/wiki/Kamarinskaya"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "High lower-body endurance and knee joint resilience required for continuous squatting movements.",
+          "source": "https://en.wikipedia.org/wiki/Kamarinskaya"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Solo or informal competitive squatting dance accompanied by a solo fiddler, balalaika player, concertina player, or ensemble.",
+          "source": "https://en.wikipedia.org/wiki/Kamarinskaya"
+        }
+      ]
+    },
     "movement_profile": {
-      "arms_and_hands": "Not described in sources.",
+      "arms_and_hands": "not described in sources",
       "difficulty": "advanced",
-      "footwork": "Not described in sources.",
-      "formation_and_space": "Solo performance.",
-      "hips_and_torso": "Not described in sources.",
-      "levels_and_jumps": "Low levels (squatting).",
-      "partnering": "Not described in sources.",
-      "posture": "Not described in sources.",
+      "footwork": "Squatting dance movements (Kazatsky); specific footwork not described in sources",
+      "formation_and_space": "Solo or informal group formation responding to an instrumentalist",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Low level squatting",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
       "signature_moves": [
         {
-          "description": "A deep, rhythmic squatting movement performed to the quick tempo of the music.",
+          "description": "Squatting dance movement performed continuously to the ostinato naigrish melody",
           "name": "Kazatsky squat"
         }
       ],
-      "tempo_feel": "Quick and continuous.",
-      "what_to_avoid": "Not described in sources."
+      "tempo_feel": "Quick and relentless moto perpetuo",
+      "what_to_avoid": "not described in sources"
     },
     "music_profile": {
       "instruments": [
@@ -28,33 +75,35 @@
       ],
       "meter": "not described in sources",
       "mood_keywords": [
-        "Lively",
-        "Repetitive",
-        "Driving"
+        "relentless",
+        "quick",
+        "driving",
+        "static",
+        "energetic"
       ],
-      "musical_form": "Ostinato-based dance tune.",
+      "musical_form": "Ostinato dance theme repeated continuously with varied timbre and counterpoint",
       "reference_recordings": [
         {
-          "artist": "Mikhail Glinka",
+          "artist": "Red Army Choir balalaika quartet",
           "title": "Kamarinskaya"
         }
       ],
-      "rhythm_pattern": "Three-bar phrase lengths played in moto perpetuo.",
-      "sound_description": "A quick, driving instrumental melody characterized by a three-bar phrase structure that repeats indefinitely, creating a sense of perpetual motion.",
+      "rhythm_pattern": "Three-bar phrase lengths played in endless moto perpetuo variations",
+      "sound_description": "A rapid, driving instrumental melody constructed of three-bar phrases repeated in moto perpetuo fashion over balalaika, fiddle, or concertina. The music maintains a hypnotic, static harmonic foundation while varying instrumental textures and ornamentation as the dancer sustains the movement.",
       "tempo_bpm": "not described in sources",
-      "vocal_style": "Not described in sources."
+      "vocal_style": "Instrumental dance tune (naigrish), historically associated with folk song"
     },
     "teaching": {
       "basic_steps": [
-        "Squatting movements performed in rhythm with the music."
+        "technique not described in sources"
       ],
-      "formation": "Typically a solo dance.",
-      "level_notes": "Requires high physical stamina due to the perpetual motion nature of the music.",
-      "rhythm": "Quick, repetitive, three-bar phrase lengths."
+      "formation": "Squatting dance (Kazatsky), individual or informal grouping",
+      "level_notes": "Requires high leg stamina to maintain sustained squatting movements across repeated three-bar musical cycles",
+      "rhythm": "Quick ostinato naigrish characterized by three-bar phrase lengths played in moto perpetuo"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "f14a85965e4b7de9ec7f7466f7cbca0048c5e46359a20cd4944816ebda557d25",
+  "fingerprint": "7e4a70d69691f501d153062f5fca6520ebe5dd966772614364eb5886d6c01186",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -64,7 +113,7 @@
     "research": [
       "movement: footwork, posture, what_to_avoid",
       "music_structure: meter",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "Investigate: What is the standard musical meter and metronome marking range of the traditional naigrish tune? Evidence needed: Ethnomusicological field transcriptions and published sheet music of traditional instrumental naigrish tunes."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -80,7 +129,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific footwork patterns and arm positions are executed during the Kazatsky squatting sequences of Kamarinskaya? Evidence needed: Archival ethnographic video recordings of traditional Russian plyaska and Kamarinskaya performances."
     ]
   },
   "id": "atlas:kamarinskaya",
@@ -91,7 +141,26 @@
   ],
   "music_options": [],
   "name": "Kamarinskaya",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "afa9848b479118d4",
+      "next_evidence": "Archival ethnographic video recordings of traditional Russian plyaska and Kamarinskaya performances.",
+      "question": "What specific footwork patterns and arm positions are executed during the Kazatsky squatting sequences of Kamarinskaya?",
+      "source": "https://en.wikipedia.org/wiki/Kamarinskaya",
+      "status": "candidate_unreviewed",
+      "why_needed": "The provided sources identify Kamarinskaya only as a squatting dance (Kazatsky) without documenting the precise kicks, heel strikes, or footwork counts necessary for interactive coaching."
+    },
+    {
+      "domain": "research",
+      "id": "f2b47ffb6c316650",
+      "next_evidence": "Ethnomusicological field transcriptions and published sheet music of traditional instrumental naigrish tunes.",
+      "question": "What is the standard musical meter and metronome marking range of the traditional naigrish tune?",
+      "source": "https://en.wikipedia.org/wiki/Kamarinskaya",
+      "status": "candidate_unreviewed",
+      "why_needed": "Accurate algorithmic beat-tracking requires verified meter (such as 2/4 or 4/4) and tempo boundaries."
+    }
+  ],
   "research_file": "research_results/kamarinskaya.json",
   "runtime_active": false,
   "scope": {
@@ -105,8 +174,7 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Kamarinskaya",
     "https://www.wikidata.org/wiki/Q1055478",
-    "https://fr.wikipedia.org/wiki/Kamarinskaïa",
-    "https://archive.org/details/31761037443744"
+    "https://fr.wikipedia.org/wiki/Kamarinskaïa"
   ],
   "state": "researching",
   "video_evidence": []

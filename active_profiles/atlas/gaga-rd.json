@@ -1,13 +1,70 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Linear outdoor procession along roads, halting for stationary circle formations at crossroads",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "non-partnered processional cohorts",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Procession stops at crossroads for ritual dance salutations and offerings",
+          "name": "Crossroads ritual halt"
+        }
+      ],
+      "tempo_feel": "Energetic processional forward momentum",
+      "what_to_avoid": "Do not treat sacred crossroads ceremonies as casual entertainment or cross ritual boundaries without community guidance"
+    },
+    "music_profile": {
+      "instruments": [
+        "futubas (bamboo trumpets)",
+        "tin trumpets",
+        "palos (drums)",
+        "güiras",
+        "maracas",
+        "whistles",
+        "whips"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "devotional",
+        "driving",
+        "intense",
+        "processional",
+        "polyrhythmic"
+      ],
+      "musical_form": "Cyclic processional music featuring interlocking hocketed horn lines over polyrhythmic percussion",
+      "reference_recordings": [],
+      "rhythm_pattern": "Interlocking single-note ostinatos punctuated by drum cadences",
+      "sound_description": "A dense wall of interlocking hocketed bamboo horn blasts (futubas) layered over deep palos drumming, metallic scraper scraping, shrill whistles, and percussive whip cracks.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Call-and-response processional chanting"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Processional march step forward in rhythm with the ensemble",
+        "Lateral weight shifts during stationary crossroad salutations"
+      ],
+      "formation": "Hierarchical linear street procession: leader (dueño) in front, male dancers, female dancers, then musicians",
+      "level_notes": "Ritual movement and leadership roles are community-specific and tied to spiritual initiation.",
+      "rhythm": "Polyrhythmic meter anchored by futubas and palos drums"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "7f5e29907056f8336a326aa72d1f767bf5cf9a95b69d579ed1f8591da57915aa",
+  "fingerprint": "8b452653d59e35849124e2bcdcbb22e445c8bb8afa8c027aee718c5ff939fdff",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +72,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What primary sources document the specific choreographic footwork, counts, and spatial maneuvers of Gaga dancers during crossroads ceremonies in Dominican bateyes? Evidence needed: Ethnomusicological field recordings and movement analyses of Holy Week Gaga in San Pedro de Macorís and La Romana."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +102,18 @@
   ],
   "music_options": [],
   "name": "Gaga",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "f0b967c566299915",
+      "next_evidence": "Ethnomusicological field recordings and movement analyses of Holy Week Gaga in San Pedro de Macorís and La Romana.",
+      "question": "What primary sources document the specific choreographic footwork, counts, and spatial maneuvers of Gaga dancers during crossroads ceremonies in Dominican bateyes?",
+      "source": "https://en.wikipedia.org/wiki/Just_Dance_(song)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Footwork and posture details are required to construct authentic movement profiles and interactive learning units."
+    }
+  ],
+  "research_file": "research_results/gaga-rd.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +124,13 @@
   },
   "slug": "gaga-rd",
   "sources": [
-    "https://folkways.si.edu/caribbean-revels-haitian-rara-and-dominican-gaga/latin-world/music/album/smithsonian",
-    "https://api.drum.lib.umd.edu/server/api/core/bitstreams/4270d6ed-1fbb-41d0-b208-66b5f673c4e5/content"
+    "https://en.wikipedia.org/wiki/Just_Dance_(song)",
+    "https://www.wikidata.org/wiki/Q189007",
+    "https://es.wikipedia.org/wiki/Just_Dance",
+    "https://fr.wikipedia.org/wiki/Just_Dance_(chanson)",
+    "https://pt.wikipedia.org/wiki/Just_Dance",
+    "https://de.wikipedia.org/wiki/Just_Dance_(Lied)"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

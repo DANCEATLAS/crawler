@@ -1,13 +1,61 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "Line or file formation (bebarisan), solo for baris tunggal, or group formats",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "A form of playfighting in baris biasa in which wooden spears are knocked against each other.",
+          "name": "Masesraman"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "gamelan"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "warrior",
+        "triumphant",
+        "commanding"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Accompanied by gamelan, with different types of group baris dances accompanied by different types of music.",
+      "tempo_bpm": "0",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "Line or file formation (bebarisan), solo performance for baris tunggal, or group formations for ritual variants",
+      "level_notes": "The non-ritual solo dance is often the first dance that a budding dancer learns.",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "9b78ba2f9e04b866a78b1df48a988945ff5351e7ba5eae3d7e6ae51a8d633574",
+  "fingerprint": "5b17140a78cb82f182566ddf72c13c4f4af6d31194a82ee5317e2953371d3b37",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +63,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific gamelan structural forms accompany each of the thirty ritual baris variants? Evidence needed: Musical transcriptions or field recordings cataloging regional baris accompaniment."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +82,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact spatial pathways and footwork counts for the solo baris tunggal performance? Evidence needed: Detailed ethnomusicological field notes or instructional video documentation of a baris tunggal masterclass."
     ]
   },
   "id": "atlas:baris",
@@ -45,8 +94,27 @@
   ],
   "music_options": [],
   "name": "Baris",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "e7d4550e4790e3bf",
+      "next_evidence": "Detailed ethnomusicological field notes or instructional video documentation of a baris tunggal masterclass.",
+      "question": "What are the exact spatial pathways and footwork counts for the solo baris tunggal performance?",
+      "source": "https://en.wikipedia.org/wiki/Baris_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources describe costume and general formation but omit granular footwork and spatial choreography needed for interactive learning modules."
+    },
+    {
+      "domain": "research",
+      "id": "b3108791fe4d6f89",
+      "next_evidence": "Musical transcriptions or field recordings cataloging regional baris accompaniment.",
+      "question": "What specific gamelan structural forms accompany each of the thirty ritual baris variants?",
+      "source": "https://en.wikipedia.org/wiki/Baris_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "The music profile notes gamelan accompaniment but lacks specific meter, rhythm patterns, and track titles."
+    }
+  ],
+  "research_file": "research_results/baris.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +126,9 @@
   "slug": "baris",
   "sources": [
     "https://en.wikipedia.org/wiki/Baris_dance",
-    "https://ich.unesco.org/en/RL/three-genres-of-traditional-dance-in-bali-00617"
+    "https://www.wikidata.org/wiki/Q2196176",
+    "https://pt.wikipedia.org/wiki/Baris_(dança)"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

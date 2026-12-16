@@ -34,6 +34,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Kuichaa",
   "wikidata_qid": "Q6442237",
   "unesco": false,
+  "hero_video_youtube_id": "S86WuB7LnOw",
+  "video_stack": [
+   {
+    "youtube_id": "S86WuB7LnOw",
+    "role": "hero",
+    "title": "漲水クイチャー保存会（宮古民謡協会&民謡保存会）のステージ中心撮影：2022年11月5日 第21回 クイチャーフェスティバル2022【JTAドーム宮古島】唄三線",
+    "channel": "沖縄のしま",
+    "hd": true
+   },
+   {
+    "youtube_id": "6B4fG8BXHI4",
+    "role": "rendition",
+    "title": "継承・次世代へ 〜クイチャーを通して、未来の島民へのメッセージ〜",
+    "channel": "宮古島観光協会",
+    "hd": true
+   },
+   {
+    "youtube_id": "TydB9e5DQ3I",
+    "role": "rendition",
+    "title": "「漲水クイチャー」漲水クイチャー保存会  Hearts of Ryukyus～しまじまの芸能祭2024年2月4日",
+    "channel": "japan.com@",
+    "hd": true
+   },
+   {
+    "youtube_id": "sIXK8RIQnV4",
+    "role": "rendition",
+    "title": "久松 ( 野崎 ) のクイチャー",
+    "channel": "與那覇信吉",
+    "hd": false
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -47,6 +78,12 @@
   "profile_long": "The origins of Kuichaa are rooted in the linguistic and social fabric of the Miyako Islands. The term itself is hypothesized by scholar Hokama Shuzen to derive from 'kui' (voice) and 'chaasu' (to combine), literally meaning the joining of voices. This etymological foundation defines the dance's essence: it is a collective act where song and movement are inseparable. Historically, these dances were the domain of young men and women in the villages, providing a rare space for communal interaction and the expression of shared grievances or hopes. The dance is not merely a performance but a social vessel for the oral history of the Ryukyu Islands, particularly the Miyako group.\n\nHow it is danced is defined by its vigorous and rhythmic nature. Participants form a large circle, a formation that emphasizes equality and unity. The movement is characterized by a high degree of energy; dancers shake their arms to and fro, as well as left and right, in a continuous motion that mirrors the rhythmic pulse of the song. A defining feature is the stamping of legs on the ground, which provides a percussive foundation for the music. Dancers are known to jump high and incorporate frequent hand clapping, creating a multi-layered soundscape of vocal melody, rhythmic footfalls, and percussive claps. The tempo is typically brisk, driving the participants into a state of collective physical exertion.\n\nMusic and instruments in Kuichaa are dominated by the human voice. Unlike many other Japanese traditions that rely heavily on the shamisen or drums, Kuichaa is primarily an a cappella group singing tradition, though the clapping and stamping act as the primary percussion. The songs, known as kuichaa-aagu, follow a relatively free verse form compared to the more rigid epic aagu of the region. The vocal style is call-and-response or unison group singing, often punctuated by rhythmic shouts or kakegoe such as 'Saa Saa' or 'Hinoyoisassai'. These vocalizations serve to maintain the tempo and boost the energy of the circle.\n\nCostume and setting are traditionally outdoors, often in village squares or near significant landmarks like the Pyarumizu port. While specific traditional Ryukyuan attire like the Miyako-fu (fine hemp cloth) is associated with the region, the dance itself was a communal activity for farmers and workers. The setting is often tied to the theme of the song being performed. For instance, songs celebrating the harvest are performed in the fields or village centers, while historical commemorative songs are performed at sites of historical significance to the Miyako people's struggle against the Nintōzei taxation.\n\nOccasions and meaning for Kuichaa range from the celebratory to the political. One of the most famous variants, Parumizu nu kuichaa, commemorates the 1903 abolition of the poll tax (Nintōzei), a heavy burden imposed by the Ryukyu Kingdom. The lyrics of these songs often use vivid metaphors, such as waves turning into thread or sand turning into grain, to express the relief of a people freed from forced labor. Other versions, like the Hōnen no Kuichaa, are dedicated to the Miroku (Maitreya) Buddha, praying for a 'good world' and a successful harvest. In these contexts, the dance acts as a prayer for transformation and a celebration of communal survival.\n\nNotable figures in the study of Kuichaa include the scholar Hokama Shuzen, whose linguistic analysis provided the framework for understanding the dance's name. While individual choreographers are rarely named due to the folk nature of the tradition, the 'representatives of farmers' mentioned in the songs serve as the collective heroes of the Kuichaa tradition. These figures represent the historical agency of the Miyako people who traveled to the capital to petition for the end of the poll tax, an event that remains the emotional core of many Kuichaa performances today.",
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-16T06:00:03Z",
+   "soft_fail": []
+  },
   "tutorials": [
    {
     "youtube_id": "zdjWwDRTYjk",
@@ -251,7 +288,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -261,10 +298,6 @@
    {
     "key": "formation",
     "label": "formation and use of space"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    },
    {
     "key": "picture",
@@ -414,11 +447,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 7,
+  "gaps": 6,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/kuichaa.json"
  },
- "fingerprint": "359e6cbab871c242",
- "updated": "2026-12-15"
+ "fingerprint": "d1091024fac8af5a",
+ "updated": "2026-12-16"
 }

@@ -1,6 +1,6 @@
 # Eccentric dance — episode pack
 
-*Status: draft · built 2026-12-15 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed)
 
@@ -332,6 +332,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 22 tutorial(s) of the stage-contemporary family studied · videos studied: 22
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 2
-Cues: split your legs; just be open; open lungs; open eyes; open ears; open senses; open and awake; push three and four; up seven down eight; roll six up seven; satu dua tiga empat lima enam tujuh lapan; keep your feet pointed
+Cues: split your legs; be completely present; share weight; reach into the negative space; reach with your hands; lets warm up; lets start with arms; shoulders roll; shoulder pull; spot running; swing your elbow back; punch up punch down
 
 Sources (2): https://en.wikipedia.org/wiki/Eccentric_dance; https://www.wikidata.org/wiki/Q19571554

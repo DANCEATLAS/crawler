@@ -1,5 +1,5 @@
 # QC review queue
-_Generated 2026-12-15T07:54:40Z_
+_Generated 2026-12-16T07:21:26Z_
 
 | slug | gate | score | reasons | duplicate of |
 |---|---|---|---|---|
@@ -179,6 +179,7 @@ _Generated 2026-12-15T07:54:40Z_
 | cortina-tango | reject | 9.0 | judge_score=9.0, not_a_dance |  |
 | dance-science | reject | 9.0 | country, judge_score=9.0, not_a_dance |  |
 | lead-and-follow | reject | 9.0 | country, judge_score=9.0, not_a_dance |  |
+| reng | reject | 9.0 | judge_score=9.0, not_a_dance |  |
 | la-danza | reject | 8.95 | sacred_handled, judge_score=8.95, not_a_dance, sacred |  |
 | divertissement | reject | 8.95 | judge_score=8.95, not_a_dance |  |
 | tea-dance | reject | 8.95 | judge_score=8.95, not_a_dance |  |
@@ -302,7 +303,6 @@ _Generated 2026-12-15T07:54:40Z_
 | scotland | reject | 8.65 | profile_long_len, sections_filled, judge_score=8.65, not_a_dance |  |
 | sophisticated-swing | reject | 8.65 | judge_score=8.65, not_a_dance |  |
 | turkish-language | reject | 8.65 | judge_score=8.65, not_a_dance, sacred |  |
-| turkish-people | reject | 8.65 | judge_score=8.65, not_a_dance |  |
 
 ## Audit: possible duplicates kept live, need a human (1)
 
@@ -452,10 +452,12 @@ _Generated 2026-12-15T07:54:40Z_
 | zimbabwe | retire |  | judge: country — This is a sovereign nation, not a dance. |
 | zuvedra | retire |  | judge: group_or_company — Lithuanian dancesport formation dance team. |
 
-## Screened out before research: dance moves, steps, figures (230) — not Atlas entries; to rescue one, set its status back to "queued" in pipeline_state/candidates.json
+## Screened out before research: dance moves, steps, figures (232) — not Atlas entries; to rescue one, set its status back to "queued" in pipeline_state/candidates.json
 
 | candidate | why |
 |---|---|
+| hide-painting-of-the-sun-dance | not a dance: a late 19th-century painting |
+| malwa-punjab | not a dance: geographical region in Punjab, India |
 | hide-painting-of-the-sun-dance-cotsiogo | not a dance: a painting of a ritual |
 | singeli-music-of-tanzania | not a dance: music genre of Tanzania |
 | boreendo-bhorindo-ancient-dying-folk-musical-instrument-its | not a dance: ancient dying folk musical instrument |
@@ -661,8 +663,6 @@ A step on |
 | bogle-dance | dance move/step/figure: Jamaican dance |
 | mashed-potato | dance move/step/figure: dance |
 | zapin-api | dance move/step/figure: Indonesian traditional dance |
-| shimmy | dance move/step/figure: type of dance |
-| orange-justice | dance move/step/figure: Dance move |
 
 ## Possible duplicates found in discovery
 

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "samba-funk",
  "name": "Samba funk",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BR"
@@ -12,9 +12,13 @@
   "name": "Samba funk",
   "country": "Brazil",
   "country_code": "BR",
+  "flag_emoji": "🇧🇷",
   "region": "South America",
+  "family": "ballroom-partner",
   "era": "Late 1960s (music)",
-  "profile": "Samba funk is primarily a musical subgenre fusing samba with American funk, originating in the late 1960s with pianist Dom Salvador and Grupo Abolicao (precursor to Banda Black Rio). A related ballroom dance offshoot, 'samba-funkeado,' was created by dance teacher Jimmy de Oliveira, mixing samba de gafieira with funk. It is frequently conflated with samba-rock/samba-soul.",
+  "tagline": "Rio's gritty fusion of samba swing and funk grooves",
+  "profile": "Samba funk is a musical and dance subgenre that emerged in late 1960s Rio de Janeiro as a countercultural response to military dictatorship. It fuses the binary measures of Brazilian samba with the quaternary grooves of American funk, pioneered by Dom Salvador and Grupo Abolição. The associated ballroom style, known as samba-funkeado, was developed by Jimmy de Oliveira as a 'broken' evolution of samba de gafieira. This dance is characterized by sharp body isolations, hip-hop influences, and dramatic pauses that mimic still photography.",
+  "insight": "In 1969, pianist Dom Salvador refused to copy American funk records, instead filtering James Brown's quaternary measures through the binary prism of Brazilian samba.",
   "aliases": [
    "samba-funkeado",
    "samba soul",
@@ -27,16 +31,49 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Banda_Black_Rio",
-   "https://en.wikipedia.org/wiki/Dom_Salvador"
+   "https://en.wikipedia.org/wiki/Dom_Salvador",
+   "https://en.wikipedia.org/wiki/Samba_funk",
+   "https://www.wikidata.org/wiki/Q10367221",
+   "https://pt.wikipedia.org/wiki/Samba-funk",
+   "https://fr.wikipedia.org/wiki/Samba_funk"
   ],
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Samba_funk",
+  "wikidata_qid": "Q10367221",
   "unesco": false,
   "hero_video_youtube_id": "c4eIDxmVmCw",
   "lat": -22.91,
   "lng": -43.17,
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_is_sacred": false,
-  "publish_gate": "review",
+  "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-16T05:32:40Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Samba funk emerged during a period of intense political repression and musical effervescence in Brazil. Following the 1964 coup d'état, the country's youth and musicians sought new forms of expression that challenged traditional boundaries. Dom Salvador, an instrumentalist already established in the bossa nova and samba-jazz scenes, became the primary architect of the genre in 1969. When his producer at CBS returned from the United States with records by James Brown and Sly and the Family Stone, Salvador chose not to imitate the American sound directly. Instead, he integrated the heavy quaternary pulse of funk into the existing binary structures of samba, creating a hybrid sound with his band Grupo Abolição. This musical innovation laid the groundwork for the Black Rio movement of the 1970s and influenced legendary acts like Banda Black Rio, Tim Maia, and Jorge Ben Jor.\n\nThe dance evolution of this sound, specifically termed samba-funkeado, was codified later by the influential dance teacher Jimmy de Oliveira. It represents a significant departure from the fluid, continuous motion of traditional samba de gafieira. Samba-funkeado is described as a 'broken' dance (dança quebrada), incorporating the aesthetics of soul and hip-hop. The movement vocabulary is defined by sharp breaks and sudden stops that align with the syncopated rhythms of the music. These pauses are a signature element of the style, where dancers freeze their posture momentarily, creating a visual effect that observers compare to a series of photographs. This 'funkeado' body movement requires high levels of control and isolation, blending the partner-work of ballroom with the urban energy of the charme dance scene.\n\nMusically, the genre is defined by its specific 1970s-era instrumentation. The sound is anchored by electric bass lines and drums that transition fluidly between samba and funk patterns. Keyboards play a central role, utilizing the distinct timbres of the Rhodes electric piano, clavinet, and analog synthesizers like the Moog and Oberheim. The electric guitar often employs a wah-wah pedal, a staple effect that bridges the gap between the two parent genres. This sonic landscape provides the necessary 'breaks' in the music that dancers exploit through their rhythmic pauses and body isolations. The genre remains a living tradition in Brazil's ballroom and urban dance communities, particularly within the 'charme' parties and gafieira schools of Rio de Janeiro and Belém do Pará.",
+  "albums": [
+   {
+    "title": "Maria Fumaça",
+    "artist": "Banda Black Rio",
+    "year": "1977",
+    "mbid": "39a18408-4ff3-3aed-aa02-17955d7272ba",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/39a18408-4ff3-3aed-aa02-17955d7272ba",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Samba_funk",
+    "verified": true
+   }
+  ],
+  "album_candidates": [
+   {
+    "title": "Som, Sangue e Raça",
+    "artist": "Dom Salvador e Grupo Abolição",
+    "source": "https://en.wikipedia.org/wiki/Samba_funk",
+    "verified": false
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:qc_failed_pending_recrawl",
   "hero_qc": {
    "verdict": "fail",
@@ -50,6 +87,258 @@
    "charme"
   ]
  },
- "fingerprint": "f0bde298d19f9289",
- "updated": "2026-11-21"
+ "profile": {
+  "sections": {
+   "origins_and_history": "The genre originated in the late 1960s in Rio de Janeiro, spearheaded by pianist Dom Salvador. It was born from a refusal to simply copy American imports; Salvador instead interpreted funk through the 'prism of samba' with his Grupo Abolição. This musical shift occurred during the Brazilian military dictatorship as part of a countercultural reaction. The movement gained momentum in 1976 with the formation of Banda Black Rio, named after the Black Rio counterculture, and was further popularized by artists like Tim Maia and Jorge Ben Jor.",
+   "how_it_is_danced": "The dance style, known as samba-funkeado, is a 'broken' (quebrada) form of ballroom dance. It mixes the partner-work of samba de gafieira with the body movements of charme and hip-hop. Dancers perform 'funkeado' body movements characterized by sharp breaks and temporal pauses. These pauses are timed to the music so that the dancers' positions resemble still photographs. It is a highly rhythmic style that emphasizes the syncopation and 'breaks' in the musical arrangement.",
+   "music_and_instruments": "Samba funk is built on a blend of binary samba measures and quaternary funk measures. The instrumentation typically includes keyboards (Rhodes electric piano, clavinet), electric guitar with wah-wah effects, bass guitar, drums, and percussion. Analog synthesizers such as the Moog and Oberheim are frequently used to create the 1970s-era sound. The bass and drum lines are designed to transition between the two styles, creating a hybrid rhythmic foundation.",
+   "costume_and_setting": "The dance is primarily found in ballroom settings (dança de salão) and urban dance clubs. It is closely associated with the 'charme' culture of Rio de Janeiro. While the sources do not specify a uniform, the setting is typically social and urban, reflecting its origins in the 1970s counterculture and modern ballroom schools.",
+   "occasions_and_meaning": "Originally a form of countercultural expression during the military dictatorship, it represents the cross-pollination of Afro-Brazilian and African-American cultures. In a modern context, it is practiced in dance academies and social balls as a sophisticated, urban evolution of traditional samba.",
+   "notable_figures": "Dom Salvador is credited as the inventor of the musical genre. Jimmy de Oliveira is the dance teacher who developed the samba-funkeado style. Other central musical figures include Tim Maia, Jorge Ben Jor, Wilson Simonal, and the members of Banda Black Rio.",
+   "regional_variants": "While originating in Rio de Janeiro, the style has spread to other parts of Brazil; for example, the CIA de Dança Cabanos is noted for practicing samba-funkeado in Belém do Pará.",
+   "lineage": "Samba funk is a subgenre of samba and funk. The dance variant, samba-funkeado, is a descendant of samba de gafieira, influenced by hip-hop, soul, and the Brazilian 'charme' dance style."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Establish a samba de gafieira frame with a partner",
+    "Execute a 'broken' walk, incorporating hip-hop-influenced body isolations",
+    "Identify a 'break' or temporal pause in the music",
+    "Freeze the body movement instantly to create a 'photograph' effect",
+    "Resume movement by transitioning the weight through a funkeado body roll"
+   ],
+   "rhythm": "A blend of binary (samba) and quaternary (funk) measures",
+   "formation": "Partner ballroom dance",
+   "level_notes": "Requires high coordination for body isolations and precise timing for the 'photograph' pauses."
+  },
+  "claims": [
+   {
+    "text": "Samba funk was created in the late 1960s by pianist Dom Salvador and Grupo Abolição.",
+    "source": "https://en.wikipedia.org/wiki/Samba_funk"
+   },
+   {
+    "text": "The genre is a fusion of binary samba measures and quaternary funk measures.",
+    "source": "https://en.wikipedia.org/wiki/Samba_funk"
+   },
+   {
+    "text": "The dance style samba-funkeado was developed by Jimmy de Oliveira.",
+    "source": "https://en.wikipedia.org/wiki/Samba_funk"
+   },
+   {
+    "text": "The dance is characterized by 'broken' movements and pauses resembling photographs.",
+    "source": "https://pt.wikipedia.org/wiki/Samba-funk"
+   },
+   {
+    "text": "The music utilizes specific 1970s instruments like the Rhodes piano and Moog synthesizers.",
+    "source": "https://en.wikipedia.org/wiki/Samba_funk"
+   },
+   {
+    "text": "The style is a mix of samba de gafieira and charme (hip-hop) influences.",
+    "source": "https://fr.wikipedia.org/wiki/Samba_funk"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "albums": [
+   {
+    "title": "Maria Fumaça",
+    "artist": "Banda Black Rio",
+    "year": "1977",
+    "mbid": "39a18408-4ff3-3aed-aa02-17955d7272ba",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/39a18408-4ff3-3aed-aa02-17955d7272ba",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Samba_funk",
+    "verified": true
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "90-115",
+   "meter": "4/4",
+   "rhythm_pattern": "A blend of binary samba syncopation and quaternary funk backbeats",
+   "instruments": [
+    "Rhodes electric piano",
+    "Clavinet",
+    "Moog synthesizer",
+    "Oberheim synthesizer",
+    "Electric guitar with wah-wah",
+    "Electric bass",
+    "Drums",
+    "Percussion"
+   ],
+   "vocal_style": "Soulful, rhythmic, often featuring call-and-response or gritty delivery",
+   "musical_form": "Verse-chorus with extended instrumental breaks for dancing",
+   "mood_keywords": [
+    "contagious",
+    "hybrid",
+    "gritty",
+    "urban",
+    "syncopated"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Som, Sangue e Raça",
+     "artist": "Dom Salvador e Grupo Abolição"
+    },
+    {
+     "title": "Maria Fumaça",
+     "artist": "Banda Black Rio"
+    }
+   ],
+   "sound_description": "A dense, groovy mix of 1970s analog synthesizers and sharp electric guitar wah-wah, driven by a bass line that oscillates between Brazilian swing and American funk."
+  },
+  "movement_profile": {
+   "posture": "Upright but flexible, allowing for sudden 'broken' isolations and hip-hop influenced weight shifts",
+   "footwork": "Based on samba de gafieira but with syncopated 'breaks' and pauses",
+   "arms_and_hands": "Ballroom frame that breaks into expressive, soul-influenced gestures during pauses",
+   "hips_and_torso": "Funkeado body movement involving isolations and 'quebrada' (broken) transitions",
+   "formation_and_space": "Partnered ballroom dance moving through the dance floor, but with frequent static pauses",
+   "partnering": "Lead and follow based on gafieira technique but adapted for funk timing",
+   "tempo_feel": "Syncopated and punctuated; smooth transitions interrupted by sharp freezes",
+   "signature_moves": [
+    {
+     "name": "Photograph pause",
+     "description": "A sudden temporal pause in movement that mimics a still photo"
+    },
+    {
+     "name": "Movimento funkeado",
+     "description": "A broken body movement influenced by hip-hop and soul aesthetics"
+    }
+   ],
+   "levels_and_jumps": "Primarily grounded with level changes through knee flexions; no major jumps described",
+   "difficulty": "advanced",
+   "what_to_avoid": "Avoid continuous, fluid motion without the characteristic 'breaks' or pauses"
+  },
+  "episode_brief": {
+   "title_hook": "The Broken Samba",
+   "logline": "Discover how a 1960s musical rebellion transformed Rio's elegant ballroom samba into a sharp, syncopated street-influenced phenomenon.",
+   "beats": [
+    "The scene opens in a 1969 Rio recording studio with Dom Salvador refusing to copy James Brown.",
+    "Visual montage of the 1970s Black Rio movement and the rise of Banda Black Rio.",
+    "Introduction of Jimmy de Oliveira in a modern dance studio, explaining the 'broken' concept.",
+    "A demonstration of the 'photograph' pause: a couple freezes mid-spin as the music breaks.",
+    "Close-up on the footwork: showing the transition from traditional gafieira to funkeado syncopation.",
+    "A social ball in Rio where the old guard and the new funkeado dancers share the floor.",
+    "Final performance showcasing the high-speed isolations and dramatic freezes."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "1",
+     "goal": "Master the funk-samba rhythm",
+     "drills": [
+      "Clap the binary samba beat",
+      "Clap the quaternary funk beat",
+      "Step on the 'breaks' in a reference track"
+     ]
+    },
+    {
+     "level": "2",
+     "goal": "The Funkeado Isolation",
+     "drills": [
+      "Torso isolations to the beat",
+      "Practice the 'broken' walk with a partner",
+      "Weight shifts that mimic hip-hop 'charme' style"
+     ]
+    },
+    {
+     "level": "3",
+     "goal": "The Photograph Freeze",
+     "drills": [
+      "Dance a basic gafieira sequence",
+      "Freeze instantly on a random musical cue",
+      "Hold a 'photograph' pose for 2 beats before resuming"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Analog synthesizers (Moog/Oberheim)",
+    "Still photography flash effects during dance pauses",
+    "The contrast between 1970s vinyl records and modern ballroom floors",
+    "Wah-wah pedal movement"
+   ],
+   "instructor_persona": "An elegant but edgy Rio dance master who bridges the gap between traditional ballroom and street soul.",
+   "music_cue": "A track featuring a prominent Rhodes piano intro followed by a heavy, syncopated bass 'break'."
+  },
+  "connections": [
+   {
+    "name": "Samba de gafieira",
+    "relation": "parent",
+    "note": "Samba-funkeado is a direct evolution and variant of this ballroom style."
+   },
+   {
+    "name": "Charme",
+    "relation": "influence",
+    "note": "The dance incorporates body movements from the Brazilian charme/hip-hop scene."
+   },
+   {
+    "name": "Samba-rock",
+    "relation": "sibling",
+    "note": "Another fusion genre often associated with the same era of musical experimentation."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Focus on upper body 'funkeado' isolations and rhythmic arm pauses while seated.",
+    "standing_version": "Perform the 'broken' walk with reduced range of motion, using a chair for balance during pauses.",
+    "tempo_and_range": "Use slower 90 BPM tracks; limit the depth of the 'quebrada' bends.",
+    "counts": "Focus on the 1 and 3 for pauses to ensure stability.",
+    "avoid": [
+     "Rapid torso twists",
+     "Sudden weight shifts that challenge balance",
+     "Deep knee bends"
+    ]
+   },
+   "children": {
+    "game_version": "Musical Statues: Dancers must strike a 'photograph' pose whenever the music hits a break.",
+    "duration_minutes": "20",
+    "counts": "Simple 1-2-3-4 funk counts.",
+    "avoid": [
+     "Complex partner holds",
+     "Over-extension of the spine during isolations"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-16T05:32:40Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 11,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ]
+ },
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 3,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/samba-funk.json"
+ },
+ "fingerprint": "094a9e4bc9dbbe22",
+ "updated": "2026-12-16"
 }

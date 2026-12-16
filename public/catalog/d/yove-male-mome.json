@@ -38,6 +38,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Yove_male_mome",
   "wikidata_qid": "Q8059399",
   "unesco": false,
+  "hero_video_youtube_id": "mBZnRu3glq0",
+  "video_stack": [
+   {
+    "youtube_id": "mBZnRu3glq0",
+    "role": "hero",
+    "title": "Jove Malaj Mome  - Reviewed and danced by Susie Shoaf",
+    "channel": "kopachcabal",
+    "hd": true
+   },
+   {
+    "youtube_id": "bQU4jipPxzU",
+    "role": "rendition",
+    "title": "Jove Male Mome",
+    "channel": "Miami Valley Folk Dancers",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -51,6 +68,12 @@
   "profile_long": "Yove male mome originates from the traditional dance Jove in the Shopluk region of western Bulgaria. Known alternatively as Povela e Yova, the dance belongs to the rich musical tradition of the Shop people, who are renowned across the Balkan peninsula for their crisp, energetic footwork and complex asymmetric meters. While deeply rooted in local village dancing, the choreography crossed international borders when American folk dance instructor Dennis Boxell introduced it to a broader audience in Stockton, California, in 1966. Since that introduction, it has established itself as a staple of international folk dance repertoires around the world.\n\nThe dance is performed in a curved line or an open circle. Participants maintain physical connection throughout the piece by holding their neighbours by the belt in the classic Bulgarian na pojas hold, though dancers may hold hands when belts are unavailable. Moving rapidly along the curve of the line, dancers navigate intricate steps requiring precision and collective coordination. One common version is structured around seven distinct patterns, with each pattern lasting four bars. The choreography demands sharp attention to tempo and rhythm as dancers travel, stamp, and shift weight along the serpentine pathway.\n\nThe defining characteristic of Yove male mome is its asymmetric 18/16 compound meter, calculated as 7/16 + 11/16. This structure alternates sub-bars divided into common chetvorno and kopanitsa rhythms. In practice, dancers count the pulses as 3-2-2 followed by 2-2-3-2-2, often conceptualised as slow-quick-quick, quick-quick-slow-quick-quick (SQQ-QQSQQ). Musical accompaniment frequently features the traditional Bulgarian gaida, a goatskin bagpipe whose droning reeds and bright melodic lines provide the acoustic backbone for village dancing.\n\nHistorically linked to vocal traditions, the dance accompanies the folk song Povela e Yova, which recounts a young woman named Yova leading two horses to water. In traditional village settings of the Shopluk region, such dances brought communities together on open village squares, feast days, and festive gatherings. The line formation allows the group to move as a unified body, where the shared belt hold reinforces mutual support and collective timing across every rapid meter shift.",
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-16T06:05:37Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "kopanitsa"
   ]
@@ -265,16 +288,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "posture",
     "label": "posture"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    },
    {
     "key": "study_video",
@@ -290,11 +309,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 5,
+  "gaps": 4,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/yove-male-mome.json"
  },
- "fingerprint": "09cbfe1f4a8d1631",
- "updated": "2026-11-24"
+ "fingerprint": "64e4a96a6d08a435",
+ "updated": "2026-12-16"
 }

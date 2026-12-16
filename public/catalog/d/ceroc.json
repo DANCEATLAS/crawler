@@ -40,6 +40,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Ceroc",
   "wikidata_qid": "Q859676",
   "unesco": false,
+  "hero_video_youtube_id": "HZ3m1M_bqRQ",
+  "video_stack": [
+   {
+    "youtube_id": "HZ3m1M_bqRQ",
+    "role": "hero",
+    "title": "Robin Windsor and Gordana at Ceroc Escape Camber Bliss 2023",
+    "channel": "CerocOfficial",
+    "hd": true
+   },
+   {
+    "youtube_id": "f51EieWLEiQ",
+    "role": "rendition",
+    "title": "Ceroc Kieran & Charlie - SILC Developmental January 2020",
+    "channel": "Ceroc Kieran & Charlie",
+    "hd": true
+   },
+   {
+    "youtube_id": "CfcsiFhMUtA",
+    "role": "rendition",
+    "title": "Hannah & Ryan - Champions Freestyle Final Spotlight - Ceroc CNZ Championships 2023",
+    "channel": "CEROC Dance New Zealand",
+    "hd": true
+   },
+   {
+    "youtube_id": "BVY3gdTlAjk",
+    "role": "rendition",
+    "title": "Ceroc X 2025  -  Dance through all 9 moves - Fast Track",
+    "channel": "CerocOfficial",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -99,6 +130,12 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-16T05:59:20Z",
+   "soft_fail": []
+  },
   "tutorials": [
    {
     "youtube_id": "ylX3R5o9-Ds",
@@ -414,7 +451,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -436,10 +473,6 @@
    {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    }
   ],
   "via": {
@@ -629,11 +662,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 6,
+  "gaps": 5,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/ceroc.json"
  },
- "fingerprint": "4aca75c7cdc39bfd",
- "updated": "2026-12-04"
+ "fingerprint": "e7609942f0596d3f",
+ "updated": "2026-12-16"
 }

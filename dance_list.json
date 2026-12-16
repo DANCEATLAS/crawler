@@ -331,7 +331,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Akiu_no_Taue_Odori",
   "country": "Japan",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -671,7 +671,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Anglaise_(dance)",
   "country": "France",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": true
  },
  {
@@ -1139,8 +1139,8 @@
   "slug": "baalan-dance",
   "name": "Baalan Dance",
   "aliases": [
-   "Balan Dance",
-   "Balan Naach"
+   "Balan Naach",
+   "Balan Dance"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Baalan_Dance",
   "country": "Nepal",
@@ -1750,13 +1750,15 @@
    "Baris dance",
    "Tari Baris",
    "Baris Tunggal",
-   "Baris Gede / Baris Upacara"
+   "Baris Gede / Baris Upacara",
+   "Baris Gede",
+   "Baris Upacara"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Baris_dance",
   "country": "Indonesia",
   "publish": true,
   "has_hero": true,
-  "is_sacred": false
+  "is_sacred": true
  },
  {
   "slug": "barn-dance",
@@ -1923,6 +1925,19 @@
   "is_sacred": false
  },
  {
+  "slug": "beguine-dance-antilles",
+  "name": "Beguine (dance)",
+  "aliases": [
+   "Biguine",
+   "Begin the Beguine"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Beguine_(dance)",
+  "country": "France",
+  "publish": true,
+  "has_hero": false,
+  "is_sacred": false
+ },
+ {
   "slug": "beijing-opera",
   "name": "Beijing Opera",
   "aliases": [
@@ -1948,7 +1963,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Belarusian_folk_dance",
   "country": "Belarus",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -2097,7 +2112,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Bergamask",
   "country": "Italy",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -3593,21 +3608,6 @@
   "is_sacred": false
  },
  {
-  "slug": "canary-dance",
-  "name": "Canary dance",
-  "aliases": [
-   "canario",
-   "canarie",
-   "canaries",
-   "canarios"
-  ],
-  "wikipedia": "https://en.wikipedia.org/wiki/Canary_dance",
-  "country": "Spain / France / Italy",
-  "publish": true,
-  "has_hero": false,
-  "is_sacred": false
- },
- {
   "slug": "candombe",
   "name": "Candombe",
   "aliases": [
@@ -3706,7 +3706,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Carioca_(1933_song)",
   "country": "United States",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -3772,7 +3772,8 @@
   "slug": "castle-walk",
   "name": "Castle Walk",
   "aliases": [
-   "1880–1919"
+   "1880–1919",
+   "The Castle Walk"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Castle_Walk",
   "country": "United States",
@@ -3851,7 +3852,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Ceroc",
   "country": "United Kingdom",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -4163,11 +4164,25 @@
    "Baile Charme",
    "Rio charme"
   ],
-  "wikipedia": "",
+  "wikipedia": "https://en.wikipedia.org/wiki/Charme_(dance)",
   "country": "Brazil",
   "publish": true,
   "has_hero": true,
   "is_sacred": false
+ },
+ {
+  "slug": "charya-nritya-nepal",
+  "name": "Charya Nritya",
+  "aliases": [
+   "Charya dance",
+   "Charya Nrtya",
+   "Chachaa Pyakhan"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Charya_dance",
+  "country": "Nepal",
+  "publish": true,
+  "has_hero": true,
+  "is_sacred": true
  },
  {
   "slug": "cheerleading-in-the-united-kingdom",
@@ -4625,6 +4640,18 @@
   "publish": true,
   "has_hero": false,
   "is_sacred": true
+ },
+ {
+  "slug": "classical-persian-dance",
+  "name": "Classical Persian Dance",
+  "aliases": [
+   "classical Persian dance"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Classical_Persian_dance",
+  "country": "Iran",
+  "publish": true,
+  "has_hero": true,
+  "is_sacred": false
  },
  {
   "slug": "clog-dance",
@@ -5451,9 +5478,12 @@
   "slug": "danza-de-la-pluma",
   "name": "Danza de la Pluma",
   "aliases": [
-   "Danza de la Pluma"
+   "Danza de la Pluma",
+   "Danza de las Plumas",
+   "Danza de la Conquista",
+   "baile de la pluma"
   ],
-  "wikipedia": "",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mar%C3%ADa_La_Ribot",
   "country": "Mexico",
   "publish": true,
   "has_hero": true,
@@ -6371,8 +6401,9 @@
   "slug": "engolo",
   "name": "Engolo",
   "aliases": [
+   "N'golo",
    "Zebra dance",
-   "N'golo"
+   "NíGolo"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Engolo",
   "country": "Angola",
@@ -6591,6 +6622,21 @@
   "is_sacred": false
  },
  {
+  "slug": "fandango-jarocho-mexico",
+  "name": "Fandango Jarocho",
+  "aliases": [
+   "fandango veracruzano",
+   "son jarocho",
+   "zapateado jarocho",
+   "huapango"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Son_jarocho",
+  "country": "Mexico",
+  "publish": true,
+  "has_hero": false,
+  "is_sacred": false
+ },
+ {
   "slug": "fanga",
   "name": "Fanga",
   "aliases": [],
@@ -6755,7 +6801,9 @@
  {
   "slug": "flexing",
   "name": "Flexing",
-  "aliases": [],
+  "aliases": [
+   "FlexN"
+  ],
   "wikipedia": "https://en.wikipedia.org/wiki/Flexing_(dance)",
   "country": "United States",
   "publish": true,
@@ -6945,6 +6993,19 @@
   "is_sacred": false
  },
  {
+  "slug": "fugdi-goa",
+  "name": "Fugdi",
+  "aliases": [
+   "Foogdi",
+   "foo dance"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Fugdi",
+  "country": "India",
+  "publish": true,
+  "has_hero": true,
+  "is_sacred": true
+ },
+ {
   "slug": "funana",
   "name": "Funaná",
   "aliases": [
@@ -7052,11 +7113,11 @@
    "Dominican Rara",
    "gaga dominicano"
   ],
-  "wikipedia": "",
+  "wikipedia": "https://en.wikipedia.org/wiki/Just_Dance_(song)",
   "country": "Dominican Republic",
   "publish": true,
   "has_hero": true,
-  "is_sacred": false
+  "is_sacred": true
  },
  {
   "slug": "gainjeonmokdan",
@@ -7095,6 +7156,19 @@
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Galop",
   "country": "France, Germany, Austria",
+  "publish": true,
+  "has_hero": true,
+  "is_sacred": false
+ },
+ {
+  "slug": "gambhira-bangladesh",
+  "name": "Gambhira",
+  "aliases": [
+   "Gombhira",
+   "Gamvira"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Gombhira",
+  "country": "Bangladesh",
   "publish": true,
   "has_hero": true,
   "is_sacred": false
@@ -7697,7 +7771,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Goseong_ogwangdae",
   "country": "South Korea",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -7915,7 +7989,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Guj%C5%8D_Odori",
   "country": "Japan",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -8529,7 +8603,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Hoodening",
   "country": "United Kingdom",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -8691,7 +8765,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Lipothymiarikos",
   "country": "Greece",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -8802,13 +8876,14 @@
    "Hudoq dance",
    "Tari Hudoq",
    "Hudoq Pekayang",
-   "Hudoq mask dance"
+   "Hudoq mask dance",
+   "Hudog"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Hudoq",
   "country": "Indonesia",
   "publish": true,
   "has_hero": true,
-  "is_sacred": false
+  "is_sacred": true
  },
  {
   "slug": "huiyen-lallong",
@@ -9059,13 +9134,16 @@
    "Indang dance",
    "Dindin Badindin",
    "Indang Badindin",
-   "Baindang"
+   "Baindang",
+   "Endang",
+   "Indang Pariaman",
+   "Indang Piaman"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Indang_dance",
   "country": "Indonesia",
   "publish": true,
   "has_hero": true,
-  "is_sacred": false
+  "is_sacred": true
  },
  {
   "slug": "indingala",
@@ -9379,7 +9457,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Janger_dance",
   "country": "Indonesia",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -9505,7 +9583,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Jeni_Jol",
   "country": "North Macedonia",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -9855,7 +9933,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Kachchhi_Ghodi_dance",
   "country": "India",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -10027,7 +10105,8 @@
   "slug": "kamarinskaya",
   "name": "Kamarinskaya",
   "aliases": [
-   "Kamarinskaia"
+   "Kamarinskaïa",
+   "камаринская"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Kamarinskaya",
   "country": "Russia",
@@ -10489,6 +10568,23 @@
   "is_sacred": false
  },
  {
+  "slug": "kecak-bali-indonesia",
+  "name": "Kecak",
+  "aliases": [
+   "Cak",
+   "Ramayana monkey chant",
+   "Ketjak",
+   "Kechak",
+   "Ketiak",
+   "Tari Kecak"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Kecak",
+  "country": "Indonesia",
+  "publish": true,
+  "has_hero": true,
+  "is_sacred": false
+ },
+ {
   "slug": "kechagiadikos",
   "name": "Kechagiadikos",
   "aliases": [],
@@ -10809,6 +10905,21 @@
   "is_sacred": false
  },
  {
+  "slug": "kinnari-and-kinnara-dance",
+  "name": "Kinnari and Kinnara dance",
+  "aliases": [
+   "Fon Nok Kingkara",
+   "Ging Gala dance",
+   "Nang Nok dance",
+   "Keinaya dance"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Kinnari_and_Kinnara_dance",
+  "country": "Myanmar, Thailand",
+  "publish": true,
+  "has_hero": false,
+  "is_sacred": false
+ },
+ {
   "slug": "kintauri",
   "name": "Kintauri",
   "aliases": [
@@ -10902,7 +11013,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Koftos",
   "country": "Greece",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -11008,6 +11119,20 @@
   "publish": true,
   "has_hero": true,
   "is_sacred": false
+ },
+ {
+  "slug": "koodiyattam-india",
+  "name": "Koodiyattam",
+  "aliases": [
+   "Kutiyattam",
+   "Kuttiyattam",
+   "Koodiyattom"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Koodiyattam",
+  "country": "India",
+  "publish": true,
+  "has_hero": true,
+  "is_sacred": true
  },
  {
   "slug": "koothu",
@@ -11186,7 +11311,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Kuichaa",
   "country": "Japan",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -11245,6 +11370,20 @@
   "publish": true,
   "has_hero": false,
   "is_sacred": true
+ },
+ {
+  "slug": "kumi-odori-japan",
+  "name": "Kumi Odori",
+  "aliases": [
+   "Kumiodori",
+   "Kumi wudui",
+   "Kumi-odori"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Kumi_Odori",
+  "country": "Japan",
+  "publish": true,
+  "has_hero": false,
+  "is_sacred": false
  },
  {
   "slug": "kumina",
@@ -11451,6 +11590,22 @@
   "publish": true,
   "has_hero": true,
   "is_sacred": false
+ },
+ {
+  "slug": "lakhe-dance-nepal",
+  "name": "Lakhe Dance",
+  "aliases": [
+   "Lākhey",
+   "Lākhe",
+   "Lākhay",
+   "Majipa Lakhey",
+   "Gunla Lakhe"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Lakhey",
+  "country": "Nepal",
+  "publish": true,
+  "has_hero": true,
+  "is_sacred": true
  },
  {
   "slug": "lakhon-khol",
@@ -11723,6 +11878,19 @@
   "is_sacred": false
  },
  {
+  "slug": "lengger-lanang-banyumas",
+  "name": "Lengger Lanang",
+  "aliases": [
+   "Male lengger",
+   "Lenger lanang"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Lengger_lanang",
+  "country": "Indonesia",
+  "publish": true,
+  "has_hero": true,
+  "is_sacred": true
+ },
+ {
   "slug": "lesnoto",
   "name": "Lesnoto",
   "aliases": [
@@ -11952,7 +12120,9 @@
    "Shishi",
    "Snow Lion Dance (Tibetan variant)",
    "Múa Lân",
-   "Shishi-mai"
+   "Shishi-mai",
+   "Bei Shi",
+   "Nan Shi"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Lion_dance",
   "country": "China",
@@ -12143,7 +12313,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Loulouvikos",
   "country": "Greece",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -13264,7 +13434,9 @@
   "aliases": [
    "merengue dominicano",
    "Dominican merengue",
-   "merengue de orquesta"
+   "merengue de orquesta",
+   "merengue típico",
+   "perico ripiao"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Merengue_music",
   "country": "Dominican Republic",
@@ -13711,6 +13883,19 @@
   "country": "Croatia",
   "publish": true,
   "has_hero": false,
+  "is_sacred": false
+ },
+ {
+  "slug": "moreska-croatia",
+  "name": "Moreska",
+  "aliases": [
+   "Korcula sword dance",
+   "moreska mac dance"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/More%C5%A1ka",
+  "country": "Croatia",
+  "publish": true,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -14624,7 +14809,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Orteke",
   "country": "Kazakhstan",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": true
  },
  {
@@ -15149,7 +15334,7 @@
   "slug": "passinho-do-jamal",
   "name": "Passinho do Jamal",
   "aliases": [
-   "Passinho do Jamal"
+   "Jamal's Little Steps"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Passinho_do_Jamal",
   "country": "Brazil",
@@ -16859,7 +17044,10 @@
  {
   "slug": "russian-folk-dance",
   "name": "Russian folk dance",
-  "aliases": [],
+  "aliases": [
+   "Russian traditional dance",
+   "Русский народный танец"
+  ],
   "wikipedia": "https://en.wikipedia.org/wiki/Russian_folk_dance",
   "country": "Russia",
   "publish": true,
@@ -16982,7 +17170,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Salegy",
   "country": "Madagascar",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -17131,7 +17319,7 @@
    "samba soul",
    "sambalanco"
   ],
-  "wikipedia": "",
+  "wikipedia": "https://en.wikipedia.org/wiki/Samba_funk",
   "country": "Brazil",
   "publish": true,
   "has_hero": false,
@@ -17242,12 +17430,16 @@
  {
   "slug": "sanni-yakuma",
   "name": "Sanni Yakuma",
-  "aliases": [],
+  "aliases": [
+   "Daha ata sanniyas",
+   "Daha Ata Sanniya",
+   "Sanni Netuma"
+  ],
   "wikipedia": "https://en.wikipedia.org/wiki/Sanni_Yakuma",
   "country": "Sri Lanka",
   "publish": true,
   "has_hero": true,
-  "is_sacred": false
+  "is_sacred": true
  },
  {
   "slug": "saqra",
@@ -17855,7 +18047,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Shoulder_Pole_dance",
   "country": "China",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -18418,7 +18610,13 @@
  {
   "slug": "sorathi-nritya",
   "name": "Sorathi Nritya",
-  "aliases": [],
+  "aliases": [
+   "Nachanya",
+   "Karang Dance",
+   "Maruni",
+   "Nachari",
+   "Pangdure"
+  ],
   "wikipedia": "https://en.wikipedia.org/wiki/Sorathi_Nritya",
   "country": "Nepal",
   "publish": true,
@@ -18697,7 +18895,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Strip_the_willow",
   "country": "Scotland",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -19077,6 +19275,20 @@
   "is_sacred": false
  },
  {
+  "slug": "tamunangue",
+  "name": "Tamunangue",
+  "aliases": [
+   "sones de negro",
+   "son de negros",
+   "tamunangue larense"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Tamunangue",
+  "country": "Venezuela",
+  "publish": true,
+  "has_hero": true,
+  "is_sacred": true
+ },
+ {
   "slug": "tamzara",
   "name": "Tamzara",
   "aliases": [],
@@ -19093,7 +19305,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Tandok_dance",
   "country": "Indonesia",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -19263,6 +19475,19 @@
   "country": "Italy",
   "publish": true,
   "has_hero": true,
+  "is_sacred": false
+ },
+ {
+  "slug": "taranto-flamenco-spain",
+  "name": "Taranto",
+  "aliases": [
+   "Taranto flamenco",
+   "cantes de las minas taranto"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Taranto_(flamenco_style)",
+  "country": "Spain",
+  "publish": true,
+  "has_hero": false,
   "is_sacred": false
  },
  {
@@ -19715,7 +19940,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Tinya_palla",
   "country": "Peru",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -20001,9 +20226,11 @@
  {
   "slug": "tresenica",
   "name": "Tresenica",
-  "aliases": [],
+  "aliases": [
+   "Shaking dance"
+  ],
   "wikipedia": "https://en.wikipedia.org/wiki/Tresenica",
-  "country": "United Kingdom",
+  "country": "North Macedonia",
   "publish": true,
   "has_hero": true,
   "is_sacred": false
@@ -20648,7 +20875,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Venezuelan_waltz",
   "country": "Venezuela",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -21005,7 +21232,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Welsh_Morris_dance",
   "country": "Wales",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -21403,6 +21630,23 @@
   "is_sacred": false
  },
  {
+  "slug": "yein-dance-myanmar",
+  "name": "Yein",
+  "aliases": [
+   "Yein pwe",
+   "Yein group dance",
+   "Burmese group dance",
+   "nat aka",
+   "ka aka",
+   "myewaing aka"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Yein",
+  "country": "Myanmar",
+  "publish": true,
+  "has_hero": true,
+  "is_sacred": false
+ },
+ {
   "slug": "yemaya-dance",
   "name": "Yemaya dance",
   "aliases": [
@@ -21469,7 +21713,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Yove_male_mome",
   "country": "Bulgaria",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -21688,6 +21932,20 @@
   "country": "North Macedonia",
   "publish": true,
   "has_hero": false,
+  "is_sacred": false
+ },
+ {
+  "slug": "zat-pwe-myanmar",
+  "name": "Zat Pwe",
+  "aliases": [
+   "Zat",
+   "Zat thabin",
+   "Burmese dance-drama"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Mya_Chay_Gyin_Ma_Ngwe_Myaing",
+  "country": "Myanmar",
+  "publish": true,
+  "has_hero": true,
   "is_sacred": false
  },
  {

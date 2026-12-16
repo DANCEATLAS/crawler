@@ -1,6 +1,6 @@
 # Black Bottom (dance) — episode pack
 
-*Status: draft · built 2026-12-15 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed)
 
@@ -335,9 +335,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 59 tutorial(s) of the african-diaspora family studied · videos studied: 59
+Source: 63 tutorial(s) of the african-diaspora family studied · videos studied: 63
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: rock step; bend your knees; quick quick slow; 1-2-3; y cierra; y uno dos tres cuatro cinco seis siete ocho; side step; have fun; 5-6-7-8-hold; lets build it up; now put them together; bend the knees
+Cues: rock step; have fun; 1-2-3; bend your knees; quick quick slow; keep your legs bent; engage your glutes; hit each point; just step step steps; keep body in a vertical alignment; one two; just like that
 
 Sources (5): https://en.wikipedia.org/wiki/Black_Bottom_(dance); https://www.wikidata.org/wiki/Q608451; https://es.wikipedia.org/wiki/Black_bottom; https://de.wikipedia.org/wiki/Black_Bottom; https://it.wikipedia.org/wiki/Black_bottom_(danza)

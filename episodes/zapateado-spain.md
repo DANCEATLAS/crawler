@@ -1,6 +1,6 @@
 # Zapateado (Spain) — episode pack
 
-*Status: draft · built 2026-12-15 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands
 
@@ -141,6 +141,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: losing the rhythm or accent order
+NARRATION: Teachers of this dance warn against: bouncing the upper body instead of keeping movement from the waist down
+NARRATION: Teachers of this dance warn against: shifting weight incorrectly on strike sequences
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -210,6 +212,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: losing the rhythm or accent order
+NARRATION: Teachers of this dance warn against: bouncing the upper body instead of keeping movement from the waist down
+NARRATION: Teachers of this dance warn against: shifting weight incorrectly on strike sequences
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -278,6 +282,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: losing the rhythm or accent order
+NARRATION: Teachers of this dance warn against: bouncing the upper body instead of keeping movement from the waist down
+NARRATION: Teachers of this dance warn against: shifting weight incorrectly on strike sequences
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -321,10 +327,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3 / 7-and-1
-Demonstration: views used by most teachers: back; tempo progression: slow → full
-Cues: fuerte; pisa; un dos tres
-Common mistakes the studied teachers name: losing the rhythm or accent order
+Demonstration: views used by most teachers: back, front, side; tempo progression: slow → full
+Cues: fuerte; pisa; un dos tres; hay que pisar con todo el pie; trabajar de cintura para abajo; planta tacn y tacn
+Common mistakes the studied teachers name: losing the rhythm or accent order; bouncing the upper body instead of keeping movement from the waist down; shifting weight incorrectly on strike sequences
 
 Sources (5): https://en.wikipedia.org/wiki/Zapateado_(Spain); https://www.wikidata.org/wiki/Q15623112; https://es.wikipedia.org/wiki/Zapateado_(España); https://fr.wikipedia.org/wiki/Zapateado; https://it.wikipedia.org/wiki/Zapateado

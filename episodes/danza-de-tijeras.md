@@ -1,8 +1,8 @@
 # Danza de Tijeras — episode pack
 
-*Status: withheld-chapters · built 2026-12-15 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-16 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A master danzaq or cultural historian from the Ayacucho region.
@@ -30,7 +30,7 @@ NARRATION: The dance is performed during the dry season, coinciding with key agr
 NARRATION: It serves as a ritual of community representation, where the dancer acts as a hero for their village.
 NARRATION: It is also a spiritual act, with the dancer's movements believed to communicate with the Pachamama and other Andean spirits.
 NARRATION: Today it is a living tradition.
-ON SCREEN: Footage — MISSING (use images)
+ON SCREEN: Footage: File:ICT4ID Information and Communication Technologies for Intercultural Dialogue, DVD 3, Peru, Proyecto Tokapu, Video Qeuchua En Villa El Salvador, La Senda del Danzante.webm (https://upload.wikimedia.org/wikipedia/commons/f/f7/ICT4ID_Information_and_Communication_Technologies_for_Intercultural_Dialogue%2C_DVD_3%2C_Peru%2C_Proyecto_Tokapu%2C_Video_Qeuchua_En_Villa_El_Salvador%2C_La_Senda_del_Danzante.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
@@ -105,7 +105,7 @@ Care: every element traceable to the costume notes or a licensed image; nothing 
 
 Hero video: {'youtube_id': '2pTBayvt1Yw', 'checked_by_vision_model': True, 'title': 'Danza de tijera vs  Breakdance'}
 Images: 1 licensed — Gustavo Madico from Valencia, Spain / Wikimedia Commons / CC BY 2.0 (CC BY 2.0)
-Footage: MISSING
+Footage: File:ICT4ID Information and Communication Technologies for Intercultural Dialogue, DVD 3, Peru, Proyecto Tokapu, Video Qeuchua En Villa El Salvador, La Senda del Danzante.webm — https://upload.wikimedia.org/wikipedia/commons/f/f7/ICT4ID_Information_and_Communication_Technologies_for_Intercultural_Dialogue%2C_DVD_3%2C_Peru%2C_Proyecto_Tokapu%2C_Video_Qeuchua_En_Villa_El_Salvador%2C_La_Senda_del_Danzante.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 Motifs: Polished metal blades, Mirror-adorned costumes, Andean mountain landscape
 Costume notes: Dancers wear costumes decorated with gold stripes, sequins, and small mirrors. The setting is typically the town square or church grounds during agricultural and religious festivals. Dancers are traditionally forbidden from entering church interiors while wearing their performance attire.
 
@@ -113,9 +113,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 71 tutorial(s) of the ritual-sacred family studied · videos studied: 71
+Source: 73 tutorial(s) of the ritual-sacred family studied · videos studied: 73
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: deong-ttakki-deongtta-eolssu; uno dos; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop
+Cues: deong-ttakki-deongtta-eolssu; 1-2-3-4; uno dos; dong-gi-dong; dong-dong-dong; dong-ta-dong; loosen those hips; connect with the earth; knees have to be bent; arms and your hands are free; satu dua tiga empat; always smile
 
 Sources (5): https://en.wikipedia.org/wiki/Danza_de_tijeras; https://www.wikidata.org/wiki/Q5221455; https://es.wikipedia.org/wiki/Danza_de_las_tijeras; https://fr.wikipedia.org/wiki/Danza_de_las_tijeras; https://pt.wikipedia.org/wiki/Dança_das_tesouras

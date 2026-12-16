@@ -1,0 +1,389 @@
+{
+ "slug": "gaga-rd",
+ "name": "Gaga",
+ "pack_version": "e2",
+ "built_at": "2026-12-16T07:15:26Z",
+ "researched_at": "2026-12-16T04:49:37Z",
+ "qc_score": 10.0,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An elder tradition-bearer and musical director from a batey in San Pedro de Macorís.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Gaga",
+   "Dominican Rara",
+   "Gaga dominicano"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Gaga",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Horns of the Bateyes: Holy Week with the Gaga",
+     "This is Gaga. 20th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (eYeZz8nN0CA)",
+     "Title card: Gaga · Dominican Republic · 20th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Gaga developed in the Dominican Republic during the twentieth century within sugar labor settlements known as bateyes, derived from the Haitian Rara tradition carried by migrant sugar-cane workers.",
+     "Within the Dominican batey environment, it transformed into an independent Afro-Dominican expression balancing Haitian cultural retention with Dominican Creole identity."
+    ],
+    "on_screen": [
+     "Map: Dominican Republic · Caribbean",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The tradition is performed annually during Semana Santa (Holy Week).",
+     "It serves as both religious devotion within Dominican Vodú (Las 21 Divisiones) and folk Catholicism, as well as an assertion of collective community solidarity among batey populations.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance takes the form of an outdoor ritual procession parading through batey roads.",
+     "Formations are hierarchical: processions are led by a ceremonial director or dueño, with male dancers fronting the group, followed by female dancers, and flanked or trailed by musicians.",
+     "The procession pauses at crossroads and sacred thresholds to conduct ceremonial dance routines and spiritual maneuvers.",
+     "Watch for Crossroads ritual halt."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (eYeZz8nN0CA)",
+     "Captions name each signature move as it appears",
+     "Formation: Linear outdoor procession along roads, halting for stationary circle formations at crossroads"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Music is powered by interlocking bamboo trumpets called futubas (or vaksin), supplemented by handmade tin horns, palos drums, güiras, maracas, whistles, and ceremonial whips that punctuate the rhythmic pulse.",
+     "Listen for the futubas (bamboo trumpets), tin trumpets, palos (drums), güiras.",
+     "A dense wall of interlocking hocketed bamboo horn blasts (futubas) layered over deep palos drumming, metallic scraper scraping, shrill whistles, and percussive whip cracks."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Interlocking single-note ostinatos punctuated by drum cadences"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Performed outdoors throughout rural sugar bateyes, dancers and ritual figures incorporate bright fabrics, scarves, and ceremonial accoutrements.",
+     "The primary spatial arena consists of dirt roads, clearings, and crossroads across sugar communities."
+    ],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Ethnomusicologist June Rosenberg conducted essential documentation characterizing Gaga as an expression of distinct Dominican identity emerging from the batey context.",
+     "Practiced predominantly in eastern Dominican sugar-producing provinces like San Pedro de Macorís and La Romana, as well as along western border zones connecting to Haiti.",
+     "Directly descended from Haitian Rara, closely linked musically and spiritually to Afro-Dominican palos and salve traditions, and related to Cuban Gaga in Oriente."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Gaga is parent of Haitian Rara: Gaga directly originated from Rara brought by Haitian agricultural migrants to Dominican sugar plantations.",
+     "Gaga is shares music of Palos: Shares sacred drum forms and spiritual ties to Dominican Vodú / Las 21 Divisiones.",
+     "Gaga is sibling of Cuban Gaga: Parallel Caribbean migration variant of Rara found among Haitian-descendant communities in Oriente, Cuba."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Gaga is an Afro-Dominican spiritual procession tied to Dominican Vodú (Las 21 Divisiones) and Holy Week rituals; outsiders should observe respectfully without disrupting ceremonies or crossroad rituals."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Journey to the sugar bateyes of the Dominican Republic where Gaga processions turn Holy Week into a vibrant ritual of sound, dance, and spiritual resilience.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Interlocking single-note ostinatos punctuated by drum cadences",
+  "instruments": [
+   "futubas (bamboo trumpets)",
+   "tin trumpets",
+   "palos (drums)",
+   "güiras",
+   "maracas",
+   "whistles",
+   "whips"
+  ],
+  "vocal_style": "Call-and-response processional chanting",
+  "musical_form": "Cyclic processional music featuring interlocking hocketed horn lines over polyrhythmic percussion",
+  "mood": [
+   "devotional",
+   "driving",
+   "intense",
+   "processional",
+   "polyrhythmic"
+  ],
+  "sound_description": "A dense wall of interlocking hocketed bamboo horn blasts (futubas) layered over deep palos drumming, metallic scraper scraping, shrill whistles, and percussive whip cracks.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Gaga (Dominican Republic). Rhythm pattern: Interlocking single-note ostinatos punctuated by drum cadences. Instruments: futubas (bamboo trumpets), tin trumpets, palos (drums), güiras, maracas, whistles, whips. Vocal style: Call-and-response processional chanting. Form: Cyclic processional music featuring interlocking hocketed horn lines over polyrhythmic percussion. Mood: devotional, driving, intense, processional, polyrhythmic. It should sound like this: A dense wall of interlocking hocketed bamboo horn blasts (futubas) layered over deep palos drumming, metallic scraper scraping, shrill whistles, and percussive whip cracks. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "eYeZz8nN0CA",
+   "checked_by_vision_model": true,
+   "title": "GAGA DEL BATEY ALTAGRACIA SEMANA SANTA 2021"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Performed outdoors throughout rural sugar bateyes, dancers and ritual figures incorporate bright fabrics, scarves, and ceremonial accoutrements. The primary spatial arena consists of dirt roads, clearings, and crossroads across sugar communities.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ALady_Gaga_performing_Just_Dance_on_The_Monster_Ball_Tour%2C_Newcastle%2C_March_2010-2.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AAkon_in_July_2015_%28cropped%29.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Lady_Gaga_performing_Just_Dance_on_The_Monster_Ball_Tour%2C_Newcastle%2C_March_2010-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Lady_Gaga_performing_Just_Dance_on_The_Monster_Ball_Tour%2C_Newcastle%2C_March_2010-2.jpg/1280px-Lady_Gaga_performing_Just_Dance_on_The_Monster_Ball_Tour%2C_Newcastle%2C_March_2010-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "John Robert Charlton / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALady_Gaga_performing_Just_Dance_on_The_Monster_Ball_Tour%2C_Newcastle%2C_March_2010-2.jpg",
+    "description": "Lady Gaga performing \"Just Dance\" on the revamped Monster Ball show."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Akon_in_July_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Akon_in_July_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "U.S. Embassy Nairobi / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAkon_in_July_2015_%28cropped%29.jpg",
+    "description": "Akon foi convidado pela Embaixada dos EUA para celebrar o Dia da Mulher em 2015."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Cut sugar cane fields bordering rural batey roads",
+   "Single-pitch bamboo futubas played in interlocking sequence",
+   "Ceremonial whips snapping in the dusty road air"
+  ],
+  "costume_notes": "Performed outdoors throughout rural sugar bateyes, dancers and ritual figures incorporate bright fabrics, scarves, and ceremonial accoutrements. The primary spatial arena consists of dirt roads, clearings, and crossroads across sugar communities.",
+  "setting_notes": "The tradition is performed annually during Semana Santa (Holy Week). It serves as both religious devotion within Dominican Vodú (Las 21 Divisiones) and folk Catholicism, as well as an assertion of collective community solidarity among batey populations.",
+  "map": {
+   "country": "Dominican Republic",
+   "region": "Caribbean",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "73 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 73,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "deong-ttakki-deongtta-eolssu",
+   "1-2-3-4",
+   "uno dos",
+   "dong-gi-dong",
+   "dong-dong-dong",
+   "dong-ta-dong",
+   "loosen those hips",
+   "connect with the earth",
+   "knees have to be bent",
+   "arms and your hands are free",
+   "satu dua tiga empat",
+   "always smile"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Just_Dance_(song)",
+  "https://www.wikidata.org/wiki/Q189007",
+  "https://es.wikipedia.org/wiki/Just_Dance",
+  "https://fr.wikipedia.org/wiki/Just_Dance_(chanson)",
+  "https://pt.wikipedia.org/wiki/Just_Dance",
+  "https://de.wikipedia.org/wiki/Just_Dance_(Lied)"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "a6dab1dbf0db1a100e82fec0fea206c5f4120e380b90c9956b98071d95a9fde4",
+ "hero_checked": "pass"
+}

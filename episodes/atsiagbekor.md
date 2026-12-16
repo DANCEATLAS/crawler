@@ -1,6 +1,6 @@
 # Atsiagbekor — episode pack
 
-*Status: draft · built 2026-12-15 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; posture, arms and hands; what to avoid / common mistakes
 
@@ -120,7 +120,7 @@ NEEDS: tempo
 NARRATION: Step 1: Slow section: Stealthy, deliberate movements representing reconnaissance
 NARRATION: Step 2: Fast section: High-intensity movements representing combat
 NARRATION: Drill: Listen to the Atimavu call
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the Polyrhythmic bar out loud, then in pairs of bars · repetitions: 3
@@ -190,7 +190,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Slow section: Stealthy, deliberate movements representing reconnaissance
 NARRATION: Step 2: Fast section: High-intensity movements representing combat
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the Polyrhythmic bar out loud, then in pairs of bars · repetitions: 3
@@ -261,7 +261,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Drum response: Executing specific gestures in response to Atimavu cues
 NARRATION: Step 2: Call-and-response: Participating in vocal chants with the leader
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the Polyrhythmic bar out loud, then in pairs of bars · repetitions: 3
@@ -327,9 +327,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 326 tutorial(s) of the folk-circle family studied · videos studied: 326
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: count the Polyrhythmic bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; hop back; 1 2 3 4 5 6; let's go; putar; un dos tres; hajmo zajedno; don't forget to breathe
+Demonstration: views used by most teachers: front, mirror; tempo progression: full
+Cues: say the count before the move; name the body part, then the direction; one correction at a time
 
 Sources (2): https://en.wikipedia.org/wiki/Atsiagbekor; https://www.wikidata.org/wiki/Q131394585

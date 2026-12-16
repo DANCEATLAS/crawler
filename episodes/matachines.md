@@ -1,46 +1,51 @@
 # Matachines — episode pack
 
-*Status: withheld-chapters · built 2026-12-15 · judge 8.35 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-16 · judge 9.75 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; signature moves; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); signature moves; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+**Instructor:** A respectful cultural chronicler focused on historical continuity and community tradition.
 **Say it:** Matachines, matlachines, matlatzines, matassins
 
 ## Episode 1 · Meet Matachines · 8 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: In Bernalillo, New Mexico, Matachines dancers have performed for over three hundred years to enact the ancient battle between good and evil.
+NARRATION: The Three-Hundred-Year Sword Dance of New Mexico
 NARRATION: This is Matachines. 17th century origin.
 ON SCREEN: Hero video, first 10 seconds (tk1ztzCdGn0)
 ON SCREEN: Title card: Matachines · Mexico, United States, Peru · 17th century origin
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
-NARRATION: The dance emerged in Spain in the early 17th century, inspired by European traditions like the moresca, and was documented in 1642 by Juan de Esquivel Navarro.
-NARRATION: It was imported into Latin America and the Southwestern United States by Spanish missionaries as an evangelizing tool known as the Dance of the Moors and Christians.
-NARRATION: In Bernalillo, New Mexico, the Matachines de San Lorenzo have performed for over three hundred years.
+NARRATION: The dance emerged in Spain in the early seventeenth century and was inspired by European traditions such as the moresca.
+NARRATION: Juan de Esquivel Navarro documented the danza de matachines in his 1642 treatise Discursos sobre el arte del dançado.
+NARRATION: In Europe, similar buffoon dances were recorded by Thoinot Arbeau in 1589.
 ON SCREEN: Map: Mexico, United States, Peru · North America
 ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
-NARRATION: The dance serves a deeper religious purpose to venerate Mother Mary, local saints, Christ, or the Holy Trinity.
-NARRATION: It functions as a celebration of native peoples in the Americas and their salvation through unity of faith and culture, portraying the triumph of good over evil.
+NARRATION: The Matachines dance for a deep religious purpose, venerating Mother Mary, local church saints, or the Holy Trinity.
+NARRATION: The three-forked item carried is symbolized as the 'Sword of the Holy Trinity'.
+NARRATION: Oral history among Pueblo tribes explains the dance as the Dance of Moors and Christians, serving as a celebration of native peoples in the Americas and their salvation through unity of faith and culture.
 NARRATION: Today it is a living tradition.
-ON SCREEN: Footage — MISSING (use images)
+ON SCREEN: Footage: A Southwest Christmas [Full VHS] (https://archive.org/details/a-southwest-christmas-full-vhs)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-NARRATION: The dance involves a chorus of dancers alongside specific characters performing formations that are all similar, though individual dance steps vary among different peoples and villages.
+NARRATION: The dance is performed by societies of North and South American Native dancers and Mestizo communities who execute ritual dances.
+NARRATION: While dance steps vary from village to village and among different peoples, the dance formations are all similar.
+NARRATION: Masks continue to be used across groups, though their styles change locally.
 ON SCREEN: Hero video full screen, 30–45 s (tk1ztzCdGn0)
 ON SCREEN: Signature moves — MISSING
 MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: signature_moves
 
 ### 5. Listen (70 s) · `music`
-NARRATION: The tradition is accompanied by characteristic music associated with the danza de matachines, though specific instruments are not detailed in the sources beyond historical mentions of flutes in ancient variants.
+NARRATION: The term danza de matachines refers to a characteristic dance and music tradition.
+NARRATION: In historical European contexts, dancers wore bells on their legs while flutes accompanied the movements, accompanied by the sounds of weapons striking and mock combat.
+NARRATION: Listen for the flutes, bells.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: 
@@ -48,33 +53,35 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 NEEDS: tempo, meter
 
 ### 6. The costume and the setting (60 s) · `costume`
-NARRATION: Dancers wear traditional ceremonial dress and masks that vary in style from village to village.
-NARRATION: El Toro wears buffalo skins and the horns of a sacred ancestor.
-NARRATION: All cultural artifacts associated with the dance are blessed by a priest.
+NARRATION: Performers dress in traditional ceremonial attire and clothing.
+NARRATION: Historical European descriptions note small corslets with fringes on the shoulders and waist, taffeta skirts, gilt paper morions, bare arms, and bells on the legs, wielding a sword in the right hand and a shield in the left.
 ON SCREEN: Image gallery: 2 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: images
 
 ### 7. The people (60 s) · `people`
-NARRATION: Chief characters include El Monarca (Moctezuma or another tribal leader), the captains, La Malinche (the Native or Mestizo woman), El Toro (representing Satan), and the grandparents Abuelo and Abuela.
-NARRATION: The dance is found from Peru up to northern New Mexico, and is written as matlachines and matlatzines in central Mexico.
-NARRATION: Derived from European traditions such as the moresca and the bouffons documented in 16th and 17th-century Europe, adapted by Indigenous and Mestizo societies in the Americas.
+NARRATION: Chief characters in the narrative include El Monarca (typically representing Moctezuma or another tribal leader), the captains (two to four main generals), La Malinche or Malintzín (the Native or Mestizo woman), El Toro (the malevolent comic man and symbol of Satan), and Abuelo and Abuela (grandfather and grandmother).
+NARRATION: Historical figures connected to the wider European lineage include Thoinot Arbeau and Juan de Esquivel Navarro.
+NARRATION: The tradition is found from Peru up to northern New Mexico.
+NARRATION: The Matachines descend from sixteenth and seventeenth-century European traditions, closely related to the moresca and the dance of the buffoons described in early French and Spanish treatises.
 ON SCREEN: Names on screen as they are spoken
 ON SCREEN: Variant names as a small list
 MUSIC: underscore
 
 ### 8. Family tree (40 s) · `family`
-ON SCREEN: Connections — MISSING
+NARRATION: Matachines is parent of Moresca: The Matachines emerged from European traditions such as the sixteenth-century moresca.
+ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 NEEDS: connections
 
 ### 9. A respectful note (30 s) · `first_step`
-NARRATION: The dance serves a deep religious purpose to venerate saints, Mother Mary, and the Holy Trinity, and all associated cultural artifacts are blessed by a priest.
+NARRATION: The Matachines dance for a deeper religious purpose to venerate saints, Mother Mary, or the Holy Trinity, and all cultural artifacts associated with the dance are blessed by a priest.
 ON SCREEN: Calm wide shot, no demonstration
 MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
+NARRATION: Explore the sacred Matachines tradition where Indigenous and European elements merge to enact the eternal battle between good and evil.
 NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
@@ -83,7 +90,7 @@ MUSIC: theme (20 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Matachines (Mexico, United States, Peru). New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Matachines (Mexico, United States, Peru). Instruments: flutes, bells. Mood: ceremonial, carnivalesque, ritual. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
 Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
@@ -96,17 +103,17 @@ Care: every element traceable to the costume notes or a licensed image; nothing 
 
 Hero video: {'youtube_id': 'tk1ztzCdGn0', 'checked_by_vision_model': True, 'title': 'Matachines ABQ Rosa de Guadalupe'}
 Images: 2 licensed — Ernesto Perales Soto / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); Larry Lamsa / Wikimedia Commons / CC BY 2.0 (CC BY 2.0)
-Footage: MISSING
-
-Costume notes: Dancers wear traditional ceremonial dress and masks that vary in style from village to village. El Toro wears buffalo skins and the horns of a sacred ancestor. All cultural artifacts associated with the dance are blessed by a priest.
+Footage: A Southwest Christmas [Full VHS] — https://archive.org/details/a-southwest-christmas-full-vhs; Matachines — https://archive.org/details/Flickr-12293118656; Matachines — https://archive.org/details/Flickr-12292264633; Matachines — https://archive.org/details/Flickr-12291005045; READY, SET, ASCENDER! 101 — https://archive.org/details/acctvtx-READY_SET_ASCENDER_101; File:Danza de Matlachines.webm — https://upload.wikimedia.org/wikipedia/commons/8/8f/Danza_de_Matlachines.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+Motifs: Ceremonial masks carved and painted in distinct village styles, Dancers wearing traditional attire with blessed artifacts, El Toro in buffalo skins and horns interacting with the chorus
+Costume notes: Performers dress in traditional ceremonial attire and clothing. Historical European descriptions note small corslets with fringes on the shoulders and waist, taffeta skirts, gilt paper morions, bare arms, and bells on the legs, wielding a sword in the right hand and a shield in the left. In the Americas, chief characters wear distinct costumes: El Monarca wears regal attire; El Toro is dressed in the skins of the buffalo and wears the horns of this sacred ancestor; and other characters include La Malinche, Abuelo, and Abuela. Masks are widely utilized, varying in style by village or tribe. All cultural artifacts associated with the dance are blessed by a priest.
 
 Rules: Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen. No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe. Licensed images and footage are shown with their attribution and licence text.
 
 ## Teaching formula
 
-Source: 71 tutorial(s) of the ritual-sacred family studied · videos studied: 71
+Source: 73 tutorial(s) of the ritual-sacred family studied · videos studied: 73
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: deong-ttakki-deongtta-eolssu; uno dos; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop
+Cues: deong-ttakki-deongtta-eolssu; 1-2-3-4; uno dos; dong-gi-dong; dong-dong-dong; dong-ta-dong; loosen those hips; connect with the earth; knees have to be bent; arms and your hands are free; satu dua tiga empat; always smile
 
 Sources (4): https://en.wikipedia.org/wiki/Matachines; https://www.wikidata.org/wiki/Q6785934; https://es.wikipedia.org/wiki/Matachín; https://fr.wikipedia.org/wiki/Matachines

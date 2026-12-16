@@ -5,9 +5,9 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 12,
-  "missing": 17
+  "held": 2,
+  "one_witness": 11,
+  "missing": 16
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -52,9 +52,10 @@
    ]
   },
   "counted": {
-   "state": "one witness",
+   "state": "held",
    "value": "teachers count it aloud to two, four or eight",
    "witnesses": [
+    "the teacher Nira Andari, in a filmed lesson",
     "the teacher Sandrina Azzahra, in a filmed lesson"
    ],
    "count": 8,
@@ -71,8 +72,38 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
+    {
+     "step": "Step 1",
+     "counts": "1-8",
+     "teacher": "Nira Andari",
+     "lesson": "GSe-m4L7hvQ"
+    },
+    {
+     "step": "Step 2",
+     "counts": "1-8",
+     "teacher": "Nira Andari",
+     "lesson": "GSe-m4L7hvQ"
+    },
+    {
+     "step": "Step 3",
+     "counts": "1-8",
+     "teacher": "Nira Andari",
+     "lesson": "GSe-m4L7hvQ"
+    },
+    {
+     "step": "Step 4",
+     "counts": "1-8",
+     "teacher": "Nira Andari",
+     "lesson": "GSe-m4L7hvQ"
+    },
+    {
+     "step": "Step 5",
+     "counts": "1-8",
+     "teacher": "Nira Andari",
+     "lesson": "GSe-m4L7hvQ"
+    },
     {
      "step": "Adep-adep",
      "counts": "1-8",
@@ -81,6 +112,7 @@
     }
    ],
    "witnesses": [
+    "the teacher Nira Andari, in a filmed lesson",
     "the teacher Sandrina Azzahra, in a filmed lesson"
    ]
   },
@@ -169,6 +201,14 @@
     {
      "call": "Bagus, pintar",
      "teachers": 1
+    },
+    {
+     "call": "Sekali lagi ya",
+     "teachers": 1
+    },
+    {
+     "call": "Yuk kita coba",
+     "teachers": 1
     }
    ],
    "witnesses": [
@@ -184,7 +224,13 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
   },
   "by_those_who_know": {
    "state": "missing"
@@ -197,5 +243,5 @@
   "the_tradition_is_named": "Indonesia, West Java (Sundanese)",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-16"
 }

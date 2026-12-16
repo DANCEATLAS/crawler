@@ -1,8 +1,8 @@
 # Nihon Buyo — episode pack
 
-*Status: draft · built 2026-12-15 · judge 9.85 · 6/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 9.85 · 6/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A practitioner from one of the five major schools
@@ -28,7 +28,7 @@ MUSIC: underscore
 NARRATION: Plays cover legends, historical events, and Edo-period customs.
 NARRATION: Some pieces, known as goshūgi mono, are performed to celebrate auspicious occasions like the founding of a new school.
 NARRATION: Today it is a living tradition.
-ON SCREEN: Footage — MISSING (use images)
+ON SCREEN: Footage: File:Nihon-buyō performance at the Kennedy Center.webm (https://upload.wikimedia.org/wikipedia/commons/d/d6/Nihon-buy%C5%8D_performance_at_the_Kennedy_Center.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
@@ -113,7 +113,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Mai: static, ritualistic circling movements
 NARRATION: Step 2: Odori: dynamic, rhythmic footwork
 NARRATION: Drill: Opening and closing the fan
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -133,11 +133,12 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: 背中が猫背にならないように
+NARRATION: Teachers of this dance warn against: このようなお辞儀にならないように
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on upper body gestures using the fan while seated on a chair. · For children: Fan-handling games focusing on mimicry of daily actions.
 MUSIC: silence
 OPTIONS: Seated or supported option: Focus on upper body gestures using the fan while seated on a chair. · For children: Fan-handling games focusing on mimicry of daily actions. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -180,7 +181,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Mai: static, ritualistic circling movements
 NARRATION: Step 2: Odori: dynamic, rhythmic footwork
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -200,11 +201,12 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: 背中が猫背にならないように
+NARRATION: Teachers of this dance warn against: このようなお辞儀にならないように
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on upper body gestures using the fan while seated on a chair. · For children: Fan-handling games focusing on mimicry of daily actions.
 MUSIC: silence
 OPTIONS: Seated or supported option: Focus on upper body gestures using the fan while seated on a chair. · For children: Fan-handling games focusing on mimicry of daily actions. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -247,7 +249,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Odori: dynamic, rhythmic footwork
 NARRATION: Step 2: Furi: figurative gestures representing daily actions
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -266,11 +268,12 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: 背中が猫背にならないように
+NARRATION: Teachers of this dance warn against: このようなお辞儀にならないように
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on upper body gestures using the fan while seated on a chair. · For children: Fan-handling games focusing on mimicry of daily actions.
 MUSIC: silence
 OPTIONS: Seated or supported option: Focus on upper body gestures using the fan while seated on a chair. · For children: Fan-handling games focusing on mimicry of daily actions. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -302,7 +305,7 @@ Care: every element traceable to the costume notes or a licensed image; nothing 
 
 Hero video: {'youtube_id': 'bYmAalptKpI', 'checked_by_vision_model': True, 'title': None}
 Images: 6 licensed — Mikomaid(from Japan) / Wikimedia Commons / CC BY 2.5 (CC BY 2.5); Mikomaid(from Japan) / Wikimedia Commons / CC BY 2.5 (CC BY 2.5); Utagawa Kunisada / Wikimedia Commons / Public domain (Public domain); Unknown authorUnknown author / Wikimedia Commons / Public domain (Public domain); Laurent Ziegler / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
-Footage: MISSING
+Footage: File:Nihon-buyō performance at the Kennedy Center.webm — https://upload.wikimedia.org/wikipedia/commons/d/d6/Nihon-buy%C5%8D_performance_at_the_Kennedy_Center.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; Chikaye Sande Azeka Hashimoto Interview Segment 06 — https://archive.org/details/ddr-densho-1003-6-6; Yoshi No Yama — https://archive.org/details/yoshinoyama; Yesterday's Actors (1958) — https://archive.org/details/yesterdaysactors; yoshi no yama — https://archive.org/details/yoshinoyama_202503; Yesterday's Actors — https://archive.org/details/yesterdaysactors_202601
 Motifs: Folding fan, Kimono sleeves, Tatami mat
 Costume notes: Performers wear traditional kimono, which are used to express emotions through sleeve movements. The setting is typically a public stage or a zashiki (tatami room) for smaller-scale performances like kamigata-mai.
 
@@ -310,9 +313,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 58 tutorial(s) of the classical-court family studied · videos studied: 58
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two; sindhet; shoulders down; 1; 2; 3; 4; 5; 6; left foot forward; left foot back; bend both of your knees
+Demonstration: views used by most teachers: front, side; tempo progression: slow
+Cues: say the count before the move; name the body part, then the direction; one correction at a time
+Common mistakes the studied teachers name: 背中が猫背にならないように; このようなお辞儀にならないように
 
 Sources (4): https://en.wikipedia.org/wiki/Nihon-buy%C5%8D; https://www.wikidata.org/wiki/Q1303389; https://fr.wikipedia.org/wiki/Nihon-buyō; https://de.wikipedia.org/wiki/Nihon_Buyō

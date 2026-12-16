@@ -1,13 +1,76 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Night-long ritual performance involving an active dialogue and spatial interaction between the lead drummer and the masked demon dancer before an afflicted patient.",
+          "source": "https://en.wikipedia.org/wiki/Sanni_Yakuma"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "advanced",
+      "footwork": "Swift and complex dance steps accompanied by rapid spins.",
+      "formation_and_space": "Circular or linear performance area directly before the seated patient and drummer.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Dramatic counterplay and verbal confrontation between the dancer and the seated drummer.",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "An aggressive, rapid arrival into the ritual arena to establish demonic presence.",
+          "name": "Frenzied entrance"
+        },
+        {
+          "description": "Complex spins and steps performed to the beats of the drum.",
+          "name": "Spins and swift steps"
+        },
+        {
+          "description": "The dancer removes the demon mask to reveal a human face before the patient.",
+          "name": "Mask removal"
+        }
+      ],
+      "tempo_feel": "Starts frenzied upon demonic arrival, modulating into rhythmic steps and theatrical posturing.",
+      "what_to_avoid": "Casual or irreverent mimicry of exorcism figures without initiated guidance."
+    },
+    "music_profile": {
+      "instruments": [
+        "drum"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "frenzied",
+        "rhythmical",
+        "humorous",
+        "theatrical",
+        "ceremonial"
+      ],
+      "musical_form": "Sequential cycle moving through preliminary blessings (Ata Paliya) to the eighteen demon dances (Daha Ata Sanniya).",
+      "reference_recordings": [],
+      "rhythm_pattern": "Rhythmical drum beats structured around ceremonial entrances, dances, and dialogues.",
+      "sound_description": "Sharp drum patterns underpin frenzied footwork, alternating with pauses for spoken comedic banter and sharp exchanges between drummer and dancer.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Dramatic, comic, and irreverent spoken dialogue between the drummer and the demon."
+    },
+    "teaching": {
+      "basic_steps": [
+        "technique not described in sources"
+      ],
+      "formation": "Open ritual arena between the drummer, the patient, and the community.",
+      "level_notes": "Preserved by initiated shaman healers (yakaduro) and specialized hereditary drummers.",
+      "rhythm": "Rhythmical drum beats accompanying swift steps and spins."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "2bc39042e67824a734c8524cae723d3ea24951ac1d9744b4dfc3c4258f55bbdf",
+  "fingerprint": "fa11137ea5266153b23af396356721acda0566a2c81b2ca064102da0a468cacc",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +78,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: posture",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, prerequisites",
+      "Investigate: What ethical and ritual protocols govern the public demonstration or teaching of sacred tovil dances outside healing contexts? Evidence needed: Interviews and ethnographic fieldwork with active Yakadura practitioners in Ruhuna and western Sri Lanka."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +97,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How are the specific footwork sequences and rapid spin techniques executed across the different demon entrances? Evidence needed: Archival ethnographic video recordings of southern Sri Lankan Pahatharata tovil rituals documenting complete dancer footwork."
     ]
   },
   "id": "atlas:sanni-yakuma",
@@ -45,8 +109,27 @@
   ],
   "music_options": [],
   "name": "Sanni Yakuma",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "38b8309b5aa57214",
+      "next_evidence": "Archival ethnographic video recordings of southern Sri Lankan Pahatharata tovil rituals documenting complete dancer footwork.",
+      "question": "How are the specific footwork sequences and rapid spin techniques executed across the different demon entrances?",
+      "source": "https://en.wikipedia.org/wiki/Sanni_Yakuma",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement profiles lack step-by-step breakdown counts and body mechanics for instructional reproduction."
+    },
+    {
+      "domain": "research",
+      "id": "dbf2e7d6bbd19116",
+      "next_evidence": "Interviews and ethnographic fieldwork with active Yakadura practitioners in Ruhuna and western Sri Lanka.",
+      "question": "What ethical and ritual protocols govern the public demonstration or teaching of sacred tovil dances outside healing contexts?",
+      "source": "https://en.wikipedia.org/wiki/Sanni_Yakuma",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sanni Yakuma is a sacred exorcism; curriculum deployment requires community guidance on what movements may be respectfully demonstrated."
+    }
+  ],
+  "research_file": "research_results/sanni-yakuma.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +141,8 @@
   "slug": "sanni-yakuma",
   "sources": [
     "https://en.wikipedia.org/wiki/Sanni_Yakuma",
-    "Source: Sanni Yakuma on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Sanni_Yakuma"
+    "https://www.wikidata.org/wiki/Q7418846"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

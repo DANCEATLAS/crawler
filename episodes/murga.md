@@ -1,6 +1,6 @@
 # Murga — episode pack
 
-*Status: draft · built 2026-12-15 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Street Theatre That Defied Dictators
 NARRATION: This is Murga. Late 19th century to present.
-ON SCREEN: Hero video, first 10 seconds (dXIOnw5wJow)
+ON SCREEN: Hero video, first 10 seconds (_1FVfyrzWbE)
 ON SCREEN: Title card: Murga · Uruguay, Argentina · Late 19th century to present
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: Murga movement varies sharply between street parades and platform the
 NARRATION: Argentine murga porteña is fundamentally a dance of processional street lines and dynamic open-air staging.
 NARRATION: Dancers move along corso parade routes with parodic bodily distortions, exaggerated arm sweeps, and rapid rhythmic stepping.
 NARRATION: Watch for Matanza, Grotesque verrenkung.
-ON SCREEN: Hero video full screen, 30–45 s (dXIOnw5wJow)
+ON SCREEN: Hero video full screen, 30–45 s (_1FVfyrzWbE)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Processional linear columns winding down street avenues (corsos) or compact tiered staging on platform tablados.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -328,7 +328,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Murgueros wear vibrant, jester-like outfits influenced by the Venice Carnival and Commedia dell'arte, alongside satirical appropriations of formal evening wear. In Buenos Aires, performers parade in hand-decorated silk tailcoats (frac), waistcoats, white gloves, top hats, and athletic sneakers—attire echoing enslaved people wearing aristocratic clothes in mockery of slaveholders. Montevideo pioneer José 'Pepino' Ministeri popularized the director's uniform of frock coat and sneakers. Uruguayan murga takes place on temporary open-air neighborhood stages called tablados with minimal scenery, while Argentine murga takes over urban avenues during street corsos, accompanied by jugglers, stilts, oversized flags, and celebratory spray-can snow battles.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'dXIOnw5wJow', 'checked_by_vision_model': False, 'title': 'Murga Mobile Bole #PK_ROY'}
+Hero video: {'youtube_id': '_1FVfyrzWbE', 'checked_by_vision_model': False, 'title': 'IIT Ropar herlem shake || Murga Dance|| hostel masti'}
 Images: 4 licensed — Wikimedia Commons / CC BY 3.0 br (CC BY 3.0 br); MarkusMark / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Giovanni Domenico Tiepolo / Wikimedia Commons / Public domain (Public domain); Harrison Schmitt / Apollo 17 / Wikimedia Commons / Public domain (Public domain)
 Footage: Los amantes/la costurera — https://archive.org/details/Lacosturera; MURGA 2008 Amberes - SPOT festival MURGA KICK OF — https://archive.org/details/MURGA
 Motifs: Vibrantly decorated silk tailcoats (frac) embroidered with neighborhood insignia, The shallow bass drum (bombo) played horizontally across the waist, Brass clash cymbals struck together in mid-air, Flurries of artificial aerosol foam snow against night street lights
@@ -338,9 +338,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 326 tutorial(s) of the folk-circle family studied · videos studied: 326
+Source: 339 tutorial(s) of the folk-circle family studied · videos studied: 339
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; hop back; 1 2 3 4 5 6; let's go; putar; un dos tres; hajmo zajedno; don't forget to breathe
+Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; let's go; step kick step kick; putar; hop back; un dos tres; 1 2 3 4 5 6; step together step
 
 Sources (6): https://en.wikipedia.org/wiki/Murga; https://www.wikidata.org/wiki/Q1452181; https://es.wikipedia.org/wiki/Murga; https://fr.wikipedia.org/wiki/Murga_(musique); https://pt.wikipedia.org/wiki/Murga; https://de.wikipedia.org/wiki/Murga

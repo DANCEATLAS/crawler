@@ -5,15 +5,19 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
+  "held": 2,
   "one_witness": 9,
-  "missing": 20
+  "missing": 18
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "held",
+   "value": "Polonaise",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "a work's own title"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -124,7 +128,175 @@
  },
  "canon": {
   "songs": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Polonaise in A-flat major \"Heroic\", Op. 53",
+     "by": null,
+     "year": null,
+     "wikidata": "Q3178652",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Polonaises, Op. 40",
+     "by": null,
+     "year": null,
+     "wikidata": "Q3087780",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Andante spianato et grande polonaise brillante",
+     "by": null,
+     "year": "1834",
+     "wikidata": "Q2846074",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Polonaise in F-sharp minor",
+     "by": null,
+     "year": null,
+     "wikidata": "Q1506063",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Polonaises, Op. posth. [71]",
+     "by": null,
+     "year": null,
+     "wikidata": "Q15457502",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Polonaise Op. 40 No. 1 in A major",
+     "by": null,
+     "year": null,
+     "wikidata": "Q11637459",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Polonaise in A-flat major, B.5",
+     "by": null,
+     "year": null,
+     "wikidata": "Q16142859",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Polonaise in B-flat major, B.3",
+     "by": null,
+     "year": null,
+     "wikidata": "Q16142845",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Polonaise in B-flat minor, B.13",
+     "by": null,
+     "year": null,
+     "wikidata": "Q16142881",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Polonaise in C minor, Op. 40, No. 2",
+     "by": null,
+     "year": null,
+     "wikidata": "Q16766403",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Polonaise in G-flat major, B. 36",
+     "by": null,
+     "year": null,
+     "wikidata": "Q16142892",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Polonaise in G-sharp minor, B.6",
+     "by": null,
+     "year": null,
+     "wikidata": "Q16142873",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Polonaise, KK Vc/1",
+     "by": null,
+     "year": null,
+     "wikidata": "Q134838171",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Polonaise, KK Vc/3",
+     "by": null,
+     "year": null,
+     "wikidata": "Q134838253",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Polonaise, Op. posth. [71], No. 1 in D minor",
+     "by": null,
+     "year": null,
+     "wikidata": "Q16746794",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Polonaise, Op. posth. [71], No. 2 in B-flat major",
+     "by": null,
+     "year": null,
+     "wikidata": "Q16746796",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Polonaise, Op. posth. [71], No. 3 in F minor",
+     "by": null,
+     "year": null,
+     "wikidata": "Q16746798",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Polonaise-Fantaisie",
+     "by": null,
+     "year": "1846",
+     "wikidata": "Q3132823",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
   },
   "performers": {
    "state": "missing"
@@ -178,5 +350,5 @@
   "the_tradition_is_named": "Poland, Eastern Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-16"
 }

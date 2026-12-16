@@ -1,8 +1,8 @@
 # Language, dance and music of the Garifuna — episode pack
 
-*Status: withheld-chapters · built 2026-12-15 · judge 9.5 · 5/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-16 · judge 9.5 · 5/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a hero video; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): the hero video's vision check; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** Warm, knowledgeable Garifuna culture bearer emphasizing historical resilience, drum connection, and grounded hip movements.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Rhythms of the Gubida: The Dancing Soul of the Garifuna
 NARRATION: This is Language, dance and music of the Garifuna. 18th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (N4u2RMRw2j4)
 ON SCREEN: Title card: Language, dance and music of the Garifuna · Belize · 18th century to present
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: Garifuna secular dances feature active hip articulation and competiti
 NARRATION: Dancers participate in competitive Chumba and Hunguhungu contests where movement centers around continuous circular hip rotations while the upper body stays anchored.
 NARRATION: Dancers enter the center of the performance circle individually or in pairs, responding directly to the accents of the drum.
 NARRATION: Watch for Circular Hip Roll, Center Solo Entrance.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (N4u2RMRw2j4)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Circular ring of spectators and musicians with soloists or couples taking turns in the center spot.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -104,7 +104,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'N4u2RMRw2j4', 'checked_by_vision_model': False, 'title': '(Part 1) Garifuna Music and Dance Demonstration at 2013 Smithsonian FolkLife Festival'}
 Images: 1 licensed — Jamie Price / Wikimedia Commons / CC BY 2.0 (CC BY 2.0)
 Footage: MISSING
 Motifs: Carved mahogany drum shells rubbed with cassava wine, Circular dance rings on coastal Caribbean sand, Elders playing maracas and chanting in Garifuna
@@ -114,9 +114,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 59 tutorial(s) of the african-diaspora family studied · videos studied: 59
+Source: 63 tutorial(s) of the african-diaspora family studied · videos studied: 63
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: rock step; bend your knees; quick quick slow; 1-2-3; y cierra; y uno dos tres cuatro cinco seis siete ocho; side step; have fun; 5-6-7-8-hold; lets build it up; now put them together; bend the knees
+Cues: rock step; have fun; 1-2-3; bend your knees; quick quick slow; keep your legs bent; engage your glutes; hit each point; just step step steps; keep body in a vertical alignment; one two; just like that
 
 Sources (4): https://en.wikipedia.org/wiki/Garifuna_music; https://www.wikidata.org/wiki/Q1884018; https://es.wikipedia.org/wiki/Música_garífuna; https://ich.unesco.org/en/RL/00001

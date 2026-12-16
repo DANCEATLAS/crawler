@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "merengue",
  "name": "Merengue",
- "state": "listed",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "DO"
@@ -12,7 +12,9 @@
   "name": "Merengue",
   "country": "Dominican Republic",
   "country_code": "DO",
+  "flag_emoji": "🇩🇴",
   "region": "Caribbean",
+  "family": "latin-caribbean",
   "era": "Mid-19th century to present; national symbol under Trujillo",
   "tagline": "The national music and partner dance of the Dominican Republic.",
   "profile": "Merengue is the national music and dance of the Dominican Republic, danced in pairs in a 2/4 rhythm with a steady marching/side-to-side basic step and characteristic hip motion from weight changes. The core conjunto tipico features the diatonic accordion, the tambora (two-headed drum) and the guira (metal scraper) - symbolizing European, African and Taino cultures. Flirtatious gestures accompany the dance; it pervades daily life from celebrations to political campaigning. On 26 November 2005 the DR president decreed a National Merengue Day (UNESCO; English Wikipedia).",
@@ -20,7 +22,9 @@
   "aliases": [
    "merengue dominicano",
    "Dominican merengue",
-   "merengue de orquesta"
+   "merengue de orquesta",
+   "merengue típico",
+   "perico ripiao"
   ],
   "related": [
    "merengue tipico",
@@ -30,7 +34,14 @@
   ],
   "sources": [
    "https://ich.unesco.org/en/RL/music-and-dance-of-the-merengue-in-the-dominican-republic-01162",
-   "https://en.wikipedia.org/wiki/Merengue_music"
+   "https://en.wikipedia.org/wiki/Merengue_music",
+   "https://www.wikidata.org/wiki/Q282131",
+   "https://es.wikipedia.org/wiki/Merengue_(género_musical)",
+   "https://fr.wikipedia.org/wiki/Merengue",
+   "https://pt.wikipedia.org/wiki/Merengue",
+   "https://de.wikipedia.org/wiki/Merengue",
+   "https://ich.unesco.org/en/RL/01162",
+   "https://archive.org/details/ERIC_ED146720"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Merengue_music",
   "wikidata_qid": "Q282131",
@@ -130,6 +141,100 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-16T04:54:21Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Merengue emerged during the middle of the nineteenth century in the rural Cibao Valley of the northern Dominican Republic, particularly around the city of Santiago. Earliest mentions of the form appeared in newspaper articles denouncing a 'lascivious' rural dance that was actively displacing earlier, physically demanding ballroom dances such as the tumba. In its initial folk stages, merengue was played on European stringed instruments such as the bandurria, guitar, tres, or cuatro. When German merchants introduced the diatonic button accordion in the 1880s, trading musical instruments for Dominican tobacco along the north coast, the louder accordion quickly replaced strings. Combined with the indigenous Taíno güira scraper and the African two-headed tambora drum, the conjunto típico was forged, embodying the cultural trifecta of Dominican national identity.\n\nFor decades, Dominican urban elites and moralists rejected the dance. In 1875, President Ulises Francisco Espaillat waged an unsuccessful campaign against merengue, targeting its explicit lyrics and provocative close partnership. Upper-class society looked down upon traditional rural merengue, often labeling it perico ripiao ('ripped parrot'), reputed to be the name of a Santiago brothel where accordion groups performed. The political rise of Rafael Leónidas Trujillo dramatically reversed this status. Taking power in 1930, the dictator adopted merengue as an instrument of state propaganda and punishment against the traditional aristocracy who had shunned him, traveling with accordionists and mandating merengue at high-society balls. Bandleaders like Luis Alberti reshaped the genre for urban ballrooms, scoring 'Compadre Pedro Juan' in 1936 with big-band brass, polished arrangements, and cleaned-up lyrics while preserving the fundamental tambora and güira pulse.\n\nTechnically, merengue is performed as a close partner dance in 2/4 meter where couples traditionally do not release their hold. Partners step on every single beat, shifting weight continuously to produce a fluid, marked hip movement. One foot marks the tempo firmly while the other steps or drags along the floor, generating a compact marching motion. The partners move in circles across the dance floor, employing subtle flirtatious gestures, arm wrappings, and turns while holding hands. Unlike international ballroom adaptations characterized by elaborate pretzelling and open separations, traditional Dominican social dancing preserves intimate proximity, avoiding figures that force partners apart.\n\nMusical arrangements traditionally divide into two distinct parts: an introductory paseo where couples formally promenade across the floor, followed by the hard-driving, syncopated jaleo. In the jaleo, accordion and brass riff aggressively while the tambora delivers the signature quintillo rhythm—a five-hit syncopated burst transitioning across beats—and the güira plays steady driving downbeats and fast syncopations. In the 1960s, bandleaders Johnny Ventura and Félix del Rosario modernized orquesta lineups into energetic combos, while later decades saw typical ensembles driven forward by masters such as Tatico Henríquez, Fefita la Grande, and El Prodigio. Merengue remains woven into Dominican social fabric, marking family celebrations, patronal feasts, and political campaigns across the island and its global diaspora.",
+  "albums": [
+   {
+    "title": "Ojalá que llueva café",
+    "artist": "Juan Luis Guerra 4.40",
+    "year": "1989",
+    "mbid": "c4189280-9403-3827-a1c3-64247b4dd32e",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/c4189280-9403-3827-a1c3-64247b4dd32e",
+    "type": "Album",
+    "source": "https://fr.wikipedia.org/wiki/Merengue",
+    "verified": true
+   },
+   {
+    "title": "Suavemente",
+    "artist": "Elvis Crespo",
+    "year": "1998",
+    "mbid": "e63df37f-8ebe-3f51-9cff-665fd07994ff",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/e63df37f-8ebe-3f51-9cff-665fd07994ff",
+    "type": "Album",
+    "source": "https://fr.wikipedia.org/wiki/Merengue",
+    "verified": true
+   }
+  ],
+  "album_candidates": [
+   {
+    "title": "Compadre Pedro Juan",
+    "artist": "Luis Alberti",
+    "source": "https://en.wikipedia.org/wiki/Merengue_music",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Accord%C3%A9on_diatonique.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Accord%C3%A9on_diatonique.jpg/1280px-Accord%C3%A9on_diatonique.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1960,
+    "height": 1832,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAccord%C3%A9on_diatonique.jpg",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/2006-06-03_Congas1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/2006-06-03_Congas1.JPG/1280px-2006-06-03_Congas1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1989,
+    "height": 2395,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Stephan Czuratis (Jazz-face at de.wikipedia / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A2006-06-03_Congas1.JPG",
+    "description": "Congas"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Merengue_dancing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Merengue_dancing.jpg/1280px-Merengue_dancing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2495,
+    "height": 3743,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "Garry Knight / Wikimedia Commons / CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMerengue_dancing.jpg",
+    "description": "A couple dance to the band Merengada at London's South Bank."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Juan_Luis_Guerra_AC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Juan_Luis_Guerra_AC.jpg/1280px-Juan_Luis_Guerra_AC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2144,
+    "height": 1424,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Acancino / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJuan_Luis_Guerra_AC.jpg",
+    "description": "Juan Luis Guerra, Estadio Olimpico 2012"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Dominican_Republic_Merengue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/73/Dominican_Republic_Merengue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 800,
+    "height": 536,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "https://www.flickr.com/photos/losmocanos / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADominican_Republic_Merengue.jpg",
+    "description": "Dominican Republic Merengue music band. El Prodigio concert."
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -153,11 +258,338 @@
    }
   ],
   "related_slugs": [
-   "merengue-tipico",
    "bachata",
    "pambiche",
    "pripri"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Merengue developed during the mid-19th century in the Cibao Valley around Santiago de los Caballeros in the Dominican Republic. Early press accounts in the 1850s described it as a provocative dance that displaced the older tumba. Originally executed to stringed instruments like the guitar and bandurria, it shifted in the 1880s when German merchants introduced the diatonic accordion in exchange for tobacco. The accordion became the lead voice of rural merengue típico. Despite nineteenth-century bans by politicians such as President Ulises Francisco Espaillat, the dance thrived in rural enclaves before dictator Rafael Trujillo elevated it to the official national music and dance from 1930 onward.",
+   "how_it_is_danced": "Merengue is performed as a partner dance in 2/4 time where dancers take a step on every beat. One foot marks the tempo while the other is dragged or stepped, creating a grounded marching dynamic. As each weight change occurs, a pronounced, natural hip movement is produced. Partners dance closely intertwined; Dominican practice avoids breaking apart, holding that excessive separation and complex pretzel arm figures diminish the dance's physical connection. Partners navigate the floor circularly using flirtatious eye contact and subtle directional shifts.",
+   "music_and_instruments": "Traditional folk merengue, or perico ripiao, is powered by a core trio: the European diatonic accordion, the Taíno güira (a textured metal cylinder scraped with a stiff metal fork), and the African tambora (a two-headed drum held on the lap and played with a stick on one side and a bare hand on the other). The tambora's signature pattern is the quintillo, a five-hit syncopated figure bridging beats. Modern orquesta arrangements introduce piano, electric bass, and brass horn sections (saxophones, trumpets, and trombones).",
+   "costume_and_setting": "Traditional rural settings included open-air countryside parties, brothels such as Perico Ripiao in Santiago's El Hospedaje district, and neighborhood gatherings. Under Trujillo and throughout the twentieth century, merengue moved into elite ballrooms, national festival stages, and urban discotheques. Today it is danced across public squares, social clubs, family homes, and international stages, with participants wearing contemporary social attire or festive Dominican folkloric dress during civic parades.",
+   "occasions_and_meaning": "Merengue serves as the preeminent symbol of Dominican national identity, officially commemorated annually on November 26 as National Merengue Day. It plays an active role in education, family gatherings, community feasts, and political campaigns. Major celebrations include the annual Festival del Merengue held in Santo Domingo every July, alongside regional festivals in Puerto Plata and carnival festivities in La Vega and Santiago.",
+   "notable_figures": "Key historical innovators include early 20th-century composer Francisco 'Ñico' Lora, who popularized accordion merengue; Toño Abreu and Hipólito Martínez (composers of 'Caña Brava'); big-band pioneer Luis Alberti (composer of 'Compadre Pedro Juan'); modern típico innovator Tatico Henríquez; combo pioneers Johnny Ventura and Félix del Rosario; and international contemporary stars including Juan Luis Guerra, Wilfrido Vargas, Milly Quezada, and Elvis Crespo.",
+   "regional_variants": "Primary forms include merengue típico (or perico ripiao), rooted in the Cibao Valley; merengue de orquesta (urban big-band merengue); and merengue de guitarra. Stylistic rhythmic variants include the slower pambiche, recognized by its distinct double-slap tambora pattern. Diasporic and modern fusions include New York urban 'merengue de mambo' (promoted by artists like Omega) and transnational adaptations in Venezuela and Colombia.",
+   "lineage": "Merengue descends from 19th-century Caribbean social dance fusions, sharing potential historical ties with the Cuban upa habanera and rural Dominican mangulina while superseding the older tumba. Through 20th-century urbanization, it branched from rural string and accordion forms into big-band ballroom orquesta styles, combo ensembles, and urban street fusions."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Stand facing partner in closed ballroom hold, knees slightly soft.",
+    "Step on the spot or slightly side-to-side on count 1, shifting full weight to the stepping foot.",
+    "Step on the opposite foot on count 2, shifting weight and allowing natural, alternating hip settle.",
+    "Maintain a steady marching cadence with one foot marking tempo and the other tracking smoothly along the floor.",
+    "Progress the partnership smoothly in circular paths around the floor without breaking frame."
+   ],
+   "rhythm": "2/4 time (also written as 4/4 marching time), with an accent and step on every beat.",
+   "formation": "Couples in closed partner embrace moving circularly around the room.",
+   "level_notes": "Beginners master the continuous weight shift and rhythmic marching on each beat before attempting circular movement or turns."
+  },
+  "claims": [
+   {
+    "text": "Merengue was inscribed on the Representative List of the Intangible Cultural Heritage of Humanity by UNESCO in 2016.",
+    "source": "https://en.wikipedia.org/wiki/Merengue_music"
+   },
+   {
+    "text": "The traditional trio of instruments represents the European, African, and Taíno cultural roots of the Dominican Republic.",
+    "source": "https://en.wikipedia.org/wiki/Merengue_music"
+   },
+   {
+    "text": "The dance is performed in 2/4 time with a tempo ranging from 120 to 180 beats per minute.",
+    "source": "https://de.wikipedia.org/wiki/Merengue"
+   },
+   {
+    "text": "In the footwork, one foot marks the tempo while the other is dragged along the floor.",
+    "source": "https://pt.wikipedia.org/wiki/Merengue"
+   },
+   {
+    "text": "The signature rhythmic figure of traditional merengue is the quintillo on the tambora drum.",
+    "source": "https://en.wikipedia.org/wiki/Merengue_music"
+   },
+   {
+    "text": "In 2005, a presidential decree declared November 26 as National Merengue Day in the Dominican Republic.",
+    "source": "https://ich.unesco.org/en/RL/01162"
+   },
+   {
+    "text": "Dominicans generally incorporate very few turn figures because they separate partners in this sensual dance.",
+    "source": "https://de.wikipedia.org/wiki/Merengue"
+   }
+  ],
+  "citation": {
+   "claims": 8,
+   "supported": 7,
+   "rate": 0.875
+  },
+  "albums": [
+   {
+    "title": "Ojalá que llueva café",
+    "artist": "Juan Luis Guerra 4.40",
+    "year": "1989",
+    "mbid": "c4189280-9403-3827-a1c3-64247b4dd32e",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/c4189280-9403-3827-a1c3-64247b4dd32e",
+    "type": "Album",
+    "source": "https://fr.wikipedia.org/wiki/Merengue",
+    "verified": true
+   },
+   {
+    "title": "Suavemente",
+    "artist": "Elvis Crespo",
+    "year": "1998",
+    "mbid": "e63df37f-8ebe-3f51-9cff-665fd07994ff",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/e63df37f-8ebe-3f51-9cff-665fd07994ff",
+    "type": "Album",
+    "source": "https://fr.wikipedia.org/wiki/Merengue",
+    "verified": true
+   }
+  ],
+  "images": [
+   {
+    "title": "File:Accordéon diatonique.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Accord%C3%A9on_diatonique.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Accord%C3%A9on_diatonique.jpg/1280px-Accord%C3%A9on_diatonique.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1960,
+    "height": 1832,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "",
+    "description": "",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAccord%C3%A9on_diatonique.jpg",
+    "attribution": "Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:2006-06-03 Congas1.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/2006-06-03_Congas1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/2006-06-03_Congas1.JPG/1280px-2006-06-03_Congas1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1989,
+    "height": 2395,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Stephan Czuratis (Jazz-face at de.wikipedia",
+    "description": "Congas",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A2006-06-03_Congas1.JPG",
+    "attribution": "Stephan Czuratis (Jazz-face at de.wikipedia / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Merengue dancing.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Merengue_dancing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Merengue_dancing.jpg/1280px-Merengue_dancing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2495,
+    "height": 3743,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Garry Knight",
+    "description": "A couple dance to the band Merengada at London's South Bank.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMerengue_dancing.jpg",
+    "attribution": "Garry Knight / Wikimedia Commons / CC BY-SA 2.0"
+   },
+   {
+    "title": "File:Juan Luis Guerra AC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Juan_Luis_Guerra_AC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Juan_Luis_Guerra_AC.jpg/1280px-Juan_Luis_Guerra_AC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2144,
+    "height": 1424,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Acancino",
+    "description": "Juan Luis Guerra, Estadio Olimpico 2012",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJuan_Luis_Guerra_AC.jpg",
+    "attribution": "Acancino / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Dominican Republic Merengue.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Dominican_Republic_Merengue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/73/Dominican_Republic_Merengue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 800,
+    "height": 536,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "https://www.flickr.com/photos/losmocanos",
+    "description": "Dominican Republic Merengue music band. El Prodigio concert.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADominican_Republic_Merengue.jpg",
+    "attribution": "https://www.flickr.com/photos/losmocanos / Wikimedia Commons / CC BY 2.0"
+   }
+  ],
+  "gaps": [
+   "Specific historical regional footwork terminology beyond general marching and dragging descriptions is sparsely detailed in standard reference sources."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "120-180 bpm",
+   "meter": "2/4",
+   "rhythm_pattern": "Straight marching pulse on every beat, quintillo five-hit syncopation on tambora, scraping downbeats with 'and-a' subdivisions on güira",
+   "instruments": [
+    "Diatonic accordion",
+    "Tambora (two-headed drum)",
+    "Güira (metal scraper)",
+    "Saxophone",
+    "Bass guitar",
+    "Brass section (trumpet, trombone)",
+    "Piano"
+   ],
+   "vocal_style": "High-energy, playful, conversational call-and-response with décima or copla verses, witty commentary, and rhythmic jaleo vocal shouts",
+   "musical_form": "Two-part structure: a melodic verse section (often preceded by a paseo) transitioning into an up-tempo, improvisational jaleo (mambo) section",
+   "mood_keywords": [
+    "energetic",
+    "infectious",
+    "celebratory",
+    "rhythmic",
+    "driving",
+    "playful"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Compadre Pedro Juan",
+     "artist": "Luis Alberti"
+    },
+    {
+     "title": "Ojalá que llueva Café",
+     "artist": "Juan Luis Guerra"
+    },
+    {
+     "title": "Suavemente",
+     "artist": "Elvis Crespo"
+    },
+    {
+     "title": "Caña Brava",
+     "artist": "Toño Abreu / Hipólito Martínez"
+    }
+   ],
+   "sound_description": "A relentless, driving percussive churn powered by the scraping bite of the metal güira and the woody slap-and-thud of the tambora drum. Piercing, rapid-fire runs of the diatonic accordion or punchy brass horn lines soar overhead, alternating between lyrical couplets and hard-driving call-and-response syncopations."
+  },
+  "movement_profile": {
+   "posture": "Upright yet relaxed, with soft knees allowing natural pelvic articulation; partners held closely intertwined in closed position.",
+   "footwork": "One foot marks the beat while the other steps or drags along the floor, executing one step per beat with continuous weight shifts.",
+   "arms_and_hands": "Closed ballroom framing with lead's right hand on follower's back and clasped hands held stable; arm turns remain compact without forcing distance.",
+   "hips_and_torso": "Marked, alternating hip motion directly resulting from natural bending and straightening of the knees on each weight change.",
+   "formation_and_space": "Couples navigating circular travel around the social floor.",
+   "partnering": "Continuous close partner hold ('el hombre y la mujer no se sueltan nunca'), moving as a single coordinated unit.",
+   "tempo_feel": "Brisk, grounded, unhurried upper body contrasting with fast, marching footwork.",
+   "signature_moves": [
+    {
+     "name": "Paso básico (Basic March)",
+     "description": "Continuous weight transfers on every beat (1-2) with a dragging or stepping foot, producing natural lateral hip drop."
+    },
+    {
+     "name": "Paseo (Promenade)",
+     "description": "A stately, relaxed promenade walk performed during the introductory musical phrase."
+    },
+    {
+     "name": "Lady's Turn / Vuelta cerrada",
+     "description": "A synchronized rotational turn for the follower executed over multiple counts while retaining partner hand contact."
+    }
+   ],
+   "levels_and_jumps": "Strictly grounded social floor dance; no aerials, acrobatics, or jumping.",
+   "difficulty": "beginner",
+   "what_to_avoid": "Avoid exaggerated forced hip wiggling disconnected from knee action; avoid breaking apart into loose open figures that disconnect the couple."
+  },
+  "episode_brief": {
+   "title_hook": "The Forbidden Pulse of the Cibao",
+   "logline": "From scandalous 19th-century brothels to the glittering ballrooms of a dictator, merengue captured the soul of the Dominican Republic through three iconic instruments and a two-step march.",
+   "beats": [
+    "Santiago de los Caballeros, 1880: German traders exchange button accordions for tobacco leaves, forever transforming Dominican rural sound.",
+    "The El Hospedaje district: Rural peasants congregate at Perico Ripiao brothels, dancing the syncopated rhythm as moralists cry scandal.",
+    "1930: Dictator Rafael Trujillo enters power, hoisting rural accordion players onto his campaign trucks and forcing high society to dance the people's music.",
+    "1936: Luis Alberti orchestrates 'Compadre Pedro Juan', creating a sophisticated big-band sound that swept ballrooms from Ciudad Trujillo to New York.",
+    "Santo Domingo, Malecón: Modern couples dance along the Caribbean waterfront, moving in seamless circles to the unstoppable pulse of tambora and güira."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Level 1: The March and Hip Settle",
+     "goal": "Master the fundamental marching weight shift in 2/4 time with relaxed knee flexion.",
+     "drills": [
+      "March in place counting 1-2, 1-2, placing full weight onto the ball and flat of each foot.",
+      "Soft knee drill: isolate dropping the hip on the straight leg as the opposite knee bends.",
+      "March smoothly side to side across 8 counts, dragging the trailing foot lightly."
+     ]
+    },
+    {
+     "level": "Level 2: The Partner Hold and Floor Navigation",
+     "goal": "Establish a closed embrace and navigate circular tracks across the floor.",
+     "drills": [
+      "Connect in closed dance frame, synchronizing basic weight shifts together.",
+      "Rotate the partnership slowly clockwise across 8 beats using small stepping increments.",
+      "Execute a promenade paseo walk forward and backward in tandem."
+     ]
+    },
+    {
+     "level": "Level 3: Jaleo Acceleration and Turns",
+     "goal": "Maintain rhythm during up-tempo musical shifts and execute gentle closed turns.",
+     "drills": [
+      "Accelerate marching tempo to match the double-time feel of the tambora quintillo.",
+      "Lead the partner through a gentle four-count underarm turn without dropping contact.",
+      "Transition seamlessly between straight basic march and circular turns during the jaleo."
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Close-up of the metal güira being scraped vigorously with a wire brush.",
+    "A weathered tambora drum held horizontally on the lap, struck alternately by bare palm and wooden stick.",
+    "Couples moving cheek-to-cheek in tight circular trajectories on a polished wooden floor.",
+    "Historic archival photographs of Rafael Trujillo presiding over festive ballroom dances."
+   ],
+   "instructor_persona": "An energetic, warm Dominican dance master from Santiago who emphasizes earthy connection, effortless knee action, and joyful musicality over rigid choreography.",
+   "music_cue": "Luis Alberti's 'Compadre Pedro Juan' transitioning into a blistering live típico jaleo by El Prodigio."
+  },
+  "connections": [
+   {
+    "name": "Pambiche",
+    "relation": "variant",
+    "note": "A slower, syncopated offshoot of merengue characterized by a distinct double-slap rhythm on the tambora."
+   },
+   {
+    "name": "Mangulina",
+    "relation": "influence",
+    "note": "A traditional 6/8 Dominican folk dance rhythm played by traditional merengue ensembles."
+   },
+   {
+    "name": "Tumba",
+    "relation": "parent",
+    "note": "The older, elaborate 19th-century ballroom dance displaced across the Dominican Republic by the simpler, popular merengue."
+   },
+   {
+    "name": "Bachata",
+    "relation": "same_region",
+    "note": "Dominican guitar-based partner dance sharing social dance floors and cultural heritage nationwide."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform alternating seated foot stamps or taps on beats 1 and 2, gently swaying the shoulders and ribcage to emulate the hip drop.",
+    "standing_version": "Execute a gentle stationary march with hands resting lightly on a partner or stable barre, keeping steps low and grounded.",
+    "tempo_and_range": "Perform to moderate or slower pambiche tempos (110-120 bpm) with small steps.",
+    "counts": "Steady 1-2, 1-2 marching count.",
+    "avoid": [
+     "Rapid pivoting turns",
+     "Deep knee bending",
+     "Sudden directional changes"
+    ]
+   },
+   "children": {
+    "game_version": "The Soldier March Game: Children march in pairs like playful soldiers to the 1-2 beat of the tambora, freezing when the accordion stops.",
+    "duration_minutes": "20",
+    "counts": "Count aloud 'Left, Right, Left, Right' on beats 1 and 2.",
+    "avoid": [
+     "Rigid close partner holds",
+     "Complicated arm wraps",
+     "Long sustained sessions without play breaks"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-16T04:54:21Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 15,
+  "of": 15,
+  "via": {
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -327,6 +759,18 @@
    }
   }
  ],
- "fingerprint": "82aab705b130591b",
- "updated": "2026-11-29"
+ "episodes": {
+  "status": "complete",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 0,
+  "runtime_min": 50,
+  "polished": false,
+  "languages": [
+   "es"
+  ],
+  "file": "episodes/merengue.json"
+ },
+ "fingerprint": "591c3996c940b480",
+ "updated": "2026-12-16"
 }

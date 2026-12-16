@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 1,
-  "one_witness": 4,
-  "missing": 24
+  "one_witness": 9,
+  "missing": 19
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -30,7 +30,11 @@
    ]
   },
   "described": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "A high-energy electronic urban sound defined by sharp, syncopated drum machine beats, synthetic basslines, and punchy, repetitive Portuguese vocal refrains typical of Recife brega funk.",
+   "witnesses": [
+    "the dance's research"
+   ]
   }
  },
  "time": {
@@ -50,7 +54,11 @@
    "say_otherwise": 0
   },
   "rhythm_cell": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "Syncopated electronic brega funk beat",
+   "witnesses": [
+    "the dance's research"
+   ]
   },
   "rhythm_as_a_grid": {
    "state": "missing"
@@ -88,10 +96,24 @@
  },
  "sound": {
   "instruments": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    "Synthesizer",
+    "Electronic percussion",
+    "Drum machine",
+    "Vocals"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
   },
   "voice": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "Rhythmic vocal delivery and call-and-response hooks typical of brega funk",
+   "witnesses": [
+    "the dance's research"
+   ]
   },
   "key_and_mode": {
    "state": "missing"
@@ -105,7 +127,11 @@
  },
  "form": {
   "form": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "Verse-chorus structure driven by looping electronic beats and vocal refrains",
+   "witnesses": [
+    "the dance's research"
+   ]
   },
   "length": {
    "state": "missing"
@@ -180,5 +206,5 @@
   "the_tradition_is_named": "Brazil, South America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-16"
 }

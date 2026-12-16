@@ -20,10 +20,484 @@
    "outside_the_stretch": 0,
    "limits": "This stretch does not show the actual exercises or the specific techniques used to teach movement.",
    "on": "2026-12-16"
+  },
+  {
+   "start": 0,
+   "end": 600,
+   "status": "read",
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 3,
+   "outside_the_stretch": 0,
+   "limits": "This stretch discusses the expanding role and value of movement directors in theatre and storytelling rather than teaching specific dance techniques or steps.",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "invented",
+    "said elsewhere"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-16"
+  },
+  {
+   "start": 600,
+   "end": 1200,
+   "status": "read",
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 10,
+   "outside_the_stretch": 0,
+   "limits": "The stretch discusses the philosophy of collaboration and adapting to actors' needs rather than demonstrating step-by-step dance instruction techniques.",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "invented",
+    "said elsewhere"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-16"
+  },
+  {
+   "start": 1200,
+   "end": 1800,
+   "status": "read",
+   "reader": "gemini-3.1-flash-lite",
+   "proposed": 9,
+   "outside_the_stretch": 0,
+   "limits": "The stretch does not show the actual process of teaching a specific dance sequence or the step-by-step correction of a movement.",
+   "checker": "gemini-3.5-flash-lite",
+   "controls": [
+    "invented",
+    "said elsewhere"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-16"
+  },
+  {
+   "start": 1800,
+   "end": 2400,
+   "status": "read",
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 4,
+   "outside_the_stretch": 0,
+   "limits": "This stretch discusses the philosophy and approaches of movement direction in conversation rather than demonstrating actual physical exercises in a studio.",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "invented",
+    "said elsewhere"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-16"
+  },
+  {
+   "start": 2400,
+   "end": 3000,
+   "status": "read",
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 2,
+   "outside_the_stretch": 0,
+   "limits": "This stretch discusses the professional status, credits, and working conditions of movement directors rather than specific physical techniques of teaching movement.",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "said elsewhere",
+    "invented"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-16"
+  },
+  {
+   "start": 3000,
+   "end": 3600,
+   "status": "read",
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 1,
+   "outside_the_stretch": 0,
+   "limits": "This stretch discusses the future aspirations and career recognition of movement directors rather than physical teaching methods or exercises.",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "invented",
+    "said elsewhere"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-16"
+  },
+  {
+   "start": 3600,
+   "end": 4200,
+   "status": "read",
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 0,
+   "outside_the_stretch": 0,
+   "limits": "This stretch of the panel discussion does not show any movement exercises being taught or demonstrated; it is a conversational exchange about career viability, burnout, and financial pressures in movement direction.",
+   "on": "2026-12-16"
   }
  ],
- "moves": [],
+ "moves": [
+  {
+   "t": "4:18",
+   "who": "Shelley Maxwell",
+   "kind": "other",
+   "says": "Making theatre is a human process involving a team where the movement director helps shape the storytelling alongside other disciplines.",
+   "cue": "",
+   "case": "",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "7:55",
+   "who": "Polly Bennett",
+   "kind": "other",
+   "says": "Actors are physical beings who need awareness brought to their bodies because daily life and technology make them spend less time physically expressing feelings.",
+   "cue": "",
+   "case": "Shakespeare",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "9:16",
+   "who": "Yukiko Masui",
+   "kind": "other",
+   "says": "Physicality and emotion can be understood and communicated across language barriers without knowing the words.",
+   "cue": "",
+   "case": "",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "12:51",
+   "who": "",
+   "kind": "the_reason",
+   "says": "People react physically to rhythm and music automatically in daily life, such as bobbing to a beat or moving while showering.",
+   "cue": "bobber rock",
+   "case": "",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "13:13",
+   "who": "",
+   "kind": "where_it_starts",
+   "says": "Movement must stem from emotional and physical reality within the body rather than just reciting text on stage.",
+   "cue": "",
+   "case": "",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "14:14",
+   "who": "",
+   "kind": "the_reason",
+   "says": "Larger productions like Bohemian Rhapsody require a greater physical investment, making the movement work more evident.",
+   "cue": "",
+   "case": "Bohemian Rhapsody",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "14:38",
+   "who": "",
+   "kind": "order_of_work",
+   "says": "Everyone's practice is unique because it incorporates their personal history, upbringing, and cultural dance background.",
+   "cue": "",
+   "case": "",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "15:26",
+   "who": "",
+   "kind": "order_of_work",
+   "says": "The approach to a room is guided by the director's mood board, the actors, and their jump-off points.",
+   "cue": "",
+   "case": "",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "17:30",
+   "who": "",
+   "kind": "no_dance_background",
+   "says": "To be involved in movement work, one must be curious, hugely curious, and spontaneous.",
+   "cue": "be curious",
+   "case": "",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "17:48",
+   "who": "",
+   "kind": "order_of_work",
+   "says": "Connecting with people very quickly is essential, especially when working under tight time constraints in TV and film.",
+   "cue": "",
+   "case": "",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "18:43",
+   "who": "",
+   "kind": "practice",
+   "says": "Childhood ballet training provides lasting discipline, such as turning up on time and warming up before the warm-up.",
+   "cue": "",
+   "case": "",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "19:08",
+   "who": "",
+   "kind": "correcting",
+   "says": "Actors and dancers are promoted based on who they are rather than how perfect their technique is.",
+   "cue": "",
+   "case": "",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "19:38",
+   "who": "",
+   "kind": "no_dance_background",
+   "says": "Approaching unfamiliar actors with high energy and enthusiasm helps break the ice and creates a joyful, connected environment.",
+   "cue": "bad bad bad",
+   "case": "",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "21:13",
+   "who": "",
+   "kind": "other",
+   "says": "The approach to teaching movement is responsive to the environment and the specific needs of the performer.",
+   "cue": "",
+   "case": "",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "22:45",
+   "who": "",
+   "kind": "other",
+   "says": "The role of a movement director is to offer tools that allow performers to expand their movement vocabulary.",
+   "cue": "",
+   "case": "",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "23:15",
+   "who": "",
+   "kind": "no_dance_background",
+   "says": "To help performers get out of their comfort zone and find a groove, start with physical warm-ups using music.",
+   "cue": "shoulder roll",
+   "case": "",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "24:20",
+   "who": "",
+   "kind": "other",
+   "says": "Use different rhythms to change the quality of a movement, such as impact versus continuous flow.",
+   "cue": "",
+   "case": "",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "26:05",
+   "who": "",
+   "kind": "studying_the_mover",
+   "says": "Observe how people sit and move in a room to understand their natural movement patterns.",
+   "cue": "",
+   "case": "",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "26:30",
+   "who": "",
+   "kind": "the_reason",
+   "says": "Incorporate a character's past experiences, such as being a boxer, into their movement to make it authentic.",
+   "cue": "",
+   "case": "Freddy Mercury",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "27:10",
+   "who": "",
+   "kind": "studying_the_mover",
+   "says": "Observe performers during warm-ups to identify who is overdoing it or not fully engaging with the space.",
+   "cue": "",
+   "case": "",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "28:10",
+   "who": "",
+   "kind": "image_or_cue",
+   "says": "Give performers a specific emotional context, such as having lost a child, to inform their physical gestures.",
+   "cue": "",
+   "case": "",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "28:55",
+   "who": "",
+   "kind": "the_reason",
+   "says": "Use specific, small details about a character's recent actions, like having had three coffees, to change their physical state.",
+   "cue": "",
+   "case": "",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "34:43",
+   "who": "",
+   "kind": "no_dance_background",
+   "says": "When teaching performers with no dance training, let go of needing to learn traditional steps like waltz and instead build availability and imagination.",
+   "cue": "I need to go and learn how to waltz",
+   "case": "",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 1800
+  },
+  {
+   "t": "36:27",
+   "who": "",
+   "kind": "order_of_work",
+   "says": "Prioritize availability, access, and imagination in the first session before teaching any specific steps.",
+   "cue": "",
+   "case": "",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 1800
+  },
+  {
+   "t": "37:22",
+   "who": "",
+   "kind": "image_or_cue",
+   "says": "Myth-bust the idea that every choreographic process has a single correct technique by exploring different ways to move from scratch.",
+   "cue": "myth-busting that every process can be so different",
+   "case": "",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 1800
+  },
+  {
+   "t": "38:11",
+   "who": "",
+   "kind": "exact_and_free",
+   "says": "Help actors find their own language through intention, physical points, or tension rather than forcing a rigid technique.",
+   "cue": "is it from intention point or is it from physical point",
+   "case": "",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 1800
+  },
+  {
+   "t": "47:48",
+   "who": "Tash Javan",
+   "kind": "other",
+   "says": "We need to vocalize and organize during production meetings to ensure movement departments are not skipped or left out of the planning process.",
+   "cue": "",
+   "case": "",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 2400
+  },
+  {
+   "t": "48:43",
+   "who": "Tash Javan",
+   "kind": "other",
+   "says": "We must continually speak up about movement even in rehearsal spaces where it might otherwise be overlooked or omitted from reports.",
+   "cue": "",
+   "case": "",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 2400
+  },
+  {
+   "t": "57:48",
+   "who": "",
+   "kind": "no_dance_background",
+   "says": "People without a dance background can enter the field through curiosity, an open mind, and a love for movement rather than formal training.",
+   "cue": "",
+   "case": "",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 3000
+  }
+ ],
  "tries": {
   "0": 0
- }
+ },
+ "read_to": 4200,
+ "speakers": [
+  {
+   "name": "Stella Kanu",
+   "role": "host"
+  },
+  {
+   "name": "Shelley Maxwell",
+   "role": "movement director"
+  },
+  {
+   "name": "Polly Bennett",
+   "role": "movement director"
+  },
+  {
+   "name": "Yukiko Masui",
+   "role": "movement director"
+  },
+  {
+   "name": "Jane Gibson",
+   "role": "movement director"
+  },
+  {
+   "name": "Tash Javan",
+   "role": "movement director"
+  }
+ ],
+ "people_of_the_craft": [
+  "Shelley Maxwell",
+  "Polly Bennett",
+  "Yukiko Masui",
+  "Jane Gibson",
+  "Chela De Jaye",
+  "Claude Chagrin",
+  "Tash Javan"
+ ]
 }

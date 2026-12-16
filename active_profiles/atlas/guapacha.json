@@ -1,13 +1,76 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "Not derivable yet.",
+        "duration_minutes": "Not derivable yet.",
+        "game_version": "Not derivable yet."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "Not derivable yet.",
+        "seated_version": "Not derivable yet.",
+        "standing_version": "Not derivable yet.",
+        "tempo_and_range": "Not derivable yet."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Basic hand positions (changed positions 1, 2, 3) only.",
+      "difficulty": "intermediate",
+      "footwork": "Syncopated footwork based on Cha-Cha-Cha.",
+      "formation_and_space": "Couples formation; maximum 4 bars without hand connection.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Lifts are not permitted.",
+      "partnering": "Standard ballroom connection.",
+      "posture": "Standard ballroom posture.",
+      "signature_moves": [
+        {
+          "description": "A figure performed with Guapacha timing in C class.",
+          "name": "Fan"
+        },
+        {
+          "description": "A figure performed with Guapacha timing in C class.",
+          "name": "Turkish Towel"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "Lifts, non-basic hand positions, and dancing without hand connection for more than 4 bars."
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Close Basic (D class)",
+        "Check (D class)",
+        "Time Step (C class)",
+        "Fan (C class)",
+        "Turkish Towel (C class)",
+        "Cross Basic (C class)"
+      ],
+      "formation": "Couples in ballroom hold.",
+      "level_notes": "D class for beginners/intermediate; C class for intermediate.",
+      "rhythm": "Syncopated timing applied to Cha-Cha-Cha."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "597a95aa9fb1412b5ea2cbe34ca324b4f437c3c53272389b87b3eb239265b30f",
+  "fingerprint": "4c93226773e0a5844a6c676ab76d6a4409c724a5a821ac88e2627c7d4620de35",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +78,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
       "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What is the specific rhythmic count of 'Guapacha timing' compared to standard Cha-Cha-Cha? Evidence needed: Dance syllabus manuals for WDSF or DSFR."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +107,18 @@
   ],
   "music_options": [],
   "name": "Guapacha",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "0782d1f3833eb570",
+      "next_evidence": "Dance syllabus manuals for WDSF or DSFR.",
+      "question": "What is the specific rhythmic count of 'Guapacha timing' compared to standard Cha-Cha-Cha?",
+      "source": "https://en.wikipedia.org/wiki/Vivat_Russia!",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate teaching instructions for the syncopation."
+    }
+  ],
+  "research_file": "research_results/guapacha.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +129,8 @@
   },
   "slug": "guapacha",
   "sources": [
-    "https://cubamusicweek.org/databases/genres/",
-    "https://en.wikibooks.org/wiki/International_Latin_Technique/Cha_Cha_Cha"
+    "https://en.wikipedia.org/wiki/Vivat_Russia!",
+    "https://www.wikidata.org/wiki/Q4110506"
   ],
   "state": "researching",
   "video_evidence": []

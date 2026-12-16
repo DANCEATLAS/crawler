@@ -33,6 +33,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Kachchhi_Ghodi_dance",
   "wikidata_qid": "Q19800918",
   "unesco": false,
+  "hero_video_youtube_id": "dKvnOzu_xwA",
+  "video_stack": [
+   {
+    "youtube_id": "dKvnOzu_xwA",
+    "role": "hero",
+    "title": "kachhi ghodi dance//कच्छी घोड़ी शानदार डांस/Rajasthani Kacchi Ghodi Dance",
+    "channel": "BALAJI DHAKA PHOTO STUDIO",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -70,6 +80,12 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-16T05:59:46Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "poikkaal-kuthirai-aattam"
   ]
@@ -285,7 +301,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 10,
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -301,10 +317,6 @@
     "label": "tempo, meter or the teacher's count"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
@@ -315,11 +327,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 8,
+  "gaps": 7,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/kachchhi-ghodi-dance.json"
  },
- "fingerprint": "6b7934750547e2f7",
- "updated": "2026-12-02"
+ "fingerprint": "d627dce5e85d3869",
+ "updated": "2026-12-16"
 }

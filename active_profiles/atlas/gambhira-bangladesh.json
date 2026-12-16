@@ -1,0 +1,151 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Two performers personifying a man and his maternal grandfather dancing and discussing social issues together.",
+          "source": "https://en.wikipedia.org/wiki/Gombhira"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Two performers in open community space interacting directly with spectators",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Duet interaction personifying a man and his maternal grandfather",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Two performers actively converse and dance in tandem to debate social issues.",
+          "name": "Intergenerational Dialogue Duet"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "Avoid flattening the dialogue into mere dance without comedic character engagement and social critique."
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "satirical",
+        "comedic",
+        "humorous",
+        "critical"
+      ],
+      "musical_form": "Comedic folk song dialogue",
+      "reference_recordings": [],
+      "rhythm_pattern": "Distinctive folk rhythm paired with dialogue",
+      "sound_description": "A folk song rhythm accompanying sharp vocal banter and comedic dialogue aimed at social commentary.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Satirical sung verse and spoken dialogue"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Face performance partner in grandfather-grandson character stance",
+        "Step in cadence with distinctive dialogue rhythm",
+        "Gesture emphatically toward audience and partner during satirical delivery"
+      ],
+      "formation": "Two performers facing each other and the audience",
+      "level_notes": "Requires ability to maintain spoken satirical dialogue while sustaining rhythmic footwork and character posture.",
+      "rhythm": "Distinctive folk rhythm supporting comedic dialogue"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "11bdb0eb75f62e6162dd218b73e94f674c248e2833d6b498de77b9c4e31b1c36",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, prerequisites",
+      "Investigate: What traditional musical instruments supply the distinctive rhythm during modern and festival performances? Evidence needed: Ethnomusicological catalogues of Bengali folk instruments used in Rajshahi and Malda districts."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific movement patterns, steps, and bodily gestures accompany the grandfather and grandson dialogue during live Gambhira performances? Evidence needed: Field video recordings or choreography documentation of Chapai Nawabganj and Malda troupes."
+    ]
+  },
+  "id": "atlas:gambhira-bangladesh",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Gambhira",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "d6e27a4993283f1d",
+      "next_evidence": "Field video recordings or choreography documentation of Chapai Nawabganj and Malda troupes.",
+      "question": "What specific movement patterns, steps, and bodily gestures accompany the grandfather and grandson dialogue during live Gambhira performances?",
+      "source": "https://en.wikipedia.org/wiki/Gombhira",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement profiles require precise footwork and posture to support instruction and physical modeling."
+    },
+    {
+      "domain": "research",
+      "id": "d6fd607e4172ebb4",
+      "next_evidence": "Ethnomusicological catalogues of Bengali folk instruments used in Rajshahi and Malda districts.",
+      "question": "What traditional musical instruments supply the distinctive rhythm during modern and festival performances?",
+      "source": "https://en.wikipedia.org/wiki/Gombhira",
+      "status": "candidate_unreviewed",
+      "why_needed": "A full music profile requires exact instrument inventories and meter to guide acoustic reconstruction."
+    }
+  ],
+  "research_file": "research_results/gambhira-bangladesh.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "gambhira-bangladesh",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gombhira",
+    "https://www.wikidata.org/wiki/Q5581134"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

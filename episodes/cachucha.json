@@ -2,7 +2,7 @@
  "slug": "cachucha",
  "name": "Cachucha",
  "pack_version": "e2",
- "built_at": "2026-12-15T07:52:14Z",
+ "built_at": "2026-12-16T07:15:26Z",
  "researched_at": "2026-12-15T07:17:59Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -95,7 +95,7 @@
      "Today it is a revived tradition."
     ],
     "on_screen": [
-     "Footage — MISSING (use images)"
+     "Footage: The Cachucha (from the 1836 Coralli/Gide ballet “Le Diable boiteux”), as danced by Fanny Elssler, Paris, 1836 (https://archive.org/details/the-cachucha-as-danced-by-fanny-elssler-paris-1836)"
     ],
     "music": "underscore"
    },
@@ -745,7 +745,15 @@
     "description": "Collection privée"
    }
   ],
-  "footage": [],
+  "footage": [
+   {
+    "title": "The Cachucha (from the 1836 Coralli/Gide ballet “Le Diable boiteux”), as danced by Fanny Elssler, Paris, 1836",
+    "url": "https://archive.org/details/the-cachucha-as-danced-by-fanny-elssler-paris-1836",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
   "motifs": [
    "Castanets striking in close-up rhythm",
    "Archival lithographs of Fanny Elssler in costume",
@@ -765,28 +773,28 @@
   ]
  },
  "teaching_formula": {
-  "source": "58 tutorial(s) of the classical-court family studied",
-  "videos_studied": 58,
+  "source": "60 tutorial(s) of the classical-court family studied",
+  "videos_studied": 60,
   "counting": "1-2-3, 2-2-3 (three counts a bar)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
-   "views used by most teachers: front, back, side",
+   "views used by most teachers: front, side, back",
    "tempo progression: slow → half → full",
    "repetitions per step: about 4"
   ],
   "cues": [
-   "one two",
-   "sindhet",
    "shoulders down",
-   "1",
-   "2",
-   "3",
-   "4",
-   "5",
-   "6",
+   "sindhet",
+   "one two",
+   "1 2 3 start",
+   "grab some space",
+   "start with a nice tandu devant",
+   "rise onto the ball of the foot",
+   "straighten both legs",
+   "slide the right foot along",
+   "come down into first position",
    "left foot forward",
-   "left foot back",
-   "bend both of your knees"
+   "left foot back"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -806,7 +814,6 @@
   "a verified recording to listen to",
   "the hero video's vision check",
   "licensed images (3 needed)",
-  "licensed reference footage",
   "the costume & setting section",
   "what to avoid / common mistakes"
  ],
@@ -824,6 +831,6 @@
  "claims_verified": 15,
  "claims": 15,
  "polished": false,
- "input_fingerprint": "fe0abfd12825c6f31c62bc2bb13a4d8a588fc1b400721c572dd7f79fa5d7506d",
+ "input_fingerprint": "b4562674f504b900ea217ae8bc4863b1f3ed34bd9057427ffc0abb61e2f4ac39",
  "hero_checked": null
 }

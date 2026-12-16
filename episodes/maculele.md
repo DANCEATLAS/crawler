@@ -1,8 +1,8 @@
 # Maculelê — episode pack
 
-*Status: draft · built 2026-12-15 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A capoeira practitioner with knowledge of Bahian folklore
@@ -29,7 +29,7 @@ MUSIC: underscore
 NARRATION: It serves as a symbolic reenactment of tribal combat and a tribute to ancestors.
 NARRATION: It is performed at capoeira baptisms, festivals, and public gatherings.
 NARRATION: Today it is a living tradition.
-ON SCREEN: Footage — MISSING (use images)
+ON SCREEN: Footage: Dance and Be Fit: Brazilian Body with Kimberly Miguel Mullen (2008) [DVD] (https://archive.org/details/ACACIA_BRAZILIAN_BODY)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
@@ -315,7 +315,7 @@ Care: every element traceable to the costume notes or a licensed image; nothing 
 
 Hero video: {'youtube_id': '-mw5X0vCAFU', 'checked_by_vision_model': True, 'title': 'Maculele Capoeira Dance'}
 Images: 2 licensed — Turismo Bahia / Wikimedia Commons / CC BY-SA 2.0 (CC BY-SA 2.0); Alper Çuğun / Wikimedia Commons / CC BY 2.0 (CC BY 2.0)
-Footage: MISSING
+Footage: Dance and Be Fit: Brazilian Body with Kimberly Miguel Mullen (2008) [DVD] — https://archive.org/details/ACACIA_BRAZILIAN_BODY
 Motifs: Sisal skirts, Wooden sticks (grimas), Atabaque drums
 Costume notes: Traditionally, performers wear skirts made of dried sisal or grass, often shirtless with body paint. Modern groups sometimes wear standard capoeira uniforms, though traditionalists argue this risks losing cultural identity.
 
@@ -323,9 +323,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 71 tutorial(s) of the ritual-sacred family studied · videos studied: 71
+Source: 73 tutorial(s) of the ritual-sacred family studied · videos studied: 73
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: deong-ttakki-deongtta-eolssu; uno dos; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop
+Cues: deong-ttakki-deongtta-eolssu; 1-2-3-4; uno dos; dong-gi-dong; dong-dong-dong; dong-ta-dong; loosen those hips; connect with the earth; knees have to be bent; arms and your hands are free; satu dua tiga empat; always smile
 
 Sources (6): https://en.wikipedia.org/wiki/Maculel%C3%AA_(stick_dance); https://www.wikidata.org/wiki/Q476719; https://pt.wikipedia.org/wiki/Maculelê; https://es.wikipedia.org/wiki/Maculelé; https://fr.wikipedia.org/wiki/Maculelê; https://de.wikipedia.org/wiki/Maculelê

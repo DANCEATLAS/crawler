@@ -1,8 +1,8 @@
 # Horos Tis Nifis or Lipothimarikos — episode pack
 
-*Status: draft · built 2026-12-15 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; notable figures; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A seasoned wedding musician or an older male relative who emphasizes the humor and 'acting' over technical perfection.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Groom Who Faints Like a Bride
 NARRATION: This is Horos Tis Nifis or Lipothimarikos.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (18y9q1bgnM0)
 ON SCREEN: Title card: Horos Tis Nifis or Lipothimarikos · Greece · not described in sources
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: The dance begins with all participants performing the Syrto Sta Dio, 
 NARRATION: The group moves in a line or circle.
 NARRATION: When the music shifts to a free melody, the leader separates his movement from the group to mimic fainting.
 NARRATION: Watch for The Faint, The Revival.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (18y9q1bgnM0)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: A line or circle that breaks its flow to surround a central fallen figure.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -322,7 +322,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': '18y9q1bgnM0', 'checked_by_vision_model': True, 'title': 'ΓΑΙΤΑΝΑΚΙ ΓΡΑΜΜΕΝΙΤΣΑΣ 2023  Ο χορός της Νύφης (Λιποθυμιάρικος)'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Splashing water droplets in slow motion, The contrast between the dark suits of the men and the white floor, The circular motion of the group breaking into a chaotic cluster
@@ -332,9 +332,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 326 tutorial(s) of the folk-circle family studied · videos studied: 326
+Source: 339 tutorial(s) of the folk-circle family studied · videos studied: 339
 Counting: count the Alternates between 2/4 (Syrto Sta Dio) and unmetered free melody bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; hop back; 1 2 3 4 5 6; let's go; putar; un dos tres; hajmo zajedno; don't forget to breathe
+Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; let's go; step kick step kick; putar; hop back; un dos tres; 1 2 3 4 5 6; step together step
 
 Sources (2): https://en.wikipedia.org/wiki/Lipothymiarikos; https://www.wikidata.org/wiki/Q16984880

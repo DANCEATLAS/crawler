@@ -1,8 +1,8 @@
 # Soca — episode pack
 
-*Status: draft · built 2026-12-15 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** Energetic, knowledgeable, and rhythm-focused.
@@ -134,11 +134,11 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: start out too fast
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated hip circles and torso rotations. · For children: Rhythmic hip-movement dance game.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated hip circles and torso rotations. · For children: Rhythmic hip-movement dance game. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -200,11 +200,11 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: start out too fast
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated hip circles and torso rotations. · For children: Rhythmic hip-movement dance game.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated hip circles and torso rotations. · For children: Rhythmic hip-movement dance game. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -266,11 +266,11 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: start out too fast
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated hip circles and torso rotations. · For children: Rhythmic hip-movement dance game.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated hip circles and torso rotations. · For children: Rhythmic hip-movement dance game. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -312,9 +312,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 5-6-7-8
 Demonstration: views used by most teachers: front, mirror; tempo progression: full
-Cues: wine; oil it; pick your position; wining up your waist; jump on it
+Cues: have fun; breathe when you need to; make it bigger with more hands; wine; oil it; pick your position; wining up your waist; jump on it
+Common mistakes the studied teachers name: start out too fast
 
 Sources (6): https://en.wikipedia.org/wiki/Soca_music; https://www.wikidata.org/wiki/Q1051735; https://es.wikipedia.org/wiki/Soca; https://fr.wikipedia.org/wiki/Soca; https://pt.wikipedia.org/wiki/Soca; https://de.wikipedia.org/wiki/Soca_(Musikrichtung)

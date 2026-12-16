@@ -1,8 +1,8 @@
 # Jeni Jol — episode pack
 
-*Status: draft · built 2026-12-15 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A respected elder from the Skopje Romani community who emphasizes grace and the 'feeling' of the music.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The New Road of Skopje
 NARRATION: This is Jeni Jol. 19th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (6tFqkzqHZxA)
 ON SCREEN: Title card: Jeni Jol · North Macedonia · 19th century to present
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: The dance is performed by women in a curved line, holding hands and m
 NARRATION: It follows a 2/4 meter with a walking rhythm.
 NARRATION: The core technique involves sensuous hip tilts that accompany a step pattern spanning six measures.
 NARRATION: Watch for Hip Tilt.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (6tFqkzqHZxA)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Curved line moving to the dancer's right
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -323,7 +323,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: While specific garments are not detailed in the sources, the dance is a folk tradition of the Skopje region, typically performed in communal settings where Romani brass music is played.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': '6tFqkzqHZxA', 'checked_by_vision_model': True, 'title': 'Üsküp Yeni Yol Derneği Halk Oyunları Ekibi Makedonya Oyunları КУД Јени Јол'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Brass instruments gleaming in the sun, The rhythmic swaying of long skirts, The curved line of hands joined together
@@ -333,9 +333,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 326 tutorial(s) of the folk-circle family studied · videos studied: 326
+Source: 339 tutorial(s) of the folk-circle family studied · videos studied: 339
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; hop back; 1 2 3 4 5 6; let's go; putar; un dos tres; hajmo zajedno; don't forget to breathe
+Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; let's go; step kick step kick; putar; hop back; un dos tres; 1 2 3 4 5 6; step together step
 
 Sources (3): https://en.wikipedia.org/wiki/Jeni_Jol; https://www.wikidata.org/wiki/Q6177458; https://pt.wikipedia.org/wiki/Jeni_Jol

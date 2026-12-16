@@ -35,6 +35,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Jeni_Jol",
   "wikidata_qid": "Q6177458",
   "unesco": false,
+  "hero_video_youtube_id": "6tFqkzqHZxA",
+  "video_stack": [
+   {
+    "youtube_id": "6tFqkzqHZxA",
+    "role": "hero",
+    "title": "Üsküp Yeni Yol Derneği Halk Oyunları Ekibi Makedonya Oyunları КУД Јени Јол",
+    "channel": "Timur Torgay",
+    "hd": true
+   },
+   {
+    "youtube_id": "uGZiThdJtWA",
+    "role": "rendition",
+    "title": "Jeni Jol - Reluz Danças Circulares Arte e Cultura",
+    "channel": "Reluz Danças Circulares Arte e Cultura",
+    "hd": true
+   },
+   {
+    "youtube_id": "KypNfuqoPA0",
+    "role": "rendition",
+    "title": "Kuzey Makedonya 🇲🇰 Üsküp Yeni Yol Derneği Yeni Oyun Јени Јол Оро",
+    "channel": "Timur Torgay",
+    "hd": true
+   },
+   {
+    "youtube_id": "7oBvIJzPY_E",
+    "role": "rendition",
+    "title": "Jeni Jol - Circle Dance with Cindy & Adrian",
+    "channel": "Cindy & Adrian",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -56,6 +87,12 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-16T05:59:43Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "cocek",
    "kolo"
@@ -244,7 +281,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 10,
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -254,10 +291,6 @@
    {
     "key": "signature_moves",
     "label": "two or more signature moves"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    },
    {
     "key": "study_video",
@@ -273,11 +306,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 5,
+  "gaps": 4,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/jeni-jol.json"
  },
- "fingerprint": "9c80455196cff2b7",
- "updated": "2026-12-05"
+ "fingerprint": "2927385c3172face",
+ "updated": "2026-12-16"
 }

@@ -1,20 +1,57 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "flutes",
+        "bells"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "ceremonial",
+        "carnivalesque",
+        "ritual"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "0",
+      "vocal_style": "not described in sources"
+    },
     "teaching": {
       "basic_steps": [
-        "technique not described in sources"
+        "not described in sources"
       ],
-      "formation": "dance formations are all similar",
-      "level_notes": "technique not described in sources",
-      "rhythm": "technique not described in sources"
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "b9ed7f3a651efad9cc5a5155c31ab35896d9ca8cfc53193b04ce880b9c26cbe2",
+  "fingerprint": "8d6cbee26ad099e14743f7a0dd3b76483967fe8076e93bdf0f5a78a5253a1f7a",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -24,7 +61,8 @@
     "research": [
       "movement: footwork, posture, formation_and_space, what_to_avoid",
       "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Which specific musical instruments and rhythmic meters accompany the Yaqui Matachines dances? Evidence needed: Ethnomusicological studies of Yaqui ritual music."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -40,7 +78,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific archival or field recordings capture the exact footwork and formation paths of the Matachines de San Lorenzo in Bernalillo? Evidence needed: Field documentation or ethnographic video archives of New Mexico Matachines dances."
     ]
   },
   "id": "atlas:matachines",
@@ -51,7 +90,26 @@
   ],
   "music_options": [],
   "name": "Matachines",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "085dbb85ce4820aa",
+      "next_evidence": "Field documentation or ethnographic video archives of New Mexico Matachines dances.",
+      "question": "What specific archival or field recordings capture the exact footwork and formation paths of the Matachines de San Lorenzo in Bernalillo?",
+      "source": "https://en.wikipedia.org/wiki/Matachines",
+      "status": "candidate_unreviewed",
+      "why_needed": "The movement profile lacks step-by-step technical descriptions."
+    },
+    {
+      "domain": "research",
+      "id": "c8e2ae4e1b6f954e",
+      "next_evidence": "Ethnomusicological studies of Yaqui ritual music.",
+      "question": "Which specific musical instruments and rhythmic meters accompany the Yaqui Matachines dances?",
+      "source": "https://en.wikipedia.org/wiki/Matachines",
+      "status": "candidate_unreviewed",
+      "why_needed": "Music profile lacks tempo, meter, and instrument details."
+    }
+  ],
   "research_file": "research_results/matachines.json",
   "runtime_active": false,
   "scope": {

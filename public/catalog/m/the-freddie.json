@@ -5,9 +5,9 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 2,
-  "missing": 27
+  "held": 1,
+  "one_witness": 9,
+  "missing": 19
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -30,21 +30,43 @@
    ]
   },
   "described": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "A bright, guitar-driven Merseybeat sound with a driving snare-heavy rhythm that encourages vertical movement.",
+   "witnesses": [
+    "the dance's research"
+   ]
   }
  },
  "time": {
   "tempo": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "its music runs at 120",
+   "witnesses": [
+    "the dance's research"
+   ],
+   "beats_a_minute": [
+    120,
+    120
+   ],
+   "measured": [],
+   "say_otherwise": 0
   },
   "meter": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "4/4",
+   "witnesses": [
+    "the dance's research"
+   ]
   },
   "counted": {
    "state": "missing"
   },
   "rhythm_cell": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "Straight four-on-the-floor or standard backbeat pop rhythm.",
+   "witnesses": [
+    "the dance's research"
+   ]
   },
   "rhythm_as_a_grid": {
    "state": "missing"
@@ -58,10 +80,24 @@
  },
  "sound": {
   "instruments": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    "Electric guitar",
+    "Bass guitar",
+    "Drums",
+    "Vocals"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
   },
   "voice": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "Energetic, bright, 1960s British Invasion style.",
+   "witnesses": [
+    "the dance's research"
+   ]
   },
   "key_and_mode": {
    "state": "missing"
@@ -75,7 +111,11 @@
  },
  "form": {
   "form": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "Verse-chorus pop structure.",
+   "witnesses": [
+    "the dance's research"
+   ]
   },
   "length": {
    "state": "missing"
@@ -92,7 +132,20 @@
    "state": "missing"
   },
   "recordings": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Let's Do The Freddie",
+     "performer": "Chubby Checker",
+     "musicbrainz": "562f2763-f60a-4ca6-835a-9744848a1b08",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": true
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
+   ]
   },
   "free_recordings": {
    "state": "missing",
@@ -125,5 +178,5 @@
   "the_tradition_is_named": "United Kingdom, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-16"
 }

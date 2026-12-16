@@ -1,8 +1,8 @@
 # Cachucha — episode pack
 
-*Status: draft · built 2026-12-15 · judge 9.7 · 15/15 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 9.7 · 15/15 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the costume & setting section; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); the costume & setting section; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A meticulous historical dance reconstruction specialist with a background in 19th-century ballet notation.
@@ -30,7 +30,7 @@ NARRATION: Gilbert and Sullivan set the dance for the entire company in Act 2 of
 NARRATION: La cachucha inaugura la vogue des danses de caractère dans le ballet européen du XIXe siècle.
 NARRATION: En Portugal foi popular a cantiga Maria Cachucha no séc.
 NARRATION: Today it is a revived tradition.
-ON SCREEN: Footage — MISSING (use images)
+ON SCREEN: Footage: The Cachucha (from the 1836 Coralli/Gide ballet “Le Diable boiteux”), as danced by Fanny Elssler, Paris, 1836 (https://archive.org/details/the-cachucha-as-danced-by-fanny-elssler-paris-1836)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
@@ -318,7 +318,7 @@ Care: every element traceable to the costume notes or a licensed image; nothing 
 
 Hero video: {'youtube_id': 'r3A3cvF_DY4', 'checked_by_vision_model': False, 'title': 'CACHUCHA'}
 Images: 1 licensed — The original uploader was Huster at French Wikipedia. / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
-Footage: MISSING
+Footage: The Cachucha (from the 1836 Coralli/Gide ballet “Le Diable boiteux”), as danced by Fanny Elssler, Paris, 1836 — https://archive.org/details/the-cachucha-as-danced-by-fanny-elssler-paris-1836
 Motifs: Castanets striking in close-up rhythm, Archival lithographs of Fanny Elssler in costume, Dancers executing skirt movements in 3/4 time
 
 
@@ -326,9 +326,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 58 tutorial(s) of the classical-court family studied · videos studied: 58
+Source: 60 tutorial(s) of the classical-court family studied · videos studied: 60
 Counting: 1-2-3, 2-2-3 (three counts a bar)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two; sindhet; shoulders down; 1; 2; 3; 4; 5; 6; left foot forward; left foot back; bend both of your knees
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
+Cues: shoulders down; sindhet; one two; 1 2 3 start; grab some space; start with a nice tandu devant; rise onto the ball of the foot; straighten both legs; slide the right foot along; come down into first position; left foot forward; left foot back
 
 Sources (9): https://en.wikipedia.org/wiki/Cachucha; https://www.wikidata.org/wiki/Q612561; https://es.wikipedia.org/wiki/Cachucha_(danza); https://fr.wikipedia.org/wiki/Cachucha; https://pt.wikipedia.org/wiki/Cachucha; https://de.wikipedia.org/wiki/Cachucha; https://archive.org/details/danceman123; https://archive.org/details/hartley00590996

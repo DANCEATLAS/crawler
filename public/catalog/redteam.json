@@ -1,17 +1,28 @@
 {
  "contract": "da_redteam_v1",
  "what_this_is": "The red team's nightly hunt for what nobody has named. Each night one chair (someone who would see what we do not) is seated before one part of the vision, shown what the library holds there and the gaps already known, and asked by two different free models what is missing. What a chair names is a candidate: it is not believed until a working session confirms it with a figure and enters it in the register (VULNERABILITIES.md). Nothing here reaches a learner.",
- "nights": 3,
+ "nights": 4,
  "tonight": {
-  "sat": false
+  "sat": true,
+  "chair": "older_beginner",
+  "who": "a beginner of seventy with a new hip, who lives alone and has never danced",
+  "part": "person",
+  "models": [
+   "gemini-3.5-flash-lite",
+   "gemini-3.1-flash-lite"
+  ],
+  "named": 4,
+  "new": 4,
+  "named_again": 0,
+  "said_again_what_is_known": 0
  },
  "next": {
-  "chair": "older_beginner",
-  "part": "person"
+  "chair": "wheelchair_dancer",
+  "part": "body_and_eyes"
  },
  "candidates": {
-  "named_so_far": 16,
-  "waiting_for_a_judgement": 16,
+  "named_so_far": 20,
+  "waiting_for_a_judgement": 20,
   "confirmed": 0,
   "already_known": 0,
   "dismissed": 0,
@@ -226,6 +237,58 @@
    "models": [
     "gemini-3.1-flash-lite"
    ]
+  },
+  {
+   "id": "R17",
+   "what": "Joint stress metrics for seventy-year-olds with prosthetic hips performing lateral twists",
+   "why": "The mentor will give a seventy-year-old with a new hip a dance that dislocates it because joint loads are unmapped.",
+   "fill": "Orthopedic recovery clearance data from geriatric physical therapy archives",
+   "count": "145 movements tested on artificial joints",
+   "chairs": [
+    "older_beginner"
+   ],
+   "models": [
+    "gemini-3.5-flash-lite"
+   ]
+  },
+  {
+   "id": "R18",
+   "what": "A database of medication-specific movement restrictions for the elderly, mapping common prescriptions to prohibited joint ranges or balance-heavy maneuvers.",
+   "why": "A seventy-year-old on blood thinners or beta-blockers faces severe injury or dizziness; the mentor could suggest a dangerous movement without knowing the pharmacological profile.",
+   "fill": "An integration of standard drug-side-effect databases with dance-movement-load profiles.",
+   "count": "342 common medications linked to movement safety.",
+   "chairs": [
+    "older_beginner"
+   ],
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
+  },
+  {
+   "id": "R19",
+   "what": "A 'Time-to-Fatigue' metric specifically calibrated for sedentary seniors to prevent overexertion during initial sessions.",
+   "why": "Without a baseline for deconditioned muscles, the mentor risks causing muscle strain or heart stress, leading the user to abandon the project permanently.",
+   "fill": "A baseline test of seated movement duration compared to the user's reported activity levels.",
+   "count": "150 baseline movement patterns for geriatric deconditioning.",
+   "chairs": [
+    "older_beginner"
+   ],
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
+  },
+  {
+   "id": "R20",
+   "what": "A 'Proprioceptive Drift' calibration for AR glasses used by seniors with vision or balance changes.",
+   "why": "If the glasses delay the visual representation of the dance floor, it creates a sensory mismatch that causes immediate falls for those with inner-ear issues.",
+   "fill": "A latency-compensation rule for display devices used in motion-based guidance.",
+   "count": "5 milliseconds maximum allowed input-to-display latency.",
+   "chairs": [
+    "older_beginner"
+   ],
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
   }
  ],
  "the_team_measures_itself": {
@@ -256,22 +319,31 @@
     "waiting": 6,
     "sat": 1,
     "to_replace": false
+   },
+   "older_beginner": {
+    "named": 4,
+    "confirmed": 0,
+    "already_known": 0,
+    "dismissed": 0,
+    "waiting": 4,
+    "sat": 1,
+    "to_replace": false
    }
   },
   "models": {
    "gemini-3.5-flash-lite": {
-    "named": 7,
+    "named": 8,
     "confirmed": 0,
     "already_known": 0,
     "dismissed": 0,
-    "waiting": 7
+    "waiting": 8
    },
    "gemini-3.1-flash-lite": {
-    "named": 9,
+    "named": 12,
     "confirmed": 0,
     "already_known": 0,
     "dismissed": 0,
-    "waiting": 9
+    "waiting": 12
    }
   },
   "chairs_to_replace": []
@@ -312,8 +384,27 @@
    "model": "gemini-3.1-flash-lite",
    "on": "2026-12-15",
    "who": "A public health epidemiologist focused on long-term musculoskeletal wellness."
+  },
+  {
+   "by": "older_beginner",
+   "model": "gemini-3.5-flash-lite",
+   "on": "2026-12-16",
+   "who": "A physical therapist specializing in geriatric joint replacements"
+  },
+  {
+   "by": "older_beginner",
+   "model": "gemini-3.1-flash-lite",
+   "on": "2026-12-16",
+   "who": "A geriatric physical therapist specializing in home-safety modifications."
   }
  ],
- "said_to_be_wrong": [],
- "updated": "2026-12-15"
+ "said_to_be_wrong": [
+  {
+   "chair": "older_beginner",
+   "model": "gemini-3.1-flash-lite",
+   "on": "2026-12-16",
+   "says": "The existing list fails to distinguish between 'beginner' and 'geriatric beginner'; a seventy-year-old's 'beginner' is not the same as a thirty-year-old's."
+  }
+ ],
+ "updated": "2026-12-16"
 }

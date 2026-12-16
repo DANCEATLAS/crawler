@@ -5,9 +5,9 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 1,
+  "held": 2,
   "one_witness": 5,
-  "missing": 23
+  "missing": 22
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -41,12 +41,13 @@
    "state": "missing"
   },
   "counted": {
-   "state": "one witness",
-   "value": "teachers count it aloud to three or six",
+   "state": "held",
+   "value": "teachers count it aloud to two, four or eight",
    "witnesses": [
-    "the teacher Jayden Rodrigues, in a filmed lesson"
+    "the teacher Baby Gizmo, in a filmed lesson",
+    "the teacher Deepak Tulsyan, in a filmed lesson"
    ],
-   "count": 3,
+   "count": 8,
    "say_otherwise": 1
   },
   "rhythm_cell": {
@@ -75,9 +76,28 @@
      "counts": "1-2-3",
      "teacher": "Jayden Rodrigues",
      "lesson": "SUz4Jcvb0tw"
+    },
+    {
+     "step": "Step 1",
+     "counts": "1",
+     "teacher": "Baby Gizmo",
+     "lesson": "yIrG86aEizg"
+    },
+    {
+     "step": "Step 2",
+     "counts": "2",
+     "teacher": "Baby Gizmo",
+     "lesson": "yIrG86aEizg"
+    },
+    {
+     "step": "Step 3",
+     "counts": "3",
+     "teacher": "Baby Gizmo",
+     "lesson": "yIrG86aEizg"
     }
    ],
    "witnesses": [
+    "the teacher Baby Gizmo, in a filmed lesson",
     "the teacher Deepak Tulsyan, in a filmed lesson",
     "the teacher Jayden Rodrigues, in a filmed lesson"
    ]
@@ -168,7 +188,13 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
   },
   "by_those_who_know": {
    "state": "missing"
@@ -181,5 +207,5 @@
   "the_tradition_is_named": "United States, Global",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-16"
 }

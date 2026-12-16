@@ -1,8 +1,8 @@
 # Carioca (dance) — episode pack
 
-*Status: draft · built 2026-12-15 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic movie musical dance historian and veteran theatrical ballroom coach.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Foreheads Touched, History Made: The Birth of Astaire and Rogers
 NARRATION: This is Carioca (dance). 1930s.
-ON SCREEN: Hero video, first 10 seconds (_WvLLfWhJow)
+ON SCREEN: Hero video, first 10 seconds (i1tRy0fj4II)
 ON SCREEN: Title card: Carioca (dance) · United States · 1930s
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ MUSIC: underscore
 NARRATION: Danced in close partner formation, the routine incorporates a hybrid mixture of samba, maxixe, foxtrot, and rumba steps.
 NARRATION: Its signature movement requires partners to maintain continuous contact with their foreheads touching while dancing.
 NARRATION: Watch for Forehead Contact Walk.
-ON SCREEN: Hero video full screen, 30–45 s (_WvLLfWhJow)
+ON SCREEN: Hero video full screen, 30–45 s (i1tRy0fj4II)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Couples navigating a open floor space in linear and circular paths.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -75,7 +75,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Position partners face-to-face in close posture
 NARRATION: Lean forward gently until foreheads are touching
-NARRATION: Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count it: a-1-a-2 / n-1-n-2.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -104,7 +104,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: a-1-a-2 / n-1-n-2. The meter is 4/4.
 NARRATION: Rhythm pattern: Hybrid swing-jazz rhythm blending samba syncopation, rumba accents, and foxtrot pulse..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -117,10 +117,10 @@ NARRATION: Step 1: Position partners face-to-face in close posture
 NARRATION: Step 2: Lean forward gently until foreheads are touching
 NARRATION: Footwork from the sources: A combination of samba foot pulses, maxixe gliding steps, and foxtrot walks.
 NARRATION: Drill: Practice standing partner balance with foreheads connected
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: a-1-a-2 / n-1-n-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute syncopated side-to-side steps merging samba bounce and foxtrot gliding
@@ -128,7 +128,7 @@ NARRATION: Step 4: Maintain continuous forehead contact during turns and directi
 NARRATION: Drill: Basic side-to-side syncopated step drills maintaining contact
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: a-1-a-2 / n-1-n-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -146,7 +146,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform upper-body frame adjustments and rhythm side taps from a seated position, mimicking partner mirroring without forehead contact. · For children: The Forehead Balance Game: Partners hold a soft foam ball or paper between foreheads while taking syncopated steps without dropping it. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: a-1-a-2 / n-1-n-2.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -177,7 +177,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: a-1-a-2 / n-1-n-2. The meter is 4/4.
 NARRATION: Rhythm pattern: Hybrid swing-jazz rhythm blending samba syncopation, rumba accents, and foxtrot pulse..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -189,10 +189,10 @@ NEEDS: tempo
 NARRATION: Step 1: Position partners face-to-face in close posture
 NARRATION: Step 2: Lean forward gently until foreheads are touching
 NARRATION: Drill: Practice walking turns while keeping foreheads pressed
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: a-1-a-2 / n-1-n-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute syncopated side-to-side steps merging samba bounce and foxtrot gliding
@@ -202,7 +202,7 @@ NARRATION: Drill: Combine rumba hip movement with upper-body stability
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: a-1-a-2 / n-1-n-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -220,7 +220,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform upper-body frame adjustments and rhythm side taps from a seated position, mimicking partner mirroring without forehead contact. · For children: The Forehead Balance Game: Partners hold a soft foam ball or paper between foreheads while taking syncopated steps without dropping it. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: a-1-a-2 / n-1-n-2.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples navigating a open floor space in linear and circular paths.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -251,7 +251,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: a-1-a-2 / n-1-n-2. The meter is 4/4.
 NARRATION: Rhythm pattern: Hybrid swing-jazz rhythm blending samba syncopation, rumba accents, and foxtrot pulse..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -262,17 +262,17 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute syncopated side-to-side steps merging samba bounce and foxtrot gliding
 NARRATION: Step 2: Maintain continuous forehead contact during turns and directional changes
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: a-1-a-2 / n-1-n-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Forehead Contact Walk: Partners step in syncopated rhythm across the floor while keeping foreheads pressed together.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: a-1-a-2 / n-1-n-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -290,7 +290,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform upper-body frame adjustments and rhythm side taps from a seated position, mimicking partner mirroring without forehead contact. · For children: The Forehead Balance Game: Partners hold a soft foam ball or paper between foreheads while taking syncopated steps without dropping it. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: a-1-a-2 / n-1-n-2.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples navigating a open floor space in linear and circular paths.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -319,7 +319,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Set within a grand theatrical floor-show environment in the film Flying Down to Rio, featuring formal evening and show dance attire suited to classic Hollywood musical revues.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': '_WvLLfWhJow', 'checked_by_vision_model': False, 'title': 'Ginger Rogers--The Carioca, 1978 TV Performance'}
+Hero video: {'youtube_id': 'i1tRy0fj4II', 'checked_by_vision_model': True, 'title': 'Fred Astaire & Ginger Rogers – «Carioca» («Flying Down to Rio»)'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Close-up shots of partner foreheads touching, 1930s Hollywood floor-show lighting and set design, Dynamic side-angle shots of partner syncopated footwork
@@ -329,9 +329,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 37 tutorial(s) of the ballroom-partner family studied · videos studied: 37
-Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: slow slow quick quick; side step; side; side close side; side together side; triple step; heel heel ball ball flat; side together; gentlemen left lady right; step point step point; slow quick quick slow; rock step
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: a-1-a-2 / n-1-n-2
+Demonstration: views used by most teachers: front, mirror; tempo progression: full
+Cues: let's get going; let's do it again
 
 Sources (6): https://en.wikipedia.org/wiki/Carioca_(1933_song); https://www.wikidata.org/wiki/Q2938825; https://es.wikipedia.org/wiki/Carioca_(canción); https://fr.wikipedia.org/wiki/Carioca_(danse); https://de.wikipedia.org/wiki/Carioca_(Lied); https://it.wikipedia.org/wiki/Carioca_(brano_musicale)

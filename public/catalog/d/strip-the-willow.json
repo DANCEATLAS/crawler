@@ -26,6 +26,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Strip_the_willow",
   "wikidata_qid": "Q7624100",
   "unesco": false,
+  "hero_video_youtube_id": "FfnyC8IkJTo",
+  "video_stack": [
+   {
+    "youtube_id": "FfnyC8IkJTo",
+    "role": "hero",
+    "title": "Scottish Cèilidh Dancing. Strip The Willow",
+    "channel": "Angela Gergel",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -51,7 +61,13 @@
    }
   ],
   "movie_ready": true,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-16T06:03:52Z",
+   "soft_fail": []
+  }
  },
  "profile": {
   "sections": {
@@ -238,7 +254,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -250,10 +266,6 @@
     "label": "two or more signature moves"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
@@ -263,11 +275,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 5,
+  "gaps": 4,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/strip-the-willow.json"
  },
- "fingerprint": "83d56e9b3b03da77",
- "updated": "2026-12-06"
+ "fingerprint": "2246b18f6cfb6f1b",
+ "updated": "2026-12-16"
 }

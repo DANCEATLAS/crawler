@@ -1,6 +1,6 @@
 # Puli Kali — episode pack
 
-*Status: draft · built 2026-12-15 · judge 9.85 · 12/12 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 9.85 · 12/12 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to
 
@@ -122,7 +122,7 @@ NARRATION: Step 1: Assume a wide, bent-knee feline crouch with elbows bent and c
 NARRATION: Step 2: Step forward in a low stalk, shifting weight smoothly between the balls of the feet to simulate tiger pacing.
 NARRATION: Footwork from the sources: Bouncing, stalking paces with low weight transfers and sudden forward springs.
 NARRATION: Drill: Practice deep bent-knee crouches maintaining an engaged core.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -192,7 +192,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Circle an opponent or hunter in a predatory posture while shaking the waist to sound the belt bells.
 NARRATION: Drill: Isolate rapid belly pushes in a stationary stance.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -264,7 +264,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Execute a forward spring or mock pounce, landing softly on flexed knees with arms raised.
 NARRATION: Step 2: Circle an opponent or hunter in a predatory posture while shaking the waist to sound the belt bells.
 NARRATION: Drill: Spring forward from a crouch into a landing with soft knees.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -329,9 +329,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 178 tutorial(s) of the street-urban family studied · videos studied: 178
+Source: 187 tutorial(s) of the street-urban family studied · videos studied: 187
 Counting: 
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: 5-6-7-8; let's go; hit; one two three four; bend your knees; cross; step touch; out; in; drop; right left right; one and two
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
+Cues: 5-6-7-8; one two three four; let's go; bend your knees; hit; cross; step left; anchor in place; shoulders back; 1-2-3-4; one and two; step touch
 
 Sources (3): https://en.wikipedia.org/wiki/Pulikali; https://www.wikidata.org/wiki/Q3595695; https://es.wikipedia.org/wiki/Pulikali

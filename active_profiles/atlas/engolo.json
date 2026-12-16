@@ -1,23 +1,75 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Used for support during inverted kicks; palms touch the ground",
+      "difficulty": "advanced",
+      "footwork": "Prodigious jumps, throwing legs into the air, and sweeping kicks",
+      "formation_and_space": "Performed within a defined circle; participants must stay within the area",
+      "hips_and_torso": "Twisting (sanguar) to dodge arrows and strikes",
+      "levels_and_jumps": "High vertical jumps and frequent floor-level inverted positions",
+      "partnering": "One-on-one combat game within the circle",
+      "posture": "Inverted positions with hands on the ground and feet in the air",
+      "signature_moves": [
+        {
+          "description": "Kicking motion executed with the palms touching the ground",
+          "name": "Zebra kick"
+        },
+        {
+          "description": "Jumping from one place to another with twists to dodge attacks",
+          "name": "Sanguar"
+        },
+        {
+          "description": "A casual term for a kick",
+          "name": "Mussana"
+        }
+      ],
+      "tempo_feel": "Agile and nimble, emulating a zebra",
+      "what_to_avoid": "Avoid fighting with a 'bad heart' (anger), as it prevents proper learning"
+    },
+    "music_profile": {
+      "instruments": [
+        "Musical bow (played with mouth)",
+        "Percussion",
+        "Handclaps"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "energetic",
+        "ritualistic",
+        "confrontational"
+      ],
+      "musical_form": "Call-and-response",
+      "reference_recordings": [],
+      "rhythm_pattern": "Synchronized with handclaps",
+      "sound_description": "The sound is characterized by a rhythmic foundation of percussive handclapping and vocal humming. Call-and-response singing is central, occasionally accompanied by the resonant, metallic twang of a musical bow played with the mouth.",
+      "tempo_bpm": "",
+      "vocal_style": "Humming, call-and-response, and shouting"
+    },
     "teaching": {
       "basic_steps": [
-        "High baseline jump",
-        "Inverted handstand position",
-        "Zebra kicking motion",
-        "Agile dodging evasion"
+        "Enter the circle with shouting and dancing to challenge an opponent",
+        "Maintain a constant rhythmic movement synchronized with handclaps",
+        "Execute vertical jumps to assess the opponent",
+        "Perform inverted kicks with palms touching the ground",
+        "Use 'sanguar' (twisting dodges) to evade strikes"
       ],
-      "formation": "Circular roda with participants surrounding the fighters",
-      "level_notes": "Requires a light heart, remarkable jumping agility, and mastery of inverted ground-touching kicks.",
-      "rhythm": "Hand-clap synchronized rhythm"
+      "formation": "Circle (roda) of singing and clapping participants",
+      "level_notes": "Requires high agility and the ability to support body weight on hands.",
+      "rhythm": "Synchronized with handclaps and call-and-response singing"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "2f33f9aada2e2b5f270e2a94f05d2f9d48520dfa316970347c19dc9ec5d77460",
+  "fingerprint": "0e225a9d72379f6914b963e6bdf27e12da980889ed86f7531c7a34e196d64f65",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -25,9 +77,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic meters used in the call-and-response songs? Evidence needed: not described in sources"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -43,7 +95,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there archival recordings of the 2010 'Jogo de Corpo' documentary available for movement analysis? Evidence needed: https://en.wikipedia.org/wiki/Engolo"
     ]
   },
   "id": "atlas:engolo",
@@ -54,7 +107,26 @@
   ],
   "music_options": [],
   "name": "Engolo",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "a5884e787879d6cf",
+      "next_evidence": "https://en.wikipedia.org/wiki/Engolo",
+      "question": "Are there archival recordings of the 2010 'Jogo de Corpo' documentary available for movement analysis?",
+      "source": "https://en.wikipedia.org/wiki/Engolo",
+      "status": "candidate_unreviewed",
+      "why_needed": "To verify the specific mechanics of the 'elder' version of the dance versus the historical acrobatic version."
+    },
+    {
+      "domain": "research",
+      "id": "41d739568ba894cd",
+      "next_evidence": "not described in sources",
+      "question": "What are the specific rhythmic meters used in the call-and-response songs?",
+      "source": "https://en.wikipedia.org/wiki/Engolo",
+      "status": "candidate_unreviewed",
+      "why_needed": "To accurately recreate the music profile for teaching purposes."
+    }
+  ],
   "research_file": "research_results/engolo.json",
   "runtime_active": false,
   "scope": {
@@ -68,8 +140,9 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Engolo",
     "https://www.wikidata.org/wiki/Q746429",
+    "https://pt.wikipedia.org/wiki/Engolo",
     "https://fr.wikipedia.org/wiki/N'golo",
-    "https://pt.wikipedia.org/wiki/Engolo"
+    "https://de.wikipedia.org/wiki/NíGolo"
   ],
   "state": "teaching_withheld",
   "video_evidence": []

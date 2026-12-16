@@ -56,10 +56,10 @@
    "found_at": [],
    "studies": {
     "index": "Europe PMC",
-    "last_read": null,
-    "current": false,
-    "read": 0,
-    "kept": 0
+    "last_read": "2026-12-16",
+    "current": true,
+    "read": 5,
+    "kept": 3
    }
   },
   "children_and_the_law": {
@@ -169,6 +169,54 @@
   }
  },
  "read_outside": [
+  {
+   "on": "2026-12-16",
+   "subject": "makers_of_music",
+   "title": "From perceptual rule transformation to listener attribution judgments: a blind-listening experiment on AI-generated, human-AI collaborative, and human-composed music",
+   "published": "2026-08-26",
+   "journal": "Frontiers in psychology",
+   "address": "https://europepmc.org/article/MED/42718450",
+   "says": "Musically trained listeners could not reliably distinguish between AI-generated, collaborative, and human-composed music in blind tests, though attribution labels significantly influenced their aesthetic evaluations.",
+   "touches": "L8.5",
+   "how": "supports",
+   "why": "Confirms that aesthetic perception is heavily influenced by authorship labels, reinforcing the need for clear attribution policies.",
+   "by": {
+    "read": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3.5-flash-lite"
+   }
+  },
+  {
+   "on": "2026-12-16",
+   "subject": "makers_of_music",
+   "title": "Human-AI emotional resonance in generative music: a mini-review of authorship attribution, affective response, and aesthetic evaluation",
+   "published": "2026-08-26",
+   "journal": "Frontiers in psychology",
+   "address": "https://europepmc.org/article/MED/42719705",
+   "says": "Listeners often rate AI-generated music lower when explicitly labeled as AI, suggesting a dissociation between immediate acoustic-emotional response and higher-order cognitive appraisal of authorship.",
+   "touches": "L8.5",
+   "how": "supports",
+   "why": "Highlights the importance of transparent labeling and managing user expectations regarding AI-generated content.",
+   "by": {
+    "read": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3.5-flash-lite"
+   }
+  },
+  {
+   "on": "2026-12-16",
+   "subject": "makers_of_music",
+   "title": "A multi-theoretical framework for child-adaptive music generation in early childhood education",
+   "published": "2026-11-30",
+   "journal": "Frontiers in psychology",
+   "address": "https://europepmc.org/article/MED/43189484",
+   "says": "A multi-theoretical AI model using ZPD and RLHF achieved the highest attention maintenance and creativity scores in simulations, outperforming standard generative models for personalized music-based instruction.",
+   "touches": "L0.3",
+   "how": "supports",
+   "why": "Validates that theory-driven AI can effectively adapt music instruction to a learner's specific developmental state.",
+   "by": {
+    "read": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3.5-flash-lite"
+   }
+  },
   {
    "on": "2026-12-15",
    "subject": "teaching_with_devices",
@@ -314,8 +362,8 @@
    }
   }
  ],
- "studies_read": 15,
- "readings_kept": 9,
+ "studies_read": 20,
+ "readings_kept": 12,
  "subjects_no_open_index_answers": [
   "glasses",
   "assistants",
@@ -344,5 +392,5 @@
  },
  "answered": 0,
  "current": 0,
- "updated": "2026-12-15"
+ "updated": "2026-12-16"
 }

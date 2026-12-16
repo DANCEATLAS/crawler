@@ -1,22 +1,100 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex fast sequence transitions without prior warm-up"
+        ],
+        "counts": "1-2-1-2-3 simple step rhythm",
+        "duration_minutes": "15",
+        "game_version": "Follow-the-leader marching game matching arm swings and leg steps to fast percussion beats."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid directional changes",
+          "High-impact stepping"
+        ],
+        "counts": "Count 1-2 side steps slowly before adding the 3-step return pattern.",
+        "seated_version": "Perform the side-to-side arm swinging patterns while seated, matching the beat with alternate toe taps.",
+        "standing_version": "Perform reduced lateral steps with lower foot lift while keeping arm swings close to the body for balance.",
+        "tempo_and_range": "Reduce music tempo by 20-30% and keep step width within hip distance."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Learn the basic lateral footwork pattern combined with matching arm swings.",
+          "source": "https://pt.wikipedia.org/wiki/Passinho_do_Jamal"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Arms swing and move in precise synchronization with the footwork and direction of travel",
+      "difficulty": "intermediate",
+      "footwork": "Lateral steps moving one step left, one step right, followed by three quick return steps in a syncopated cadence",
+      "formation_and_space": "Flexible space usage; performed in small spots, linear group fronts, or open street spaces",
+      "hips_and_torso": "Light body sway without prominent hip isolations",
+      "levels_and_jumps": "Mainly grounded footwork with light springing steps; no high jumps described",
+      "partnering": "None required; performed solo or in synchronized groups",
+      "posture": "Upright yet flexible posture allowing quick lateral directional changes",
+      "signature_moves": [
+        {
+          "description": "Lateral two-step side movement coordinated with swinging arm gestures",
+          "name": "Dois prum lado e dois pro outro"
+        }
+      ],
+      "tempo_feel": "Crisp, playful, and march-like",
+      "what_to_avoid": "Avoid heavy hip isolations, which belong to other brega funk styles rather than this march-like synchronized step"
+    },
+    "music_profile": {
+      "instruments": [
+        "Synthesizer",
+        "Electronic percussion",
+        "Drum machine",
+        "Vocals"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "energetic",
+        "playful",
+        "syncopated",
+        "youthful",
+        "upbeat"
+      ],
+      "musical_form": "Verse-chorus structure driven by looping electronic beats and vocal refrains",
+      "reference_recordings": [
+        {
+          "artist": "Eo Chapa and MC Rogê",
+          "title": "Toma Botada"
+        },
+        {
+          "artist": "not described in sources",
+          "title": "Taka La Dentro"
+        }
+      ],
+      "rhythm_pattern": "Syncopated electronic brega funk beat",
+      "sound_description": "A high-energy electronic urban sound defined by sharp, syncopated drum machine beats, synthetic basslines, and punchy, repetitive Portuguese vocal refrains typical of Recife brega funk.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Rhythmic vocal delivery and call-and-response hooks typical of brega funk"
+    },
     "teaching": {
       "basic_steps": [
-        "Step to one side",
-        "Step to the other side",
-        "Take three steps back with coordinated arm movements"
+        "Step laterally to one side while swinging the matching arm in rhythm",
+        "Step laterally to the opposite side with matching arm swing",
+        "Execute three quick returning steps while keeping arms synchronized with the foot rhythm",
+        "Maintain a light body sway through the upper torso without heavy hip movements"
       ],
-      "formation": "Solo or group, popular in short video formats",
-      "level_notes": "Simple to reproduce visually, focusing on arm and leg synchrony rather than complex hip isolations.",
-      "rhythm": "Syncopated brega funk rhythm"
+      "formation": "Solo, paired, or synchronized group line",
+      "level_notes": "Beginners focus on matching the arm swings to the footwork pattern before raising the tempo to match fast brega funk tracks.",
+      "rhythm": "Syncopated brega funk beat featuring quick binary or multi-step foot patterns"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "5d091d0a7e5cceecbed8cc4cb0dec1387c13472c459ec5b97138aa700c0e56b1",
+  "fingerprint": "902362b0b0d47f0abcb7710a31f97b1d1c334413b67731c2936400f84cac63d9",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -24,9 +102,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter",
+      "interaction: feedback_rules, social_formats, prerequisites",
+      "Investigate: What is the exact musical tempo (BPM) and meter of brega funk tracks like 'Toma Botada' used for Passinho do Jamal? Evidence needed: Musicological analysis or direct tempo measurement of the official audio track 'Toma Botada'."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -52,7 +130,17 @@
   ],
   "music_options": [],
   "name": "Passinho do Jamal",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "8ceb2d72db83714b",
+      "next_evidence": "Musicological analysis or direct tempo measurement of the official audio track 'Toma Botada'.",
+      "question": "What is the exact musical tempo (BPM) and meter of brega funk tracks like 'Toma Botada' used for Passinho do Jamal?",
+      "source": "https://pt.wikipedia.org/wiki/Passinho_do_Jamal",
+      "status": "candidate_unreviewed",
+      "why_needed": "Required to complete the precise music profile and audio synchronization for teaching software."
+    }
+  ],
   "research_file": "research_results/passinho-do-jamal.json",
   "runtime_active": false,
   "scope": {

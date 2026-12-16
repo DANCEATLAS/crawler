@@ -2,7 +2,7 @@
  "slug": "kuichaa",
  "name": "Kuichaa",
  "pack_version": "e2",
- "built_at": "2026-12-15T07:52:14Z",
+ "built_at": "2026-12-16T07:15:26Z",
  "researched_at": "2026-11-24T21:06:03Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -66,7 +66,7 @@
      "This is Kuichaa. 19th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (S86WuB7LnOw)",
      "Title card: Kuichaa · Japan · 19th century to present"
     ],
     "music": "theme (30 s)"
@@ -110,7 +110,7 @@
      "Watch for Stamping, Arm Shaking."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (S86WuB7LnOw)",
      "Captions name each signature move as it appears",
      "Formation: A group forms a circle"
     ],
@@ -725,7 +725,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "S86WuB7LnOw",
+   "checked_by_vision_model": true,
+   "title": "漲水クイチャー保存会（宮古民謡協会&民謡保存会）のステージ中心撮影：2022年11月5日 第21回 クイチャーフェスティバル2022【JTAドーム宮古島】唄三線"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -800,7 +804,6 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "two or more connections"
@@ -812,6 +815,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "259d5b1e5afaa008ff493f52f4d9229ffa87ea7e529e888c02898de0c5d61381",
- "hero_checked": null
+ "input_fingerprint": "bbf9fd4155aebb02b00a962334ae408c7768947091e3f4fd011d8013ec813efa",
+ "hero_checked": "pass"
 }

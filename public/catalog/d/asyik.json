@@ -181,17 +181,9 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 13,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
@@ -202,12 +194,260 @@
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
-   "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
+   "lesson_plan": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "FnSQRbjcMkw",
+   "url": "https://www.youtube.com/watch?v=FnSQRbjcMkw",
+   "title": "Tarian (Sekolah Seni Malaysia) - Pembelajaran Ragam Tarian Asyik",
+   "channel": "Bahagian Pembangunan Kurikulum KPM",
+   "analysed_on": "2026-12-16",
+   "level": "intermediate",
+   "language": "ms",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:19",
+     "seconds": 19,
+     "segment": "breakdown",
+     "note": "Ragam jalan masuk dan duduk"
+    },
+    {
+     "t": "0:47",
+     "seconds": 47,
+     "segment": "breakdown",
+     "note": "Ragam duduk dan ulit tubuh"
+    },
+    {
+     "t": "1:09",
+     "seconds": 69,
+     "segment": "breakdown",
+     "note": "Ragam sembah buka dan ulit tubuh"
+    },
+    {
+     "t": "1:30",
+     "seconds": 90,
+     "segment": "breakdown",
+     "note": "Ragam merpati terbang"
+    },
+    {
+     "t": "1:52",
+     "seconds": 112,
+     "segment": "breakdown",
+     "note": "Ragam tanduk kerbau dan mengambur"
+    },
+    {
+     "t": "2:13",
+     "seconds": 133,
+     "segment": "breakdown",
+     "note": "Ragam sasang"
+    },
+    {
+     "t": "2:34",
+     "seconds": 154,
+     "segment": "breakdown",
+     "note": "Ragam tanduk kerbau kijang emas"
+    },
+    {
+     "t": "2:54",
+     "seconds": 174,
+     "segment": "breakdown",
+     "note": "Ragam ketam melambai duyung"
+    },
+    {
+     "t": "3:07",
+     "seconds": 187,
+     "segment": "breakdown",
+     "note": "Ragam si tukang benang"
+    },
+    {
+     "t": "3:27",
+     "seconds": 207,
+     "segment": "breakdown",
+     "note": "Sembah tari"
+    },
+    {
+     "t": "3:40",
+     "seconds": 220,
+     "segment": "breakdown",
+     "note": "Ragam gelombang berdiri"
+    },
+    {
+     "t": "3:52",
+     "seconds": 232,
+     "segment": "breakdown",
+     "note": "Ragam itik berenang"
+    },
+    {
+     "t": "4:12",
+     "seconds": 252,
+     "segment": "breakdown",
+     "note": "Ragam gedik itik"
+    },
+    {
+     "t": "4:30",
+     "seconds": 270,
+     "segment": "breakdown",
+     "note": "Ragam ambil selendang dan lari anak"
+    },
+    {
+     "t": "4:45",
+     "seconds": 285,
+     "segment": "breakdown",
+     "note": "Ragam gelombang duduk"
+    },
+    {
+     "t": "4:56",
+     "seconds": 296,
+     "segment": "breakdown",
+     "note": "Ragam seludang menolak mayang dan variasi kipas"
+    },
+    {
+     "t": "5:18",
+     "seconds": 318,
+     "segment": "breakdown",
+     "note": "Ragam puja jari"
+    },
+    {
+     "t": "5:36",
+     "seconds": 336,
+     "segment": "breakdown",
+     "note": "Ragam gelombang berdiri dan berjalan"
+    },
+    {
+     "t": "5:55",
+     "seconds": 355,
+     "segment": "breakdown",
+     "note": "Ragam cubit kasih"
+    },
+    {
+     "t": "6:12",
+     "seconds": 372,
+     "segment": "breakdown",
+     "note": "Ragam menidur anak"
+    },
+    {
+     "t": "6:29",
+     "seconds": 389,
+     "segment": "breakdown",
+     "note": "Ragam tindih kasih"
+    },
+    {
+     "t": "6:41",
+     "seconds": 401,
+     "segment": "breakdown",
+     "note": "Ragam gajah gulung belalai"
+    },
+    {
+     "t": "7:10",
+     "seconds": 430,
+     "segment": "breakdown",
+     "note": "Ragam lingkaran kasih"
+    },
+    {
+     "t": "7:24",
+     "seconds": 444,
+     "segment": "breakdown",
+     "note": "Ragam sembah tutup"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Ragam Jalan Masuk dan Duduk",
+     "counts": "1-8",
+     "description": "Entrance walking and sitting posture."
+    },
+    {
+     "name": "Ragam Duduk dan Ulit Tubuh",
+     "counts": "1-8",
+     "description": "Sitting body swaying movement."
+    },
+    {
+     "name": "Ragam Sembah Buka dan Ulit Tubuh",
+     "counts": "1-8",
+     "description": "Opening obeisance and body sway."
+    },
+    {
+     "name": "Ragam Merpati Terbang",
+     "counts": "1-8",
+     "description": "Flying pigeon hand gesture movement."
+    },
+    {
+     "name": "Ragam Tanduk Kerbau dan Mengambur",
+     "counts": "1-8",
+     "description": "Buffalo horn and bounding movement."
+    },
+    {
+     "name": "Ragam Sasang",
+     "counts": "1-8",
+     "description": "Sasang hand gesture movement."
+    },
+    {
+     "name": "Ragam Tanduk Kerbau Kijang Emas",
+     "counts": "1-8",
+     "description": "Buffalo horn and golden deer movement."
+    },
+    {
+     "name": "Ragam Ketam Melambai Duyung",
+     "counts": "1-8",
+     "description": "Waving crab and mermaid movement."
+    },
+    {
+     "name": "Ragam Si Tukang Benang",
+     "counts": "1-8",
+     "description": "Thread weaver hand movement."
+    },
+    {
+     "name": "Sembah Tari",
+     "counts": "1-8",
+     "description": "Dance obeisance movement."
+    },
+    {
+     "name": "Ragam Gelombang Berdiri",
+     "counts": "1-8",
+     "description": "Standing wave movement."
+    },
+    {
+     "name": "Ragam Itik Berenang",
+     "counts": "1-8",
+     "description": "Swimming duck movement."
+    }
+   ],
+   "teacher_style": "The instructor performs the dance sequences without verbal instruction, demonstrating each ragam with numbered counts. Titles for each movement are shown on screen before the demonstration.",
+   "distinctive_method": "A systematic instructional video format presenting every classical ragam consecutively with on-screen titles and voiceover counting, without verbal pedagogical commentary.",
+   "what_works": [
+    "Clear counts provided vocally throughout every movement",
+    "On-screen titles identify each specific ragam name"
+   ],
+   "what_hinders": [
+    "No verbal explanation or breakdown of footwork and hand placements",
+    "Video relies entirely on silent demonstration with counting"
+   ],
+   "evidence": [
+    {
+     "start_s": 23,
+     "end_s": 46,
+     "topic": "movement",
+     "observation": "Dancer demonstrates the entrance and sitting ragam while counting aloud from 1 to 8 repeatedly.",
+     "viewpoint": "side",
+     "cannot_infer": "Exact footwork details during turning and sitting transitions.",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "oXDH4EMiRHY",
@@ -269,6 +509,6 @@
   "polished": false,
   "file": "episodes/asyik.json"
  },
- "fingerprint": "05ae748dafd6c064",
- "updated": "2026-11-21"
+ "fingerprint": "b731ad27c8c6ec26",
+ "updated": "2026-12-16"
 }

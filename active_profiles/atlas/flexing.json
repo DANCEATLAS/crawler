@@ -1,13 +1,115 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Advanced bone-breaking",
+          "Strenuous joint manipulation"
+        ],
+        "counts": "Simple 1-2-3-4 counts for rhythmic grooving.",
+        "duration_minutes": "20",
+        "game_version": "A 'Freeze Dance' variation using the 'Pauzn' technique to mimic a broken robot."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Bone-breaking",
+          "Get Lo floorwork",
+          "Rapid contortions"
+        ],
+        "counts": "Slow 4-count movements for pausing.",
+        "seated_version": "Focus on 'Connecting' (K'nect'N) and 'Hat Tricks' using arm and hand geometry while seated.",
+        "standing_version": "Gentle 'Grooving' and 'Gliding' movements with handrail support for balance.",
+        "tempo_and_range": "Reduced tempo; avoid extreme ranges of motion in the shoulders and wrists."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Pauzn: Executing discrete, frame-by-frame movements.",
+          "source": "https://en.wikipedia.org/wiki/Flexing_(dance)"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "High joint flexibility for bone-breaking.",
+          "source": "https://en.wikipedia.org/wiki/Flexing_(dance)"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Competitive dance battles (e.g., BattleFest).",
+          "source": "https://en.wikipedia.org/wiki/Flexing_(dance)"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Used for 'connecting' (geometric patterns) and 'bone-breaking' (contortions).",
+      "difficulty": "advanced",
+      "footwork": "Gliding involves precise foot placement to create sliding and floating illusions.",
+      "formation_and_space": "Utilizes multiple levels from standing to 'Get Lo' floorwork.",
+      "hips_and_torso": "Rhythmic movements that can be subtle or aggressive, rooted in dancehall.",
+      "levels_and_jumps": "Includes 'Get Lo' which integrates movements on the floor and intermediate levels.",
+      "partnering": "Generally solo, though performed in competitive battle contexts.",
+      "posture": "Variable, ranging from upright 'grooving' to extreme contortion in 'bone-breaking'.",
+      "signature_moves": [
+        {
+          "description": "Rhythmic contortionist movement involving joint manipulation.",
+          "name": "Bone-breaking"
+        },
+        {
+          "description": "Discrete movement similar to a movie watched frame by frame.",
+          "name": "Pauzn"
+        },
+        {
+          "description": "The illusion of air walking, sliding, and floating.",
+          "name": "GlidN"
+        }
+      ],
+      "tempo_feel": "Staccato and discrete during 'pausing'; fluid during 'gliding'.",
+      "what_to_avoid": "Avoid attempting bone-breaking without specific training due to the risk of joint injury."
+    },
+    "music_profile": {
+      "instruments": [
+        "Synthesizers",
+        "Drum machines",
+        "Digital samplers"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "rhythmic",
+        "aggressive",
+        "mechanical",
+        "atmospheric"
+      ],
+      "musical_form": "FDM (Flex Dance Music), characterized by rhythmic breaks for pausing.",
+      "reference_recordings": [
+        {
+          "artist": "not described in sources",
+          "title": "Volume riddim"
+        }
+      ],
+      "rhythm_pattern": "Chopped-up instrumental patterns based on the 'Volume' riddim.",
+      "sound_description": "A subgenre of electronic music called FDM that evolves from reggae and dancehall, featuring chopped-up instrumentals designed for rhythmic animation.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Often instrumental or featuring dancehall-style vocal snippets."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Grooving: Establish a rhythmic flow based on Jamaican dancehall movements.",
+        "Gliding: Practice hand and foot placement to create the illusion of air walking.",
+        "Pausing: Move in discrete increments to mimic a frame-by-frame film effect.",
+        "Connecting: Create geometric patterns with arms and hands (K'nect'N).",
+        "Get Lo: Transition from standing to floor-based movements."
+      ],
+      "formation": "Primarily solo performance or head-to-head battle format.",
+      "level_notes": "Beginners start with grooving and basic gliding; bone-breaking requires advanced physical conditioning.",
+      "rhythm": "Rhythmic and syncopated, following the 'chopped-up' beats of FDM."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "8999bbb3fbd7b089cac7792c335c4ba1ef1076f6d0e1f0f9eae21c55fe5c0d40",
+  "fingerprint": "1148c08a3726c4310bd7e50f2d9ee79f10e1fc677076f81f785bca9e433a9de3",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +117,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter",
+      "interaction: feedback_rules",
+      "Investigate: What is the standard BPM range for FDM (Flex Dance Music)? Evidence needed: https://en.wikipedia.org/wiki/Flexing_(dance)"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +135,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific hand and foot placements used in 'Gliding' to create the air-walking illusion? Evidence needed: https://en.wikipedia.org/wiki/Flexing_(dance)"
     ]
   },
   "id": "atlas:flexing",
@@ -45,8 +147,27 @@
   ],
   "music_options": [],
   "name": "Flexing",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "e30b05dbc1485e7b",
+      "next_evidence": "https://en.wikipedia.org/wiki/Flexing_(dance)",
+      "question": "What are the specific hand and foot placements used in 'Gliding' to create the air-walking illusion?",
+      "source": "https://en.wikipedia.org/wiki/Flexing_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source mentions 'hand placements, body movement, and foot placement' but does not describe the specific mechanics needed for teaching."
+    },
+    {
+      "domain": "research",
+      "id": "db8b0d82ee8d28fe",
+      "next_evidence": "https://en.wikipedia.org/wiki/Flexing_(dance)",
+      "question": "What is the standard BPM range for FDM (Flex Dance Music)?",
+      "source": "https://en.wikipedia.org/wiki/Flexing_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To accurately recreate the music profile and set the tempo for instructional drills."
+    }
+  ],
+  "research_file": "research_results/flexing.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +179,7 @@
   "slug": "flexing",
   "sources": [
     "https://en.wikipedia.org/wiki/Flexing_(dance)",
-    "Source: Flexing (dance) on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Flexing_(dance)"
+    "https://www.wikidata.org/wiki/Q4491043"
   ],
   "state": "researching",
   "video_evidence": []

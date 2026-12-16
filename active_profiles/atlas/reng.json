@@ -1,13 +1,68 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "not described in sources",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "Lively.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "tar",
+        "setar",
+        "tombak",
+        "kamanche"
+      ],
+      "meter": "6/8",
+      "mood_keywords": [
+        "lively",
+        "joyful"
+      ],
+      "musical_form": "Rhythmic closing composition.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Fixed beat pattern in 6/8 time.",
+      "sound_description": "A lively, metric instrumental piece characterized by a consistent 6/8 rhythmic pulse, typically featuring melodic ornamentation on string instruments accompanied by percussion.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Instrumental."
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "6/8"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "8bfe1acf2a496fc25e918acaddb3d333dfa4cdc12818aa3e316027e8abcfec28",
+  "fingerprint": "3be6fd73b549256c09ab02db22c267b3e6809cb634eee03cf807fada0657945d",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +70,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
       "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific, documented movement vocabularies for Reng that exist outside of the provided general musicological sources? Evidence needed: Ethnochoreological studies of Persian court dance."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +99,18 @@
   ],
   "music_options": [],
   "name": "Reng",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "bff52e4fa32d5b55",
+      "next_evidence": "Ethnochoreological studies of Persian court dance.",
+      "question": "Are there specific, documented movement vocabularies for Reng that exist outside of the provided general musicological sources?",
+      "source": "https://en.wikipedia.org/wiki/Persian_traditional_music",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current sources define Reng as a dance-music form but provide no choreographic detail."
+    }
+  ],
+  "research_file": "research_results/reng.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +122,11 @@
   "slug": "reng",
   "sources": [
     "https://en.wikipedia.org/wiki/Persian_traditional_music",
-    "https://www.iranicaonline.org/articles/dance-raqs/"
+    "https://www.wikidata.org/wiki/Q11223087",
+    "https://es.wikipedia.org/wiki/Música_tradicional_persa",
+    "https://pt.wikipedia.org/wiki/Música_tradicional_persa",
+    "https://it.wikipedia.org/wiki/Musica_tradizionale_persiana"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

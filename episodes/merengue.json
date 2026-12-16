@@ -1,0 +1,896 @@
+{
+ "slug": "merengue",
+ "name": "Merengue",
+ "pack_version": "e2",
+ "built_at": "2026-12-16T07:15:27Z",
+ "researched_at": "2026-12-16T04:54:21Z",
+ "qc_score": 10.0,
+ "status": "complete",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An energetic, warm Dominican dance master from Santiago who emphasizes earthy connection, effortless knee action, and joyful musicality over rigid choreography.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Merengue",
+   "merengue dominicano",
+   "Dominican merengue",
+   "merengue típico",
+   "perico ripiao"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Merengue",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Forbidden Pulse of the Cibao",
+     "This is Merengue. Mid-19th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (JVOjIzGaTdE)",
+     "Title card: Merengue · Dominican Republic · Mid-19th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Merengue developed during the mid-19th century in the Cibao Valley around Santiago de los Caballeros in the Dominican Republic.",
+     "Early press accounts in the 1850s described it as a provocative dance that displaced the older tumba.",
+     "Originally executed to stringed instruments like the guitar and bandurria, it shifted in the 1880s when German merchants introduced the diatonic accordion in exchange for tobacco."
+    ],
+    "on_screen": [
+     "Map: Dominican Republic · Caribbean",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Merengue serves as the preeminent symbol of Dominican national identity, officially commemorated annually on November 26 as National Merengue Day.",
+     "It plays an active role in education, family gatherings, community feasts, and political campaigns.",
+     "Major celebrations include the annual Festival del Merengue held in Santo Domingo every July, alongside regional festivals in Puerto Plata and carnival festivities in La Vega and Santiago.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Merengue Haitian, Havana, 2012.webm (https://upload.wikimedia.org/wikipedia/commons/f/f6/Merengue_Haitian%2C_Havana%2C_2012.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Merengue is performed as a partner dance in 2/4 time where dancers take a step on every beat.",
+     "One foot marks the tempo while the other is dragged or stepped, creating a grounded marching dynamic.",
+     "As each weight change occurs, a pronounced, natural hip movement is produced.",
+     "Watch for Paso básico (Basic March), Paseo (Promenade), Lady's Turn / Vuelta cerrada."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (JVOjIzGaTdE)",
+     "Captions name each signature move as it appears",
+     "Formation: Couples navigating circular travel around the social floor."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Traditional folk merengue, or perico ripiao, is powered by a core trio: the European diatonic accordion, the Taíno güira (a textured metal cylinder scraped with a stiff metal fork), and the African tambora (a two-headed drum held on the lap and played with a stick on one side and a bare hand on the other).",
+     "The tambora's signature pattern is the quintillo, a five-hit syncopated figure bridging beats.",
+     "Listen for the Diatonic accordion, Tambora (two-headed drum), Güira (metal scraper), Saxophone.",
+     "The pulse is 2/4 at about 150 beats a minute.",
+     "A relentless, driving percussive churn powered by the scraping bite of the metal güira and the woody slap-and-thud of the tambora drum. Piercing, rapid-fire runs of the diatonic accordion or punchy brass horn lines soar overhead, alternating between lyrical couplets and hard-driving call-and-response syncopations."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Compadre Pedro Juan — Luis Alberti; Ojalá que llueva Café — Juan Luis Guerra; Suavemente — Elvis Crespo",
+     "Waveform or rhythm-pattern graphic: Straight marching pulse on every beat, quintillo five-hit syncopation on tambora, scraping downbeats with 'and-a' subdivisions on güira"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Traditional rural settings included open-air countryside parties, brothels such as Perico Ripiao in Santiago's El Hospedaje district, and neighborhood gatherings.",
+     "Under Trujillo and throughout the twentieth century, merengue moved into elite ballrooms, national festival stages, and urban discotheques.",
+     "Today it is danced across public squares, social clubs, family homes, and international stages, with participants wearing contemporary social attire or festive Dominican folkloric dress during civic parades."
+    ],
+    "on_screen": [
+     "Image gallery: 5 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key historical innovators include early 20th-century composer Francisco 'Ñico' Lora, who popularized accordion merengue; Toño Abreu and Hipólito Martínez (composers of 'Caña Brava'); big-band pioneer Luis Alberti (composer of 'Compadre Pedro Juan'); modern típico innovator Tatico Henríquez; combo pioneers Johnny Ventura and Félix del Rosario; and international contemporary stars including Juan Luis Guerra, Wilfrido Vargas, Milly Quezada, and Elvis Crespo.",
+     "Primary forms include merengue típico (or perico ripiao), rooted in the Cibao Valley; merengue de orquesta (urban big-band merengue); and merengue de guitarra.",
+     "Merengue descends from 19th-century Caribbean social dance fusions, sharing potential historical ties with the Cuban upa habanera and rural Dominican mangulina while superseding the older tumba."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Merengue is variant of Pambiche: A slower, syncopated offshoot of merengue characterized by a distinct double-slap rhythm on the tambora.",
+     "Merengue is influence of Mangulina: A traditional 6/8 Dominican folk dance rhythm played by traditional merengue ensembles.",
+     "Merengue is parent of Tumba: The older, elaborate 19th-century ballroom dance displaced across the Dominican Republic by the simpler, popular merengue.",
+     "Merengue is same region of Bachata: Dominican guitar-based partner dance sharing social dance floors and cultural heritage nationwide."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Stand facing partner in closed ballroom hold, knees slightly soft.",
+     "Step on the spot or slightly side-to-side on count 1, shifting full weight to the stepping foot.",
+     "Count it: 5-6-7-8.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "From scandalous 19th-century brothels to the glittering ballrooms of a dictator, merengue captured the soul of the Dominican Republic through three iconic instruments and a two-step march.",
+     "Sources: 8 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the fundamental marching weight shift in 2/4 time with relaxed knee flexion.",
+   "level": "Level 1: The March and Hip Settle",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the fundamental marching weight shift in 2/4 time with relaxed knee flexion..",
+      "Level: Level 1: The March and Hip Settle. Difficulty of the dance overall: beginner.",
+      "Your instructor: An energetic, warm Dominican dance master from Santiago who emphasizes earthy connection, effortless knee action, and joyful musicality over rigid choreography."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright yet relaxed, with soft knees allowing natural pelvic articulation; partners held closely intertwined in closed position.",
+      "Closed ballroom framing with lead's right hand on follower's back and clasped hands held stable; arm turns remain compact without forcing distance.",
+      "Marked, alternating hip motion directly resulting from natural bending and straightening of the knees on each weight change."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 5-6-7-8. The meter is 2/4.",
+      "Rhythm pattern: Straight marching pulse on every beat, quintillo five-hit syncopation on tambora, scraping downbeats with 'and-a' subdivisions on güira.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 105 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Stand facing partner in closed ballroom hold, knees slightly soft.",
+      "Step 2: Step on the spot or slightly side-to-side on count 1, shifting full weight to the stepping foot.",
+      "Footwork from the sources: One foot marks the beat while the other steps or drags along the floor, executing one step per beat with continuous weight shifts.",
+      "Drill: March in place counting 1-2, 1-2, placing full weight onto the ball and flat of each foot."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Step on the opposite foot on count 2, shifting weight and allowing natural, alternating hip settle.",
+      "Step 4: Maintain a steady marching cadence with one foot marking tempo and the other tracking smoothly along the floor.",
+      "Drill: Soft knee drill: isolate dropping the hip on the straight leg as the opposite knee bends."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: March smoothly side to side across 8 counts, dragging the trailing foot lightly."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid exaggerated forced hip wiggling disconnected from knee action; avoid breaking apart into loose open figures that disconnect the couple.",
+      "Teachers of this dance warn against: hitting each other's legs when bending knees",
+      "Teachers of this dance warn against: letting hand go during turns (spaghetti arms)"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform alternating seated foot stamps or taps on beats 1 and 2, gently swaying the shoulders and ribcage to emulate the hip drop. · For children: The Soldier March Game: Children march in pairs like playful soldiers to the 1-2 beat of the tambora, freezing when the accordion stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform alternating seated foot stamps or taps on beats 1 and 2, gently swaying the shoulders and ribcage to emulate the hip drop.",
+      "For children: The Soldier March Game: Children march in pairs like playful soldiers to the 1-2 beat of the tambora, freezing when the accordion stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 5-6-7-8.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 150 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the fundamental marching weight shift in 2/4 time with relaxed knee flexion..",
+      "Merengue serves as the preeminent symbol of Dominican national identity, officially commemorated annually on November 26 as National Merengue Day.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Establish a closed embrace and navigate circular tracks across the floor.",
+   "level": "Level 2: The Partner Hold and Floor Navigation",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Establish a closed embrace and navigate circular tracks across the floor..",
+      "Level: Level 2: The Partner Hold and Floor Navigation. Difficulty of the dance overall: beginner.",
+      "Your instructor: An energetic, warm Dominican dance master from Santiago who emphasizes earthy connection, effortless knee action, and joyful musicality over rigid choreography."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright yet relaxed, with soft knees allowing natural pelvic articulation; partners held closely intertwined in closed position.",
+      "Closed ballroom framing with lead's right hand on follower's back and clasped hands held stable; arm turns remain compact without forcing distance.",
+      "Marked, alternating hip motion directly resulting from natural bending and straightening of the knees on each weight change."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 5-6-7-8. The meter is 2/4.",
+      "Rhythm pattern: Straight marching pulse on every beat, quintillo five-hit syncopation on tambora, scraping downbeats with 'and-a' subdivisions on güira.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 105 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Progress the partnership smoothly in circular paths around the floor without breaking frame.",
+      "Drill: Connect in closed dance frame, synchronizing basic weight shifts together."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Paso básico (Basic March): Continuous weight transfers on every beat (1-2) with a dragging or stepping foot, producing natural lateral hip drop.",
+      "Paseo (Promenade): A stately, relaxed promenade walk performed during the introductory musical phrase.",
+      "Drill: Rotate the partnership slowly clockwise across 8 beats using small stepping increments."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Execute a promenade paseo walk forward and backward in tandem."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid exaggerated forced hip wiggling disconnected from knee action; avoid breaking apart into loose open figures that disconnect the couple.",
+      "Teachers of this dance warn against: hitting each other's legs when bending knees",
+      "Teachers of this dance warn against: letting hand go during turns (spaghetti arms)"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform alternating seated foot stamps or taps on beats 1 and 2, gently swaying the shoulders and ribcage to emulate the hip drop. · For children: The Soldier March Game: Children march in pairs like playful soldiers to the 1-2 beat of the tambora, freezing when the accordion stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform alternating seated foot stamps or taps on beats 1 and 2, gently swaying the shoulders and ribcage to emulate the hip drop.",
+      "For children: The Soldier March Game: Children march in pairs like playful soldiers to the 1-2 beat of the tambora, freezing when the accordion stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 5-6-7-8.",
+      "Full tempo, the whole sequence, twice. Formation: Couples navigating circular travel around the social floor."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 150 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Establish a closed embrace and navigate circular tracks across the floor..",
+      "Key historical innovators include early 20th-century composer Francisco 'Ñico' Lora, who popularized accordion merengue; Toño Abreu and Hipólito Martínez (composers of 'Caña Brava'); big-band pioneer Luis Alberti (composer of 'Compadre Pedro Juan'); modern típico innovator Tatico Henríquez; combo pioneers Johnny Ventura and Félix del Rosario; and international contemporary stars including Juan Luis Guerra, Wilfrido Vargas, Milly Quezada, and Elvis Crespo.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Maintain rhythm during up-tempo musical shifts and execute gentle closed turns.",
+   "level": "Level 3: Jaleo Acceleration and Turns",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Maintain rhythm during up-tempo musical shifts and execute gentle closed turns..",
+      "Level: Level 3: Jaleo Acceleration and Turns. Difficulty of the dance overall: beginner.",
+      "Your instructor: An energetic, warm Dominican dance master from Santiago who emphasizes earthy connection, effortless knee action, and joyful musicality over rigid choreography."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright yet relaxed, with soft knees allowing natural pelvic articulation; partners held closely intertwined in closed position.",
+      "Closed ballroom framing with lead's right hand on follower's back and clasped hands held stable; arm turns remain compact without forcing distance.",
+      "Marked, alternating hip motion directly resulting from natural bending and straightening of the knees on each weight change."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 5-6-7-8. The meter is 2/4.",
+      "Rhythm pattern: Straight marching pulse on every beat, quintillo five-hit syncopation on tambora, scraping downbeats with 'and-a' subdivisions on güira.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 105 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Maintain a steady marching cadence with one foot marking tempo and the other tracking smoothly along the floor.",
+      "Step 2: Progress the partnership smoothly in circular paths around the floor without breaking frame.",
+      "Drill: Accelerate marching tempo to match the double-time feel of the tambora quintillo."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Lady's Turn / Vuelta cerrada: A synchronized rotational turn for the follower executed over multiple counts while retaining partner hand contact.",
+      "Drill: Lead the partner through a gentle four-count underarm turn without dropping contact."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Transition seamlessly between straight basic march and circular turns during the jaleo."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid exaggerated forced hip wiggling disconnected from knee action; avoid breaking apart into loose open figures that disconnect the couple.",
+      "Teachers of this dance warn against: hitting each other's legs when bending knees",
+      "Teachers of this dance warn against: letting hand go during turns (spaghetti arms)"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform alternating seated foot stamps or taps on beats 1 and 2, gently swaying the shoulders and ribcage to emulate the hip drop. · For children: The Soldier March Game: Children march in pairs like playful soldiers to the 1-2 beat of the tambora, freezing when the accordion stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform alternating seated foot stamps or taps on beats 1 and 2, gently swaying the shoulders and ribcage to emulate the hip drop.",
+      "For children: The Soldier March Game: Children march in pairs like playful soldiers to the 1-2 beat of the tambora, freezing when the accordion stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 5-6-7-8.",
+      "Full tempo, the whole sequence, twice. Formation: Couples navigating circular travel around the social floor."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 150 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Maintain rhythm during up-tempo musical shifts and execute gentle closed turns..",
+      "Merengue descends from 19th-century Caribbean social dance fusions, sharing potential historical ties with the Cuban upa habanera and rural Dominican mangulina while superseding the older tumba.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 150,
+  "meter": "2/4",
+  "rhythm_pattern": "Straight marching pulse on every beat, quintillo five-hit syncopation on tambora, scraping downbeats with 'and-a' subdivisions on güira",
+  "instruments": [
+   "Diatonic accordion",
+   "Tambora (two-headed drum)",
+   "Güira (metal scraper)",
+   "Saxophone",
+   "Bass guitar",
+   "Brass section (trumpet, trombone)",
+   "Piano"
+  ],
+  "vocal_style": "High-energy, playful, conversational call-and-response with décima or copla verses, witty commentary, and rhythmic jaleo vocal shouts",
+  "musical_form": "Two-part structure: a melodic verse section (often preceded by a paseo) transitioning into an up-tempo, improvisational jaleo (mambo) section",
+  "mood": [
+   "energetic",
+   "infectious",
+   "celebratory",
+   "rhythmic",
+   "driving",
+   "playful"
+  ],
+  "sound_description": "A relentless, driving percussive churn powered by the scraping bite of the metal güira and the woody slap-and-thud of the tambora drum. Piercing, rapid-fire runs of the diatonic accordion or punchy brass horn lines soar overhead, alternating between lyrical couplets and hard-driving call-and-response syncopations.",
+  "listen_before_composing": [
+   "Compadre Pedro Juan — Luis Alberti",
+   "Ojalá que llueva Café — Juan Luis Guerra",
+   "Suavemente — Elvis Crespo",
+   "Caña Brava — Toño Abreu / Hipólito Martínez",
+   "Ojalá que llueva café — Juan Luis Guerra 4.40 (1989)",
+   "Suavemente — Elvis Crespo (1998)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Merengue (Dominican Republic). Meter 2/4. Tempo about 150 bpm. Rhythm pattern: Straight marching pulse on every beat, quintillo five-hit syncopation on tambora, scraping downbeats with 'and-a' subdivisions on güira. Instruments: Diatonic accordion, Tambora (two-headed drum), Güira (metal scraper), Saxophone, Bass guitar, Brass section (trumpet, trombone), Piano. Vocal style: High-energy, playful, conversational call-and-response with décima or copla verses, witty commentary, and rhythmic jaleo vocal shouts. Form: Two-part structure: a melodic verse section (often preceded by a paseo) transitioning into an up-tempo, improvisational jaleo (mambo) section. Mood: energetic, infectious, celebratory, rhythmic, driving, playful. It should sound like this: A relentless, driving percussive churn powered by the scraping bite of the metal güira and the woody slap-and-thud of the tambora drum. Piercing, rapid-fire runs of the diatonic accordion or punchy brass horn lines soar overhead, alternating between lyrical couplets and hard-driving call-and-response syncopations. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 105
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 150
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "JVOjIzGaTdE",
+   "checked_by_vision_model": true,
+   "title": "Bailando Merengue Mambo Callejero"
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Traditional rural settings included open-air countryside parties, brothels such as Perico Ripiao in Santiago's El Hospedaje district, and neighborhood gatherings. Under Trujillo and throughout the twentieth century, merengue moved into elite ballrooms, national festival stages, and urban discotheques. Today it is danced across public squares, social clubs, family homes, and international stages, with participants wearing contemporary social attire or festive Dominican folkloric dress during civic parades.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AAccord%C3%A9on_diatonique.jpg",
+    "https://commons.wikimedia.org/wiki/File%3A2006-06-03_Congas1.JPG",
+    "https://commons.wikimedia.org/wiki/File%3AMerengue_dancing.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Accord%C3%A9on_diatonique.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Accord%C3%A9on_diatonique.jpg/1280px-Accord%C3%A9on_diatonique.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAccord%C3%A9on_diatonique.jpg",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/2006-06-03_Congas1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/2006-06-03_Congas1.JPG/1280px-2006-06-03_Congas1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Stephan Czuratis (Jazz-face at de.wikipedia / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A2006-06-03_Congas1.JPG",
+    "description": "Congas"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Merengue_dancing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Merengue_dancing.jpg/1280px-Merengue_dancing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Garry Knight / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMerengue_dancing.jpg",
+    "description": "A couple dance to the band Merengada at London's South Bank."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Juan_Luis_Guerra_AC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Juan_Luis_Guerra_AC.jpg/1280px-Juan_Luis_Guerra_AC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Acancino / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJuan_Luis_Guerra_AC.jpg",
+    "description": "Juan Luis Guerra, Estadio Olimpico 2012"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Dominican_Republic_Merengue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/73/Dominican_Republic_Merengue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "https://www.flickr.com/photos/losmocanos / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADominican_Republic_Merengue.jpg",
+    "description": "Dominican Republic Merengue music band. El Prodigio concert."
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Merengue Haitian, Havana, 2012.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Merengue_Haitian%2C_Havana%2C_2012.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 3.0",
+    "attribution": "Nastya Yagushchenko / Wikimedia Commons / CC BY 3.0"
+   },
+   {
+    "title": "Shall We Dance show 31 \"Merengue\"",
+    "url": "https://archive.org/details/shallwedance31",
+    "year": 2001,
+    "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/us/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Image Dance, Salsa Merengue",
+    "url": "https://archive.org/details/411Show-ImageDanceSalsaMerengue473",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Close-up of the metal güira being scraped vigorously with a wire brush.",
+   "A weathered tambora drum held horizontally on the lap, struck alternately by bare palm and wooden stick.",
+   "Couples moving cheek-to-cheek in tight circular trajectories on a polished wooden floor.",
+   "Historic archival photographs of Rafael Trujillo presiding over festive ballroom dances."
+  ],
+  "costume_notes": "Traditional rural settings included open-air countryside parties, brothels such as Perico Ripiao in Santiago's El Hospedaje district, and neighborhood gatherings. Under Trujillo and throughout the twentieth century, merengue moved into elite ballrooms, national festival stages, and urban discotheques. Today it is danced across public squares, social clubs, family homes, and international stages, with participants wearing contemporary social attire or festive Dominican folkloric dress during civic parades.",
+  "setting_notes": "Merengue serves as the preeminent symbol of Dominican national identity, officially commemorated annually on November 26 as National Merengue Day. It plays an active role in education, family gatherings, community feasts, and political campaigns. Major celebrations include the annual Festival del Merengue held in Santo Domingo every July, alongside regional festivals in Puerto Plata and carnival festivities in La Vega and Santiago.",
+  "map": {
+   "country": "Dominican Republic",
+   "region": "Caribbean",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "5-6-7-8",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front",
+   "tempo progression: slow → full"
+  ],
+  "cues": [
+   "bend one knee at the time",
+   "keep your feet flat on the floor",
+   "drag your feet",
+   "keep elbows down"
+  ],
+  "common_mistakes": [
+   "hitting each other's legs when bending knees",
+   "letting hand go during turns (spaghetti arms)"
+  ],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "music_practice"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Basic Merengue Steps",
+    "counts": "5-6-7-8",
+    "description": "Stepping and dragging feet while bending alternating knees"
+   },
+   {
+    "name": "Basic Turn",
+    "counts": "5-6-7-8",
+    "description": "Clockwise turn with loose hand grip and elbow down"
+   }
+  ]
+ },
+ "gaps": [],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Merengue_music",
+  "https://www.wikidata.org/wiki/Q282131",
+  "https://es.wikipedia.org/wiki/Merengue_(género_musical)",
+  "https://fr.wikipedia.org/wiki/Merengue",
+  "https://pt.wikipedia.org/wiki/Merengue",
+  "https://de.wikipedia.org/wiki/Merengue",
+  "https://ich.unesco.org/en/RL/01162",
+  "https://archive.org/details/ERIC_ED146720"
+ ],
+ "claims_verified": 7,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "7a4a2e5e928c8868c31159af208b161f707500f94ef6a643353028989c294a78",
+ "hero_checked": "pass"
+}

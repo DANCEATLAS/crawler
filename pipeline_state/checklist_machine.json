@@ -342,6 +342,51 @@
    },
    "added": "2026-12-15",
    "from": "EDITORIAL_LOG.md"
+  },
+  {
+   "id": "T6.m1",
+   "parent": "T6",
+   "text": "The trigger that decides the exact millisecond to start speaking over the ongoing music.",
+   "why": "Without a trigger timing rule, the mentor will speak at random moments and clash with the audio.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "id": "T6.m2",
+   "parent": "T6",
+   "text": "The rule for recognizing an interruption and cutting off the current voice output.",
+   "why": "The mentor must stop talking immediately when the user speaks to maintain a natural conversation flow.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "id": "C3.m1",
+   "parent": "C3",
+   "text": "A defined boundary separating raw sensor streams from transmitted telemetry data.",
+   "why": "Without this boundary, internal system processes might inadvertently leak personal room details off the device.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "id": "L1.2.m1",
+   "parent": "L1.2",
+   "text": "The system includes vestibular adaptation profiles to ensure user comfort and safety during immersive augmented reality dance experiences.",
+   "why": "named by the red team: Users will suffer acute motion sickness and falls when virtual world backgrounds replace their living room walls while spinning.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-16",
+   "from": "R13"
   }
  ],
  "ties": [
@@ -552,6 +597,32 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "added": "2026-12-15"
+  },
+  {
+   "between": [
+    "T6",
+    "T14"
+   ],
+   "kind": "needs",
+   "why": "Speaking requires the mentor's voice intonation and friendly sound defined for each dance.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "between": [
+    "T6",
+    "M12"
+   ],
+   "kind": "needs",
+   "why": "Voice output timing depends on the sound delay on the device to keep speech and music synchronized.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-16"
   }
  ],
  "questions": [
@@ -833,6 +904,78 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "added": "2026-12-15"
+  },
+  {
+   "line": "W2",
+   "asks": "How does the scene builder handle occlusion when physical furniture overlaps with virtual architecture?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "line": "W2",
+   "asks": "What determines the transition speed when shifting from an empty ground state to a fully populated scene?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "line": "T6",
+   "asks": "How many seconds of silence should the mentor wait before prompting again?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "line": "T6",
+   "asks": "What specific phrase or sound causes the open microphone to register an interruption?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "line": "C3",
+   "asks": "How is audio data scrubbed of identifiable background voices before any state is shared?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "line": "C3",
+   "asks": "What exact confirmation does a user receive when local state telemetry is verified as empty?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "line": "R15",
+   "asks": "What specific physiological or spatial threshold marks the exact transition from watching to standing?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "line": "R15",
+   "asks": "How does the system maintain zero delay between the detected rise and the first welcoming action?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-16"
   }
  ],
  "refused": [
@@ -1255,6 +1398,36 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "on": "2026-12-15"
+  },
+  {
+   "line": "W2",
+   "what": "Rules for constructing empty spatial volumes before content is placed.",
+   "said": "This is a technical implementation detail, not a required element of the product.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-16"
+  },
+  {
+   "line": "C3",
+   "what": "A tie: C3 (Privacy of a body, a voice, a home: what leaves the device) cannot work without C1 (Children and machines that befriend: the law of each place, a parent's tools, th)",
+   "said": "C3 is a technical requirement; C1 is a legal/policy requirement. They are independent.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-16"
+  },
+  {
+   "line": "R15",
+   "what": "The trigger signal from the display that bridges watching a demonstration and deciding to move",
+   "said": "already on the list as R15. This is a description of a mechanism, not a part of the line.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-16"
   }
  ],
  "nights": [
@@ -1984,6 +2157,121 @@
     "gemini-3.5-flash-lite",
     "gemini-3.1-flash-lite"
    ]
+  },
+  {
+   "day": "2026-12-16",
+   "visited": [
+    {
+     "line": "W2",
+     "how": "gone over",
+     "needed": [
+      "A scene builder that generates spatial settings in real time",
+      "Models for ground surfaces, lighting, and architectural structures",
+      "Controls for spatial layout and atmospheric state",
+      "Integration with the world generation inputs",
+      "Rules for rendering space around the user dynamically",
+      "Clear visual boundaries between real and generated environments"
+     ],
+     "returned": {
+      "children": 1,
+      "ties": 2,
+      "questions": 2
+     },
+     "offered": 3
+    },
+    {
+     "line": "T6",
+     "how": "gone over",
+     "needed": [
+      "A rule for when to speak while music plays",
+      "Detection of when the user starts speaking",
+      "A way to stop talking instantly when interrupted",
+      "A limit so the mentor does not repeat its prompt",
+      "Silence after asking so the user can answer",
+      "A state where nothing is spoken until prompted"
+     ],
+     "returned": {
+      "children": 2,
+      "ties": 3,
+      "questions": 2
+     },
+     "offered": 6
+    },
+    {
+     "line": "C3",
+     "how": "gone over",
+     "needed": [
+      "Clear rules for what data stays local on the device",
+      "Measures for voice data anonymity before transmission",
+      "Boundaries for home environment scanning and storage",
+      "Transparent consent records for sensor data processing",
+      "Verification of third-party SDK data leakage prevention",
+      "Policy defining what personal artifacts never leave the hardware"
+     ],
+     "returned": {
+      "children": 1,
+      "ties": 3,
+      "questions": 2
+     },
+     "offered": 4
+    },
+    {
+     "line": "R15",
+     "how": "gone over",
+     "needed": [
+      "What visual cue on the screen triggers the viewer to stand up",
+      "How the system detects the exact frame the person begins to rise",
+      "The initial greeting spoken or displayed the instant the person is upright",
+      "How posture transition is distinguished from random fidgeting on the seat",
+      "The immediate spatial calibration needed when the room view changes",
+      "The precise state reset that clears the watching mode before the lesson starts"
+     ],
+     "returned": {
+      "children": 1,
+      "ties": 1,
+      "questions": 2
+     },
+     "offered": 3
+    }
+   ],
+   "documents": [
+    {
+     "document": "HANDOFF_V31.md",
+     "part": 1,
+     "of": 1,
+     "how": "read: nothing to add",
+     "depends_on": [
+      "Hero coverage and crawler pipeline performance",
+      "Viral section data layer and views",
+      "Database ingest-readiness and idempotency",
+      "Catalog visibility and overlay flip",
+      "Sacred flags and UNESCO references handling",
+      "Frontend navigation and back-stack fixes",
+      "Catalog depth and research batches ingestion"
+     ],
+     "returned": 3,
+     "offered": 0
+    }
+   ],
+   "candidates": [
+    {
+     "candidate": "R12",
+     "how": "known"
+    },
+    {
+     "candidate": "R13",
+     "how": "new"
+    }
+   ],
+   "proposed": 16,
+   "confirmed": 14,
+   "refused": 3,
+   "control_failed": 0,
+   "new_lines": 4,
+   "models": [
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite"
+   ]
   }
  ],
  "visited": {
@@ -2006,7 +2294,11 @@
   "K5": "2026-12-15",
   "B1": "2026-12-15",
   "R1": "2026-12-15",
-  "P2": "2026-12-15"
+  "P2": "2026-12-15",
+  "W2": "2026-12-16",
+  "T6": "2026-12-16",
+  "C3": "2026-12-16",
+  "R15": "2026-12-16"
  },
  "documents": {
   "ACTIVE_PROFILE_STANDARD.md": {
@@ -2035,6 +2327,13 @@
    "parts_read": 1,
    "of": 1,
    "on": "2026-12-15",
+   "by": "gemini-3.5-flash-lite"
+  },
+  "HANDOFF_V31.md": {
+   "mark": "a1914d84d401",
+   "parts_read": 1,
+   "of": 1,
+   "on": "2026-12-16",
    "by": "gemini-3.5-flash-lite"
   }
  },
@@ -2115,17 +2414,31 @@
    "on": "2026-12-15",
    "why": "The safety of movement, including floor impact, is covered by the health and safety requirements in C2.",
    "as": "C2"
+  },
+  "R12": {
+   "verdict": "known",
+   "by": "gemini-3.1-flash-lite",
+   "on": "2026-12-16",
+   "why": "The checklist already includes health and safety monitoring for exertion and physical limits under C2.",
+   "as": "C2"
+  },
+  "R13": {
+   "verdict": "new",
+   "by": "gemini-3.1-flash-lite",
+   "on": "2026-12-16",
+   "why": "",
+   "as": "L1.2.m1"
   }
  },
  "score": {
   "gemini-3.5-flash-lite": {
-   "proposed": 121,
-   "refused": 42,
-   "confirmed": 77,
+   "proposed": 137,
+   "refused": 45,
+   "confirmed": 90,
    "thrown_out_by_a_session": 7
   },
   "gemini-3.1-flash-lite": {
-   "checked": 119,
+   "checked": 135,
    "failed_the_control": 1
   }
  },

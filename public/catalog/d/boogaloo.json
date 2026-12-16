@@ -402,40 +402,162 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 10,
+  "have": 14,
   "of": 15,
   "missing": [
    {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
+   "mistakes": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "JBQqA8wd7Zo",
+   "url": "https://www.youtube.com/watch?v=JBQqA8wd7Zo",
+   "title": "CÓMO  BAILAR BOOGALOO 💃🕺 - TUTORIAL PASO A PASO - CLASES DE RITMOS LATINOS #02",
+   "channel": "Viaje de Éxito - Clases de Salsa y Bachata",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Dance demonstration in living room"
+    },
+    {
+     "t": "0:15",
+     "seconds": 15,
+     "segment": "context",
+     "note": "Introduction of hosts and brief historical overview"
+    },
+    {
+     "t": "2:10",
+     "seconds": 130,
+     "segment": "breakdown",
+     "note": "Explanation of Boogaloo technique (knee flexion and head movement)"
+    },
+    {
+     "t": "3:47",
+     "seconds": 227,
+     "segment": "breakdown",
+     "note": "Basic Boogaloo step demonstration"
+    },
+    {
+     "t": "4:44",
+     "seconds": 284,
+     "segment": "breakdown",
+     "note": "Variation 1: Taps with walking"
+    },
+    {
+     "t": "5:38",
+     "seconds": 338,
+     "segment": "breakdown",
+     "note": "Variation 2: Chachacha"
+    },
+    {
+     "t": "6:47",
+     "seconds": 407,
+     "segment": "breakdown",
+     "note": "Variation 3: Kicks (Patadas)"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Técnica del Boogaloo",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Flexión de rodillas con movimiento de cabeza hacia atrás"
+    },
+    {
+     "name": "Paso básico del Boogaloo",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Alternación de pasos y taps con torso y cabeza"
+    },
+    {
+     "name": "Taps con caminata",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Paso básico añadiendo tres pasos hacia los costados"
+    },
+    {
+     "name": "Chachacha",
+     "counts": "1-2-3 cha-cha-cha 6-7 cha-cha-cha",
+     "description": "Variación rítmica del chachacha adaptada al boogaloo"
+    },
+    {
+     "name": "Patadas",
+     "counts": "1-2-3-4-i-5-6-i-7-cha-cha-cha",
+     "description": "Paso básico con pataditas en los tiempos intermedios"
+    }
+   ],
+   "cues": [
+    "1-2-3-4-5-6-7-8",
+    "cha-cha-cha",
+    "paso, tap"
+   ],
+   "images": [
+    "utiliza la mano como un indicador"
+   ],
+   "common_mistakes": [
+    "No flexionar las rodillas",
+    "No calentar el cuello antes de empezar"
+   ],
+   "safety": [
+    "Recuerda entrar en calor primero, porque si no el dolor lo vas a sentir mucho al otro día."
+   ],
+   "teacher_style": "The teacher breaks down each movement clearly with verbal counts and physical demonstrations from multiple angles. He pairs technical details like knee flexion with an encouraging, energetic tone.",
+   "distinctive_method": "Integrating head isolation and neck relaxation explicitly into every basic footwork variation.",
+   "what_works": [
+    "Clear demonstration from both front and back views",
+    "Detailed breakdown of upper body and lower body separately before combining"
+   ],
+   "what_hinders": [
+    "Fast transitions between steps without verbal summaries"
+   ],
+   "evidence": [
+    {
+     "start_s": 212,
+     "end_s": 230,
+     "topic": "movement",
+     "observation": "Teacher demonstrates knee flexion while keeping the torso upright",
+     "viewpoint": "side, unknown mirror",
+     "cannot_infer": "weight distribution details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 416,
+     "end_s": 427,
+     "topic": "teaching",
+     "observation": "Both teachers demonstrate the basic step facing away from the camera",
+     "viewpoint": "back, unknown mirror",
+     "cannot_infer": "exact foot pressure",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 5,
+  "gaps": 4,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/boogaloo.json"
  },
- "fingerprint": "3b1fb0d0fd9fe699",
- "updated": "2026-12-15"
+ "fingerprint": "46fb8db9e9ced96c",
+ "updated": "2026-12-16"
 }

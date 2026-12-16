@@ -1,67 +1,70 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
     "movement_profile": {
-      "arms_and_hands": "free, expressive gestures conveying emotion",
-      "difficulty": "beginner to intermediate",
-      "footwork": "not codified; includes barefoot dancing and floor contact",
-      "formation_and_space": "solo or small groups, flexible spatial use",
-      "hips_and_torso": "engaged with weight shifts and tension/release",
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
       "levels_and_jumps": "not described in sources",
-      "partnering": "not typical",
-      "posture": "natural, relaxed, expressive",
-      "signature_moves": [
-        {
-          "description": "Deliberate transfer of body weight to express emotion and movement flow",
-          "name": "weight shift"
-        },
-        {
-          "description": "Use of the floor to ground movement and explore body weight",
-          "name": "floor contact"
-        }
-      ],
-      "tempo_feel": "variable, often slow to moderate with improvisational flow",
-      "what_to_avoid": "Avoid rigid, mechanical movements; do not treat as purely technical ballet steps."
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
     },
     "music_profile": {
       "instruments": [
         "drums",
-        "sistrum",
-        "xylophone",
-        "percussion",
-        "classical instruments"
+        "xylophones",
+        "rhythm instruments"
       ],
-      "meter": "variable",
+      "meter": "not described in sources",
       "mood_keywords": [
-        "expressive",
-        "emotional",
         "dramatic",
-        "natural",
-        "improvisational"
+        "intense",
+        "experimental"
       ],
-      "musical_form": "varied; some dances performed without music",
+      "musical_form": "not described in sources",
       "reference_recordings": [],
-      "rhythm_pattern": "often irregular or free rhythm; percussion-based",
-      "sound_description": "Music ranges from classical to experimental percussion, often emphasizing rhythm and mood to support expressive, improvisational movement.",
-      "tempo_bpm": "variable",
-      "vocal_style": "not specified"
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
     },
     "teaching": {
       "basic_steps": [
-        "Focus on natural breathing and relaxation",
-        "Explore weight shifts and floor contact",
-        "Use improvisation to express emotions",
-        "Incorporate tension and release in movements",
-        "Practice slow, deliberate gestures emphasizing feeling"
+        "not described in sources"
       ],
-      "formation": "primarily solo or small groups; no fixed formations",
-      "level_notes": "Beginners start with awareness of breath and natural movement; no strict technique prescribed.",
-      "rhythm": "variable; often free rhythm or percussion-based"
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "e27f1f12fddbd541a22a786af5f62f4d015d9496f6fe130bec5c14ffa970b6cf",
+  "fingerprint": "3237b45dd6a436e92d005b9a2f0a622fd5174f869f7794b28437143aef32b184",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -69,7 +72,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture, formation_and_space, what_to_avoid",
+      "music_structure: meter, rhythm_pattern, sound_description",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there surviving notation scores or specific pedagogical exercises from the Wigman or Laban schools that can be used to reconstruct basic movements? Evidence needed: Labanotation archives or historical training manuals."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -96,7 +102,17 @@
   ],
   "music_options": [],
   "name": "expressionist dance",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "2926bec2358aa53c",
+      "next_evidence": "Labanotation archives or historical training manuals.",
+      "question": "Are there surviving notation scores or specific pedagogical exercises from the Wigman or Laban schools that can be used to reconstruct basic movements?",
+      "source": "https://en.wikipedia.org/wiki/Expressionist_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current sources provide history but lack the technical 'how-to' for a modern interactive platform."
+    }
+  ],
   "research_file": "research_results/expressionist-dance.json",
   "runtime_active": false,
   "scope": {
@@ -110,10 +126,11 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Expressionist_dance",
     "https://www.wikidata.org/wiki/Q778382",
+    "https://de.wikipedia.org/wiki/Ausdruckstanz",
     "https://es.wikipedia.org/wiki/Danza_expresionista",
     "https://fr.wikipedia.org/wiki/Danse_expressionniste",
-    "https://de.wikipedia.org/wiki/Ausdruckstanz"
+    "https://it.wikipedia.org/wiki/Espressionismo_(danza)"
   ],
-  "state": "teaching_withheld",
+  "state": "researching",
   "video_evidence": []
 }

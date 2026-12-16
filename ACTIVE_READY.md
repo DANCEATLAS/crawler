@@ -1,8 +1,8 @@
 # Active-ready — the starting line
 
-_Measured 2026-12-15 by `pipeline/readiness.py` (standard AR-1); no model calls. The goal: many thousands._
+_Measured 2026-12-16 by `pipeline/readiness.py` (standard AR-1); no model calls. The goal: many thousands._
 
-## 188 profiles are active-ready
+## 193 profiles are active-ready
 
 Active-ready means the machine has gathered and source-checked everything an AI teaching service needs to write the lesson for that dance. It is not human-reviewed, rights-cleared or platform-tested: that comes after this line (ACTIVE_PROFILE_STANDARD.md).
 
@@ -12,38 +12,38 @@ Since 30 November 2026 a studied video is read against what the dance is (`pipel
 
 | Step | Profiles |
 |---|---:|
-| In the atlas | 1,649 |
-| Researched from sources (in the atlas) | 1,354 |
-| Published (passed every gate) | 1,189 |
-| **Active-ready** | **188** |
-| One item short | 193 |
-| Two items short | 120 |
-| Three to five short | 224 |
-| Story-ready, teaching withheld (sacred or restricted) | 157 |
+| In the atlas | 1,665 |
+| Researched from sources (in the atlas) | 1,391 |
+| Published (passed every gate) | 1,219 |
+| **Active-ready** | **193** |
+| One item short | 199 |
+| Two items short | 121 |
+| Three to five short | 231 |
+| Story-ready, teaching withheld (sacred or restricted) | 169 |
 
-Video studied so far: 829 lessons, 884 performances.
+Video studied so far: 864 lessons, 884 performances.
 
-Pace over the last two weeks: +59 active-ready a week.
-Pace over the last two weeks: +201 published a week.
+Pace over the last two weeks: +48 active-ready a week.
+Pace over the last two weeks: +190 published a week.
 
 ## What holds profiles back most
 
 | Missing item | Profiles |
 |---|---:|
-| the steps with their counts | 557 |
-| what to avoid: common mistakes or safety | 342 |
-| a hero video that passed the vision check | 292 |
-| a licensed picture or licensed footage | 255 |
-| a lesson or performance the machine studied, with timestamps | 254 |
-| two or more signature moves | 191 |
-| ordered basic steps or a lesson ladder | 162 |
-| posture | 154 |
-| tempo, meter or the teacher's count | 138 |
-| arms and hands | 135 |
-| the instruments and what the music sounds like | 116 |
-| origins, meaning and occasions, dress and setting — written from sources | 115 |
-| formation and use of space | 65 |
-| known to be living, revived or historical | 9 |
+| the steps with their counts | 562 |
+| what to avoid: common mistakes or safety | 340 |
+| a hero video that passed the vision check | 277 |
+| a lesson or performance the machine studied, with timestamps | 261 |
+| a licensed picture or licensed footage | 258 |
+| two or more signature moves | 193 |
+| ordered basic steps or a lesson ladder | 167 |
+| posture | 159 |
+| tempo, meter or the teacher's count | 146 |
+| arms and hands | 141 |
+| the instruments and what the music sounds like | 122 |
+| origins, meaning and occasions, dress and setting — written from sources | 116 |
+| formation and use of space | 68 |
+| known to be living, revived or historical | 7 |
 
 ## Closest to the line
 
@@ -65,7 +65,7 @@ Pace over the last two weeks: +201 published a week.
 - **Biguine** — needs: the steps with their counts
 - **Bihu** — needs: a hero video that passed the vision check
 - **Bomba** — needs: a hero video that passed the vision check
-- **Bomba del Chota** — needs: what to avoid: common mistakes or safety
+- **Boogaloo** — needs: a hero video that passed the vision check
 - **Bossa Nova** — needs: a hero video that passed the vision check
 - **Branle** — needs: a hero video that passed the vision check
 - **Brazilian Zouk** — needs: a licensed picture or licensed footage

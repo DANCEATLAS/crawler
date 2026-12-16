@@ -5,9 +5,9 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 8,
-  "missing": 21
+  "held": 2,
+  "one_witness": 7,
+  "missing": 20
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -45,10 +45,11 @@
    "state": "missing"
   },
   "counted": {
-   "state": "one witness",
+   "state": "held",
    "value": "teachers count it aloud to two, four or eight",
    "witnesses": [
-    "the teacher 北京南舞团, in a filmed lesson"
+    "the teacher 北京南舞团, in a filmed lesson",
+    "the teacher 甜甜CP, in a filmed lesson"
    ],
    "count": 8,
    "say_otherwise": 0
@@ -60,8 +61,32 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
+    {
+     "step": "A组",
+     "counts": "四个八拍+四拍",
+     "teacher": "甜甜CP",
+     "lesson": "SeqDOHtpCgQ"
+    },
+    {
+     "step": "B组",
+     "counts": "八个八拍",
+     "teacher": "甜甜CP",
+     "lesson": "SeqDOHtpCgQ"
+    },
+    {
+     "step": "C组",
+     "counts": "四个八拍",
+     "teacher": "甜甜CP",
+     "lesson": "SeqDOHtpCgQ"
+    },
+    {
+     "step": "D组",
+     "counts": "八个八拍",
+     "teacher": "甜甜CP",
+     "lesson": "SeqDOHtpCgQ"
+    },
     {
      "step": "Arm movement",
      "counts": "1-2-3-4",
@@ -73,22 +98,11 @@
      "counts": "1-2-3-4",
      "teacher": "北京南舞团",
      "lesson": "YVQlbKc2uzY"
-    },
-    {
-     "step": "Arm movement",
-     "counts": "1-2-3-4 / 5-6-7-8",
-     "teacher": "北京南舞团",
-     "lesson": "YVQlbKc2uzY"
-    },
-    {
-     "step": "Arm movement",
-     "counts": "1-2-3-4 / 5-6-7-8",
-     "teacher": "北京南舞团",
-     "lesson": "YVQlbKc2uzY"
     }
    ],
    "witnesses": [
-    "the teacher 北京南舞团, in a filmed lesson"
+    "the teacher 北京南舞团, in a filmed lesson",
+    "the teacher 甜甜CP, in a filmed lesson"
    ]
   },
   "beat_grids": {
@@ -176,7 +190,13 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
   },
   "by_those_who_know": {
    "state": "missing"
@@ -189,5 +209,5 @@
   "the_tradition_is_named": "People's Republic of China, East Asia",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-16"
 }

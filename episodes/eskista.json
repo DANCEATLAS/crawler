@@ -2,7 +2,7 @@
  "slug": "eskista",
  "name": "Eskista",
  "pack_version": "e2",
- "built_at": "2026-12-15T07:52:14Z",
+ "built_at": "2026-12-16T07:15:26Z",
  "researched_at": "2026-12-02T07:53:06Z",
  "qc_score": 9.55,
  "status": "draft",
@@ -319,7 +319,8 @@
      "duration_s": 60,
      "narration": [
       "Teachers of this dance warn against: stiff shoulders",
-      "Teachers of this dance warn against: moving the face while dancing"
+      "Teachers of this dance warn against: moving the face while dancing",
+      "Teachers of this dance warn against: shoulders not moving to the correct beat"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -465,7 +466,8 @@
      "duration_s": 60,
      "narration": [
       "Teachers of this dance warn against: stiff shoulders",
-      "Teachers of this dance warn against: moving the face while dancing"
+      "Teachers of this dance warn against: moving the face while dancing",
+      "Teachers of this dance warn against: shoulders not moving to the correct beat"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -609,7 +611,8 @@
      "duration_s": 60,
      "narration": [
       "Teachers of this dance warn against: stiff shoulders",
-      "Teachers of this dance warn against: moving the face while dancing"
+      "Teachers of this dance warn against: moving the face while dancing",
+      "Teachers of this dance warn against: shoulders not moving to the correct beat"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -751,30 +754,34 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front",
+   "views used by most teachers: front, side",
    "tempo progression: slow → full"
   ],
   "cues": [
-   "say the count before the move",
-   "name the body part, then the direction",
-   "one correction at a time"
+   "shake your shoulders",
+   "to the beat",
+   "side to side"
   ],
   "common_mistakes": [
    "stiff shoulders",
-   "moving the face while dancing"
+   "moving the face while dancing",
+   "shoulders not moving to the correct beat",
+   "knees bent too much or posture issues"
   ],
   "segment_order": [
    "intro",
    "warmup",
    "slow_practice",
+   "context",
    "layering",
    "breakdown",
-   "music_practice"
+   "music_practice",
+   "recap"
   ],
   "steps_as_taught": [
    {
@@ -791,6 +798,16 @@
     "name": "Torso Movement",
     "counts": "1-2",
     "description": "Side-to-side torso movement combined with shoulder bounces."
+   },
+   {
+    "name": "Shoulder Shaking / Rolling",
+    "counts": "on the beat",
+    "description": "Rapid, rhythmic rolling and bouncing of the shoulders"
+   },
+   {
+    "name": "Side to Side Shoulder Movement",
+    "counts": "on the beat",
+    "description": "Alternating shoulder actions side to side"
    }
   ]
  },
@@ -812,6 +829,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "f1e6b5df90485c0acdb18e030fcb5263922db019bd431fb691371023bbcfffae",
+ "input_fingerprint": "2ed73fdf5796748c041f0239b7227c48e2ea27bfcd33e51d25180869625b6c04",
  "hero_checked": null
 }

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "russian-folk-dance",
  "name": "Russian folk dance",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "RU"
@@ -11,10 +11,18 @@
   "slug": "russian-folk-dance",
   "name": "Russian folk dance",
   "country": "Russia",
+  "country_code": "RU",
+  "flag_emoji": "🇷🇺",
   "region": "Europe",
-  "tagline": "Russia — n important part of Russian culture",
-  "profile": "Russian folk dance (Russian: Русский народный танец) is an important part of Russian culture. Some of the unique characteristics suggest that many elements were developed by the early Russian population.",
-  "insight": "Russian folk dance (Russian: Русский народный танец) is an important part of Russian culture.",
+  "family": "folk-circle",
+  "era": "10th century to present",
+  "tagline": "A high-velocity Eurasian fusion of acrobatic squats, stomps, and circular formations.",
+  "profile": "Russian folk dance is a high-energy tradition characterized by a blend of Slavic roots and Eurasian influences acquired through centuries of migration and trade. Known for its distinct gender roles, the form features male dancers performing athletic feats such as the prisiadka (squat work) and split jumps, while women often lead the horovod (circle dance). The tradition transitioned from a lower-class social activity in the 10th century to a globally recognized stage art, famously influencing the Ballets Russes. Today, it remains a living cultural pillar, defined by its vibrant red costumes and the use of the kokoshnik headdress.",
+  "insight": "Male dancers strike their own soles, thighs, and chests with flat palms in a percussive display similar to German Schuhplattler but performed at a significantly faster tempo.",
+  "aliases": [
+   "Russian traditional dance",
+   "Русский народный танец"
+  ],
   "related": [
    "acro-dance",
    "african-dance",
@@ -29,7 +37,10 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Russian_folk_dance",
-   "Source: Russian folk dance on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Russian_folk_dance"
+   "Source: Russian folk dance on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Russian_folk_dance",
+   "https://www.wikidata.org/wiki/Q17053025",
+   "https://es.wikipedia.org/wiki/Danza_folclórica_rusa",
+   "https://it.wikipedia.org/wiki/Danza_popolare_russa"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Russian_folk_dance",
   "wikidata_qid": "Q17053025",
@@ -44,7 +55,7 @@
     "viral_score": 0
    }
   ],
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "_albums": [
    {
     "title": "Russian Folk Dances of the Moiseyev Dance Company",
@@ -56,6 +67,93 @@
    }
   ],
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-16T05:32:15Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Russian folk dance emerged as a distinct cultural expression as early as the 10th century, shaped by the vast geography of the Russian landscape and its position as a crossroads for Eurasian migration. Historically, these dances were the domain of the lower classes, serving as communal entertainment while the upper classes typically remained observers. Over centuries, the constant interaction between Russia's numerous ethnic groups and neighboring cultures in the Balkans, Middle East, and East Asia created a diverse repertoire of movements. This evolution is most visible in the contrast between the 'furious' and 'gentle' musical foundations that dictate the pace of the dance.\n\nHow it is danced depends heavily on the specific sub-genre, but the most recognizable elements involve intense physical vigor. Male dancers specialize in 'squat work,' or knee-bending elements known as prisiadka, which require immense lower-body strength. These are often punctuated by stomping, clapping, and acrobatic tricks like the Russian split jump, where the dancer leaps into the air and touches their toes in a wide split. In contrast, the horovod represents the ancient Slavic tradition of the circle dance, which is often more lyrical and processional. The tempo of the music frequently changes over time, starting at a moderate pace and accelerating to an expeditious, high-velocity finish that demands rapid footwork and percussive body strikes.\n\nMusic and instruments provide the rhythmic backbone for these athletic displays. The soundscape ranges from delicate, flowing melodies to aggressive, driving rhythms. While specific instruments are not detailed in the primary sources, the music is described as having a tempo that evolves throughout the performance to support the increasing complexity of the dancers' movements. This musicality is inseparable from the costumes, which are designed to enhance the visual impact of the motion. Red is the dominant color, chosen for its traditional association with beauty. Women wear embroidered shirts, ornamented aprons, and the iconic kokoshnik headdress, often carrying a pocket square that adds a graceful trail to their movements. Men wear narrow trousers tucked into high red boots, which are essential for the percussive stomping and striking techniques.\n\nThese dances are not merely for entertainment but are deeply tied to the Russian calendar and social structure. Costumes and specific dance variations are often dictated by holidays and seasonal events. The tradition has also crossed over into the realm of high art; the Ballets Russes famously integrated folk steps and motifs into their professional productions, bridging the gap between village squares and international stages. Despite these adaptations for the concert stage, the core elements—the circle formations, the percussive strikes, and the acrobatic jumps—remain a living testament to the early Russian populations that developed them.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/%D0%9F%D0%BB%D1%8F%D1%81%D0%BA%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/%D0%9F%D0%BB%D1%8F%D1%81%D0%BA%D0%B0.jpg/1280px-%D0%9F%D0%BB%D1%8F%D1%81%D0%BA%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1914,
+    "height": 1600,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Klavdy Lebedev / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%D0%9F%D0%BB%D1%8F%D1%81%D0%BA%D0%B0.jpg",
+    "description": "Пляска. 1900. Холст, масло. 26x31 см.   Государственный музей искусств им. А.Кастеева Республики Казахстан, Алматы"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Russian_dancer_at_the_Imagine_Cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Russian_dancer_at_the_Imagine_Cup.jpg/1280px-Russian_dancer_at_the_Imagine_Cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 5616,
+    "height": 3744,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "ImagineCup / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARussian_dancer_at_the_Imagine_Cup.jpg",
+    "description": "Russian dancer at the Imagine Cup"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/%D0%A2%D0%B5%D0%B0%D1%82%D1%80_%D1%82%D0%B0%D0%BD%D1%86%D0%B0_%22%D0%93%D0%B6%D0%B5%D0%BB%D1%8C%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/%D0%A2%D0%B5%D0%B0%D1%82%D1%80_%D1%82%D0%B0%D0%BD%D1%86%D0%B0_%22%D0%93%D0%B6%D0%B5%D0%BB%D1%8C%22.jpg/1280px-%D0%A2%D0%B5%D0%B0%D1%82%D1%80_%D1%82%D0%B0%D0%BD%D1%86%D0%B0_%22%D0%93%D0%B6%D0%B5%D0%BB%D1%8C%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3000,
+    "height": 1999,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Aril888 / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%D0%A2%D0%B5%D0%B0%D1%82%D1%80_%D1%82%D0%B0%D0%BD%D1%86%D0%B0_%22%D0%93%D0%B6%D0%B5%D0%BB%D1%8C%22.jpg",
+    "description": "ГБУК г. Москвы «Московский государственный академический театр танца «Гжель»"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/%D0%A2%D0%B5%D0%B0%D1%82%D1%80_%D1%82%D0%B0%D0%BD%D1%86%D0%B0_%22%D0%93%D0%B6%D0%B5%D0%BB%D1%8C%225.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/bf/%D0%A2%D0%B5%D0%B0%D1%82%D1%80_%D1%82%D0%B0%D0%BD%D1%86%D0%B0_%22%D0%93%D0%B6%D0%B5%D0%BB%D1%8C%225.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 796,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Aril888 / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%D0%A2%D0%B5%D0%B0%D1%82%D1%80_%D1%82%D0%B0%D0%BD%D1%86%D0%B0_%22%D0%93%D0%B6%D0%B5%D0%BB%D1%8C%225.jpg",
+    "description": "Театр танца \"Гжель\""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Fonar.tv_%D0%A3%D0%B7%D0%BE%D1%80%D0%BD%D1%8B%D0%B9_%D1%85%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D0%B4_2015_44.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Fonar.tv_%D0%A3%D0%B7%D0%BE%D1%80%D0%BD%D1%8B%D0%B9_%D1%85%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D0%B4_2015_44.jpg/1280px-Fonar.tv_%D0%A3%D0%B7%D0%BE%D1%80%D0%BD%D1%8B%D0%B9_%D1%85%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D0%B4_2015_44.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2048,
+    "height": 1365,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "fonar.tv / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFonar.tv_%D0%A3%D0%B7%D0%BE%D1%80%D0%BD%D1%8B%D0%B9_%D1%85%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D0%B4_2015_44.jpg",
+    "description": "Фестиваль «Узорный хоровод 2015» 2 мая 2015 в городе Грайворон Белгородской области. Мировой рекорд — в узорном хороводе участвовал 2511 человек — это самый массовый танец на планете."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Russian_dancers%2C_%288-29-22%29_LOC_npcc.06898.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Russian_dancers%2C_%288-29-22%29_LOC_npcc.06898.jpg/1280px-Russian_dancers%2C_%288-29-22%29_LOC_npcc.06898.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 5355,
+    "height": 4292,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "National Photo Company Collection / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARussian_dancers%2C_%288-29-22%29_LOC_npcc.06898.jpg",
+    "description": "Title: Russian dancers, [8/29/22]\nAbstract/medium: National Photo Company Collection (Library of Congress)\n\nPhysical description: 1 negative :"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/%D0%9F%D0%B5%D1%81%D0%BD%D0%B8_%D0%90.%D0%92._%D0%9A%D0%BE%D0%BB%D1%8C%D1%86%D0%BE%D0%B2%D0%B0_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/57/%D0%9F%D0%B5%D1%81%D0%BD%D0%B8_%D0%90.%D0%92._%D0%9A%D0%BE%D0%BB%D1%8C%D1%86%D0%BE%D0%B2%D0%B0_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 857,
+    "height": 565,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%D0%9F%D0%B5%D1%81%D0%BD%D0%B8_%D0%90.%D0%92._%D0%9A%D0%BE%D0%BB%D1%8C%D1%86%D0%BE%D0%B2%D0%B0_crop.jpg",
+    "description": "1900-е Песни А.В. Кольцова. — Москва Литография Т-ва И.Д. Сытина"
+   }
+  ],
+  "publish_gate": "publish",
+  "movie_ready": true,
+  "tradition_status": "living",
   "tutorials": [
    {
     "youtube_id": "0f6n1NEfMzE",
@@ -84,6 +182,319 @@
    "belly-dance",
    "burmese-dance"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Many Russian dances have been documented since the 10th century. The tradition developed through a Eurasian cultural mix resulting from Russia's size, location, and history of invasions, migration, and trade. Historically, these dances were practiced by the lower classes, while the upper classes typically watched the performers rather than participating.",
+   "how_it_is_danced": "The dance features a mix of 'furious' and 'gentle' movements. Men perform squat work (knee bending), stomping, and acrobatic tricks like split jumps. They also engage in percussive body striking, hitting the soles, thighs, knees, and chest with flat hands. Women often participate in the Horovod, a circular formation with roots in ancient Slavic traditions. The tempo is known to change and accelerate over time.",
+   "music_and_instruments": "The music is characterized by its range from gentle to furious. It often features an expeditious tempo that changes during the performance. While specific instruments are not listed in the sources, the music is described as the essential basis for the rhythmic stomping and clapping elements.",
+   "costume_and_setting": "Costumes are highly detailed and vary by event. Women wear embroidered shirts, belts, ornamented aprons, and the kokoshnik headdress, often carrying a pocket square. Men wear shirts, belts, narrow trousers, and high red boots. Red is a primary color due to its association with beauty in Russian tradition.",
+   "occasions_and_meaning": "Dances are often based on specific events such as holidays. The traditions play an important role in the culture and reflect the interaction between Russia's many ethnic groups. The color red and specific headdresses like the kokoshnik carry deep traditional meanings related to beauty and festive status.",
+   "notable_figures": "The sources mention the Ballets Russes as a significant entity that invoked Russian folk dances and music in their artistic pieces, though individual folk dancers are not named.",
+   "regional_variants": "The sources list several specific dances including Barynya, Beryozka, Kamarinskaya, Khorovod, Prisiadki, Troika, Tropak, Tsyganochka, and Yablochko.",
+   "lineage": "Russian folk dance is a subclass of East-Slavic folk dance. It shares circular roots with the Balkan Choros and has influenced professional forms like the Ballets Russes."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Prisiadka (squatting and extending one leg)",
+    "Stomping in rhythm with the music",
+    "Body striking (palms hitting thighs and chest)",
+    "Split jumps (leaping with legs extended horizontally)",
+    "Horovod (walking in a circular formation)"
+   ],
+   "rhythm": "Variable tempo, often starting slow and becoming expeditious",
+   "formation": "Circle (Horovod) or solo/group lines for male acrobatic work",
+   "level_notes": "Male parts require high physical fitness for squats and jumps; female parts focus on graceful circular patterns."
+  },
+  "claims": [
+   {
+    "text": "Russian folk dance has been documented since at least the 10th century.",
+    "source": "https://en.wikipedia.org/wiki/Russian_folk_dance"
+   },
+   {
+    "text": "The dance features a unique male technique of striking various body parts with flat hands.",
+    "source": "https://en.wikipedia.org/wiki/Russian_folk_dance"
+   },
+   {
+    "text": "The color red is a central element of the costumes due to its cultural link to beauty.",
+    "source": "https://it.wikipedia.org/wiki/Danza_popolare_russa"
+   },
+   {
+    "text": "The Horovod is a circular dance with ancient Slavic origins.",
+    "source": "https://es.wikipedia.org/wiki/Danza_folclórica_rusa"
+   },
+   {
+    "text": "Male dancers perform specific knee-bending movements known as squat work.",
+    "source": "https://en.wikipedia.org/wiki/Russian_folk_dance"
+   },
+   {
+    "text": "The music for these dances is characterized by its shifting intensity between soft and aggressive.",
+    "source": "https://it.wikipedia.org/wiki/Danza_popolare_russa"
+   },
+   {
+    "text": "The tradition remains an active and important part of contemporary Russian culture.",
+    "source": "https://en.wikipedia.org/wiki/Russian_folk_dance"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Пляска.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/%D0%9F%D0%BB%D1%8F%D1%81%D0%BA%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/%D0%9F%D0%BB%D1%8F%D1%81%D0%BA%D0%B0.jpg/1280px-%D0%9F%D0%BB%D1%8F%D1%81%D0%BA%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1914,
+    "height": 1600,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Klavdy Lebedev",
+    "description": "Пляска. 1900. Холст, масло. 26x31 см.   Государственный музей искусств им. А.Кастеева Республики Казахстан, Алматы",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%D0%9F%D0%BB%D1%8F%D1%81%D0%BA%D0%B0.jpg",
+    "attribution": "Klavdy Lebedev / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Russian dancer at the Imagine Cup.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Russian_dancer_at_the_Imagine_Cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Russian_dancer_at_the_Imagine_Cup.jpg/1280px-Russian_dancer_at_the_Imagine_Cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 5616,
+    "height": 3744,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "ImagineCup",
+    "description": "Russian dancer at the Imagine Cup",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARussian_dancer_at_the_Imagine_Cup.jpg",
+    "attribution": "ImagineCup / Wikimedia Commons / CC BY 2.0"
+   },
+   {
+    "title": "File:Театр танца \"Гжель\".jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/%D0%A2%D0%B5%D0%B0%D1%82%D1%80_%D1%82%D0%B0%D0%BD%D1%86%D0%B0_%22%D0%93%D0%B6%D0%B5%D0%BB%D1%8C%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/%D0%A2%D0%B5%D0%B0%D1%82%D1%80_%D1%82%D0%B0%D0%BD%D1%86%D0%B0_%22%D0%93%D0%B6%D0%B5%D0%BB%D1%8C%22.jpg/1280px-%D0%A2%D0%B5%D0%B0%D1%82%D1%80_%D1%82%D0%B0%D0%BD%D1%86%D0%B0_%22%D0%93%D0%B6%D0%B5%D0%BB%D1%8C%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3000,
+    "height": 1999,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Aril888",
+    "description": "ГБУК г. Москвы «Московский государственный академический театр танца «Гжель»",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%D0%A2%D0%B5%D0%B0%D1%82%D1%80_%D1%82%D0%B0%D0%BD%D1%86%D0%B0_%22%D0%93%D0%B6%D0%B5%D0%BB%D1%8C%22.jpg",
+    "attribution": "Aril888 / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Театр танца \"Гжель\"5.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/%D0%A2%D0%B5%D0%B0%D1%82%D1%80_%D1%82%D0%B0%D0%BD%D1%86%D0%B0_%22%D0%93%D0%B6%D0%B5%D0%BB%D1%8C%225.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/bf/%D0%A2%D0%B5%D0%B0%D1%82%D1%80_%D1%82%D0%B0%D0%BD%D1%86%D0%B0_%22%D0%93%D0%B6%D0%B5%D0%BB%D1%8C%225.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 796,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Aril888",
+    "description": "Театр танца \"Гжель\"",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%D0%A2%D0%B5%D0%B0%D1%82%D1%80_%D1%82%D0%B0%D0%BD%D1%86%D0%B0_%22%D0%93%D0%B6%D0%B5%D0%BB%D1%8C%225.jpg",
+    "attribution": "Aril888 / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Fonar.tv Узорный хоровод 2015 44.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Fonar.tv_%D0%A3%D0%B7%D0%BE%D1%80%D0%BD%D1%8B%D0%B9_%D1%85%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D0%B4_2015_44.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Fonar.tv_%D0%A3%D0%B7%D0%BE%D1%80%D0%BD%D1%8B%D0%B9_%D1%85%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D0%B4_2015_44.jpg/1280px-Fonar.tv_%D0%A3%D0%B7%D0%BE%D1%80%D0%BD%D1%8B%D0%B9_%D1%85%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D0%B4_2015_44.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2048,
+    "height": 1365,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "fonar.tv",
+    "description": "Фестиваль «Узорный хоровод 2015» 2 мая 2015 в городе Грайворон Белгородской области. Мировой рекорд — в узорном хороводе участвовал 2511 человек — это самый массовый танец на планете.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFonar.tv_%D0%A3%D0%B7%D0%BE%D1%80%D0%BD%D1%8B%D0%B9_%D1%85%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D0%B4_2015_44.jpg",
+    "attribution": "fonar.tv / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Russian dancers, (8-29-22) LOC npcc.06898.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Russian_dancers%2C_%288-29-22%29_LOC_npcc.06898.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Russian_dancers%2C_%288-29-22%29_LOC_npcc.06898.jpg/1280px-Russian_dancers%2C_%288-29-22%29_LOC_npcc.06898.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 5355,
+    "height": 4292,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "National Photo Company Collection",
+    "description": "Title: Russian dancers, [8/29/22]\nAbstract/medium: National Photo Company Collection (Library of Congress)\n\nPhysical description: 1 negative :",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARussian_dancers%2C_%288-29-22%29_LOC_npcc.06898.jpg",
+    "attribution": "National Photo Company Collection / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Песни А.В. Кольцова crop.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/%D0%9F%D0%B5%D1%81%D0%BD%D0%B8_%D0%90.%D0%92._%D0%9A%D0%BE%D0%BB%D1%8C%D1%86%D0%BE%D0%B2%D0%B0_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/57/%D0%9F%D0%B5%D1%81%D0%BD%D0%B8_%D0%90.%D0%92._%D0%9A%D0%BE%D0%BB%D1%8C%D1%86%D0%BE%D0%B2%D0%B0_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 857,
+    "height": 565,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Unknown authorUnknown author",
+    "description": "1900-е Песни А.В. Кольцова. — Москва Литография Т-ва И.Д. Сытина",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%D0%9F%D0%B5%D1%81%D0%BD%D0%B8_%D0%90.%D0%92._%D0%9A%D0%BE%D0%BB%D1%8C%D1%86%D0%BE%D0%B2%D0%B0_crop.jpg",
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / Public domain"
+   }
+  ],
+  "gaps": [
+   "Specific musical instruments are not named in the sources.",
+   "Specific rhythmic meters (e.g., 2/4, 4/4) are not explicitly stated.",
+   "Detailed torso and hip movements are not described."
+  ],
+  "confidence": 0.9,
+  "music_profile": {
+   "tempo_bpm": "Variable",
+   "meter": "not described in sources",
+   "rhythm_pattern": "Changes over time, often accelerating",
+   "instruments": [],
+   "vocal_style": "not described in sources",
+   "musical_form": "Alternates between gentle and furious sections",
+   "mood_keywords": [
+    "furious",
+    "gentle",
+    "energetic",
+    "festive"
+   ],
+   "reference_recordings": [],
+   "sound_description": "The music is characterized by a dual nature, shifting between soft, lyrical melodies and intense, high-speed rhythmic sections that drive the dancers' percussive stomps and claps."
+  },
+  "movement_profile": {
+   "posture": "Upright for processional walks; deep knee-bends for male squat work",
+   "footwork": "Stomping, striking the sole and front of the foot, and knee-bending squats",
+   "arms_and_hands": "Clapping and striking the thighs, knees, and chest with flat hands; women often hold a pocket square",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Circular formations (Horovod) and open space for acrobatic jumps",
+   "partnering": "Generally group-oriented or solo displays within a group context",
+   "tempo_feel": "Expeditious and accelerating",
+   "signature_moves": [
+    {
+     "name": "Prisiadka",
+     "description": "Russian squat work involving deep knee bending and leg extensions"
+    },
+    {
+     "name": "Russian Split Jump",
+     "description": "A jump where the dancer performs a horizontal split in mid-air"
+    },
+    {
+     "name": "Body Striking",
+     "description": "Rhythmic hitting of the chest, thighs, and boots with flat palms"
+    }
+   ],
+   "levels_and_jumps": "Frequent use of low levels (squats) and high levels (split jumps)",
+   "difficulty": "advanced",
+   "what_to_avoid": "Avoid slow, static movements during the 'furious' musical sections; ensure flat palms when striking the body"
+  },
+  "episode_brief": {
+   "title_hook": "The Red Boots of Russia",
+   "logline": "From 10th-century village squares to the world's grandest stages, discover the high-velocity acrobatics and ancient circle traditions of Russian folk dance.",
+   "beats": [
+    "A snowy village square where a circle of women begins a slow Horovod",
+    "The music shifts as men in red boots break the circle with explosive stomps",
+    "Close-up on the 'body striking' technique, showing the speed of hands hitting thighs and chest",
+    "A montage of the kokoshnik headdress and embroidered costumes in a festive holiday setting",
+    "The climax: a series of rapid-fire prisiadka squats and split jumps as the tempo peaks"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "beginner",
+     "goal": "Master the basic stomp and clap",
+     "drills": [
+      "Rhythmic stomping in place",
+      "Flat-palm clapping on the beat",
+      "Walking in a steady Horovod circle"
+     ]
+    },
+    {
+     "level": "intermediate",
+     "goal": "Introduction to squat work and body strikes",
+     "drills": [
+      "Half-squat pulses to build leg strength",
+      "Sequential striking of thighs then chest",
+      "Coordinating a stomp with a thigh strike"
+     ]
+    },
+    {
+     "level": "advanced",
+     "goal": "Acrobatic jumps and full prisiadka",
+     "drills": [
+      "Full deep-knee bend extensions",
+      "Practice for the Russian split jump landing",
+      "High-speed combination of all percussive elements"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Red boots striking the floor",
+    "The spinning of floral embroidered skirts",
+    "The geometric patterns of the kokoshnik",
+    "Dust rising from a fast stomp"
+   ],
+   "instructor_persona": "A vigorous and disciplined lead dancer from a traditional ensemble, emphasizing both the 'gentle' grace and 'furious' power.",
+   "music_cue": "A track that begins with a soft accordion or vocal melody and accelerates into a frantic, percussive finale."
+  },
+  "connections": [
+   {
+    "name": "Horovod",
+    "relation": "variant",
+    "note": "The ancient Slavic circle dance that forms a core part of the Russian repertoire."
+   },
+   {
+    "name": "Schuhplattler",
+    "relation": "influence",
+    "note": "Shares the technique of striking the body and soles with hands, though the Russian version is faster."
+   },
+   {
+    "name": "Ballets Russes",
+    "relation": "influence",
+    "note": "Professional ballet company that incorporated Russian folk elements into stage performances."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the body striking (chest and thighs) and rhythmic clapping while seated; use arm gestures to mimic the Horovod's circular flow.",
+    "standing_version": "Gentle marching in place to replace stomping; use a chair for balance during modified knee bends.",
+    "tempo_and_range": "Maintain a consistent, moderate tempo; avoid the 'expeditious' acceleration.",
+    "counts": "Simple 1-2-3-4 marching counts.",
+    "avoid": [
+     "Full squats",
+     "Jumps",
+     "Rapid tempo changes",
+     "Deep knee bending"
+    ]
+   },
+   "children": {
+    "game_version": "A 'follow the leader' Horovod where the leader introduces a new clap or stomp that everyone must copy.",
+    "duration_minutes": "15",
+    "counts": "Emphasis on 1-2 stomping patterns.",
+    "avoid": [
+     "Advanced split jumps",
+     "High-impact knee landings"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-16T05:32:15Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 13,
+  "of": 15,
+  "missing": [
+   {
+    "key": "sound",
+    "label": "the instruments and what the music sounds like"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   }
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -220,6 +631,15 @@
    }
   }
  ],
- "fingerprint": "18852c76daf725ad",
- "updated": "2026-11-27"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 5,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/russian-folk-dance.json"
+ },
+ "fingerprint": "b46958e334c5cb92",
+ "updated": "2026-12-16"
 }

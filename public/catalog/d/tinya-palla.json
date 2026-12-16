@@ -34,6 +34,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Tinya_palla",
   "wikidata_qid": "Q17090640",
   "unesco": false,
+  "hero_video_youtube_id": "lVgnHUxlhZY",
+  "video_stack": [
+   {
+    "youtube_id": "lVgnHUxlhZY",
+    "role": "hero",
+    "title": "Danza Tinya Palla,  en el Aniversario del Colegio de Viñauya 2024",
+    "channel": "Edición y Filmaciones Espíritu ",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -60,6 +70,15 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-16T06:05:09Z",
+   "soft_fail": [
+    "hd",
+    "camera_ok"
+   ]
+  },
   "related_slugs": [
    "war-dance"
   ]
@@ -253,7 +272,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -263,10 +282,6 @@
    {
     "key": "rhythm",
     "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    },
    {
     "key": "study_video",
@@ -279,11 +294,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 8,
+  "gaps": 7,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/tinya-palla.json"
  },
- "fingerprint": "6d63b07c55dc5abe",
- "updated": "2026-12-02"
+ "fingerprint": "87e81c27afadb71c",
+ "updated": "2026-12-16"
 }

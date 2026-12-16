@@ -1,0 +1,157 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex hand mudras",
+          "Extended periods of rigid stillness"
+        ],
+        "counts": "Clear, loud drum counts.",
+        "duration_minutes": "3",
+        "game_version": "The 'Mirror Game' where children must match the leader's movements exactly to stay in the 'troupe'."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid head snaps",
+          "Deep waist pivots",
+          "Long periods of standing without support"
+        ],
+        "counts": "Simple 1-2-3-4 pulse.",
+        "seated_version": "Focus on the synchronized head and hand gestures while seated in rows.",
+        "standing_version": "Perform the waist and arm movements with limited footwork to maintain balance.",
+        "tempo_and_range": "Reduce the speed of the hsaing waing rhythm; limit the depth of waist bends."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Synchronous movements coordinated with the rest of the body",
+      "difficulty": "intermediate",
+      "footwork": "Synchronous stepping to the beats of music",
+      "formation_and_space": "Multiple dancers moving in unison",
+      "hips_and_torso": "Synchronous waist movements",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "None; group unison",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Dancers move their heads in perfect timing with the orchestra's beat.",
+          "name": "Synchronized Head Movement"
+        }
+      ],
+      "tempo_feel": "Rhythmic and synchronized",
+      "what_to_avoid": "Individual improvisation or breaking the unison of the group."
+    },
+    "music_profile": {
+      "instruments": [
+        "hsaing waing",
+        "drums"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "festive",
+        "energetic",
+        "rhythmic",
+        "communal"
+      ],
+      "musical_form": "Traditional Burmese orchestral structure",
+      "reference_recordings": [],
+      "rhythm_pattern": "Synchronous beats provided by drums or hsaing waing",
+      "sound_description": "The sound is defined by the complex, melodic percussion of the hsaing waing orchestra, featuring a circle of drums (pat waing) and gongs, creating a driving and festive atmosphere.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Synchronized head tilt to the beat",
+        "Coordinated waist rotation",
+        "Rhythmic foot stepping in unison",
+        "Stylized hand gestures following the hsaing waing rhythm"
+      ],
+      "formation": "Group formation, often in rows or circles",
+      "level_notes": "Requires high group coordination and timing rather than complex individual acrobatics.",
+      "rhythm": "Driven by the hsaing waing orchestra or traditional drums"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "8b49bc3272ed3c9030af26cc43696237c3edad6b66a459c7c6fd7ea3ffead52f",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: posture",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What is the typical duration of a Yein performance during the Thingyan festival? Evidence needed: https://en.wikipedia.org/wiki/Thingyan"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific hand gestures (mudras) used in modern Yein, and do they carry specific meanings? Evidence needed: https://en.wikipedia.org/wiki/Burmese_dance"
+    ]
+  },
+  "id": "atlas:yein-dance-myanmar",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Yein",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "8034963810c24a58",
+      "next_evidence": "https://en.wikipedia.org/wiki/Burmese_dance",
+      "question": "What are the specific hand gestures (mudras) used in modern Yein, and do they carry specific meanings?",
+      "source": "https://en.wikipedia.org/wiki/Yein",
+      "status": "candidate_unreviewed",
+      "why_needed": "To teach the dance accurately, the exact hand positions must be identified beyond 'synchronous movement'."
+    },
+    {
+      "domain": "research",
+      "id": "7a013336a0b4bc5c",
+      "next_evidence": "https://en.wikipedia.org/wiki/Thingyan",
+      "question": "What is the typical duration of a Yein performance during the Thingyan festival?",
+      "source": "https://en.wikipedia.org/wiki/Yein",
+      "status": "candidate_unreviewed",
+      "why_needed": "To structure a learning unit or episode brief that reflects the physical stamina required."
+    }
+  ],
+  "research_file": "research_results/yein-dance-myanmar.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "yein-dance-myanmar",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Yein",
+    "https://www.wikidata.org/wiki/Q13073485"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "danza-de-la-pluma",
  "name": "Danza de la Pluma",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "MX"
@@ -11,12 +11,18 @@
   "slug": "danza-de-la-pluma",
   "name": "Danza de la Pluma",
   "country": "Mexico",
+  "country_code": "MX",
+  "flag_emoji": "🇲🇽",
   "region": "Oaxaca (Zapotec)",
+  "family": "ritual-sacred",
   "era": "16-17th c.",
   "tagline": "The Zapotec Conquest danced in feathers",
   "profile": "The Zapotec Conquest danced in feathers — Danza de la Pluma (Mexico, Oaxaca (Zapotec)). Full sourced 9-field profile in research artifact; concise schema stub pending text expansion.",
   "aliases": [
-   "Danza de la Pluma"
+   "Danza de la Pluma",
+   "Danza de las Plumas",
+   "Danza de la Conquista",
+   "baile de la pluma"
   ],
   "related": [
    "salsa",
@@ -24,11 +30,25 @@
    "lindy-hop",
    "hip-hop"
   ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mar%C3%ADa_La_Ribot",
+   "https://www.wikidata.org/wiki/Q5799167",
+   "https://es.wikipedia.org/wiki/Danza_de_la_Pluma"
+  ],
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Mar%C3%ADa_La_Ribot",
+  "wikidata_qid": "Q5799167",
   "unesco": false,
   "hero_video_youtube_id": "-2_SMWlKvvs",
   "image_significance": "The Zapotec Conquest danced in feathers. A representative image shows a social-floor or street setting in contemporary dress — Oaxaca (Zapotec), Mexico.",
   "tier": "content_ready",
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 8.7,
+  "last_researched_at": "2026-12-16T05:34:53Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The Danza de la Pluma is a cornerstone of the cultural identity of the Central Valleys of Oaxaca, Mexico. Known as the 'máxima danza' (supreme dance) of the state, it serves as the final act of the traditional Guelaguetza festival. The dance is a historical reenactment that dramatizes the Spanish conquest of the Anáhuac valley and the fall of the Aztec ruler Moctezuma Xocoyotzin at the hands of Hernán Cortés. Historically, the dance functioned as an auxiliary tool for evangelization, designed to represent the triumph of Catholicism over indigenous religions. While its exact origins are debated, it is widely associated with the Dominican friars who inhabited the convent of Cuilápam de Guerrero, working in conjunction with the local Mixtec population. Today, the dance is practiced in various communities, including Cuilápam de Guerrero, Villa de Zaachila, Teotitlán del Valle, San Bartolo Coyotepec, and San Jerónimo Tlacochahuaya. Each of these towns maintains its own version of the tradition, though Cuilápam and Zaachila are often cited as the primary pillars of its preservation. The performance is a multi-day event that integrates indigenous Mesoamerican elements with colonial Spanish influences, creating a complex syncretic tradition. The dancers represent specific historical figures: Moctezuma, two Teotiles (advisors), two Captains, and two Kings. Two young girls also accompany the group: the Malinche, representing the Spanish side, and Zahuapila or Cihuapilli, representing the indigenous side. An additional character, known as 'el campo' or the guardian, wears a black wooden mask and acts as a liminal figure who maintains order and interacts with the audience. The visual impact of the dance is dominated by the 'penacho,' a towering, heavy crown made of reeds and colorful feathers—green, red, white, and yellow—which signify the dancer's military rank. The costumes are highly symbolic, incorporating mirrors, ribbons, and metal ornaments on silk or velvet shirts worn over white cotton shirts. Dancers carry a 'sonaja' (rattle) in the left hand and a 'manilla' (a wooden shield or macana) in the right, both of which are remnants of ancient weaponry. The music is provided by a 'banda de alientos' (wind band) or, in some cases, a flute and drum, which are considered to have roots in both Spanish and pre-Hispanic traditions. The dance is not merely a performance but a living tradition that continues to evolve within the communities of the Oaxacan valleys, serving as a medium for both historical reflection and cultural continuity.",
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -41,6 +61,161 @@
    "lindy-hop",
    "hip-hop"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The dance originated during the colonial period as a tool for evangelization, depicting the Spanish conquest of Mesoamerica. It is believed to have been developed by Dominican friars in Cuilápam de Guerrero in collaboration with local Mixtec people. It is now a representative folk expression of the Central Valleys of Oaxaca.",
+   "how_it_is_danced": "not described in sources",
+   "music_and_instruments": "The music is performed by a wind band (banda de alientos) or, in some instances, a flute and drum. These instruments are noted for their connection to both Spanish and pre-Hispanic musical traditions.",
+   "costume_and_setting": "The most prominent feature is the 'penacho,' a large, heavy crown of feathers and reeds. Dancers wear silk or velvet shirts over white cotton, adorned with mirrors and ribbons. They carry a 'sonaja' (rattle) and a 'manilla' (shield/macana). Characters include Moctezuma, Teotiles, Captains, Kings, and the Malinche.",
+   "occasions_and_meaning": "It is the final act of the traditional Guelaguetza and is performed during cultural activities in towns like Cuilápam de Guerrero and Zaachila. It symbolizes the historical encounter between the Spanish and the Aztecs and the subsequent triumph of Catholicism.",
+   "notable_figures": "Moctezuma, Hernán Cortés, Alvarado, Malinche, Zahuapila (Cihuapilli).",
+   "regional_variants": "Versions exist in Cuilápam de Guerrero, Villa de Zaachila, Teotitlán del Valle, San Bartolo Coyotepec, and San Jerónimo Tlacochahuaya.",
+   "lineage": "A syncretic tradition blending pre-Hispanic Mesoamerican dance forms with Spanish colonial theatrical and religious influences."
+  },
+  "teaching": {
+   "basic_steps": [],
+   "rhythm": "not described in sources",
+   "formation": "not described in sources",
+   "level_notes": "not described in sources"
+  },
+  "claims": [
+   {
+    "text": "The Danza de la Pluma is the final act of the traditional Guelaguetza.",
+    "source": "https://es.wikipedia.org/wiki/Danza_de_la_Pluma"
+   },
+   {
+    "text": "The dance represents the Spanish conquest of the Anáhuac valley and the triumph of Catholicism.",
+    "source": "https://es.wikipedia.org/wiki/Danza_de_la_Pluma"
+   },
+   {
+    "text": "It is considered the supreme dance of the state of Oaxaca.",
+    "source": "https://es.wikipedia.org/wiki/Danza_de_la_Pluma"
+   },
+   {
+    "text": "The dance is practiced in communities such as Cuilápam de Guerrero and Villa de Zaachila.",
+    "source": "https://es.wikipedia.org/wiki/Danza_de_la_Pluma"
+   },
+   {
+    "text": "The dance is a living tradition in the Central Valleys of Oaxaca.",
+    "source": "https://es.wikipedia.org/wiki/Danza_de_la_Pluma"
+   },
+   {
+    "text": "Dancers carry a rattle and a wooden shield as part of their costume.",
+    "source": "https://es.wikipedia.org/wiki/Danza_de_la_Pluma"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Specific footwork and movement patterns are not described in the sources.",
+   "Musical notation or specific rhythmic structures are not described in the sources.",
+   "Detailed pedagogical steps for teaching the dance are not available in the sources."
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [
+    "wind band",
+    "flute",
+    "drum"
+   ],
+   "vocal_style": "not described in sources",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "ceremonial",
+    "dramatic"
+   ],
+   "reference_recordings": [],
+   "sound_description": "The music is characterized by the use of wind instruments and percussion, blending Spanish and pre-Hispanic influences."
+  },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "not described in sources",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "not described in sources",
+   "partnering": "not described in sources",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "not described in sources",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Feathered Crown: Oaxaca's Living Conquest",
+   "logline": "Explore the Danza de la Pluma, a multi-day pageant in the Oaxacan valleys that turns the history of the Spanish conquest into a spectacular dance-drama.",
+   "beats": [
+    "Introduction to the Guelaguetza and the role of the Danza de la Pluma.",
+    "The historical context of the Spanish conquest and evangelization.",
+    "The visual spectacle: examining the penacho and the symbolic costume.",
+    "The characters: Moctezuma, the Malinche, and the guardian.",
+    "The role of the wind band and the musical tradition.",
+    "Community preservation in Cuilápam de Guerrero and Zaachila."
+   ],
+   "lesson_ladder": [],
+   "visual_motifs": [
+    "Towering feather crowns (penachos)",
+    "Mirrored ornaments",
+    "Wooden shields (manillas)",
+    "Traditional village plazas"
+   ],
+   "instructor_persona": "A local cultural historian or community dance leader from the Central Valleys of Oaxaca.",
+   "music_cue": "Traditional Oaxacan wind band music."
+  },
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-16T05:34:53Z",
+  "qc_score": 8.7
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   }
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
  },
  "performances": [
   {
@@ -108,6 +283,15 @@
    }
   }
  ],
- "fingerprint": "cc497929759e5ee3",
- "updated": "2026-11-26"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 10,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/danza-de-la-pluma.json"
+ },
+ "fingerprint": "ab8eb5390b95eaa4",
+ "updated": "2026-12-16"
 }

@@ -1,8 +1,8 @@
 # Bossa Nova (dance) — episode pack
 
-*Status: draft · built 2026-12-15 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a hero video; licensed images (3 needed); licensed reference footage; the costume & setting section
+**Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check; licensed images (3 needed); licensed reference footage; the costume & setting section
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A sharp, warm 1960s social dance instructor who balances mid-century ballroom elegance with an appreciation for cool Brazilian swing.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Dance That Tried to Catch the Bossa Wave
 NARRATION: This is Bossa Nova (dance). c. 1960–1965.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (Y-ZF89FnCkU)
 ON SCREEN: Title card: Bossa Nova (dance) · Brazil · c. 1960–1965
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: The dance is performed on soft, flexed knees allowing continuous side
 NARRATION: It can be danced solo or in pairs.
 NARRATION: About ten simple step patterns were published.
 NARRATION: Watch for Bossa 8-Beat Basic, Waistline Wave and Snap, Bossa Box Step.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (Y-ZF89FnCkU)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Stationary to minimal travel across a social dance floor, danced solo or facing a partner.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -324,7 +324,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'Y-ZF89FnCkU', 'checked_by_vision_model': False, 'title': 'SOUL BOSSA NOVA'}
 Images: 1 licensed — Kotivalo / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: MISSING
 Motifs: Nylon guitar strings vibrating in close-up, Waist-level hand sweeping gently across an open ballroom floor, Black-and-white 1960s ballroom instructional manuals, Ocean waves lapping against the Rio de Janeiro beachfront
@@ -334,9 +334,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 37 tutorial(s) of the ballroom-partner family studied · videos studied: 37
+Source: 40 tutorial(s) of the ballroom-partner family studied · videos studied: 40
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: slow slow quick quick; side step; side; side close side; side together side; triple step; heel heel ball ball flat; side together; gentlemen left lady right; step point step point; slow quick quick slow; rock step
+Cues: slow slow quick quick; side; side close side; side together side; triple step; side step; one beat per step; five six seven and; push with the palm; use your right arm; slightly activate the arm; rock replace side together side
 
 Sources (6): https://en.wikipedia.org/wiki/Bossa_nova; https://www.wikidata.org/wiki/Q486263; https://pt.wikipedia.org/wiki/Bossa_nova; https://es.wikipedia.org/wiki/Bossa_nova; https://fr.wikipedia.org/wiki/Bossa_nova; https://de.wikipedia.org/wiki/Bossa_Nova

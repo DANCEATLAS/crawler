@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 5,
-  "one_witness": 8,
-  "missing": 16
+  "one_witness": 11,
+  "missing": 13
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -53,7 +53,13 @@
    ]
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Viaje de Éxito - Clases de Salsa y Bachata, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -66,7 +72,42 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Técnica del Boogaloo",
+     "counts": "1-2-3-4-5-6-7-8",
+     "teacher": "Viaje de Éxito - Clases de Salsa y Bachata",
+     "lesson": "JBQqA8wd7Zo"
+    },
+    {
+     "step": "Paso básico del Boogaloo",
+     "counts": "1-2-3-4-5-6-7-8",
+     "teacher": "Viaje de Éxito - Clases de Salsa y Bachata",
+     "lesson": "JBQqA8wd7Zo"
+    },
+    {
+     "step": "Taps con caminata",
+     "counts": "1-2-3-4-5-6-7-8",
+     "teacher": "Viaje de Éxito - Clases de Salsa y Bachata",
+     "lesson": "JBQqA8wd7Zo"
+    },
+    {
+     "step": "Chachacha",
+     "counts": "1-2-3 cha-cha-cha 6-7 cha-cha-cha",
+     "teacher": "Viaje de Éxito - Clases de Salsa y Bachata",
+     "lesson": "JBQqA8wd7Zo"
+    },
+    {
+     "step": "Patadas",
+     "counts": "1-2-3-4-i-5-6-i-7-cha-cha-cha",
+     "teacher": "Viaje de Éxito - Clases de Salsa y Bachata",
+     "lesson": "JBQqA8wd7Zo"
+    }
+   ],
+   "witnesses": [
+    "the teacher Viaje de Éxito - Clases de Salsa y Bachata, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -257,7 +298,24 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "1-2-3-4-5-6-7-8",
+     "teachers": 1
+    },
+    {
+     "call": "cha-cha-cha",
+     "teachers": 1
+    },
+    {
+     "call": "paso, tap",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -281,5 +339,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-08"
+ "updated": "2026-12-16"
 }

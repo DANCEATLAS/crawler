@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "reng",
  "name": "Reng",
- "state": "listed",
+ "state": "not_published",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IR"
@@ -58,6 +58,10 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "reject",
+  "qc_score": 9.0,
+  "last_researched_at": "2026-12-16T05:45:42Z",
+  "pipeline_version": "v3.3",
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -66,6 +70,37 @@
     "not_talking_head"
    ]
   }
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 11,
+  "of": 15,
+  "missing": [
+   {
+    "key": "published",
+    "label": "passed every quality gate and the independent judge"
+   },
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   }
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "study_video": "performance"
+  },
+  "ritual_context": true
  },
  "performances": [
   {
@@ -134,6 +169,6 @@
    }
   }
  ],
- "fingerprint": "db4a06c636659c4b",
- "updated": "2026-12-05"
+ "fingerprint": "7cb5983303dfc771",
+ "updated": "2026-12-16"
 }

@@ -1,8 +1,8 @@
 # Tandok dance — episode pack
 
-*Status: draft · built 2026-12-15 · judge 9.45 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 9.45 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed reference footage; notable figures; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A local Batak cultural practitioner or dance educator.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Harvest Rhythm of the Batak
 NARRATION: This is Tandok dance. Traditional.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (oMcdDmmYzb4)
 ON SCREEN: Title card: Tandok dance · Indonesia · Traditional
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ NARRATION: The dance is performed by women wearing black and red traditional clo
 NARRATION: It involves the use of a tandok, ulos, and sarong.
 NARRATION: Movements are dominated by hand gestures that mimic the gathering of rice.
 NARRATION: Watch for Rice gathering gesture, Tor Tor movement.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (oMcdDmmYzb4)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Dancers form a formation with the tandok in the middle.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -132,11 +132,11 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: the teacher corrects the students' hand movements to be stronger
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on the hand and arm gestures of the rice-gathering motion while seated. · For children: A game where children practice the 'gathering' motion to collect toy rice or props.
 MUSIC: silence
 OPTIONS: Seated or supported option: Focus on the hand and arm gestures of the rice-gathering motion while seated. · For children: A game where children practice the 'gathering' motion to collect toy rice or props. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher does not use a verbal counting scheme, relying i.
@@ -201,11 +201,11 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: the teacher corrects the students' hand movements to be stronger
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on the hand and arm gestures of the rice-gathering motion while seated. · For children: A game where children practice the 'gathering' motion to collect toy rice or props.
 MUSIC: silence
 OPTIONS: Seated or supported option: Focus on the hand and arm gestures of the rice-gathering motion while seated. · For children: A game where children practice the 'gathering' motion to collect toy rice or props. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher does not use a verbal counting scheme, relying i.
@@ -268,11 +268,11 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: the teacher corrects the students' hand movements to be stronger
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on the hand and arm gestures of the rice-gathering motion while seated. · For children: A game where children practice the 'gathering' motion to collect toy rice or props.
 MUSIC: silence
 OPTIONS: Seated or supported option: Focus on the hand and arm gestures of the rice-gathering motion while seated. · For children: A game where children practice the 'gathering' motion to collect toy rice or props. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher does not use a verbal counting scheme, relying i.
@@ -302,7 +302,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Dancers wear traditional Batak clothing dominated by black and red colors. Properties include the tandok (a rice container), ulos, and sarong.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'oMcdDmmYzb4', 'checked_by_vision_model': True, 'title': 'Tari Tandok (Sumatra Utara)'}
 Images: 7 licensed — Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Nadiadiadiakh / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Srichawani / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Haridi123 / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Goverment of Jakarta Special Capital Region / Wikimedia Commons / Public domain (Public domain)
 Footage: MISSING
 Motifs: Black and red traditional Batak textiles, The wooden tandok container, Rice fields in North Sumatra
@@ -312,9 +312,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: the teacher does not use a verbal counting scheme, relying i
 Demonstration: views used by most teachers: front; tempo progression: full
-Cues: say the count before the move; name the body part, then the direction; one correction at a time
+Cues: tangan dikuatkan; tangan diayun; tangan diayun ke depan
+Common mistakes the studied teachers name: the teacher corrects the students' hand movements to be stronger
 
 Sources (2): https://en.wikipedia.org/wiki/Tandok_dance; https://www.wikidata.org/wiki/Q111167927

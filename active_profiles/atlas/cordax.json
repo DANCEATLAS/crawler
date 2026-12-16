@@ -1,23 +1,31 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
     "movement_profile": {
-      "arms_and_hands": "clicking of castanets or finger cymbals",
-      "difficulty": "intermediate",
-      "footwork": "particular turns and staggers",
-      "formation_and_space": "theatrical stage or symposion banquet",
-      "hips_and_torso": "sink to the ground with tremulous buttocks, vulgar and obscene body movements",
-      "levels_and_jumps": "bouncing movements, dropping to the ground",
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "Sinking to the ground with tremulous buttocks",
+      "levels_and_jumps": "Sinking to the ground",
       "partnering": "not described in sources",
       "posture": "not described in sources",
       "signature_moves": [
         {
-          "description": "Dancers sink to the ground with tremulous buttocks, encouraged by audience applause.",
+          "description": "Sinking to the ground while shaking the buttocks.",
           "name": "Tremulous sinking"
         }
       ],
-      "tempo_feel": "lively, furious, bouncing brio",
+      "tempo_feel": "Bouncing and stumbling",
       "what_to_avoid": "not described in sources"
     },
     "music_profile": {
@@ -25,37 +33,34 @@
         "flutes",
         "hand drums",
         "harps",
-        "castanets",
-        "finger cymbals"
+        "castanets"
       ],
-      "meter": "trochaic",
+      "meter": "Trochaic",
       "mood_keywords": [
-        "provocative",
-        "licentious",
-        "obscene",
         "drunken",
+        "revelrous",
         "buffoonish"
       ],
       "musical_form": "not described in sources",
       "reference_recordings": [],
-      "rhythm_pattern": "bouncing rhythm",
-      "sound_description": "Accompanied by the clicking of castanets, finger cymbals, flutes, hand drums, and harps, creating a bouncing, trochaic rhythm suited for drunken revelry and comic theater.",
+      "rhythm_pattern": "Bouncing, stumbling rhythm",
+      "sound_description": "A rhythmic, percussive sound dominated by the clicking of castanets and the steady, bouncing beat of a trochaic meter, likely accompanied by melodic flute lines.",
       "tempo_bpm": "not described in sources",
       "vocal_style": "not described in sources"
     },
     "teaching": {
       "basic_steps": [
-        "Particular turns and staggers",
-        "Bouncing trochaic weight shifts",
-        "Sinking to the ground with tremulous movement"
+        "Bouncing, trochaic step",
+        "Sinking to the ground",
+        "Tremulous hip/buttock movement"
       ],
-      "formation": "Not described in sources",
-      "level_notes": "Technique not described in sources beyond literary descriptions of its licentious and comedic nature.",
-      "rhythm": "Trochaic bouncing rhythm"
+      "formation": "Solo or group performance",
+      "level_notes": "Technique not described in sources",
+      "rhythm": "Trochaic (bouncing/stumbling)"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "fad645882ce38117a030582269596346932cde753d628fe0c5a5748439a32e06",
+  "fingerprint": "88bc382bc35972b4ad5464032018235d58886a2ffb4058c37975801b4fc5a228",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -63,7 +68,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "movement: posture, what_to_avoid",
+      "movement: footwork, posture, formation_and_space, what_to_avoid",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [

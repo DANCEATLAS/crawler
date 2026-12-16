@@ -1,13 +1,92 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Advanced split jumps",
+          "High-impact knee landings"
+        ],
+        "counts": "Emphasis on 1-2 stomping patterns.",
+        "duration_minutes": "15",
+        "game_version": "A 'follow the leader' Horovod where the leader introduces a new clap or stomp that everyone must copy."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Full squats",
+          "Jumps",
+          "Rapid tempo changes",
+          "Deep knee bending"
+        ],
+        "counts": "Simple 1-2-3-4 marching counts.",
+        "seated_version": "Perform the body striking (chest and thighs) and rhythmic clapping while seated; use arm gestures to mimic the Horovod's circular flow.",
+        "standing_version": "Gentle marching in place to replace stomping; use a chair for balance during modified knee bends.",
+        "tempo_and_range": "Maintain a consistent, moderate tempo; avoid the 'expeditious' acceleration."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Clapping and striking the thighs, knees, and chest with flat hands; women often hold a pocket square",
+      "difficulty": "advanced",
+      "footwork": "Stomping, striking the sole and front of the foot, and knee-bending squats",
+      "formation_and_space": "Circular formations (Horovod) and open space for acrobatic jumps",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Frequent use of low levels (squats) and high levels (split jumps)",
+      "partnering": "Generally group-oriented or solo displays within a group context",
+      "posture": "Upright for processional walks; deep knee-bends for male squat work",
+      "signature_moves": [
+        {
+          "description": "Russian squat work involving deep knee bending and leg extensions",
+          "name": "Prisiadka"
+        },
+        {
+          "description": "A jump where the dancer performs a horizontal split in mid-air",
+          "name": "Russian Split Jump"
+        },
+        {
+          "description": "Rhythmic hitting of the chest, thighs, and boots with flat palms",
+          "name": "Body Striking"
+        }
+      ],
+      "tempo_feel": "Expeditious and accelerating",
+      "what_to_avoid": "Avoid slow, static movements during the 'furious' musical sections; ensure flat palms when striking the body"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "furious",
+        "gentle",
+        "energetic",
+        "festive"
+      ],
+      "musical_form": "Alternates between gentle and furious sections",
+      "reference_recordings": [],
+      "rhythm_pattern": "Changes over time, often accelerating",
+      "sound_description": "The music is characterized by a dual nature, shifting between soft, lyrical melodies and intense, high-speed rhythmic sections that drive the dancers' percussive stomps and claps.",
+      "tempo_bpm": "Variable",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Prisiadka (squatting and extending one leg)",
+        "Stomping in rhythm with the music",
+        "Body striking (palms hitting thighs and chest)",
+        "Split jumps (leaping with legs extended horizontally)",
+        "Horovod (walking in a circular formation)"
+      ],
+      "formation": "Circle (Horovod) or solo/group lines for male acrobatic work",
+      "level_notes": "Male parts require high physical fitness for squats and jumps; female parts focus on graceful circular patterns.",
+      "rhythm": "Variable tempo, often starting slow and becoming expeditious"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "eddcfd71e7ffa32014ebe2cbec7ebee33beef93d9212cdfb9b20b56caab5f5fc",
+  "fingerprint": "20d7b59131e7d9b96ad64f06cb6973eb0d010e1d3960d6e4e2f1f4cf0cfa7c90",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +94,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Which specific musical instruments are traditionally used to accompany the 'furious' versus 'gentle' dance sections? Evidence needed: https://en.wikipedia.org/wiki/Russian_folk_dance"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +112,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific hand-to-body contact points and rhythmic sequences used in the 'body striking' technique? Evidence needed: https://en.wikipedia.org/wiki/Russian_folk_dance"
     ]
   },
   "id": "atlas:russian-folk-dance",
@@ -45,7 +124,26 @@
   ],
   "music_options": [],
   "name": "Russian folk dance",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "d28ebd1e532693a3",
+      "next_evidence": "https://en.wikipedia.org/wiki/Russian_folk_dance",
+      "question": "What are the specific hand-to-body contact points and rhythmic sequences used in the 'body striking' technique?",
+      "source": "https://en.wikipedia.org/wiki/Russian_folk_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "The text mentions striking the sole, chest, and thighs but does not provide the sequence or rhythm needed for teaching."
+    },
+    {
+      "domain": "research",
+      "id": "64dc66518af9d19e",
+      "next_evidence": "https://en.wikipedia.org/wiki/Russian_folk_dance",
+      "question": "Which specific musical instruments are traditionally used to accompany the 'furious' versus 'gentle' dance sections?",
+      "source": "https://en.wikipedia.org/wiki/Russian_folk_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "The music profile is incomplete without the specific instrumentation required to recreate the sound."
+    }
+  ],
   "research_file": "research_results/russian-folk-dance.json",
   "runtime_active": false,
   "scope": {
@@ -58,7 +156,9 @@
   "slug": "russian-folk-dance",
   "sources": [
     "https://en.wikipedia.org/wiki/Russian_folk_dance",
-    "Source: Russian folk dance on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Russian_folk_dance"
+    "https://www.wikidata.org/wiki/Q17053025",
+    "https://es.wikipedia.org/wiki/Danza_folclórica_rusa",
+    "https://it.wikipedia.org/wiki/Danza_popolare_russa"
   ],
   "state": "researching",
   "video_evidence": [

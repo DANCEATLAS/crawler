@@ -1,0 +1,152 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "duration_minutes": "5",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Each dancer holds and strikes two swords throughout combat",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "Two opposing groups (White vs Black) engaging in line clashes, encirclement, and narrative solos",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Paired mock-sword dueling between opposing soldiers and opposing kings",
+      "posture": "Upright martial stance supporting double-sword manipulation",
+      "signature_moves": [
+        {
+          "description": "Rhythmic striking of two hand-held swords against an opponent's blades during mock combat.",
+          "name": "Double-sword clash"
+        }
+      ],
+      "tempo_feel": "Escalating across seven distinct movement phases",
+      "what_to_avoid": "Do not execute uncoordinated weapon strikes that risk injury during fast two-sword engagement."
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "dramatic",
+        "martial",
+        "escalating"
+      ],
+      "musical_form": "Seven distinct musical sections corresponding to the seven dances",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "A dramatic score structured in seven sections that shifts in tempo and rhythm to accompany dialogue taunts, solo duels, and intense double-sword clashing between two armies.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Entry of Moro dragging the chained Bula",
+        "Spoken taunts and confrontation between Moro and Osman",
+        "Single combat duel between the Black King and White King",
+        "Group battle across seven dances with two swords per soldier",
+        "Encircling and defeat of the Black army",
+        "Release and rescue of Bula by Osman"
+      ],
+      "formation": "Two opposing lines/armies (Black and White) surrounding central narrative figures",
+      "level_notes": "Requires advanced physical coordination to strike two swords safely in rhythm with an opponent.",
+      "rhythm": "Varying rhythms across seven different dances"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "10b5079a6be53867ae6321242e88c3772415f9974eae3fd0ebb6d18335e56f58",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific musical composition and instrument ensemble accompany the seven dances of the Moreška in Korčula? Evidence needed: Archival sound recordings or musicological scores of the Korčula Moreška performance."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact footwork steps and striking angles used by Moreškanti during the seven dance sections? Evidence needed: High-frame-rate video footage documenting full rehearsals or performances of the Korčula Moreška sword dance."
+    ]
+  },
+  "id": "atlas:moreska-croatia",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Moreska",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "637037334aedde82",
+      "next_evidence": "Archival sound recordings or musicological scores of the Korčula Moreška performance.",
+      "question": "What specific musical composition and instrument ensemble accompany the seven dances of the Moreška in Korčula?",
+      "source": "https://en.wikipedia.org/wiki/More%C5%A1ka",
+      "status": "candidate_unreviewed",
+      "why_needed": "Required to build an accurate music profile and audio playback engine for interactive training."
+    },
+    {
+      "domain": "video",
+      "id": "debbbf14bb36beef",
+      "next_evidence": "High-frame-rate video footage documenting full rehearsals or performances of the Korčula Moreška sword dance.",
+      "question": "What are the exact footwork steps and striking angles used by Moreškanti during the seven dance sections?",
+      "source": "https://en.wikipedia.org/wiki/More%C5%A1ka",
+      "status": "candidate_unreviewed",
+      "why_needed": "Necessary to construct a breakdown of movement steps and physical feedback rules."
+    }
+  ],
+  "research_file": "research_results/moreska-croatia.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "moreska-croatia",
+  "sources": [
+    "https://en.wikipedia.org/wiki/More%C5%A1ka",
+    "https://www.wikidata.org/wiki/Q3497322"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

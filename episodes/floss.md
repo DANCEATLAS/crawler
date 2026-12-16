@@ -1,6 +1,6 @@
 # Floss — episode pack
 
-*Status: draft · built 2026-12-15 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); the music & instruments section; the costume & setting section; lineage; two or more connections
 
@@ -106,7 +106,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Clench fists.
 NARRATION: Step 2: Swing arms from back to front on alternating sides.
 NARRATION: Drill: Practice clenching fists.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-and-2-3-and-4-5-and-6-7-and-8 · repetitions: 3
@@ -177,7 +177,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Coordinate with counter-hip movements.
 NARRATION: Drill: Add counter-hip swings to the arm motion.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-and-2-3-and-4-5-and-6-7-and-8 · repetitions: 3
@@ -248,7 +248,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Perform one swing behind the body.
 NARRATION: Step 2: Coordinate with counter-hip movements.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-and-2-3-and-4-5-and-6-7-and-8 · repetitions: 3
@@ -313,10 +313,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-and-2-3-and-4-5-and-6-7-and-8
-Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 3
-Cues: back forward change; right side change left side change; 1 2 3; push through; thrust your hip through the gap
+Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 4
+Cues: back forward change; right side change left side change; one two three four; 1 2 3; push through; thrust your hip through the gap
 Common mistakes the studied teachers name: elbows bending; stopping when losing the rhythm
 
 Sources (6): https://en.wikipedia.org/wiki/Floss_(dance); https://www.wikidata.org/wiki/Q55135808; https://es.wikipedia.org/wiki/Baile_del_hilo_dental; https://de.wikipedia.org/wiki/Floss_(Tanz); https://it.wikipedia.org/wiki/Floss_(danza); https://archive.org/details/NPCM19350902

@@ -2,7 +2,7 @@
  "slug": "zapateado-spain",
  "name": "Zapateado (Spain)",
  "pack_version": "e2",
- "built_at": "2026-12-15T07:52:15Z",
+ "built_at": "2026-12-16T07:15:27Z",
  "researched_at": "2026-12-12T03:07:16Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -318,7 +318,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: losing the rhythm or accent order"
+      "Teachers of this dance warn against: losing the rhythm or accent order",
+      "Teachers of this dance warn against: bouncing the upper body instead of keeping movement from the waist down",
+      "Teachers of this dance warn against: shifting weight incorrectly on strike sequences"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -463,7 +465,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: losing the rhythm or accent order"
+      "Teachers of this dance warn against: losing the rhythm or accent order",
+      "Teachers of this dance warn against: bouncing the upper body instead of keeping movement from the waist down",
+      "Teachers of this dance warn against: shifting weight incorrectly on strike sequences"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -607,7 +611,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: losing the rhythm or accent order"
+      "Teachers of this dance warn against: losing the rhythm or accent order",
+      "Teachers of this dance warn against: bouncing the upper body instead of keeping movement from the waist down",
+      "Teachers of this dance warn against: shifting weight incorrectly on strike sequences"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -763,21 +769,26 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3 / 7-and-1",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: back",
+   "views used by most teachers: back, front, side",
    "tempo progression: slow → full"
   ],
   "cues": [
    "fuerte",
    "pisa",
-   "un dos tres"
+   "un dos tres",
+   "hay que pisar con todo el pie",
+   "trabajar de cintura para abajo",
+   "planta tacn y tacn"
   ],
   "common_mistakes": [
-   "losing the rhythm or accent order"
+   "losing the rhythm or accent order",
+   "bouncing the upper body instead of keeping movement from the waist down",
+   "shifting weight incorrectly on strike sequences"
   ],
   "segment_order": [
    "intro",
@@ -790,6 +801,21 @@
     "name": "Zapateado Basic Footwork",
     "counts": "1-2-3",
     "description": "One strong stomp followed by two regular steps alternating feet."
+   },
+   {
+    "name": "Golpe",
+    "counts": "1",
+    "description": "Full foot strike on the floor"
+   },
+   {
+    "name": "Planta",
+    "counts": "1",
+    "description": "Strike with the ball of the foot"
+   },
+   {
+    "name": "Tacón",
+    "counts": "1",
+    "description": "Heel strike"
    }
   ]
  },
@@ -811,6 +837,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "16b542edbcea44339b2fac9c3beddee3bba3b73376cd220dc602831b20d6a55b",
+ "input_fingerprint": "62e7d7af2ca97466a5c473d265bf87696e6310fa7b7b22fca4988eb5c3c8a77d",
  "hero_checked": null
 }

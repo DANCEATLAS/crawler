@@ -1,24 +1,107 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Over-extending the shoulders during arm raises"
+        ],
+        "counts": "Simple 1-2, 1-2 counts.",
+        "duration_minutes": "2",
+        "game_version": "A 'Follow the Leader' game where the speed increases with the music."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid jumping",
+          "Full weight shifts that compromise balance"
+        ],
+        "counts": "Perform the movement every 2 or 4 beats instead of every beat.",
+        "seated_version": "Perform arm raises while seated, alternating side-taps with the feet.",
+        "standing_version": "Hold onto a sturdy chair for balance while performing the leg extensions.",
+        "tempo_and_range": "Reduce the height of arm raises and the width of leg extensions."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "The Stationary Jack: Coordinating the simultaneous arm lift and leg extension while remaining on one spot.",
+          "source": "https://en.wikipedia.org/wiki/Freddie_(dance)"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Solo dance performed in a group setting, typically facing a stage or television screen.",
+          "source": "https://en.wikipedia.org/wiki/Freddie_(dance)"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Symmetrical upward extensions mirroring the legs, similar to jumping jacks.",
+      "difficulty": "beginner",
+      "footwork": "Alternating lateral leg extensions on the beat.",
+      "formation_and_space": "Stationary spot dance; requires approximately 4 square feet of space.",
+      "hips_and_torso": "Mostly stable, with slight natural bounce from the leg movements.",
+      "levels_and_jumps": "Low-impact vertical bouncing; no full jumps required.",
+      "partnering": "None; performed as a solo dance within a group.",
+      "posture": "Upright and bouncy, maintaining a stationary center of gravity.",
+      "signature_moves": [
+        {
+          "description": "The core movement of extending one leg and both arms simultaneously in rhythm.",
+          "name": "The Freddie Jack"
+        }
+      ],
+      "tempo_feel": "High energy and brisk.",
+      "what_to_avoid": "Avoid moving across the floor; the dance is intended to be performed in a single spot."
+    },
+    "music_profile": {
+      "instruments": [
+        "Electric guitar",
+        "Bass guitar",
+        "Drums",
+        "Vocals"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "Upbeat",
+        "Playful",
+        "Energetic",
+        "Novelty"
+      ],
+      "musical_form": "Verse-chorus pop structure.",
+      "reference_recordings": [
+        {
+          "artist": "Freddie and the Dreamers",
+          "title": "Do the Freddie"
+        },
+        {
+          "artist": "Chubby Checker",
+          "title": "Let's Do the Freddie"
+        }
+      ],
+      "rhythm_pattern": "Straight four-on-the-floor or standard backbeat pop rhythm.",
+      "sound_description": "A bright, guitar-driven Merseybeat sound with a driving snare-heavy rhythm that encourages vertical movement.",
+      "tempo_bpm": "120",
+      "vocal_style": "Energetic, bright, 1960s British Invasion style."
+    },
     "teaching": {
       "basic_steps": [
-        "Stand in place with feet together and arms at sides.",
-        "Extend the left leg to the side while raising both arms above the head in rhythm.",
-        "Return to the starting position.",
-        "Extend the right leg to the side while raising both arms above the head in rhythm.",
-        "Repeat the sequence until the song ends."
+        "Stand in a neutral position with feet together.",
+        "On the beat, extend the left leg outward to the side.",
+        "Simultaneously raise both arms above the head (jumping jack motion).",
+        "Return to neutral position.",
+        "On the next beat, extend the right leg outward to the side.",
+        "Simultaneously raise both arms above the head again.",
+        "Repeat the cycle in rhythm with the music."
       ],
-      "formation": "Solo, stationary",
-      "level_notes": "Extremely simple; suitable for beginners and children.",
-      "rhythm": "4/4 time, moving on the beat"
+      "formation": "Stationary; dancers usually perform individually in a crowd.",
+      "level_notes": "Extremely simple; requires basic coordination of limbs but no complex footwork.",
+      "rhythm": "Steady 4/4 time, matching the upbeat tempo of 1960s pop."
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "200ba15a6aa5161e1c6b4bf1638e34a23de2716a647fc848a15b2585f0b99601",
+  "fingerprint": "9c8aa9967934dd728ebda1f50e8700bf8013e10621071bc8dde235fe76389827",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -26,9 +109,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: feedback_rules, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -44,7 +125,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there archival recordings of Freddie Garrity performing the dance to establish the exact height and speed of the leg kicks? Evidence needed: https://en.wikipedia.org/wiki/Freddie_(dance)"
     ]
   },
   "id": "atlas:the-freddie",
@@ -55,7 +137,17 @@
   ],
   "music_options": [],
   "name": "The Freddie",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "cb630bac38b9bfda",
+      "next_evidence": "https://en.wikipedia.org/wiki/Freddie_(dance)",
+      "question": "Are there archival recordings of Freddie Garrity performing the dance to establish the exact height and speed of the leg kicks?",
+      "source": "https://en.wikipedia.org/wiki/Freddie_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure the movement profile accurately reflects the original 'Dreamers' style versus the later parodies."
+    }
+  ],
   "research_file": "research_results/the-freddie.json",
   "runtime_active": false,
   "scope": {

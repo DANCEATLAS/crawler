@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "orteke",
  "name": "orteke",
- "state": "teaching_withheld",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "KZ"
@@ -36,35 +36,21 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Orteke",
   "wikidata_qid": "Q12557667",
   "unesco": true,
-  "hero_video_youtube_id": "AOP4U39VVJE",
+  "hero_video_youtube_id": "7tiTdTPIChQ",
   "video_stack": [
    {
-    "youtube_id": "AOP4U39VVJE",
+    "youtube_id": "7tiTdTPIChQ",
     "role": "hero",
-    "title": "Orteke performance, Kazakh Museum of Folk Musical Instruments, Almaty  mov",
-    "channel": "Jamie Carter | Learn The Sky",
+    "title": "Orteke DDS Kanatkali Ayaulym 02.05.2018",
+    "channel": "AyauShyraiSTARS Kanatkali",
     "hd": true
    },
    {
-    "youtube_id": "1BsS6hKMxCA",
+    "youtube_id": "uQFDf03QI3w",
     "role": "rendition",
-    "title": "Kazakhstan-Orteke, Traditional Kazakh Puppet-Musical Performing Art",
-    "channel": "UNESCO ICHCAP 유네스코아태무형유산센터",
-    "hd": true
-   },
-   {
-    "youtube_id": "jD_3gzERutY",
-    "role": "rendition",
-    "title": "Kazakhstan Orteke(Dance of the Wooden Goat) Highlight",
-    "channel": "UNESCO ICHCAP 유네스코아태무형유산센터",
-    "hd": true
-   },
-   {
-    "youtube_id": "Punm7XlSWMs",
-    "role": "rendition",
-    "title": "Orteke is a  puppet dance with dombra",
-    "channel": "Jibek Joly TV",
-    "hd": true
+    "title": "Kazakh 'orteke' puppet theatre granted UNESCO recognition ++REPLAY++",
+    "channel": "AP Archive",
+    "hd": false
    }
   ],
   "tier": "content_ready",
@@ -95,10 +81,10 @@
   "sacred_note": "Early ethnographers note that orteke originally functioned as a shamanic tool and spirit vessel during healing rituals before evolving into a secular folk performance.",
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_small",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-15T07:33:11Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-16T05:57:57Z",
    "soft_fail": []
   }
  },
@@ -217,25 +203,19 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
-  "of": 6,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ]
+  "have": 6,
+  "of": 6
  },
  "teaching_withheld": "Early ethnographers note that orteke originally functioned as a shamanic tool and spirit vessel during healing rituals before evolving into a secular folk performance.",
  "episodes": {
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 7,
+  "gaps": 6,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/orteke.json"
  },
- "fingerprint": "b6a532d1e28dfc83",
- "updated": "2026-12-15"
+ "fingerprint": "dd4dbcd1aaeb3e7e",
+ "updated": "2026-12-16"
 }

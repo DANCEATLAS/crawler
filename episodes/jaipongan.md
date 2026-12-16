@@ -1,6 +1,6 @@
 # Jaipongan — episode pack
 
-*Status: draft · built 2026-12-15 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed reference footage; two or more connections
 
@@ -115,7 +115,7 @@ NEEDS: tempo
 NARRATION: Step 1: pencak silat-derived martial arts stances
 NARRATION: Step 2: energetic hip movements
 NARRATION: Drill: Shoulder movement drills
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -187,7 +187,7 @@ NEEDS: tempo
 NARRATION: Step 1: pencak silat-derived martial arts stances
 NARRATION: Step 2: energetic hip movements
 NARRATION: Drill: Hip isolation exercises to barrel drum beats
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -260,7 +260,7 @@ NEEDS: tempo
 NARRATION: Step 1: energetic hip movements
 NARRATION: Step 2: shoulder and torso gestures
 NARRATION: Drill: Sinden-led partner responsiveness drills
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -329,10 +329,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front, mirror; tempo progression: slow
-Cues: ayo ayo; satu dua tiga empat; bagus pintar
+Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full; repetitions per step: about 8
+Cues: lakukan dengan tempo yang cepat; yuk kita coba; sekali lagi ya; gabungkan dengan gerak-gerak sebelumnya; ayo ayo; satu dua tiga empat; bagus pintar
 Common mistakes the studied teachers name: weight distribution: putting weight on the front foot instead of the back foot; arm position: keeping arms too low or not straight
 
 Sources (3): https://en.wikipedia.org/wiki/Jaipongan; https://www.wikidata.org/wiki/Q3160589; https://fr.wikipedia.org/wiki/Jaipongan

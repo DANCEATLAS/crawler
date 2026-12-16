@@ -289,6 +289,116 @@
  },
  "lessons": [
   {
+   "youtube_id": "SeqDOHtpCgQ",
+   "url": "https://www.youtube.com/watch?v=SeqDOHtpCgQ",
+   "title": "💃舞蹈：科目三，好看舞蹈，正背面完整版+教學",
+   "channel": "甜甜CP",
+   "analysed_on": "2026-12-16",
+   "level": "beginner",
+   "language": "Chinese",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "full_demo",
+     "note": "Demonstration of the full dance routine from the front"
+    },
+    {
+     "t": "2:45",
+     "seconds": 165,
+     "segment": "full_demo",
+     "note": "Demonstration of the full dance routine from the back in front of a mirror"
+    },
+    {
+     "t": "5:31",
+     "seconds": 331,
+     "segment": "context",
+     "note": "Overview of the four groups of movements and their counts"
+    },
+    {
+     "t": "5:34",
+     "seconds": 334,
+     "segment": "breakdown",
+     "note": "Detailed count-by-count breakdown of group A"
+    },
+    {
+     "t": "6:04",
+     "seconds": 364,
+     "segment": "breakdown",
+     "note": "Detailed count-by-count breakdown of group B"
+    },
+    {
+     "t": "6:50",
+     "seconds": 410,
+     "segment": "breakdown",
+     "note": "Detailed count-by-count breakdown of group C"
+    },
+    {
+     "t": "7:11",
+     "seconds": 431,
+     "segment": "breakdown",
+     "note": "Detailed count-by-count breakdown of group D"
+    }
+   ],
+   "steps": [
+    {
+     "name": "A组",
+     "counts": "四个八拍+四拍",
+     "description": "First group of choreography steps"
+    },
+    {
+     "name": "B组",
+     "counts": "八个八拍",
+     "description": "Second group of choreography steps"
+    },
+    {
+     "name": "C组",
+     "counts": "四个八拍",
+     "description": "Third group of choreography steps"
+    },
+    {
+     "name": "D组",
+     "counts": "八个八拍",
+     "description": "Fourth group of choreography steps"
+    }
+   ],
+   "teacher_style": "The instructor demonstrates full routines from both front and back angles in a studio setting, followed by a structured count-by-count breakdown. She explains the routine by dividing it into four lettered groups with specific counts.",
+   "distinctive_method": "Breaking down a viral dance routine into categorized letter groups (A, B, C, D) with explicit total counts before teaching step-by-step.",
+   "what_works": [
+    "Clear visual demonstration from multiple angles",
+    "Structured breakdown divided into labeled groups"
+   ],
+   "what_hinders": [
+    "Lacks verbal instruction during the breakdown phase, relying solely on counting"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 5,
+     "topic": "movement",
+     "observation": "Instructor dancing facing forward, performing arm and leg movements",
+     "viewpoint": "front",
+     "cannot_infer": "exact foot placement and weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 245,
+     "end_s": 250,
+     "topic": "movement",
+     "observation": "Instructor dancing with back to camera, reflected in a mirror",
+     "viewpoint": "back",
+     "cannot_infer": "hidden details due to mirror angle",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "YVQlbKc2uzY",
    "url": "https://www.youtube.com/watch?v=YVQlbKc2uzY",
    "title": "【南舞团】《科目三》保姆级分解舞蹈教学【Nan Crew】Haidilao Dance Tutorial",
@@ -498,6 +608,6 @@
   "polished": false,
   "file": "episodes/kemusan.json"
  },
- "fingerprint": "f304a92b48217c78",
- "updated": "2026-12-15"
+ "fingerprint": "f88a24226cd62c1b",
+ "updated": "2026-12-16"
 }

@@ -1,6 +1,6 @@
 # Zamba (music) — episode pack
 
-*Status: draft · built 2026-12-15 · judge 10.0 · 12/12 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 10.0 · 12/12 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a hero video; licensed reference footage
 
@@ -79,7 +79,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Paso simple: lateral displacement with right foot taking full body weight on a curved path, followed by crossing the left foot in front of the right.
 NARRATION: Paso con sobrepaso: lateral displacement right, cross left in front, lateral displacement right, and close left next to right taking full body weight.
-NARRATION: Count it: 1-2-3-4 / 1-i-2-i-3-i / 5-6-7-8.
+NARRATION: Count it: 8 compases / 4 compases.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +108,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 / 1-i-2-i-3-i / 5-6-7-8. The meter is 3/4 or 6/8.
+NARRATION: Count: 8 compases / 4 compases. The meter is 3/4 or 6/8.
 NARRATION: Rhythm pattern: Dotted eighth note, sixteenth note, two eighth notes, quarter note (croche pointée double, deux croches, noire)..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -124,7 +124,7 @@ NARRATION: Drill: Side-step weight transitions stepping right and crossing left 
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / 1-i-2-i-3-i / 5-6-7-8 · repetitions: 3
+COUNTS: 8 compases / 4 compases · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Paso con punteo: alternate tip-toe stepping taking three movements within half a bar of music.
@@ -132,7 +132,7 @@ NARRATION: Step 4: Vuelta entera: full circular trajectory through the partner's
 NARRATION: Drill: Figure-eight wrist rotations holding the white cloth at eye level.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / 1-i-2-i-3-i / 5-6-7-8 · repetitions: 3
+COUNTS: 8 compases / 4 compases · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -152,7 +152,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Performers sit upright facing a partner, executing the curved arm pathways and figure-eight handkerchief waving during the vuelta and arresto musical phrases. · For children: The Handkerchief Mirror Game: children mirror a partner across a circular path, holding scarves and avoiding touching while trying to copy cloth gestures. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 / 1-i-2-i-3-i / 5-6-7-8.
+NARRATION: Count-in: 8 compases / 4 compases.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -183,7 +183,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 / 1-i-2-i-3-i / 5-6-7-8. The meter is 3/4 or 6/8.
+NARRATION: Count: 8 compases / 4 compases. The meter is 3/4 or 6/8.
 NARRATION: Rhythm pattern: Dotted eighth note, sixteenth note, two eighth notes, quarter note (croche pointée double, deux croches, noire)..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -198,7 +198,7 @@ NARRATION: Drill: Tracking a complete 16-step circle returning precisely to star
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / 1-i-2-i-3-i / 5-6-7-8 · repetitions: 3
+COUNTS: 8 compases / 4 compases · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Coronación: final movement where the partner delicately extends the handkerchief behind the woman's head.
@@ -208,7 +208,7 @@ NARRATION: Drill: Executing an 8-step media vuelta to exchange positions smoothl
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / 1-i-2-i-3-i / 5-6-7-8 · repetitions: 3
+COUNTS: 8 compases / 4 compases · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -228,7 +228,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Performers sit upright facing a partner, executing the curved arm pathways and figure-eight handkerchief waving during the vuelta and arresto musical phrases. · For children: The Handkerchief Mirror Game: children mirror a partner across a circular path, holding scarves and avoiding touching while trying to copy cloth gestures. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 / 1-i-2-i-3-i / 5-6-7-8.
+NARRATION: Count-in: 8 compases / 4 compases.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples face each other across a circular track, executing full circles (vuelta entera), semicircular crossovers (media vuelta), and central encounters (arrestos).
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -259,7 +259,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 / 1-i-2-i-3-i / 5-6-7-8. The meter is 3/4 or 6/8.
+NARRATION: Count: 8 compases / 4 compases. The meter is 3/4 or 6/8.
 NARRATION: Rhythm pattern: Dotted eighth note, sixteenth note, two eighth notes, quarter note (croche pointée double, deux croches, noire)..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -274,7 +274,7 @@ NARRATION: Drill: Paso con sobrepaso lateral weight transfers with 4 movements.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / 1-i-2-i-3-i / 5-6-7-8 · repetitions: 3
+COUNTS: 8 compases / 4 compases · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Arresto: Central face-to-face courtship encounter where partners revolve together with handkerchiefs raised.
@@ -283,7 +283,7 @@ NARRATION: Drill: Entering the center for four-beat arresto turns to left and ri
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / 1-i-2-i-3-i / 5-6-7-8 · repetitions: 3
+COUNTS: 8 compases / 4 compases · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -303,7 +303,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Performers sit upright facing a partner, executing the curved arm pathways and figure-eight handkerchief waving during the vuelta and arresto musical phrases. · For children: The Handkerchief Mirror Game: children mirror a partner across a circular path, holding scarves and avoiding touching while trying to copy cloth gestures. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 / 1-i-2-i-3-i / 5-6-7-8.
+NARRATION: Count-in: 8 compases / 4 compases.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples face each other across a circular track, executing full circles (vuelta entera), semicircular crossovers (media vuelta), and central encounters (arrestos).
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -342,10 +342,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 1-2-3-4 / 1-i-2-i-3-i / 5-6-7-8
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full
-Cues: caminado; picado; quedo; cruza; abre
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 8 compases / 4 compases
+Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full
+Cues: vuelta entera; arresto simple; media vuelta; arresto doble; paso caminado; sobrepaso o paso de zamba; pauelo; caminado; picado; quedo; cruza; abre
 Common mistakes the studied teachers name: mixing up the foot placement for cruza and abre in the picado step
 
 Sources (5): https://en.wikipedia.org/wiki/Zamba_(artform); https://www.wikidata.org/wiki/Q3106448; https://es.wikipedia.org/wiki/Zamba; https://fr.wikipedia.org/wiki/Zamba; https://de.wikipedia.org/wiki/Zamba_(Tanz)

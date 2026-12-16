@@ -2,7 +2,7 @@
  "slug": "soca",
  "name": "Soca",
  "pack_version": "e2",
- "built_at": "2026-12-15T07:52:15Z",
+ "built_at": "2026-12-16T07:15:27Z",
  "researched_at": "2026-12-02T07:49:15Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -312,9 +312,11 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: start out too fast"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available",
+      "Side-by-side: source-supported correction",
       "Options card: Seated or supported option: Seated hip circles and torso rotations. · For children: Rhythmic hip-movement dance game."
      ],
      "music": "silence",
@@ -322,10 +324,7 @@
       "Seated or supported option: Seated hip circles and torso rotations.",
       "For children: Rhythmic hip-movement dance game."
      ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -454,9 +453,11 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: start out too fast"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available",
+      "Side-by-side: source-supported correction",
       "Options card: Seated or supported option: Seated hip circles and torso rotations. · For children: Rhythmic hip-movement dance game."
      ],
      "music": "silence",
@@ -464,10 +465,7 @@
       "Seated or supported option: Seated hip circles and torso rotations.",
       "For children: Rhythmic hip-movement dance game."
      ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -596,9 +594,11 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: start out too fast"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available",
+      "Side-by-side: source-supported correction",
       "Options card: Seated or supported option: Seated hip circles and torso rotations. · For children: Rhythmic hip-movement dance game."
      ],
      "music": "silence",
@@ -606,10 +606,7 @@
       "Seated or supported option: Seated hip circles and torso rotations.",
       "For children: Rhythmic hip-movement dance game."
      ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -752,8 +749,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
   "counting": "5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -761,18 +758,32 @@
    "tempo progression: full"
   ],
   "cues": [
+   "have fun",
+   "breathe when you need to",
+   "make it bigger with more hands",
    "wine",
    "oil it",
    "pick your position",
    "wining up your waist",
    "jump on it"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "start out too fast"
+  ],
   "segment_order": [
    "full_demo",
-   "follow_along"
+   "intro",
+   "context",
+   "breakdown",
+   "follow_along",
+   "music_practice"
   ],
   "steps_as_taught": [
+   {
+    "name": "Jumping Jack Reach",
+    "counts": "5-6-7-8",
+    "description": "Jump with arms reaching across the body and stepping side to side."
+   },
    {
     "name": "wine",
     "counts": "1-2-3-4",
@@ -789,8 +800,7 @@
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage",
-  "teaching steps written out",
-  "what to avoid / common mistakes"
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Soca_music",
@@ -803,6 +813,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "4d61a963b6295cc390fb1ef5850329d3105f279650c5bb333d41961ca0071b11",
+ "input_fingerprint": "799a4f5ec1363b093f1fe5a983e3c457f04189dab19e5567635754b209780f51",
  "hero_checked": "pass"
 }

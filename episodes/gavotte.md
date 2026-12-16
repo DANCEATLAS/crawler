@@ -1,6 +1,6 @@
 # Gavotte — episode pack
 
-*Status: draft · built 2026-12-15 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-16 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); licensed reference footage
 
@@ -77,7 +77,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Contretemps: A hop on the supporting foot while extending the other leg.
 NARRATION: Assemblé: A jump from one or two feet landing in a closed position.
-NARRATION: Count it: count the 2/2 or 4/4 bar out loud, then in pairs of bars.
+NARRATION: Count it: 8-count phrasing.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -105,7 +105,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 2/2 or 4/4 bar out loud, then in pairs of bars. The meter is 2/2 or 4/4.
+NARRATION: Count: 8-count phrasing. The meter is 2/2 or 4/4.
 NARRATION: Rhythm pattern: Half-bar upbeat (anacrusis) followed by steady, non-syncopated notes..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -118,17 +118,17 @@ NARRATION: Step 1: Contretemps: A hop on the supporting foot while extending the
 NARRATION: Step 2: Assemblé: A jump from one or two feet landing in a closed position.
 NARRATION: Footwork from the sources: Contretemps (hop and extension) and assemblé (jump to closed position).
 NARRATION: Drill: Clapping the upbeat.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 2/2 or 4/4 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 8-count phrasing · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Pas de gavotte: A combination of a contretemps followed by an assemblé.
 NARRATION: Drill: Walking to the rhythm.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: count the 2/2 or 4/4 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 8-count phrasing · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -140,13 +140,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Syncopation in the Baroque style; losing the chain connection in Breton styles.
+NARRATION: Teachers of this dance warn against: chanter trop aigu
+NARRATION: Teachers of this dance warn against: chanter trop grave
+NARRATION: Teachers of this dance warn against: coupure de son
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform arm movements and rhythmic tapping to the 2/2 beat. · For children: Follow-the-leader chain dance.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform arm movements and rhythmic tapping to the 2/2 beat. · For children: Follow-the-leader chain dance. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 2/2 or 4/4 bar out loud, then in pairs of bars.
+NARRATION: Count-in: 8-count phrasing.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -176,7 +179,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 2/2 or 4/4 bar out loud, then in pairs of bars. The meter is 2/2 or 4/4.
+NARRATION: Count: 8-count phrasing. The meter is 2/2 or 4/4.
 NARRATION: Rhythm pattern: Half-bar upbeat (anacrusis) followed by steady, non-syncopated notes..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -188,10 +191,10 @@ NEEDS: tempo
 NARRATION: Step 1: Contretemps: A hop on the supporting foot while extending the other leg.
 NARRATION: Step 2: Assemblé: A jump from one or two feet landing in a closed position.
 NARRATION: Drill: Practicing the contretemps hop.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 2/2 or 4/4 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 8-count phrasing · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Pas de gavotte: A combination of a contretemps followed by an assemblé.
@@ -200,7 +203,7 @@ NARRATION: Drill: Linking the assemblé.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the 2/2 or 4/4 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 8-count phrasing · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -212,13 +215,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Syncopation in the Baroque style; losing the chain connection in Breton styles.
+NARRATION: Teachers of this dance warn against: chanter trop aigu
+NARRATION: Teachers of this dance warn against: chanter trop grave
+NARRATION: Teachers of this dance warn against: coupure de son
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform arm movements and rhythmic tapping to the 2/2 beat. · For children: Follow-the-leader chain dance.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform arm movements and rhythmic tapping to the 2/2 beat. · For children: Follow-the-leader chain dance. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 2/2 or 4/4 bar out loud, then in pairs of bars.
+NARRATION: Count-in: 8-count phrasing.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Courtly: pairs; Breton: large chain or round moving in ellipses.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -248,7 +254,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 2/2 or 4/4 bar out loud, then in pairs of bars. The meter is 2/2 or 4/4.
+NARRATION: Count: 8-count phrasing. The meter is 2/2 or 4/4.
 NARRATION: Rhythm pattern: Half-bar upbeat (anacrusis) followed by steady, non-syncopated notes..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -259,17 +265,17 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Assemblé: A jump from one or two feet landing in a closed position.
 NARRATION: Step 2: Pas de gavotte: A combination of a contretemps followed by an assemblé.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 2/2 or 4/4 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 8-count phrasing · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Contretemps de gavotte: A hop on the supporting foot with an extension of the other leg followed by forward steps.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the 2/2 or 4/4 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 8-count phrasing · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -281,13 +287,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Syncopation in the Baroque style; losing the chain connection in Breton styles.
+NARRATION: Teachers of this dance warn against: chanter trop aigu
+NARRATION: Teachers of this dance warn against: chanter trop grave
+NARRATION: Teachers of this dance warn against: coupure de son
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform arm movements and rhythmic tapping to the 2/2 beat. · For children: Follow-the-leader chain dance.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform arm movements and rhythmic tapping to the 2/2 beat. · For children: Follow-the-leader chain dance. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 2/2 or 4/4 bar out loud, then in pairs of bars.
+NARRATION: Count-in: 8-count phrasing.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Courtly: pairs; Breton: large chain or round moving in ellipses.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -326,9 +335,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 326 tutorial(s) of the folk-circle family studied · videos studied: 326
-Counting: count the 2/2 or 4/4 bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; hop back; 1 2 3 4 5 6; let's go; putar; un dos tres; hajmo zajedno; don't forget to breathe
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 8-count phrasing
+Demonstration: views used by most teachers: front; tempo progression: slow
+Cues: maintenir le tempo; chanter  l'unisson; tuilage des voix
+Common mistakes the studied teachers name: chanter trop aigu; chanter trop grave; coupure de son
 
 Sources (9): https://en.wikipedia.org/wiki/Gavotte; https://www.wikidata.org/wiki/Q215742; https://fr.wikipedia.org/wiki/Gavotte_(danse); https://es.wikipedia.org/wiki/Gavota; https://de.wikipedia.org/wiki/Gavotte; https://it.wikipedia.org/wiki/Gavotta; https://archive.org/details/danceman056; https://archive.org/details/danceman085
