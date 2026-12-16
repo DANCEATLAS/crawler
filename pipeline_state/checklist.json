@@ -12,7 +12,8 @@
   "The assumption to work from: what the assistant does not understand is what will bring the project down.",
   "Before answering, run the watch of platforms by search (rule 16 of the ledger): write each reading against the lines L1.1.1 to L1.1.11 with where it comes from and its day, score any forecast whose event is found, and say whether it is time to call the owner to try.",
   "Asked how the research or the library is doing: read pipeline_state/returns.json first (rule 17 of the ledger). A stage that ran is not a stage that gave something; the answer is made of what each automation gave back for what it spent, the weakest first.",
-  "Before answering, read the shield at the top of CHECKLIST.md (rule 18 of the ledger): the weakest links, what he said that stands on lines where nothing exists (the oldest first), what only he can decide and waits, where the night goes. The answer names the weakest link that work can begin on now. Every new message of his is entered in the_chat on the day it is said, before any work, with the entries that carry it. A state written by hand is raised only with shown_by."
+  "Before answering, read the shield at the top of CHECKLIST.md (rule 18 of the ledger): the weakest links, what he said that stands on lines where nothing exists (the oldest first), what only he can decide and waits, where the night goes. The answer names the weakest link that work can begin on now. Every new message of his is entered in the_chat on the day it is said, before any work, with the entries that carry it. A state written by hand is raised only with shown_by.",
+  "At the start of every session, before anything else: read VISION_AND_LIST.md in full (rule 19 of the ledger; the owner, 16 December 2026). It holds what the product is for, in his words, and every line kept by hand with its state, on one page. Then say, unasked, what brings the product closer to the vision, and begin on the weakest place that work can begin on. The owner is not asked what is missing; he is asked only what is his alone to decide. What he says about the vision is added to it in his words on the day he says it."
  ],
  "states": {
   "unknown": "nobody has examined it",
@@ -2125,6 +2126,63 @@
     "L12",
     "N11"
    ]
+  },
+  {
+   "id": "W133",
+   "on": "2026-12-16",
+   "says": "He wants to rely on the assistant wholly: that it understands the vision wholly and so knows how to bring together all the parts that make the product, with less need for him; that it understands completely where the product has to develop, in the knowledge of the dances and of everything around the culture, and in how to teach the dance",
+   "lines": [
+    "O5",
+    "X10.4",
+    "L0",
+    "X15.8"
+   ]
+  },
+  {
+   "id": "W134",
+   "on": "2026-12-16",
+   "says": "Understanding the user means how an interaction is begun and how it is driven, and following all the technologies that develop in the field of behaviour with AI: natural behaviour, making a natural contact with AI",
+   "lines": [
+    "F1.7",
+    "T6",
+    "R4",
+    "P2",
+    "B11"
+   ]
+  },
+  {
+   "id": "W135",
+   "on": "2026-12-16",
+   "says": "The vision is kept up to date: the product is a tool meant to produce a layer that insulates a person from the harmful effects of AI. People go through something exciting that creates a longing to come back, and that same process develops their muscles and their neurology and produces positive moods, and in the end a feeling of community and of sharing with other people; self-confidence and self-love are what follows from the whole process",
+   "lines": [
+    "L12",
+    "L12.5",
+    "L12.6",
+    "R5.2",
+    "N11.3"
+   ]
+  },
+  {
+   "id": "W136",
+   "on": "2026-12-16",
+   "says": "He wishes to understand that the assistant is in a process of architecture: recruiting all the existing resources, and all the time researching what exists, what is renewed and how the process can be improved, without the two of them talking about it and without his asking what is missing and what is not",
+   "lines": [
+    "X10.2",
+    "F8",
+    "A16",
+    "X8",
+    "T19"
+   ]
+  },
+  {
+   "id": "W137",
+   "on": "2026-12-16",
+   "says": "There is the checklist and there is the vision: every time they talk the assistant goes back there, reads it in full, and knows how to infer, in a way that improves every time because its abilities improve, how the vision can be brought closer to the product",
+   "lines": [
+    "N10.1",
+    "N14",
+    "X15.21"
+   ]
   }
  ],
  "items": [
@@ -3145,7 +3203,7 @@
     "E4"
    ],
    "added": "2026-12-13",
-   "examined": "2026-12-13"
+   "examined": "2026-12-16"
   },
   {
    "id": "T7",
@@ -4109,7 +4167,7 @@
     "L1.8"
    ],
    "added": "2026-12-13",
-   "examined": "2026-12-13"
+   "examined": "2026-12-16"
   },
   {
    "id": "R5",
@@ -4121,10 +4179,11 @@
    ],
    "with": [
     "C1",
-    "T4"
+    "T4",
+    "R5.2"
    ],
    "added": "2026-12-13",
-   "examined": "2026-12-13"
+   "examined": "2026-12-16"
   },
   {
    "id": "R5.1",
@@ -4144,6 +4203,23 @@
    ],
    "added": "2026-12-13",
    "examined": "2026-12-13"
+  },
+  {
+   "id": "R5.2",
+   "parent": "R5",
+   "text": "A longing to come back is told apart from being held: what marks a passion that is good for a person and one that holds them; movement that itself becomes a compulsion",
+   "state": "nothing",
+   "not_understood": [
+    "Two subjects of study since 16 December (a passion that is good and one that holds; when moving itself becomes a compulsion). Neither is read.",
+    "Among the mentor's practices one is called 'a reason to return'. Nothing tells a reason to return from a hook: the same sentence of a teacher can be either."
+   ],
+   "with": [
+    "R5",
+    "L12.5",
+    "T4"
+   ],
+   "added": "2026-12-16",
+   "examined": "2026-12-16"
   },
   {
    "id": "R6",
@@ -4767,14 +4843,36 @@
    "text": "The records stay short enough to be read",
    "state": "nothing",
    "not_understood": [
-    "Nothing limits them; they only grow."
+    "Nothing limits the ledger (127,000 characters), the vision file (89,000) or CHECKLIST.md (325,000): they only grow.",
+    "Since 16 December one page is made to be read in full, and its length is counted (N10.1). The longer records are read in part."
    ],
    "with": [
     "O7",
     "X10"
    ],
    "added": "2026-12-13",
-   "examined": "2026-12-13"
+   "examined": "2026-12-16"
+  },
+  {
+   "id": "N10.1",
+   "parent": "N10",
+   "text": "One page made to be read in full at the start of every session: what the product is for, and every line of this list kept by hand with its state (the owner, 16 December: 'every time we talk you go back there, read it in full')",
+   "state": "partial",
+   "shown_by": "VISION_AND_LIST.md, written by the stage checklist every night (pull request 93). Built in the workspace from the list of 16 December: 64,000 characters for 498 lines kept by hand, against 325,000 characters of CHECKLIST.md. The session that made it had read every line kept by hand in one sitting that day",
+   "not_understood": [
+    "'The list is read first, all of it' was the rule from 13 December (rule 14). CHECKLIST.md grew to 325,000 characters and what a session read before an answer was its top. On 16 December every line kept by hand was read in one sitting, by one session, and the page was made from that.",
+    "The page leaves out what is not understood about each line (CHECKLIST.md keeps it) and gives the lines the machine counts as counts. A session reads the longer copy for the part it works on. Whether that is enough to see what does not fit together is not known.",
+    "Its length is counted every night against a limit a session chose (80,000 characters). When the list passes it, the page or the limit has to change: nothing does that by itself.",
+    "Whether another AI, given the repository, reads it in full is not known: the instructions say so, and nothing checks."
+   ],
+   "with": [
+    "O7",
+    "X10",
+    "N14",
+    "N11.3"
+   ],
+   "added": "2026-12-16",
+   "examined": "2026-12-16"
   },
   {
    "id": "N12",
@@ -4808,7 +4906,7 @@
    "text": "The technology: what exists, what is announced, what it will take from us",
    "state": "paper",
    "added": "2026-12-13",
-   "examined": "2026-12-13"
+   "examined": "2026-12-16"
   },
   {
    "id": "F1.1",
@@ -4863,6 +4961,27 @@
    ],
    "added": "2026-12-13",
    "examined": "2026-12-13"
+  },
+  {
+   "id": "F1.7",
+   "parent": "F1",
+   "text": "How an AI behaves with a person: how it begins a talk, speaks first, takes its turn, keeps silent, remembers the person, moves as it speaks: what exists, what is announced (the owner, 16 December: 'natural behaviour, making a natural contact with AI')",
+   "state": "paper",
+   "not_understood": [
+    "Read 16 December 2026 by a session's search (TECHNOLOGY_READINESS.md): models that listen and speak at the same time are in research and in products (a large maker released voice models in July 2026 that it says take turns better); a machine that speaks first is at the stage of its first benchmark for voice agents (April 2026) and of users asking the largest assistant for it (November 2026). Read once, by one session; nothing was tried.",
+    "The nightly watch reads the newest studies on it from an open index (a subject since that day). Products and releases reach the list only when a session searches.",
+    "What is natural for a person who is to be led to move, and not to keep talking, is asked by nothing that was read."
+   ],
+   "with": [
+    "T6",
+    "R4",
+    "B11",
+    "L1.1.1",
+    "E5.1",
+    "F9"
+   ],
+   "added": "2026-12-16",
+   "examined": "2026-12-16"
   },
   {
    "id": "F2",
@@ -4956,13 +5075,14 @@
   {
    "id": "F8.1.1",
    "parent": "F8.1",
-   "text": "The newest studies on the five subjects studies can answer, each read by one model in its own words and checked against its abstract by a second, with a false claim among them",
+   "text": "The newest studies on the eight subjects studies can answer, each read by one model in its own words and checked against its abstract by a second, with a false claim among them",
    "state": "partial",
    "not_understood": [
     "First real night (13 December, atlas_daily 112): 25 studies in the index on the makers of motion, 5 read, 2 readings kept, 1 dropped for repeating the abstract's words, the false claim refused. Both kept readings are about making a figure move from words or from speech; neither is about dance.",
     "The index did not give the studies in the order of their first publication. Whether the five read were the newest is not known.",
     "The two models are small and of one family (X6). The false claim catches a checker that says yes to everything. It does not catch a reading that is wrong in a small way.",
-    "A reading says what one abstract reports. Nobody reads the study itself, and a study is not the world: one trial with forty students is entered next to a review of a hundred."
+    "A reading says what one abstract reports. Nobody reads the study itself, and a study is not the world: one trial with forty students is entered next to a review of a hundred.",
+    "Three subjects were added on 16 December after the owner asked that what is new be studied all the time: how an AI behaves naturally with a person, machines that befriend, what dancing does. Their first readings are not read by a session. The round is one subject a night: eight nights."
    ],
    "with": [
     "X6",
@@ -4970,7 +5090,7 @@
     "F3"
    ],
    "added": "2026-12-13",
-   "examined": "2026-12-13"
+   "examined": "2026-12-16"
   },
   {
    "id": "F8.1.2",
@@ -5141,6 +5261,33 @@
     "ref": "children_and_devices"
    },
    "added": "2026-12-13"
+  },
+  {
+   "id": "F.watch.natural_behaviour_with_a_person",
+   "parent": "F8",
+   "bound": {
+    "kind": "watch",
+    "ref": "natural_behaviour_with_a_person"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "id": "F.watch.machines_that_befriend",
+   "parent": "F8",
+   "bound": {
+    "kind": "watch",
+    "ref": "machines_that_befriend"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "id": "F.watch.what_dancing_does",
+   "parent": "F8",
+   "bound": {
+    "kind": "watch",
+    "ref": "what_dancing_does"
+   },
+   "added": "2026-12-16"
   },
   {
    "id": "A5",
@@ -12112,13 +12259,14 @@
    "state": "partial",
    "not_understood": [
     "Five of the six capabilities of 11 November were not read again on 13 December: reading a film, reading a body, dancing in time from two places, delivery in space, the terms of music.",
-    "The watch runs only when a session is open (J12)."
+    "The watch runs only when a session is open (J12).",
+    "16 December: how an AI behaves with a person was read by a session's search and written as a tenth capability (F1.7). To be read again by 13 January 2027 with the devices."
    ],
    "with": [
     "F8"
    ],
    "added": "2026-12-13",
-   "examined": "2026-12-13"
+   "examined": "2026-12-16"
   },
   {
    "id": "N15",
@@ -13535,6 +13683,15 @@
    "added": "2026-12-14"
   },
   {
+   "id": "N.rule.19",
+   "parent": "N14",
+   "bound": {
+    "kind": "ledger",
+    "ref": "rule 19"
+   },
+   "added": "2026-12-16"
+  },
+  {
    "id": "N.open.41",
    "parent": "N12",
    "bound": {
@@ -13991,6 +14148,15 @@
    "added": "2026-12-16"
   },
   {
+   "id": "N.open.47",
+   "parent": "N12",
+   "bound": {
+    "kind": "ledger",
+    "ref": "open 47"
+   },
+   "added": "2026-12-16"
+  },
+  {
    "id": "L12",
    "parent": "L",
    "text": "What it is for: a human-like AI that has no ability to harm, which brings a person to their own body and through movement to other people; for every person in the world (the owner, 16 December: 'a much bigger vision than an online dance workshop')",
@@ -14003,7 +14169,9 @@
     "L1.12",
     "T4",
     "C1",
-    "K9"
+    "K9",
+    "L12.5",
+    "L12.6"
    ],
    "added": "2026-12-16",
    "examined": "2026-12-16"
@@ -14087,6 +14255,45 @@
    "added": "2026-12-16",
    "examined": "2026-12-16",
    "shown_by": "two studies read by search on 16 December 2026, named in the line; pipeline/teaching.py, the subjects dancing_together_and_pain, dance_and_troubles_of_the_mind, dance_and_sleep, dance_and_how_a_person_sees_themselves, one_habit_opens_the_door_to_others (not yet read)"
+  },
+  {
+   "id": "L12.5",
+   "parent": "L12",
+   "text": "One process does all of it: what excites a person and makes them long to come back is what builds their muscles and their nervous system and makes good moods; then a feeling of community and of sharing with other people; self-confidence and self-love follow from the whole (the owner, 16 December, 12:52)",
+   "state": "nothing",
+   "not_understood": [
+    "Each link is a claim. Read that day by a session's search: programmes of dance bettered muscle strength and balance in trials of healthy older adults; eighteen months of dancing went with changes in the hippocampus and better balance in healthy older people. All of it is classes with other people, most of it among the old. Subjects of study were added for the links that had none (the muscles, the brain, good mood, feeling less alone); none is read yet.",
+    "The order is his: the body, the mood, other people, then how a person holds themselves. Nothing shows that one follows from another, or that one product gives them all.",
+    "Nothing measures any link in a person: no person has used it (X3)."
+   ],
+   "with": [
+    "L12.4",
+    "R5",
+    "R17",
+    "K8",
+    "L0.4"
+   ],
+   "added": "2026-12-16",
+   "examined": "2026-12-16"
+  },
+  {
+   "id": "L12.6",
+   "parent": "L12",
+   "text": "A layer between a person and the AI that harms: a person who has BDF is kept from what a machine that holds them does (the owner, 16 December, 12:52)",
+   "state": "nothing",
+   "not_understood": [
+    "Nothing shows that one product keeps a person from another. The nearest thing read (a session's search, 16 December): in randomised trials, programmes of exercise, dance among them, lowered scores of addiction to the smartphone (nine trials reviewed in 2019; twelve trials of 861 adolescents in 2023). The exercise was given in classes, the people were mostly students, and the screen was a phone, not a machine that befriends. A subject of study since that day.",
+    "BDF is itself a machine that talks, on a screen or in glasses: it adds time with a machine before it takes any away. What a person does after a visit, and with whom, is the measure (L12.2), and nothing measures it.",
+    "A pull toward movement can hold a person too (R5.2)."
+   ],
+   "with": [
+    "L12.1",
+    "R5.1",
+    "C1",
+    "L1.3"
+   ],
+   "added": "2026-12-16",
+   "examined": "2026-12-16"
   },
   {
    "id": "P2.1",
@@ -14341,6 +14548,23 @@
    "examined": "2026-12-16"
   },
   {
+   "id": "X15.21",
+   "parent": "X15",
+   "text": "A rule that cannot be kept is left standing: 'the list is read first, all of it' stood while the page was longer than any session read",
+   "state": "paper",
+   "not_understood": [
+    "Found on 16 December, when the owner asked that the vision and the list be read in full every time: it was his own rule of 13 December. For three days what was read before each answer was the top of a page of 325,000 characters.",
+    "Guarded since that day by a page made to be read in full, with its length counted every night (N10.1). Which other rules of the ledger are kept in name only is not known: nobody checks the rules one by one (N14)."
+   ],
+   "with": [
+    "N10.1",
+    "N14",
+    "X15.14"
+   ],
+   "added": "2026-12-16",
+   "examined": "2026-12-16"
+  },
+  {
    "id": "T.topic.finding_what_a_person_likes_by_showing",
    "parent": "T2",
    "bound": {
@@ -14528,13 +14752,112 @@
     "ref": "one_habit_opens_the_door_to_others"
    },
    "added": "2026-12-16"
+  },
+  {
+   "id": "T.topic.dance_and_the_muscles",
+   "parent": "T2",
+   "bound": {
+    "kind": "topic",
+    "ref": "dance_and_the_muscles"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "id": "T.topic.dance_and_the_brain",
+   "parent": "T2",
+   "bound": {
+    "kind": "topic",
+    "ref": "dance_and_the_brain"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "id": "T.topic.dance_and_good_mood",
+   "parent": "T2",
+   "bound": {
+    "kind": "topic",
+    "ref": "dance_and_good_mood"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "id": "T.topic.dancing_and_feeling_less_alone",
+   "parent": "T2",
+   "bound": {
+    "kind": "topic",
+    "ref": "dancing_and_feeling_less_alone"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "id": "T.topic.moving_in_place_of_a_screen_that_holds",
+   "parent": "T2",
+   "bound": {
+    "kind": "topic",
+    "ref": "moving_in_place_of_a_screen_that_holds"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "id": "T.topic.a_passion_that_is_good_and_one_that_holds",
+   "parent": "T2",
+   "bound": {
+    "kind": "topic",
+    "ref": "a_passion_that_is_good_and_one_that_holds"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "id": "T.topic.when_moving_itself_becomes_a_compulsion",
+   "parent": "T2",
+   "bound": {
+    "kind": "topic",
+    "ref": "when_moving_itself_becomes_a_compulsion"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "id": "T.topic.how_a_talk_with_a_machine_is_begun",
+   "parent": "T2",
+   "bound": {
+    "kind": "topic",
+    "ref": "how_a_talk_with_a_machine_is_begun"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "id": "T.topic.a_machine_that_speaks_first",
+   "parent": "T2",
+   "bound": {
+    "kind": "topic",
+    "ref": "a_machine_that_speaks_first"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "id": "T.topic.taking_turns_with_a_machine",
+   "parent": "T2",
+   "bound": {
+    "kind": "topic",
+    "ref": "taking_turns_with_a_machine"
+   },
+   "added": "2026-12-16"
+  },
+  {
+   "id": "T.topic.a_figure_that_stays_with_a_person_for_months",
+   "parent": "T2",
+   "bound": {
+    "kind": "topic",
+    "ref": "a_figure_that_stays_with_a_person_for_months"
+   },
+   "added": "2026-12-16"
   }
  ],
  "how_it_grows_by_itself": [
   "Every night, with no session, the stage checklist_work goes over a few lines (the never visited and the weakest first), reads one part of one document no session read, and judges two of the red team's candidates.",
   "One model proposes; a different model, not shown the reasons, says yes or no. Among the proposals there is always one that is false by construction; a checker that says yes to it enters nothing that night.",
   "What the two agree on is entered in pipeline_state/checklist_machine.json, in the state 'unknown', with the names of both models. The source kept by hand is never touched. One model alone enters nothing.",
-  "The stage watch asks one question a night about the world outside of a free model that searches the web, and keeps the answer only with the addresses it was found at. No free model searches (13 December), so it also reads studies: for the five subjects studies can answer, one a night, the newest studies of an open index of papers. One model says in its own words what each abstract found and which line it bears on; a different model checks the reading against the abstract, with a false claim among them. A reading is a lead for a session, never a fact, and it changes the state of no line written by hand.",
+  "The stage watch asks one question a night about the world outside of a free model that searches the web, and keeps the answer only with the addresses it was found at. No free model searches (13 December), so it also reads studies: for the eight subjects studies can answer (three of them since 16 December: how an AI behaves naturally with a person, machines that befriend, what dancing does), one a night, the newest studies of an open index of papers. One model says in its own words what each abstract found and which line it bears on; a different model checks the reading against the abstract, with a false claim among them. A reading is a lead for a session, never a fact, and it changes the state of no line written by hand.",
   "The stage checklist writes what moved since the last count: the lines that rose, that fell, that are new, that are gone. This is how the list knows what was solved.",
   "A session's first work, after reading the list, is the machine's lines since the last session: each is written into the source in the session's own words, or named in the source's machine_lines_thrown_out. What is thrown out is the machine's score.",
   "No machine does these, and they wait for a session: the state of a line written by hand; what made a tie hold; the launch gate; reading a first real run by eye; publishing code.",
@@ -15217,6 +15540,20 @@
    "gist": "Everything he said is to enter the AI's ledger comprehensively, every insight, so that every platform that works on this vision understands it completely: a much bigger vision than an online dance workshop",
    "carried_by": [
     "W132"
+   ],
+   "compared_on": "2026-12-16"
+  },
+  {
+   "n": 148,
+   "on": "2026-12-16",
+   "kind": "says",
+   "gist": "12:52. He wants to rely on the assistant wholly: that it understands the vision wholly and so brings together all the parts of the product, with less need for him; that it knows where the product has to develop (the knowledge of the dances and of what surrounds their culture, how a dance is taught, understanding the user: how an interaction is begun and driven) and follows every technology by which an AI behaves naturally with a person. The vision is kept up to date: the product is a tool that makes a layer insulating a person from the harmful effects of AI, something exciting that creates a longing to come back while the same process builds muscles and neurology, makes positive moods, and in the end a feeling of community and sharing, with self-confidence and self-love as what follows from the whole. He wishes to understand that the assistant is in a process of architecture: recruiting every existing resource, all the time researching what exists and what is renewed, without his asking what is missing; there is the checklist and there is the vision, and every time they talk the assistant goes back there, reads it in full, and infers, better each time, how the vision can be brought closer to the product",
+   "carried_by": [
+    "W133",
+    "W134",
+    "W135",
+    "W136",
+    "W137"
    ],
    "compared_on": "2026-12-16"
   }
