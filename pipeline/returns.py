@@ -163,10 +163,11 @@ def measure(root=".", today=None):
             by_two_kinds_of_witness=two, by_nothing=none)
     c = _c(last, "for_whom")
     if c:
-        lessons, minutes, whole, kept, asked, proposed, failed = (int(c.get(k) or 0) for k in (
-            "lessons_made_for_a_kind_of_person", "minutes_read", "minutes_to_read", "statements_kept", "questions_asked", "moves_proposed", "control_failed"))
-        put("for_whom", "of %d lessons made for a kind of person, %d of %d minutes are read; %d things done for such learners are kept; tonight: %d questions, %d statements proposed, %d readings thrown out by a control" % (
-            lessons, minutes, whole, kept, asked, proposed, failed), not kept or minutes * 4 < whole, lessons=lessons, minutes_read=minutes, minutes_to_read=whole, statements_kept=kept,
+        lessons, minutes, whole, kept, asked, proposed, failed, anyone, unnamed = (int(c.get(k) or 0) for k in (
+            "lessons_made_for_a_kind_of_person", "minutes_read", "minutes_to_read", "statements_kept", "questions_asked", "moves_proposed", "control_failed",
+            "moves_said_to_anyone", "moves_without_the_learner_named"))
+        put("for_whom", "of %d lessons made for a kind of person, %d of %d minutes are read; %d things done for such learners are kept; tonight: %d questions, %d statements proposed, %d of them said to any class and %d that named no learner, %d readings thrown out by a control" % (
+            lessons, minutes, whole, kept, asked, proposed, anyone, unnamed, failed), not kept or minutes * 4 < whole, lessons=lessons, minutes_read=minutes, minutes_to_read=whole, statements_kept=kept,
             questions=asked, proposed_tonight=proposed, control_failed_tonight=failed)
 
     # the line: what the dances on the way lack

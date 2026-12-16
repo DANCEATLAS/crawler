@@ -302,10 +302,11 @@ def readers(llm):
     The flash models are the writer's (twenty answers a day each): a stretch goes to the flash-lite models only, as the steps question does."""
     models = getattr(llm, "gemini_models", None)
     writers = [m for m in (models(False) if models else []) if "lite" not in m]
-    return writers, llm.askable(video=True, avoid=writers)
+    ask = getattr(llm, "wait_until_askable", None) or llm.askable     # a model that only rests for a minute is waited for
+    return writers, ask(video=True, avoid=writers)
 
 
-def read_stretch(llm, yid, talk, start, end, elsewhere=(), tries=0, read=None, check=None, false=None, kinds=None, what="TALK"):
+def read_stretch(llm, yid, talk, start, end, elsewhere=(), tries=0, read=None, check=None, false=None, kinds=None, what="TALK", needs_case=False):
     """One stretch read by one model and checked by a different one. Two questions at most.
     -> {"start", "end", "status", "reader", "checker", "proposed", "kept": [...], ...}; status 'read' moves the talk on.
     read, check, false, kinds, what: another reading's own questions, controls and kinds (for_whom.py reads lessons with this reader)."""
@@ -316,12 +317,20 @@ def read_stretch(llm, yid, talk, start, end, elsewhere=(), tries=0, read=None, c
     writers, able = readers(llm)
     if not able:                                             # nobody can be asked now (16 December 2026: the second night of one day found the
         return out                                           # cheap models spent, and 15 and 23 stretches were counted as asked): not a question
+    alive = getattr(llm, "alive", None)
+    if alive and len(alive(video=True, avoid=writers)) < 2:  # one model alone cannot check its own reading: nothing is asked
+        out["status"] = "no second reader"
+        return out
     answer = llm.json(read, where, avoid=writers or None, **ask)
     out["questions"] = 1
     reader = getattr(llm, "last_model", None)
     if not isinstance(answer, dict) or not reader:
         return out
     moves, outside = moves_of(answer, start, end, kinds)
+    if needs_case:                                           # for_whom.py: a statement that does not say whom it is done for is not a statement about a kind of person
+        named = [m for m in moves if m["case"]]
+        out["without_the_learner_named"] = len(moves) - len(named)
+        moves = named
     out.update(reader=reader, proposed=len(moves), outside_the_stretch=outside, kept=[], limits=" ".join(str(answer.get("limits") or "").split())[:240],
                speakers=[{"name": a_name(s.get("name")), "role": str(s.get("role") or "").strip().lower()[:40]} for s in answer.get("speakers") or [] if isinstance(s, dict) and a_name(s.get("name"))][:8],
                people_of_the_craft=[a_name(n.get("name")) for n in answer.get("people_of_the_craft") or []
@@ -331,7 +340,7 @@ def read_stretch(llm, yid, talk, start, end, elsewhere=(), tries=0, read=None, c
     if not moves:
         out["status"] = "read"                               # the stretch says nothing about how movement is taught: nothing to check
         return out
-    if not llm.askable(video=True, avoid=writers + [reader]):
+    if not (getattr(llm, "wait_until_askable", None) or llm.askable)(video=True, avoid=writers + [reader]):
         out["status"] = "no second reader"
         return out
     listed = with_the_controls(yid, start, moves, elsewhere, tries, false)
@@ -355,7 +364,8 @@ def read_stretch(llm, yid, talk, start, end, elsewhere=(), tries=0, read=None, c
         return out
     real = [(n, m) for n, m in enumerate(listed, 1) if not m.get("control")]
     out["kept"] = [dict(m, reader=reader, checker=checker) for n, m in real if said.get(n) == "said"]
-    out.update(status="read", not_said=sum(1 for n, m in real if said.get(n) == "not said"), said_otherwise=sum(1 for n, m in real if said.get(n) == "otherwise"))
+    out.update(status="read", not_said=sum(1 for n, m in real if said.get(n) == "not said"), said_otherwise=sum(1 for n, m in real if said.get(n) == "otherwise"),
+               said_to_anyone=sum(1 for n, m in real if said.get(n) == "to anyone"))
     return out
 
 
@@ -404,6 +414,8 @@ def read_a_talk(llm, yid, talk, rec, budget, day, rep, others=(), far=None, **ho
             rep.inc("moves_proposed", got.get("proposed", 0))
             rep.inc("moves_kept_tonight", len(got.get("kept") or []))
             rep.inc("moves_the_checker_did_not_find", got.get("not_said", 0) + got.get("said_otherwise", 0))
+            rep.inc("moves_said_to_anyone", got.get("said_to_anyone", 0))
+            rep.inc("moves_without_the_learner_named", got.get("without_the_learner_named", 0))
             rec["stretches"].append({k: v for k, v in got.items() if k not in ("kept", "speakers", "people_of_the_craft")})
         else:
             rep.inc("stretches_not_read")

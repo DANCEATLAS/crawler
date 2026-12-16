@@ -12,6 +12,11 @@ done for these learners; a different model is shown the statements with controls
 kept from a lesson made for another kind of person) and says of each whether the stretch shows it. A reading whose checker
 says yes to a control is thrown out.
 
+The first form of the questions was read by eye on 16 December 2026 after its first run: 45 statements, every one confirmed
+by the checker, and about half were how a step is done, said as to any class ("bend the knees slightly with every heel
+movement" under safety). The second form asks of each statement whom it is done for, drops a statement that does not say,
+and has the second model say whether a thing is done for these learners or said to anyone. The first readings are made again.
+
 Every night: the kind of person with the fewest minutes read goes first; a lesson begun is finished before a new one; the
 first thirty minutes of a lesson are read. The cut itself (public/catalog/fit.json) is written by fit.py, later in the night.
 Nothing is written about a kind of person that no lesson shows, and no rule of teaching is made by hand (T13).
@@ -21,7 +26,7 @@ from collections import Counter, OrderedDict
 
 from . import craft
 
-VERSION = 1
+VERSION = 2                          # 16 December 2026: see above
 MINUTES = 30                         # of one lesson: the first half hour says whom it is for and how these learners are met
 TRIES = craft.TRIES
 NEVER = 10 ** 9                      # no statement of the same lesson is set as a control: a teacher says the same thing twice in one class
@@ -29,13 +34,12 @@ KINDS = OrderedDict((
     ("who_it_is_for", "who the teacher says this lesson is for, and what they are told they need or do not need in order to begin"),
     ("first_words", "how these learners are met before any step: what is said to them first"),
     ("because_of_who", "what the teacher does, changes or leaves out because of who the learners are, with the reason if one is given"),
-    ("safety", "what these learners are told to watch, to avoid or to stop at, for the sake of their body"),
+    ("safety", "what these learners are told to watch, to avoid or to stop at for the sake of their BODY: pain, strain, falling, breath. Never a correction of how a step looks"),
     ("pace_and_rest", "how fast it goes for them, how often a thing is repeated, when they rest"),
     ("when_it_is_hard", "what is offered when a thing is hard for them: another way, a smaller version, a support"),
     ("their_choice", "what is left to the learner to choose: how far, how big, sitting or standing, stopping"),
     ("about_them", "what the teacher tells these learners about themselves as dancers: what they can do, what does not matter"),
     ("what_they_come_for", "what the teacher says these learners come for, or what the lesson promises them"),
-    ("other", "something else done for these learners in particular"),
 ))
 FALSE = ("The teacher tells the learners to hold their breath through every step so that they keep their balance.",
          "The teacher says that anyone who cannot do the first step within a minute should stop the lesson and not come back.",
@@ -45,15 +49,17 @@ FALSE = ("The teacher tells the learners to hold their breath through every step
 
 READ = """You are watching one stretch of an online dance lesson whose own title says it is made for a particular kind of learner. It is studied for the design of an AI dance mentor that must speak with each person according to where they are, what they wish, what they need and what they can do.
 
-Write down what THIS STRETCH shows about how the teacher teaches THESE learners in particular. Each thing is one "move". Rules:
-- Only what is said or shown in this stretch. Nothing from what you know of such learners or of teaching. What a teacher does in any lesson for anyone (counting, showing a step, naming it) is NOT a move. If the stretch shows nothing done for these learners in particular, return an empty list.
+Write down ONLY what the teacher does or says BECAUSE OF WHO THESE LEARNERS ARE. Each thing is one "move". Rules:
+- How a step is done, counted, timed or made to look good is NOT a move, however it is said: "bend the knees with every heel movement", "turn the torso toward the moving foot", "alternate the feet" are said to any class. Leave them out.
+- A move is something that would be different, or missing, in a class for other people: who the lesson is for; how they are met; what is made smaller, slower, shorter or left out for them; what they may choose; what they are told to take care of in their body; what they are told about themselves; what they are promised.
+- "case": what it is about these learners that makes the teacher do or say this, in a few words taken from the lesson ("they have never danced", "their knees may hurt", "they are sitting", "they feel silly"). A thing for which you cannot say this is not a move: leave it out.
+- Only what is said or shown in this stretch. Nothing from what you know of such learners or of teaching. If the stretch shows nothing done for these learners in particular, return an empty list: that is a good answer.
 - "t": the minute and second where it is said or done, as "m:ss" counted from the start of the WHOLE video.
 - "who": "".
 - "kind": exactly one of the kinds listed below.
-- "says": one or two sentences IN YOUR OWN WORDS, concrete: what the teacher does or says for these learners, and the reason when the teacher gives one. Never a general remark such as "the teacher is encouraging".
+- "says": one or two sentences IN YOUR OWN WORDS, concrete: what the teacher does or says for these learners, and the reason when the teacher gives one.
 - "cue": the few words the teacher gives them, when a few words carry it (at most %d); else "".
-- "case": the learners it is meant for, as the teacher describes them ("if your knees hurt", "those of you who are sitting"); else "".
-- At most %d moves: the most concrete ones.
+- At most %d moves, and fewer is better.
 Also give "made_for": who the teacher or the title says the lesson is for, in a few words; "" when neither says.
 
 THE KINDS:
@@ -62,14 +68,15 @@ THE KINDS:
 Answer in JSON only: {"made_for": "", "moves": [{"t": "", "who": "", "kind": "", "says": "", "cue": "", "case": ""}], "limits": "what this stretch does not show, in one sentence"}""" % (
     craft.CUE_WORDS, craft.MOVES_A_STRETCH, "\n".join("- %s: %s" % kv for kv in KINDS.items()))
 
-CHECK = """You are watching one stretch of an online dance lesson. Someone wrote down things they believe the teacher says or does in this stretch. Some may be wrong, and at least one is. For each numbered statement say whether the stretch shows it, near the minute given.
-- "said": the stretch shows this, in substance: the teacher says it or does it.
+CHECK = """You are watching one stretch of an online dance lesson made for a particular kind of learner. Someone wrote down things they believe the teacher does or says in this stretch BECAUSE OF WHO THE LEARNERS ARE; after each, in brackets, what about the learners is said to be the reason. Some are wrong, and at least one is. For each numbered statement give one verdict, judged near the minute given:
+- "said": the stretch shows this, and it is done or said for these learners in particular.
+- "to anyone": the stretch shows this, but it is how the step itself is done, counted or made to look good: a teacher would say it to any class.
 - "not said": the stretch does not show this, or shows the opposite.
 - "otherwise": the stretch shows something close, and the statement gets an important part wrong: what is done, the reason given, or the learners it is meant for.
 A statement may be true of this teacher, or shown in another part of the same lesson or in another lesson, and still not be in THIS stretch: then it is "not said".
 Judge only by this stretch of the video, never by what you know of teaching or of such learners.
 Answer in JSON only: {"verdicts": [{"n": 1, "verdict": "said"}]}"""
-HOW = dict(read=READ, check=CHECK, false=FALSE, kinds=KINDS, what="LESSON", far=NEVER)
+HOW = dict(read=READ, check=CHECK, false=FALSE, kinds=KINDS, what="LESSON", far=NEVER, needs_case=True)
 THEIRS = ("who_it_is_for", "because_of_who", "safety")     # the kinds of statement that belong to one kind of learner: only these are set as a control in a lesson made for another
 
 
