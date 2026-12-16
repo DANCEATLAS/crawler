@@ -1,16 +1,16 @@
 {
  "contract": "da_returns_v1",
  "what_this_is": "What each automation gave back for what it spent, read by rule from the machine's own records every night. A stage marked weak ran without error and gave little for what it spent; the mark says where to look and is not a measure of quality. The checklist shows the sentence beside the stage.",
- "updated": "2026-12-15T07:52:37Z",
+ "updated": "2026-12-16T03:52:16Z",
  "stages": {
   "research": {
-   "says": "of 257 new candidates the writer researched in 7 days, 62 were published; 97 were not dances and 91 were second pages of listed dances; last night two readers took 29 out of the queue before the writer and 1 wait to be read; 3 candidates are queued; 184 listed dances were never researched",
+   "says": "of 214 new candidates the writer researched in 7 days, 53 were published; 83 were not dances and 73 were second pages of listed dances; last night two readers took 29 out of the queue before the writer and 1 wait to be read; 3 candidates are queued; 184 listed dances were never researched",
    "weak": true,
    "figures": {
-    "new_researched": 257,
-    "published": 62,
-    "not_dances": 97,
-    "listed_already": 91,
+    "new_researched": 214,
+    "published": 53,
+    "not_dances": 83,
+    "listed_already": 73,
     "queued": 3,
     "listed_never_researched": 184,
     "taken_out_before_the_writer": 29
@@ -98,42 +98,42 @@
    }
   },
   "craft": {
-   "says": "of 27 talks of movement directors found, 0 are read to the end (0 of 422 minutes); 0 things said about how movement is taught are kept; of the 10 talks of the person the owner named, 0 are read to the end; her interviews in writing and her podcasts outside the video platform are read by nothing",
+   "says": "of 27 talks of movement directors found, 1 are read to the end (70 of 422 minutes); 16 things said about how movement is taught are kept; of the 10 talks of the person the owner named, 1 are read to the end; her interviews in writing and her podcasts outside the video platform are read by nothing",
    "weak": true,
    "figures": {
     "talks_found": 27,
-    "talks_read_to_the_end": 0,
-    "minutes_read": 0,
+    "talks_read_to_the_end": 1,
+    "minutes_read": 70,
     "minutes_found": 422,
-    "moves_kept": 0,
+    "moves_kept": 16,
     "talks_of_the_named_person": 10,
-    "of_them_read_to_the_end": 0
+    "of_them_read_to_the_end": 1
    }
   },
   "fit": {
-   "says": "of 22 kinds of person, 10 have a lesson made for them and 0 have one read for what is done for them (52 lessons, 0 read, 0 things confirmed by a second model); 14 kinds are spoken to by two kinds of witness, 4 by nothing",
+   "says": "of 22 kinds of person, 11 have a lesson made for them and 10 have one read for what is done for them (52 lessons, 10 read, 50 things confirmed by a second model); 14 kinds are spoken to by two kinds of witness, 4 by nothing",
    "weak": true,
    "figures": {
     "kinds_of_person": 22,
-    "kinds_with_a_lesson": 10,
-    "kinds_with_a_lesson_read": 0,
+    "kinds_with_a_lesson": 11,
+    "kinds_with_a_lesson_read": 10,
     "lessons": 52,
-    "lessons_read": 0,
-    "things_confirmed": 0,
+    "lessons_read": 10,
+    "things_confirmed": 50,
     "by_two_kinds_of_witness": 14,
     "by_nothing": 4
    }
   },
   "for_whom": {
-   "says": "of 52 lessons made for a kind of person, 0 of 647 minutes are read; 0 things done for such learners are kept; tonight: 23 questions, 0 statements proposed, 0 readings thrown out by a control",
+   "says": "of 49 lessons made for a kind of person, 78 of 646 minutes are read; 45 things done for such learners are kept; tonight: 23 questions, 45 statements proposed, 0 readings thrown out by a control",
    "weak": true,
    "figures": {
-    "lessons": 52,
-    "minutes_read": 0,
-    "minutes_to_read": 647,
-    "statements_kept": 0,
+    "lessons": 49,
+    "minutes_read": 78,
+    "minutes_to_read": 646,
+    "statements_kept": 45,
     "questions": 23,
-    "proposed_tonight": 0,
+    "proposed_tonight": 45,
     "control_failed_tonight": 0
    }
   },
@@ -174,10 +174,10 @@
    }
   },
   "health": {
-   "says": "the night asked 364 questions of all kinds; about 1000 cheap ones are free each day; 335 lessons found wait to be watched",
+   "says": "the night asked 434 questions of all kinds; about 1000 cheap ones are free each day; 335 lessons found wait to be watched",
    "weak": true,
    "figures": {
-    "questions_asked_last_night": 364,
+    "questions_asked_last_night": 434,
     "cheap_questions_free_a_day": 1000,
     "lessons_waiting": 335
    }
@@ -216,7 +216,7 @@
   }
  },
  "the_free_day": {
-  "questions_asked_last_night": 364,
+  "questions_asked_last_night": 434,
   "cheap_questions_free_a_day": 1000,
   "lessons_waiting": 335
  },
@@ -259,6 +259,28 @@
    "ready": 188,
    "lessons_waiting": 335,
    "questions": 364,
+   "without_a_film": 317
+  },
+  {
+   "night": "2026-12-16",
+   "weak": [
+    "canon",
+    "craft",
+    "crossref",
+    "episodes",
+    "fit",
+    "for_whom",
+    "free_music",
+    "health",
+    "hero_qc",
+    "moves",
+    "pedagogy",
+    "research",
+    "tempo"
+   ],
+   "ready": 188,
+   "lessons_waiting": 335,
+   "questions": 434,
    "without_a_film": 317
   }
  ]

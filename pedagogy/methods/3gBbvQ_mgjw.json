@@ -6,7 +6,7 @@
  "teacher": "High Heels Tutorials",
  "teacher_key": "high-heels-tutorials",
  "teacher_score": 47.7,
- "analysed_at": "2026-11-22T20:23:49Z",
+ "analysed_at": "2026-12-16T03:37:13Z",
  "url": "https://www.youtube.com/watch?v=3gBbvQ_mgjw",
  "comments_read": 60,
  "schema": 3,
@@ -17,63 +17,77 @@
   "human_verified": false
  },
  "method": {
-  "teacher_system": "The teacher welcomes beginners, explains that high heels dance focuses on feeling and posture, and introduces five structured moves step-by-step. She breaks down the footwork, hip placement, and upper body posture for each move before combining them into a full choreography combo.",
-  "signature": "Giving detailed posture instructions on how to distribute body weight between hips and ankles during each movement.",
+  "teacher_system": "The teacher breaks down five specific, foundational high heels dance moves into small, manageable chunks. She explains the posture, weight distribution, and specific body mechanics for each move, then guides the learner through repetitions to build muscle memory. Finally, she combines these moves into a short, follow-along choreography.",
+  "signature": "The teacher explicitly instructs learners to practice the choreography without heels first to build confidence and focus on the movement's feeling before adding the complexity of the shoes.",
   "screen": {
    "views": [
     "front",
-    "mirror"
+    "side"
    ],
    "on_screen": [
-    "step_names",
-    "captions"
+    "step_names"
    ],
    "editing": []
   },
   "practices": [
    {
     "tag": "chunking",
-    "t": "0:50",
-    "what": "Teacher breaks down the first move, 'The Walk', into three distinct pieces: step direction, hip switch, and ankle alignment."
+    "t": "1:12",
+    "what": "The teacher breaks the walk down into three distinct pieces: knee bend, direction, and weight shift."
+   },
+   {
+    "tag": "repetition",
+    "t": "2:17",
+    "what": "The teacher leads the learner through multiple repetitions of the walk to reinforce the movement pattern."
+   },
+   {
+    "tag": "layering",
+    "t": "4:36",
+    "what": "The teacher adds arm movements on top of the previously learned hip slide."
+   },
+   {
+    "tag": "layering",
+    "t": "4:48",
+    "what": "The teacher adds head movements to the existing arm and hip sequence."
+   },
+   {
+    "tag": "repetition",
+    "t": "5:12",
+    "what": "The teacher leads the learner through multiple repetitions of the combined hip, arm, and head sequence."
    },
    {
     "tag": "chunking",
-    "t": "2:51",
-    "what": "Teacher demonstrates 'Hip Slide' by instructing on starting posture, knee bend, and alternating hip lifts."
+    "t": "5:49",
+    "what": "The teacher breaks the hair wipe down into arm, hip, and head components."
    },
    {
-    "tag": "chunking",
-    "t": "3:24",
-    "what": "Teacher teaches 'Hip Deep Slide' by widening stance and shifting all weight deeper onto one side."
+    "tag": "repetition",
+    "t": "7:49",
+    "what": "The teacher leads the learner through multiple repetitions of the hair wipe sequence."
    },
    {
-    "tag": "chunking",
-    "t": "5:16",
-    "what": "Teacher introduces 'Hair Wipe' by combining leg positioning, arm sliding, and head turns."
-   },
-   {
-    "tag": "chunking",
-    "t": "8:15",
-    "what": "Teacher breaks down 'Go Down+Switch' focusing on toe direction, knee alignment, and sliding down into a squat."
+    "tag": "repetition",
+    "t": "9:33",
+    "what": "The teacher leads the learner through the full, combined choreography of all five moves."
    }
   ],
   "adaptations": [
    {
     "t": "0:32",
-    "difficulty": "Not feeling comfortable in high heels",
-    "adjustment": "You can start with any shoes",
-    "kind": "easier"
+    "difficulty": "Feeling uncomfortable or unstable in high heels.",
+    "adjustment": "Practice the moves in any comfortable shoes first.",
+    "kind": "mindset"
    },
    {
-    "t": "5:20",
-    "difficulty": "High heels dance hair whip variations",
-    "adjustment": "Today we learn one of my favorites",
-    "kind": "easier"
+    "t": "0:32",
+    "difficulty": "Focusing on the shoes rather than the movement.",
+    "adjustment": "Focus on how you feel yourself, not the heels.",
+    "kind": "mindset"
    }
   ],
   "entry_points": [
-   "feel_first",
-   "feet_first"
+   "feet_first",
+   "feel_first"
   ],
   "pace": {
    "talk_vs_move": "balanced",
@@ -98,9 +112,9 @@
    ],
    "feelings": [
     {
-     "t": "0:33",
+     "t": "0:32",
      "feeling": "awkward",
-     "response": "The teacher tells the learner they can start with any shoes if they do not feel comfortable in high heels."
+     "response": "The teacher validates the feeling and gives permission to start without heels to build comfort."
     }
    ],
    "moments": [
@@ -158,53 +172,58 @@
   "learner_voice": {
    "struggles": [
     {
-     "theme": "Difficulty in being smooth with movements",
+     "theme": "Difficulty achieving smooth movement",
      "tag": "other",
      "count": 1
     },
     {
-     "theme": "Keeping balance and walking in heels",
+     "theme": "Difficulty walking in heels",
      "tag": "other",
-     "count": 2
+     "count": 1
     }
    ],
    "clicked": [
     {
-     "theme": "Very clear explanations and easy to follow",
-     "tag": "chunking",
-     "count": 6
+     "theme": "Clear, easy-to-follow explanations",
+     "tag": "other",
+     "count": 10
     },
     {
-     "theme": "Helpful weight distribution and breakdown details",
+     "theme": "Helpful breakdown of weight distribution",
      "tag": "other",
      "count": 2
     },
     {
-     "theme": "Trying without heels felt powerfully hot and gave confidence",
-     "tag": "body_adaptation",
+     "theme": "Encouragement to practice without heels",
+     "tag": "other",
      "count": 1
     }
    ],
    "requests": [
     {
-     "theme": "Asking for video recommendations on appropriate shoes",
+     "theme": "Request for advice on appropriate shoes",
      "tag": "other",
      "count": 1
     }
    ],
    "meant": [
     {
-     "theme": "Inpired to start heels dancing and learned a lot",
-     "tag": "quick_win",
-     "count": 5
+     "theme": "Feeling empowered and confident",
+     "tag": "other",
+     "count": 2
+    },
+    {
+     "theme": "Feeling inspired to start heels dancing",
+     "tag": "other",
+     "count": 3
     }
    ]
   },
-  "limits": "The video does not show feet close-ups or side-angle views, making subtle ankle weight shifts harder to observe."
+  "limits": "The video does not show the teacher's feet in close-up, which might make it harder to see the precise footwork for a beginner."
  },
  "kind": "lesson",
  "status": "ok",
- "attempts": 1,
+ "attempts": 2,
  "mentor_look": {
   "at": "2026-11-23T02:38:34Z",
   "attempts": 1,

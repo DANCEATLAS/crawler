@@ -35,6 +35,18 @@
    "do_not_fit": 36,
    "the_owner_said": 123,
    "day": "2026-12-15"
+  },
+  {
+   "lines": 1120,
+   "by_hand": 473,
+   "by_the_machine": 11,
+   "questions": 373,
+   "questions_by_the_machine": 31,
+   "ties": 768,
+   "hold": 12,
+   "do_not_fit": 36,
+   "the_owner_said": 123,
+   "day": "2026-12-16"
   }
  ],
  "states": {
@@ -1142,6 +1154,11 @@
   "R18": "nothing",
   "K12": "partial",
   "N.stage.for_whom": "partial",
+  "N.hole.J27": "gap",
+  "N.open.44": "gap",
+  "N1.3": "nothing",
+  "N.hole.J28": "gap",
+  "N.open.45": "gap",
   "C1.m1": "unknown",
   "C1.m2": "unknown",
   "C1.m3": "unknown",
@@ -2686,6 +2703,41 @@
    "id": "N.stage.for_whom",
    "how": "new",
    "to": "partial",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "N.hole.J27",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "N.open.44",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "N1.3",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "N.hole.J28",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-16",
+   "id": "N.open.45",
+   "how": "new",
+   "to": "gap",
    "by": "what the machine counts"
   }
  ]

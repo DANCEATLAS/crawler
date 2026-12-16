@@ -10,10 +10,318 @@
    "end": 600,
    "status": "no reader",
    "on": "2026-12-15"
+  },
+  {
+   "start": 0,
+   "end": 600,
+   "status": "read",
+   "reader": "gemini-3.1-flash-lite",
+   "proposed": 7,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not show the actual process of teaching a movement, such as how the coach demonstrates or corrects the performer's posture.",
+   "checker": "gemini-3.5-flash-lite",
+   "controls": [
+    "invented"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "on": "2026-12-16"
+  },
+  {
+   "start": 600,
+   "end": 1200,
+   "status": "read",
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 3,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not demonstrate physical warm-ups or step-by-step physical instruction with a performer in the room.",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "invented"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "on": "2026-12-16"
+  },
+  {
+   "start": 1200,
+   "end": 1800,
+   "status": "read",
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 2,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not show any physical training sessions or live demonstrations with actors in a rehearsal space.",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "invented",
+    "said elsewhere"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "on": "2026-12-16"
+  },
+  {
+   "start": 1800,
+   "end": 2400,
+   "status": "read",
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 2,
+   "outside_the_stretch": 0,
+   "limits": "The stretch discusses cinema aesthetics, film history, and personal memories of watching movies, with only brief mentions of dance coaching concepts.",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "said elsewhere",
+    "invented"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "on": "2026-12-16"
+  },
+  {
+   "start": 2400,
+   "end": 3000,
+   "status": "read",
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 1,
+   "outside_the_stretch": 0,
+   "limits": "The stretch discusses movie memories and posters rather than specific movement teaching methods.",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "invented",
+    "said elsewhere"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "on": "2026-12-16"
+  },
+  {
+   "start": 3000,
+   "end": 3600,
+   "status": "read",
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 0,
+   "outside_the_stretch": 0,
+   "limits": "This stretch contains a discussion about films and casting rather than any instruction or teaching of movement.",
+   "on": "2026-12-16"
+  },
+  {
+   "start": 3600,
+   "end": 4174,
+   "status": "read",
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 1,
+   "outside_the_stretch": 0,
+   "limits": "This stretch discusses film recommendations and nostalgia rather than specific physical instruction techniques.",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "said elsewhere",
+    "invented"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "on": "2026-12-16"
   }
  ],
- "moves": [],
+ "moves": [
+  {
+   "t": "4:35",
+   "who": "Polly Bennett",
+   "kind": "studying_the_mover",
+   "says": "Before teaching, the coach studies the character's physicality by asking questions about their background, their interactions with others, and their weight distribution in space.",
+   "cue": "",
+   "case": "",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "4:45",
+   "who": "Polly Bennett",
+   "kind": "image_or_cue",
+   "says": "The coach uses animal metaphors to help performers understand and embody a character's specific physical traits.",
+   "cue": "we are all animals just wearing a pair of shoes",
+   "case": "",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "5:18",
+   "who": "Polly Bennett",
+   "kind": "the_reason",
+   "says": "The coach defines a character's physicality by their relationship with their environment, such as how they touch furniture or walls, to reflect their wealth or status.",
+   "cue": "",
+   "case": "Saltburn",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "5:48",
+   "who": "Polly Bennett",
+   "kind": "the_reason",
+   "says": "The coach creates a physical contrast between characters by assigning them different internal states, such as feeling tight and carrying an imaginary rucksack versus being boundaryless.",
+   "cue": "",
+   "case": "Saltburn",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "6:03",
+   "who": "Polly Bennett",
+   "kind": "other",
+   "says": "The coach incorporates specific movements that a character performs throughout the film into a final dance sequence as an easter egg.",
+   "cue": "",
+   "case": "Saltburn",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "7:13",
+   "who": "Polly Bennett",
+   "kind": "against_the_mechanical",
+   "says": "The coach works with the cinematographer and director to ensure that the character's movements are captured in a way that aligns with the lighting and shadows, rather than just focusing on technical dance steps.",
+   "cue": "",
+   "case": "",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "8:02",
+   "who": "Polly Bennett",
+   "kind": "no_dance_background",
+   "says": "The coach prioritizes character work over technical dance training to ensure that the performer moves as their character would, rather than as an actor trying to be a good dancer.",
+   "cue": "",
+   "case": "",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "14:52",
+   "who": "Polly Bennett",
+   "kind": "the_reason",
+   "says": "To understand a character's iconic presence, she uncovers what they are not doing to find the underlying feeling.",
+   "cue": "What isn't it?",
+   "case": "Elvis",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "15:37",
+   "who": "Polly Bennett",
+   "kind": "the_reason",
+   "says": "She connects spontaneous stage movements to the character's background, like boxing and running.",
+   "cue": "",
+   "case": "Elvis",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "16:32",
+   "who": "Polly Bennett",
+   "kind": "the_reason",
+   "says": "She studies the rhythm of a person's musical phrasing to match how they walk and move.",
+   "cue": "8 and 1",
+   "case": "Elvis",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "20:47",
+   "who": "Polly Bennett",
+   "kind": "image_or_cue",
+   "says": "Instead of asking performers to act sexy, she gave them a physical task of pretending they had a toothache or a stomachache to evoke the right movement.",
+   "cue": "pretend that you've got toothache",
+   "case": "Elvis",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "21:12",
+   "who": "Polly Bennett",
+   "kind": "other",
+   "says": "She used playful competitive workshop tasks, like whoever screams the loudest gets to touch the star's hand, to make the crowd's reactions real.",
+   "cue": "whoever screams the loudest gets to touch Austin's hand",
+   "case": "Elvis",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "31:13",
+   "who": "Polly Bennett",
+   "kind": "image_or_cue",
+   "says": "Performers are instructed to move from internal feeling rather than imitating a specific look.",
+   "cue": "move from feeling",
+   "case": "Strictly Ballroom",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 1800
+  },
+  {
+   "t": "33:28",
+   "who": "Polly Bennett",
+   "kind": "image_or_cue",
+   "says": "The lead character is coached to feel the rhythm of the passodoble to connect with the music.",
+   "cue": "feel the music rather than be at odds with it",
+   "case": "Strictly Ballroom",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 1800
+  },
+  {
+   "t": "45:34",
+   "who": "Polly Bennett",
+   "kind": "other",
+   "says": "Practicing backflips in the bedroom to learn a move seen in a dance club.",
+   "cue": "backflip",
+   "case": "",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 2400
+  },
+  {
+   "t": "66:00",
+   "who": "Alexei Toliopoulos",
+   "kind": "no_dance_background",
+   "says": "The speaker notes that non-dance-trained actors perform big show-stopping dance numbers by focusing on energy rather than precise technique.",
+   "cue": "",
+   "case": "strictly ballroom",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 3600
+  }
+ ],
  "tries": {
   "0": 0
- }
+ },
+ "read_to": 4174,
+ "speakers": [
+  {
+   "name": "Alexei Toliopoulos",
+   "role": "host"
+  },
+  {
+   "name": "Polly Bennett",
+   "role": "movement director"
+  },
+  {
+   "name": "Polly Bennett",
+   "role": "choreographer"
+  }
+ ],
+ "people_of_the_craft": [
+  "Polly Bennett",
+  "Toby Sedgwick",
+  "Busby Berkeley",
+  "Peter Gennaro"
+ ]
 }

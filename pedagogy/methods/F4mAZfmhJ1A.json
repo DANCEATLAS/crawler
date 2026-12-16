@@ -6,7 +6,7 @@
  "teacher": "Beau Taillefer",
  "teacher_key": "beau-taillefer",
  "teacher_score": 12.2,
- "analysed_at": "2026-11-23T02:35:15Z",
+ "analysed_at": "2026-12-16T03:38:24Z",
  "url": "https://www.youtube.com/watch?v=F4mAZfmhJ1A",
  "comments_read": 60,
  "schema": 3,
@@ -17,8 +17,8 @@
   "human_verified": false
  },
  "method": {
-  "teacher_system": "The teacher critiques traditional counting-based rhythm instruction and explains why it fails beginners. He introduces the concept of rhythmic audiation through somatic feel and movement. Finally, he advocates for anchoring macro-beats and micro-beats in bodily weight and balance before adding conceptual theory.",
-  "signature": "Explaining rhythm pedagogy through bodily weight, balance, and vestibular processing rather than standard notation or numbers",
+  "teacher_system": "The teacher explains that rhythm is a physical, somatic experience rather than a mental or mathematical one. He argues that counting and conceptual models should only be introduced after a student has developed an instinctive, bodily sense of rhythm. He advocates for movement-based learning to build this foundation.",
+  "signature": "He argues that rhythm is a vestibular function, and that dance or movement is the most effective way to develop it, rather than counting.",
   "screen": {
    "views": [
     "front"
@@ -28,25 +28,34 @@
   },
   "practices": [
    {
-    "tag": "counts_and_rhythm",
+    "tag": "feel_and_groove",
     "t": "4:49",
-    "what": "Demonstrates the cadence of a 3/4 rhythm by speaking the subdivisions aloud with emphasis on the beat."
+    "what": "The teacher demonstrates a 3/4 rhythm by tapping his hand and vocalizing the beat, emphasizing the 'big beat' on one."
+   },
+   {
+    "tag": "feel_and_groove",
+    "t": "5:11",
+    "what": "The teacher demonstrates micro-beats by tapping his fingers, showing how they are nested within the macro-beat."
    },
    {
     "tag": "feel_and_groove",
     "t": "5:55",
-    "what": "Shows how to physically tap and feel the macro beat on the first count rather than accenting every quarter note."
+    "what": "The teacher demonstrates the physical feeling of the 3/4 rhythm by moving his body to the beat."
+   },
+   {
+    "tag": "feel_and_groove",
+    "t": "8:28",
+    "what": "The teacher demonstrates the feeling of a duple rhythm by moving his body to the macro-beats while vocalizing the micro-beats."
    }
   ],
   "adaptations": [],
   "entry_points": [
-   "feel_first",
-   "rhythm_first"
+   "feel_first"
   ],
   "pace": {
    "talk_vs_move": "mostly_talk",
-   "seconds_before_first_movement": 1,
-   "pieces_taught": null
+   "seconds_before_first_movement": 449,
+   "pieces_taught": 2
   },
   "mentor": {
    "voice": [
@@ -58,16 +67,22 @@
    "beliefs": [
     {
      "t": "0:06",
-     "belief": "Counting rhythms is not an effective way to learn how to audiate rhythm for beginners.",
+     "belief": "Counting is not an effective way to learn to audiate rhythm.",
      "about": "how_people_learn"
     },
     {
      "t": "7:25",
-     "belief": "Rhythm is processed through the part of the brain that controls balance and vestibular systems.",
+     "belief": "Rhythm is processed through the vestibular system, which controls balance.",
      "about": "how_people_learn"
     }
    ],
-   "feelings": [],
+   "feelings": [
+    {
+     "t": "8:40",
+     "feeling": "awkward",
+     "response": "The teacher makes light of his own lack of dancing ability to normalize the feeling of being uncomfortable."
+    }
+   ],
    "moments": [
     {
      "t": "0:01",
@@ -80,47 +95,63 @@
   "learner_voice": {
    "struggles": [
     {
-     "theme": "Counting makes playing feel jerky and mechanical rather than flowing",
+     "theme": "Counting makes music feel dry and stilted",
      "tag": "other",
-     "count": 5
+     "count": 3
     },
     {
-     "theme": "Struggled with counting or reading music notation for years",
+     "theme": "Counting causes loss of focus on the music",
      "tag": "other",
-     "count": 8
+     "count": 3
     },
     {
-     "theme": "Counting gets in the way of listening to the actual music",
+     "theme": "Difficulty connecting rhythm to time signatures",
      "tag": "other",
-     "count": 4
+     "count": 2
     }
    ],
    "clicked": [
     {
-     "theme": "Realizing rhythm is physical and felt in the body, not mental",
+     "theme": "Movement and dancing helped rhythm click",
      "tag": "feel_and_groove",
-     "count": 18
+     "count": 4
     },
     {
-     "theme": "Connecting movement and dance experience to playing instruments",
+     "theme": "Singing drum beats with passion improved timing",
      "tag": "feel_and_groove",
-     "count": 7
+     "count": 1
+    },
+    {
+     "theme": "Feeling the weight of the beat",
+     "tag": "feel_and_groove",
+     "count": 1
     }
    ],
-   "requests": [],
+   "requests": [
+    {
+     "theme": "More teaching on how to feel rhythm",
+     "tag": "feel_and_groove",
+     "count": 1
+    }
+   ],
    "meant": [
     {
-     "theme": "Validated decades of teaching experience or personal learning struggles",
+     "theme": "Validates the experience of music teachers",
      "tag": "other",
-     "count": 12
+     "count": 3
+    },
+    {
+     "theme": "Helped clarify long-standing reflections on rhythm",
+     "tag": "other",
+     "count": 2
     }
    ]
   },
-  "limits": "The video is a lecture-style discussion by a single teacher sitting in a chair, with no physical dance demonstration or student interaction shown."
+  "limits": "The video is a lecture and does not show a practical dance class or specific exercises for a learner to follow."
  },
  "kind": "teacher_talk",
  "status": "ok",
- "attempts": 1,
+ "attempts": 2,
  "mentor_look": {
   "at": "2026-11-27T20:28:56Z",
   "attempts": 1,

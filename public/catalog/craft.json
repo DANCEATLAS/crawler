@@ -10,25 +10,25 @@
    "image_or_cue",
    "the_reason"
   ],
-  "moves_that_bear_on_it": 0,
-  "from_talks": 0,
-  "by_speakers": 0,
+  "moves_that_bear_on_it": 10,
+  "from_talks": 1,
+  "by_speakers": 1,
   "answered": false,
   "note": "A session reads these moves and says what they amount to. Until one has, this stands unanswered."
  },
  "counts": {
   "talks_found": 27,
-  "talks_read_to_the_end": 0,
+  "talks_read_to_the_end": 1,
   "talks_begun": 0,
-  "talks_not_begun": 27,
+  "talks_not_begun": 26,
   "minutes_found": 422,
-  "minutes_read": 0,
-  "moves_kept": 0,
-  "speakers_a_move_is_kept_from": 0,
+  "minutes_read": 70,
+  "moves_kept": 16,
+  "speakers_a_move_is_kept_from": 2,
   "talks_of_the_named_person": 10,
-  "of_them_read_to_the_end": 0,
-  "people_of_the_craft": 0,
-  "of_them_searched_for": 0,
+  "of_them_read_to_the_end": 1,
+  "people_of_the_craft": 4,
+  "of_them_searched_for": 1,
   "talks_whose_video_is_gone": 0
  },
  "kinds": {
@@ -44,15 +44,188 @@
   "practice": "how much, how often, and how what was learned is kept",
   "other": "something else about how movement is taught"
  },
- "by_kind": {},
+ "by_kind": {
+  "image_or_cue": [
+   {
+    "says": "The coach uses animal metaphors to help performers understand and embody a character's specific physical traits.",
+    "cue": "we are all animals just wearing a pair of shoes",
+    "who": "Polly Bennett",
+    "case": null,
+    "talk": "5t1X9AzJMsg",
+    "t": "4:45",
+    "read_by": "gemini-3.1-flash-lite",
+    "checked_by": "gemini-3.5-flash-lite"
+   },
+   {
+    "says": "Instead of asking performers to act sexy, she gave them a physical task of pretending they had a toothache or a stomachache to evoke the right movement.",
+    "cue": "pretend that you've got toothache",
+    "who": "Polly Bennett",
+    "case": "Elvis",
+    "talk": "5t1X9AzJMsg",
+    "t": "20:47",
+    "read_by": "gemini-3.5-flash-lite",
+    "checked_by": "gemini-3.1-flash-lite"
+   },
+   {
+    "says": "Performers are instructed to move from internal feeling rather than imitating a specific look.",
+    "cue": "move from feeling",
+    "who": "Polly Bennett",
+    "case": "Strictly Ballroom",
+    "talk": "5t1X9AzJMsg",
+    "t": "31:13",
+    "read_by": "gemini-3.5-flash-lite",
+    "checked_by": "gemini-3.1-flash-lite"
+   },
+   {
+    "says": "The lead character is coached to feel the rhythm of the passodoble to connect with the music.",
+    "cue": "feel the music rather than be at odds with it",
+    "who": "Polly Bennett",
+    "case": "Strictly Ballroom",
+    "talk": "5t1X9AzJMsg",
+    "t": "33:28",
+    "read_by": "gemini-3.5-flash-lite",
+    "checked_by": "gemini-3.1-flash-lite"
+   }
+  ],
+  "against_the_mechanical": [
+   {
+    "says": "The coach works with the cinematographer and director to ensure that the character's movements are captured in a way that aligns with the lighting and shadows, rather than just focusing on technical dance steps.",
+    "cue": null,
+    "who": "Polly Bennett",
+    "case": null,
+    "talk": "5t1X9AzJMsg",
+    "t": "7:13",
+    "read_by": "gemini-3.1-flash-lite",
+    "checked_by": "gemini-3.5-flash-lite"
+   }
+  ],
+  "the_reason": [
+   {
+    "says": "The coach defines a character's physicality by their relationship with their environment, such as how they touch furniture or walls, to reflect their wealth or status.",
+    "cue": null,
+    "who": "Polly Bennett",
+    "case": "Saltburn",
+    "talk": "5t1X9AzJMsg",
+    "t": "5:18",
+    "read_by": "gemini-3.1-flash-lite",
+    "checked_by": "gemini-3.5-flash-lite"
+   },
+   {
+    "says": "The coach creates a physical contrast between characters by assigning them different internal states, such as feeling tight and carrying an imaginary rucksack versus being boundaryless.",
+    "cue": null,
+    "who": "Polly Bennett",
+    "case": "Saltburn",
+    "talk": "5t1X9AzJMsg",
+    "t": "5:48",
+    "read_by": "gemini-3.1-flash-lite",
+    "checked_by": "gemini-3.5-flash-lite"
+   },
+   {
+    "says": "To understand a character's iconic presence, she uncovers what they are not doing to find the underlying feeling.",
+    "cue": "What isn't it?",
+    "who": "Polly Bennett",
+    "case": "Elvis",
+    "talk": "5t1X9AzJMsg",
+    "t": "14:52",
+    "read_by": "gemini-3.5-flash-lite",
+    "checked_by": "gemini-3.1-flash-lite"
+   },
+   {
+    "says": "She connects spontaneous stage movements to the character's background, like boxing and running.",
+    "cue": null,
+    "who": "Polly Bennett",
+    "case": "Elvis",
+    "talk": "5t1X9AzJMsg",
+    "t": "15:37",
+    "read_by": "gemini-3.5-flash-lite",
+    "checked_by": "gemini-3.1-flash-lite"
+   },
+   {
+    "says": "She studies the rhythm of a person's musical phrasing to match how they walk and move.",
+    "cue": "8 and 1",
+    "who": "Polly Bennett",
+    "case": "Elvis",
+    "talk": "5t1X9AzJMsg",
+    "t": "16:32",
+    "read_by": "gemini-3.5-flash-lite",
+    "checked_by": "gemini-3.1-flash-lite"
+   }
+  ],
+  "studying_the_mover": [
+   {
+    "says": "Before teaching, the coach studies the character's physicality by asking questions about their background, their interactions with others, and their weight distribution in space.",
+    "cue": null,
+    "who": "Polly Bennett",
+    "case": null,
+    "talk": "5t1X9AzJMsg",
+    "t": "4:35",
+    "read_by": "gemini-3.1-flash-lite",
+    "checked_by": "gemini-3.5-flash-lite"
+   }
+  ],
+  "no_dance_background": [
+   {
+    "says": "The coach prioritizes character work over technical dance training to ensure that the performer moves as their character would, rather than as an actor trying to be a good dancer.",
+    "cue": null,
+    "who": "Polly Bennett",
+    "case": null,
+    "talk": "5t1X9AzJMsg",
+    "t": "8:02",
+    "read_by": "gemini-3.1-flash-lite",
+    "checked_by": "gemini-3.5-flash-lite"
+   },
+   {
+    "says": "The speaker notes that non-dance-trained actors perform big show-stopping dance numbers by focusing on energy rather than precise technique.",
+    "cue": null,
+    "who": "Alexei Toliopoulos",
+    "case": "strictly ballroom",
+    "talk": "5t1X9AzJMsg",
+    "t": "66:00",
+    "read_by": "gemini-3.5-flash-lite",
+    "checked_by": "gemini-3.1-flash-lite"
+   }
+  ],
+  "other": [
+   {
+    "says": "The coach incorporates specific movements that a character performs throughout the film into a final dance sequence as an easter egg.",
+    "cue": null,
+    "who": "Polly Bennett",
+    "case": "Saltburn",
+    "talk": "5t1X9AzJMsg",
+    "t": "6:03",
+    "read_by": "gemini-3.1-flash-lite",
+    "checked_by": "gemini-3.5-flash-lite"
+   },
+   {
+    "says": "She used playful competitive workshop tasks, like whoever screams the loudest gets to touch the star's hand, to make the crowd's reactions real.",
+    "cue": "whoever screams the loudest gets to touch Austin's hand",
+    "who": "Polly Bennett",
+    "case": "Elvis",
+    "talk": "5t1X9AzJMsg",
+    "t": "21:12",
+    "read_by": "gemini-3.5-flash-lite",
+    "checked_by": "gemini-3.1-flash-lite"
+   },
+   {
+    "says": "Practicing backflips in the bedroom to learn a move seen in a dance club.",
+    "cue": "backflip",
+    "who": "Polly Bennett",
+    "case": null,
+    "talk": "5t1X9AzJMsg",
+    "t": "45:34",
+    "read_by": "gemini-3.5-flash-lite",
+    "checked_by": "gemini-3.1-flash-lite"
+   }
+  ]
+ },
  "talks": [
   {
    "youtube_id": "5t1X9AzJMsg",
    "title": "Polly Bennett, SALTBURN choreographer and ELVIS movement coach | THE LAST VIDEO STORE PODCAST",
    "channel": "The Betoota Advocate",
    "minutes": 70,
-   "minutes_read": 0,
-   "moves_kept": 0,
+   "minutes_read": 70,
+   "moves_kept": 16,
    "of_the_named_person": true,
    "found_by": "the mentor's research: named by the owner",
    "left_unread": null
@@ -344,7 +517,40 @@
    "left_unread": null
   }
  ],
- "people": [],
+ "people": [
+  {
+   "name": "Polly Bennett",
+   "speaks_in": [
+    "5t1X9AzJMsg"
+   ],
+   "named_in": [],
+   "searched_for": true
+  },
+  {
+   "name": "Toby Sedgwick",
+   "speaks_in": [],
+   "named_in": [
+    "5t1X9AzJMsg"
+   ],
+   "searched_for": false
+  },
+  {
+   "name": "Busby Berkeley",
+   "speaks_in": [],
+   "named_in": [
+    "5t1X9AzJMsg"
+   ],
+   "searched_for": false
+  },
+  {
+   "name": "Peter Gennaro",
+   "speaks_in": [],
+   "named_in": [
+    "5t1X9AzJMsg"
+   ],
+   "searched_for": false
+  }
+ ],
  "not_read_by_anything": [
   "interviews in writing (newspapers, magazines, sites)",
   "podcasts that are sound only and stand on other platforms",
@@ -352,5 +558,5 @@
   "posts on social platforms",
   "books of the craft"
  ],
- "updated": "2026-12-15"
+ "updated": "2026-12-16"
 }

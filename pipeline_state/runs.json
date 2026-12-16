@@ -1,163 +1,5 @@
 [
  {
-  "stage": "hero_qc",
-  "started": "2026-12-03T13:10:05Z",
-  "finished": "2026-12-03T13:14:44Z",
-  "counters": {
-   "new_video_requeued": 12,
-   "gone_film_requeued": 2,
-   "videos_fetched": 28,
-   "verdict_fail": 12,
-   "evicted_for_recrawl": 10,
-   "replaced": 2,
-   "verdict_pass": 3,
-   "llm_calls": 35,
-   "llm_failures": 8,
-   "llm_requests": 26,
-   "llm_unanswered": 0
-  },
-  "notes": [
-   "hero qc targets: 15 of 1521 heroes (vision=True)",
-   "model trouble: waited_seconds 133, overloaded 6, model_gone 2"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "build",
-  "started": "2026-12-03T13:14:44Z",
-  "finished": "2026-12-03T13:15:28Z",
-  "counters": {
-   "retired_by_audit": 122,
-   "new_rejected_hidden": 306,
-   "new_publish": 612,
-   "existing_research_rejected": 64,
-   "existing_reject": 64,
-   "existing_publish": 254,
-   "new_review_hidden": 214,
-   "existing_review": 95,
-   "country_corrected": 21,
-   "region_corrected": 13
-  },
-  "notes": [
-   "catalogue built: {'generated_at': '2026-12-03T13:15:28Z', 'count': 1504, 'with_hero': 1232, 'hero_qc_pass': 1003, 'deep_profiles': 866, 'movie_ready': 275, 'with_albums': 85, 'with_images': 607, 'with_tutorials': 366, 'content_ready': 1251, 'new_from_pipeline': 612, 'retired': 122, 'counters': {'retired_by_audit': 122, 'new_rejected_hidden': 306, 'new_publish': 612, 'existing_research_rejected': 64, 'existing_reject': 64, 'existing_publish': 254, 'new_review_hidden': 214, 'existing_review': 95, 'country_corrected': 21, 'region_corrected': 13}, 'pipeline': 'v3.3', 'research_gates': {'unreviewed': 479, 'publish': 866, 'review': 95, 'reject': 64}}"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "teaching",
-  "started": "2026-12-03T13:15:29Z",
-  "finished": "2026-12-03T13:24:03Z",
-  "counters": {
-   "talks_named_by_the_owner_added": 0,
-   "basics_lessons_found": 1,
-   "paper_ok": 2,
-   "paper_thin": 2,
-   "method_ok": 12,
-   "method_not_a_lesson": 1,
-   "mentor_look_ok": 9,
-   "llm_calls": 35,
-   "llm_failures": 8,
-   "llm_requests": 26,
-   "llm_unanswered": 0
-  },
-  "notes": [
-   "teachers ranked: 929; lessons to study for method: 13 (budget 10, 3 on the basics, 1 of them a teacher's talk; 3 read once more for the practices added since they were read, 144 such lessons waiting); engine on",
-   "model trouble: waited_seconds 87, overloaded 5, model_gone 2, unusable_answer 1",
-   "teaching research: 204 lessons of 188 teachers studied (204 with the mentor look), 77 topic notes and 36 paper notes, 36 practices with two or more kinds of evidence"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "pedagogy",
-  "started": "2026-12-03T13:24:03Z",
-  "finished": "2026-12-03T13:48:42Z",
-  "counters": {
-   "video_ok": 28,
-   "video_not_a_lesson": 12,
-   "steps_ok": 1,
-   "steps_one_reading": 8,
-   "steps_no_counts": 5,
-   "steps_differ": 1,
-   "steps_failed": 3,
-   "stopped_early": 1,
-   "llm_calls": 73,
-   "llm_failures": 14,
-   "llm_requests": 62,
-   "llm_unanswered": 5,
-   "llm_unserved": 5
-  },
-  "notes": [
-   "lessons to study: 40 (budget 40)",
-   "lessons asked for their steps: 24 of 33 dances waiting",
-   "performances to observe: 0",
-   "model trouble: waited_seconds 709, overloaded 10, model_gone 2, unusable_answer 2, no_model_available 2",
-   "refused for quota: gemini-3.5-flash-lite (GenerateContentInputTokensPerModelPerMinute-FreeTier limit 250000, retry in 56s, on a video question)",
-   "playbook: 573 lessons across 382 dances"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "footage",
-  "started": "2026-12-03T13:48:42Z",
-  "finished": "2026-12-03T13:57:12Z",
-  "counters": {
-   "lists_read": 32,
-   "clips_kept": 92,
-   "clips_left_out": 78,
-   "lists_with_nothing_kept": 8,
-   "lists_waiting": 0,
-   "llm_calls": 45,
-   "llm_failures": 12,
-   "llm_requests": 32,
-   "llm_unanswered": 0
-  },
-  "notes": [
-   "footage lists: 624 read before, 32 to read, 32 this run",
-   "model trouble: waited_seconds 269, overloaded 9, model_gone 2, unusable_answer 1"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "pictures",
-  "started": "2026-12-03T13:57:12Z",
-  "finished": "2026-12-03T14:15:55Z",
-  "counters": {
-   "kept_before_looking": 95,
-   "looked_back": 12,
-   "pictures_confirmed_by_looking": 24,
-   "pictures_taken_out_by_looking": 17,
-   "profiles_left_without_a_picture": 3,
-   "searched": 60,
-   "searched_in_openverse_only": 52,
-   "pictures_looked_at": 18,
-   "pictures_not_looked_at": 2,
-   "pictures_kept": 12,
-   "pictures_left_out": 147,
-   "nothing_kept": 21,
-   "profiles_given_a_picture": 4,
-   "profiles_given_a_picture_from_openverse": 3,
-   "nothing_found": 33,
-   "unanswered": 2,
-   "waiting": 338,
-   "llm_calls": 95,
-   "llm_failures": 16,
-   "llm_requests": 80,
-   "llm_unanswered": 2,
-   "llm_unserved": 2
-  },
-  "notes": [
-   "profiles with a picture: 997; without one and due for a search: 398 (262 of them in Openverse only); this run: 60",
-   "model trouble: waited_seconds 471, overloaded 14, model_gone 2"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
   "stage": "music",
   "started": "2026-12-03T14:15:55Z",
   "finished": "2026-12-03T14:22:08Z",
@@ -10030,6 +9872,210 @@
    "review_items": 982
   },
   "notes": [],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "teaching",
+  "started": "2026-12-16T03:24:35Z",
+  "finished": "2026-12-16T03:42:48Z",
+  "counters": {
+   "talks_named_by_the_owner_added": 0,
+   "basics_lessons_found": 2,
+   "lessons_for_a_kind_of_person_found": 4,
+   "paper_ok": 4,
+   "method_ok": 13,
+   "method_not_a_lesson": 2,
+   "mentor_look_ok": 10,
+   "llm_calls": 44,
+   "llm_failures": 14,
+   "llm_requests": 29,
+   "llm_unanswered": 0
+  },
+  "notes": [
+   "teachers ranked: 971; lessons to study for method: 15 (budget 12, 3 on the basics, 1 of them a teacher's talk; 3 read once more for the practices added since they were read, 109 such lessons waiting); engine on",
+   "model trouble: overloaded 9, timeout_or_network 4, model_gone 1",
+   "teaching research: 320 lessons of 299 teachers studied (320 with the mentor look), 95 topic notes and 62 paper notes, 38 practices with two or more kinds of evidence"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "craft",
+  "started": "2026-12-16T03:42:48Z",
+  "finished": "2026-12-16T03:46:47Z",
+  "counters": {
+   "talks_taken_from_the_mentors_research": 0,
+   "searches": 2,
+   "talks_found_tonight": 0,
+   "stretches_asked": 9,
+   "stretches_read": 7,
+   "moves_proposed": 16,
+   "moves_kept_tonight": 16,
+   "moves_the_checker_did_not_find": 0,
+   "stretches_not_read": 2,
+   "talks_found": 27,
+   "talks_read_to_the_end": 1,
+   "talks_begun": 0,
+   "talks_not_begun": 26,
+   "minutes_found": 422,
+   "minutes_read": 70,
+   "moves_kept": 16,
+   "speakers_a_move_is_kept_from": 2,
+   "talks_of_the_named_person": 10,
+   "of_them_read_to_the_end": 1,
+   "people_of_the_craft": 4,
+   "of_them_searched_for": 1,
+   "talks_whose_video_is_gone": 0,
+   "questions_asked": 15,
+   "moves_that_bear_on_the_owners_question": 10,
+   "llm_calls": 20,
+   "llm_failures": 3,
+   "llm_requests": 15,
+   "llm_unanswered": 0
+  },
+  "notes": [
+   "the craft: 27 talks found (10 of the person the owner named), 1 read to the end, 70 of 422 minutes read; 16 moves kept from 2 speakers",
+   "model trouble: waited_seconds 53, rate_limited 1, model_gone 1, overloaded 1",
+   "refused for quota: gemini-3.5-flash-lite (GenerateContentInputTokensPerModelPerMinute-FreeTier limit 250000, retry in 9s, on a video question); gemini-3.5-flash-lite (GenerateContentInputTokensPerModelPerMinute-FreeTier limit 250000, retry in 58s, on a video question)"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "for_whom",
+  "started": "2026-12-16T03:46:47Z",
+  "finished": "2026-12-16T03:52:16Z",
+  "counters": {
+   "lessons_taken_in": 4,
+   "lessons_under_such_a_topic_whose_title_does_not_say_whom_they_are_for": 34,
+   "stretches_asked": 15,
+   "stretches_read": 9,
+   "moves_proposed": 45,
+   "moves_kept_tonight": 45,
+   "moves_the_checker_did_not_find": 0,
+   "stretches_not_read": 6,
+   "lessons_made_for_a_kind_of_person": 49,
+   "lessons_begun": 9,
+   "lessons_read_as_far_as_they_are_read": 5,
+   "minutes_read": 78,
+   "minutes_to_read": 646,
+   "statements_kept": 45,
+   "kinds_of_person_searched_for": 21,
+   "kinds_with_a_lesson": 11,
+   "kinds_with_a_lesson_read": 10,
+   "questions_asked": 23,
+   "llm_calls": 28,
+   "llm_failures": 4,
+   "llm_requests": 23,
+   "llm_unanswered": 0
+  },
+  "notes": [
+   "lessons made for a kind of person: 49 kept (11 of 21 kinds have one), 78 of 646 minutes read, 45 statements kept; no lesson yet for: a_heavier_or_unfit_body, a_stage, a_teenager, a_wedding, coming_back, experienced, hearing_or_sight, limited_movement, pain_or_injury, pregnancy",
+   "model trouble: waited_seconds 39, overloaded 3, model_gone 1"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "fit",
+  "started": "2026-12-16T03:52:16Z",
+  "finished": "2026-12-16T03:52:16Z",
+  "counters": {
+   "kinds_of_person": 22,
+   "spoken_to_by_two_kinds_of_witness_or_more": 14,
+   "spoken_to_by_one_kind_of_witness": 4,
+   "spoken_to_by_nothing": 4,
+   "kinds_with_a_lesson_made_for_them": 11,
+   "kinds_with_such_a_lesson_read": 10,
+   "lessons_made_for_a_kind_of_person": 52,
+   "of_them_read_for_what_is_done_for_them": 10,
+   "minutes_of_them_read": 87,
+   "of_them_read_for_how_they_teach": 35,
+   "things_done_for_them_confirmed_by_a_second_model": 50,
+   "items_of_the_research": 938,
+   "items_under_a_kind_of_person": 246
+  },
+  "notes": [
+   "the cut by person: of 22 kinds, 14 are spoken to by two kinds of witness, 4 by one, 4 by nothing (experienced, a_wedding, pregnancy, hearing_or_sight); 11 have a lesson made for them, 10 have one read; no lesson for: coming_back, experienced, a_wedding, roots, a_stage, a_teenager, pain_or_injury, limited_movement, a_heavier_or_unfit_body, pregnancy, hearing_or_sight"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "returns",
+  "started": "2026-12-16T03:52:16Z",
+  "finished": "2026-12-16T03:52:16Z",
+  "counters": {
+   "stages_read": 14,
+   "stages_that_gave_little": 13
+  },
+  "notes": [
+   "canon: a song is held for 51 of 700 dances asked; for 542 the music has another name or none in the catalogue",
+   "craft: of 27 talks of movement directors found, 1 are read to the end (70 of 422 minutes); 16 things said about how movement is taught are kept; of the 10 talks of the person the owner named, 1 are read to the end; her interviews in writing and her podcasts outside the video platform are read by nothing",
+   "crossref: the count is held by two teachers for 94 dances; for 263 one teacher counts and no second was found",
+   "episodes: 6 of 1197 episode packs are complete",
+   "fit: of 22 kinds of person, 11 have a lesson made for them and 10 have one read for what is done for them (52 lessons, 10 read, 50 things confirmed by a second model); 14 kinds are spoken to by two kinds of witness, 4 by nothing",
+   "for_whom: of 49 lessons made for a kind of person, 78 of 646 minutes are read; 45 things done for such learners are kept; tonight: 23 questions, 45 statements proposed, 0 readings thrown out by a control",
+   "free_music: 568 free recordings gathered for 158 dances; 0 read; 0 offered to a learner",
+   "health: the night asked 434 questions of all kinds; about 1000 cheap ones are free each day; 335 lessons found wait to be watched",
+   "hero_qc: 317 listed dances have no film; 87 of them were looked for under the newest search; the videos left out, by reason: its title and description do not name the dance 2557, a music video, a song or a film 159, fewer than 5 likes 65, few likes or no comments, and its title does not name the dance 64",
+   "moves: of 2254 steps teachers named, 1916 carry a name no other lesson uses; 85 words are shared by five dances",
+   "pedagogy: 335 lessons found wait to be watched; last night 0 were watched and 0 of them were not lessons",
+   "research: of 214 new candidates the writer researched in 7 days, 53 were published; 83 were not dances and 73 were second pages of listed dances; last night two readers took 29 out of the queue before the writer and 1 wait to be read; 3 candidates are queued; 184 listed dances were never researched",
+   "tempo: a tempo is measured for 141 of 645 recordings found"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "checklist",
+  "started": "2026-12-16T03:52:16Z",
+  "finished": "2026-12-16T03:52:16Z",
+  "counters": {
+   "lines": 1120,
+   "written_by_hand": 473,
+   "proposed_by_the_machine": 11,
+   "moved_in_7_days_better": 26,
+   "moved_in_7_days_worse": 11,
+   "moved_in_7_days_new": 169,
+   "moved_in_7_days_gone": 7,
+   "do_not_work": 645,
+   "work_in_part": 377,
+   "work": 98,
+   "questions_nobody_has_answered": 373,
+   "ties_declared": 768,
+   "ties_that_hold": 12,
+   "ties_that_do_not_fit": 36,
+   "ties_open": 720,
+   "never_gone_over_by_a_session": 708,
+   "still_one_line": 292,
+   "not_reached_from_the_launch": 0,
+   "documents_never_read_for_the_list": 19,
+   "not_on_the_list": 0,
+   "bound_to_something_that_is_gone": 0,
+   "forecasts_due": 0,
+   "faults_of_the_source": 0,
+   "shield_weakest_links": 169,
+   "shield_said_and_every_line_at_nothing": 38,
+   "shield_oldest_said_at_nothing_days": 35,
+   "shield_messages_of_the_chat": 63,
+   "shield_messages_carried_by_no_entry": 0,
+   "shield_messages_compared_long_ago": 0,
+   "shield_asked_of_the_owner_and_open": 5,
+   "shield_decisions_of_his_never_put_to_him": 4,
+   "shield_weak_domains_the_night_feeds_nothing_in": 2,
+   "shield_states_on_the_word_of_a_session": 98,
+   "shield_launch_lines_with_no_measure_of_good_enough": 16,
+   "shield_dances_that_answer_the_whole_scene": 0,
+   "shield_long_lead_items_not_begun": 6,
+   "shield_ties_that_can_be_judged_today": 110,
+   "grew_by": 5
+  },
+  "notes": [
+   "weakest links: C1 (7 parts of the launch rest on it); E3 (6 parts of the launch rest on it); C5 (6 parts of the launch rest on it)",
+   "weakest domains: B The mentor's body (17 of 18 lines do not work); E The mentor's eyes and ears (12 of 13 lines do not work); K Community (18 of 21 lines do not work)"
+  ],
   "errors": [],
   "version": "v3.3"
  }

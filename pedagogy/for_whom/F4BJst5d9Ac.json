@@ -16,10 +16,88 @@
    "end": 625,
    "status": "no reader",
    "on": "2026-12-15"
+  },
+  {
+   "start": 0,
+   "end": 625,
+   "status": "read",
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 5,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not show any modifications for injuries or alternative seated options during the workout.",
+   "made_for": "Beginners at home wanting weight loss through easy zumba with no jumping",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "said elsewhere",
+    "invented"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "on": "2026-12-16"
   }
  ],
- "moves": [],
+ "moves": [
+  {
+   "t": "0:01",
+   "who": "",
+   "kind": "who_it_is_for",
+   "says": "The teacher states this zumba dance workout is specifically for beginners who can do it anywhere in their home with just four feet of space.",
+   "cue": "for beginners",
+   "case": "beginners at home",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "0:13",
+   "who": "",
+   "kind": "because_of_who",
+   "says": "The teacher highlights that there is no jumping and the workout lasts only ten minutes, keeping it accessible for beginners.",
+   "cue": "no jumping so easy only ten minutes",
+   "case": "beginners",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "0:24",
+   "who": "",
+   "kind": "when_it_is_hard",
+   "says": "If the steps feel too complicated and the learner cannot catch on, they are instructed to stay in one position and keep moving because the only rule is no stopping.",
+   "cue": "stay in one position",
+   "case": "if you feel the steps are too complicated",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "0:32",
+   "who": "",
+   "kind": "safety",
+   "says": "The teacher establishes the only rule for zumba is no stopping, requiring learners to keep moving continuously.",
+   "cue": "no stopping",
+   "case": "",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "0:38",
+   "who": "",
+   "kind": "about_them",
+   "says": "The teacher encourages learners not to worry, promising that in three days' time they will be doing it better than her.",
+   "cue": "you will be doing it better than me",
+   "case": "",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  }
+ ],
  "tries": {
   "0": 0
- }
+ },
+ "read_to": 625,
+ "speakers": [],
+ "people_of_the_craft": [],
+ "made_for": "Beginners at home wanting weight loss through easy zumba with no jumping"
 }
