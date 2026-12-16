@@ -29,7 +29,7 @@ def _env_int(k, d):
     except Exception:
         return d
 
-DAILY = ["bootstrap", "health", "audit", "discover", "research", "qc", "hero_qc", "build", "teaching", "craft", "for_whom", "pedagogy", "footage", "pictures", "canon", "music", "free_music", "tempo", "episodes", "translate", "activation", "readiness", "door", "near", "survival", "films", "moves", "crossref", "teaching_music", "music_orders", "person", "fit", "bundle", "experience", "redteam", "returns", "watch", "checklist_work", "checklist", "sync", "report"]
+DAILY = ["bootstrap", "health", "audit", "discover", "research", "qc", "hero_qc", "build", "teaching", "craft", "for_whom", "pedagogy", "footage", "pictures", "canon", "music", "free_music", "tempo", "episodes", "translate", "activation", "readiness", "door", "near", "survival", "films", "moves", "crossref", "teaching_music", "music_orders", "person", "fit", "bundle", "experience", "choices", "redteam", "returns", "watch", "checklist_work", "checklist", "sync", "report"]
 
 
 def stages_of(stage):
@@ -147,6 +147,8 @@ def main(argv=None):
                 from . import bundle; results[st] = bundle.run()
             elif st == "experience": # 7 December 2026: the scene the library exists for, run line by line against the data of every ready dance; a hole that is not counted is a hole nobody sees
                 from . import experience; results[st] = experience.run()
+            elif st == "choices":    # 16 December 2026: the choices a mentor can put before a person (a part of the world, what the body does, what mood) and what of each ready dance can be shown for it; decides nothing. No model
+                from . import choices; results[st] = choices.run()
             elif st == "sync":
                 from . import sync; results[st] = sync.run(only=only)
             elif st == "report":

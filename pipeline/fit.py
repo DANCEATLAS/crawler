@@ -93,25 +93,35 @@ def empty():
 
 
 def their_lessons(cards, topics, methods, readings):
-    """The lessons made for each kind of person: kept under a topic made for them, their own title saying whom they are for."""
+    """The lessons made for each kind of person: kept under a topic made for them, their own title saying whom they are for.
+    -> each such lesson once, whatever number of kinds it stands under: {lesson: {"read_to", "statements", "studied"}}."""
     from . import teaching
     url = lambda yid, t=None: "https://www.youtube.com/watch?v=%s" % yid + ("&t=%ds" % t if t else "")
     secs = lambda t: sum(int(x) * 60 ** n for n, x in enumerate(reversed(re.findall(r"\d+", str(t or ""))[:3])))
+    def made(kind):
+        if cards[kind]["lessons_made_for_them"] is None:
+            cards[kind]["lessons_made_for_them"] = OrderedDict((("topics", []), ("kept_under_the_topic", 0), ("whose_own_title_says_so", 0), ("read_for_what_is_done_for_them", 0),
+                                                                 ("minutes_read", 0), ("read_for_how_they_teach", 0)))
+        return cards[kind]["lessons_made_for_them"]
+
+    placed, whole = set(), OrderedDict()                         # (kind, lesson): a lesson kept under two topics is one lesson
     for slug, kinds in teaching.MADE_FOR.items():
         kept = ((topics or {}).get(slug) or {}).get("lessons") or []
         for kind in kinds:
-            card = cards[kind]
-            got = card["lessons_made_for_them"] or OrderedDict((("topics", []), ("kept_under_the_topic", 0), ("whose_own_title_says_so", 0), ("read_for_what_is_done_for_them", 0),
-                                                                 ("minutes_read", 0), ("read_for_how_they_teach", 0)))
-            got["topics"].append(slug)
-            got["kept_under_the_topic"] += len(kept)
-            for l in kept:
-                yid = l.get("youtube_id")
-                if not yid or not teaching.says_whom(slug, l.get("title")):
+            made(kind)["topics"].append(slug)
+            made(kind)["kept_under_the_topic"] += len(kept)
+        for l in kept:
+            yid = l.get("youtube_id")
+            r, m = (readings or {}).get(yid) or {}, (methods or {}).get(yid) or {}
+            if not yid or m.get("status") == "not_a_lesson":     # watched by the mentor's research and found to be no lesson: it is nobody's lesson
+                continue
+            # the kinds of its topic, and a kind its own title names wherever the lesson was found (a couple before their wedding, found by a search for a party)
+            for kind in teaching.kinds_named(slug, l.get("title")):
+                if (kind, yid) in placed:
                     continue
-                r, m = (readings or {}).get(yid) or {}, (methods or {}).get(yid) or {}
-                if m.get("status") == "not_a_lesson":            # watched by the mentor's research and found to be no lesson: it is nobody's lesson
-                    continue
+                placed.add((kind, yid))
+                whole[yid] = {"read_to": int(r.get("read_to") or 0), "statements": len(r.get("moves") or []), "studied": m.get("status") == "ok" and isinstance(m.get("method"), dict)}
+                card, got = cards[kind], made(kind)
                 got["whose_own_title_says_so"] += 1
                 if r.get("read_to"):
                     got["read_for_what_is_done_for_them"] += 1
@@ -134,13 +144,15 @@ def their_lessons(cards, topics, methods, readings):
                         ("their_learners_write", [OrderedDict((("says", x.get("theme")), ("comments", x.get("count")), ("what", what))) for what in ("struggles", "clicked", "requests", "meant")
                                                   for x in voice.get(what) or [] if isinstance(x, dict) and x.get("theme")][:IN_A_LESSON * 2]),
                         ("how_they_are_left", look.get("what_stays") or None))))
-            card["lessons_made_for_them"] = got
+    return whole
 
 
-def cut(system, person=None, craft=None, topics=None, methods=None, readings=None):
-    """-> (cards by kind, what was placed and what was not, by source)."""
+def cut(system, person=None, craft=None, topics=None, methods=None, readings=None, lessons=None):
+    """-> (cards by kind, what was placed and what was not, by source). lessons: a dict that receives each lesson made for a kind of person, once."""
     cards, placed = empty(), OrderedDict()
-    their_lessons(cards, topics, methods, readings)
+    whole = their_lessons(cards, topics, methods, readings)
+    if lessons is not None:
+        lessons.update(whole)
 
     def put(source, where, text, item, also=()):
         got = set(k for _, k in kinds_of(text)) | set(also)
@@ -197,9 +209,13 @@ def stands(card):
 
 
 def build(system, person=None, craft=None, topics=None, methods=None, readings=None):
-    cards, placed = cut(system, person, craft, topics, methods, readings)
+    whole = OrderedDict()
+    cards, placed = cut(system, person, craft, topics, methods, readings, whole)
     out_cards, by_state = [], OrderedDict((("two kinds of witness or more", []), ("one kind of witness", []), ("nothing", [])))
-    no_lesson, lessons, read, minutes, studied, done = [], 0, 0, 0, 0, 0
+    no_lesson = []
+    # a lesson made for two kinds of person (beginners and older people) is one lesson, and what was read in it is read once
+    lessons, read, minutes = len(whole), sum(1 for l in whole.values() if l["read_to"]), sum(l["read_to"] for l in whole.values()) // 60
+    studied, done = sum(1 for l in whole.values() if l["studied"]), sum(l["statements"] for l in whole.values())
     for kind, card in cards.items():
         state, kinds = stands(card)
         by_state[state].append(kind)
@@ -207,8 +223,6 @@ def build(system, person=None, craft=None, topics=None, methods=None, readings=N
         made = card["lessons_made_for_them"] or {}
         if not made.get("whose_own_title_says_so"):
             no_lesson.append(kind)
-        lessons += int(made.get("whose_own_title_says_so") or 0); read += int(made.get("read_for_what_is_done_for_them") or 0)
-        minutes += int(made.get("minutes_read") or 0); studied += int(made.get("read_for_how_they_teach") or 0); done += len(card["done_for_them"])
         card["stands_on"] = state
         card["spoken_to_by"] = kinds
         card["witnesses"] = OrderedDict((("lessons_made_for_them", int(made.get("whose_own_title_says_so") or 0)), ("of_them_read_for_what_is_done_for_them", int(made.get("read_for_what_is_done_for_them") or 0)),
