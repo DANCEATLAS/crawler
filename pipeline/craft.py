@@ -297,6 +297,14 @@ def with_the_controls(yid, start, moves, elsewhere=(), tries=0, false=None):
     return listed
 
 
+def readers(llm):
+    """-> (the writer's models, which these questions never go to; the cheap models that watch video and can be asked now).
+    The flash models are the writer's (twenty answers a day each): a stretch goes to the flash-lite models only, as the steps question does."""
+    models = getattr(llm, "gemini_models", None)
+    writers = [m for m in (models(False) if models else []) if "lite" not in m]
+    return writers, llm.askable(video=True, avoid=writers)
+
+
 def read_stretch(llm, yid, talk, start, end, elsewhere=(), tries=0, read=None, check=None, false=None, kinds=None, what="TALK"):
     """One stretch read by one model and checked by a different one. Two questions at most.
     -> {"start", "end", "status", "reader", "checker", "proposed", "kept": [...], ...}; status 'read' moves the talk on.
@@ -304,11 +312,12 @@ def read_stretch(llm, yid, talk, start, end, elsewhere=(), tries=0, read=None, c
     read, check = read or READ, check or CHECK
     ask = dict(strong=False, temperature=0.1, max_tokens=3000, video_url="https://www.youtube.com/watch?v=%s" % yid, video_seconds=end - start, video_start=start)
     where = "THE %s: %s (channel: %s).\nTHE STRETCH: from %s to %s of the video." % (what, talk.get("title") or "", talk.get("channel") or "", clock(start), clock(end))
-    out = {"start": start, "end": end, "status": "no reader", "questions": 1}
-    # the flash models are the writer's (twenty answers a day each): these questions go to the flash-lite models only, as the steps question does
-    models = getattr(llm, "gemini_models", None)
-    writers = [m for m in (models(False) if models else []) if "lite" not in m]
+    out = {"start": start, "end": end, "status": "no reader", "questions": 0}
+    writers, able = readers(llm)
+    if not able:                                             # nobody can be asked now (16 December 2026: the second night of one day found the
+        return out                                           # cheap models spent, and 15 and 23 stretches were counted as asked): not a question
     answer = llm.json(read, where, avoid=writers or None, **ask)
+    out["questions"] = 1
     reader = getattr(llm, "last_model", None)
     if not isinstance(answer, dict) or not reader:
         return out
@@ -376,7 +385,11 @@ def read_a_talk(llm, yid, talk, rec, budget, day, rep, others=(), far=None, **ho
             end = talk["seconds"]
         away = [m for m in rec["moves"] if abs(int(m.get("stretch", 0)) - start) >= apart]
         got = read_stretch(llm, yid, talk, start, end, list(others) + away, int(rec["tries"].get(str(start)) or 0), **how)
-        asked += got.pop("questions", 1)
+        questions = got.pop("questions", 1)
+        if not questions:                                    # nobody could be asked: nothing is written, the stretch waits for a night with a reader
+            rep.inc("stretches_nobody_could_be_asked")
+            break
+        asked += questions
         got["on"] = day
         rep.inc("stretches_asked")
         if got["status"] == "read":
@@ -474,7 +487,7 @@ def run(root=".", llm=None, search=None, look_up=None):
     asked = 0
     if budget and getattr(llm, "enabled", False):
         for yid in order(store, readings):
-            if asked + 2 > budget or not llm.askable(video=True):
+            if asked + 2 > budget or not readers(llm)[1]:
                 break
             rec = readings.get(yid) or {"youtube_id": yid, "version": VERSION}
             rec.update(title=store["talks"][yid].get("title"), channel=store["talks"][yid].get("channel"), seconds=store["talks"][yid]["seconds"])

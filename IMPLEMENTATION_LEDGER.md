@@ -820,3 +820,20 @@ The owner, 11:12: the answers were fixed on one talk of one teacher; he does not
 
 **Not done.** Nothing has run on the service. Nothing joins the kinds a person is. What is said outside such lessons is placed by words.
 
+## 16 December 2026: the first run of the lessons made for a kind of person, read
+
+The owner: "open." (the browser). The second night of 15 December (06:47 to 07:54 UTC, scheduled, the first with pull request 88) was read from the repository.
+
+**What it showed.**
+- The six first searches of `teaching.FOR_PEOPLE` kept nine videos. By eye: six dance lessons made for the person searched for; two talks about speaking in public (the search was for stage fright); one exercise class with no dancing.
+- `for_whom` and `craft` read nothing. The cheap models that watch video were spent for the day: a night started by hand at 03:26 UTC and the scheduled night shared one day of the provider (J28). One question went out in each stage; 23 and 15 stretches were counted as asked, and as many empty records written.
+- The craft's readings of its first form were replaced by the second form's empty records: the public file says 0 of 422 minutes. They are in the repository's history.
+- A run by hand that waited was cancelled when the scheduled crawl came to wait (J27, found on 15 December, written into the records only now: the browser had disconnected).
+
+**Corrected.**
+- `teaching.says_whom`: a title must say whom the lesson is for AND that it is about dancing (a word for dancing in fourteen languages; movement, for the two topics of ease and of a low day; a first lesson may be named by its dance). 46 such lessons, nine of 22 kinds of person.
+- `craft.readers`: the cheap models that can be asked now. A stretch nobody can read is not asked, not counted and not written; the two stages stop at once. `for_whom.take_in` removes a lesson that no longer counts.
+- Records: J27, J28, open items 44 and 45, lines N1.3, P14, P14.1, P14.6, T3.5; message 145.
+
+422 tests.
+

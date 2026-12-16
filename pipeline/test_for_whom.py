@@ -86,6 +86,13 @@ class Search(unittest.TestCase):
         self.assertEqual((state["people_search"], state["foundation_search"], "BACK0000002" in state["videos_seen"], "OLD00000001" in state["videos_seen"]), (2, 64, True, True))
         self.assertEqual([teaching.says_whom(s, t) for s, t in (("for-seated", "Chair dance for beginners"), ("for-seated", "Salsa basic step"), ("children", "キッズダンス 初心者"),
                                                                ("older-beginners", "Line dance 60+ easy"), ("nothing-such", "for seniors"))], [True, False, True, True, False])
+        # the title must also say it is about dancing (read by eye on 16 December: a search for stage fright kept talks about speaking in public,
+        # and the older search for seniors kept chair exercises); a first lesson may be named by its dance; ease in the body is also called movement
+        self.assertEqual([teaching.says_whom(s, t) for s, t in (("for-a-stage", "7 Steps to Overcome Stage Fright"), ("for-a-stage", "Stage fright for dancers: what to do"),
+                                                               ("older-beginners", "15-Minute Chair Exercises For Seniors"), ("older-beginners", "Chair Zumba for Seniors"),
+                                                               ("for-fitness", "Fun, low impact workout for TOTAL beginners"), ("first-steps", "Forró do Zero (AULA 1) para iniciantes"),
+                                                               ("arriving", "Mindful movement to let go"), ("for-seated", "Gentle movement in a chair"))],
+                         [False, True, False, True, False, True, True, False])
 
 
 class Night(Base):
@@ -131,6 +138,23 @@ class Night(Base):
                          (2, 1, 1, 10, ["who_it_is_for", "safety"], "https://www.youtube.com/watch?v=SENIORS0001&t=190s", "lite-b", ["teachers"]))
         self.assertEqual((K["a_child"]["witnesses"]["lessons_made_for_them"], K["a_child"]["done_for_them"], K["ease_of_mind"]["lessons_made_for_them"]["whose_own_title_says_so"],
                           out["counts"]["kinds_with_a_lesson_made_for_them"], out["counts"]["kinds_with_such_a_lesson_read"], out["counts"]["things_done_for_them_confirmed_by_a_second_model"]), (1, [], 0, 2, 1, 2))
+
+    def test_a_night_with_nobody_to_ask_asks_nothing_and_writes_nothing(self):
+        # 15 December 2026: the second night of one day found the cheap models spent; 23 stretches were counted as asked and 23 empty readings written
+        root, llm = self.root(), Watchers(names=())
+        rec = self.night(root, llm, budget="24")
+        c = rec["counters"]
+        self.assertEqual((llm.asked, c["questions_asked"], c.get("stretches_asked", 0), c["lessons_made_for_a_kind_of_person"], os.path.exists(os.path.join(root, "pedagogy", "for_whom", "SENIORS0001.json"))),
+                         ([], 0, 0, 2, False))
+        # a lesson kept before under a looser rule, or found since to be no lesson, leaves the store
+        with open(os.path.join(root, "pedagogy", "for_whom", "_lessons.json"), encoding="utf-8") as fh:
+            store = json.load(fh)
+        store["talks"]["SPEAKING001"] = {"title": "7 Steps to Overcome Stage Fright", "channel": "x", "topics": ["for-a-stage"], "kinds": ["a_stage"], "seconds": 300}
+        with open(os.path.join(root, "pedagogy", "for_whom", "_lessons.json"), "w", encoding="utf-8") as fh:
+            json.dump(store, fh)
+        rec = self.night(root, llm, budget="0")
+        with open(os.path.join(root, "pedagogy", "for_whom", "_lessons.json"), encoding="utf-8") as fh:
+            self.assertEqual(sorted(json.load(fh)["talks"]), ["KIDS0000001", "SENIORS0001"])
 
     def test_a_checker_that_says_yes_to_a_control_keeps_nothing(self):
         root = self.root()

@@ -95,9 +95,7 @@ def take_in(store, topics, day, not_lessons=()):
     -> (taken in tonight, kept under such a topic and not taken: the title does not say so)."""
     from . import teaching
     new = unsaid = 0
-    for yid in not_lessons:
-        if yid in store["talks"]:
-            store["talks"][yid]["gone"] = True
+    theirs = set()
     for slug, kinds in teaching.MADE_FOR.items():
         for l in ((topics or {}).get(slug) or {}).get("lessons") or []:
             yid = l.get("youtube_id")
@@ -106,6 +104,7 @@ def take_in(store, topics, day, not_lessons=()):
             if not teaching.says_whom(slug, l.get("title")):
                 unsaid += 1
                 continue
+            theirs.add(yid)
             have = store["talks"].get(yid)
             if have is None:
                 have = store["talks"][yid] = {"title": l.get("title") or "", "channel": l.get("channel") or "", "topics": [], "kinds": [], "praise": int(l.get("pos") or 0), "taken_in": day}
@@ -115,6 +114,8 @@ def take_in(store, topics, day, not_lessons=()):
             for k in kinds:
                 if k not in have["kinds"]:
                     have["kinds"].append(k)
+    for yid in [y for y in store["talks"] if y not in theirs]:       # kept before under a looser rule, or found since to be no lesson: it is nobody's lesson
+        del store["talks"][yid]
     return new, unsaid
 
 
@@ -187,7 +188,7 @@ def run(root=".", llm=None, look_up=None):
         llm = LLM()
     asked, tried = 0, set()
     if budget and getattr(llm, "enabled", False):
-        while asked + 2 <= budget and llm.askable(video=True):
+        while asked + 2 <= budget and craft.readers(llm)[1]:
             waiting = order(store, readings, tried)
             if not waiting:
                 break
