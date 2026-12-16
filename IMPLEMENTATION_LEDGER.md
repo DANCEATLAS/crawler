@@ -851,3 +851,18 @@ The owner, 10:21 and 10:22: how BDF comes to know its client; a human-like AI th
 
 **Not done.** Nothing gathers the choices and what can be shown for each into one file for a mentor. Nothing reads a person. No subject of the new strand has been read. 424 tests.
 
+## 16 December 2026, the first reading of lessons made for a kind of person, read by eye
+
+Run 124, by hand (`teaching,craft,for_whom,fit,returns,checklist`), 03:24 to 03:52 UTC, no error. Four more such lessons found (49 in all, eleven kinds of person).
+
+**The craft, second form:** 7 stretches, 70 of 422 minutes, 16 statements, all confirmed; both controls refused wherever set.
+
+**Lessons made for a kind of person, first form:** 9 stretches of 9 lessons read, 78 of 646 minutes, 45 statements, all 45 confirmed by the second model, both controls refused in 7 stretches. Read by eye: about half are what the teacher does for these learners ("no jumping, ten minutes"; "if the steps feel too complicated, stay in one place and keep moving"; "choose your own starting foot"; "anything goes, do not hesitate to be silly"), and about half are how a step is done, said as to any class ("bend the knees slightly with every heel movement", filed under safety). The second model was asked only whether a thing is in the film, so it could not tell the two apart. 6 of 15 stretches lost their first question to a second reader that only rested.
+
+**Changed.**
+- `pipeline/for_whom.py`, version 2: the reader writes down only what is done because of who the learners are and must say what about them is the reason; a statement that does not say is dropped before the check; the kind "other" is gone and "safety" is the body's safety only; the second model answers "said", "to anyone", "not said" or "otherwise". The first readings are made again, and `fit.py` shows only readings of the current form.
+- `pipeline/common.py`: `LLM.alive` and `LLM.wait_until_askable`. `pipeline/craft.py`: a reader or a second reader that only rests is waited for (the LLM's own bounded wait); with one model alone nothing is asked.
+- `returns`: the sentence for the stage says how many statements were said to any class and how many named no learner.
+
+424 tests.
+
