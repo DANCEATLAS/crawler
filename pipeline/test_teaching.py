@@ -618,7 +618,16 @@ class TeachingResearchTests(Project):
         # 16 December 2026: how BDF comes to know its client, a machine that does a person good, what dancing does to a person: read first, after the others
         before16 = {k: {"status": "ok", "written_at": "2026-12-07T20:00:00Z"} for k in teaching.FIRST_TOPICS if k not in teaching.PERSON_TOPICS}
         self.assertEqual([i[0] for i in teaching.pick_science(before16, 3, dt.date(2026, 12, 16))], list(teaching.PERSON_TOPICS[:3]))
-        self.assertEqual((teaching.STRANDS[-1][0], list(teaching.STRANDS[-1][2]), len(teaching.PERSON_TOPICS)), ("person", list(teaching.PERSON_TOPICS), 21))
+        self.assertEqual((teaching.STRANDS[-1][0], list(teaching.STRANDS[-1][2]), len(teaching.PERSON_TOPICS)), ("person", list(teaching.PERSON_TOPICS), 32))
+        # the same day, 12:52: the links of the one process he named, the layer between a person and a screen that holds, and how a talk with a machine is begun
+        for key in ("dance_and_the_muscles", "dance_and_the_brain", "dance_and_good_mood", "moving_in_place_of_a_screen_that_holds", "when_moving_itself_becomes_a_compulsion",
+                    "how_a_talk_with_a_machine_is_begun", "a_machine_that_speaks_first", "taking_turns_with_a_machine"):
+            self.assertIn(key, teaching.PERSON_TOPICS)
+        self.assertTrue(all(query and tags and all(t in teaching.PRACTICES for t in tags) for _, _, query, tags in teaching.PERSON_SCIENCE))
+        # they are read three a night: after the first night's three, what a machine that talks does to a person and what tells a longing to come back from being held
+        self.assertEqual((tuple(teaching.PERSON_TOPICS), len(set(teaching.PERSON_READ_IN))), (teaching.PERSON_READ_IN, 32))
+        self.assertEqual(teaching.PERSON_TOPICS[3:8], ("machines_that_befriend_and_loneliness", "dependence_on_a_machine_that_talks", "moving_in_place_of_a_screen_that_holds",
+                                                       "a_passion_that_is_good_and_one_that_holds", "when_moving_itself_becomes_a_compulsion"))
         # the same evening: the voice of the lesson follows the music; a topic with no search stands on its article alone
         before8 = {k: {"status": "ok", "written_at": "2026-12-07T20:00:00Z"} for k in teaching.FIRST_TOPICS if k not in teaching.VOICE_TOPICS}
         self.assertEqual([i[0] for i in teaching.pick_science(before8, 3, dt.date(2026, 12, 8))], list(teaching.VOICE_TOPICS[:3]))

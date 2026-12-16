@@ -155,9 +155,27 @@ class Run(Base):
             self.assertIn(part, text)
         with open(os.path.join(root, "pipeline_state", "checklist_state.json"), encoding="utf-8") as fh:
             self.assertEqual([h["lines"] for h in json.load(fh)["history"]], [3])
-        before = os.path.getmtime(os.path.join(root, "CHECKLIST.md"))
+        # the page made to be read in full at the start of every session (rule 19, 16 December 2026): what it is for, then every line kept by hand with its
+        # state. What is not understood about a line stays in the longer copy
+        with open(os.path.join(root, C.WHOLE), encoding="utf-8") as fh:
+            page = fh.read()
+        for part in ("## What it is for", "no ability to harm", "layer between a person and the harmful effects of AI", "## The product as it stands", "| **L0.1** The best teacher | nothing | 1 |",
+                     "## Every line kept by hand (3), by domain", "### L. The launch (2 lines: 0 work, 0 in part, 2 do not)", "  - [ ] **L0.1** The best teacher", "- [~] **T1** the line T1",
+                     "## The lines the machine counts (0), by kind"):
+            self.assertIn(part, page)
+        self.assertNotIn("how is the best known?", page)
+        self.assertEqual((rec["counters"]["page_read_in_full_characters"], [n for n in rec["notes"] if "no longer read in full" in n]), (len(page), []))
+        before = [os.path.getmtime(os.path.join(root, f)) for f in ("CHECKLIST.md", C.WHOLE)]
         C.run(root)                                                                                    # nothing changed: nothing is written again
-        self.assertEqual(os.path.getmtime(os.path.join(root, "CHECKLIST.md")), before)
+        self.assertEqual([os.path.getmtime(os.path.join(root, f)) for f in ("CHECKLIST.md", C.WHOLE)], before)
+
+    def test_a_page_too_long_to_be_read_in_full_is_said(self):
+        # the rule that the list is read first, all of it, stood from 13 December while CHECKLIST.md grew to 325,000 characters (X15.21)
+        doc = source([line("L0", "L")] + [line("T%d" % n, "T", "nothing", "a line of the mentor " + "that is long " * 40) for n in range(1, 200)])
+        root = self.folder(**{"pipeline_state/checklist.json": doc})
+        rec = C.run(root)
+        self.assertGreater(rec["counters"]["page_read_in_full_characters"], C.WHOLE_LIMIT)
+        self.assertEqual(len([n for n in rec["notes"] if "no longer read in full by rule" in n]), 1)
 
     def test_a_night_with_no_list_does_not_fail(self):
         rec = C.run(self.folder())
@@ -212,6 +230,16 @@ class TheRealList(Base):
         self.assertEqual(len(self.detail["parts"]), 4)
         for part in self.detail["parts"] + self.detail["gate"]:
             self.assertGreater(part["rests_on"], 0, "%s rests on nothing" % part["id"])
+
+    def test_the_page_made_to_be_read_in_full_holds_every_line_kept_by_hand_and_stays_short_enough(self):
+        page = C.whole(self.doc, self.lines, self.pic, self.detail, "2026-12-16")
+        by_hand = [i for i, l in self.lines.items() if not l.get("bound") and not l.get("machine")]
+        self.assertGreater(len(by_hand), 400)
+        self.assertEqual([i for i in by_hand if "**%s** " % i not in page], [])
+        self.assertLess(len(page), C.WHOLE_LIMIT, "the page is longer than a session reads in full: shorten it, or write in the list that it is no longer read in full (N10.1)")
+        # it opens with what the product is for, and it is not counted among the documents a session has to read for the list
+        self.assertLess(page.index("## What it is for"), page.index("## Every line kept by hand"))
+        self.assertNotIn(C.WHOLE, C.World(ROOT).documents)
 
     def test_everything_the_owner_said_is_carried_by_a_line_and_the_protocol_is_there(self):
         self.assertGreaterEqual(len(self.doc["the_owner_said"]), 100)
