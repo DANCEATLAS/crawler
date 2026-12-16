@@ -559,10 +559,19 @@ MADE_FOR = {slug: kinds for slug, _, kinds, _, _ in FOR_PEOPLE}
 _SAYS_WHOM = {slug: re.compile(words, re.I) for slug, _, _, words, _ in FOR_PEOPLE}
 FOUNDATIONS[-2:-2] = [(slug, title, []) for slug, title, _, _, _ in FOR_PEOPLE if all(slug != s for s, _, _ in FOUNDATIONS)]   # named beside the other topics; searched in their own turn (discover_people)
 
+_DANCING = re.compile(r"danc|dans|danz|baile|bailar|dança|dançar|danse|tanz|tänz|танц|танец|ダンス|踊|舞|춤|댄스|डांस|नृत्य|رقص|\btari\b|menari|senam|zumba|ballet|choreo|coreograf|chorégraph|"
+                      r"salsa|bachata|tango|waltz|\bvals|swing|hip[- ]?hop|bollywood|ballroom", re.I)
+_MOVING = re.compile(r"movement|moving|movimiento|movimento|mouvement|bewegung", re.I)
+CALLED_MOVEMENT = ("arriving", "for-a-heavy-heart")      # being at ease in the body is taught by people who call it movement (the owner's topic of 21 November)
+NAMED_BY_THEIR_DANCE = ("first-steps",)                  # found only by searches for a dance lesson for people who never danced, in twelve languages; such a lesson is often named by its dance (forró, discofox)
+
+
 def says_whom(slug, title):
-    """True when a lesson kept under a topic made for a kind of person says in its OWN TITLE whom it is for."""
-    words = _SAYS_WHOM.get(slug)
-    return bool(words and words.search(str(title or "")))
+    """True when a lesson kept under a topic made for a kind of person says in its OWN TITLE whom it is for, and that it is about dancing.
+    Read by eye on 16 December 2026: the first search for 'stage fright for dancers' kept two talks about speaking in public, and
+    the search for a dance workout kept an exercise class with no dancing in its title."""
+    words, title = _SAYS_WHOM.get(slug), str(title or "")
+    return bool(words and words.search(title) and (slug in NAMED_BY_THEIR_DANCE or _DANCING.search(title) or (slug in CALLED_MOVEMENT and _MOVING.search(title))))
 
 def people_searches():
     """Every search for lessons made for a kind of person: each kind's first search before any kind's second."""
