@@ -24,6 +24,20 @@ The owner, 13 December 2026: the launch waits for a device on which the experien
 
 **What this look showed about the record itself.** A forecast written that same day at 30 in a hundred (see-through glasses with a picture in both eyes, 50 degrees or more, under 1,500 dollars, by the end of 2027) had already happened by November 2026. No forecast is written before a search for whether it already happened.
 
+## How an AI behaves with a person — read 16 December 2026 (rules 16 and 19 of the ledger)
+
+The owner, 16 December 2026: understanding the user means "how to begin the interaction, how to drive an interaction, and following all the technologies that develop in this field of behaviour with AI, natural behaviour, making a natural contact with AI". One session's search that day; nothing was tried. The list: F1.7, T6, R4, B11. To be read again by 13 January 2027, with the watch of the devices.
+
+| What BDF must be able to do | Read on 16 December 2026 | Read at |
+|---|---|---|
+| Listen and speak at the same time: be interrupted, keep silent, say a small word while the person speaks | In research and in products. A large maker released voice models in July 2026 that it says sound more natural and take turns better. An open model of 2026 can be told by an instruction how often to interject and whether to begin the talk; another reports that one model decides when to listen, when to speak and when to stop. | techcrunch.com (8 July 2026); arxiv.org 2601.11329, 2606.14528 |
+| Speak first, when it is right to | Early. The first benchmark made for voice agents that act unasked is of April 2026. In September and November 2026 users were asking the largest assistant to be allowed to begin a talk: it waits to be spoken to. A research system of 2025 whispers a word or two into an earbud during a talk between people, and its listeners preferred it to one that waits. | arxiv.org 2604.15037; community.openai.com; arxiv.org 2505.04066 |
+| Begin a talk with a stranger so that the person stays | Not looked at. A subject of study since that day (`pipeline/teaching.py`). | |
+| Remember the person from one visit to the next | Not looked at that day (the list, P8, D9). | |
+| Move as it speaks: gesture, look, answering with the body | Not looked at that day (the list, B11; a subject of study since the morning). | |
+
+**Reading on 16 December 2026.** The talk itself is close to natural and is sold. What BDF needs beyond it is not: a machine that begins, that knows when not to speak, and that does so for a person who is to be led to move and not to keep talking. Nothing read asks that last question.
+
 ## Current assessment — 11 November 2026
 
 Active Profiles are the target. Read ACTIVE_PROFILE_STANDARD.md and MUSIC_STRATEGY.md. The primary-source watchlist is pipeline_state/technology_watch.json, due for recheck 25 November, then at least fortnightly during active development. The offline activation stage flags overdue evidence; an authorized research session must actually re-read sources. It does not browse or certify new technology itself.

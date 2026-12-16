@@ -11,14 +11,17 @@ which refused and what it said, and from then on asks the one that works. A refu
 to the key. An answer that names no source is not kept: it may be the model's memory.
 
 Each night: the next subject in a fixed round (glasses, assistants, makers of motion, makers of music, children and the
-law, rights in a dance, funders, the market, why people stay), and any forecast of the checklist whose day has come.
+law, rights in a dance, funders, the market, why people stay; since 16 December also how an AI behaves naturally with a
+person, machines that befriend, and what dancing does), and any forecast of the checklist whose day has come.
 
 What is kept is ONE MODEL'S READING OF WHAT IT FOUND, with the addresses it found it at: one witness, read by no session.
 It is shown as that (public/catalog/watch.json; the checklist's lines of foresight) and it changes no line's state.
 The stage fails no night: when no free model searches, it says which were tried and what each said.
 
-THE STUDIES (added the same day, because on the real service no free model searched: the register, J9). Five of the subjects
-ask what studies can answer: makers of motion, makers of music, why people stay, teaching with devices, children and devices.
+THE STUDIES (added the same day, because on the real service no free model searched: the register, J9). Eight of the subjects
+ask what studies can answer: makers of motion, makers of music, why people stay, teaching with devices, children and devices,
+and since 16 December 2026 (the owner: "all the time to study what exists, what is new") how an AI behaves naturally with a
+person, machines that befriend, and what dancing does to a person.
 For one of them a night, the newest studies are taken from the open index of papers the machine already reads (Europe PMC:
 no key, no cost, abstracts open to read). One model says in its own words what each abstract found and which main line of
 the checklist it bears on; a DIFFERENT model checks each reading against the abstract, and among the readings there is
@@ -49,6 +52,12 @@ SUBJECTS = OrderedDict((
     ("why_people_stay", "What is measured about why people keep using, or stop using, apps that teach movement (dance, fitness): how many are still there after months, and why."),
     ("teaching_with_devices", "What studies measure about teaching dance or other movement with augmented or virtual reality, with a figure on a screen, or with an app: what helped people learn, what did not, and how it was measured."),
     ("children_and_devices", "What studies measure about children and teenagers who use headsets, glasses, chatbots or AI companions: the harm, the good, and from what age."),
+    # the owner, 16 December 2026, 12:52: "to follow every technology that develops in this field of behaviour with AI, natural behaviour, making a natural
+    # contact with AI"; the product as a layer between a person and the harmful effects of AI; and what the one process does to a person
+    ("natural_behaviour_with_a_person", "AI that talks and behaves naturally with a person: models that listen and speak at the same time, that speak first, that remember a person, and figures that gesture as they talk: "
+                                        "what was released, by whom, and what the people who use it say it is like."),
+    ("machines_that_befriend", "AI companions and chatbots that act as a friend or a partner for adults: what is measured about loneliness, dependence and wellbeing among the people who use them, and what their makers changed."),
+    ("what_dancing_does", "What trials and reviews measure about what dancing does to a person: strength and balance, the brain, mood, sleep, loneliness, and how a person sees themselves."),
 ))
 STUDIES = OrderedDict((                                 # the subjects studies can answer, each with what is asked of the open index of papers (its ABSTRACT field)
     ("makers_of_motion", '(ABSTRACT:"dance generation" OR ABSTRACT:"motion generation" OR ABSTRACT:"motion synthesis" OR ABSTRACT:"music-to-dance" OR ABSTRACT:"text-to-motion") AND (ABSTRACT:dance OR ABSTRACT:"human motion")'),
@@ -56,10 +65,13 @@ STUDIES = OrderedDict((                                 # the subjects studies c
     ("teaching_with_devices", '(ABSTRACT:dance OR ABSTRACT:"motor learning" OR ABSTRACT:"movement training") AND (ABSTRACT:"augmented reality" OR ABSTRACT:"virtual reality" OR ABSTRACT:"mixed reality" OR ABSTRACT:avatar OR ABSTRACT:"virtual instructor") AND (ABSTRACT:learning OR ABSTRACT:teaching OR ABSTRACT:feedback)'),
     ("makers_of_music", '(ABSTRACT:"music generation" OR ABSTRACT:"generative music" OR ABSTRACT:"text-to-music" OR ABSTRACT:"AI-generated music")'),
     ("children_and_devices", '(ABSTRACT:"virtual reality" OR ABSTRACT:"augmented reality" OR ABSTRACT:chatbot OR ABSTRACT:"AI companion" OR ABSTRACT:"conversational agent" OR ABSTRACT:"smart glasses") AND (ABSTRACT:children OR ABSTRACT:adolescents) AND (ABSTRACT:safety OR ABSTRACT:harm OR ABSTRACT:wellbeing OR ABSTRACT:"screen time" OR ABSTRACT:privacy)'),
+    ("natural_behaviour_with_a_person", '(ABSTRACT:"conversational agent" OR ABSTRACT:"spoken dialogue" OR ABSTRACT:"virtual agent" OR ABSTRACT:"voice assistant" OR ABSTRACT:"social robot") AND (ABSTRACT:"turn-taking" OR ABSTRACT:proactive OR ABSTRACT:backchannel OR ABSTRACT:rapport OR ABSTRACT:"co-speech gesture" OR ABSTRACT:"long-term interaction")'),
+    ("machines_that_befriend", '(ABSTRACT:"AI companion" OR ABSTRACT:"companion chatbot" OR ABSTRACT:"social chatbot" OR ABSTRACT:"AI chatbot" OR ABSTRACT:"conversational AI") AND (ABSTRACT:loneliness OR ABSTRACT:"emotional dependence" OR ABSTRACT:"problematic use" OR ABSTRACT:attachment OR ABSTRACT:wellbeing OR ABSTRACT:"well-being")'),
+    ("what_dancing_does", '(ABSTRACT:dance OR ABSTRACT:dancing) AND (ABSTRACT:randomized OR ABSTRACT:randomised OR ABSTRACT:"meta-analysis") AND (ABSTRACT:"muscle strength" OR ABSTRACT:balance OR ABSTRACT:cognition OR ABSTRACT:depression OR ABSTRACT:mood OR ABSTRACT:sleep OR ABSTRACT:loneliness OR ABSTRACT:"self-esteem")'),
 ))
 THE_INDEX_OF_STUDIES = "Europe PMC"
 STUDIES_A_NIGHT, STUDIES_FETCHED, STUDIES_NO_OLDER_THAN, STUDY_TEXT = 5, 25, 730, 1800      # read a night; asked of the index; days; characters of an abstract shown to a model
-STUDIES_FRESH_FOR = 30                                  # days a subject's studies count as current: the round of five takes five nights
+STUDIES_FRESH_FOR = 30                                  # days a subject's studies count as current: the round of eight takes eight nights
 STUDIES_KEPT = {"found": 400, "nights": 200, "seen": 500}
 READ_STUDIES = """You read new studies for a project and say what each one means for the project's checklist. The checklist holds every element the product depends on, as a tree of lines; its main lines are in the INDEX.
 
@@ -91,7 +103,7 @@ ASK = "Today is %s. %s Say what is known as of today and what changed in the las
 SCORE = ("Today is %s. On %s this forecast was written: \"%s\" It was to happen by %s. Did it happen by that day? Begin with one word: yes, no or unclear. "
          "Then at most 80 words on what you found, with dates.")
 TRIES_A_NIGHT, ASK_A_REFUSER_AGAIN_AFTER, KEPT = 3, 30, 300
-FRESH_FOR = 45                                          # days a subject's reading counts as current: the round of the subjects takes eleven nights
+FRESH_FOR = 45                                          # days a subject's reading counts as current: the round of the subjects takes fourteen nights
 
 
 def days_between(a, b):

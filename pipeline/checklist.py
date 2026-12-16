@@ -46,6 +46,8 @@ THE_PRODUCT, THE_GATE = "L0", "L1"
 MACHINE = ("pipeline_state", "checklist_machine.json")    # what the list's own nightly work proposed (checklist_work.py); never written here
 RANK = {"unknown": 0, "nothing": 0, "gap": 0, "paper": 1, "partial": 2, "nightly": 3, "kept": 3, "proven": 4}
 MOVES_KEPT = 600
+WHOLE = "VISION_AND_LIST.md"                              # the page made to be read in full at the start of every session (rule 19 of the ledger)
+WHOLE_LIMIT = 80000                                      # characters. Chosen by a session on 16 December 2026 from that day's page: what a session reads at its start and still has room to work in
 
 
 def moves(before, lines, day):
@@ -155,7 +157,7 @@ class World:
         watch = jread(os.path.join(cat, "watch.json"), {}) or {}
         self.watch = watch.get("subjects") or {}
         self.read_outside = [r for r in watch.get("read_outside") or [] if isinstance(r, dict)]      # what the watch read in studies, the newest first
-        self.documents = sorted(os.path.basename(f) for f in glob.glob(os.path.join(root, "*.md")) if os.path.basename(f) != "CHECKLIST.md")      # the list's own readable copy is not a document to cover
+        self.documents = sorted(os.path.basename(f) for f in glob.glob(os.path.join(root, "*.md")) if os.path.basename(f) not in ("CHECKLIST.md", WHOLE))      # the list's own readable copy is not a document to cover
 
     def everything(self, kind):
         """Every reference of one kind that exists now: the list must have a line for each."""
@@ -752,6 +754,104 @@ def markdown(doc, lines, pic, detail, faults, day):
     return "\n".join(w).rstrip() + "\n"
 
 
+def whole(doc, lines, pic, detail, day):
+    """What the product is for, and every line kept by hand with its state, on one page made to be read IN FULL at the start of every session.
+
+    The owner, 16 December 2026: "we have the checklist and we have the vision, and every time we talk you go back there, read it in full"
+    and draw from it "how the vision can be brought closer to the product". The rule that the list is read first, all of it, stood since
+    13 December (rule 14) while CHECKLIST.md grew to 325,000 characters, and what a session read before an answer was its top (X15.21).
+    This page leaves out what is not understood about each line (CHECKLIST.md keeps it) and gives the lines the machine counts as counts.
+    Its length is counted every night against WHOLE_LIMIT."""
+    from .purpose import PURPOSE
+    out = []
+    add = out.append
+    add("# Dance Atlas: what it is for, and the whole list")
+    add("")
+    add("_The machine wrote this page on %s from `pipeline/purpose.py` and `pipeline_state/checklist.json`. It is made to be read in full at the start of every session (`LEDGER.md`, rule 19): "
+        "first what the product is for, then every line of the list kept by hand, with its state. Having read it, the session says, unasked, what brings the product closer to the vision. "
+        "Nothing here is written by hand. The longer copies: `LEDGER.md`, \"What this is for\"; `CHECKLIST.md`, every line with what is not understood about it._" % day)
+    add("")
+    add("## What it is for")
+    add("")
+    add("_%s._" % str(PURPOSE.get("said_by") or "the owner").rstrip("."))
+    add("")
+    for key, says in PURPOSE.items():
+        if key in ("said_by", "read_more"):
+            continue
+        title = key.replace("_", " ").capitalize().replace("bdf", "BDF")
+        if isinstance(says, (list, tuple)):
+            add("**%s**" % title)
+            for s in says:
+                add("- %s" % s)
+        else:
+            add("**%s.** %s" % (title, says))
+        add("")
+    by_hand = [l for l in lines.values() if not l.get("bound") and not l.get("machine")]
+    counted = [l for l in lines.values() if l.get("bound")]
+    proposed = [l for l in lines.values() if l.get("machine")]
+    three = lambda ls: (sum(1 for l in ls if l["state"] in WORKS), sum(1 for l in ls if l["state"] in PARTLY), sum(1 for l in ls if l["state"] in NOT))
+    add("## The product as it stands")
+    add("")
+    if THE_PRODUCT in lines:
+        add(lines[THE_PRODUCT]["text"])
+        add("")
+    add("| part | state | lines it rests on | work | in part | do not |")
+    add("|---|---|---|---|---|---|")
+    for p in detail.get("parts") or []:
+        add("| **%s** %s | %s | %d | %d | %d | %d |" % (p["id"], p["says"], p["state"], p["rests_on"], p["work"], p["partly"], p["do_not"]))
+    add("")
+    links = ((detail.get("shield") or {}).get("weakest_links") or {}).get("first") or []
+    if links:
+        add("The weakest links: the lines where nothing exists that the most of the launch rests on.")
+        for x in links[:10]:
+            add("- **%s** %s (%d parts of the launch rest on it)" % (x["id"], x["says"], x["the_launch_rests_on_it_in"]))
+        add("")
+    add("## What moved in the last seven days")
+    add("")
+    add(", ".join("%s: %d" % (how, n) for how, n in (pic.get("moved_in_the_last_7_days") or {}).items()) or "nothing")
+    recent = [m for m in reversed(detail.get("moved") or []) if m.get("how") in ("better", "worse") and days_between(m.get("day"), day) is not None and days_between(m.get("day"), day) <= 7]
+    for m in recent[:20]:
+        add("- %s: **%s** from %s to %s (%s)" % (m["how"], m["id"], m.get("from"), m.get("to"), m.get("day")))
+    add("")
+    add("## What waits for a session")
+    add("")
+    add("- Lines the machine proposed and a second model confirmed, to be adopted or thrown out by a session: %d." % len(proposed))
+    for l in proposed[:40]:
+        add("  - **%s** %s" % (l["id"], l["text"]))
+    waiting = detail.get("waiting")
+    add("- Candidates of the red team waiting for a judgement: %d." % (len(waiting) if isinstance(waiting, (list, tuple)) else int(waiting or 0)))
+    add("- Lines never gone over by a session: %d." % int(pic.get("never_gone_over_by_a_session") or 0))
+    open_questions = [q for q in doc.get("asked_of_the_owner") or [] if isinstance(q, dict) and not q.get("answered")]
+    if open_questions:
+        add("- What only the owner can decide, and is not decided:")
+        for q in open_questions:
+            add("  - **%s** %s (%s)" % (q.get("id"), q.get("asks"), "put to him on %s, no answer" % q["put_to_him"] if q.get("put_to_him") else "never put to him"))
+    add("")
+    add("## Every line kept by hand (%d), by domain" % len(by_hand))
+    add("")
+    add("`[x]` works (made every night, shown, or a rule kept), `[~]` works in part, `[ ]` does not work, is on paper only, or is not known.")
+    add("")
+    for d in doc.get("domains") or []:
+        theirs = sorted((l for l in by_hand if l.get("domain") == d.get("id")), key=lambda l: natural(l["id"]))
+        if not theirs:
+            continue
+        add("### %s. %s (%d lines: %d work, %d in part, %d do not)" % ((d.get("id"), d.get("name"), len(theirs)) + three(theirs)))
+        for l in theirs:
+            add("%s- %s **%s** %s" % ("  " * max(0, min(4, int(l.get("depth") or 1) - 1)), box(l), l["id"], l["text"]))
+        add("")
+    add("## The lines the machine counts (%d), by kind" % len(counted))
+    add("")
+    add("Each is bound to a thing the machine makes or keeps (a stage of the night, a subject of study, a hole, an open item of the ledger) and takes its state from it. `CHECKLIST.md` writes each one out.")
+    kinds = OrderedDict()
+    for l in counted:
+        kinds.setdefault(l["bound"]["kind"], []).append(l)
+    for kind, ls in sorted(kinds.items(), key=lambda kv: -len(kv[1])):
+        add("- `%s`: %d lines: %d work, %d in part, %d do not" % ((kind, len(ls)) + three(ls)))
+    add("")
+    text = "\n".join(out)
+    return text + "\n_This page is %d characters long. The limit a session chose for it is %d: past that, it is no longer read in full by rule, and the page or the limit has to change._\n" % (len(text), WHOLE_LIMIT)
+
+
 def run(root="."):
     from .common import Report, today
     rep = Report("checklist")
@@ -817,6 +917,19 @@ def run(root="."):
     if strip(old) != strip(text):
         with open(path, "w", encoding="utf-8") as fh:
             fh.write(text)
+    page = whole(doc, lines, pic, detail, day)               # the page made to be read in full (rule 19 of the ledger)
+    path = os.path.join(root, WHOLE)
+    try:
+        with open(path, encoding="utf-8") as fh:
+            old = fh.read()
+    except Exception:
+        old = None
+    if strip(old) != strip(page):
+        with open(path, "w", encoding="utf-8") as fh:
+            fh.write(page)
+    rep.inc("page_read_in_full_characters", len(page))
+    if len(page) > WHOLE_LIMIT:
+        rep.note("the page made to be read in full (%s) is %d characters, over the %d a session chose: it is no longer read in full by rule" % (WHOLE, len(page), WHOLE_LIMIT))
     rep.inc("lines", pic["lines"])
     rep.inc("written_by_hand", pic["written_by_hand"])
     rep.inc("proposed_by_the_machine", pic["proposed_by_the_machine_and_confirmed_by_a_second_model"])

@@ -6,6 +6,8 @@
 
 Not an online dance workshop. BDF is to be the human-like AI that has no ability to harm, the one that brings a person to their body and to other people, for every person in the world. It comes to know a person by showing (a very short demonstration and a very short question), and it never presses. Read "What this is for" at the head of `LEDGER.md`, and the owner's update of the same date in `PRODUCT_VISION.md`, before anything in this file.
 
+**The same day, 12:52.** The product is a layer between a person and the harmful effects of AI: one process that makes a person long to come back and, by the same means, builds their muscles, their nervous system and their mood, then a feeling of community, then self-confidence and self-love. And the way of working: every session reads `VISION_AND_LIST.md` in full before anything else (rule 19 of `LEDGER.md`) and says by itself what brings the product closer to the vision; the owner is not asked what is missing; what exists and what is new is studied all the time.
+
 ## Owner update — 11 November 2026: Active Profiles and human BDFs
 
 The destination is **Active Profile** readiness for an exceptional interactive platform, not movie production. Prepare many thousands of profiles, ultimately every living dance with meaningful variants, while retaining the full Atlas and Viral vision below. The first AI BDF guides learners into multiple consenting human BDF relationships matched to their musical and social desires: shared experiences, learning, synchronized movement and belonging. Support split-screen, live on-camera/shared-screen participation and optional future AR.

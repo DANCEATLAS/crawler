@@ -1,5 +1,8 @@
 """What BDF and the library are for, in the owner's words of 16 December 2026 (LEDGER.md, "What this is for").
 
+The vision is kept up to date: what he says about what the product is for is added here in his words on the day he says
+it (rule 19 of the ledger). 'what_one_process_does' and 'how_it_is_worked_on' are from his second talk of that day, 12:52.
+
 He asked that every platform that works on this vision understand it completely: "what we are doing is the vision, and it
 is a much bigger vision than being an online dance workshop." The door of the library (manifest.json) and the mentor's
 brief carry this text, so that an agent that reads only the open files reads it too.
@@ -11,13 +14,17 @@ from collections import OrderedDict
 
 SAID_ON = "2026-12-16"
 PURPOSE = OrderedDict((
-    ("said_by", "the owner of Dance Atlas, 16 December 2026 (translated from Hebrew, shortened)"),
+    ("said_by", "the owner of Dance Atlas, 16 December 2026, in two talks that day (translated from Hebrew, shortened)"),
     ("it_is_not", "An online dance workshop. 'What we are doing is the vision, and it is a much bigger vision.'"),
     ("the_time_it_is_made_for", "Artificial personalities are taking a human face: a friend, a partner for life, a human touch. Soon one cannot be told from a natural "
                                 "personality. People already surround themselves with a human illusion; some are led by it into addictive friendships, away from the world, "
                                 "into harming themselves and into less and less healthy habits, because such a bond has no other people in it and nobody to answer to."),
     ("what_bdf_is", "A human-like AI that has no ability to harm: 'this is the most important thing in this product.' The Best Dance Friend brings a person to their own "
                     "body, and through movement to other people, to a feeling of connection and to a greater ability to cope. Every person in the world is to have one."),
+    ("what_one_process_does", [
+        "The product is a tool that makes a layer between a person and the harmful effects of AI.",
+        "A person goes through something that excites them and makes them long to come back; and that same process builds their muscles and their nervous system and makes good moods.",
+        "In the end it gives a feeling of community and of sharing with other people. Self-confidence and self-love follow from the whole of it."]),
     ("why_dance", "Dance is the most significant portal and the hardest to reach: a person needs an invitation to dance, music they love and a good setting, and many "
                   "need alcohol. With the invitation, the music and the setting built into a human-like AI, 'we can give the world a medicine'."),
     ("what_dancing_does_in_his_words", "It lowers pain, lessens troubles of the mind, deepens sleep and betters the way a person sees themselves. One healthy habit that "
@@ -33,11 +40,17 @@ PURPOSE = OrderedDict((
         "No pressure. 'We are always here to give you this possibility. From now on this is here, in your life. We are for you.'",
         "Even a person who weighs 150 kilos gets up from the sofa and moves ten steps today, with BDF, and gets every encouragement.",
         "The figure moves as it speaks, always toward the person coming back: the best dance friend."]),
+    ("how_it_is_worked_on", [
+        "Whoever takes up the work goes back to the vision and the list every time, reads them in full (VISION_AND_LIST.md), and draws from them, better each time, how the product can be brought closer to the vision.",
+        "The owner is not asked what is missing. What exists and what is new is studied all the time: the knowledge of the dances and of everything around their culture, how a dance is taught, "
+        "how an interaction with a person is begun and kept moving, and every technology by which an AI behaves naturally with a person."]),
     ("what_this_asks", [
         "That BDF cannot harm is not given by dancing being good: it is built into what a visit does and shown. The body moves, the visit ends, the person is led to other people.",
         "Time spent is not the measure of success (the owner, 13 December 2026): what happened to the person is.",
         "BDF says it is a machine, also when it cannot be told from a person.",
-        "A person's reactions are read only with their knowledge. Nothing here is medical advice."]),
-    ("read_more", "LEDGER.md, 'What this is for'; PRODUCT_VISION.md, the owner's update of 16 December 2026; CHECKLIST.md, the lines L12 and P2; "
+        "A person's reactions are read only with their knowledge. Nothing here is medical advice.",
+        "Each link of the one process (the body, the nervous system, the mood, other people, how a person holds themselves) is a claim to be studied, and the longing to come back has to be told apart from being held: "
+        "BDF is itself a machine that talks."]),
+    ("read_more", "VISION_AND_LIST.md: this text and every line of the list on one page, made to be read in full; LEDGER.md, 'What this is for'; PRODUCT_VISION.md, the owner's updates of 16 December 2026; CHECKLIST.md, the lines L12 and P2; "
                   "choices.json: the choices that can be put before a person and what can be shown for each today (it decides nothing and says what is not known)"),
 ))

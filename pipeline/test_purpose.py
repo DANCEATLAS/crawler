@@ -10,8 +10,13 @@ from .purpose import PURPOSE, SAID_ON
 class Purpose(unittest.TestCase):
     def test_the_purpose_says_what_bdf_is_and_what_it_is_not(self):
         self.assertEqual(SAID_ON, "2026-12-16")
-        self.assertEqual(list(PURPOSE), ["said_by", "it_is_not", "the_time_it_is_made_for", "what_bdf_is", "why_dance", "what_dancing_does_in_his_words",
-                                         "how_bdf_comes_to_know_a_person", "how_bdf_is_with_a_person", "what_this_asks", "read_more"])
+        self.assertEqual(list(PURPOSE), ["said_by", "it_is_not", "the_time_it_is_made_for", "what_bdf_is", "what_one_process_does", "why_dance", "what_dancing_does_in_his_words",
+                                         "how_bdf_comes_to_know_a_person", "how_bdf_is_with_a_person", "how_it_is_worked_on", "what_this_asks", "read_more"])
+        # 16 December 2026, 12:52: a layer between a person and the harmful effects of AI; one process that makes a person long to come back and builds them;
+        # and whoever takes up the work reads the vision and the list in full, with the owner not asked what is missing
+        self.assertTrue(any("layer between a person and the harmful effects of AI" in line for line in PURPOSE["what_one_process_does"]))
+        self.assertTrue(any("reads them in full" in line for line in PURPOSE["how_it_is_worked_on"]) and any("not asked what is missing" in line for line in PURPOSE["how_it_is_worked_on"]))
+        self.assertTrue(any("told apart from being held" in line for line in PURPOSE["what_this_asks"]))
         self.assertIn("online dance workshop", PURPOSE["it_is_not"])
         self.assertIn("no ability to harm", PURPOSE["what_bdf_is"])
         self.assertTrue(any("change direction" in line for line in PURPOSE["how_bdf_comes_to_know_a_person"]))

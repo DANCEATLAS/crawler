@@ -440,7 +440,35 @@ PERSON_SCIENCE = [
     ("moving_in_a_heavy_body", "Social stigma of obesity", 'ABSTRACT:obesity AND ABSTRACT:"physical activity" AND (ABSTRACT:"weight stigma" OR ABSTRACT:enjoyment OR ABSTRACT:barriers) AND ABSTRACT:adults', ["body_adaptation", "dance_is_for_everyone"]),
     ("speaking_without_pressure", "Motivational interviewing", 'ABSTRACT:"motivational interviewing" AND ABSTRACT:"physical activity"', ["autonomy", "rest_and_kindness"]),
     ("one_habit_opens_the_door_to_others", "", 'ABSTRACT:"physical activity" AND (ABSTRACT:spillover OR ABSTRACT:"gateway behavior" OR ABSTRACT:"multiple health behavior change" OR ABSTRACT:"transfer effects")', ["reason_to_return", "long_road"]),
+    # The same day, 12:52: "the same process also develops their muscles, their neurology, makes positive moods, and in the end a feeling of
+    # community and of sharing with other people"; the product as "a layer" that keeps the harmful effects of AI from a person, through something
+    # that "creates a longing to come back". Each link is a claim, and a longing to come back has to be told from being held.
+    ("dance_and_the_muscles", "", 'ABSTRACT:dance AND (ABSTRACT:"muscle strength" OR ABSTRACT:balance OR ABSTRACT:"physical function" OR ABSTRACT:falls) AND (ABSTRACT:"meta-analysis" OR ABSTRACT:"systematic review")', ["body_adaptation", "progression"]),
+    ("dance_and_the_brain", "Neuroplasticity", 'ABSTRACT:dance AND (ABSTRACT:neuroplasticity OR ABSTRACT:hippocampus OR ABSTRACT:"brain volume" OR ABSTRACT:"cognitive function" OR ABSTRACT:"executive function") AND (ABSTRACT:randomized OR ABSTRACT:randomised OR ABSTRACT:"meta-analysis")', ["chunking", "long_road"]),
+    ("dance_and_good_mood", "", 'ABSTRACT:dance AND (ABSTRACT:"positive affect" OR ABSTRACT:mood OR ABSTRACT:vitality) AND (ABSTRACT:"single session" OR ABSTRACT:acute OR ABSTRACT:"after dancing" OR ABSTRACT:"pre-post")', ["fun_and_energy", "names_the_feeling"]),
+    ("dancing_and_feeling_less_alone", "Loneliness", 'ABSTRACT:dance AND (ABSTRACT:loneliness OR ABSTRACT:"social connectedness" OR ABSTRACT:"social isolation" OR ABSTRACT:belonging) AND (ABSTRACT:intervention OR ABSTRACT:programme OR ABSTRACT:program OR ABSTRACT:class)', ["social_connection"]),
+    ("moving_in_place_of_a_screen_that_holds", "Problematic smartphone use", '(ABSTRACT:exercise OR ABSTRACT:"physical activity") AND (ABSTRACT:"smartphone addiction" OR ABSTRACT:"mobile phone addiction" OR ABSTRACT:"internet addiction" OR ABSTRACT:"problematic smartphone use" OR ABSTRACT:"gaming disorder") AND (ABSTRACT:randomized OR ABSTRACT:randomised OR ABSTRACT:"meta-analysis")', ["reason_to_return", "autonomy"]),
+    ("a_passion_that_is_good_and_one_that_holds", "", '(ABSTRACT:"harmonious passion" OR ABSTRACT:"obsessive passion") AND (ABSTRACT:dance OR ABSTRACT:exercise OR ABSTRACT:sport OR ABSTRACT:"well-being")', ["reason_to_return", "rest_and_kindness"]),
+    ("when_moving_itself_becomes_a_compulsion", "Exercise addiction", '(ABSTRACT:"exercise addiction" OR ABSTRACT:"exercise dependence" OR ABSTRACT:"compulsive exercise") AND (ABSTRACT:prevalence OR ABSTRACT:"risk factors" OR ABSTRACT:review)', ["rest_and_kindness", "checks_in"]),
+    # "how an interaction is begun, how it is kept moving ... natural behaviour, making a natural contact with an AI"
+    ("how_a_talk_with_a_machine_is_begun", "", '(ABSTRACT:"conversational agent" OR ABSTRACT:chatbot OR ABSTRACT:"virtual agent" OR ABSTRACT:"voice assistant") AND (ABSTRACT:"first impression" OR ABSTRACT:greeting OR ABSTRACT:"small talk" OR ABSTRACT:onboarding)', ["checks_in", "quick_win"]),
+    ("a_machine_that_speaks_first", "", '(ABSTRACT:"conversational agent" OR ABSTRACT:chatbot OR ABSTRACT:"voice assistant" OR ABSTRACT:"virtual agent" OR ABSTRACT:robot) AND (ABSTRACT:proactive OR ABSTRACT:proactivity OR ABSTRACT:"mixed-initiative")', ["autonomy", "checks_in"]),
+    ("taking_turns_with_a_machine", "Turn-taking", '(ABSTRACT:"turn-taking" OR ABSTRACT:backchannel OR ABSTRACT:"barge-in") AND (ABSTRACT:"spoken dialogue" OR ABSTRACT:"conversational agent" OR ABSTRACT:"voice assistant" OR ABSTRACT:"human-robot")', ["checks_in", "moment_of_presence"]),
+    ("a_figure_that_stays_with_a_person_for_months", "", '(ABSTRACT:"relational agent" OR ABSTRACT:"virtual coach" OR ABSTRACT:"embodied conversational agent" OR ABSTRACT:"conversational agent") AND (ABSTRACT:"physical activity" OR ABSTRACT:exercise) AND (ABSTRACT:adherence OR ABSTRACT:"long-term" OR ABSTRACT:retention)', ["reason_to_return", "long_road", "checks_in"]),
 ]
+# The order they are read in, three a night (16 December 2026, 12:52). After the three the first night read: what a machine that talks does to a
+# person and what tells a longing to come back from being held ("a human AI that has no ability to harm: the most important thing in this product",
+# and the part of the product on which nothing stands); then how a talk is begun and kept; then what dancing does; then the first step.
+PERSON_READ_IN = (
+    "finding_what_a_person_likes_by_showing", "signs_of_interest_in_a_person", "reading_a_feeling_from_a_face",
+    "machines_that_befriend_and_loneliness", "dependence_on_a_machine_that_talks", "moving_in_place_of_a_screen_that_holds", "a_passion_that_is_good_and_one_that_holds",
+    "when_moving_itself_becomes_a_compulsion", "bonds_with_one_side_only", "answering_to_another_person",
+    "how_a_talk_with_a_machine_is_begun", "a_machine_that_speaks_first", "taking_turns_with_a_machine", "a_figure_that_stays_with_a_person_for_months", "rapport_with_a_figure_on_a_screen",
+    "how_a_figure_moves_when_it_talks", "a_figure_almost_human", "the_smallest_reactions", "reading_a_feeling_from_a_voice",
+    "dancing_together_and_pain", "dance_and_troubles_of_the_mind", "dance_and_sleep", "dance_and_how_a_person_sees_themselves", "dance_and_the_muscles", "dance_and_the_brain",
+    "dance_and_good_mood", "dancing_and_feeling_less_alone", "what_keeps_people_from_dancing",
+    "a_first_step_for_a_person_who_does_not_move", "moving_in_a_heavy_body", "speaking_without_pressure", "one_habit_opens_the_door_to_others")
+PERSON_SCIENCE.sort(key=lambda item: PERSON_READ_IN.index(item[0]))        # a subject with no place in the order fails here, at import
 SCIENCE += PERSON_SCIENCE
 PERSON_TOPICS = tuple(key for key, _, _, _ in PERSON_SCIENCE)
 PAPER_QUERIES += FIRST_QUERIES
