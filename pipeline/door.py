@@ -21,6 +21,7 @@ import os
 import re
 from collections import Counter
 from .common import norm, now_iso
+from .purpose import PURPOSE
 from .readiness import LABEL, STANDARD, _by_slug, _given, _load
 from .taxonomy import COUNTRIES_N, FAMILIES, ISO_TO_REGION, REGIONS
 
@@ -372,13 +373,15 @@ def study(root, today=None, budget=None):
 def mentor_brief(system):
     """The mentor in a few thousand words, for an agent that is about to teach: the same lines as bdf_teaching_system.json,
     the strongest first and a few of each, so that it fits beside one dance in a conversation. Nothing is written here that
-    the study did not write. None when the study has no teaching DNA yet."""
+    the study did not write, but for 'what_it_is_for': what all of it is for, in the owner's words of 16 December 2026 (purpose.py),
+    marked as his. None when the study has no teaching DNA yet."""
     if not isinstance(system, dict) or not system.get("dna"):
         return None
     words = lambda rows, key, n: [str(r[key]).strip() for r in (rows or []) if isinstance(r, dict) and str(r.get(key) or "").strip()][:n]
     mentor, c = system.get("mentor") or {}, system.get("counts") or {}
     return _full({
         "contract": "da_mentor_brief_v1",
+        "what_it_is_for": PURPOSE,                               # the owner, 16 December 2026: every platform that works on this vision is to understand it completely
         "what_this_is": "How to teach anyone to dance, as far as the nightly study has come. Use 'default' as the way to teach, 'moments' at the points that decide "
                         "whether a learner stays, 'when_it_is_hard' and 'when_a_feeling_shows' to answer the person, and 'remember' over time. It is evidence, "
                         "not a verdict: watched and read by a machine, not checked by a person, not tested on learners. The whole study with its proof is in bdf_teaching_system.json.",
@@ -599,6 +602,7 @@ def run(root=".", today=None):
     teaching = _load(C("bdf_teaching_system.json"), {}) or {}
     _save(C("manifest.json"), {"contract": "da_manifest_v1", "generated_at": gen, "library": "Dance Atlas",
                                "what_this_is": "The whole Dance Atlas library, readable by a website or by any agent. Start here, read the rules, then index.json, then one file per dance.",
+                               "what_it_is_for": PURPOSE,
                                "base": BASE, "rules": RULES, "files": files,
                                "dance_file": {"pattern": "d/{slug}.json", "contract": "da_dance_v1", "count": len(index), "bytes": d_bytes, "sections": SECTIONS,
                                               "changes": "A dance file carries no clock. Compare the fingerprint in index.json (fp) with the one you kept and fetch only what moved."},

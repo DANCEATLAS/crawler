@@ -610,15 +610,19 @@ class TeachingResearchTests(Project):
         # 30 November 2026: the owner's new topics (movement directors) come before everything that was still waiting, in the order given
         before = {k: {"status": "ok", "written_at": "2026-11-21T20:00:00Z"} for k in teaching.FIRST_TOPICS if k not in teaching.MOVEMENT_TOPICS}
         self.assertEqual([i[0] for i in teaching.pick_science(before, 3, dt.date(2026, 11, 30))], list(teaching.MOVEMENT_TOPICS[:3]))
-        self.assertEqual(([k for _, _, ks in teaching.STRANDS for k in ks if k in teaching.MOVEMENT_TOPICS], teaching.STRANDS[-3][0]), (list(teaching.MOVEMENT_TOPICS), "embody"))
+        self.assertEqual(([k for _, _, ks in teaching.STRANDS for k in ks if k in teaching.MOVEMENT_TOPICS], teaching.STRANDS[3][0]), (list(teaching.MOVEMENT_TOPICS), "embody"))
         # 7 December 2026: music as a teaching instrument comes before everything that was still waiting, after the topics of 30 November
         before7 = {k: {"status": "ok", "written_at": "2026-11-30T20:00:00Z"} for k in teaching.FIRST_TOPICS if k not in teaching.MUSIC_TOPICS}
         self.assertEqual([i[0] for i in teaching.pick_science(before7, 3, dt.date(2026, 12, 7))], list(teaching.MUSIC_TOPICS[:3]))
-        self.assertEqual((teaching.STRANDS[-2][0], list(teaching.STRANDS[-2][2])), ("music", list(teaching.MUSIC_TOPICS)))
+        self.assertEqual((teaching.STRANDS[4][0], list(teaching.STRANDS[4][2])), ("music", list(teaching.MUSIC_TOPICS)))
+        # 16 December 2026: how BDF comes to know its client, a machine that does a person good, what dancing does to a person: read first, after the others
+        before16 = {k: {"status": "ok", "written_at": "2026-12-07T20:00:00Z"} for k in teaching.FIRST_TOPICS if k not in teaching.PERSON_TOPICS}
+        self.assertEqual([i[0] for i in teaching.pick_science(before16, 3, dt.date(2026, 12, 16))], list(teaching.PERSON_TOPICS[:3]))
+        self.assertEqual((teaching.STRANDS[-1][0], list(teaching.STRANDS[-1][2]), len(teaching.PERSON_TOPICS)), ("person", list(teaching.PERSON_TOPICS), 21))
         # the same evening: the voice of the lesson follows the music; a topic with no search stands on its article alone
         before8 = {k: {"status": "ok", "written_at": "2026-12-07T20:00:00Z"} for k in teaching.FIRST_TOPICS if k not in teaching.VOICE_TOPICS}
         self.assertEqual([i[0] for i in teaching.pick_science(before8, 3, dt.date(2026, 12, 8))], list(teaching.VOICE_TOPICS[:3]))
-        self.assertEqual((teaching.STRANDS[-1][0], list(teaching.STRANDS[-1][2]), len(teaching.VOICE_TOPICS)), ("voice", list(teaching.VOICE_TOPICS), 14))
+        self.assertEqual((teaching.STRANDS[5][0], list(teaching.STRANDS[5][2]), len(teaching.VOICE_TOPICS)), ("voice", list(teaching.VOICE_TOPICS), 14))
         by_key = {i[0]: i for i in teaching.SCIENCE}
         self.assertTrue(all(by_key[k][1] or by_key[k][2] for k in teaching.VOICE_TOPICS) and all(set(by_key[k][3]) <= set(teaching.PRACTICES) for k in teaching.VOICE_TOPICS))
         self.assertEqual(teaching.europe_pmc(by_key["the_caller"][2]), [])

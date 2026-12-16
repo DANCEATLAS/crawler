@@ -408,10 +408,45 @@ FIRST_QUERIES += [
     'ABSTRACT:dance AND ABSTRACT:"non-dancers"', 'ABSTRACT:imitation AND ABSTRACT:dance', 'ABSTRACT:dance AND ABSTRACT:expressiveness',
     'ABSTRACT:"movement quality" AND ABSTRACT:dance', 'ABSTRACT:dance AND ABSTRACT:empathy',
 ]
+# The owner's direction of 16 December 2026 (LEDGER.md, "What this is for"). "How BDF will come to know its client: it is quite
+# clear that this is research that has to be done, and it includes the kinds of AI that learn people from their reactions and
+# micro-reactions"; "the science of how to make an interaction with human beings is something that will only develop, and
+# research has to be made around it all the time". And what stands behind the purpose he named that day: what a machine with a
+# human face does to a person, what dancing does to a person, how a person who does not move takes a first step. He is not to
+# be taken at his word only (7 December): each of his claims is a subject here. Read FIRST, after the strands before it.
+PERSON_SCIENCE = [
+    # how BDF comes to know the person in front of it
+    ("finding_what_a_person_likes_by_showing", "Preference elicitation", '(ABSTRACT:"preference elicitation" OR ABSTRACT:"conversational recommender") AND (ABSTRACT:users OR ABSTRACT:user)', ["autonomy", "demo_first"]),
+    ("signs_of_interest_in_a_person", "Nonverbal communication", '(ABSTRACT:engagement OR ABSTRACT:interest) AND (ABSTRACT:"automatic detection" OR ABSTRACT:"automatic recognition" OR ABSTRACT:multimodal) AND (ABSTRACT:gaze OR ABSTRACT:posture OR ABSTRACT:"body movement" OR ABSTRACT:prosody)', ["checks_in"]),
+    ("reading_a_feeling_from_a_face", "Emotion recognition", 'ABSTRACT:"facial expressions" AND ABSTRACT:emotion AND (ABSTRACT:infer OR ABSTRACT:validity OR ABSTRACT:reliability) AND ABSTRACT:context', ["names_the_feeling"]),
+    ("the_smallest_reactions", "Microexpression", 'ABSTRACT:"micro-expression" OR ABSTRACT:microexpression OR ABSTRACT:"micro-expressions"', ["names_the_feeling"]),
+    ("reading_a_feeling_from_a_voice", "", 'ABSTRACT:"speech emotion recognition" AND (ABSTRACT:"in the wild" OR ABSTRACT:generalization OR ABSTRACT:"cross-corpus")', ["names_the_feeling"]),
+    ("rapport_with_a_figure_on_a_screen", "Embodied agent", '(ABSTRACT:"virtual human" OR ABSTRACT:"embodied conversational agent" OR ABSTRACT:"virtual agent") AND (ABSTRACT:rapport OR ABSTRACT:"working alliance" OR ABSTRACT:trust)', ["checks_in", "social_connection"]),
+    ("how_a_figure_moves_when_it_talks", "", '(ABSTRACT:"virtual agent" OR ABSTRACT:"embodied agent" OR ABSTRACT:avatar) AND (ABSTRACT:gesture OR ABSTRACT:gaze OR ABSTRACT:backchannel OR ABSTRACT:mimicry) AND ABSTRACT:conversation', ["mirror_view"]),
+    ("a_figure_almost_human", "Uncanny valley", 'ABSTRACT:"uncanny valley"', ["character_and_attitude"]),
+    # a machine with a human face: what it does to a person
+    ("machines_that_befriend_and_loneliness", "Artificial human companion", '(ABSTRACT:"AI companion" OR ABSTRACT:"companion chatbot" OR ABSTRACT:"social chatbot" OR ABSTRACT:Replika) AND (ABSTRACT:loneliness OR ABSTRACT:"well-being" OR ABSTRACT:wellbeing)', ["social_connection"]),
+    ("dependence_on_a_machine_that_talks", "ELIZA effect", '(ABSTRACT:chatbot OR ABSTRACT:"conversational agent" OR ABSTRACT:"conversational AI") AND (ABSTRACT:"emotional dependence" OR ABSTRACT:"problematic use" OR ABSTRACT:attachment OR ABSTRACT:overreliance)', ["autonomy"]),
+    ("bonds_with_one_side_only", "Parasocial interaction", 'ABSTRACT:parasocial AND (ABSTRACT:"well-being" OR ABSTRACT:loneliness)', ["social_connection"]),
+    ("answering_to_another_person", "Köhler effect", '(ABSTRACT:accountability OR ABSTRACT:"exercise partner" OR ABSTRACT:"social support") AND ABSTRACT:exercise AND ABSTRACT:adherence', ["social_connection", "reason_to_return"]),
+    # what dancing does to a person: each of his claims
+    ("dancing_together_and_pain", "", 'ABSTRACT:dance AND (ABSTRACT:"pain threshold" OR ABSTRACT:"pain tolerance" OR ABSTRACT:endorphin) AND (ABSTRACT:synchrony OR ABSTRACT:bonding OR ABSTRACT:pain)', ["social_connection", "fun_and_energy"]),
+    ("dance_and_troubles_of_the_mind", "Dance therapy", 'ABSTRACT:dance AND (ABSTRACT:depression OR ABSTRACT:anxiety) AND (ABSTRACT:"meta-analysis" OR ABSTRACT:"systematic review")', ["rest_and_kindness"]),
+    ("dance_and_sleep", "", 'ABSTRACT:dance AND ABSTRACT:"sleep quality"', ["rest_and_kindness"]),
+    ("dance_and_how_a_person_sees_themselves", "Body image", 'ABSTRACT:dance AND (ABSTRACT:"body image" OR ABSTRACT:"self-esteem") AND (ABSTRACT:intervention OR ABSTRACT:programme OR ABSTRACT:program)', ["learner_as_dancer"]),
+    ("what_keeps_people_from_dancing", "", 'ABSTRACT:dancing AND (ABSTRACT:barriers OR ABSTRACT:"self-conscious" OR ABSTRACT:embarrassment OR ABSTRACT:alcohol) AND ABSTRACT:adults', ["dance_is_for_everyone", "normalise_mistakes"]),
+    # the first step of a person who does not move
+    ("a_first_step_for_a_person_who_does_not_move", "Sedentary lifestyle", '(ABSTRACT:sedentary OR ABSTRACT:"physically inactive") AND ABSTRACT:adults AND ABSTRACT:"physical activity" AND (ABSTRACT:"light-intensity" OR ABSTRACT:"small changes" OR ABSTRACT:"brief bouts" OR ABSTRACT:"exercise snacks")', ["quick_win", "regression"]),
+    ("moving_in_a_heavy_body", "Social stigma of obesity", 'ABSTRACT:obesity AND ABSTRACT:"physical activity" AND (ABSTRACT:"weight stigma" OR ABSTRACT:enjoyment OR ABSTRACT:barriers) AND ABSTRACT:adults', ["body_adaptation", "dance_is_for_everyone"]),
+    ("speaking_without_pressure", "Motivational interviewing", 'ABSTRACT:"motivational interviewing" AND ABSTRACT:"physical activity"', ["autonomy", "rest_and_kindness"]),
+    ("one_habit_opens_the_door_to_others", "", 'ABSTRACT:"physical activity" AND (ABSTRACT:spillover OR ABSTRACT:"gateway behavior" OR ABSTRACT:"multiple health behavior change" OR ABSTRACT:"transfer effects")', ["reason_to_return", "long_road"]),
+]
+SCIENCE += PERSON_SCIENCE
+PERSON_TOPICS = tuple(key for key, _, _, _ in PERSON_SCIENCE)
 PAPER_QUERIES += FIRST_QUERIES
 FIRST_TOPICS = ("psychological_safety", "learning_by_teaching", "awe_and_transcendence", "learning_climate", "peer_teaching", "spirituality_and_dance",
                 "mindful_movement", "peer_mentoring", "meaning_and_staying", "embodied_learning", "life_skills_that_transfer", "ritual_and_belonging",
-                "peer_tutoring_of_movement", "how_teachers_learn_to_teach") + MOVEMENT_TOPICS + MUSIC_TOPICS + VOICE_TOPICS
+                "peer_tutoring_of_movement", "how_teachers_learn_to_teach") + MOVEMENT_TOPICS + MUSIC_TOPICS + VOICE_TOPICS + PERSON_TOPICS
 FIRST_FOUNDATIONS = ("arriving", "teaching-others")
 # The same topics by the three strands of his words (PRODUCT_VISION.md, point 8), for the reading list shown to him.
 STRANDS = [("ease", "Ease and openness", ("psychological_safety", "learning_climate", "mindful_movement")),
@@ -422,7 +457,9 @@ STRANDS = [("ease", "Ease and openness", ("psychological_safety", "learning_clim
            # his words of 7 December 2026: "we need an absolute teaching instrument of music"
            ("music", "Music as a teaching instrument", MUSIC_TOPICS),
            # the same evening: the mentor speaks and sings the steps over the music, in the learner's own language. Who has always done that, and what is known of it
-           ("voice", "The voice of the lesson, in the learner's language", VOICE_TOPICS)]
+           ("voice", "The voice of the lesson, in the learner's language", VOICE_TOPICS),
+           # his words of 16 December 2026: how BDF comes to know its client; a human-like AI that cannot harm; what dancing does to a person
+           ("person", "Knowing the person, and doing a person good", PERSON_TOPICS)]
 # A second, wider search for a topic whose own search finds fewer than two papers. The searches of the owner's topics were
 # asked of the paper database on 21 November: two found nothing at all and four found fewer than five papers; those were
 # rewritten (hits now: 3 to 1,856), and the narrower ones keep this net. A topic left without sources waits for its next turn.
