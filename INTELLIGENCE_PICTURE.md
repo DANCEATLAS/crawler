@@ -1,6 +1,6 @@
 # The intelligence picture: what else can be known about a dance, and where it is
 
-**Written 30 November 2026. A plan. Nothing here is built unless its row says "have". Read `LEDGER.md` first; this file is its open item 14.**
+**Written 30 November 2026. A plan. Nothing here is built unless its row says "have". Read `LEDGER.md` first; this file is its open item 14.** On 17 December the owner asked for the same again, in other words; the plan was read against what had been built since, its first step was built, and the last section, "The method, studied", was added (`LEDGER.md`, open item 50).
 
 ## The owner's question (30 November 2026, translated from Hebrew)
 
@@ -30,7 +30,7 @@ State: **have** (in the machine), **next** (free, reachable, proposed first), **
 | 4 | Other platforms, other languages | Chinese, Japanese, Russian, Korean teaching lives elsewhere | Bilibili, Niconico, VK, Rutube, Naver, Dailymotion, Vimeo, the Internet Archive, Wikimedia Commons | later: titles and captions; the study can watch only YouTube addresses |
 | 5 | Dance descriptions on paper | steps with counts for dances no video teaches | folk dance camp syllabi (Stockton: every dance taught since 1948, all years open), federations' dance descriptions, the Scottish, contra and English country dance databases; old manuals (Library of Congress: over 200, about 1490 to 1920, with 75 clips) | **next**: 421 dances lack counted steps. The machine writes its own note with the source's address; it does not copy the text |
 | 6 | Heritage registers | official descriptions, communities, living status | UNESCO's lists; national inventories (France, Switzerland, Finland, Indonesia, Korea, Peru and others) | later; each has its own licence |
-| 7 | Research beyond medicine | ethnochoreology, dance history, theses | OpenAlex, CORE, DOAJ, open thesis catalogues | have Europe PMC only; **next** |
+| 7 | Research beyond medicine | ethnochoreology, dance history, theses | OpenAlex, CORE, DOAJ, open thesis catalogues | have Europe PMC only; **next**. *17 December: four indexes are asked one question a dance and their abstracts read as witnesses (`pipeline/witness.py`); see "The method, studied"* |
 | 8 | Music as data | meter, tempo range, rhythm pattern, instruments | Wikidata, MusicBrainz, The Session (tune types), federations' tempo tables | later |
 | 9 | A movement signature | the same 25 questions for every dance (what leads, level, energy, hold, footwork kind, set or improvised), so dances can be compared | the performance study that already runs, two readers | **next**; after Lomax's choreometrics |
 | 10 | Masters and landmark recordings | whom to watch and what to notice | Wikidata (dancers by genre), federations' and festivals' own channels and lists of champions | **next**: the practice `watch_the_masters` needs it |
@@ -58,7 +58,7 @@ Checked on the web on 30 November 2026: rows 3b, 5 (Stockton, Library of Congres
 
 ## The order proposed
 
-1. **Count what we have**: a dossier index per dance and its number of kinds of evidence. No new source; it shows where every dance is thin.
+1. **Count what we have**: a dossier index per dance and its number of kinds of evidence. No new source; it shows where every dance is thin. *Built on 17 December, seventeen days after it was put first (`pipeline/dossier.py`, `public/catalog/dossier.json`).*
 2. **Names from the dance's own Wikidata item**, then searches in every language it has a name in, for the dances still without a lesson.
 3. **The words of lessons**: try captions from the runner on ten lessons; if they come, read mistakes, counts and cues from every studied lesson.
 4. **Dance descriptions on paper**: match the open syllabi to the dances that lack counted steps.
@@ -133,3 +133,54 @@ The files are static and are served as they are (`public/catalog/`): one request
 ## A deeper line (a draft for the owner to steer)
 
 AR-1 stays the starting line; the confidence line above is about how well a statement is confirmed, this one about how much is known. A second line could ask of a profile, beyond the fifteen items: its own name in at least three languages; the music as data from two sources; a movement signature two readers agree on; two masters with a recording each; two bridges to other dances; three images from its teachers; what its learners find hard and what helps; one written description of its steps or one primary source. It should be set after step 1 shows what the dances already have.
+
+## The method, studied (17 December 2026)
+
+**The owner, that day, 16:50** (in full in `PRODUCT_VISION.md`). The crumbs are "pictures, texts, different languages, influencers who talk about all kinds of dances", joined "from all the edges of the material online, from the level of chips of information" into a full picture, "which also has a way to make sure that everything in it is accurate, by getting the information again from additional sources or in other ways. But this research, to understand how this is done, gives the impression of being critical, because the chips of information will become more and more critical."
+
+This section is what one session read and measured that day about how the joining is done. Each work is named so that it can be read again; none was read past what its own summary says.
+
+### What the field knows
+
+1. **A source is weighed by how often it proves right.** The field that joins what many sources say about one thing does not count votes. It estimates how reliable each source is from how its statements fare, and how true each statement is from the reliability of those who make it, the two together (Li and others, "A survey on truth discovery", 2015).
+2. **Sources that copy are one source, and copying shows in shared mistakes.** The same survey: sources that make many of the same mistakes are unlikely to be independent, and this stops working when they copy a good source, because then they share only what is true (the method is of Dong, Berti-Equille and Srivastava, 2009, "Integrating conflicting data: the role of source dependence"). Here it means: shared wording shows a copy, a translation hides it, and agreement among texts that all drew on one good article proves nothing.
+3. **One claim that seems to come from many.** Intelligence work calls it circular reporting: information that appears to come from several independent sources and comes from one. The encyclopedia keeps its own list of cases in which a sentence written in it was repeated by a newspaper and the newspaper was then given as its source. A book or a page published after an encyclopedia article may be the article.
+4. **A text is checked fact by fact.** The work on whether what a language model writes is true breaks the text into small facts, finds evidence for each and judges each against its evidence (FActScore, 2023; SAFE and VeriScore, 2024). A statement of a profile that holds three facts is three statements.
+5. **The encyclopedia's languages are written apart.** Studies of its language editions find that they are not translations of one another and do not hold the same facts (Hecht and Gergle, 2010; a study of 2025 sets English beside French, Russian and Chinese sentence by sentence). So the article in the language of the dance's own place is a source of facts the English one lacks. Whether it is a second witness is another matter: in the twelve dances read by eye on 17 December its sentences were translations.
+6. **How peoples sing and dance was once coded by one scheme, and the data is open.** The Global Jukebox was opened in 2022: 5,779 songs of 992 societies, each coded on 37 measures of style. Its coding of dance is what row 9 leans on; whether the dance codings themselves are public was not read.
+
+### What was measured here
+
+- **The texts gathered for a dance are mostly one text cut several ways.** Three runs of the second witness on twelve dances, each read by eye (`LEDGER.md`, open item 49): of 75 statements one was held by a second source of another kind in its own words.
+- **Half the library is known in one way.** Counted for the first time (`public/catalog/dossier.json`, the working copy of 17 December): of 1,258 published dances 628 are known by words alone, 536 of them from texts of one family; 353 by two kinds of source, 199 by three, 71 by four, 7 by five.
+- **What lies side by side is compared by nothing.** Two kinds of source or more speak of the same subject of a dance 2,651 times (the written steps and a teacher's for 537 dances, the written occasion and a film's for 323, dress 266, formation 264, instruments 258). Something compares them 43 times; with the counts of two teachers, witnesses are set side by side on 176 subjects and hold on 133.
+- **A comparison by fixed words is not a comparison.** For 236 dances the written formation and the film's observation each name a kind of formation (a circle, a line, couples, a solo, a set, a procession). They named a common one for 82 of 100. When each profile was set beside another dance's film, 55 of 100. For instruments, 59 of 100 against 23. One such agreement says little about one dance.
+- **A film's reader had been told what the profile says.** 433 of 931 films were described by a reader that had first been given the profile's own summary and how it is danced (`VULNERABILITIES.md`, J33).
+
+### Rules added to "Rules for every chip"
+
+8. A second witness is a source of another kind **that had not read the first**. A copy (shared wording), a translation (the same encyclopedia in another language) and a reader that was told what the first says are not second witnesses. Each is written down as what it is and counted on its own.
+9. A statement is one fact with its sentence. What holds two facts is two statements. *Not done: the profiles' statements are compound, and the second witness judges them whole and writes "part".*
+10. What can be seen, heard or measured is made sure of that way and not by one more text: the count by teachers, the tempo by a measure, formation and dress by a film, the steps by a lesson.
+11. A join is a reader's work, slot by slot, and among its pairs is one that should not agree: another dance's film, a year moved. A count of shared words is not a join.
+12. A source keeps a record: how often another kind held what it said, and how often another kind said otherwise. *Not built.*
+13. The word of a person of the culture is a kind of its own (grade 4 above). The owner, 17 December: "in the future we will ask our community, people who represent cultures, to help us represent their culture in the most respectful way." Nobody is asked now, and nothing in the files can yet receive such a word.
+
+### The indexes of scholarship (row 7), as asked from 17 December
+
+| Index | What it holds | A key | Tried by hand that day |
+|---|---|---|---|
+| OpenAlex | the largest open index: works of every field, with abstracts | needed since February 2026 for any real use; free, from a person's account. The owner said yes at 16:50; the account is his to open | 157 works for a Greek dance, among them a study of how it is counted; 46 for a Mongolian dance. From the night's machines, without a key: refused (HTTP 429), twice |
+| The directory of open-access journals (DOAJ) | articles of open journals, many small and regional, in the language of the place | none | five articles on one dance of Sumatra, with abstracts in Indonesian and English; none for the Greek dance |
+| The open archive of French research (HAL) | theses, articles and chapters; ethnology | none | not tried: the session's reader is declined there. Its first night says what it brings |
+| The index of research on education (ERIC) | what was written on teaching, in English | none | one paper for a Cajun dance, of 1993 |
+
+The index of every publisher's records (Crossref) was tried and left out: asked for a dance by name it returned works by authors of that name. Each index is asked one question a dance; a work is kept when its title and abstract name the dance and speak of dancing; only the abstract is read.
+
+### The order now
+
+1. **The join by a reader** (the list, X1.9): the written word beside a film read by the name alone, and beside a lesson, slot by slot, with another dance's film among the pairs. The work list is in `dossier.json`: 2,608 subjects.
+2. **The reader of a lesson is not told either**, and the reader that knows a name is tested with a film shown under another dance's name (X1.8).
+3. **The reader of crumbs** (X1.6): every source read for what it says, each thing said kept as one fact with its sentence, the same fact joined across sources of different kinds. The second witness of today checks what a profile already states; it takes nothing new from a source.
+4. **Kinds of source never asked**: old encyclopedias and books already transcribed; digitised newspapers; the national inventories of heritage; museums' objects; films in which a person talks about a dance without teaching it; the words of whole lessons.
+5. **A source's record** (rule 12 above), and the grade of every statement in the dance's own file and in the mentor's small file (the list, X7).

@@ -499,10 +499,13 @@ def pick_performances(budget, only=None):
     return [(slug, yid) for *_, slug, yid in cands[:budget]]
 
 def observe(slug, yid, dance_name, llm, about=""):
-    """about: what the library says the dance is (pipeline/identity.py, card). With it the video is judged against the dance
-    and not against its name alone."""
+    """about: what the reader is given about the dance. Since 17 December 2026 the night gives it the dance's names and
+    where it belongs (pipeline/identity.py, name_card) and not what the profile says the dance is or how it is danced:
+    what is written down here is set beside the profile as a second kind of witness, and a reader that had read the
+    profile is none. A film that shows another thing of the same name is taken out afterwards, by the reading of what
+    was written down against the whole card (identity.run_block)."""
     url = f"https://www.youtube.com/watch?v={yid}"
-    jd = llm.json(PERF_SYSTEM, (about if identity.tells(about) else f"DANCE: {dance_name}") + "\nWatch the video (first minutes) and report what is visible and audible, as specified.",
+    jd = llm.json(PERF_SYSTEM, (about if about.startswith("DANCE: ") else f"DANCE: {dance_name}") + "\nWatch the video (first minutes) and report what is visible and audible, as specified.",
                   strong=False, temperature=0.1, max_tokens=2500, video_url=url, video_seconds=PERF_SECONDS)
     rec = {"youtube_id": yid, "slug": slug, "dance": dance_name, "kind": "performance", "analysed_at": now_iso(), "url": url, "identity_card": identity.tells(about),
            "observation_window": {"start_s": 0, "end_s": PERF_SECONDS, "resolution": "low", "sampling": "provider default; not continuous motion capture", "human_verified": False}}
@@ -730,7 +733,8 @@ def run(budget=6, only=None, performances=None, steps=None, checks=None):
         if time.time() > deadline or misses >= 3:
             rep.inc("stopped_early"); break
         try:
-            rec = observe(slug, yid, (cat.get(slug) or {}).get("name") or slug.replace("-", " "), llm, about=about(slug))
+            rec = observe(slug, yid, (cat.get(slug) or {}).get("name") or slug.replace("-", " "), llm,
+                          about=identity.name_card(cat.get(slug) or {}, jload(os.path.join("research_results", slug + ".json"), {}) or {}))
             rep.inc("performance_" + keep_or_save(os.path.join(PERF_DIR, yid + ".json"), rec))
             misses = misses + 1 if rec["status"] == "failed" else 0
             log(f"PERFORMANCE {slug} {yid}: {rec['status']}")

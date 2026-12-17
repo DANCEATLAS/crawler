@@ -57,7 +57,15 @@ machine is not the page letter for letter, and a reader that copies it mends it.
   - a sentence copied from a digitised book stands when most of its runs of five words stand in the book's text and
     every number in it does; every other kind of source is still matched word for word.
 
-What this is not. Apart from the index of scholarship it finds no new source. The two readers are small models of one
+The owner, the same day, 16:50, asked whether a free account may be opened at that index: "if you think it makes sense
+that we open another platform, then please do it"; and: "everything that is found in academic research, in artistic
+sources, and in every source of knowledge ... we will identify it". Changed (version 4): scholarship does not hang on
+one index. Four are asked one question a dance: the largest (it answers the night's machines only with a key, which is
+the owner's to make), the directory of open-access journals, the open archive of French research, and the index of
+research on education; the last three ask for no key. Their works are taken one from each in turn. An index that
+refuses is put away for the night and the others are still asked; the record counts each apart.
+
+What this is not. Apart from the indexes of scholarship it finds no new source. The two readers are small models of one
 family (X6). A source that says the same in its own words may still have drawn on the other: only shared wording is
 caught. No person confirmed anything.
 """
@@ -73,10 +81,11 @@ from .common import LLM, Report, get_json, http, jload, jsave, load_state, log, 
 from .research import RESULTS_DIR, _quote_in, _trim, _vnorm
 
 OUT_DIR = "research_witness"
-VERSION = 3          # 2: shared wording holds nothing; "otherwise" means cannot both be true; works of scholarship are read. 3: a run of eight shared words; books matched loosely
+VERSION = 4          # 2: shared wording holds nothing; "otherwise" means cannot both be true; works of scholarship are read. 3: a run of eight shared words; books matched loosely. 4: four indexes of scholarship, three of them asking for no key
 SHARED_RUN = 8
 AGAIN_HOURS, CONTROL_AGAIN_DAYS, REFRESH_DAYS, NOTHING_AGAIN_DAYS, NO_STUDIES_AGAIN_DAYS = 6, 7, 180, 60, 30
-STUDIES_API, STUDIES_A_DANCE, STUDY_CHARS = "https://api.openalex.org/works", 4, 3000
+STUDIES_API, STUDIES_A_DANCE, STUDY_CHARS = "https://api.openalex.org/works", 5, 3000
+STUDY_WORDS = ("dance", "danza", "danse", "baile", "tanz", "dança", "tari", "dans", "taniec", "танец")
 DANCE_WORDS = ("dance", "dances", "dancing", "danced", "dancer", "dancers", "danza", "danzas", "baile", "bailes", "danse", "danses", "tanz", "tänze", "dança", "danças",
                "ballo", "balli", "dans", "taniec", "tanec", "ples", "tánc", "танец", "танца", "танцы", "χορός", "χορού", "χοροί", "tari", "tarian", "oyun", "رقص", "नृत्य")
 MAIN_CHARS, OTHER_CHARS, QUOTE_CHARS, MAX_PAIRS = 16000, 8000, 320, 16
@@ -230,43 +239,132 @@ def speaks_of(text, names):
     return named and bool(set(t.split()) & {_vnorm(w) for w in DANCE_WORDS})
 
 
-def studies_of(rec, away):
-    """([works of scholarship that speak of the dance, as sources], did the index answer). The open index of scholarship
-    is asked one question a dance: the dance's name as a phrase, with a word for dancing. A work is kept when its title
-    and abstract name the dance and speak of dancing, by rule; the abstract is its text, and nothing more of the work is
-    read. `away`: a set shared by the night; when the index refuses (its free day is spent, or it does not answer) it is
-    put there and not asked again in this run. The key, when one is set, never reaches a record or the log."""
-    if "scholarship" in away:
-        return [], False
-    names = [re.sub(r"\s*\(.*?\)", "", n).strip() for n in names_of(rec)]
-    if len(names[0]) < 4:
-        return [], True
-    params = {"search": '"%s" AND (dance OR danza OR danse OR baile OR tanz)' % names[0].replace('"', " "), "per-page": "10",
-              "select": "id,doi,title,publication_year,language,type,abstract_inverted_index"}
-    key = os.environ.get("OPENALEX_API_KEY", "").strip()
-    try:
-        j = get_json(STUDIES_API + "?" + urllib.parse.urlencode(dict(params, api_key=key) if key else params), timeout=30, retries=0)
-    except Exception as e:
-        away.add("scholarship")
-        warn("witness scholarship", rec.get("slug"), "HTTP %s" % getattr(e, "code", type(e).__name__))      # never the address: it may carry the key
-        return [], False
+def _phrase(name):
+    return '"%s"' % str(name).replace('"', " ").strip()
+
+
+def _openalex(name, key=""):
+    """The largest open index of scholarship. Since February 2026 it answers at any scale only with a key, which is free
+    and belongs to a person's account. The key goes with the question and nowhere else."""
+    params = {"search": "%s AND (dance OR danza OR danse OR baile OR tanz)" % _phrase(name), "per-page": "10", "select": "id,doi,title,publication_year,language,type,abstract_inverted_index"}
+    j = get_json(STUDIES_API + "?" + urllib.parse.urlencode(dict(params, api_key=key) if key else params), timeout=30, retries=0)
     out = []
     for w in (j or {}).get("results") or []:
-        inv = w.get("abstract_inverted_index") if isinstance(w, dict) else None
-        words = sorted((p, t) for t, ps in (inv or {}).items() if isinstance(ps, list) for p in ps if isinstance(p, int))
-        url = (w.get("doi") or w.get("id") or "") if isinstance(w, dict) else ""
-        text = (str(w.get("title") or "").strip() + ". " + " ".join(t for _, t in words)).strip() if words else ""
-        if len(words) < 40 or not str(url).startswith("http") or not speaks_of(text, names):
+        if isinstance(w, dict):
+            inv = w.get("abstract_inverted_index")
+            words = sorted((p, t) for t, ps in (inv or {}).items() if isinstance(ps, list) for p in ps if isinstance(p, int))
+            out.append({"url": w.get("doi") or w.get("id") or "", "title": w.get("title"), "abstract": " ".join(t for _, t in words)})
+    return out
+
+
+def _doaj(name, key=""):
+    """The directory of open-access journals: many of them small and regional, written in the language of the place a
+    dance belongs to (read 17 December 2026: five articles on one dance of Sumatra, abstracts in Indonesian and English)."""
+    q = "%s AND (%s)" % (_phrase(name), " OR ".join(STUDY_WORDS))
+    j = get_json("https://doaj.org/api/search/articles/" + urllib.parse.quote(q, safe="") + "?pageSize=10", timeout=30, retries=0)
+    out = []
+    for r in (j or {}).get("results") or []:
+        b = r.get("bibjson") if isinstance(r, dict) else None
+        if not isinstance(b, dict):
             continue
-        out.append({"url": url, "kind": "study", "text": text[:STUDY_CHARS]})
-        if len(out) >= STUDIES_A_DANCE:
-            break
-    return out, True
+        doi = next((str(i.get("id") or "").strip() for i in b.get("identifier") or [] if isinstance(i, dict) and str(i.get("type") or "").lower() == "doi" and i.get("id")), "")
+        link = next((str(x.get("url") or "") for x in b.get("link") or [] if isinstance(x, dict) and str(x.get("url") or "").startswith("http")), "")
+        doi = re.sub(r"^https?://(dx\.)?doi\.org/", "", doi)
+        out.append({"url": ("https://doi.org/" + doi) if doi else (link or "https://doaj.org/article/" + str(r.get("id") or "")), "title": b.get("title"), "abstract": b.get("abstract")})
+    return out
+
+
+def _hal(name, key=""):
+    """The open archive of French research: theses, articles and chapters, strong in ethnology and in the dances of the
+    places French is written about."""
+    q = "%s AND (%s)" % (_phrase(name), " OR ".join(STUDY_WORDS))
+    j = get_json("https://api.archives-ouvertes.fr/search/?" + urllib.parse.urlencode({"q": q, "rows": "10", "wt": "json", "fl": "uri_s,title_s,abstract_s,doiId_s"}), timeout=30, retries=0)
+    out = []
+    for d in ((j or {}).get("response") or {}).get("docs") or []:
+        if isinstance(d, dict):
+            many = lambda v: [str(x) for x in (v if isinstance(v, list) else [v]) if x]
+            out.append({"url": str(d.get("uri_s") or (("https://doi.org/" + str(d["doiId_s"])) if d.get("doiId_s") else "")), "title": " / ".join(many(d.get("title_s"))[:2]), "abstract": " ".join(many(d.get("abstract_s")))})
+    return out
+
+
+def _eric(name, key=""):
+    """The index of research on education: what was written on teaching a dance, in English."""
+    j = get_json("https://api.ies.ed.gov/eric/?" + urllib.parse.urlencode({"search": "%s AND (dance OR dancing)" % _phrase(name), "format": "json", "rows": "10", "fields": "id,title,description"}), timeout=30, retries=0)
+    return [{"url": "https://eric.ed.gov/?id=" + str(d.get("id") or ""), "title": d.get("title"), "abstract": d.get("description")}
+            for d in ((j or {}).get("response") or {}).get("docs") or [] if isinstance(d, dict) and d.get("id")]
+
+
+# The indexes of scholarship, in the order they are asked. Each is asked one question a dance. The first answers only with a key.
+INDEXES = (("openalex", _openalex), ("doaj", _doaj), ("hal", _hal), ("eric", _eric))
+NEEDS_A_KEY = {"openalex": "OPENALEX_API_KEY"}
+
+
+TOO_SHORT = "not asked: the dance's name is too short to ask an index by"
+
+
+def askable():
+    """The indexes that can be asked now: an index that answers only with a key is asked when the key is set."""
+    return [n for n, _ in INDEXES if n not in NEEDS_A_KEY or os.environ.get(NEEDS_A_KEY[n], "").strip()]
+
+
+def settled(gave):
+    """Has every index that can be asked now said what it holds for the dance? A reading made while one of them was away,
+    or had no key yet, is not the whole of what scholarship says."""
+    return bool(gave) and all(isinstance(gave.get(n), int) or gave.get(n) == TOO_SHORT for n in askable())
+
+
+def studies_of(rec, away):
+    """([works of scholarship that speak of the dance, as sources], did an index answer, {index: what it gave}). Each
+    open index of scholarship is asked one question a dance: the dance's name as a phrase, with a word for dancing. A
+    work is kept when its title and abstract name the dance and speak of dancing, by rule; the abstract is its text, and
+    nothing more of the work is read. The works are taken one from each index in turn, so that no index fills the reading.
+    `away`: a set shared by the night; an index that refuses (its free day is spent, or it does not answer) is put there
+    and not asked again in this run, and the others are still asked. What an index gave is a number of works kept, or
+    words saying why it was not asked or did not answer. A key, when one is set, never reaches a record or the log."""
+    names = [re.sub(r"\s*\(.*?\)", "", n).strip() for n in names_of(rec)]
+    if len(names[0]) < 4:
+        return [], True, {n: TOO_SHORT for n, _ in INDEXES}
+    per, gave = [], {}
+    for index, ask in INDEXES:
+        key = os.environ.get(NEEDS_A_KEY.get(index, ""), "").strip() if index in NEEDS_A_KEY else ""
+        if index in NEEDS_A_KEY and not key:
+            gave[index] = "not asked: it answers only with a key, and none is set"
+            continue
+        if index in away:
+            gave[index] = "not asked: it did not answer earlier in this run"
+            continue
+        try:
+            works = ask(names[0], key)
+        except Exception as e:
+            away.add(index)
+            code = "HTTP %s" % getattr(e, "code", type(e).__name__)
+            warn("witness scholarship", index, rec.get("slug"), code)                # never the address: it may carry the key
+            gave[index] = "did not answer: " + code
+            continue
+        kept = []
+        for w in works or []:
+            url, title, abstract = str(w.get("url") or "").strip(), " ".join(str(w.get("title") or "").split()), " ".join(re.sub(r"<[^>]+>", " ", str(w.get("abstract") or "")).split())
+            text = (title + ". " + abstract).strip()
+            if len(abstract.split()) >= 40 and url.startswith("http") and speaks_of(text, names):
+                kept.append({"url": url, "kind": "study", "text": text[:STUDY_CHARS], "index": index, "title": title})
+        gave[index] = len(kept)
+        per.append(kept)
+    out, urls, titles = [], set(), set()
+    for i in range(max([len(k) for k in per] or [0])):
+        for kept in per:
+            if i < len(kept):
+                w, t = kept[i], _vnorm(kept[i]["title"])[:60]
+                if canon(w["url"]).lower() in urls or (t and t in titles):          # one work that two indexes hold is one work
+                    continue
+                urls.add(canon(w["url"]).lower()); titles.add(t)
+                out.append({k: v for k, v in w.items() if k != "title"})
+    return out[:STUDIES_A_DANCE], any(isinstance(v, int) for v in gave.values()), gave
 
 
 def fetch(rec, away=None):
-    """([the sources with their text of today], [the listed addresses that gave nothing], did the index of scholarship
-    answer). One source that does not come does not stop the others; the reading says which did not come."""
+    """([the sources with their text of today], [the listed addresses that gave nothing], did an index of scholarship
+    answer, {index: what it gave}). One source that does not come does not stop the others; the reading says which did
+    not come."""
     got, lost = [], []
     for s in listed(rec):
         try:
@@ -286,9 +384,9 @@ def fetch(rec, away=None):
             got.append({"url": s["url"], "kind": s["kind"], "text": text.strip()})
         else:
             lost.append(s["url"])
-    found, answered = studies_of(rec, away if away is not None else set())
+    found, answered, gave = studies_of(rec, away if away is not None else set())
     seen = {canon(s["url"]) for s in got}
-    return got + [s for s in found if canon(s["url"]) not in seen], lost, answered
+    return got + [s for s in found if canon(s["url"]) not in seen], lost, answered, gave
 
 
 # ----------------------------------------------------------------- the false statement
@@ -406,7 +504,7 @@ def read(slug, rec, cl, sources, lost, ctrl, llm):
     false = {"text": ctrl["text"], "stands_on": given[ctrl["of"]]["stands_on"] if ctrl.get("of") is not None else None, "false": True, "of": ctrl.get("of")}
     given.insert(int(hashlib.sha1(slug.encode("utf-8")).hexdigest()[:6], 16) % (len(given) + 1), false)
     entry = {"slug": slug, "version": VERSION, "fingerprint": fingerprint(rec), "asked_at": now_iso(), "human_verified": False,
-             "read_against": [{"url": s["url"], "kind": s["kind"], "chars": len(s["text"])} for s in sources], "not_fetched": list(lost),
+             "read_against": [dict({"url": s["url"], "kind": s["kind"], "chars": len(s["text"])}, **({"index": s["index"]} if s.get("index") else {})) for s in sources], "not_fetched": list(lost),
              "control": {"how": ctrl["how"], "came_out": "not asked about"}, "readers": [], "statements": []}
     kept, tally, refused = offers(llm.json(READ, question(rec.get("name") or slug, given, sources), avoid=(writers | rest) or None, strong=False, temperature=0.0, max_tokens=3000), given, sources)
     first = llm.last_model
@@ -493,8 +591,9 @@ def due(entry, fp, now):
     if not entry or entry.get("version") != VERSION or entry.get("fingerprint") != fp:
         return True
     age = _hours_since(entry.get("asked_at"), now)
-    if entry.get("verdict") == "read":                         # the sources change: read again twice a year; sooner when the index of scholarship was away that day
-        return age >= (REFRESH_DAYS if entry.get("scholarship_asked", True) else NO_STUDIES_AGAIN_DAYS) * 24
+    if entry.get("verdict") == "read":                         # the sources change: read again twice a year; after a month when an index of scholarship that can be asked now gave nothing that day (it was away, or had no key yet)
+        gave = entry.get("scholarship") or {}
+        return age >= (REFRESH_DAYS if (entry.get("scholarship_asked", True) and settled(gave)) else NO_STUDIES_AGAIN_DAYS) * 24
     if entry.get("verdict") == "nothing_to_read_against":
         return age >= NOTHING_AGAIN_DAYS * 24
     if entry.get("verdict") == "control_failed":
@@ -575,14 +674,17 @@ def run(budget=40, only=None, minutes=None):
             rep.inc("stopped_early"); break
         try:
             cl = claims(rec)
-            sources, lost, answered = fetch(rec, away)
+            sources, lost, answered, gave = fetch(rec, away)
             rep.inc("sources_that_did_not_come", len(lost))
             rep.inc("works_of_scholarship_read_against", sum(1 for s in sources if s["kind"] == "study"))
             rep.inc("dances_the_index_of_scholarship_was_asked_about" if answered else "dances_the_index_of_scholarship_did_not_answer_for")
+            for index, v in gave.items():                        # index by index: which answer the night's machines, and what each brings
+                rep.inc("works_read_from_" + index, sum(1 for s in sources if s.get("index") == index))
+                rep.inc("dances_%s_%s" % (index, "answered_for" if isinstance(v, int) else ("did_not_answer_for" if str(v).startswith("did not answer") else "was_not_asked_about")))
             if not readable(cl, sources):
-                if answered and not lost:                        # one text, and the index of scholarship has nothing that speaks of it: written, so that it is not asked every night
+                if settled(gave) and not lost:                           # one text, and no index of scholarship has anything that speaks of it: written, so that it is not asked every night
                     jsave(os.path.join(OUT_DIR, slug + ".json"), {"slug": slug, "version": VERSION, "fingerprint": fingerprint(rec), "asked_at": now_iso(), "verdict": "nothing_to_read_against",
-                                                                  "read_against": [], "not_fetched": [], "scholarship_asked": True, "statements": [], "human_verified": False})
+                                                                  "read_against": [], "not_fetched": [], "scholarship_asked": True, "scholarship": gave, "statements": [], "human_verified": False})
                     rep.inc("verdict_nothing_to_read_against")
                 else:                                            # what it could be read against did not come today: nothing is written, and it is asked again
                     rep.inc("left_for_a_day_its_sources_answer")
@@ -591,7 +693,7 @@ def run(budget=40, only=None, minutes=None):
             if not ctrl:
                 rep.inc("no_false_statement_could_be_made"); continue
             entry = read(slug, rec, cl, sources, lost, ctrl, llm)
-            entry["scholarship_asked"] = answered
+            entry["scholarship_asked"], entry["scholarship"] = answered, gave
             jsave(os.path.join(OUT_DIR, slug + ".json"), entry)
             rep.inc("verdict_" + entry["verdict"])
             rep.inc("false_statement_made_by_changing_a_year" if ctrl.get("of") is not None else "false_statement_taken_from_another_dance")

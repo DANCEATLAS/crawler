@@ -16,6 +16,16 @@ One message, 11:54, in Hebrew (translated). The short form, and what it asks of 
 
 (What was counted that day against these words is in `LEDGER.md`, open item 49: every statement a profile makes in words stood on one source. "A positive image" is taken here as the image a person has of themselves, as in his words of 16 December; he was not asked.)
 
+**The same day, 15:10** (in English): "chrome open, you can ask me anything about strategy - like info sources - find every bit, cross ref, build from crumbs a big picture."
+
+**The same day, 16:50** (Hebrew, translated). He had been asked whether a free account may be opened at the open index of scholarship; the first sentence is his answer. The short form is point 12 at the head of `LEDGER.md`; what was read and built against it is open item 50.
+
+"If you think it makes sense that we open another platform, then please do it, no problem, I will accept it if it helps. When I think about joining crumbs into a loaf, I think of it from the direction of combinations between pictures, texts, different languages, influencers who talk about all kinds of dances; to recognise this, an ability really to join from all the edges of the material online, from the level of chips of information, to make of it a full picture, which also has a way to make sure that everything in it is accurate, by getting the information again from additional sources or in other ways. But this research, to understand how this is done, gives the impression of being critical, because the chips of information will become more and more critical.
+
+"It gives the impression that already now there is very great depth in the dance styles, but less depth in the certainty that the information is cross-referenced, and less certainty in certain styles about which there is not much information; and we need in fact to make a machine that works at an absolute level, that in fact says: everything that is found in academic research, in artistic sources, and in every source of knowledge, from every possibility there can be, we will identify it, we will do it. And of course in the future we will ask our community, people who represent cultures, to help us represent their culture in the most respectful way."
+
+(Read that day against the files: he had asked for this on 30 November in nearly the same words, "chips of information ... in every language, from every kind of research and connection", and the plan written then, `INTELLIGENCE_PICTURE.md`, began with a count of what the library holds for each dance, by kind of evidence. That count was not made until this day. "In the future" and "our community" are taken as he said them: nobody is approached now.)
+
 ## Owner update — 16 December 2026: what this is for; how BDF comes to know its client
 
 Two messages that morning, in Hebrew (translated, a little shortened). The short form, and what it asks of the work, is at the head of `LEDGER.md`.

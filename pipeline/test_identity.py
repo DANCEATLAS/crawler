@@ -182,6 +182,14 @@ class StageTests(TemporaryProject):
         self.assertTrue(all(q["user"].startswith("DANCE: Formation dance\nALSO CALLED: formation team\nWHERE AND WHEN:") and "WHAT IT IS: Team ballroom dancing" in q["user"] for q in llm.asked[:2]))
         bare = pedagogy.analyse("bare", "L2", {"title": "t", "channel": "c"}, "Bare", llm)                   # nothing known about the dance yet: the name, as before
         self.assertEqual((bare["identity_card"], llm.asked[2]["user"].split("\n")[0]), (False, "DANCE: Bare"))
+        # 17 December 2026: the night gives a film's reader the dance's names and where it belongs, and nothing of what the profile says the dance is or how it is
+        # danced: what it writes down is then a second kind of witness of the profile. Such a record is read against the whole card afterwards
+        names = identity.name_card(FORMATION, {"profile": {"sections": {"how_it_is_danced": "Couples keep ballroom hold while the team changes from lines to circles."}}})
+        self.assertEqual((names, identity.tells(names)), ("DANCE: Formation dance\nALSO CALLED: formation team\nWHERE AND WHEN: United Kingdom (origin); 20th century to present", False))
+        blind = pedagogy.observe("formation-dance", "P8", "Formation dance", TwoModels([{"shows_dance": True, "formation_and_space": "eight couples in lines"}]), about=names)
+        asked = TwoModels([{"shows_dance": True}]); pedagogy.observe("formation-dance", "P8", "Formation dance", asked, about=names)
+        self.assertEqual((blind["status"], blind["identity_card"], asked.asked[0]["user"].startswith(names + "\nWatch the video"), "WHAT IT IS" in asked.asked[0]["user"] or "HOW IT IS DANCED" in asked.asked[0]["user"]),
+                         ("ok", False, True, False))
         self.assertIn("described under DANCE", pedagogy.EXTRACT_SYSTEM)
         self.assertIn("described under DANCE", pedagogy.PERF_SYSTEM)
 

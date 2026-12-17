@@ -988,3 +988,21 @@ The owner's third talk of the day (`PRODUCT_VISION.md`, 12:52; `LEDGER.md`, "Wha
 **Not run on the service when this was written.** The reading stage asks two models and fetches sources: neither can be done from the session's own machine. Its 13 tests use stand-in models. The first run by hand is read by eye before any statement is said to be held. 454 tests.
 
 **The same day, after the first run** (pull request 100; `LEDGER.md`, open item 49, has the reading by eye). `witness.VERSION` 2: a sentence of another kind of source that stands nearly word for word in the statement's own source is marked `in_the_same_words` and `crossref` does not count it as a witness; "otherwise" means the two cannot both be true; every reading keeps up to sixteen refusals with their sentence and the reason; `studies_of` asks the open index of scholarship one question a dance (the name as a phrase, with a word for dancing) and keeps a work when its title and abstract name the dance and speak of dancing, by rule; a dance researched from one text is a candidate, last in the order; an index that refuses is not asked again that night and nothing is an error. `OPENALEX_API_KEY` is read from the environment when the owner sets it, goes only into the address of the question, and reaches no record and no log. 457 tests.
+
+
+## 17 December 2026, 16:50: the crumbs; the dossier counted; four indexes of scholarship (pull request 103)
+
+**The owner** (in full in `PRODUCT_VISION.md` under this date; the short form is point 12 at the head of `LEDGER.md`): where it makes sense to open another platform, do it; the crumbs are pictures, texts, different languages, influencers who talk about dances, joined from every edge of the material online into a full picture that is made sure of "by getting the information again from additional sources or in other ways"; the research into how this is done is critical; great depth in the styles, less in certainty, least where little is written; a machine at an absolute level, every source of knowledge; in the future the people who represent a culture help to represent it.
+
+**Read first, in full** (rule 19): `VISION_AND_LIST.md`, then `INTELLIGENCE_PICTURE.md`. The plan for exactly this has stood since 30 November, and the first step of its own order, a count of the kinds of evidence behind each dance, had not been built.
+
+**Built.**
+- `pipeline/dossier.py`, stage `dossier` after `crossref` (no model, no service), `pipeline/test_dossier.py` (4 tests): `public/catalog/dossier.json`, listed at the door; an entry in the nightly account (`pipeline/returns.py`).
+- `pipeline/witness.py`, version 4: `INDEXES` (OpenAlex with a key, DOAJ, HAL, ERIC), `askable`, `settled`, `studies_of` returning what each index gave; per-index counters in the run's record; `due` reads a dance again after a month when an index that can now be asked had given nothing. `pipeline/test_witness.py`: 17 tests.
+- `pipeline/identity.py`, `name_card`; `pipeline/pedagogy.py`, `observe` and the night: a film's reader is given the names and the place only (`VULNERABILITIES.md`, J33). The lesson reader is unchanged.
+- `pipeline/purpose.py`: his words of 16:50 in `what_comes_first`, and one line in `what_this_asks`.
+- The list: message 152, W148 to W154, Q7 answered; new lines X1.7, X1.8, X1.9, A11.20, X3.1; the bound lines of the stage, of J33 and of open item 50. `INTELLIGENCE_PICTURE.md`: "The method, studied".
+
+**Counted and measured that day**: `LEDGER.md`, open item 50.
+
+**Not run on the service when this was written.** The dossier was counted on the working copy with the stage's own code. The three indexes that ask for no key had not been asked from the night's machines. 462 tests.

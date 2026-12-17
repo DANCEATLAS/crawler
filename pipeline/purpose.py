@@ -2,7 +2,7 @@
 
 The vision is kept up to date: what he says about what the product is for is added here in his words on the day he says
 it (rule 19 of the ledger). 'what_one_process_does' and 'how_it_is_worked_on' are from his second talk of that day, 12:52.
-'what_comes_first' is of 17 December 2026, 11:54.
+'what_comes_first' is of 17 December 2026: 11:54, and his words on the crumbs of 15:10 and 16:50.
 
 He asked that every platform that works on this vision understand it completely: "what we are doing is the vision, and it
 is a much bigger vision than being an online dance workshop." The door of the library (manifest.json) and the mentor's
@@ -54,12 +54,19 @@ PURPOSE = OrderedDict((
         "How an active conversation is made, in which BDF is the one who starts, asks and wants to try something, will lean in the end on what the field of human-like AI develops. It is not "
         "critical now and goes on only where it takes no resources. It is fitted in when it reaches an interaction between friends that is not passive, is interesting and has the human dimension; "
         "then it is very important.",
+        "The crumbs, in his words of 16:50 that day: pictures, texts, different languages, influencers who talk about all kinds of dances, joined from every edge of the material online, from "
+        "chips of information, into a full picture; with a way to make sure that everything in it is accurate, by getting the same information again from additional sources or in other ways. "
+        "The research into how this is done is critical, 'because the chips of information will become more and more critical'.",
+        "There is already very great depth in the dance styles; less in the certainty that the information is cross-referenced; and less certainty in the styles about which there is not much "
+        "information. The machine is to work at an absolute level: everything found in academic research, in artistic sources and in every source of knowledge is identified and brought in. "
+        "In the future the community is asked: people who represent cultures help to represent their culture in the most respectful way.",
         "The database is to be the healthiest, so that on the day it can pass to an agent that handles the platform and gives everything."]),
     ("what_this_asks", [
         "That BDF cannot harm is not given by dancing being good: it is built into what a visit does and shown. The body moves, the visit ends, the person is led to other people.",
         "Time spent is not the measure of success (the owner, 13 December 2026): what happened to the person is.",
         "BDF says it is a machine, also when it cannot be told from a person.",
         "A person's reactions are read only with their knowledge. Nothing here is medical advice.",
+        "A picture is certain only where sources that do not depend on each other say the same. A copy, a translation, and a reader that had been told what the first source says, are not a second source.",
         "Each link of the one process (the body, the nervous system, the mood, other people, how a person holds themselves) is a claim to be studied, and the longing to come back has to be told apart from being held: "
         "BDF is itself a machine that talks."]),
     ("read_more", "VISION_AND_LIST.md: this text and every line of the list on one page, made to be read in full; LEDGER.md, 'What this is for'; PRODUCT_VISION.md, the owner's updates of 16 December 2026; CHECKLIST.md, the lines L12 and P2; "
