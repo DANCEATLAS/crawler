@@ -49,15 +49,15 @@
    "day": "2026-12-16"
   },
   {
-   "lines": 1206,
-   "by_hand": 524,
+   "lines": 1214,
+   "by_hand": 529,
    "by_the_machine": 0,
-   "questions": 524,
+   "questions": 550,
    "questions_by_the_machine": 47,
-   "ties": 985,
+   "ties": 1000,
    "hold": 12,
    "do_not_fit": 37,
-   "the_owner_said": 147,
+   "the_owner_said": 154,
    "day": "2026-12-17"
   }
  ],
@@ -545,6 +545,9 @@
   "X1.4": "kept",
   "X1.5": "partial",
   "X1.6": "paper",
+  "X1.7": "paper",
+  "X1.8": "partial",
+  "X1.9": "nothing",
   "W.drill.where_it_belongs": "nightly",
   "W.drill.on_the_map": "partial",
   "W.drill.three_pictures": "partial",
@@ -698,6 +701,7 @@
   "A11.16": "unknown",
   "A11.17": "unknown",
   "A11.19": "unknown",
+  "A11.20": "paper",
   "A11.18": "unknown",
   "N.stage.bootstrap": "unknown",
   "N.stage.health": "nightly",
@@ -1020,6 +1024,7 @@
   "D8.m2": "nothing",
   "D10": "paper",
   "X3": "nothing",
+  "X3.1": "nothing",
   "X4": "nothing",
   "X13": "paper",
   "X14": "partial",
@@ -1266,8 +1271,11 @@
   "T2.3": "nothing",
   "T2.4": "paper",
   "N.stage.witness": "partial",
+  "N.stage.dossier": "partial",
   "N.hole.J32": "gap",
-  "N.open.49": "gap"
+  "N.hole.J33": "gap",
+  "N.open.49": "gap",
+  "N.open.50": "gap"
  },
  "moved": [
   {
@@ -3775,6 +3783,62 @@
    "how": "better",
    "from": "unknown",
    "to": "paper"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "X1.7",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "X1.8",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "X1.9",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "A11.20",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "X3.1",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "N.stage.dossier",
+   "how": "new",
+   "to": "partial",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "N.hole.J33",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "N.open.50",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
   }
  ]
 }

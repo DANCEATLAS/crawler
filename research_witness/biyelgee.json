@@ -1,8 +1,8 @@
 {
  "slug": "biyelgee",
- "version": 3,
+ "version": 4,
  "fingerprint": "08dc0ff30962238c",
- "asked_at": "2026-12-17T08:51:28Z",
+ "asked_at": "2026-12-17T10:25:16Z",
  "human_verified": false,
  "read_against": [
   {
@@ -24,6 +24,24 @@
    "url": "https://ich.unesco.org/en/USL/00311",
    "kind": "register",
    "chars": 1638
+  },
+  {
+   "url": "https://shs.hal.science/halshs-04557902v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal"
+  },
+  {
+   "url": "https://theses.hal.science/tel-02142423v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal"
+  },
+  {
+   "url": "https://hal.science/hal-04527004v1",
+   "kind": "study",
+   "chars": 1073,
+   "index": "hal"
   }
  ],
  "not_fetched": [],
@@ -41,6 +59,12 @@
    "stands_on": "https://en.wikipedia.org/wiki/Biyelgee",
    "said_too": [
     {
+     "source": "https://fr.wikipedia.org/wiki/Biyelgee",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La danse est souvent exécutée demi-assis ou jambes croisées dans l’espace restreint de l’intérieur des ger (ou yourte), les habitations nomades."
+    },
+    {
      "source": "https://de.wikipedia.org/wiki/Bijelgee",
      "kind": "encyclopedia",
      "the_same_encyclopedia": true,
@@ -53,6 +77,12 @@
    "text": "Hand, shoulder and leg movements express aspects of Mongol herders' everyday lifestyle.",
    "stands_on": "https://en.wikipedia.org/wiki/Biyelgee",
    "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Bijelgee",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Hand-, Schulter- und Beinbewegungen drücken Aspekte des Alltags mongolischer Hirten aus, wie das Melken von Kühen, Kochen, Jagen, Hausarbeit, Bräuche und Traditionen usw., sowie spirituelle Merkmale, die mit verschiedenen ethnischen Gruppen verbunden sind."
+    },
     {
      "source": "https://ich.unesco.org/en/USL/00311",
      "kind": "register",
@@ -90,32 +120,20 @@
   }
  ],
  "tally": {
-  "offered": 7,
+  "offered": 8,
   "names_nothing": 0,
-  "from_its_own_source": 0,
+  "from_its_own_source": 1,
   "not_in_the_source": 0,
   "reached_the_second_reader": 8,
-  "same": 3,
+  "same": 5,
   "otherwise": 0,
-  "part": 4,
+  "part": 2,
   "no": 0,
   "the_two_differed": 0,
   "not_judged": 0,
   "in_the_same_words": 1
  },
  "refused": [
-  {
-   "statement": 0,
-   "source": "https://fr.wikipedia.org/wiki/Biyelgee",
-   "quote": "La danse est souvent exécutée demi-assis ou jambes croisées dans l’espace restreint de l’intérieur des ger (ou yourte), les habitations nomades.",
-   "why": "part"
-  },
-  {
-   "statement": 1,
-   "source": "https://de.wikipedia.org/wiki/Bijelgee",
-   "quote": "Hand-, Schulter- und Beinbewegungen drücken Aspekte des Alltags mongolischer Hirten aus, wie das Melken von Kühen, Kochen, Jagen, Hausarbeit, Bräuche und Traditionen usw., sowie spirituelle Merkmale, die mit verschiedenen ethnischen Gruppen",
-   "why": "part"
-  },
   {
    "statement": 2,
    "source": "https://de.wikipedia.org/wiki/Bijelgee",
@@ -124,11 +142,17 @@
   },
   {
    "statement": 3,
-   "source": "https://fr.wikipedia.org/wiki/Biyelgee",
-   "quote": "La danse est souvent exécutée demi-assis ou jambes croisées dans l’espace restreint de l’intérieur des ger (ou yourte), les habitations nomades.",
+   "source": "https://ich.unesco.org/en/USL/00311",
+   "quote": "Biyelgee dances are typically confined to the small space inside the ger (nomadic dwelling) and are performed while half sitting or cross-legged.",
    "why": "part"
   }
  ],
  "verdict": "read",
- "scholarship_asked": false
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 3,
+  "eric": 0
+ }
 }

@@ -1,6 +1,6 @@
 {
  "contract": "da_manifest_v1",
- "generated_at": "2026-12-17T08:52:56Z",
+ "generated_at": "2026-12-17T10:26:24Z",
  "library": "Dance Atlas",
  "what_this_is": "The whole Dance Atlas library, readable by a website or by any agent. Start here, read the rules, then index.json, then one file per dance.",
  "what_it_is_for": {
@@ -37,6 +37,8 @@
    "Much knowledge is to be gathered in both, possibly over many years, and joined into a view of the world: in teaching, and in the dance styles.",
    "It has to be certain that the information held is the right information, and that comes through cross-references. The way, in his words of the same day: find every bit, cross-reference, build a big picture from crumbs.",
    "How an active conversation is made, in which BDF is the one who starts, asks and wants to try something, will lean in the end on what the field of human-like AI develops. It is not critical now and goes on only where it takes no resources. It is fitted in when it reaches an interaction between friends that is not passive, is interesting and has the human dimension; then it is very important.",
+   "The crumbs, in his words of 16:50 that day: pictures, texts, different languages, influencers who talk about all kinds of dances, joined from every edge of the material online, from chips of information, into a full picture; with a way to make sure that everything in it is accurate, by getting the same information again from additional sources or in other ways. The research into how this is done is critical, 'because the chips of information will become more and more critical'.",
+   "There is already very great depth in the dance styles; less in the certainty that the information is cross-referenced; and less certainty in the styles about which there is not much information. The machine is to work at an absolute level: everything found in academic research, in artistic sources and in every source of knowledge is identified and brought in. In the future the community is asked: people who represent cultures help to represent their culture in the most respectful way.",
    "The database is to be the healthiest, so that on the day it can pass to an agent that handles the platform and gives everything."
   ],
   "what_this_asks": [
@@ -44,6 +46,7 @@
    "Time spent is not the measure of success (the owner, 13 December 2026): what happened to the person is.",
    "BDF says it is a machine, also when it cannot be told from a person.",
    "A person's reactions are read only with their knowledge. Nothing here is medical advice.",
+   "A picture is certain only where sources that do not depend on each other say the same. A copy, a translation, and a reader that had been told what the first source says, are not a second source.",
    "Each link of the one process (the body, the nervous system, the mood, other people, how a person holds themselves) is a claim to be studied, and the longing to come back has to be told apart from being held: BDF is itself a machine that talks."
   ],
   "read_more": "VISION_AND_LIST.md: this text and every line of the list on one page, made to be read in full; LEDGER.md, 'What this is for'; PRODUCT_VISION.md, the owner's updates of 16 December 2026; CHECKLIST.md, the lines L12 and P2; choices.json: the choices that can be put before a person and what can be shown for each today (it decides nothing and says what is not known)"
@@ -112,7 +115,7 @@
    "file": "mentor_brief.json",
    "contract": "da_mentor_brief_v1",
    "holds": "the mentor in a few thousand words, sized for an agent's context: the default behaviour, the six moments, what to do when it is hard",
-   "bytes": 28517
+   "bytes": 29703
   },
   {
    "file": "bundles.json",
@@ -136,7 +139,13 @@
    "file": "crossref.json",
    "contract": "da_crossref_v1",
    "holds": "statements compared across witnesses that do not depend on each other, by rule: how teachers of different channels count a dance aloud, how fast its music is by its research and by measured recordings, and what its profile states in words with the sources of another kind that state the same; each with who holds it and who says otherwise",
-   "bytes": 705222
+   "bytes": 703990
+  },
+  {
+   "file": "dossier.json",
+   "contract": "da_dossier_v1",
+   "holds": "the dossier, counted: for every published dance, which kinds of source say something about each of thirteen subjects (words, a lesson, a film, a measure, a catalogue of music), and on which subjects anything in the machine compares them; a subject two kinds speak of is not a subject they agree on; a film whose reader had been told what the profile says is written down and is no second kind",
+   "bytes": 973098
   },
   {
    "file": "music_cards.json",
@@ -166,7 +175,7 @@
    "file": "checklist.json",
    "contract": "da_checklist_v1",
    "holds": "the checklist: every element BDF and Dance Atlas depend on, as one tree of lines with their state; the product as the owner defined it and what each of its four parts rests on; the conditions of the launch gate; the ties between lines (those that hold with what made them hold, those that do not fit, the open ones); the questions nobody has answered; the forecasts; what exists and has no line; an AI asked for a status reads this first, all of it",
-   "bytes": 698436
+   "bytes": 714107
   },
   {
    "file": "watch.json",
@@ -178,7 +187,7 @@
    "file": "returns.json",
    "contract": "da_returns_v1",
    "holds": "what each automation gave back for what it spent, by rule from the machine's own records every night: one sentence a stage and a mark on the stages that ran without error and gave little (the writer's new candidates that were not dances, lessons found and not watched, dances asked for a film with the same search, recordings gathered and read by nothing); the mark says where to look and is not a measure of quality",
-   "bytes": 11673
+   "bytes": 12406
   },
   {
    "file": "fit.json",
@@ -268,7 +277,7 @@
   ]
  },
  "whole_library": {
-  "bytes_behind_this_door": 64065706,
+  "bytes_behind_this_door": 65055162,
   "copy": "A dated copy of the whole repository is published every month: https://github.com/DANCEATLAS/crawler/releases",
   "note": "Small enough to keep on a phone or to load into an agent that works without a connection."
  },

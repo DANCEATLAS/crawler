@@ -1,8 +1,8 @@
 {
  "slug": "big-apple",
- "version": 3,
+ "version": 4,
  "fingerprint": "748ac598e2fb59d0",
- "asked_at": "2026-12-17T08:51:21Z",
+ "asked_at": "2026-12-17T10:25:12Z",
  "human_verified": false,
  "read_against": [
   {
@@ -14,6 +14,24 @@
    "url": "https://archive.org/details/GAT_1937111601",
    "kind": "book",
    "chars": 4406
+  },
+  {
+   "url": "https://hal.science/hal-04617653v1",
+   "kind": "study",
+   "chars": 1125,
+   "index": "hal"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED482843",
+   "kind": "study",
+   "chars": 756,
+   "index": "eric"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED482842",
+   "kind": "study",
+   "chars": 941,
+   "index": "eric"
   }
  ],
  "not_fetched": [],
@@ -60,9 +78,9 @@
  "tally": {
   "offered": 2,
   "names_nothing": 0,
-  "from_its_own_source": 1,
+  "from_its_own_source": 0,
   "not_in_the_source": 0,
-  "reached_the_second_reader": 2,
+  "reached_the_second_reader": 3,
   "same": 0,
   "otherwise": 0,
   "part": 1,
@@ -75,10 +93,16 @@
   {
    "statement": 1,
    "source": "https://archive.org/details/GAT_1937111601",
-   "quote": "The Big Apple got its name from a negro night club—the Big Apple Club-set up in Columbia, S.C., in an abandoned synagogue, which was known as the House of Peace. The dance itself was a negro invention passed on to a crowd of college youngst",
+   "quote": "The dance itself was a negro invention passed on to a crowd of college youngsters and carried to their parties, whence it rapidly spread.",
    "why": "part"
   }
  ],
  "verdict": "read",
- "scholarship_asked": false
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 1,
+  "eric": 2
+ }
 }

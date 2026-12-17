@@ -1,8 +1,8 @@
 {
  "slug": "bachata",
- "version": 3,
+ "version": 4,
  "fingerprint": "b7863fc5dcf91bbf",
- "asked_at": "2026-12-17T08:50:39Z",
+ "asked_at": "2026-12-17T10:24:26Z",
  "human_verified": false,
  "read_against": [
   {
@@ -29,6 +29,36 @@
    "url": "https://ich.unesco.org/en/RL/01514",
    "kind": "register",
    "chars": 1433
+  },
+  {
+   "url": "https://doi.org/10.5565/rev/periferia.487",
+   "kind": "study",
+   "chars": 1242,
+   "index": "doaj"
+  },
+  {
+   "url": "https://dumas.ccsd.cnrs.fr/dumas-03734860v1",
+   "kind": "study",
+   "chars": 804,
+   "index": "hal"
+  },
+  {
+   "url": "https://doi.org/10.17060/ijodaep.2018.n1.v4.1262",
+   "kind": "study",
+   "chars": 1269,
+   "index": "doaj"
+  },
+  {
+   "url": "https://media.hal.science/medihal-00802287v1",
+   "kind": "study",
+   "chars": 1244,
+   "index": "hal"
+  },
+  {
+   "url": "https://doi.org/10.25267/Hachetetepe.2019.v2.i19.11",
+   "kind": "study",
+   "chars": 947,
+   "index": "doaj"
   }
  ],
  "not_fetched": [],
@@ -62,7 +92,14 @@
   {
    "text": "Bachata Sensual was created in Cádiz, Spain by Korke Escalona and Judith Cordero.",
    "stands_on": "https://en.wikipedia.org/wiki/Bachata_(dance)",
-   "said_too": [],
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Bachata_(danse)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le style de danse sensual est créé à Cadix, en Andalousie, par Korke Escalona et Judith Cordero."
+    }
+   ],
    "said_otherwise": []
   },
   {
@@ -79,14 +116,14 @@
   }
  ],
  "tally": {
-  "offered": 3,
+  "offered": 4,
   "names_nothing": 0,
-  "from_its_own_source": 1,
+  "from_its_own_source": 0,
   "not_in_the_source": 0,
-  "reached_the_second_reader": 3,
-  "same": 0,
+  "reached_the_second_reader": 5,
+  "same": 1,
   "otherwise": 0,
-  "part": 2,
+  "part": 3,
   "no": 0,
   "the_two_differed": 0,
   "not_judged": 0,
@@ -95,8 +132,14 @@
  "refused": [
   {
    "statement": 2,
-   "source": "https://de.wikipedia.org/wiki/Bachata",
-   "quote": "Bachata entstand Anfang der 1960er-Jahre als eine Form des kubanischen bzw. karibischen Boleros.",
+   "source": "https://es.wikipedia.org/wiki/Bachata_(baile)",
+   "quote": "El estilo original y lento de los años 60 se bailaba solo en posición cerrada",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://es.wikipedia.org/wiki/Bachata_(baile)",
+   "quote": "La bachata sensual fue creada en España, por Korke Escalona y Judith Cordero.",
    "why": "part"
   },
   {
@@ -107,5 +150,11 @@
   }
  ],
  "verdict": "read",
- "scholarship_asked": false
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 10,
+  "hal": 10,
+  "eric": 0
+ }
 }

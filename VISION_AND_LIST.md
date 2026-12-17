@@ -43,6 +43,8 @@ _the owner of Dance Atlas, 16 December 2026, in two talks that day, and 17 Decem
 - Much knowledge is to be gathered in both, possibly over many years, and joined into a view of the world: in teaching, and in the dance styles.
 - It has to be certain that the information held is the right information, and that comes through cross-references. The way, in his words of the same day: find every bit, cross-reference, build a big picture from crumbs.
 - How an active conversation is made, in which BDF is the one who starts, asks and wants to try something, will lean in the end on what the field of human-like AI develops. It is not critical now and goes on only where it takes no resources. It is fitted in when it reaches an interaction between friends that is not passive, is interesting and has the human dimension; then it is very important.
+- The crumbs, in his words of 16:50 that day: pictures, texts, different languages, influencers who talk about all kinds of dances, joined from every edge of the material online, from chips of information, into a full picture; with a way to make sure that everything in it is accurate, by getting the same information again from additional sources or in other ways. The research into how this is done is critical, 'because the chips of information will become more and more critical'.
+- There is already very great depth in the dance styles; less in the certainty that the information is cross-referenced; and less certainty in the styles about which there is not much information. The machine is to work at an absolute level: everything found in academic research, in artistic sources and in every source of knowledge is identified and brought in. In the future the community is asked: people who represent cultures help to represent their culture in the most respectful way.
 - The database is to be the healthiest, so that on the day it can pass to an agent that handles the platform and gives everything.
 
 **What this asks**
@@ -50,6 +52,7 @@ _the owner of Dance Atlas, 16 December 2026, in two talks that day, and 17 Decem
 - Time spent is not the measure of success (the owner, 13 December 2026): what happened to the person is.
 - BDF says it is a machine, also when it cannot be told from a person.
 - A person's reactions are read only with their knowledge. Nothing here is medical advice.
+- A picture is certain only where sources that do not depend on each other say the same. A copy, a translation, and a reader that had been told what the first source says, are not a second source.
 - Each link of the one process (the body, the nervous system, the mood, other people, how a person holds themselves) is a claim to be studied, and the longing to come back has to be told apart from being held: BDF is itself a machine that talks.
 
 ## The product as it stands
@@ -59,7 +62,7 @@ The product, as the owner defined it on 13 December: the best teacher, with the 
 | part | state | lines it rests on | work | in part | do not |
 |---|---|---|---|---|---|
 | **L0.1** The best teacher | partial | 261 | 8 | 173 | 80 |
-| **L0.2** The widest knowledge | partial | 232 | 21 | 81 | 130 |
+| **L0.2** The widest knowledge | partial | 238 | 21 | 82 | 135 |
 | **L0.3** Its behaviour fitted to each person | nothing | 104 | 4 | 29 | 71 |
 | **L0.4** People want to keep using it | nothing | 58 | 2 | 8 | 48 |
 
@@ -69,15 +72,15 @@ The weakest links: the lines where nothing exists that the most of the launch re
 - **E3** From the sensors to 'you were late on three': the reader of movement, and where it runs (6 parts of the launch rest on it)
 - **K5** Safety between people: adults and minors, harassment, who watches over it (6 parts of the launch rest on it)
 - **C5** The rights in a choreography (6 parts of the launch rest on it)
-- **X1.1** Every statement a profile makes in words is held by a second source of another kind: on 17 December each of 8,371 stood on one source, 6,781 of them on the encyclopedia in English (6 parts of the launch rest on it)
 - **X1.3** A second source is found for the dances researched from one text: 465 published dances have nothing to be read against (6 parts of the launch rest on it)
+- **X1.9** What two kinds of source say of one subject of a dance is set side by side by a reader, slot by slot (the written formation beside the film's, the written steps beside a teacher's), with another dance's film among the pairs as its control (6 parts of the launch rest on it)
+- **X1.1** Every statement a profile makes in words is held by a second source of another kind: on 17 December each of 8,371 stood on one source, 6,781 of them on the encyclopedia in English (6 parts of the launch rest on it)
 - **R1** The feed: BDF shows and offers without being asked; moving between styles costs no effort (5 parts of the launch rest on it)
 - **V3** The universal map: each step written as part of the body, action, direction, timing, effort (5 parts of the launch rest on it)
-- **P2** The conversation that finds what fits without questioning the person: showing, not asking (5 parts of the launch rest on it)
 
 ## What moved in the last seven days
 
-better: 50, worse: 12, new: 262, gone: 14
+better: 50, worse: 12, new: 270, gone: 14
 - better: **A11.7** from unknown to paper (2026-12-17)
 - better: **X1.6** from nothing to paper (2026-12-17)
 - better: **X1.5** from nothing to partial (2026-12-17)
@@ -103,15 +106,14 @@ better: 50, worse: 12, new: 262, gone: 14
 
 - Lines the machine proposed and a second model confirmed, to be adopted or thrown out by a session: 0.
 - Candidates of the red team waiting for a judgement: 26.
-- Lines never gone over by a session: 751.
+- Lines never gone over by a session: 753.
 - What only the owner can decide, and is not decided:
   - **Q3** How many dances must stand ready at the launch: all that may be taught, or a first set that is whole? (never put to him)
   - **Q4** In which countries first? (never put to him)
   - **Q5** Is anything done in public before the gate opens? (never put to him)
   - **Q6** When the learner is a child of five, who wears the device: is the learner then the adult who leads the children? (never put to him)
-  - **Q7** May a free account be opened at the open index of scholarship, for a key that lets the night ask it about every dance? (put to him on 2026-12-17, no answer)
 
-## Every line kept by hand (524), by domain
+## Every line kept by hand (529), by domain
 
 `[x]` works (made every night, shown, or a rule kept), `[~]` works in part, `[ ]` does not work, is on paper only, or is not known.
 
@@ -417,7 +419,7 @@ better: 50, worse: 12, new: 262, gone: 14
 - [ ] **R8** Progress that means something to the person
 - [ ] **R9** Being reminded, without being nagged
 
-### X. Truth (63 lines: 5 work, 28 in part, 30 do not)
+### X. Truth (67 lines: 5 work, 29 in part, 33 do not)
 - [~] **X1** Nothing is put before a person on one witness (rule 12)
   - [ ] **X1.1** Every statement a profile makes in words is held by a second source of another kind: on 17 December each of 8,371 stood on one source, 6,781 of them on the encyclopedia in English
   - [~] **X1.2** The statements are read against the other sources gathered for their dance: a sentence copied and found word for word, a second model's judgement, a false statement in every reading (pipeline/witness.py)
@@ -425,6 +427,9 @@ better: 50, worse: 12, new: 262, gone: 14
   - [x] **X1.4** The encyclopedia in another language is the same encyclopedia: that it says the same is counted on its own and holds nothing
   - [~] **X1.5** Whether two sources depend on each other is known: a book the encyclopedia drew on, or one that drew on it, is one witness
   - [ ] **X1.6** Every bit that speaks of a dance is gathered from every open place, however small, and kept as a witness to be cross-referenced: a big picture built from crumbs (the owner, 17 December, 15:10)
+  - [ ] **X1.7** How a full picture is built from crumbs and made sure of is itself studied: what the field knows, what our own runs and measures show, and the method the machine follows, written down (the owner, 17 December, 16:50: 'this research, to understand how this is done, seems critical')
+  - [~] **X1.8** A second kind of witness had not read the first: the reader of a film or of a lesson is not told what the profile says before it writes down what it sees and hears
+  - [ ] **X1.9** What two kinds of source say of one subject of a dance is set side by side by a reader, slot by slot (the written formation beside the film's, the written steps beside a teacher's), with another dance's film among the pairs as its control
 - [ ] **X10** This list itself: that it grows, that every line is gone over, that it does not flatter
   - [~] **X10.1** The list's own first run was read by eye (13 December, atlas_daily 106): what it calls 'works' is 73 lines the machine makes every night and 27 rules kept on trust; no line is 'proven'
   - [~] **X10.2** The list works on itself every night: lines gone over, a document read, the red team's candidates judged, by two different models with a control
@@ -468,6 +473,7 @@ better: 50, worse: 12, new: 262, gone: 14
   - [~] **X15.22** A record is taken for a reading: a subject that had been asked was said to be 'being read', and twelve subjects about the person had a record and not one finding
 - [~] **X2** A witness must be able to say no (H5)
 - [ ] **X3** Proof by people: no person who dances has confirmed anything, and no learner has learned from it
+  - [ ] **X3.1** In the future the community is asked: people who represent a culture help to represent it in the most respectful way. Their word enters the dossier as a witness of a kind of its own, beside the sources, and never writes over them (the owner, 17 December, 16:50)
 - [ ] **X4** Feedback from the people who use it, once there are any: how it is taken in and what it changes
 - [ ] **X5** What a writer proposed is not a witness: every field marked derived, swept
 - [ ] **X6** Two readers that share one mistake: every model that reads and writes is of one family
@@ -603,7 +609,7 @@ better: 50, worse: 12, new: 262, gone: 14
     - [ ] **F8.1.5** A reading marked 'about something the list lacks' becomes a line of the list
 - [~] **F9** The technology watch: six capabilities last checked on 11 November; devices and the platforms an agent runs on were read again on 13 December by a session's search
 
-### A. The library (68 lines: 0 work, 31 in part, 37 do not)
+### A. The library (69 lines: 0 work, 31 in part, 38 do not)
   - [~] **A.line.1** On the starting line a dance has: passed every quality gate and the independent judge
   - [~] **A.line.2** On the starting line a dance has: origins, meaning and occasions, dress and setting — written from sources
   - [~] **A.line.3** On the starting line a dance has: known to be living, revived or historical
@@ -642,6 +648,7 @@ better: 50, worse: 12, new: 262, gone: 14
   - [ ] **A11.17** Time: first mentions, the name's rise and fall
   - [ ] **A11.18** Motion data: the movement as numbers, for a mentor that sees
   - [ ] **A11.19** The conditions that shaped the movement: why the dance is danced as it is: the room and the crowd, the floor, the shoes and the dress, who was allowed to dance with whom and when
+  - [ ] **A11.20** The dossier is counted: for every published dance, which kinds of source say something about each subject, and whether anything compares them (the first step of the plan of 30 November: 'count what we have ... it shows where every dance is thin')
 - [~] **A12** Packages built to the end by hand: three of five
 - [~] **A13** One dance, one page
 - [~] **A14** The list of what spreads
@@ -673,15 +680,15 @@ better: 50, worse: 12, new: 262, gone: 14
 - [ ] **A8** Teaching for the dances nobody filmed a lesson of: from written descriptions
 - [~] **A9** The films each dance rests on: still there, how old, the moments to show
 
-## The lines the machine counts (682), by kind
+## The lines the machine counts (685), by kind
 
 Each is bound to a thing the machine makes or keeps (a stage of the night, a subject of study, a hole, an open item of the ledger) and takes its state from it. `CHECKLIST.md` writes each one out.
 - `topic`: 144 lines: 0 work, 107 in part, 37 do not
 - `board`: 110 lines: 41 work, 35 in part, 34 do not
-- `hole`: 95 lines: 0 work, 0 in part, 95 do not
-- `ledger`: 80 lines: 0 work, 0 in part, 80 do not
+- `hole`: 96 lines: 0 work, 0 in part, 96 do not
+- `ledger`: 81 lines: 0 work, 0 in part, 81 do not
 - `need`: 44 lines: 0 work, 17 in part, 27 do not
-- `stage`: 43 lines: 25 work, 14 in part, 4 do not
+- `stage`: 44 lines: 25 work, 15 in part, 4 do not
 - `practice`: 43 lines: 0 work, 43 in part, 0 do not
 - `drill`: 40 lines: 2 work, 20 in part, 18 do not
 - `card`: 29 lines: 0 work, 14 in part, 15 do not
@@ -689,4 +696,4 @@ Each is bound to a thing the machine makes or keeps (a stage of the night, a sub
 - `watch`: 14 lines: 0 work, 5 in part, 9 do not
 - `workflow`: 13 lines: 0 work, 0 in part, 13 do not
 
-_This page is 68368 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._
+_This page is 70805 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._

@@ -1,8 +1,8 @@
 {
  "slug": "bolero",
- "version": 3,
+ "version": 4,
  "fingerprint": "28580a90631257b6",
- "asked_at": "2026-12-17T08:51:44Z",
+ "asked_at": "2026-12-17T10:25:36Z",
  "human_verified": false,
  "read_against": [
   {
@@ -44,6 +44,36 @@
    "url": "https://archive.org/details/b47857523",
    "kind": "book",
    "chars": 997
+  },
+  {
+   "url": "https://doi.org/10.4000/mimmoc.515",
+   "kind": "study",
+   "chars": 2259,
+   "index": "doaj"
+  },
+  {
+   "url": "https://hal.science/hal-00793782v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal"
+  },
+  {
+   "url": "https://doi.org/10.4000/trajectoires.372",
+   "kind": "study",
+   "chars": 787,
+   "index": "doaj"
+  },
+  {
+   "url": "https://hal.science/hal-04215407v1",
+   "kind": "study",
+   "chars": 2174,
+   "index": "hal"
+  },
+  {
+   "url": "http://www.revistas.una.ac.cr/index.php/ensayospedagogicos/article/view/5755/5626",
+   "kind": "study",
+   "chars": 255,
+   "index": "doaj"
   }
  ],
  "not_fetched": [],
@@ -65,14 +95,7 @@
   {
    "text": "Pepe Sánchez is considered the father of this movement and the author of the first bolero, \"Tristezas\", written in 1883.",
    "stands_on": "https://en.wikipedia.org/wiki/Bolero",
-   "said_too": [
-    {
-     "source": "https://es.wikipedia.org/wiki/Bolero",
-     "kind": "encyclopedia",
-     "the_same_encyclopedia": true,
-     "quote": "Se acepta que el primer bolero fue «Tristezas», escrito por el cubano José Pepe Sánchez en Santiago de Cuba en 1883."
-    }
-   ],
+   "said_too": [],
    "said_otherwise": []
   },
   {
@@ -101,39 +124,51 @@
   }
  ],
  "tally": {
-  "offered": 5,
+  "offered": 6,
   "names_nothing": 0,
   "from_its_own_source": 0,
   "not_in_the_source": 0,
-  "reached_the_second_reader": 6,
-  "same": 1,
+  "reached_the_second_reader": 7,
+  "same": 0,
   "otherwise": 0,
-  "part": 1,
-  "no": 2,
+  "part": 3,
+  "no": 1,
   "the_two_differed": 0,
   "not_judged": 0,
   "in_the_same_words": 0
  },
  "refused": [
   {
-   "statement": 0,
+   "statement": 1,
    "source": "https://es.wikipedia.org/wiki/Bolero",
-   "quote": "El bolero cubano​​ o, en Cuba, simplemente bolero​ es un género musical originado durante la República de Cuba en Armas",
+   "quote": "Se acepta que el primer bolero fue «Tristezas», escrito por el cubano José Pepe Sánchez en Santiago de Cuba en 1883.",
    "why": "part"
   },
   {
-   "statement": 2,
-   "source": "https://en.wikipedia.org/wiki/Bolero",
-   "quote": "It has been called the \"quintessential Latin American romantic song of the twentieth century\".",
+   "statement": 1,
+   "source": "https://de.wikipedia.org/wiki/Bolero_(Musikstil)",
+   "quote": "Als erster karibischer Bolero gilt Tristezas, komponiert 1883 von José \"Pepe\" Sánchez (1856–1918)",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://fr.wikipedia.org/wiki/Boléro_cubain",
+   "quote": "Influencé par la musique de variété américaine, le boléro cubain se transforme progressivement avec des pas proches du son ou du danzón.",
    "why": "no"
   },
   {
    "statement": 5,
    "source": "https://en.wikipedia.org/wiki/Bolero",
    "quote": "The music has a gentle Cuban rhythm related to a slow son, which is the reason it may be best described as a bolero-son.",
-   "why": "no"
+   "why": "part"
   }
  ],
  "verdict": "read",
- "scholarship_asked": false
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 7,
+  "hal": 10,
+  "eric": 0
+ }
 }

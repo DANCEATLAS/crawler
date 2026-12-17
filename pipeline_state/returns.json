@@ -1,7 +1,7 @@
 {
  "contract": "da_returns_v1",
  "what_this_is": "What each automation gave back for what it spent, read by rule from the machine's own records every night. A stage marked weak ran without error and gave little for what it spent; the mark says where to look and is not a measure of quality. The checklist shows the sentence beside the stage.",
- "updated": "2026-12-17T08:52:56Z",
+ "updated": "2026-12-17T10:26:24Z",
  "stages": {
   "research": {
    "says": "of 216 new candidates the writer researched in 7 days, 54 were published; 83 were not dances and 74 were second pages of listed dances; 0 candidates are queued; 139 listed dances were never researched",
@@ -112,7 +112,7 @@
    }
   },
   "crossref": {
-   "says": "the count is held by two teachers for 114 dances; for 273 one teacher counts and no second was found; of 8371 statements the profiles make in words, 1 are held by a second source of another kind in its own words, 1 more are said by another kind of source in the same words (one copied the other), 8 by the same encyclopedia in another language, a source says otherwise for 2; 465 dances were researched from one text",
+   "says": "the count is held by two teachers for 114 dances; for 273 one teacher counts and no second was found; of 8371 statements the profiles make in words, 1 are held by a second source of another kind in its own words, 1 more are said by another kind of source in the same words (one copied the other), 6 by the same encyclopedia in another language, a source says otherwise for 1; 465 dances were researched from one text",
    "weak": true,
    "figures": {
     "held_by_two": 114,
@@ -120,27 +120,40 @@
     "statements": 8371,
     "statements_held": 1,
     "statements_said_in_the_same_words_by_another_kind": 1,
-    "statements_said_too_by_the_same_encyclopedia": 8,
-    "statements_a_source_says_otherwise": 2,
+    "statements_said_too_by_the_same_encyclopedia": 6,
+    "statements_a_source_says_otherwise": 1,
     "dances_researched_from_one_text": 465
    }
   },
   "witness": {
-   "says": "12 dances are read against the other sources gathered for them and 781 wait; of 75 statements read, a source of another kind states 1 too in its own words and 1 in the same words, only the same encyclopedia in another language 8, and a source states 2 otherwise; 0 readings were thrown away by a control; 0 dances were read against a work of scholarship; tonight: 23 questions, 0 works of scholarship, the index of scholarship did not answer for 12 dances",
+   "says": "11 dances are read against the other sources gathered for them and 782 wait; of 69 statements read, a source of another kind states 1 too in its own words and 1 in the same words, only the same encyclopedia in another language 6, and a source states 1 otherwise; 1 readings were thrown away by a control; 10 dances were read against a work of scholarship; tonight: 21 questions, 45 works of scholarship (doaj 19, eric 8, hal 18, openalex 0), no index of scholarship answered for 0 dances",
    "weak": true,
    "figures": {
-    "dances_read": 12,
-    "dances_waiting": 781,
-    "statements_read": 75,
+    "dances_read": 11,
+    "dances_waiting": 782,
+    "statements_read": 69,
     "stated_too_by_another_kind": 1,
     "stated_too_in_the_same_words": 1,
-    "stated_too_only_by_the_same_encyclopedia": 8,
-    "a_source_states_otherwise": 2,
-    "thrown_away_by_a_control": 0,
-    "dances_read_against_a_work_of_scholarship": 0,
-    "questions_tonight": 23,
-    "works_of_scholarship_tonight": 0,
-    "index_of_scholarship_away_for": 12
+    "stated_too_only_by_the_same_encyclopedia": 6,
+    "a_source_states_otherwise": 1,
+    "thrown_away_by_a_control": 1,
+    "dances_read_against_a_work_of_scholarship": 10,
+    "questions_tonight": 21,
+    "works_of_scholarship_tonight": 45,
+    "index_of_scholarship_away_for": 0
+   }
+  },
+  "dossier": {
+   "says": "of 2651 subjects of a dance that two kinds of source or more speak of, nothing compares 2608; witnesses are set side by side on 176 subjects and hold on 133; of 1258 published dances 628 are known by words alone, 536 of them from texts of one family; for 320 dances the only film was read by a reader that had been told what the profile says",
+   "weak": true,
+   "figures": {
+    "subjects_two_kinds_speak_of": 2651,
+    "of_those_nothing_compares": 2608,
+    "subjects_compared": 176,
+    "subjects_held": 133,
+    "dances_known_by_words_alone": 628,
+    "of_them_from_texts_of_one_family": 536,
+    "dances_whose_only_film_reader_was_told": 320
    }
   },
   "moves": {
@@ -243,10 +256,10 @@
    }
   },
   "health": {
-   "says": "the night asked 733 questions of all kinds; about 1000 cheap ones are free each day; 221 lessons found wait to be watched",
+   "says": "the night asked 754 questions of all kinds; about 1000 cheap ones are free each day; 221 lessons found wait to be watched",
    "weak": false,
    "figures": {
-    "questions_asked_last_night": 733,
+    "questions_asked_last_night": 754,
     "cheap_questions_free_a_day": 1000,
     "lessons_waiting": 221
    }
@@ -285,7 +298,7 @@
   }
  },
  "the_free_day": {
-  "questions_asked_last_night": 733,
+  "questions_asked_last_night": 754,
   "cheap_questions_free_a_day": 1000,
   "lessons_waiting": 221
  },
@@ -358,6 +371,7 @@
     "choices",
     "craft",
     "crossref",
+    "dossier",
     "episodes",
     "for_whom",
     "free_music",
@@ -371,7 +385,7 @@
    ],
    "ready": 202,
    "lessons_waiting": 221,
-   "questions": 733,
+   "questions": 754,
    "without_a_film": 276
   }
  ]

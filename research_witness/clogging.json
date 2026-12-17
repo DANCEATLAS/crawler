@@ -1,8 +1,8 @@
 {
  "slug": "clogging",
- "version": 3,
+ "version": 4,
  "fingerprint": "923b6b90b30383bb",
- "asked_at": "2026-12-17T08:52:50Z",
+ "asked_at": "2026-12-17T10:26:20Z",
  "human_verified": false,
  "read_against": [
   {
@@ -24,6 +24,36 @@
    "url": "https://archive.org/details/ERIC_ED376006",
    "kind": "book",
    "chars": 4367
+  },
+  {
+   "url": "https://revue.univ-oran2.dz/revuetranslang/index.php/translang/article/view/721",
+   "kind": "study",
+   "chars": 3000,
+   "index": "doaj"
+  },
+  {
+   "url": "https://theses.hal.science/tel-02165142v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ1128413",
+   "kind": "study",
+   "chars": 746,
+   "index": "eric"
+  },
+  {
+   "url": "https://doi.org/10.4000/cybergeo.24701",
+   "kind": "study",
+   "chars": 1335,
+   "index": "doaj"
+  },
+  {
+   "url": "https://theses.hal.science/tel-01925862v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal"
   }
  ],
  "not_fetched": [],
@@ -45,27 +75,13 @@
   {
    "text": "Team clogging originated from square dance teams in Asheville, North Carolina at the 1928 Mountain Dance and Folk Festival.",
    "stands_on": "https://en.wikipedia.org/wiki/Clogging",
-   "said_too": [
-    {
-     "source": "https://fr.wikipedia.org/wiki/Clogging",
-     "kind": "encyclopedia",
-     "the_same_encyclopedia": true,
-     "quote": "Aux États-Unis, le clogging d'équipes provenait des équipes de square dance d'Asheville, en Caroline du Nord, lors du Mountain Dance and Folk Festival de 1928, organisé par Bascom Lamar Lunsford dans les Appalaches."
-    }
-   ],
+   "said_too": [],
    "said_otherwise": []
   },
   {
    "text": "The Soco Gap Dancers performed at the White House in 1939, increasing team clogging's popularity.",
    "stands_on": "https://en.wikipedia.org/wiki/Clogging",
-   "said_too": [
-    {
-     "source": "https://fr.wikipedia.org/wiki/Clogging",
-     "kind": "encyclopedia",
-     "the_same_encyclopedia": true,
-     "quote": "Les Soco Gap Dancers se sont produits à la Maison-Blanche en 1939, ce qui a provoqué une augmentation de la popularité du clogging d'équipe."
-    }
-   ],
+   "said_too": [],
    "said_otherwise": []
   },
   {
@@ -88,27 +104,26 @@
   }
  ],
  "tally": {
-  "offered": 4,
+  "offered": 2,
   "names_nothing": 0,
-  "from_its_own_source": 0,
+  "from_its_own_source": 1,
   "not_in_the_source": 0,
-  "reached_the_second_reader": 5,
-  "same": 2,
+  "reached_the_second_reader": 1,
+  "same": 0,
   "otherwise": 0,
-  "part": 1,
+  "part": 0,
   "no": 0,
   "the_two_differed": 0,
   "not_judged": 0,
   "in_the_same_words": 0
  },
- "refused": [
-  {
-   "statement": 0,
-   "source": "https://fr.wikipedia.org/wiki/Clogging",
-   "quote": "Le clogging est un type de danse folklorique pratiquée aux États-Unis, dans laquelle les chaussures du danseur sont utilisées de manière percussive en frappant le talon, la pointe ou les deux contre un sol ou l'un contre l'autre pour créer ",
-   "why": "part"
-  }
- ],
+ "refused": [],
  "verdict": "read",
- "scholarship_asked": false
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 7,
+  "hal": 10,
+  "eric": 3
+ }
 }

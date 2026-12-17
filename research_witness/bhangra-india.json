@@ -1,8 +1,8 @@
 {
  "slug": "bhangra-india",
- "version": 3,
+ "version": 4,
  "fingerprint": "04e52e1c16996431",
- "asked_at": "2026-12-17T08:51:06Z",
+ "asked_at": "2026-12-17T10:25:00Z",
  "human_verified": false,
  "read_against": [
   {
@@ -14,6 +14,36 @@
    "url": "https://archive.org/details/celebrationoflif0000pani",
    "kind": "book",
    "chars": 3818
+  },
+  {
+   "url": "https://doi.org/10.4000/transatlantica.7617",
+   "kind": "study",
+   "chars": 1568,
+   "index": "doaj"
+  },
+  {
+   "url": "https://shs.hal.science/halshs-00372970v1",
+   "kind": "study",
+   "chars": 584,
+   "index": "hal"
+  },
+  {
+   "url": "https://doi.org/10.4000/144q7",
+   "kind": "study",
+   "chars": 1691,
+   "index": "doaj"
+  },
+  {
+   "url": "https://hal.science/hal-04697060v1",
+   "kind": "study",
+   "chars": 1556,
+   "index": "hal"
+  },
+  {
+   "url": "https://doi.org/10.3390/rel11040202",
+   "kind": "study",
+   "chars": 1231,
+   "index": "doaj"
   }
  ],
  "not_fetched": [],
@@ -30,14 +60,7 @@
    "text": "Bhangra is associated with the vernal Vaisakhi festival during harvest season.",
    "stands_on": "https://en.wikipedia.org/wiki/Bhangra_(dance)",
    "said_too": [],
-   "said_otherwise": [
-    {
-     "source": "https://archive.org/details/celebrationoflif0000pani",
-     "kind": "book",
-     "the_same_encyclopedia": false,
-     "quote": "After the wheat seeds are sown the Bhangra is performed in the full moon night."
-    }
-   ]
+   "said_otherwise": []
   },
   {
    "text": "Traditional bhangra originates from the historical Sialkot District and neighboring areas.",
@@ -77,20 +100,26 @@
   }
  ],
  "tally": {
-  "offered": 2,
+  "offered": 4,
   "names_nothing": 0,
-  "from_its_own_source": 0,
+  "from_its_own_source": 2,
   "not_in_the_source": 0,
   "reached_the_second_reader": 3,
   "same": 0,
-  "otherwise": 1,
+  "otherwise": 0,
   "part": 1,
-  "no": 0,
+  "no": 1,
   "the_two_differed": 0,
   "not_judged": 0,
   "in_the_same_words": 0
  },
  "refused": [
+  {
+   "statement": 0,
+   "source": "https://archive.org/details/celebrationoflif0000pani",
+   "quote": "After the wheat seeds are sown the Bhangra is performed in the full moon night.",
+   "why": "no"
+  },
   {
    "statement": 3,
    "source": "https://archive.org/details/celebrationoflif0000pani",
@@ -99,5 +128,11 @@
   }
  ],
  "verdict": "read",
- "scholarship_asked": false
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 5,
+  "hal": 2,
+  "eric": 0
+ }
 }
