@@ -1,0 +1,76 @@
+{
+ "key": "taking_turns_with_a_machine",
+ "topic": "taking turns with a machine",
+ "tags": [
+  "checks_in",
+  "moment_of_presence"
+ ],
+ "written_at": "2026-12-17T04:07:04Z",
+ "question": 2,
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Turn-taking",
+   "kind": "encyclopedia",
+   "title": "Turn-taking",
+   "authors": "Wikipedia contributors",
+   "year": "",
+   "journal": "Wikipedia",
+   "cited_by": 0
+  },
+  {
+   "url": "https://arxiv.org/abs/2503.04721",
+   "kind": "preprint",
+   "title": "Full-Duplex-Bench: A Benchmark to Evaluate Full-duplex Spoken Dialogue Models on Turn-taking Capabilities",
+   "authors": "Guan-Ting Lin, Jiachen Lian, Tingle Li, Qirui Wang, Gopala Anumanchipalli, Alexander H. Liu, Hung-yi Lee",
+   "year": "2025",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "cited_by": 0
+  },
+  {
+   "url": "https://arxiv.org/abs/2310.01088",
+   "kind": "preprint",
+   "title": "Towards human-like spoken dialogue generation between AI agents from written dialogue",
+   "authors": "Kentaro Mitsui, Yukiya Hono, Kei Sawada",
+   "year": "2023",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "cited_by": 0
+  },
+  {
+   "url": "https://arxiv.org/abs/2205.15060",
+   "kind": "preprint",
+   "title": "Duplex Conversation: Towards Human-like Interaction in Spoken Dialogue Systems",
+   "authors": "Ting-En Lin, Yuchuan Wu, Fei Huang, Luo Si, Jian Sun, Yongbin Li",
+   "year": "2022",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "cited_by": 0
+  }
+ ],
+ "indexes_that_did_not_answer": [
+  "Europe PMC"
+ ],
+ "quotes_offered": 3,
+ "findings": [
+  {
+   "finding": "Turn-taking structure is governed by rules that minimize gaps and overlap at transition relevance places.",
+   "quote": "Once a TRP is reached, the following rules are applied in order: The current speaker selects the next speaker and transfers the turn to them; or One of the non-speakers self-selects, with the first person to speak claiming the next turn; or No one self-selects, and the current speaker continues until the next TRP or th",
+   "source": "https://en.wikipedia.org/wiki/Turn-taking"
+  },
+  {
+   "finding": "Spoken dialogues frequently include backchannels and laughter which influence conversation fluidity.",
+   "quote": "Spoken dialogues have several unique characteristics: they frequently include backchannels and laughter, and the smoothness of turn-taking significantly influences the fluidity of conversation.",
+   "source": "https://arxiv.org/abs/2310.01088"
+  },
+  {
+   "finding": "Full-duplex spoken dialogue systems achieve smooth turn-taking through user state detection, backchannel selection, and barge-in detection.",
+   "quote": "We use the concept of full-duplex in telecommunication to demonstrate what a human-like interactive experience should be and how to achieve smooth turn-taking through three subtasks: user state detection, backchannel selection, and barge-in detection.",
+   "source": "https://arxiv.org/abs/2205.15060"
+  }
+ ],
+ "principle": "Turn-taking relies on structured transitions, timing, and backchannels to keep conversations flowing with minimal gaps and overlaps.",
+ "for_the_teacher": [
+  "Use backchannels such as small sounds to acknowledge the learner while they speak.",
+  "Respect transition relevance places to maintain smooth conversational flow."
+ ],
+ "when_it_does_not_apply": "Some sources are preprints that have not been reviewed by other researchers.",
+ "status": "ok"
+}

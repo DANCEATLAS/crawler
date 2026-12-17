@@ -6,7 +6,7 @@
  "teacher": "Shanon | Midlife Shuffle",
  "teacher_key": "shanon-midlife-shuffle",
  "teacher_score": 45.5,
- "analysed_at": "2026-11-23T02:59:11Z",
+ "analysed_at": "2026-12-17T04:10:34Z",
  "url": "https://www.youtube.com/watch?v=NwD17O1MQBg",
  "comments_read": 60,
  "schema": 3,
@@ -17,8 +17,8 @@
   "human_verified": false
  },
  "method": {
-  "teacher_system": "The teacher breaks the running man down into four micro-movements, teaching each component slowly with repetition and clear mechanics before combining them into the full step.",
-  "signature": "Breaking down the running man into four distinct isolated components (perch forward-back, flat foot split, weighted hop-back, and full combination)",
+  "teacher_system": "The teacher breaks down the running man into four micro-movements, teaching each component with repetitions and side-switches. She addresses common mistakes regarding balance and weight distribution, offers chair support for stability, and finally integrates all components into the full running man step.",
+  "signature": "Breaking down shuffle mechanics into isolated 'perch' and 'split' drills with explicit foot placement rules.",
   "screen": {
    "views": [
     "front",
@@ -26,8 +26,8 @@
     "side"
    ],
    "on_screen": [
-    "captions",
-    "step_names"
+    "step_names",
+    "captions"
    ],
    "editing": []
   },
@@ -35,40 +35,50 @@
    {
     "tag": "chunking",
     "t": "1:09",
-    "what": "Introduce step one called the perch forward back, standing on one foot with the other knee in a tabletop position."
+    "what": "Breaks the running man down into four separate components to build muscle memory."
+   },
+   {
+    "tag": "layering",
+    "t": "1:10",
+    "what": "Teaches step one: the perch forward back motion starting from a tabletop position."
    },
    {
     "tag": "repetition",
     "t": "1:46",
-    "what": "Demonstrate and repeat the perch forward and back movement on the other side."
+    "what": "Practices alternating the perch motion on each side and repeating until comfortable."
    },
    {
     "tag": "chunking",
     "t": "2:27",
-    "what": "Introduce step two called the two-footed flat foot split, hopping to land both feet at the same time."
+    "what": "Teaches step two: the two-footed flat foot split, emphasizing landing both feet simultaneously."
+   },
+   {
+    "tag": "repetition",
+    "t": "3:44",
+    "what": "Alternates the split step with right and left legs leading."
    },
    {
     "tag": "chunking",
     "t": "4:26",
-    "what": "Introduce step three called the weighted foot hop-back, practicing hopping backward on a single foot."
+    "what": "Teaches step three: the weighted foot hop-back on a single supporting foot."
    },
    {
     "tag": "repetition",
-    "t": "5:26",
-    "what": "Alternate the hop back across both feet repeatedly to build muscle memory."
+    "t": "5:27",
+    "what": "Practices alternating single-footed hop backs on left and right perches."
    },
    {
     "tag": "chunking",
     "t": "5:58",
-    "what": "Introduce step four, putting all components together into the full running man."
+    "what": "Teaches step four: putting all components together into the full running man."
    }
   ],
   "adaptations": [
    {
-    "t": "4:57",
-    "difficulty": "Lack of ankle strength or confidence to jump backward",
-    "adjustment": "Use a wall or a chair for support while practicing the hop back",
-    "kind": "other"
+    "t": "4:56",
+    "difficulty": "Lack of ankle strength and fear or low confidence in hopping backward",
+    "adjustment": "Take support using a wall or a chair for balance",
+    "kind": "small_space"
    }
   ],
   "entry_points": [
@@ -84,13 +94,19 @@
     "warm",
     "patient",
     "precise",
-    "energetic"
+    "energetic",
+    "direct"
    ],
    "beliefs": [
     {
      "t": "4:47",
-     "belief": "Feeling fearful or unconfident in a new move is 100 percent normal when ankle strength is still developing.",
+     "belief": "Difficulty hopping backward is completely normal due to lack of ankle strength.",
      "about": "how_people_learn"
+    },
+    {
+     "t": "5:17",
+     "belief": "Most of us have a dominant side, even when it comes to our feet.",
+     "about": "who_can_dance"
     }
    ],
    "feelings": [
@@ -100,9 +116,9 @@
      "response": "The teacher explains that lacking confidence in a move is 100 percent normal and offers a chair or wall for support."
     },
     {
-     "t": "4:47",
+     "t": "4:45",
      "feeling": "afraid_of_looking_silly",
-     "response": "Explain that feeling fearful or unconfident about the hop-back move is 100% normal due to ankle strength."
+     "response": "If you are fearful or not confident in that move, that is perfectly 100% normal."
     }
    ],
    "moments": [
@@ -136,62 +152,63 @@
   "learner_voice": {
    "struggles": [
     {
-     "theme": "Difficulty remembering moves and fast talking instructors",
-     "tag": "other",
-     "count": 2
-    },
-    {
-     "theme": "Terrible balance and lack of dance ability",
-     "tag": "other",
-     "count": 2
-    },
-    {
-     "theme": "Landing both feet at the same time incorrectly",
+     "theme": "Landing both feet at the same time and hop back balance",
      "tag": "error_correction",
-     "count": 2
+     "count": 4
     },
     {
-     "theme": "Finding the running man difficult after trying for a long time",
+     "theme": "Finding it difficult to remember fast moves",
      "tag": "other",
-     "count": 3
+     "count": 1
+    },
+    {
+     "theme": "Feeling shy or too old to learn",
+     "tag": "dance_is_for_everyone",
+     "count": 5
     }
    ],
    "clicked": [
     {
-     "theme": "Breaking the move down into bite-sized micro movements",
+     "theme": "Breaking the move down into micro movements and bite-sized pieces",
      "tag": "chunking",
-     "count": 7
+     "count": 12
     },
     {
-     "theme": "Mentioning that feet should land at different times or together",
+     "theme": "Using a chair for stability and confidence",
+     "tag": "body_adaptation",
+     "count": 2
+    },
+    {
+     "theme": "Realizing both feet need to land at different or same times",
      "tag": "error_correction",
      "count": 3
-    },
-    {
-     "theme": "Showing the moves from multiple angles and slow speed",
-     "tag": "tempo_ramp",
-     "count": 4
     }
    ],
-   "requests": [],
+   "requests": [
+    {
+     "theme": "Asking for more beginner tutorials and continuation",
+     "tag": "other",
+     "count": 2
+    }
+   ],
    "meant": [
     {
-     "theme": "Feeling proud and surprised at being able to do it at an older age",
-     "tag": "praise_and_expectancy",
-     "count": 8
+     "theme": "Feeling proud, accomplished, and experiencing pure joy at older ages",
+     "tag": "other",
+     "count": 10
     },
     {
-     "theme": "Finding joy, fun, and increased fitness through learning to shuffle",
-     "tag": "fun_and_energy",
-     "count": 6
+     "theme": "Getting a good workout with sore glutes and abs",
+     "tag": "other",
+     "count": 4
     }
    ]
   },
-  "limits": "The video is a tutorial format without real-time interaction or live feedback from students."
+  "limits": "The video is a short social media excerpt focusing on the tutorial breakdown and does not include full music-backed follow-along routines."
  },
  "kind": "lesson",
  "status": "ok",
- "attempts": 1,
+ "attempts": 2,
  "mentor_look": {
   "at": "2026-11-23T03:01:26Z",
   "attempts": 1,

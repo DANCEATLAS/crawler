@@ -51,7 +51,7 @@ The product, as the owner defined it on 13 December: the best teacher, with the 
 
 | part | state | lines it rests on | work | in part | do not |
 |---|---|---|---|---|---|
-| **L0.1** The best teacher | partial | 258 | 8 | 169 | 81 |
+| **L0.1** The best teacher | partial | 258 | 8 | 172 | 78 |
 | **L0.2** The widest knowledge | partial | 223 | 20 | 79 | 124 |
 | **L0.3** Its behaviour fitted to each person | nothing | 104 | 4 | 29 | 71 |
 | **L0.4** People want to keep using it | nothing | 58 | 2 | 8 | 48 |
@@ -70,7 +70,10 @@ The weakest links: the lines where nothing exists that the most of the launch re
 
 ## What moved in the last seven days
 
-better: 43, worse: 12, new: 248, gone: 14
+better: 46, worse: 12, new: 248, gone: 14
+- better: **T.topic.a_figure_that_stays_with_a_person_for_months** from nothing to partial (2026-12-17)
+- better: **T.topic.taking_turns_with_a_machine** from nothing to partial (2026-12-17)
+- better: **T.topic.rapport_with_a_figure_on_a_screen** from nothing to partial (2026-12-17)
 - better: **T2.1** from paper to partial (2026-12-17)
 - better: **X15.22** from paper to partial (2026-12-17)
 - better: **P14.6** from paper to partial (2026-12-17)
@@ -88,9 +91,6 @@ better: 43, worse: 12, new: 248, gone: 14
 - better: **N.stage.health** from partial to nightly (2026-12-16)
 - better: **X.chair.older_beginner** from nothing to partial (2026-12-16)
 - better: **F.watch.makers_of_music** from nothing to partial (2026-12-16)
-- better: **N.stage.fit** from partial to nightly (2026-12-16)
-- better: **T.topic.the_musical_phrase** from nothing to partial (2026-12-15)
-- better: **T.topic.saying_the_cue_oneself** from nothing to partial (2026-12-15)
 
 ## What waits for a session
 
@@ -657,7 +657,7 @@ better: 43, worse: 12, new: 248, gone: 14
 ## The lines the machine counts (679), by kind
 
 Each is bound to a thing the machine makes or keeps (a stage of the night, a subject of study, a hole, an open item of the ledger) and takes its state from it. `CHECKLIST.md` writes each one out.
-- `topic`: 144 lines: 0 work, 104 in part, 40 do not
+- `topic`: 144 lines: 0 work, 107 in part, 37 do not
 - `board`: 110 lines: 41 work, 35 in part, 34 do not
 - `hole`: 94 lines: 0 work, 0 in part, 94 do not
 - `ledger`: 79 lines: 0 work, 0 in part, 79 do not
@@ -670,4 +670,4 @@ Each is bound to a thing the machine makes or keeps (a stage of the night, a sub
 - `watch`: 14 lines: 0 work, 5 in part, 9 do not
 - `workflow`: 13 lines: 0 work, 0 in part, 13 do not
 
-_This page is 64623 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._
+_This page is 64684 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._

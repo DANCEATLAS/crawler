@@ -6,7 +6,7 @@
  "teacher": "Hillary-Marie",
  "teacher_key": "hillary-marie",
  "teacher_score": 45.5,
- "analysed_at": "2026-11-23T02:58:13Z",
+ "analysed_at": "2026-12-17T04:10:22Z",
  "url": "https://www.youtube.com/watch?v=Lr5teQ6TL9w",
  "comments_read": 60,
  "schema": 3,
@@ -17,53 +17,68 @@
   "human_verified": false
  },
  "method": {
-  "teacher_system": "The teacher introduces the history of the dance, demonstrates the steps slowly with spoken counts and rhythmic cues from a back-facing view, and then builds up speed while combining sections.",
-  "signature": "Providing a continuous back-facing view of the feet and lower body throughout the entire tutorial so learners can mirror the movements effortlessly.",
+  "teacher_system": "The teacher breaks down the Shim Sham tap routine step by step from the back view, repeats each piece slowly and then faster, and links sections together.",
+  "signature": "using a back-facing camera angle consistently so learners can mirror movements without left-right confusion",
   "screen": {
    "views": [
-    "back",
-    "feet_closeup"
+    "back"
    ],
    "on_screen": [],
    "editing": []
   },
   "practices": [
    {
-    "tag": "counts_and_rhythm",
+    "tag": "mirror_view",
     "t": "0:25",
-    "what": "Explains the first step using spoken counts and breaks down stomp-spank-step combinations starting on four."
+    "what": "Demonstrates the first step from the back view so learners can mirror it directly."
    },
    {
     "tag": "chunking",
-    "t": "2:27",
-    "what": "Teaches the break step incrementally, explaining the rhythm and foot placements before combining it with previous steps."
+    "t": "0:29",
+    "what": "Breaks the first part of the routine into small, manageable steps and practises them repeatedly."
+   },
+   {
+    "tag": "tempo_ramp",
+    "t": "1:03",
+    "what": "Practises the sequence slowly at first, then increases the speed."
+   },
+   {
+    "tag": "counts_and_rhythm",
+    "t": "1:03",
+    "what": "Counts out loud and establishes the rhythm before executing the steps."
    },
    {
     "tag": "repetition",
-    "t": "4:00",
-    "what": "Repeats the accumulated sequence multiple times to build muscle memory and clean up the rhythm."
+    "t": "1:38",
+    "what": "Repeats the right-left-right sequence three times to build muscle memory."
    },
    {
-    "tag": "error_correction",
-    "t": "5:59",
-    "what": "Warns against common rhythmic errors and demonstrates the correct versus incorrect timing for the step."
+    "tag": "layering",
+    "t": "2:39",
+    "what": "Introduces the break step and explains its rhythm before combining it with previous steps."
+   },
+   {
+    "tag": "same_thing_new_situation",
+    "t": "7:45",
+    "what": "Combines Section 1 and Section 2 together into a continuous sequence."
    }
   ],
   "adaptations": [
    {
     "t": "5:10",
-    "difficulty": "Pushing on count four versus count one",
-    "adjustment": "Acknowledge different versions taught elsewhere and be prepared to do both.",
+    "difficulty": "Different traditions pushing on different beats",
+    "adjustment": "Acknowledge push on 4 or push on 1 as both acceptable variations",
     "kind": "other"
    }
   ],
   "entry_points": [
-   "feet_first"
+   "feet_first",
+   "rhythm_first"
   ],
   "pace": {
    "talk_vs_move": "balanced",
    "seconds_before_first_movement": 24,
-   "pieces_taught": 3
+   "pieces_taught": 2
   },
   "mentor": {
    "voice": [
@@ -110,58 +125,53 @@
   "learner_voice": {
    "struggles": [
     {
-     "theme": "Writing down counts from the video",
-     "tag": "other",
+     "theme": "Writing down counts from the demonstration",
+     "tag": "counts_and_rhythm",
      "count": 1
     },
     {
-     "theme": "Building up speed on step one",
-     "tag": "other",
+     "theme": "Executing the rapid taps in the Shave & A Haircut break",
+     "tag": "error_correction",
      "count": 1
     }
    ],
    "clicked": [
     {
-     "theme": "Clear and detailed step-by-step breakdown",
-     "tag": "chunking",
-     "count": 15
+     "theme": "Clear breakdown and back view making it easy to follow",
+     "tag": "mirror_view",
+     "count": 5
     },
     {
-     "theme": "Focusing only on the feet makes it easy to follow",
-     "tag": "mirror_view",
-     "count": 2
+     "theme": "Breaking down the Tacky Annie and Half-Break",
+     "tag": "chunking",
+     "count": 1
     }
    ],
    "requests": [
     {
      "theme": "English count system overdubbed",
-     "tag": "other",
+     "tag": "counts_and_rhythm",
      "count": 1
     },
     {
-     "theme": "Finish the full music track",
+     "theme": "Finish the music in the video",
      "tag": "other",
      "count": 1
     }
    ],
    "meant": [
     {
-     "theme": "Helped revive tap dancing after many years away",
-     "tag": "other",
-     "count": 4
-    },
-    {
-     "theme": "Brought joy and fun during isolation or class suspensions",
-     "tag": "other",
-     "count": 3
+     "theme": "Enjoying learning the historic routine at home",
+     "tag": "social_connection",
+     "count": 2
     }
    ]
   },
-  "limits": "Only the first 600 seconds of the video were analyzed; audio instructions are descriptive of lower body movements only."
+  "limits": "The video tutorial stops before the full song concludes and focuses primarily on footwork without upper body styling details."
  },
  "kind": "lesson",
  "status": "ok",
- "attempts": 1,
+ "attempts": 2,
  "mentor_look": {
   "at": "2026-11-23T03:01:21Z",
   "attempts": 1,

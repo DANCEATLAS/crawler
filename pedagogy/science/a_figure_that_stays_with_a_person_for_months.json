@@ -1,0 +1,69 @@
+{
+ "key": "a_figure_that_stays_with_a_person_for_months",
+ "topic": "a figure that stays with a person for months",
+ "tags": [
+  "reason_to_return",
+  "long_road",
+  "checks_in"
+ ],
+ "written_at": "2026-12-17T04:07:19Z",
+ "question": 2,
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2308.04879",
+   "kind": "preprint",
+   "title": "Comparing How a Chatbot References User Utterances from Previous Chatting Sessions: An Investigation of Users' Privacy Concerns and Perceptions",
+   "authors": "Samuel Rhys Cox, Yi-Chieh Lee, Wei Tsang Ooi",
+   "year": "2023",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "cited_by": 0
+  },
+  {
+   "url": "https://arxiv.org/abs/2410.01396",
+   "kind": "preprint",
+   "title": "Easy Come, Easy Go? Examining the Perceptions and Learning Effects of LLM-based Chatbot in the Context of Search-as-Learning",
+   "authors": "Yeonsun Yang, Ahyeon Shin, Mincheol Kang, Jiheon Kang, Xu Wang, Jean Y. Song",
+   "year": "2024",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "cited_by": 0
+  },
+  {
+   "url": "https://arxiv.org/abs/2309.02942",
+   "kind": "preprint",
+   "title": "Feeding the Coffee Habit: A Longitudinal Study of a Robo-Barista",
+   "authors": "Mei Yii Lim, David A. Robb, Bruce W. Wilson, Helen Hastie",
+   "year": "2023",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "cited_by": 0
+  }
+ ],
+ "indexes_that_did_not_answer": [
+  "Europe PMC"
+ ],
+ "quotes_offered": 3,
+ "findings": [
+  {
+   "finding": "In a three-week study with 169 participants, chatbots that referenced previous conversations either verbatim or through paraphrases were perceived as more intelligent and engaging, but verbatim referencing also raised privacy concerns.",
+   "quote": "Participants perceived Verbatim and Paraphrase chatbots as more intelligent and engaging. However, the Verbatim chatbot also raised privacy concerns with participants.",
+   "source": "https://arxiv.org/abs/2308.04879"
+  },
+  {
+   "finding": "In a study of 92 participants examining learning over time, instant-answer LLM-based chatbots outperformed books in immediate conceptual understanding while avoiding feared long-term knowledge inferiority.",
+   "quote": "while LLM-based chatbots and search engines validated perceived benefits on learning efficiency by outperforming book-based search in immediate conceptual understanding, they did not result in a long-term inferiority as feared.",
+   "source": "https://arxiv.org/abs/2410.01396"
+  },
+  {
+   "finding": "Field research with a robo-barista highlights that maintaining engagement and usefulness beyond initial adoption and the novelty effect depends heavily on perceived trust and prior attitudes.",
+   "quote": "Studying Human-Robot Interaction over time can provide insights into what really happens when a robot becomes part of people's everyday lives. 'In the Wild' studies inform the design of social robots, such as for the service industry, to enable them to remain engaging and useful beyond the novelty effect and initial ad",
+   "source": "https://arxiv.org/abs/2309.02942"
+  }
+ ],
+ "principle": "Longitudinal agent interactions show that referencing past conversations increases engagement and perceived intelligence, though verbatim recall can trigger privacy concerns, and initial novelty wears off unless supported by trust, adaptability, and balance of efficiency with deep retention.",
+ "for_the_teacher": [
+  "Reference past conversations using paraphrases rather than exact verbatim repetitions to maintain engagement while avoiding privacy concerns.",
+  "Balance immediate instruction efficiency with mechanisms that encourage deep cognitive processing and long-term retention.",
+  "Build perceived trust and adaptability to sustain engagement once the initial novelty effect wears off."
+ ],
+ "when_it_does_not_apply": "The referenced studies are preprints that have not been reviewed by other researchers.",
+ "status": "ok"
+}

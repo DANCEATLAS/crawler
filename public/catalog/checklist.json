@@ -34,11 +34,11 @@
     "state": "partial",
     "rests_on": 258,
     "work": 8,
-    "partly": 169,
-    "do_not": 81,
+    "partly": 172,
+    "do_not": 78,
     "by_hand": 39,
     "by_hand_that_do_not_work": 25,
-    "questions": 49,
+    "questions": 50,
     "weakest": [
      "T2.3",
      "T2.2",
@@ -430,16 +430,16 @@
    "nightly": 68,
    "proven": 0,
    "kept": 31,
-   "partial": 395,
+   "partial": 398,
    "unknown": 98,
-   "nothing": 359,
+   "nothing": 356,
    "paper": 87,
    "gap": 154
   },
   "work": 99,
-  "partly": 395,
-  "do_not_work": 698,
-  "questions_nobody_has_answered": 471,
+  "partly": 398,
+  "do_not_work": 695,
+  "questions_nobody_has_answered": 472,
   "questions_asked_by_the_machine": 47,
   "never_gone_over_by_a_session": 750,
   "gone_over_more_than_30_days_ago": 0,
@@ -491,7 +491,7 @@
    "lines_a_reading_bears_on": 9
   },
   "moved_in_the_last_7_days": {
-   "better": 43,
+   "better": 46,
    "worse": 12,
    "new": 248,
    "gone": 14
@@ -1325,7 +1325,7 @@
    ]
   },
   "where_the_night_goes": {
-   "lines_the_night_feeds": 324,
+   "lines_the_night_feeds": 327,
    "of_them_in_the_weakest_domains": 29,
    "the_weakest_domains": [
     "B",
@@ -1482,10 +1482,10 @@
      "id": "T",
      "name": "The mentor: how dancing is taught",
      "lines": 253,
-     "do_not_work": 77,
-     "fed_by_the_night": 163,
-     "rose_in_30_days": 18,
-     "share_that_does_not_work": 0.3
+     "do_not_work": 74,
+     "fed_by_the_night": 166,
+     "rose_in_30_days": 21,
+     "share_that_does_not_work": 0.29
     },
     {
      "id": "O",
@@ -2069,10 +2069,10 @@
    "lines": 253,
    "by_hand": 34,
    "work": 8,
-   "partly": 168,
-   "do_not": 77,
-   "questions": 47,
-   "share_that_does_not_work": 0.3,
+   "partly": 171,
+   "do_not": 74,
+   "questions": 48,
+   "share_that_does_not_work": 0.29,
    "not_reached_from_the_launch": 0
   },
   {
@@ -8409,6 +8409,27 @@
  "what_moved": [
   {
    "day": "2026-12-17",
+   "id": "T.topic.a_figure_that_stays_with_a_person_for_months",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "T.topic.taking_turns_with_a_machine",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "T.topic.rapport_with_a_figure_on_a_screen",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-17",
    "id": "T2.3",
    "how": "new",
    "to": "nothing",
@@ -9777,27 +9798,6 @@
    "id": "X14.1",
    "how": "new",
    "to": "partial",
-   "by": "a session"
-  },
-  {
-   "day": "2026-12-14",
-   "id": "V4.1",
-   "how": "new",
-   "to": "nothing",
-   "by": "a session"
-  },
-  {
-   "day": "2026-12-14",
-   "id": "T21",
-   "how": "new",
-   "to": "unknown",
-   "by": "a session"
-  },
-  {
-   "day": "2026-12-14",
-   "id": "O14.23",
-   "how": "new",
-   "to": "paper",
    "by": "a session"
   }
  ],
@@ -20837,7 +20837,7 @@
    "domain": "N",
    "text": "The night's stage: health",
    "state": "nightly",
-   "figure": "last ran 2026-12-16; no error; the night asked 635 questions of all kinds; about 1000 cheap ones are free each day; 221 lessons found wait to be watched",
+   "figure": "last ran 2026-12-16; no error; the night asked 666 questions of all kinds; about 1000 cheap ones are free each day; 221 lessons found wait to be watched",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -20928,7 +20928,7 @@
    "domain": "N",
    "text": "The night's stage: teaching",
    "state": "partial",
-   "figure": "last ran 2026-12-17; no error; it gave little for what it spent: of 144 subjects of study, 100 stand on findings found in their sources; of the 32 about the person, 5; 24 have a record on which nothing stood; last night 0 were read and stood and 0 did not stand; 6 were left unread because an index of papers did not answer",
+   "figure": "last ran 2026-12-17; no error; it gave little for what it spent: of 144 subjects of study, 103 stand on findings found in their sources; of the 32 about the person, 8; 23 have a record on which nothing stood; last night 3 were read and stood and 0 did not stand; 8 were left unread because an index of papers did not answer",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -22852,7 +22852,7 @@
    "domain": "T",
    "text": "The teachers' practice: small pieces, each practised before the next one is added",
    "state": "partial",
-   "figure": "237 lessons, 229 teachers; a machine's reading, tested on no learner",
+   "figure": "242 lessons, 234 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -22865,7 +22865,7 @@
    "domain": "T",
    "text": "The teachers' practice: telling learners they can do it and celebrating small wins",
    "state": "partial",
-   "figure": "136 lessons, 145 teachers; a machine's reading, tested on no learner",
+   "figure": "140 lessons, 150 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -22878,7 +22878,7 @@
    "domain": "T",
    "text": "The teachers' practice: a reason to come back: the next lesson, a series, a challenge, a daily routine",
    "state": "partial",
-   "figure": "131 lessons, 138 teachers; a machine's reading, tested on no learner",
+   "figure": "135 lessons, 144 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -22891,7 +22891,7 @@
    "domain": "T",
    "text": "The teachers' practice: many repetitions, loops and follow-along rounds",
    "state": "partial",
-   "figure": "136 lessons, 132 teachers; a machine's reading, tested on no learner",
+   "figure": "142 lessons, 138 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -22904,7 +22904,7 @@
    "domain": "T",
    "text": "The teachers' practice: the learner is dancing something real within the first minutes",
    "state": "partial",
-   "figure": "125 lessons, 124 teachers; a machine's reading, tested on no learner",
+   "figure": "130 lessons, 129 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -22917,7 +22917,7 @@
    "domain": "T",
    "text": "The teachers' practice: counting, or the rhythm spoken or clapped (quick-quick-slow, boom-cha)",
    "state": "partial",
-   "figure": "103 lessons, 108 teachers; a machine's reading, tested on no learner",
+   "figure": "107 lessons, 112 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -22930,7 +22930,7 @@
    "domain": "T",
    "text": "The teachers' practice: feet first, then arms, styling, turns or a partner on top",
    "state": "partial",
-   "figure": "114 lessons, 111 teachers; a machine's reading, tested on no learner",
+   "figure": "117 lessons, 114 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -22943,7 +22943,7 @@
    "domain": "T",
    "text": "The teachers' practice: practice with the music early and often",
    "state": "partial",
-   "figure": "74 lessons, 77 teachers; a machine's reading, tested on no learner",
+   "figure": "75 lessons, 78 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -22956,7 +22956,7 @@
    "domain": "T",
    "text": "The teachers' practice: the common mistake is named and its fix is shown",
    "state": "partial",
-   "figure": "76 lessons, 75 teachers; a machine's reading, tested on no learner",
+   "figure": "77 lessons, 76 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -22969,7 +22969,7 @@
    "domain": "T",
    "text": "The teachers' practice: a harder version, styling or speed for those who are ready",
    "state": "partial",
-   "figure": "70 lessons, 72 teachers; a machine's reading, tested on no learner",
+   "figure": "72 lessons, 74 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -22982,7 +22982,7 @@
    "domain": "T",
    "text": "The teachers' practice: slow first, then faster, then full speed",
    "state": "partial",
-   "figure": "52 lessons, 51 teachers; a machine's reading, tested on no learner",
+   "figure": "54 lessons, 53 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -22995,7 +22995,7 @@
    "domain": "T",
    "text": "The teachers' practice: mistakes are expected; the teacher makes light of them or shows their own",
    "state": "partial",
-   "figure": "54 lessons, 54 teachers; a machine's reading, tested on no learner",
+   "figure": "55 lessons, 55 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -23008,7 +23008,7 @@
    "domain": "T",
    "text": "The teachers' practice: the feeling, bounce, weight and musicality before precision",
    "state": "partial",
-   "figure": "37 lessons, 41 teachers; a machine's reading, tested on no learner",
+   "figure": "38 lessons, 42 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -23021,7 +23021,7 @@
    "domain": "T",
    "text": "The teachers' practice: humour, play and the teacher's own visible joy",
    "state": "partial",
-   "figure": "39 lessons, 39 teachers; a machine's reading, tested on no learner",
+   "figure": "40 lessons, 40 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -23034,7 +23034,7 @@
    "domain": "T",
    "text": "The teachers' practice: a mirrored or back view, so the learner copies without flipping left and right",
    "state": "partial",
-   "figure": "30 lessons, 30 teachers; a machine's reading, tested on no learner",
+   "figure": "32 lessons, 32 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -23073,7 +23073,7 @@
    "domain": "T",
    "text": "The teachers' practice: a recap, homework or a practice routine to take away",
    "state": "partial",
-   "figure": "25 lessons, 27 teachers; a machine's reading, tested on no learner",
+   "figure": "26 lessons, 29 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -23086,7 +23086,7 @@
    "domain": "T",
    "text": "The teachers' practice: an image or comparison instead of anatomy (\"paint the floor with your toe\")",
    "state": "partial",
-   "figure": "19 lessons, 21 teachers; a machine's reading, tested on no learner",
+   "figure": "18 lessons, 20 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -23099,7 +23099,7 @@
    "domain": "T",
    "text": "The teachers' practice: the learner chooses: pause, pick a tempo, pick a variation, own style",
    "state": "partial",
-   "figure": "24 lessons, 25 teachers; a machine's reading, tested on no learner",
+   "figure": "25 lessons, 26 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -23125,7 +23125,7 @@
    "domain": "T",
    "text": "The teachers' practice: the whole step or phrase shown once at speed before it is broken down",
    "state": "partial",
-   "figure": "19 lessons, 19 teachers; a machine's reading, tested on no learner",
+   "figure": "20 lessons, 20 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -23138,7 +23138,7 @@
    "domain": "T",
    "text": "The teachers' practice: why this movement: the intention, the story or the history that makes a dancer move this way, given with its shape",
    "state": "partial",
-   "figure": "7 lessons, 19 teachers; a machine's reading, tested on no learner",
+   "figure": "7 lessons, 20 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -23151,7 +23151,7 @@
    "domain": "T",
    "text": "The teachers' practice: the teacher says out loud what the learner may be feeling (awkward, lost, frustrated) and answers it",
    "state": "partial",
-   "figure": "125 lessons, 135 teachers; a machine's reading, tested on no learner",
+   "figure": "128 lessons, 140 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -23177,7 +23177,7 @@
    "domain": "T",
    "text": "The teachers' practice: the learner is asked to notice: how did that feel, where is your weight, what changed",
    "state": "partial",
-   "figure": "37 lessons, 45 teachers; a machine's reading, tested on no learner",
+   "figure": "38 lessons, 46 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -23268,7 +23268,7 @@
    "domain": "T",
    "text": "The teachers' practice: the teacher shares their own beginnings, struggles or mistakes",
    "state": "partial",
-   "figure": "8 lessons, 11 teachers; a machine's reading, tested on no learner",
+   "figure": "9 lessons, 12 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -23281,7 +23281,7 @@
    "domain": "T",
    "text": "The teachers' practice: the learner is asked to take on the character, the energy or the attitude of the dance or of one of its dancers, not only its shapes",
    "state": "partial",
-   "figure": "1 lessons, 7 teachers; a machine's reading, tested on no learner",
+   "figure": "2 lessons, 8 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -23320,7 +23320,7 @@
    "domain": "T",
    "text": "The teachers' practice: the learner does what was just learned in a changed situation: other music, another direction, from the middle, after a pause or a missed beat",
    "state": "partial",
-   "figure": "7 lessons, 7 teachers; a machine's reading, tested on no learner",
+   "figure": "9 lessons, 9 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -28082,8 +28082,8 @@
    "parent": "T2",
    "domain": "T",
    "text": "The science of learning movement: rapport with a figure on a screen",
-   "state": "nothing",
-   "figure": "0 findings with checked quotes; a machine's reading, tested on no learner",
+   "state": "partial",
+   "figure": "4 findings with checked quotes; a machine's reading, tested on no learner",
    "added": "2026-12-16",
    "bound": {
     "kind": "topic",
@@ -28407,8 +28407,8 @@
    "parent": "T2",
    "domain": "T",
    "text": "The science of learning movement: taking turns with a machine",
-   "state": "nothing",
-   "figure": "no note of it yet",
+   "state": "partial",
+   "figure": "3 findings with checked quotes; a machine's reading, tested on no learner",
    "added": "2026-12-16",
    "bound": {
     "kind": "topic",
@@ -28420,8 +28420,8 @@
    "parent": "T2",
    "domain": "T",
    "text": "The science of learning movement: a figure that stays with a person for months",
-   "state": "nothing",
-   "figure": "no note of it yet",
+   "state": "partial",
+   "figure": "3 findings with checked quotes; a machine's reading, tested on no learner",
    "added": "2026-12-16",
    "bound": {
     "kind": "topic",
@@ -28439,7 +28439,8 @@
     "Changed that day (pull request 94): a subject is judged against itself; a subject about the person is asked a question of its own, written in a sentence; a second index for the field of machines; an index that does not answer writes nothing against a subject; what stood thin under the old question is asked again, these subjects first.",
     "Read by eye the same day, the first five notes written under the new question (atlas_daily 128 (17 December, by hand, 03:28 UTC)): 18 quotes offered and all 18 the sources' own words, on the subject asked; each note says that its findings rest on preprints. Six of the 18 are sentences of the encyclopedia page, and two of those are an example or a sentence out of its place, not a finding.",
     "The first index had not answered since the night before, so all five were read from the second index and the encyclopedia alone; they are read again in a week, with both. What the first index gives for these subjects is still not looked at by eye, and the subjects that only it holds (what dancing does to the body, the mind and sleep) wait for it.",
-    "What a note tells the figure to do is checked by nothing (T2.3)."
+    "What a note tells the figure to do is checked by nothing (T2.3).",
+    "Seen the same morning (atlas_daily 129): with the first index away for a day, the six subjects due were five that only it holds and one that did not stand without it. All six were left, and the night read nothing, while eight subjects that the second index holds stood behind them. Since pull request 96 the night takes four times the subjects it reads, in their order, and stops at the number it asks about."
    ],
    "with": [
     "L12.1",

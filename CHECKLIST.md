@@ -37,7 +37,7 @@ The checklist: every element that BDF and Dance Atlas depend on, as one tree. Ke
 
 | Part of the product | Rests on | Do not work | In part | Work | Questions | Lines by hand under it that nobody examined or where nothing exists |
 | --- | --- | --- | --- | --- | --- | --- |
-| **L0.1** The best teacher | 258 lines | 81 | 169 | 8 | 49 | T2.3, T2.2, T3.8, T3.7, T3.6, T3.4, T6, T6.m2, T6.m1, T12, T11, T14, T15, T16 |
+| **L0.1** The best teacher | 258 lines | 78 | 172 | 8 | 50 | T2.3, T2.2, T3.8, T3.7, T3.6, T3.4, T6, T6.m2, T6.m1, T12, T11, T14, T15, T16 |
 | **L0.2** The widest knowledge | 223 lines | 124 | 79 | 20 | 72 | V3, A8, A11.19, A11.18, A11.17, A11.16, A11.15, A11.14, A11.13, A11.12, A11.11, A11.10, A11.9, A11.8 |
 | **L0.3** Its behaviour fitted to each person | 104 lines | 71 | 29 | 4 | 54 | P2, P2.6, P2.5, P2.4, P2.3, P2.1, P4, P4.5, P4.3, P4.2, P4.1, P8, E5, E5.1 |
 | **L0.4** People want to keep using it | 58 lines | 48 | 8 | 2 | 28 | R1, R1.m1, R5, R5.2, R5.1, R6, K1, R4, R7.1, R8, R9, R10, R10.m1, R11 |
@@ -120,7 +120,7 @@ He is asked only when the work cannot go on without him (O5). What waits is kept
 
 ### Where the night goes
 
-The night feeds 324 lines (counted by the machine and standing at least in part). **29 of them are in the weakest domains** (B, E, K, L, R, F, V, C, W: those where seven lines in ten do not work). In E, L the night feeds nothing.
+The night feeds 327 lines (counted by the machine and standing at least in part). **29 of them are in the weakest domains** (B, E, K, L, R, F, V, C, W: those where seven lines in ten do not work). In E, L the night feeds nothing.
 
 | Domain | Lines | Do not work | Fed by the night | Rose in 30 days |
 | --- | --- | --- | --- | --- |
@@ -139,7 +139,7 @@ The night feeds 324 lines (counted by the machine and standing at least in part)
 | **X** Truth | 110 | 63% | 11 | 6 |
 | **M** The music school | 90 | 57% | 33 | 0 |
 | **A** The library | 89 | 46% | 17 | 0 |
-| **T** The mentor: how dancing is taught | 253 | 30% | 163 | 18 |
+| **T** The mentor: how dancing is taught | 253 | 29% | 166 | 21 |
 | **O** Money and organisation | 47 | 28% | 2 | 0 |
 
 ### The oldest definition beside the newest
@@ -197,9 +197,9 @@ Both ends exist at least in part and nobody wrote what makes the tie hold or why
 ## The picture on 2026-12-17
 
 - **1192 lines**: 513 written by hand, 679 counted by the machine, 0 proposed by the machine and confirmed by a second model. The list grew by 1 since 2026-12-16.
-- **698 do not work, 395 work in part, 99 work.** By state: nightly 68, kept 31, partial 395, unknown 98, nothing 359, paper 87, gap 154.
-- **471 questions nobody has answered** are written on the lines by sessions; 47 more were asked by the machine.
-- **The list works on itself:** 9 nights so far, the last on 2026-12-16; 28 lines gone over, 6 documents read, 15 of the red team's candidates judged; its checker failed the control 1 times. In the last seven days 43 lines moved up, 12 fell back, 248 are new, 14 are gone.
+- **695 do not work, 398 work in part, 99 work.** By state: nightly 68, kept 31, partial 398, unknown 98, nothing 356, paper 87, gap 154.
+- **472 questions nobody has answered** are written on the lines by sessions; 47 more were asked by the machine.
+- **The list works on itself:** 9 nights so far, the last on 2026-12-16; 28 lines gone over, 6 documents read, 15 of the red team's candidates judged; its checker failed the control 1 times. In the last seven days 46 lines moved up, 12 fell back, 248 are new, 14 are gone.
 - **Ties: 942 declared. 12 hold, with what made them hold. 37 do not fit. 893 are open.** In 304 of the open ones a line is ahead of the line it needs. 93 lines written by hand are tied to nothing.
 - **Every line is reached from a line of the launch.** That says which part of the product or which condition of the gate a line serves. It does not say that the tie holds.
 - **750 lines were never gone over by a session**; 0 were gone over more than 30 days ago; 328 are still one line; 99 say nothing of what is not understood.
@@ -228,7 +228,7 @@ Both ends exist at least in part and nobody wrote what makes the tie hold or why
 | **X** Truth | 110 | 57 | 69 (63%) | 37 | 4 | 78 | 0 |
 | **M** The music school | 90 | 25 | 51 (57%) | 37 | 2 | 6 | 0 |
 | **A** The library | 89 | 66 | 41 (46%) | 34 | 14 | 55 | 0 |
-| **T** The mentor: how dancing is taught | 253 | 34 | 77 (30%) | 168 | 8 | 47 | 0 |
+| **T** The mentor: how dancing is taught | 253 | 34 | 74 (29%) | 171 | 8 | 48 | 0 |
 | **O** Money and organisation | 47 | 43 | 13 (28%) | 7 | 27 | 14 | 0 |
 
 ## Where the ties do not fit (37)
@@ -597,6 +597,9 @@ Every other tie is open: 893 of them. A tie is not taken to hold because both of
 
 ## What moved (the newest first)
 
+- 2026-12-17 · **T.topic.a_figure_that_stays_with_a_person_for_months** moved up: nothing → partial. The science of learning movement: a figure that stays with a person for months
+- 2026-12-17 · **T.topic.taking_turns_with_a_machine** moved up: nothing → partial. The science of learning movement: taking turns with a machine
+- 2026-12-17 · **T.topic.rapport_with_a_figure_on_a_screen** moved up: nothing → partial. The science of learning movement: rapport with a figure on a screen
 - 2026-12-17 · **T2.3** is new (by a session). What a note tells the mentor to do is checked against its finding: today a note's quotes are checked and its instructions are not
 - 2026-12-17 · **T2.1** moved up: paper → partial. Every subject of study is asked a question it can answer, of an index that holds its field: the subjects about the person had neither until 17 December
 - 2026-12-17 · **X15.22** moved up: paper → partial. A record is taken for a reading: a subject that had been asked was said to be 'being read', and twelve subjects about the person had a record and not one finding
@@ -654,9 +657,6 @@ Every other tie is open: 893 of them. A tie is not taken to hold because both of
 - 2026-12-16 · **L12.5** is new (by a session). One process does all of it: what excites a person and makes them long to come back is what builds their muscles and their nervous system and makes good moods; then a feeling of community and of sharing with other people; self-confidence and self-love follow from the whole (the owner, 16 December, 12:52)
 - 2026-12-16 · **N.open.47** is new (by what the machine counts). Open work 47: One process, what is new, and the page read in full
 - 2026-12-16 · **N.open.46** is new (by what the machine counts). Open work 46: The choices, and what can be shown for each
-- 2026-12-16 · **N.stage.choices** is new (by what the machine counts). The night's stage: choices
-- 2026-12-16 · **N.rule.19** is new (by what the machine counts). The ledger's rule 19: Every session begins at the vision and the list, read in full, and says by itself what brings the product closer
-- 2026-12-16 · **X.chair.wheelchair_dancer** moved up: nothing → partial. The red team's chair: wheelchair dancer
 
 ## What the watch read outside (14 readings of studies; the newest first)
 
@@ -1276,7 +1276,7 @@ Every person is different: who is dancing, what for, in which body, mind and moo
 
 ### T. The mentor: how dancing is taught
 
-The DNA of BDF: the research into how the best teachers teach, and the conversation it holds. *253 lines: 77 do not work, 168 in part, 8 work; 47 questions.*
+The DNA of BDF: the research into how the best teachers teach, and the conversation it holds. *253 lines: 74 do not work, 171 in part, 8 work; 48 questions.*
 
 - [~] **T1** The crowd wisdom of the best teachers: lessons studied, practices drawn, the mavericks found — *partial*
   - with: R10
@@ -1323,6 +1323,7 @@ The DNA of BDF: the research into how the best teachers teach, and the conversat
     - ? Read by eye the same day, the first five notes written under the new question (atlas_daily 128 (17 December, by hand, 03:28 UTC)): 18 quotes offered and all 18 the sources' own words, on the subject asked; each note says that its findings rest on preprints. Six of the 18 are sentences of the encyclopedia page, and two of those are an example or a sentence out of its place, not a finding.
     - ? The first index had not answered since the night before, so all five were read from the second index and the encyclopedia alone; they are read again in a week, with both. What the first index gives for these subjects is still not looked at by eye, and the subjects that only it holds (what dancing does to the body, the mind and sleep) wait for it.
     - ? What a note tells the figure to do is checked by nothing (T2.3).
+    - ? Seen the same morning (atlas_daily 129): with the first index away for a day, the six subjects due were five that only it holds and one that did not stand without it. All six were left, and the night read nothing, while eight subjects that the second index holds stood behind them. Since pull request 96 the night takes four times the subjects it reads, in their order, and stops at the number it asks about.
     - with: L12.1, L12.4, R5.2, E5.1, F1.7, F8.1.4, X15.22, T2.3, T4
   - [ ] **T2.2** A subject on which nothing stood is looked at, not asked again in the same words a month later — *nothing*
     - ? Seventeen subjects of the older strands stood 'thin' on 17 December, most since November: how a tutor adapts, mentoring, coaching by a machine, learning a dance online among them. For eleven the reader had offered no quote. Each was to be asked again after a month: the same question, the same index, the same search.
@@ -1338,7 +1339,7 @@ The DNA of BDF: the research into how the best teachers teach, and the conversat
   - [ ] **N.hole.J29** One index of papers, of one field; and a subject paid for the night it was away. — *gap*; a named gap of the register (VULNERABILITIES.md, J29)
   - [ ] **N.hole.J30** A subject on which nothing stood is asked again in the same words. — *gap*; a named gap of the register (VULNERABILITIES.md, J30)
   - [ ] **N.hole.J31** What a note tells the mentor to do is checked by nothing. — *gap*; a named gap of the register (VULNERABILITIES.md, J31)
-  - 144 lines counted by the machine (topic): 40 do not work, 104 in part, 0 work. Those that do not: a figure almost human; a figure that stays with a person for months; a first step for a person who does not move; a machine that speaks first; a passion that is good and one that holds; adaptive tutors; answering to another person; bonds with one side only; dance and good mood; dance and how a person sees themselves; dance and sleep; dance and the brain; dance and the muscles; dance and troubles of the mind; dancing and feeling less alone; dancing together and pain; how a figure moves when it talks; how a talk with a machine is begun; human tutoring; learning in the first language; life skills that transfer; mentoring; movement direction; moving in a heavy body; moving in place of a screen that holds; music with a part left out; non dancers learning to move; one habit opens the door to others; online dance learning; peer tutoring of movement; rapport with a figure on a screen; reading a feeling from a voice; self compassion; speaking without pressure; taking turns with a machine; teacher enthusiasm; the smallest reactions; virtual coaches; what keeps people from dancing; when moving itself becomes a compulsion.
+  - 144 lines counted by the machine (topic): 37 do not work, 107 in part, 0 work. Those that do not: a figure almost human; a first step for a person who does not move; a machine that speaks first; a passion that is good and one that holds; adaptive tutors; answering to another person; bonds with one side only; dance and good mood; dance and how a person sees themselves; dance and sleep; dance and the brain; dance and the muscles; dance and troubles of the mind; dancing and feeling less alone; dancing together and pain; how a figure moves when it talks; how a talk with a machine is begun; human tutoring; learning in the first language; life skills that transfer; mentoring; movement direction; moving in a heavy body; moving in place of a screen that holds; music with a part left out; non dancers learning to move; one habit opens the door to others; online dance learning; peer tutoring of movement; reading a feeling from a voice; self compassion; speaking without pressure; teacher enthusiasm; the smallest reactions; virtual coaches; what keeps people from dancing; when moving itself becomes a compulsion.
 - [ ] **T20** Dancing taught as a universal language (17 November) — *paper*
   - with: V3
 - [ ] **T21** Ease and openness to learning: what puts a person at ease before the first step; learning joined with movement; a side of study and a side of company (the owner, 21 November) — *unknown*

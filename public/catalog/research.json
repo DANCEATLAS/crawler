@@ -3,17 +3,17 @@
  "what_this_is": "The reading list of the mentor's study. A finding is shown only when the words quoted for it were found in the source. Most studies are about learning movement in general, not dance. Read by a machine, not yet checked by a person.",
  "counts": {
   "topics": 144,
-  "read": 100,
+  "read": 103,
   "next": 6,
-  "waiting": 18,
-  "thin": 20,
+  "waiting": 16,
+  "thin": 19,
   "no_sources": 0,
   "unanswered": 0,
   "owner_topics": 78,
-  "owner_read": 41,
+  "owner_read": 44,
   "papers": 64,
   "papers_shown": 64,
-  "findings_checked": 472,
+  "findings_checked": 482,
   "searches": 58,
   "searches_asked": 36
  },
@@ -2266,31 +2266,169 @@
     {
      "key": "taking_turns_with_a_machine",
      "name": "taking turns with a machine",
-     "state": "waiting",
+     "state": "read",
      "tags": [
       "checks_in",
       "moment_of_presence"
+     ],
+     "on": "2026-12-17",
+     "principle": "Turn-taking relies on structured transitions, timing, and backchannels to keep conversations flowing with minimal gaps and overlaps.",
+     "when_it_does_not_apply": "Some sources are preprints that have not been reviewed by other researchers.",
+     "findings": [
+      {
+       "finding": "Turn-taking structure is governed by rules that minimize gaps and overlap at transition relevance places.",
+       "quote": "Once a TRP is reached, the following rules are applied in order: The current speaker selects the next speaker and transfers the turn to them; or One of the non-speakers self-selects, with the first person to speak claiming the next turn; or No one self-selects, and the current speaker continues until the next TRP or th",
+       "source": "https://en.wikipedia.org/wiki/Turn-taking"
+      },
+      {
+       "finding": "Spoken dialogues frequently include backchannels and laughter which influence conversation fluidity.",
+       "quote": "Spoken dialogues have several unique characteristics: they frequently include backchannels and laughter, and the smoothness of turn-taking significantly influences the fluidity of conversation.",
+       "source": "https://arxiv.org/abs/2310.01088"
+      },
+      {
+       "finding": "Full-duplex spoken dialogue systems achieve smooth turn-taking through user state detection, backchannel selection, and barge-in detection.",
+       "quote": "We use the concept of full-duplex in telecommunication to demonstrate what a human-like interactive experience should be and how to achieve smooth turn-taking through three subtasks: user state detection, backchannel selection, and barge-in detection.",
+       "source": "https://arxiv.org/abs/2205.15060"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Turn-taking",
+       "title": "Turn-taking",
+       "authors": "Wikipedia contributors",
+       "journal": "Wikipedia"
+      },
+      {
+       "url": "https://arxiv.org/abs/2310.01088",
+       "title": "Towards human-like spoken dialogue generation between AI agents from written dialogue",
+       "authors": "Kentaro Mitsui, Yukiya Hono, Kei Sawada",
+       "year": "2023",
+       "journal": "arXiv (a preprint: not reviewed)"
+      },
+      {
+       "url": "https://arxiv.org/abs/2205.15060",
+       "title": "Duplex Conversation: Towards Human-like Interaction in Spoken Dialogue Systems",
+       "authors": "Ting-En Lin, Yuchuan Wu, Fei Huang, Luo Si, Jian Sun, Yongbin Li",
+       "year": "2022",
+       "journal": "arXiv (a preprint: not reviewed)"
+      }
      ]
     },
     {
      "key": "a_figure_that_stays_with_a_person_for_months",
      "name": "a figure that stays with a person for months",
-     "state": "waiting",
+     "state": "read",
      "tags": [
       "reason_to_return",
       "long_road",
       "checks_in"
+     ],
+     "on": "2026-12-17",
+     "principle": "Longitudinal agent interactions show that referencing past conversations increases engagement and perceived intelligence, though verbatim recall can trigger privacy concerns, and initial novelty wears off unless supported by trust, adaptability, and balance of efficiency with deep retention.",
+     "when_it_does_not_apply": "The referenced studies are preprints that have not been reviewed by other researchers.",
+     "findings": [
+      {
+       "finding": "In a three-week study with 169 participants, chatbots that referenced previous conversations either verbatim or through paraphrases were perceived as more intelligent and engaging, but verbatim referencing also raised privacy concerns.",
+       "quote": "Participants perceived Verbatim and Paraphrase chatbots as more intelligent and engaging. However, the Verbatim chatbot also raised privacy concerns with participants.",
+       "source": "https://arxiv.org/abs/2308.04879"
+      },
+      {
+       "finding": "In a study of 92 participants examining learning over time, instant-answer LLM-based chatbots outperformed books in immediate conceptual understanding while avoiding feared long-term knowledge inferiority.",
+       "quote": "while LLM-based chatbots and search engines validated perceived benefits on learning efficiency by outperforming book-based search in immediate conceptual understanding, they did not result in a long-term inferiority as feared.",
+       "source": "https://arxiv.org/abs/2410.01396"
+      },
+      {
+       "finding": "Field research with a robo-barista highlights that maintaining engagement and usefulness beyond initial adoption and the novelty effect depends heavily on perceived trust and prior attitudes.",
+       "quote": "Studying Human-Robot Interaction over time can provide insights into what really happens when a robot becomes part of people's everyday lives. 'In the Wild' studies inform the design of social robots, such as for the service industry, to enable them to remain engaging and useful beyond the novelty effect and initial ad",
+       "source": "https://arxiv.org/abs/2309.02942"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://arxiv.org/abs/2308.04879",
+       "title": "Comparing How a Chatbot References User Utterances from Previous Chatting Sessions: An Investigation of Users' Privacy Concerns and Perceptions",
+       "authors": "Samuel Rhys Cox, Yi-Chieh Lee, Wei Tsang Ooi",
+       "year": "2023",
+       "journal": "arXiv (a preprint: not reviewed)"
+      },
+      {
+       "url": "https://arxiv.org/abs/2410.01396",
+       "title": "Easy Come, Easy Go? Examining the Perceptions and Learning Effects of LLM-based Chatbot in the Context of Search-as-Learning",
+       "authors": "Yeonsun Yang, Ahyeon Shin, Mincheol Kang, Jiheon Kang, Xu Wang, Jean Y. Song",
+       "year": "2024",
+       "journal": "arXiv (a preprint: not reviewed)"
+      },
+      {
+       "url": "https://arxiv.org/abs/2309.02942",
+       "title": "Feeding the Coffee Habit: A Longitudinal Study of a Robo-Barista",
+       "authors": "Mei Yii Lim, David A. Robb, Bruce W. Wilson, Helen Hastie",
+       "year": "2023",
+       "journal": "arXiv (a preprint: not reviewed)"
+      }
      ]
     },
     {
      "key": "rapport_with_a_figure_on_a_screen",
      "name": "rapport with a figure on a screen",
-     "state": "thin",
+     "state": "read",
      "tags": [
       "checks_in",
       "social_connection"
      ],
-     "on": "2026-12-16"
+     "on": "2026-12-17",
+     "principle": "Trust and rapport with a virtual human are built through rich face-to-face communication, small talk, an extraverted personality, and emotional responsiveness to the user's voice, though an embodied presence can also increase user anxiety.",
+     "when_it_does_not_apply": "Findings from Baihaqi et al. (2024), Hackney et al. (2026), and Jeong et al. (2026) are based on preprints that have not been reviewed by other researchers.",
+     "findings": [
+      {
+       "finding": "Rickenberg and Reeves found that an embodied agent on a website increased user trust but also raised anxiety and affected performance as if watched by a real human.",
+       "quote": "Rickenberg and Reeves found that the presence of an embodied agent on a website increased the level of user trust in that website, but also increased users' anxiety and affected their performance, as if they were being watched by a real human.",
+       "source": "https://en.wikipedia.org/wiki/Embodied_agent"
+      },
+      {
+       "finding": "Using free-form prompts for rapport-building strategies through small talk performed best in subjective user scores during first meetings.",
+       "quote": "This study aims to establish human-agent rapport through small talk by using a rapport-building strategy. We implemented this strategy for the virtual agents based on dialogue strategies by prompting a large language model (LLM).",
+       "source": "https://arxiv.org/abs/2406.09839"
+      },
+      {
+       "finding": "Virtual agents generated with extraverted human voices were deemed to be more likeable by users.",
+       "quote": "We found that extraverted agents were deemed to be more likeable by users, and that there was no significant effect of user-agent synchrony on user perceptions of the agent.",
+       "source": "https://arxiv.org/abs/2610.05606"
+      },
+      {
+       "finding": "In a VR study with 30 participants, integrating prosody-derived emotional context into agents improved rapport, naturalness, and engagement, with 93.3% of participants preferring the emotion-aware agent.",
+       "quote": "Results from a within-subjects VR study (N=30) show significant improvements in dialogue quality, naturalness, engagement, rapport, and human-likeness, with 93.3% of participants preferring the emotion-aware agent.",
+       "source": "https://arxiv.org/abs/2603.09324"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Embodied_agent",
+       "title": "Embodied agent",
+       "authors": "Wikipedia contributors",
+       "journal": "Wikipedia"
+      },
+      {
+       "url": "https://arxiv.org/abs/2406.09839",
+       "title": "Rapport-Driven Virtual Agent: Rapport Building Dialogue Strategy for Improving User Experience at First Meeting",
+       "authors": "Muhammad Yeza Baihaqi, Angel García Contreras, Seiya Kawano, Koichiro Yoshino",
+       "year": "2024",
+       "journal": "arXiv (a preprint: not reviewed)"
+      },
+      {
+       "url": "https://arxiv.org/abs/2610.05606",
+       "title": "Exploring the Effects of Personality in Human-Agent Interactions: A Study on User-Agent Synchrony with Human-based Vocalics",
+       "authors": "Kai Alexander Hackney, Jhonathan Sora-Cardenas, Aibek Musaev, Pedro Guillermo Feijóo-García",
+       "year": "2026",
+       "journal": "arXiv (a preprint: not reviewed)"
+      },
+      {
+       "url": "https://arxiv.org/abs/2603.09324",
+       "title": "Reading the Mood Behind Words: Integrating Prosody-Derived Emotional Context into Socially Responsive VR Agents",
+       "authors": "SangYeop Jeong, Yeongseo Na, Seung Gyu Jeong, Jin-Woo Jeong, Seong-Eun Kim",
+       "year": "2026",
+       "journal": "arXiv (a preprint: not reviewed)"
+      }
+     ]
     },
     {
      "key": "how_a_figure_moves_when_it_talks",
@@ -8470,6 +8608,6 @@
    ]
   }
  ],
- "fingerprint": "efdf6ff641e42b3b",
+ "fingerprint": "3f462be6ad318f44",
  "updated": "2026-12-17"
 }
