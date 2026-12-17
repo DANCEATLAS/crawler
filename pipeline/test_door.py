@@ -295,6 +295,14 @@ class Door(unittest.TestCase):
             door.run(self.root, DAY2)
             r = read(self.root, "research.json")
             door.run(self.root, DAY2 + dt.timedelta(days=1))   # nothing was read in between
+        # what a note about the person tells the figure to do is checked by nothing yet: the reading list does not show it (17 December 2026)
+        self.assertEqual((door.library(self.root, DAY2) is not None, teaching.PERSON_TOPICS[0] in teaching.FIRST_TOPICS), (True, True))
+        about = os.path.join(self.root, "pedagogy", "science", teaching.PERSON_TOPICS[0] + ".json")
+        with open(about, "w", encoding="utf-8") as f:
+            json.dump(dict(note, key=teaching.PERSON_TOPICS[0]), f)
+        shown = [t for g in door.library(self.root, DAY2)["groups"] for t in g["topics"] if t["key"] in (teaching.PERSON_TOPICS[0], ease[0])]
+        self.assertEqual(sorted((t["key"] == ease[0], "for_the_teacher" in t, "principle" in t) for t in shown), [(False, False, True), (True, True, True)])
+        os.remove(about)
         self.assertEqual(r["contract"], "da_research_v1")
         c = r["counts"]
         self.assertEqual((c["topics"], c["read"], c["unanswered"], c["next"], c["owner_topics"], c["owner_read"], c["papers"], c["findings_checked"]), (len(teaching.SCIENCE), 1, 1, 3, sum(len(keys) for _, _, keys in teaching.STRANDS), 1, 1, 2))

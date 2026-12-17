@@ -268,6 +268,10 @@ class Studies(Base):
         rec = W.run(root, llm, down, also_down)
         self.assertEqual((rec["errors"], rec["counters"]["the_index_of_studies_did_not_answer"], llm.asked, self.read(root, "pipeline_state", "watch.json")["studies"].get("turn")), ([], 1, [], None))
         self.assertNotIn("ebi.ac.uk", json.dumps(rec))
+        # an index that answers with a page of markup said nothing worth keeping: the record keeps the code only
+        page = HttpError(500, '<!doctype html> <html lang="en"> <head> <script> // Detect if JS is on </script>', "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=x")
+        self.assertEqual((W.what_it_said(page), W.what_it_said(HttpError(503, '{"errMsg": "Search service is temporarily unavailable"}', "https://example.org"))),
+                         ("500", '503 {"errMsg": "Search service is temporarily unavailable"}'))
         # a subject whose field is not in the second index never asks it
         llm, root, second.asked = Models(nothing), self.root(**{"pipeline_state/watch.json": {"studies": {"turn": 1}}}), []
         W.run(root, llm, index_of(study(1)), second)

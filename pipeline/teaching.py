@@ -1393,7 +1393,13 @@ def fuse(teachers, methods, notes, family_of=None, today=None):
     score = {t["key"]: t["score"] for t in teachers}
     keys = sorted({m["teacher_key"] for m in oks}, key=lambda k: (-score.get(k, 0), k))
     top = set(keys[:len(keys) // 3]) if len(keys) >= 6 else set()   # the best-ranked third, once there are enough to compare
-    sci = [n for n in notes.values() if n.get("status") == "ok"]
+    # What a note about the person tells the figure to do is the reader's own step from a finding, and nothing checks that step. Read by eye on
+    # 17 December 2026 in the first five such notes (atlas_daily 128): the quotes were the sources' own words and on the subject; one instruction
+    # told the figure to stay with a person in distress and not to send them to others, where its source only described that some machines do
+    # the one and some the other. So a note's principle and its findings are joined, and what it tells the figure to do stays in the note
+    # itself, a lead for a session, until something checks an instruction against its finding (the list, T2.3).
+    held = lambda n: dict(n, for_the_teacher=[], instructions_held=len(n.get("for_the_teacher") or [])) if n.get("key") in PERSON_TOPICS else n
+    sci = [held(n) for n in notes.values() if n.get("status") == "ok"]
     cites = lambda n: max([int(s.get("cited_by") or 0) for s in n.get("sources") or []] or [0])
     practices = []
     for tag, meaning in PRACTICES.items():
@@ -1501,7 +1507,8 @@ def fuse(teachers, methods, notes, family_of=None, today=None):
     week = [m for m in oks if _days_since(m.get("analysed_at"), today) < 7]
     note_out = lambda n: {"key": n["key"], "topic": n.get("topic"), "tags": n.get("tags"), "principle": n.get("principle"), "findings": n.get("findings"),
                           "for_the_teacher": n.get("for_the_teacher"), "when_it_does_not_apply": n.get("when_it_does_not_apply"), "cited_by": cites(n),
-                          "sources": [{k: s.get(k) for k in ("url", "title", "authors", "year", "journal")} for s in n.get("sources") or []]}
+                          "sources": [{k: s.get(k) for k in ("url", "title", "authors", "year", "journal")} for s in n.get("sources") or []],
+                          **({"instructions_held": n["instructions_held"]} if n.get("instructions_held") else {})}
     topics = sorted((n for n in sci if not n["key"].startswith("paper-")), key=lambda n: n["key"])
     papers = sorted((n for n in sci if n["key"].startswith("paper-")), key=lambda n: (-cites(n), n["key"]))
     return {"contract": "da_bdf_teaching_v1", "generated_at": now_iso(),
