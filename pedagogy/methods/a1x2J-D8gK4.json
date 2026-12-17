@@ -6,7 +6,7 @@
  "teacher": "Anna McNulty",
  "teacher_key": "anna-mcnulty",
  "teacher_score": 52.7,
- "analysed_at": "2026-11-23T02:57:43Z",
+ "analysed_at": "2026-12-17T03:55:57Z",
  "url": "https://www.youtube.com/watch?v=a1x2J-D8gK4",
  "comments_read": 60,
  "schema": 3,
@@ -17,121 +17,95 @@
   "human_verified": false
  },
  "method": {
-  "teacher_system": "The teacher introduces a balance and weight transfer routine with an optional 2-week challenge. She demonstrates various static holds and core exercises, providing modifications such as using a wall for support or lowering to knees. She concludes by celebrating completion and offering a stretch routine recommendation.",
-  "signature": "Using a split-screen layout throughout most of the routine to simultaneously show both the full-body movement and a modified version using a wall for support.",
+  "teacher_system": "The teacher guides the learner through a series of static balance holds, followed by dynamic toe raises to build calf strength. She then transitions into core-strengthening exercises to support overall stability. Each movement is presented as a follow-along routine with clear, timed intervals.",
+  "signature": "The teacher uses a split-screen format to show both the full-body exercise and a modified version using a wall for support simultaneously.",
   "screen": {
    "views": [
     "front",
     "split_screen"
    ],
    "on_screen": [
-    "timer_or_progress",
-    "captions"
+    "timer_or_progress"
    ],
-   "editing": []
+   "editing": [
+    "speed_labels"
+   ]
   },
   "practices": [
    {
     "tag": "repetition",
     "t": "0:25",
-    "what": "Stand on one leg with the other leg extended out for 20 seconds."
+    "what": "The teacher leads a 20-second static balance hold on one leg."
    },
    {
     "tag": "repetition",
-    "t": "0:47",
-    "what": "Hold the same single-leg stance with eyes closed for 10 seconds."
+    "t": "0:46",
+    "what": "The teacher repeats the balance hold with eyes closed to increase difficulty."
    },
    {
     "tag": "repetition",
-    "t": "1:00",
-    "what": "Pull the leg up into a high heel stretch and hold."
+    "t": "1:34",
+    "what": "The teacher leads a 20-second scale position hold."
    },
    {
     "tag": "repetition",
-    "t": "1:36",
-    "what": "Hold a scale position balance for 20 seconds."
+    "t": "3:34",
+    "what": "The teacher leads 20 toe raises to strengthen calves and ankles."
    },
    {
     "tag": "repetition",
-    "t": "2:11",
-    "what": "Repeat the balance sequence on the opposite leg."
-   },
-   {
-    "tag": "repetition",
-    "t": "3:44",
-    "what": "Perform 20 calf raises on both feet."
-   },
-   {
-    "tag": "repetition",
-    "t": "4:47",
-    "what": "Perform single-leg toe rises."
-   },
-   {
-    "tag": "repetition",
-    "t": "5:47",
-    "what": "Hold a high plank position for 30 seconds."
+    "t": "5:46",
+    "what": "The teacher leads a 30-second high plank hold."
    },
    {
     "tag": "repetition",
     "t": "6:17",
-    "what": "Hold a low plank on elbows for 30 seconds."
+    "what": "The teacher leads a 30-second low plank hold."
    },
    {
     "tag": "repetition",
-    "t": "6:51",
-    "what": "Hold a side plank on the elbow."
+    "t": "6:50",
+    "what": "The teacher leads a 30-second side plank hold."
    },
    {
     "tag": "repetition",
-    "t": "8:06",
-    "what": "Hold boat pose, progressing into a hollow body hold."
+    "t": "8:04",
+    "what": "The teacher leads a 30-second boat pose hold."
    }
   ],
   "adaptations": [
    {
-    "t": "0:27",
-    "difficulty": "Finding single-leg balance difficult without support",
-    "adjustment": "Hold on to a wall or an object for support",
+    "t": "0:29",
+    "difficulty": "Balancing on one leg",
+    "adjustment": "Hold onto a wall or object for support",
     "kind": "easier"
    },
    {
-    "t": "2:43",
-    "difficulty": "Not being able to lift the leg super high",
-    "adjustment": "It is totally fine if you cannot lift your leg high; it will still help improve balance",
-    "kind": "easier"
-   },
-   {
-    "t": "4:27",
-    "difficulty": "Falling off toes during calf raises",
-    "adjustment": "It is totally okay if you fall off your toes, just get right back up",
-    "kind": "mindset"
-   },
-   {
-    "t": "5:47",
-    "difficulty": "Holding a high plank for the full duration",
-    "adjustment": "Start by doing it on your knees",
+    "t": "5:52",
+    "difficulty": "Holding a high plank",
+    "adjustment": "Perform the plank on your knees",
     "kind": "easier"
    },
    {
     "t": "6:54",
-    "difficulty": "Side plank being too challenging",
-    "adjustment": "Go down onto your knees",
+    "difficulty": "Holding a side plank",
+    "adjustment": "Perform the side plank on your knees",
     "kind": "easier"
    },
    {
     "t": "8:10",
-    "difficulty": "Holding boat pose with straight legs",
-    "adjustment": "Do this with your legs bent",
+    "difficulty": "Holding boat pose",
+    "adjustment": "Perform the pose with legs bent",
     "kind": "easier"
    }
   ],
   "entry_points": [
-   "feet_first"
+   "feel_first"
   ],
   "pace": {
    "talk_vs_move": "mostly_move",
    "seconds_before_first_movement": 25,
-   "pieces_taught": 6
+   "pieces_taught": 8
   },
   "mentor": {
    "voice": [
@@ -139,16 +113,23 @@
     "gentle",
     "energetic",
     "patient",
-    "direct"
+    "direct",
+    "precise"
    ],
    "beliefs": [
     {
      "t": "0:11",
-     "belief": "Permanent results require staying consistent, which is why daily practice for at least two weeks is required.",
+     "belief": "Consistency is the key to seeing permanent results.",
      "about": "how_people_learn"
     }
    ],
-   "feelings": [],
+   "feelings": [
+    {
+     "t": "4:27",
+     "feeling": "frustrated",
+     "response": "The teacher normalizes falling by saying it is totally okay and encourages the learner to get right back up."
+    }
+   ],
    "moments": [
     {
      "t": "0:00",
@@ -180,53 +161,43 @@
   "learner_voice": {
    "struggles": [
     {
-     "theme": "Struggling with balance during poses and leg holds",
-     "tag": "other",
-     "count": 7
-    },
-    {
-     "theme": "Feeling shaky and unstable on the first days",
+     "theme": "shaking while balancing",
      "tag": "other",
      "count": 2
     },
     {
-     "theme": "Tight flexibility and inability to touch toes initially",
+     "theme": "difficulty balancing in specific poses",
      "tag": "other",
-     "count": 3
+     "count": 4
     }
    ],
    "clicked": [
     {
-     "theme": "Realizing calf strength helps with balance",
+     "theme": "improving balance and flexibility",
      "tag": "other",
-     "count": 2
-    },
-    {
-     "theme": "Tip to look straight ahead instead of at the floor",
-     "tag": "other",
-     "count": 1
+     "count": 6
     }
    ],
    "requests": [
     {
-     "theme": "Asking if there is a 2-week challenge to follow",
+     "theme": "more flexibility and balance routines",
      "tag": "other",
-     "count": 2
+     "count": 3
     }
    ],
    "meant": [
     {
-     "theme": "Excitement and motivation to improve flexibility and balance for dance and gymnastics",
+     "theme": "feeling motivated and inspired",
      "tag": "other",
-     "count": 15
+     "count": 5
     }
    ]
   },
-  "limits": "Audio and visual content were clear; no specific off-screen context required."
+  "limits": "The video does not provide specific anatomical cues for muscle engagement beyond general core and calf strength."
  },
  "kind": "lesson",
  "status": "ok",
- "attempts": 1,
+ "attempts": 2,
  "mentor_look": {
   "at": "2026-11-23T03:00:12Z",
   "attempts": 1,

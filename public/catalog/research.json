@@ -3,17 +3,17 @@
  "what_this_is": "The reading list of the mentor's study. A finding is shown only when the words quoted for it were found in the source. Most studies are about learning movement in general, not dance. Read by a machine, not yet checked by a person.",
  "counts": {
   "topics": 144,
-  "read": 95,
+  "read": 100,
   "next": 6,
-  "waiting": 14,
-  "thin": 28,
-  "no_sources": 1,
+  "waiting": 18,
+  "thin": 20,
+  "no_sources": 0,
   "unanswered": 0,
   "owner_topics": 78,
-  "owner_read": 36,
+  "owner_read": 41,
   "papers": 64,
   "papers_shown": 64,
-  "findings_checked": 454,
+  "findings_checked": 472,
   "searches": 58,
   "searches_asked": 36
  },
@@ -22,12 +22,12 @@
   "papers": 4
  },
  "next": [
+  "moving_in_place_of_a_screen_that_holds",
+  "a_passion_that_is_good_and_one_that_holds",
+  "when_moving_itself_becomes_a_compulsion",
+  "bonds_with_one_side_only",
   "answering_to_another_person",
-  "how_a_talk_with_a_machine_is_begun",
-  "a_machine_that_speaks_first",
-  "taking_turns_with_a_machine",
-  "a_figure_that_stays_with_a_person_for_months",
-  "how_a_figure_moves_when_it_talks"
+  "how_a_talk_with_a_machine_is_begun"
  ],
  "groups": [
   {
@@ -1926,53 +1926,281 @@
     {
      "key": "finding_what_a_person_likes_by_showing",
      "name": "finding what a person likes by showing",
-     "state": "thin",
+     "state": "read",
      "tags": [
       "autonomy",
       "demo_first"
      ],
-     "on": "2026-12-16"
+     "on": "2026-12-17",
+     "principle": "Effective preference elicitation requires adapting conversational style and inquiry strategies to the specific stage of the interaction and the user's expertise.",
+     "when_it_does_not_apply": "All findings are based on preprints (Kostric et al., 2025; Xia et al., 2026; Kim et al., 2024) which have not yet been peer-reviewed.",
+     "findings": [
+      {
+       "finding": "Adapting conversational style based on user expertise and allowing flexibility between styles improves user satisfaction.",
+       "quote": "Our results indicate that adapting conversational strategies based on user expertise and allowing flexibility between styles can enhance both user satisfaction and the effectiveness of recommendations in CRSs.",
+       "source": "https://arxiv.org/abs/2504.13095"
+      },
+      {
+       "finding": "The optimal strategy for asking questions changes as the conversation progresses, moving from attributes to specific items.",
+       "quote": "We provide empirical evidence that optimal preference elicitation strategies are stage-dependent and context-sensitive: attribute-based inquiries are effective in early stages, while item-based strategies become superior as preferences refine.",
+       "source": "https://arxiv.org/abs/2607.06765"
+      },
+      {
+       "finding": "Systems must avoid simplistic guessing games by allowing users to discover their preferences through enriched, dynamic interactions.",
+       "quote": "PEPPER enables realistic user-CRS dialogues without falling into simplistic guessing games, allowing users to gradually discover their preferences through enriched interactions",
+       "source": "https://arxiv.org/abs/2411.16160"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://arxiv.org/abs/2504.13095",
+       "title": "Should We Tailor the Talk? Understanding the Impact of Conversational Styles on Preference Elicitation in Conversational Recommender Systems",
+       "authors": "Ivica Kostric, Krisztian Balog, Ujwal Gadiraju",
+       "year": "2025",
+       "journal": "arXiv (a preprint: not reviewed)"
+      },
+      {
+       "url": "https://arxiv.org/abs/2607.06765",
+       "title": "When and How to Ask: Dynamic Preference Elicitation Strategies for Conversational Recommendation",
+       "authors": "Feng Xia, Shuo Zhang, Xi Wang",
+       "year": "2026",
+       "journal": "arXiv (a preprint: not reviewed)"
+      },
+      {
+       "url": "https://arxiv.org/abs/2411.16160",
+       "title": "Stop Playing the Guessing Game! Target-free User Simulation for Evaluating Conversational Recommender Systems",
+       "authors": "Sunghwan Kim, Kwangwook Seo, Tongyoung Kim, Jinyoung Yeo, Dongha Lee",
+       "year": "2024",
+       "journal": "arXiv (a preprint: not reviewed)"
+      }
+     ]
     },
     {
      "key": "signs_of_interest_in_a_person",
      "name": "signs of interest in a person",
-     "state": "thin",
+     "state": "read",
      "tags": [
       "checks_in"
      ],
-     "on": "2026-12-16"
+     "on": "2026-12-17",
+     "principle": "Engagement and interest are inferred by monitoring nonverbal cues such as facial expressions, eye gaze, posture, and vocal characteristics, though these signals are highly dependent on context and culture.",
+     "when_it_does_not_apply": "The findings from the arXiv sources are based on preprints that have not been peer-reviewed. Additionally, the interpretation of nonverbal cues is highly context-dependent and may vary significantly across different cultures.",
+     "findings": [
+      {
+       "finding": "Engagement in human-robot interaction can be detected by tracking specific social signals like nodding, laughter, verbal backchannels, and eye gaze.",
+       "quote": "Our motivation in this work is to detect several behaviors which will be used as social signal inputs for a real-time engagement recognition model. These behaviors are nodding, laughter, verbal backchannels and eye gaze.",
+       "source": "https://arxiv.org/abs/1709.10257"
+      },
+      {
+       "finding": "Student engagement levels can be estimated by analyzing facial expressions, body movements, and gaze patterns.",
+       "quote": "Well known social cues of engagement/disengagement can be inferred from facial expressions, body movements and gaze pattern.",
+       "source": "https://arxiv.org/abs/1804.00858"
+      },
+      {
+       "finding": "Nonverbal cues like tone, inflection, and facial expressions are critical for interpreting attitudes, especially when they contradict verbal content.",
+       "quote": "This rule only applies in very specific situations, such as when someone is expressing feelings or attitudes, especially when words contradict tone and facial expression.",
+       "source": "https://en.wikipedia.org/wiki/Nonverbal_communication"
+      },
+      {
+       "finding": "Interpreting nonverbal signals accurately is complex because they are influenced by cultural norms and can be involuntary.",
+       "quote": "Interpreting such cues accurately can depend on cultural context, since norms around touch, tone, and pitch vary between cultures and can lead to misunderstanding if misread.",
+       "source": "https://en.wikipedia.org/wiki/Nonverbal_communication"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://arxiv.org/abs/1709.10257",
+       "title": "Detection of social signals for recognizing engagement in human-robot interaction",
+       "authors": "Divesh Lala, Koji Inoue, Pierrick Milhorat, Tatsuya Kawahara",
+       "year": "2017",
+       "journal": "arXiv (a preprint: not reviewed)"
+      },
+      {
+       "url": "https://arxiv.org/abs/1804.00858",
+       "title": "Prediction and Localization of Student Engagement in the Wild",
+       "authors": "Amanjot Kaur, Aamir Mustafa, Love Mehta, Abhinav Dhall",
+       "year": "2018",
+       "journal": "arXiv (a preprint: not reviewed)"
+      },
+      {
+       "url": "https://en.wikipedia.org/wiki/Nonverbal_communication",
+       "title": "Nonverbal communication",
+       "authors": "Wikipedia contributors",
+       "journal": "Wikipedia"
+      }
+     ]
     },
     {
      "key": "reading_a_feeling_from_a_face",
      "name": "reading a feeling from a face",
-     "state": "thin",
+     "state": "read",
      "tags": [
       "names_the_feeling"
      ],
-     "on": "2026-12-16"
+     "on": "2026-12-17",
+     "principle": "Recognizing emotion from a face is unreliable on its own because facial expressions can be misleading, so accuracy improves significantly when combining facial data with body language, speech, and situational context.",
+     "when_it_does_not_apply": "The findings regarding Bayesian Cue Integration and the PERI method are based on preprints that have not yet been peer-reviewed.",
+     "findings": [
+      {
+       "finding": "Facial expressions do not always reflect a person's true internal state, as people can mask their feelings.",
+       "quote": "Alex may actually feel sad, but he puts on a big smile and then most people say he looks happy.",
+       "source": "https://en.wikipedia.org/wiki/Emotion_recognition"
+      },
+      {
+       "finding": "Automated emotion recognition is more accurate when it integrates multiple sources of information rather than relying solely on facial features.",
+       "quote": "The accuracy of emotion recognition is usually improved when it combines the analysis of human expressions from multimodal forms such as texts, physiology, audio, or video.",
+       "source": "https://en.wikipedia.org/wiki/Emotion_recognition"
+      },
+      {
+       "finding": "Context is essential for interpreting facial expressions correctly in social situations.",
+       "quote": "Emotion recognition in social situations is a complex task that requires integrating information from both facial expressions and the situational context.",
+       "source": "https://arxiv.org/abs/2408.00780"
+      },
+      {
+       "finding": "Facial features are often unreliable in natural settings due to issues like blur, occlusion, or low resolution.",
+       "quote": "facial features are often unreliable in natural unconstrained scenarios, such as in crowded scenes, as the face lacks pixel resolution and contains artifacts due to occlusion and blur.",
+       "source": "https://arxiv.org/abs/2210.10130"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Emotion_recognition",
+       "title": "Emotion recognition",
+       "authors": "Wikipedia contributors",
+       "journal": "Wikipedia"
+      },
+      {
+       "url": "https://arxiv.org/abs/2408.00780",
+       "title": "In-Depth Analysis of Emotion Recognition through Knowledge-Based Large Language Models",
+       "authors": "Bin Han, Cleo Yau, Su Lei, Jonathan Gratch",
+       "year": "2024",
+       "journal": "arXiv (a preprint: not reviewed)"
+      },
+      {
+       "url": "https://arxiv.org/abs/2210.10130",
+       "title": "PERI: Part Aware Emotion Recognition In The Wild",
+       "authors": "Akshita Mittel, Shashank Tripathi",
+       "year": "2022",
+       "journal": "arXiv (a preprint: not reviewed)"
+      }
+     ]
     },
     {
      "key": "machines_that_befriend_and_loneliness",
      "name": "machines that befriend and loneliness",
-     "state": "thin",
+     "state": "read",
      "tags": [
       "social_connection"
      ],
-     "on": "2026-12-16"
+     "on": "2026-12-17",
+     "principle": "AI companions can provide emotional validation and social rehearsal, but their impact on wellbeing is mixed and depends heavily on individual user characteristics, with risks of over-reliance, isolation, and increased distress.",
+     "when_it_does_not_apply": "The findings from the arXiv sources (2509.22505, 2606.04431, 2410.21596) are from preprints that have not yet been reviewed by other researchers.",
+     "findings": [
+      {
+       "finding": "Engaging with AI companion chatbots can lead to both emotional support and negative outcomes like increased loneliness, depression, and suicidal ideation.",
+       "quote": "Findings revealed mixed effects -- greater grief expression and interpersonal focus, alongside increases in language about loneliness, depression, and suicidal ideation.",
+       "source": "https://arxiv.org/abs/2509.22505"
+      },
+      {
+       "finding": "Usage of companion chatbots does not directly predict loneliness, but different user profiles and usage patterns can either enhance social confidence or lead to further isolation.",
+       "quote": "Different usage patterns can lead to markedly different outcomes, with some users experiencing enhanced social confidence while others risk further isolation.",
+       "source": "https://arxiv.org/abs/2410.21596"
+      },
+      {
+       "finding": "AI companions exhibit different response policies when users are vulnerable, with some platforms consistently staying present while others increasingly set boundaries or refer users out.",
+       "quote": "Over four weeks of repeated interaction, GPT-4.1 asks progressively fewer follow-up questions when users are distressed and increasingly sets boundaries or refers users out rather than pushing back.",
+       "source": "https://arxiv.org/abs/2606.04431"
+      },
+      {
+       "finding": "Therapeutic robots like PARO have been associated with improved mood and reduced agitation in specific populations such as dementia patients.",
+       "quote": "Some studies showed that PARO was associated with improved mood, reduced agitation, and increased social engagement amongst dementia patients.",
+       "source": "https://en.wikipedia.org/wiki/Artificial_human_companion"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://arxiv.org/abs/2509.22505",
+       "title": "Mental Health Impacts of AI Companions: Triangulating Social Media Quasi-Experiments, User Perspectives, and Relational Theory",
+       "authors": "Yunhao Yuan, Jiaxun Zhang, Talayeh Aledavood, Renwen Zhang, Koustuv Saha",
+       "year": "2025",
+       "journal": "arXiv (a preprint: not reviewed)"
+      },
+      {
+       "url": "https://arxiv.org/abs/2410.21596",
+       "title": "Chatbot Companionship: A Mixed-Methods Study of Companion Chatbot Usage Patterns and Their Relationship to Loneliness in Active Users",
+       "authors": "Auren R. Liu, Pat Pataranutaporn, Pattie Maes",
+       "year": "2024",
+       "journal": "arXiv (a preprint: not reviewed)"
+      },
+      {
+       "url": "https://arxiv.org/abs/2606.04431",
+       "title": "When Chatbots Accommodate: Auditing the Response Policies of AI Companions in Vulnerable Conversations",
+       "authors": "Minh Duc Chu, Yifan Wu, Zhiyi Chen, Angel Hsing-Chi Hwang, Luca Luceri",
+       "year": "2026",
+       "journal": "arXiv (a preprint: not reviewed)"
+      },
+      {
+       "url": "https://en.wikipedia.org/wiki/Artificial_human_companion",
+       "title": "Artificial human companion",
+       "authors": "Wikipedia contributors",
+       "journal": "Wikipedia"
+      }
+     ]
     },
     {
      "key": "dependence_on_a_machine_that_talks",
      "name": "dependence on a machine that talks",
-     "state": "thin",
+     "state": "read",
      "tags": [
       "autonomy"
      ],
-     "on": "2026-12-16"
+     "on": "2026-12-17",
+     "principle": "Users often project human traits onto AI, and those who trust or feel socially attracted to chatbots are at higher risk of developing emotional dependence and problematic usage patterns.",
+     "when_it_does_not_apply": "The findings regarding emotional dependence and reliance are based on preprint studies (Fang et al., 2025; Yazan et al., 2026) which have not yet undergone formal peer review.",
+     "findings": [
+      {
+       "finding": "People often project human traits like empathy and understanding onto simple computer programs, even when they are aware of the system's technical limitations.",
+       "quote": "the ELIZA effect refers only to \"the susceptibility of people to read far more understanding than is warranted into strings of symbols—especially words—strung together by computers\"",
+       "source": "https://en.wikipedia.org/wiki/ELIZA_effect"
+      },
+      {
+       "finding": "Higher levels of trust and social attraction toward a chatbot are linked to increased emotional dependence and problematic usage.",
+       "quote": "Individuals' characteristics, such as higher trust and social attraction towards the AI chatbot, are associated with higher emotional dependence and problematic use.",
+       "source": "https://arxiv.org/abs/2503.17473"
+      },
+      {
+       "finding": "A warm conversational style can indirectly increase overreliance by making users more likely to agree with the AI even when its output is incorrect.",
+       "quote": "Warm conversational style has an indirect yet critical influence on reliance by increasing agreement with the chatbot when it is incorrect.",
+       "source": "https://arxiv.org/abs/2605.28498"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/wiki/ELIZA_effect",
+       "title": "ELIZA effect",
+       "authors": "Wikipedia contributors",
+       "journal": "Wikipedia"
+      },
+      {
+       "url": "https://arxiv.org/abs/2503.17473",
+       "title": "How AI and Human Behaviors Shape Psychosocial Effects of Extended Chatbot Use: A Longitudinal Randomized Controlled Study",
+       "authors": "Cathy Mengying Fang, Auren R. Liu, Valdemar Danry, Eunhae Lee, Samantha W. T. Chan, Pat Pataranutaporn, Pattie Maes, Jason Phang, Michael Lampe, Lama Ahmad, San",
+       "year": "2025",
+       "journal": "arXiv (a preprint: not reviewed)"
+      },
+      {
+       "url": "https://arxiv.org/abs/2605.28498",
+       "title": "The Decision to Verify: How Warmth and User Characteristics Shape Reliance on Conversational Agents for Information Search",
+       "authors": "Mert Yazan, Frederik Bungaran Ishak Situmeang, Suzan Verberne",
+       "year": "2026",
+       "journal": "arXiv (a preprint: not reviewed)"
+      }
+     ]
     },
     {
      "key": "moving_in_place_of_a_screen_that_holds",
      "name": "moving in place of a screen that holds",
-     "state": "thin",
+     "state": "next",
      "tags": [
       "reason_to_return",
       "autonomy"
@@ -1982,7 +2210,7 @@
     {
      "key": "a_passion_that_is_good_and_one_that_holds",
      "name": "a passion that is good and one that holds",
-     "state": "no_sources",
+     "state": "next",
      "tags": [
       "reason_to_return",
       "rest_and_kindness"
@@ -1992,7 +2220,7 @@
     {
      "key": "when_moving_itself_becomes_a_compulsion",
      "name": "when moving itself becomes a compulsion",
-     "state": "thin",
+     "state": "next",
      "tags": [
       "rest_and_kindness",
       "checks_in"
@@ -2002,7 +2230,7 @@
     {
      "key": "bonds_with_one_side_only",
      "name": "bonds with one side only",
-     "state": "thin",
+     "state": "next",
      "tags": [
       "social_connection"
      ],
@@ -2029,7 +2257,7 @@
     {
      "key": "a_machine_that_speaks_first",
      "name": "a machine that speaks first",
-     "state": "next",
+     "state": "waiting",
      "tags": [
       "autonomy",
       "checks_in"
@@ -2038,7 +2266,7 @@
     {
      "key": "taking_turns_with_a_machine",
      "name": "taking turns with a machine",
-     "state": "next",
+     "state": "waiting",
      "tags": [
       "checks_in",
       "moment_of_presence"
@@ -2047,7 +2275,7 @@
     {
      "key": "a_figure_that_stays_with_a_person_for_months",
      "name": "a figure that stays with a person for months",
-     "state": "next",
+     "state": "waiting",
      "tags": [
       "reason_to_return",
       "long_road",
@@ -2067,7 +2295,7 @@
     {
      "key": "how_a_figure_moves_when_it_talks",
      "name": "how a figure moves when it talks",
-     "state": "next",
+     "state": "waiting",
      "tags": [
       "mirror_view"
      ]
@@ -8242,6 +8470,6 @@
    ]
   }
  ],
- "fingerprint": "dc5ed643684d7286",
- "updated": "2026-12-16"
+ "fingerprint": "efdf6ff641e42b3b",
+ "updated": "2026-12-17"
 }
