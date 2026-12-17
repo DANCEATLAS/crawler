@@ -425,7 +425,8 @@ def library(root, today=None, budget=None):
         """What a reading found. Only a note that stands on two or more checked quotes is used; nothing else is shown as a finding."""
         srcs = {s.get("url"): s for s in r.get("sources") or [] if isinstance(s, dict)}
         cited = [u for u in dict.fromkeys(f.get("source") for f in r.get("findings") or []) if u in srcs]
-        return _full({"principle": r.get("principle"), "for_the_teacher": r.get("for_the_teacher"), "when_it_does_not_apply": r.get("when_it_does_not_apply"),
+        # what a note about the person tells the figure to do is checked by nothing yet: it is not shown (teaching.fuse, 17 December 2026)
+        return _full({"principle": r.get("principle"), "for_the_teacher": None if r.get("key") in T.PERSON_TOPICS else r.get("for_the_teacher"), "when_it_does_not_apply": r.get("when_it_does_not_apply"),
                       "findings": [_full({k: f.get(k) for k in ("finding", "quote", "source")}) for f in r.get("findings") or []],
                       "sources": [_full({k: srcs[u].get(k) for k in ("url", "title", "authors", "year", "journal")}) for u in cited]})
 

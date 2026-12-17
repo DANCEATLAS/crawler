@@ -932,3 +932,27 @@ The owner's third talk of the day (`PRODUCT_VISION.md`, 12:52; `LEDGER.md`, "Wha
 **The list.** Message 149 and W138; Q1 answered; X15.22 (a record is taken for a reading), T2.1, T2.2; F8.1.4 from "unknown" to "paper"; the holes J29 and J30; open item 48.
 
 **Not shown at the time of this entry.** No note has been written under the new question, and nothing has been read from the second index on the service. What the first index gives for the subjects about the person was never looked at by eye. 439 tests.
+
+**The same day, second part: the run read; what a note tells the figure to do is held (atlas_daily 128; pull request 95).**
+
+**Run** by hand at 03:28 UTC, after pull request 94 was merged as `06d8d04` and nothing was running or waiting: `teaching,watch,returns,checklist`, 8 minutes, no error (commit `baa6a1b`).
+- `teaching`: six subjects about the person were due. The first index still did not answer (the open search found it away, and it was not asked again). Five subjects whose field is in the second index were read from it and from the encyclopedia and stand: how a system finds what a person likes; the signs of a person's interest; reading a feeling from a face; machines that befriend and loneliness; dependence on a machine that talks. 18 quotes offered, 18 found in their sources. The sixth (movement in place of a screen that holds) is only in the first index: left unread, nothing written against it. The five are read again in a week, with both indexes.
+- `watch`: its night's subject (children and devices) was read from the second index while the first answered 500: 23 preprints of two years, 5 read, 2 readings kept by the second model, both on the line C1; 3 dropped for repeating the abstract's words.
+- `returns`: "of 144 subjects of study, 100 stand on findings found in their sources; of the 32 about the person, 5; 24 have a record on which nothing stood".
+- `checklist`: the page read in full is 64,733 characters.
+
+**Read by eye, the five notes.** Every quote is its source's own words and on the subject. Each note says its findings rest on preprints. Six of the 18 quotes are sentences of the encyclopedia page; two of those are an example or a sentence out of its place, not a finding. The 19 instructions are the reader's own step from the findings: one told the figure to stay with a person in distress and not to send them to others, where its source only describes that some machines do the one and some the other; several carry what was found with recommenders of text, classrooms and robots over to a dance friend.
+
+**What the first notes say to the design** (preprints, one small model's reading, the quotes found): more trust in a chatbot and more attraction to it go with more emotional dependence and more problematic use; a warm manner makes people agree with a chatbot also when it is wrong; with companion chatbots some people gain confidence with others and some grow more alone. BDF is designed warm, human and trusted (the list, T4, L12.1).
+
+**Read by eye, the third form of the reading by person** (its first night, atlas_daily 127): 27 statements from 7 lessons; in about 19 the thing is done because of who the learners are and the reason is a fact about them; in about 6 the reason says the action again in the learners' person. The second form gave about 15 of 25 (the list, P14.6, X15.20).
+
+**Built.**
+- `pipeline/teaching.py` (`fuse`) and `pipeline/door.py` (`library`): what a note about the person tells the figure to do is not joined into the mentor's system and not shown in the reading list; the note keeps it, and the joined note says how many were held. The principle and the findings are joined as before.
+- `pipeline/watch.py`: an index that answers with a page of markup leaves only its code in the record.
+
+**The watch by search** (rule 16; `TECHNOLOGY_READINESS.md`): one search of that week's trade press. Nothing changes the reading of 13 and 16 December; the owner is not called.
+
+**The list.** T2.1 and F8.1.4 from "paper" to "partial", each with what shows it; T2.3 (an instruction is checked against its finding: nothing); the hole J31; T4 and L12.1 with what the first notes say; P14.6 from "paper" to "partial" with the reading by eye; X15.20 and X15.22.
+
+**Not done.** 27 subjects about the person are not read: six a night. The first index had not answered for more than a day when this was written. No second model checks an instruction. The instructions of the older strands were not read. 440 tests.

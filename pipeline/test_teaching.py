@@ -850,6 +850,23 @@ class TeachingResearchTests(Project):
         self.assertEqual(([i[0] for i in teaching.pick_science(one_index, 8, dt.date(2026, 12, 23))], [i[0] for i in teaching.pick_science(one_index, 8, dt.date(2026, 12, 25))]),
                          ([], ["a_machine_that_speaks_first"]))
 
+    def test_what_a_note_about_the_person_tells_the_figure_to_do_is_not_joined_until_it_is_checked(self):
+        # Read by eye on 17 December 2026 (atlas_daily 128): the first five notes about the person quoted their sources word for word,
+        # and one told the figure to stay with a person in distress and not send them on, where its source only described what machines do.
+        note = lambda key, tag, do: {"key": key, "status": "ok", "topic": key.replace("_", " "), "tags": [tag], "principle": "p", "for_the_teacher": [do], "when_it_does_not_apply": "",
+                                     "findings": [{"finding": "f", "quote": "q", "source": PAPER["url"]}], "sources": [{"url": PAPER["url"], "title": "t", "authors": "a", "year": "2001", "journal": "j"}]}
+        notes = {"mirrors_in_dance": note("mirrors_in_dance", "social_connection", "Turn your back."),
+                 "machines_that_befriend_and_loneliness": note("machines_that_befriend_and_loneliness", "social_connection", "Stay with a person in distress.")}
+        s = teaching.fuse([], {}, notes, today=dt.date(2026, 12, 17))
+        joined = {n["key"]: n for p in s["practices"] if p["tag"] == "social_connection" for n in p["science"]}
+        self.assertEqual((joined["mirrors_in_dance"]["for_the_teacher"], joined["machines_that_befriend_and_loneliness"]["for_the_teacher"], joined["machines_that_befriend_and_loneliness"]["principle"]),
+                         (["Turn your back."], [], "p"))
+        listed = {n["key"]: n for n in s["science"]}
+        self.assertEqual((listed["machines_that_befriend_and_loneliness"]["for_the_teacher"], listed["machines_that_befriend_and_loneliness"].get("instructions_held"), len(listed["machines_that_befriend_and_loneliness"]["findings"]),
+                          listed["mirrors_in_dance"]["for_the_teacher"], "instructions_held" in listed["mirrors_in_dance"]), ([], 1, 1, ["Turn your back."], False))
+        self.assertNotIn("Stay with a person in distress.", json.dumps(s) + teaching.render(s))
+        self.assertEqual(notes["machines_that_befriend_and_loneliness"]["for_the_teacher"], ["Stay with a person in distress."])      # the note itself is left as it was written
+
     def test_the_second_index_gives_the_papers_of_the_field_of_machines_and_says_they_are_preprints(self):
         long = "Participants who talked with the companion every day reported less loneliness after one week. " * 6
         feed = """<?xml version='1.0' encoding='UTF-8'?>

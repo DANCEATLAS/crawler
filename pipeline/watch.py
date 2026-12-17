@@ -162,6 +162,8 @@ def read_answer(j):
 def what_it_said(e):
     """What a refusal said, from the provider's own answer only. Never the exception's own text: that can hold the address asked, and the address holds the key."""
     said = " ".join(str(getattr(e, "body", "") or "").split())
+    if said.startswith("<"):                                    # a page of markup is not something the service said (17 December 2026: an index answered 500 with its error page)
+        said = ""
     said = re.sub(r"key=[^&\s\"']+", "key=...", said)[:240]
     return ("%s %s" % (getattr(e, "code", "") or "", said)).strip() or type(e).__name__
 
