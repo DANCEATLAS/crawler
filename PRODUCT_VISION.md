@@ -2,6 +2,20 @@
 
 **Current direction — 16 November 2026: read `LEDGER.md` first.** The 14 November pause was lifted on the owner's direction the day it went live: the writing engine runs on Google Gemini's free tier only (`pipeline_state/spending_policy.json`), OpenAI stays off, and budgets are sized to the free limits (`.github/workflows/atlas_daily.yml`). The mission is the starting line: many thousands of active-ready profiles (`ACTIVE_READY.md`, `pipeline/readiness.py`). Where older text below disagrees about spending, budgets or models, `LEDGER.md` and the workflow file govern. All of V01–V18 remain in force. Mark a verified owner-only request **ACTION NEEDED** and necessary awareness **PLEASE NOTE**. No purchases, paid models or launch; Lovable builds only as the prepared batches of `LOVABLE_BATCHES.md` (owner, 21 November).
 
+## Owner update — 17 December 2026: what comes first; certainty by cross-references
+
+One message, 11:54, in Hebrew (translated). The short form, and what it asks of the work, is at the head of `LEDGER.md` (point 11; open item 49).
+
+"It is hard for me to know whether today the ability even exists to understand how an active conversation is created, one in which the BDF is in fact the one who operates: asks a question, wants to try something, you know, something like that; whether that research exists at all. And it is not important, because it will develop, so it is not something I need very much: in the end we will have to lean on some development in this field of human AI, and so it is not that critical right now, unless it takes no resources. Then it can go on developing, and of course be fitted in when we see that it reaches a critical ability of that kind, that it produces an interaction between friends, that it does not stay in a passive place, that it is interesting and takes on the human dimension, the human AI. That is very important.
+
+"In all the other elements, it is that you are checking all the time all the checklists, all the things we need, all the information we lack and all the knowledge we need to complete this product: it is learned and updated all the time, the checklist is updated and develops, and of course the database we are building is the healthiest database, so that on the day it can pass to an agent that will take care of this platform and give everything.
+
+"So of course the thing most important to us today is the things that are human: the dance styles and the knowledge around them, of course everything possible. We defined it comprehensively, but there may be other things that are very important for us to find out. And the ability to teach: one, to teach, to produce a positive image; and two, to teach a specific dance. These are our critical things. Much knowledge has to be accumulated in them, and it can take many years, and this knowledge has to be synthesised into some, let us call it, view of the world in the field of teaching and in the field of the dance styles; to be absolutely sure that the information we have is the right information, and that comes through cross-references.
+
+"So all these things are critical, and I want to know that you are on the story and taking care of it all the time, that it is in absolute control and growing all the time and developing; and the moment there are abilities to obtain information more comprehensively, and you moved to searching for lessons in all kinds of languages, which is very important, and in fact to produce the database, and you have all kinds of tools there. I just want to make sure that it is happening in the best way."
+
+(What was counted that day against these words is in `LEDGER.md`, open item 49: every statement a profile makes in words stood on one source. "A positive image" is taken here as the image a person has of themselves, as in his words of 16 December; he was not asked.)
+
 ## Owner update — 16 December 2026: what this is for; how BDF comes to know its client
 
 Two messages that morning, in Hebrew (translated, a little shortened). The short form, and what it asks of the work, is at the head of `LEDGER.md`.
