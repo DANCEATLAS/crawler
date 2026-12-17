@@ -65,6 +65,14 @@ the owner's to make), the directory of open-access journals, the open archive of
 research on education; the last three ask for no key. Their works are taken one from each in turn. An index that
 refuses is put away for the night and the others are still asked; the record counts each apart.
 
+The first run with them, read by eye (atlas_daily 134, the same twelve dances). The three indexes that ask for no key
+answered the night's machines for every dance, and 45 works were read against. Not one of their sentences was offered
+for a statement of a profile. Read for one dance: its ten works are about what is done with the dance (a programme of
+it for older people, a sensor that detects its steps, teacher training) and none says where it began. They are crumbs
+of other parts of the picture, and this stage asks a source one thing only: whether it states what the profile already
+states. A reading now keeps the title of each work it read against, so that a night of fifty dances can be read by eye.
+Taking from a source what it says is another reader's work (the list, X1.6), and it is not built.
+
 What this is not. Apart from the indexes of scholarship it finds no new source. The two readers are small models of one
 family (X6). A source that says the same in its own words may still have drawn on the other: only shared wording is
 caught. No person confirmed anything.
@@ -357,7 +365,7 @@ def studies_of(rec, away):
                 if canon(w["url"]).lower() in urls or (t and t in titles):          # one work that two indexes hold is one work
                     continue
                 urls.add(canon(w["url"]).lower()); titles.add(t)
-                out.append({k: v for k, v in w.items() if k != "title"})
+                out.append(w)
     return out[:STUDIES_A_DANCE], any(isinstance(v, int) for v in gave.values()), gave
 
 
@@ -504,7 +512,8 @@ def read(slug, rec, cl, sources, lost, ctrl, llm):
     false = {"text": ctrl["text"], "stands_on": given[ctrl["of"]]["stands_on"] if ctrl.get("of") is not None else None, "false": True, "of": ctrl.get("of")}
     given.insert(int(hashlib.sha1(slug.encode("utf-8")).hexdigest()[:6], 16) % (len(given) + 1), false)
     entry = {"slug": slug, "version": VERSION, "fingerprint": fingerprint(rec), "asked_at": now_iso(), "human_verified": False,
-             "read_against": [dict({"url": s["url"], "kind": s["kind"], "chars": len(s["text"])}, **({"index": s["index"]} if s.get("index") else {})) for s in sources], "not_fetched": list(lost),
+             "read_against": [dict({"url": s["url"], "kind": s["kind"], "chars": len(s["text"])}, **({"index": s["index"], "title": str(s.get("title") or "")[:200]} if s.get("index") else {})) for s in sources],
+             "not_fetched": list(lost),
              "control": {"how": ctrl["how"], "came_out": "not asked about"}, "readers": [], "statements": []}
     kept, tally, refused = offers(llm.json(READ, question(rec.get("name") or slug, given, sources), avoid=(writers | rest) or None, strong=False, temperature=0.0, max_tokens=3000), given, sources)
     first = llm.last_model
