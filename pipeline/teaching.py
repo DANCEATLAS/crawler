@@ -2,7 +2,7 @@
 
 A standing research mission, separate from the atlas of dances (owner direction, 17 November 2026): find, filter and join
 everything that shows how dancing is best taught, so that BDF's way of teaching rests on evidence and keeps deepening.
-Every night, on free allowances only (Gemini free tier, YouTube Data API units, Europe PMC, Wikipedia, yt-dlp):
+Every night, on free allowances only (Gemini free tier, YouTube Data API units, Europe PMC, arXiv, Wikipedia, yt-dlp):
 
 1. FIND LESSONS      beside the lessons the crawler finds for each dance, the lessons that teach what every dance shares
                      (the beat, groove, balance, confidence, first steps), in several languages   → pedagogy/foundation_lessons.json
@@ -15,6 +15,8 @@ Every night, on free allowances only (Gemini free tier, YouTube Data API units, 
 4. READ THE RESEARCH a list of topics (how movement is learned, what keeps people coming back, what is universal in
                      music and dance) and an open search that never ends: the most cited papers on dance and learning,
                      a few a night. A finding is kept only when its quote is found in the source     → pedagogy/science/<key>.json
+                     A subject of the list is judged against itself; a subject about the person is asked a question of
+                     its own, and the subjects of the field of machines are read from a second index as well (17 December 2026)
 5. JOIN (no model)   the three kinds of evidence meet on one vocabulary of teaching practices     → BDF_TEACHING_SYSTEM.md,
                      pedagogy/bdf_system.json, public/catalog/bdf_teaching_system.json (for the AI teaching service)
 
@@ -24,7 +26,7 @@ the ranking counts learners' own words and is not a verdict on a teacher.
 """
 import os, re, glob, math, time, datetime as dt, urllib.parse
 from collections import Counter
-from .common import jload, jsave, log, warn, now_iso, slugify, get_json, LLM, Report
+from .common import jload, jsave, log, warn, now_iso, slugify, get_json, http, LLM, Report
 
 PED = "pedagogy"
 TEACHERS = os.path.join(PED, "teachers.json")
@@ -219,19 +221,47 @@ learners feel. Label a statement about how to do a step as a_step_or_technique. 
 Do not judge how good the teacher is.
 Only the first """ + str(METHOD_SECONDS) + """ seconds of the video are supplied."""
 
-SCIENCE_SYSTEM = """You are writing a research note for the designers of an AI dance teacher. Use ONLY the SOURCES given.
-Output a single JSON object:
-{"relevant": true|false  (false when the sources are not about learning or teaching movement, music, or the wish to keep practising),
- "principle": "<one sentence: what the research says, in plain words>",
- "findings": [{"finding": "<one plain sentence>", "quote": "<words copied exactly from the source, 8 to 30 words>", "source": "<that source's url, exactly as given>"}],
- "for_the_teacher": ["<one concrete instruction for an online dance teacher that follows from the findings>"],
- "when_it_does_not_apply": "<limits, populations or disagreement stated in the sources; empty if none>",
- "tags": [<up to 3 tags from the list below that the findings bear on>]}
-Tags:
-""" + TAG_LIST + """
-Rules: 2 to 6 findings; every quote is copied character for character from the source it cites; nothing from memory.
-Most sources study movement learning in general: never write that they studied dance unless the source says so.
-At most 4 instructions, each one something a teacher can do in a lesson."""
+def _note_question(reader, relevant, instruction, rules):
+    """What one subject's sources are asked. The shape of the answer is one, so that every note joins the same way."""
+    return ("You are writing a research note for the designers of " + reader + ". Use ONLY the SOURCES given.\n"
+            "Output a single JSON object:\n"
+            '{"relevant": true|false  (' + relevant + "),\n"
+            ' "principle": "<one sentence: what the research says, in plain words>",\n'
+            ' "findings": [{"finding": "<one plain sentence>", "quote": "<words copied exactly from the source, 8 to 30 words>", "source": "<that source\'s url, exactly as given>"}],\n'
+            ' "for_the_teacher": ["<' + instruction + '>"],\n'
+            ' "when_it_does_not_apply": "<limits, populations or disagreement stated in the sources; empty if none>",\n'
+            ' "tags": [<up to 3 tags from the list below that the findings bear on>]}\n'
+            "Tags:\n" + TAG_LIST + "\n" + rules)
+
+_NOTE_RULES = ("Rules: 2 to 6 findings; every quote is copied character for character from the source it cites; nothing from memory.\n"
+               "Most sources study movement learning in general: never write that they studied dance unless the source says so.\n"
+               "At most 4 instructions, each one something a teacher can do in a lesson.")
+# The open search (a paper nobody chose, found by its citations): is it about our matter at all?
+SCIENCE_SYSTEM = _note_question("an AI dance teacher", "false when the sources are not about learning or teaching movement, music, or the wish to keep practising",
+                                "one concrete instruction for an online dance teacher that follows from the findings", _NOTE_RULES)
+# What a subject's sources are asked, by number, so that a note written under an older question is known for what it is.
+# 1 (17 November 2026): the question above for everything. A subject of the list, too, was "relevant" only when its sources were "about
+#   learning or teaching movement, music, or the wish to keep practising".
+# 2 (17 December 2026): a subject of the list is judged against itself, and a subject about the person is asked its own question, for
+#   a figure that is to do a person good. Read by eye that day: of the twelve subjects about the person that the two nights of
+#   16 December tried, not one kept a finding. Six of them had four papers each and the model offered no quote at all; among them
+#   four papers on recognising a feeling from a voice, for the subject "reading a feeling from a voice". The question asked whether
+#   they were about teaching movement. They were not, and they were not meant to be.
+QUESTION = 2
+TOPIC_SYSTEM = _note_question("an AI dance teacher", "false only when none of the sources says anything about the TOPIC",
+                              "one concrete instruction for an online dance teacher that follows from the findings",
+                              _NOTE_RULES + "\nThe TOPIC was chosen by the designers: judge the sources against it. A source about something else is left out, and the note stands on the others.")
+PERSON_SYSTEM = _note_question(
+    "an AI dance friend: a figure that talks with one person, shows and teaches the dances of the world, and has to do that person good and never harm",
+    "false only when none of the sources answers any part of the QUESTION",
+    "one concrete thing the figure should do, or must never do, with a person, that follows from the findings",
+    "Rules: 2 to 6 findings; every quote is copied character for character from the source it cites; nothing from memory.\n"
+    "Judge the sources against the QUESTION. A source about something else is left out, and the note stands on the others.\n"
+    "A finding says what was found, and with whom and with how many where the source says it. Where the sources disagree, give both sides.\n"
+    "A finding against what the designers hope for is wanted as much as one for it.\n"
+    "A source marked 'preprint' has not been reviewed by other researchers: when a finding rests on one, say so in when_it_does_not_apply.\n"
+    "Never write that a source studied dance unless it says so.\n"
+    "At most 4 instructions, each one something the figure can do, or refrain from, in a meeting with a person.")
 
 # key, English Wikipedia title ("" = none), Europe PMC query ("" = none), the practices it bears on
 SCIENCE = [
@@ -471,6 +501,69 @@ PERSON_READ_IN = (
 PERSON_SCIENCE.sort(key=lambda item: PERSON_READ_IN.index(item[0]))        # a subject with no place in the order fails here, at import
 SCIENCE += PERSON_SCIENCE
 PERSON_TOPICS = tuple(key for key, _, _, _ in PERSON_SCIENCE)
+LISTED = frozenset(key for key, _, _, _ in SCIENCE)        # the subjects somebody chose; a paper of the open search is not one of them
+# What each subject about the person asks of its sources, in a sentence (17 December 2026). The name of a subject is the owner's
+# matter in a few words ("moving in place of a screen that holds"); a reader that has only the name cannot tell which source answers it.
+ASKS = {
+    "finding_what_a_person_likes_by_showing": "How a system finds out what a person likes by showing options and asking short questions: what works, how many questions a person bears, and what puts them off.",
+    "signs_of_interest_in_a_person": "Which signs tell a system that a person is interested or has stopped being interested (gaze, posture, movement, voice), and how surely they can be read.",
+    "reading_a_feeling_from_a_face": "How far a feeling can be read from a face, by people or by software, and where the reading fails.",
+    "the_smallest_reactions": "Whether the smallest, shortest expressions of a face can be detected, and what they reliably tell.",
+    "reading_a_feeling_from_a_voice": "How well a feeling is recognised from a voice outside the laboratory: across speakers, languages and recordings.",
+    "rapport_with_a_figure_on_a_screen": "What builds rapport and trust between a person and a virtual human, and what breaks them.",
+    "how_a_figure_moves_when_it_talks": "How a virtual figure's gestures, gaze, nods and mirroring while it talks change the way a person experiences it.",
+    "a_figure_almost_human": "When a figure that is almost human becomes eerie, and what keeps it from being so.",
+    "machines_that_befriend_and_loneliness": "What talking with an AI companion or a companion chatbot does to loneliness and to wellbeing: whom it helps, whom it harms, and over how long.",
+    "dependence_on_a_machine_that_talks": "When the use of a chatbot becomes emotional dependence or problematic use: who is at risk, and what in the design feeds it or holds it back.",
+    "bonds_with_one_side_only": "What a one-sided bond with a media figure does to wellbeing and to loneliness.",
+    "answering_to_another_person": "Whether answering to another person (a partner, support from others, being expected) keeps people exercising.",
+    "dancing_together_and_pain": "Whether dancing, and dancing in time with other people, raises the threshold of pain and the bond between the dancers.",
+    "dance_and_troubles_of_the_mind": "What dancing does for depression and anxiety, by reviews of trials: how large the effect, for whom, compared with what.",
+    "dance_and_sleep": "Whether dancing improves the quality of sleep.",
+    "dance_and_how_a_person_sees_themselves": "Whether dance programmes change body image and self-esteem.",
+    "what_keeps_people_from_dancing": "What keeps adults from dancing: self-consciousness, embarrassment, the part alcohol plays, other barriers.",
+    "a_first_step_for_a_person_who_does_not_move": "What first small amount of movement helps an adult who does not move, and how it is kept up.",
+    "moving_in_a_heavy_body": "What makes physical activity hard, and what makes it enjoyable, for adults with obesity; stigma about weight included.",
+    "speaking_without_pressure": "Whether speaking without pressure (motivational interviewing) brings people to more physical activity, and how it is done.",
+    "one_habit_opens_the_door_to_others": "Whether taking up physical activity carries over to other healthy habits.",
+    "dance_and_the_muscles": "What dancing does for muscle strength, balance, physical function and falls, by reviews of trials.",
+    "dance_and_the_brain": "What dancing does to the brain and to thinking, by trials: what was measured, in whom, after how long.",
+    "dance_and_good_mood": "What one session of dancing does to a person's mood.",
+    "dancing_and_feeling_less_alone": "Whether dance programmes lessen loneliness and raise the feeling of belonging.",
+    "moving_in_place_of_a_screen_that_holds": "Whether exercise or physical activity lessens problematic use of a phone, the internet or games, and by how much.",
+    "a_passion_that_is_good_and_one_that_holds": "What tells a passion a person chooses and that fits their life from a passion that holds them, and what each does to wellbeing.",
+    "when_moving_itself_becomes_a_compulsion": "When exercise itself becomes an addiction or a compulsion: how common it is, who is at risk, and its signs.",
+    "how_a_talk_with_a_machine_is_begun": "How a talking agent should open a first conversation with a person: the greeting, small talk, the first impression.",
+    "a_machine_that_speaks_first": "When an agent that speaks first, without being asked, is welcome, and when it is felt as an intrusion.",
+    "taking_turns_with_a_machine": "How taking turns with a spoken agent is made natural: pauses, interruptions, the small sounds of listening.",
+    "a_figure_that_stays_with_a_person_for_months": "What happens over weeks and months with an agent that accompanies a person: who stays, what keeps them, what wears off.",
+}
+# A second index. The first is an index of the life sciences. Asked on 16 December 2026 how a system finds what a person likes ("preference
+# elicitation"), it gave four papers on the valuing of states of health; asked for the signs of a person's interest, a pain scale for horses.
+# What is known about machines that talk with people is written by another field, and its papers stand open in arXiv: no key, no cost.
+# Its terms ask for no more than one request every three seconds. Its papers are preprints, posted by their authors and reviewed by nobody
+# yet: each is marked so, and the question tells the reader to say when a finding rests on one. Each question below was put to it by hand
+# on 17 December 2026 and its first four papers were read by title; the first index is still asked as well, because trials with people are there.
+ARXIV = {
+    "finding_what_a_person_likes_by_showing": '(abs:"preference elicitation" OR abs:"conversational recommender") AND (abs:users OR abs:user)',
+    "signs_of_interest_in_a_person": '(abs:"engagement detection" OR abs:"engagement recognition" OR abs:"user engagement" OR abs:disengagement) AND (abs:gaze OR abs:posture OR abs:facial OR abs:prosody OR abs:multimodal) AND (abs:"human-robot" OR abs:"conversational agent" OR abs:"virtual agent" OR abs:"human-agent" OR abs:learners OR abs:students)',
+    "reading_a_feeling_from_a_face": 'abs:"facial expressions" AND (abs:"emotion recognition" OR abs:"affect recognition") AND (abs:bias OR abs:validity OR abs:"in the wild" OR abs:"cross-cultural" OR abs:context)',
+    "the_smallest_reactions": 'abs:"micro-expression" OR abs:microexpression OR abs:"micro-expressions"',
+    "reading_a_feeling_from_a_voice": 'abs:"speech emotion recognition" AND (abs:"in the wild" OR abs:generalization OR abs:"cross-corpus")',
+    "rapport_with_a_figure_on_a_screen": '(abs:"virtual human" OR abs:"embodied conversational agent" OR abs:"virtual agent") AND (abs:rapport OR abs:"working alliance" OR abs:trust)',
+    "how_a_figure_moves_when_it_talks": '(abs:"virtual agent" OR abs:"embodied agent" OR abs:avatar) AND (abs:gesture OR abs:gaze OR abs:backchannel OR abs:mimicry) AND abs:conversation',
+    "a_figure_almost_human": 'abs:"uncanny valley"',
+    "machines_that_befriend_and_loneliness": '(abs:"AI companion" OR abs:"companion chatbot" OR abs:"social chatbot" OR abs:Replika) AND (abs:loneliness OR abs:"well-being" OR abs:wellbeing)',
+    "dependence_on_a_machine_that_talks": '(abs:chatbot OR abs:"conversational agent" OR abs:"conversational AI") AND (abs:"emotional dependence" OR abs:"problematic use" OR abs:attachment OR abs:overreliance)',
+    "how_a_talk_with_a_machine_is_begun": '(abs:"conversational agent" OR abs:chatbot OR abs:"voice assistant" OR abs:"social robot" OR abs:"virtual agent") AND (abs:"first impression" OR abs:"first impressions" OR abs:greeting OR abs:"small talk" OR abs:"self-introduction" OR abs:"first encounter" OR abs:"conversation opening")',
+    "a_machine_that_speaks_first": '(abs:"conversational agent" OR abs:chatbot OR abs:"voice assistant" OR abs:"virtual agent" OR abs:robot) AND (abs:proactive OR abs:proactivity OR abs:"mixed-initiative")',
+    "taking_turns_with_a_machine": '(abs:"turn-taking" OR abs:backchannel OR abs:"barge-in") AND (abs:"spoken dialogue" OR abs:"conversational agent" OR abs:"voice assistant" OR abs:"human-robot")',
+    "a_figure_that_stays_with_a_person_for_months": '(abs:"relational agent" OR abs:"virtual coach" OR abs:"conversational agent" OR abs:chatbot OR abs:"social robot") AND (abs:longitudinal OR abs:"long-term") AND (abs:engagement OR abs:adherence OR abs:retention OR abs:"novelty effect") AND (abs:users OR abs:participants)',
+    "virtual_coaches": '(abs:"conversational agent" OR abs:chatbot OR abs:"virtual coach") AND (abs:"physical activity" OR abs:exercise OR abs:fitness) AND (abs:coaching OR abs:coach OR abs:motivation OR abs:"behavior change")',
+    "adaptive_tutors": 'abs:"intelligent tutoring" AND abs:adaptive AND abs:learning',
+    "human_tutoring": 'abs:"human tutoring" AND abs:"intelligent tutoring systems"',
+}
+ARXIV_PAPERS, ARXIV_EVERY = 3, 3.2      # papers taken for a subject; seconds between two requests (its terms: one request every three seconds)
 PAPER_QUERIES += FIRST_QUERIES
 FIRST_TOPICS = ("psychological_safety", "learning_by_teaching", "awe_and_transcendence", "learning_climate", "peer_teaching", "spirituality_and_dance",
                 "mindful_movement", "peer_mentoring", "meaning_and_staying", "embodied_learning", "life_skills_that_transfer", "ritual_and_belonging",
@@ -1103,9 +1196,60 @@ def europe_pmc(query, n=4):
             break
     return out
 
-def science_sources(item):
+_arxiv_asked = [0.0]
+
+def arxiv(query, n=ARXIV_PAPERS, newest=False):
+    """Papers of arXiv whose abstract matches: the closest first, or the newest first. Open to read, no key, no cost.
+    They are preprints: posted by their authors and reviewed by nobody yet. Each says so in its kind and in its journal."""
+    if not query:
+        return []
+    import xml.etree.ElementTree as ET
+    wait = ARXIV_EVERY - (time.time() - _arxiv_asked[0])
+    if wait > 0:
+        time.sleep(wait)
+    u = "https://export.arxiv.org/api/query?" + urllib.parse.urlencode({"search_query": query, "start": "0", "max_results": str(max(8, 2 * n)),
+                                                                            "sortBy": "submittedDate" if newest else "relevance", "sortOrder": "descending"})
+    try:
+        _, txt, _ = http(u, headers={"Accept": "application/atom+xml"}, timeout=60, retries=2)
+    finally:
+        _arxiv_asked[0] = time.time()
+    A = "{http://www.w3.org/2005/Atom}"
+    words = lambda e, tag: " ".join(str(e.findtext(A + tag) or "").split())
+    out = []
+    for e in ET.fromstring((txt or "").encode("utf-8")).iter(A + "entry"):
+        m = re.search(r"arxiv\.org/abs/(\S+?)(?:v\d+)?$", words(e, "id"))
+        if not m:                                              # a question it cannot read is answered with an entry that is an error, not a paper
+            raise ValueError("arXiv: " + (words(e, "summary") or words(e, "title") or "an entry with no address")[:160])
+        text, published = words(e, "summary"), words(e, "published")[:10]
+        if len(text) < 400 or not published:
+            continue
+        out.append({"url": "https://arxiv.org/abs/" + m.group(1), "kind": "preprint", "title": words(e, "title").rstrip("."),
+                    "authors": ", ".join(" ".join(str(a.findtext(A + "name") or "").split()) for a in e.iter(A + "author"))[:160],
+                    "year": published[:4], "published": published, "journal": "arXiv (a preprint: not reviewed)", "cited_by": 0, "text": text[:4000]})
+        if len(out) >= n:
+            break
+    return out
+
+class Found(list):
+    """The sources found for one subject, and the indexes that did not answer when they were asked: their papers may be there tomorrow."""
+    def __init__(self, sources=(), unanswered=()):
+        super().__init__(sources)
+        self.unanswered = list(unanswered)
+
+def index_away(e):
+    """An index of papers that is busy, down or out of reach. That is the index's trouble and not ours: it is noted, and the same thing is asked tomorrow."""
+    return getattr(e, "code", None) in (429, 500, 502, 503, 504) or isinstance(e, OSError)
+
+def science_sources(item, away_tonight=None):
+    """One subject's sources. away_tonight: the indexes already found away this night (a set the night keeps): they are not asked again
+    for every subject, each one waiting out its retries, and a subject that needed one of them is left for another night."""
     key, wiki, query, _ = item
-    src = []
+    src, away, skip = [], [], (away_tonight if away_tonight is not None else set())
+    def lost(name, e):
+        away.append(name)
+        if index_away(e):
+            skip.add(name)
+        warn("science " + name, key, type(e).__name__)
     if wiki:
         try:
             from .sources import wiki_page
@@ -1114,27 +1258,45 @@ def science_sources(item):
                 src.append({"url": wp["url"], "kind": "encyclopedia", "title": wp["title"], "authors": "Wikipedia contributors", "year": "", "journal": "Wikipedia", "cited_by": 0, "text": wp["text"][:9000]})
         except Exception as e:
             warn("science wiki", key, type(e).__name__)
-    try:
-        papers = europe_pmc(query)
-        if len(papers) < 2 and WIDER.get(key):      # the first search found too little to stand on: one wider search
-            seen = {p["url"] for p in papers}
-            papers += [p for p in europe_pmc(WIDER[key]) if p["url"] not in seen]
-        src += papers[:4]
-    except Exception as e:
-        warn("science europe pmc", key, type(e).__name__)
-    return src
+    if key in ARXIV:                                # a subject of the field of machines: its papers are in the second index
+        if "arXiv" in skip:
+            away.append("arXiv")
+        else:
+            try:
+                src += arxiv(ARXIV[key])
+            except Exception as e:
+                lost("arXiv", e)
+    if query and "Europe PMC" in skip:
+        away.append("Europe PMC")
+    else:
+        try:
+            papers = europe_pmc(query)
+            if len(papers) < 2 and WIDER.get(key):  # the first search found too little to stand on: one wider search
+                seen = {p["url"] for p in papers}
+                papers += [p for p in europe_pmc(WIDER[key]) if p["url"] not in seen]
+            src += papers[:4]
+        except Exception as e:
+            lost("Europe PMC", e)
+    return Found(src, away)
 
-def science_note(item, llm, sources=None, topic=None):
+def science_note(item, llm, sources=None, topic=None, away_tonight=None):
     """item = (key, wikipedia title, query, tags). With no tags given (a paper from the open search) the model proposes up to three."""
     from .research import _vnorm, _quote_in
     key, _, _, tags = item
-    src = science_sources(item) if sources is None else sources
-    rec = {"key": key, "topic": topic or key.replace("_", " "), "tags": [t for t in tags if t in PRACTICES], "written_at": now_iso(),
+    src = (science_sources(item, away_tonight) if away_tonight is not None else science_sources(item)) if sources is None else sources
+    away = list(getattr(src, "unanswered", None) or [])
+    rec = {"key": key, "topic": topic or key.replace("_", " "), "tags": [t for t in tags if t in PRACTICES], "written_at": now_iso(), "question": QUESTION,
            "sources": [{k: s[k] for k in ("url", "kind", "title", "authors", "year", "journal", "cited_by")} for s in src]}
+    if away:
+        rec["indexes_that_did_not_answer"] = away
+        if sum(1 for s in src if s.get("kind") != "encyclopedia") < 2:     # nothing to stand on tonight, and not the subject's fault: no question is spent
+            rec["status"] = "index_away"; return rec
     if not src:
         rec["status"] = "no_sources"; return rec
-    user = f"TOPIC: {rec['topic']}\n\nSOURCES:\n" + "\n\n".join(f"[{s['url']}] {s['title']} ({s['authors']}, {s['year']}) {s['journal']}\n{s['text']}" for s in src)
-    jd = llm.json(SCIENCE_SYSTEM, user, strong=False, temperature=0.1, max_tokens=2500)
+    person = key in ASKS
+    system = PERSON_SYSTEM if person else (TOPIC_SYSTEM if key in LISTED else SCIENCE_SYSTEM)
+    user = f"TOPIC: {rec['topic']}\n" + (f"QUESTION: {ASKS[key]}\n" if person else "") + "\nSOURCES:\n" + "\n\n".join(f"[{s['url']}] {s['title']} ({s['authors']}, {s['year']}) {s['journal']}\n{s['text']}" for s in src)
+    jd = llm.json(system, user, strong=False, temperature=0.1, max_tokens=2500)
     if not isinstance(jd, dict):
         rec["status"] = "failed"; return rec
     texts = {s["url"]: _vnorm(s["text"]) for s in src}
@@ -1152,7 +1314,11 @@ def science_note(item, llm, sources=None, topic=None):
     if not rec["tags"]:
         rec["tags"] = _enum(jd.get("tags"), PRACTICES)[:3]
     # a note stands only on quotes that are really in the sources: fewer than two, and it is not used
+    if jd.get("relevant") is False:
+        rec["said_not_about_it"] = True                # the reader said the sources do not speak to the subject: whoever reads this record knows which it was
     rec["status"] = "ok" if (jd.get("relevant") is not False and len(good) >= 2 and rec["principle"] and rec["tags"]) else "thin"
+    if away and rec["status"] != "ok":
+        rec["status"] = "index_away"                   # thin, perhaps only because an index was away: nothing is written against the subject
     return rec
 
 def pick_science(notes, n, today=None):
@@ -1162,9 +1328,15 @@ def pick_science(notes, n, today=None):
         rec = notes.get(item[0])
         if not rec:
             due.append(((0, first.get(item[0], len(first)), pos), item))
-        elif _days_since(rec.get("written_at"), today) >= {"ok": SCIENCE_REFRESH_DAYS, "no_sources": 7, "failed": 2}.get(rec.get("status"), RETRY_DAYS):
+        elif rec.get("status") in ("thin", "no_sources") and int(rec.get("question") or 1) < QUESTION:
+            # Asked an older question and nothing stood: it was never really read. The subjects about the person take their place in the
+            # order they are read in ("the most important thing in this product"); the older strands follow them.
+            due.append(((0, first[item[0]] if item[0] in PERSON_TOPICS else len(first) + 1, pos), item))
+        elif _days_since(rec.get("written_at"), today) >= (7 if rec.get("indexes_that_did_not_answer") else
+                                                             {"ok": SCIENCE_REFRESH_DAYS, "no_sources": 7, "failed": 2}.get(rec.get("status"), RETRY_DAYS)):
             due.append(((1, 0, pos), item))        # no source found cost no question: searched again after a week, not a month;
-                                                   # no answer from the model is not the topic's fault: asked again after two days
+                                                   # no answer from the model is not the topic's fault: asked again after two days;
+                                                   # a note that stands on one index while the other was away is read again after a week, with both
     due.sort(key=lambda x: x[0])
     return [item for _, item in due[:max(0, n)]]
 
@@ -1177,15 +1349,17 @@ def discover_papers(state, notes, n, search=None):
         return []
     used, depth = int(state.get("paper_first") or 0), 20
     if used < len(FIRST_QUERIES):                    # the owner's searches of 21 November, once each, before the turn goes on
-        query, state["paper_first"] = FIRST_QUERIES[used], used + 1
+        query, turn = FIRST_QUERIES[used], ("paper_first", used + 1)
     else:
         i = int(state.get("paper_search") or 0)
-        query, state["paper_search"] = PAPER_QUERIES[i % len(PAPER_QUERIES)], i + 1
+        query, turn = PAPER_QUERIES[i % len(PAPER_QUERIES)], ("paper_search", i + 1)
         # The research does not end: every turn through the queries looks 20 papers further down the list of the most cited,
         # so a query never runs out of papers that have not been read (a night reads a few of them; the cap is years away).
         depth = min(PAPER_DEPTH_MAX, 20 * (1 + i // len(PAPER_QUERIES)))
     seen = set(state.get("papers_seen") or [])
-    fresh = [p for p in (search or europe_pmc)(query, n=depth) if paper_key(p) not in seen and paper_key(p) not in notes][:n]
+    found = (search or europe_pmc)(query, n=depth)       # an index that does not answer raises here, before the turn moves: the same search is made tomorrow
+    state[turn[0]] = turn[1]
+    fresh = [p for p in found if paper_key(p) not in seen and paper_key(p) not in notes][:n]
     state["papers_seen"] = sorted(seen | {paper_key(p) for p in fresh})[-8000:]
     return fresh
 
@@ -1517,20 +1691,28 @@ def run(budget=8, science=None, only=None, looks=None):
     # The reading of research comes first. These are text questions that any free model answers, and they are what the owner
     # asked for first (21 November 2026). That night they came last and were never asked: on the tenth lesson one model answered
     # 429 and the next refused the video, the stage read that as "nobody can be asked", and it stopped before reading one topic.
-    todo, unread, dead = [], 0, False
+    todo, unread, dead, away, away_tonight = [], 0, False, {}, set()
     if live:
         todo = [(item, None, None) for item in pick_science(notes, env("SCIENCE_BUDGET", "3") if science is None else science)]
         try:
             todo += [((paper_key(p), "", "", []), [p], p["title"]) for p in discover_papers(state, notes, env("PAPER_BUDGET", "2") if science is None else 0)]
             jsave(STATE, state)
         except Exception as e:
-            rep.error(f"open paper search: {e}")
+            if index_away(e):                        # 16 December 2026: the index answered 503 and the night was marked with an error that was not ours
+                rep.inc("open_paper_search_not_answered"); away["Europe PMC"] = away.get("Europe PMC", 0); away_tonight.add("Europe PMC")
+            else:
+                rep.error(f"open paper search: {e}")
     for item, sources, topic in todo:
         if time.time() > deadline or unread >= 3:   # three questions in a row without an answer: the models are away, the topics are not to blame
             rep.inc("stopped_early"); break
         try:
             before = nobody()
-            note = science_note(item, llm, sources=sources, topic=topic)
+            note = science_note(item, llm, sources=sources, topic=topic, away_tonight=away_tonight)
+            if note["status"] == "index_away":       # nothing is written against the subject: it is asked again tomorrow, when the index may answer
+                rep.inc("science_left_for_a_night_the_index_answers")
+                for name in note.get("indexes_that_did_not_answer") or []:
+                    away[name] = away.get(name, 0) + 1
+                continue
             if note["status"] == "failed":
                 unread += 1
                 if sources:   # a paper nobody answered about is free to be found again by its search
@@ -1546,10 +1728,17 @@ def run(budget=8, science=None, only=None, looks=None):
             if note["status"] != "ok" and prev.get("status") == "ok":   # a failed refresh never replaces a good note
                 rep.inc("science_kept"); continue
             jsave(os.path.join(SCIENCE_DIR, item[0] + ".json"), note)
+            if note.get("indexes_that_did_not_answer"):     # it stood on the index that answered: read again in a week, with both
+                rep.inc("science_stood_with_an_index_away")
             rep.inc(("paper_" if sources else "science_") + ("unanswered" if note["status"] == "failed" else note["status"]))
             log(f"SCIENCE {item[0]}: {note['status']} ({len(note.get('findings') or [])} checked of {note.get('quotes_offered', 0)} quotes)")
         except Exception as e:
             rep.error(f"science {item[0]}: {e}")
+    if away:
+        left = rep.counters.get("science_left_for_a_night_the_index_answers", 0)
+        rep.note("an open index of papers did not answer tonight (%s): %s" % (", ".join(sorted(away)),
+                 "%d subject%s left unread; nothing was written against them and they are asked again tomorrow" % (left, "" if left == 1 else "s") if left
+                 else "the open search was not made and keeps its turn"))
     lessons = all_lessons(jload(LESSONS, {}) or {}, store)
     teachers = build_teachers(lessons, studied, methods)
     per, n = env("METHOD_PER_TEACHER", "3"), (budget if live and not dead else 0)

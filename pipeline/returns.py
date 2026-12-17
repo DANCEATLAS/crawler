@@ -98,6 +98,28 @@ def measure(root=".", today=None):
         put("pedagogy", says, waiting > 3 * max(1, ok + nl) or (asked >= 10 and so * 4 < asked), lessons_waiting=waiting, watched_last_night=ok + nl, not_lessons=nl,
             steps_asked=asked, steps_counted=so, teachers_do_not_count=nc, readers_differed=df)
 
+    # the reading of studies (17 December 2026). Nothing here counted it until that day, and twelve subjects about the person had a record
+    # and not one finding: a subject with a record is not a subject read. Counted from the notes themselves, not from the night's counters.
+    if "teaching" in last:
+        from . import teaching as T
+        notes = {}
+        for f in glob.glob(os.path.join(root, T.SCIENCE_DIR, "*.json")):
+            n = jload(f, {}) or {}
+            if isinstance(n, dict) and n.get("key"):
+                notes[n["key"]] = n
+        stands = lambda k: (notes.get(k) or {}).get("status") == "ok"
+        keys = [item[0] for item in T.SCIENCE]
+        read, person_read = sum(1 for k in keys if stands(k)), sum(1 for k in T.PERSON_TOPICS if stands(k))
+        nothing = sum(1 for k in keys if k in notes and not stands(k))
+        c = _c(last, "teaching")
+        ok, thin, none, left = (int(c.get(k) or 0) for k in ("science_ok", "science_thin", "science_no_sources", "science_left_for_a_night_the_index_answers"))
+        says = ("of %d subjects of study, %d stand on findings found in their sources; of the %d about the person, %d; %d have a record on which nothing stood; "
+                "last night %d were read and stood and %d did not stand" % (len(keys), read, len(T.PERSON_TOPICS), person_read, nothing, ok, thin + none))
+        says += "; %d were left unread because an index of papers did not answer" % left if left else ""
+        put("teaching", says, person_read * 2 < len(T.PERSON_TOPICS) or (ok + thin + none >= 3 and not ok), subjects=len(keys), stand_on_findings=read,
+            about_the_person=len(T.PERSON_TOPICS), about_the_person_that_stand=person_read, a_record_and_nothing_stood=nothing,
+            stood_last_night=ok, did_not_stand_last_night=thin + none, left_for_the_index=left)
+
     # the films: the dances that have none, and whether the newest search has looked for them
     cache = _j(root, "crawler_cache.json", default={}) or {}
     blank = [cache[d["slug"]] for d in _j(root, "dance_list.json", default=[]) or [] if isinstance(d, dict) and d.get("publish") and not d.get("has_hero")

@@ -47,6 +47,27 @@ class ReturnsTests(TemporaryProject):
         self.assertEqual((m["health"]["weak"], m["health"]["figures"]["questions_asked_last_night"]), (False, 90))                                           # few lessons wait: an idle night is not marked for that
         self.assertNotIn("near", m)                                                                                                                           # no rule is written for it: it is left out, not called good
 
+    def test_a_subject_of_study_with_a_record_is_not_a_subject_read(self):
+        # 17 December 2026: twelve subjects about the person had a record ("thin", "no sources") and not one finding, and nothing counted it
+        from . import teaching as T
+        older = [k for k, *_ in T.SCIENCE if k not in T.PERSON_TOPICS]
+        for k in older[:10]:
+            self.save("pedagogy/science/%s.json" % k, {"key": k, "status": "ok", "findings": [{}, {}]})
+        self.save("pedagogy/science/%s.json" % older[10], {"key": older[10], "status": "thin", "findings": []})
+        for k in T.PERSON_TOPICS[:5]:
+            self.save("pedagogy/science/%s.json" % k, {"key": k, "status": "thin", "findings": []})
+        self.save("pedagogy/science/paper-med-1.json", {"key": "paper-med-1", "status": "ok"})                # a paper of the open search is not a subject
+        self.world(runs=[run_of("teaching", science_thin=5, science_no_sources=1)])
+        m = returns.measure(".", today="2026-12-17")["stages"]["teaching"]
+        self.assertEqual((m["weak"], m["figures"]), (True, {"subjects": len(T.SCIENCE), "stand_on_findings": 10, "about_the_person": 32, "about_the_person_that_stand": 0, "a_record_and_nothing_stood": 6,
+                                                            "stood_last_night": 0, "did_not_stand_last_night": 6, "left_for_the_index": 0}))
+        self.assertIn("of the 32 about the person, 0; 6 have a record on which nothing stood; last night 0 were read and stood and 6 did not stand", m["says"])
+        for k in T.PERSON_TOPICS[:20]:
+            self.save("pedagogy/science/%s.json" % k, {"key": k, "status": "ok", "findings": [{}, {}]})
+        self.world(runs=[run_of("teaching", science_ok=4, science_left_for_a_night_the_index_answers=2)])
+        m = returns.measure(".", today="2026-12-18")["stages"]["teaching"]
+        self.assertEqual((m["weak"], m["figures"]["about_the_person_that_stand"], m["says"].endswith("; 2 were left unread because an index of papers did not answer")), (False, 20, True))
+
     def test_the_file_is_written_with_a_history_and_the_checklist_calls_a_weak_stage_working_in_part(self):
         self.world()
         with patch("builtins.print"):

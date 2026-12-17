@@ -23,7 +23,8 @@ ask what studies can answer: makers of motion, makers of music, why people stay,
 and since 16 December 2026 (the owner: "all the time to study what exists, what is new") how an AI behaves naturally with a
 person, machines that befriend, and what dancing does to a person.
 For one of them a night, the newest studies are taken from the open index of papers the machine already reads (Europe PMC:
-no key, no cost, abstracts open to read). One model says in its own words what each abstract found and which main line of
+no key, no cost, abstracts open to read), and since 17 December 2026, for the six subjects whose field posts its newest work
+as preprints, from a second one as well (arXiv: open, no key, no cost; a preprint is reviewed by nobody yet and says so). One model says in its own words what each abstract found and which main line of
 the checklist it bears on; a DIFFERENT model checks each reading against the abstract, and among the readings there is
 always one claim that is false by construction: a checker that says the abstract said it keeps nothing that night.
 A reading that repeats a run of the abstract's own words is dropped: a source's text is not copied.
@@ -70,6 +71,20 @@ STUDIES = OrderedDict((                                 # the subjects studies c
     ("what_dancing_does", '(ABSTRACT:dance OR ABSTRACT:dancing) AND (ABSTRACT:randomized OR ABSTRACT:randomised OR ABSTRACT:"meta-analysis") AND (ABSTRACT:"muscle strength" OR ABSTRACT:balance OR ABSTRACT:cognition OR ABSTRACT:depression OR ABSTRACT:mood OR ABSTRACT:sleep OR ABSTRACT:loneliness OR ABSTRACT:"self-esteem")'),
 ))
 THE_INDEX_OF_STUDIES = "Europe PMC"
+# A second index for the subjects whose field posts its newest work as preprints (the list's line F8.1.4, open since 13 December 2026).
+# The first is an index of the life sciences: it holds trials with people, and almost nothing of what the makers of motion and of music
+# and the builders of talking machines write. arXiv is open to a machine (no key, no cost, one request every three seconds); a preprint
+# is reviewed by nobody yet, and each reading taken from one carries that in its journal. What it is asked is its abs field, and each
+# question was put to it by hand on 17 December 2026 with its four newest papers read by title.
+THE_SECOND_INDEX = "arXiv"
+ALSO_ASKED = OrderedDict((
+    ("makers_of_motion", '(abs:"dance generation" OR abs:"motion generation" OR abs:"motion synthesis" OR abs:"music-to-dance" OR abs:"text-to-motion") AND (abs:dance OR abs:"human motion")'),
+    ("teaching_with_devices", '(abs:dance OR abs:"motor learning" OR abs:"movement training") AND (abs:"augmented reality" OR abs:"virtual reality" OR abs:"mixed reality" OR abs:avatar OR abs:"virtual instructor") AND (abs:learning OR abs:teaching OR abs:feedback)'),
+    ("makers_of_music", '(abs:"music generation" OR abs:"generative music" OR abs:"text-to-music" OR abs:"AI-generated music")'),
+    ("children_and_devices", '(abs:"virtual reality" OR abs:"augmented reality" OR abs:chatbot OR abs:"AI companion" OR abs:"conversational agent" OR abs:"smart glasses") AND (abs:children OR abs:adolescents) AND (abs:safety OR abs:harm OR abs:wellbeing OR abs:"screen time" OR abs:privacy)'),
+    ("natural_behaviour_with_a_person", '(abs:"conversational agent" OR abs:"spoken dialogue" OR abs:"virtual agent" OR abs:"voice assistant" OR abs:"social robot") AND (abs:"turn-taking" OR abs:proactive OR abs:backchannel OR abs:rapport OR abs:"co-speech gesture" OR abs:"long-term interaction")'),
+    ("machines_that_befriend", '(abs:"AI companion" OR abs:"companion chatbot" OR abs:"social chatbot" OR abs:"AI chatbot" OR abs:"conversational AI") AND (abs:loneliness OR abs:"emotional dependence" OR abs:"problematic use" OR abs:attachment OR abs:wellbeing OR abs:"well-being")'),
+))
 STUDIES_A_NIGHT, STUDIES_FETCHED, STUDIES_NO_OLDER_THAN, STUDY_TEXT = 5, 25, 730, 1800      # read a night; asked of the index; days; characters of an abstract shown to a model
 STUDIES_FRESH_FOR = 30                                  # days a subject's studies count as current: the round of eight takes eight nights
 STUDIES_KEPT = {"found": 400, "nights": 200, "seen": 500}
@@ -225,6 +240,22 @@ def newest_studies(query, day, n=STUDIES_FETCHED):
     return out, as_given == [p["published"] for p in out]
 
 
+def newest_preprints(query, day, n=STUDIES_FETCHED):
+    """The newest preprints of the second index whose abstract matches, in the shape newest_studies gives. Nothing older than two years."""
+    from datetime import date, timedelta
+    from .teaching import arxiv
+    since = (date.fromisoformat(day[:10]) - timedelta(days=STUDIES_NO_OLDER_THAN)).isoformat()
+    return [{"address": p["url"], "title": p["title"][:240], "published": p["published"], "journal": p["journal"][:90], "text": p["text"][:STUDY_TEXT]}
+            for p in arxiv(query, n=n, newest=True) if p["published"] >= since]
+
+
+def indexes_of(subject):
+    """Where a subject's studies are read from, in words."""
+    if subject not in STUDIES:
+        return None
+    return THE_INDEX_OF_STUDIES + (" and %s (preprints)" % THE_SECOND_INDEX if subject in ALSO_ASKED else "")
+
+
 def in_its_own_words(says, abstract, run=8):
     """False when the reading repeats a run of the abstract's own words. A source's text is not copied."""
     a = " " + " ".join(re.findall(r"\w+", abstract.lower())) + " "
@@ -303,8 +334,9 @@ def read_studies(llm, subject, papers, doc, lines, kids, idx, day):
     return kept, "read", count
 
 
-def studies_tonight(root, llm, state, day, rep, index=None):
-    """One subject's newest studies, read against the list. The round moves on unless nobody could be asked or the index did not answer."""
+def studies_tonight(root, llm, state, day, rep, index=None, second=None):
+    """One subject's newest studies, read against the list. The round moves on unless nobody could be asked or no index answered.
+    index, second: stand-ins for the two indexes. With a stand-in for the first and none for the second, the second is not asked."""
     from .common import jload
     st = state.setdefault("studies", {})
     for key, kind in (("seen", dict), ("last_read", dict), ("read", dict), ("kept", dict), ("found", list), ("nights", list)):
@@ -313,12 +345,30 @@ def studies_tonight(root, llm, state, day, rep, index=None):
     turn = int(st.get("turn") or 0)
     subject = list(STUDIES)[turn % len(STUDIES)]
     night = OrderedDict((("day", day), ("subject", subject)))
+    away, asked = [], 1
     try:
         papers, newest_first = (index or newest_studies)(STUDIES[subject], day)
     except Exception as e:
+        papers, newest_first = [], False
+        away.append((THE_INDEX_OF_STUDIES, what_it_said(e)))
+    if subject in ALSO_ASKED and (second is not None or index is None):
+        asked = 2
+        try:
+            more = (second or newest_preprints)(ALSO_ASKED[subject], day)
+            have = {p["address"] for p in papers}
+            papers = sorted(papers + [p for p in more if p["address"] not in have], key=lambda p: p["published"], reverse=True)
+            night["from_the_second_index"] = len(more)
+            rep.inc("studies_in_the_second_index", len(more))
+        except Exception as e:
+            away.append((THE_SECOND_INDEX, what_it_said(e)))
+    if len(away) == asked:
         rep.inc("the_index_of_studies_did_not_answer")
-        rep.note("the open index of papers did not answer tonight (%s): the same subject is read tomorrow" % what_it_said(e))
+        rep.note("the open index of papers did not answer tonight (%s): the same subject is read tomorrow" % "; ".join(said for _, said in away))
         return
+    if away:                                                    # one of two answered: the subject is read from it, and the other's studies come at the subject's next turn
+        night["index_away"] = away[0][0]
+        rep.inc("one_index_of_studies_did_not_answer")
+        rep.note("%s did not answer tonight (%s): %s is read from the other index" % (away[0][0], away[0][1], subject))
     seen = list(st["seen"].get(subject) or [])
     new = [p for p in papers if p["address"] not in seen][:STUDIES_A_NIGHT]
     night.update(in_the_index=len(papers), given_newest_first=bool(newest_first), new=len(new))
@@ -380,7 +430,7 @@ def public(state, day):
         read_on = (st.get("last_read") or {}).get(key)
         subjects[key] = OrderedDict((("asks", asks), ("last_answered", last.get("on") if last else None), ("current", bool(last and (days_between(last["on"], day) or 0) <= FRESH_FOR)),
                                      ("by", last.get("model") if last else None), ("reading", last.get("says") if last else None), ("found_at", last.get("sources") if last else []),
-                                     ("studies", OrderedDict((("index", THE_INDEX_OF_STUDIES if key in STUDIES else None), ("last_read", read_on),
+                                     ("studies", OrderedDict((("index", indexes_of(key)), ("last_read", read_on),
                                                               ("current", bool(read_on and (days_between(read_on, day) or 0) <= STUDIES_FRESH_FOR)),
                                                               ("read", int((st.get("read") or {}).get(key) or 0)), ("kept", int((st.get("kept") or {}).get(key) or 0)))))))
     found = list(st.get("found") or [])
@@ -398,7 +448,7 @@ def public(state, day):
                         ("answered", sum(1 for s in subjects.values() if s["last_answered"])), ("current", sum(1 for s in subjects.values() if s["current"]))))
 
 
-def run(root=".", llm=None, index=None):
+def run(root=".", llm=None, index=None, second=None):
     from .common import Report, jload, jsave, today
     rep, day = Report("watch"), today()
     path = os.path.join(root, "pipeline_state", "watch.json")
@@ -432,7 +482,7 @@ def run(root=".", llm=None, index=None):
             rep.note("no free model answered with a search tonight" + (" (" + said + ")" if said else ""))
     if getattr(llm, "enabled", False) and callable(getattr(llm, "json", None)):
         asked = int(getattr(llm, "requests", 0) or 0)
-        studies_tonight(root, llm, state, day, rep, index)
+        studies_tonight(root, llm, state, day, rep, index, second)
         rep.inc("questions_about_studies", int(getattr(llm, "requests", 0) or 0) - asked)
     if json.dumps(state, sort_keys=True) != before:
         jsave(path, state)
