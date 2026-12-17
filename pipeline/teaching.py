@@ -1698,7 +1698,7 @@ def run(budget=8, science=None, only=None, looks=None):
     # The reading of research comes first. These are text questions that any free model answers, and they are what the owner
     # asked for first (21 November 2026). That night they came last and were never asked: on the tenth lesson one model answered
     # 429 and the next refused the video, the stage read that as "nobody can be asked", and it stopped before reading one topic.
-    todo, unread, dead, away, away_tonight, want, asked = [], 0, False, {}, set(), 0, 0
+    todo, unread, dead, away, away_tonight, want, asked, fell = [], 0, False, {}, set(), 0, 0, []
     if live:
         want = env("SCIENCE_BUDGET", "3") if science is None else science
         # Four times the subjects a night reads are taken, in their order, and the night stops at the number it reads. 17 December 2026
@@ -1728,6 +1728,10 @@ def run(budget=8, science=None, only=None, looks=None):
                     away[name] = away.get(name, 0) + 1
                 if note.get("model_asked"):          # a question was spent on it and it did not stand on the index that answered: it counts as one of the night's
                     asked += 1; rep.inc("science_asked_and_did_not_stand_with_an_index_away")
+                    # nothing is written against it, so why it fell is said here: on 17 December (atlas_daily 130) three fell and nothing told why
+                    fell.append("%s (%d of %d quotes found in %d sources%s)" % (item[0], len(note.get("findings") or []), int(note.get("quotes_offered") or 0), len(note.get("sources") or []),
+                                                                                 "; the reader said they are not about it" if note.get("said_not_about_it") else ""))
+                    log(f"SCIENCE {fell[-1]}: asked about, did not stand with an index away, not written")
                 continue
             asked += 0 if sources else 1
             if note["status"] == "failed":
@@ -1756,6 +1760,8 @@ def run(budget=8, science=None, only=None, looks=None):
         rep.note("an open index of papers did not answer tonight (%s): %s" % (", ".join(sorted(away)),
                  "%d subject%s left unread; nothing was written against them and they are asked again tomorrow" % (left, "" if left == 1 else "s") if left
                  else "the open search was not made and keeps its turn"))
+    if fell:
+        rep.note("asked about and did not stand while an index was away, nothing written: " + "; ".join(fell))
     lessons = all_lessons(jload(LESSONS, {}) or {}, store)
     teachers = build_teachers(lessons, studied, methods)
     per, n = env("METHOD_PER_TEACHER", "3"), (budget if live and not dead else 0)

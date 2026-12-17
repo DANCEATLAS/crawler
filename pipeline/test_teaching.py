@@ -988,6 +988,8 @@ class TeachingResearchTests(Project):
         self.assertEqual((rec["errors"], model.asked, c.get("science_ok"), c.get("science_left_for_a_night_the_index_answers"), c.get("science_asked_and_did_not_stand_with_an_index_away"), written),
                          ([], ["science", "science"], 1, 6, 1, [due[6]]))
         self.assertEqual(jload("pedagogy/science/%s.json" % due[6])["indexes_that_did_not_answer"], ["Europe PMC"])
+        # nothing is written against the one that fell, so the night's own note says why it fell
+        self.assertTrue(any(n.startswith("asked about and did not stand while an index was away, nothing written: %s (0 of 0 quotes found in 3 sources)" % due[5]) for n in rec["notes"]))
 
     def test_with_the_engine_off_nothing_is_asked_and_the_tables_are_still_rebuilt(self):
         jsave("tutorial_results.json", LESSONS)
