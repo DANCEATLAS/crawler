@@ -617,7 +617,14 @@ class TeachingResearchTests(Project):
         self.assertEqual((teaching.STRANDS[4][0], list(teaching.STRANDS[4][2])), ("music", list(teaching.MUSIC_TOPICS)))
         # 16 December 2026: how BDF comes to know its client, a machine that does a person good, what dancing does to a person: read first, after the others
         before16 = {k: {"status": "ok", "written_at": "2026-12-07T20:00:00Z"} for k in teaching.FIRST_TOPICS if k not in teaching.PERSON_TOPICS}
-        self.assertEqual([i[0] for i in teaching.pick_science(before16, 3, dt.date(2026, 12, 16))], list(teaching.PERSON_TOPICS[:3]))
+        self.assertEqual([i[0] for i in teaching.pick_science(before16, 3, dt.date(2026, 12, 16))], [k for k in teaching.PERSON_TOPICS if k not in teaching.LEANS_ON_THE_FIELD][:3])
+        # 17 December 2026, 11:54: what leans on the field of human-like AI "is not that critical right now" and goes on only where it takes no
+        # resources: its subjects are read last, after everything about the person that is not of that field
+        order16 = [i[0] for i in teaching.pick_science(before16, len(teaching.SCIENCE), dt.date(2026, 12, 16))]
+        self.assertEqual((order16[:20], order16[-12:], len(teaching.LEANS_ON_THE_FIELD)),
+                         ([k for k in teaching.PERSON_READ_IN if k not in teaching.LEANS_ON_THE_FIELD], [k for k in teaching.PERSON_READ_IN if k in teaching.LEANS_ON_THE_FIELD], 12))
+        # between them: every subject of the older strands that was never read (teaching a dance comes before the field of machines)
+        self.assertTrue(order16[20:-12] and not any(k in teaching.PERSON_TOPICS for k in order16[20:-12]))
         self.assertEqual((teaching.STRANDS[-1][0], list(teaching.STRANDS[-1][2]), len(teaching.PERSON_TOPICS)), ("person", list(teaching.PERSON_TOPICS), 32))
         # the same day, 12:52: the links of the one process he named, the layer between a person and a screen that holds, and how a talk with a machine is begun
         for key in ("dance_and_the_muscles", "dance_and_the_brain", "dance_and_good_mood", "moving_in_place_of_a_screen_that_holds", "when_moving_itself_becomes_a_compulsion",
@@ -840,7 +847,11 @@ class TeachingResearchTests(Project):
         for k in teaching.PERSON_READ_IN[:3]:
             stood[k] = {"status": "thin", "written_at": "2026-12-16T06:07:00Z"}
         stood[teaching.PERSON_READ_IN[6]] = {"status": "no_sources", "written_at": "2026-12-16T21:11:00Z"}
-        self.assertEqual([i[0] for i in teaching.pick_science(stood, 8, today)], list(teaching.PERSON_READ_IN[:8]))
+        comes_first = [k for k in teaching.PERSON_READ_IN if k not in teaching.LEANS_ON_THE_FIELD]
+        self.assertEqual([i[0] for i in teaching.pick_science(stood, 8, today)], comes_first[:8])
+        # the older strands' subject that is asked again comes before what leans on the field, and after the rest about the person
+        whole = [i[0] for i in teaching.pick_science(stood, len(teaching.SCIENCE), today)]
+        self.assertEqual((whole[:20], whole[20], whole[21:]), (comes_first, "virtual_coaches", [k for k in teaching.PERSON_READ_IN if k in teaching.LEANS_ON_THE_FIELD]))
         after = dict(stood, **{k: {"status": "ok", "written_at": "2026-12-17T20:00:00Z", "question": teaching.QUESTION} for k in teaching.PERSON_TOPICS})
         self.assertEqual([i[0] for i in teaching.pick_science(after, 8, today)], ["virtual_coaches"])
         again = dict(after, virtual_coaches={"status": "thin", "written_at": "2026-12-17T20:00:00Z", "question": teaching.QUESTION})
@@ -938,22 +949,31 @@ class TeachingResearchTests(Project):
             # and one that does not stand is not written "thin": the papers it lacked may be the ones that did not come
             weak = teaching.science_note(both, Model(note=dict(NOTE, tags=["imagery"], findings=[])))
             self.assertEqual(weak["status"], "index_away")
-        # a whole night with the index away: nothing is written, nothing is an error, the open search keeps its turn
+        # a whole night with the indexes away: nothing is written, nothing is an error, the open search keeps its turn. (Fifteen subjects
+        # are read from an encyclopedia page alone and ask no index; here they stand already, so that every subject due needs an index.)
         jsave("tutorial_results.json", LESSONS)
         jsave("pedagogy/research_state.json", {"paper_first": len(teaching.FIRST_QUERIES), "paper_search": 5})
+        of_no_index = sorted(i[0] for i in teaching.SCIENCE if not i[2] and i[0] not in teaching.ARXIV)
+        for key in of_no_index:
+            jsave("pedagogy/science/%s.json" % key, {"key": key, "status": "ok", "written_at": common.now_iso(), "question": teaching.QUESTION})
         model, asked_of_the_index = Model(note=dict(NOTE, tags=["imagery"])), []
         def away(q, n=4):
+            if not q:                                          # as the index itself: a subject with no question for it is not asked of it
+                return []
             asked_of_the_index.append(q)
             raise down
         with patch.object(teaching, "LLM", return_value=model), patch.object(teaching, "ytdlp_search", return_value=[]), patch.object(teaching, "europe_pmc", side_effect=away), \
-                patch.object(teaching, "arxiv", side_effect=TimeoutError()), patch("pipeline.sources.wiki_page", return_value=page), patch.object(common, "log"), patch.object(common, "warn"), patch.object(teaching, "warn"):
+                patch.object(teaching, "arxiv", side_effect=TimeoutError()) as second, patch("pipeline.sources.wiki_page", return_value=page) as pages, patch.object(common, "log"), patch.object(common, "warn"), \
+                patch.object(teaching, "warn"):
             rec = teaching.run(budget=0, science=None)
         c = rec["counters"]
-        self.assertEqual(len(asked_of_the_index), 1)           # found away once, by the open search: it is not asked again for every subject of the night
+        # found away once each: the first index by the open search, the second by the first subject that asked it. Neither is asked again for
+        # every subject of the night, and no encyclopedia page is fetched for a subject that is left
+        self.assertEqual((len(asked_of_the_index), second.call_count, pages.call_count, len(of_no_index)), (1, 1, 1, 15))
         self.assertEqual((rec["errors"], c.get("science_left_for_a_night_the_index_answers"), c.get("open_paper_search_not_answered"), c.get("science_thin"), c.get("science_no_sources"), model.asked),
-                         ([], 12, 1, None, None, []))            # four times the night's three are taken in order; none could be read
-        self.assertEqual(([f for f in os.listdir("pedagogy/science")] if os.path.isdir("pedagogy/science") else [], jload("pedagogy/research_state.json")["paper_search"]), ([], 5))
-        self.assertTrue(any("did not answer tonight (Europe PMC" in n and "12 subjects left unread" in n for n in rec["notes"]))
+                         ([], len(teaching.SCIENCE) - 15, 1, None, None, []))            # every subject due is taken in order; none could be read
+        self.assertEqual((sorted(f[:-5] for f in os.listdir("pedagogy/science")), jload("pedagogy/research_state.json")["paper_search"]), (of_no_index, 5))
+        self.assertTrue(any("did not answer tonight (Europe PMC" in n and "subjects left unread" in n for n in rec["notes"]))
 
     def test_a_subject_left_for_an_index_that_is_away_does_not_stand_in_the_way_of_the_next(self):
         # 17 December 2026 (atlas_daily 129): the first index had been away since the evening before. The six subjects due were five that only it holds and one
@@ -963,9 +983,10 @@ class TeachingResearchTests(Project):
         for key, _, _, _ in teaching.SCIENCE:
             if key not in teaching.PERSON_TOPICS or key in teaching.PERSON_READ_IN[:5]:
                 jsave("pedagogy/science/%s.json" % key, dict(stands, key=key))
-        due = [k for k in teaching.PERSON_READ_IN if k not in teaching.PERSON_READ_IN[:5]]
-        self.assertEqual(([k in teaching.ARXIV for k in due[:8]], [i[0] for i in teaching.pick_science(teaching._records(teaching.SCIENCE_DIR), 8, dt.date(2026, 12, 17))]),
-                         ([False, False, False, False, False, True, True, True], due[:8]))
+        due = [i[0] for i in teaching.pick_science(teaching._records(teaching.SCIENCE_DIR), len(teaching.SCIENCE), dt.date(2026, 12, 17))]
+        only_the_first = [k for k in due if k not in teaching.ARXIV]
+        # what comes first is held by the first index only (18 subjects); the second index holds what leans on the field, read last (9 not yet read)
+        self.assertEqual((len(due), due[:18] == only_the_first, all(k in teaching.LEANS_ON_THE_FIELD for k in due[18:]), len(only_the_first)), (27, True, True, 18))
         jsave("tutorial_results.json", LESSONS)
         jsave("pedagogy/research_state.json", {"paper_first": len(teaching.FIRST_QUERIES), "paper_search": 5})
         preprints = [dict(PAPER, url="https://arxiv.org/abs/2501.0000%d" % i, kind="preprint", journal="arXiv (a preprint: not reviewed)") for i in (1, 2, 3)]
@@ -984,12 +1005,12 @@ class TeachingResearchTests(Project):
             rec = teaching.run(budget=0, science=2)
         c = rec["counters"]
         written = sorted(k for k in due if os.path.exists("pedagogy/science/%s.json" % k))
-        # five were left at no cost, the sixth was asked about and did not stand (nothing is written against it), the seventh stood: two questions, the night's number
+        # eighteen were left at no cost, the nineteenth was asked about and did not stand (nothing is written against it), the twentieth stood: two questions, the night's number
         self.assertEqual((rec["errors"], model.asked, c.get("science_ok"), c.get("science_left_for_a_night_the_index_answers"), c.get("science_asked_and_did_not_stand_with_an_index_away"), written),
-                         ([], ["science", "science"], 1, 6, 1, [due[6]]))
-        self.assertEqual(jload("pedagogy/science/%s.json" % due[6])["indexes_that_did_not_answer"], ["Europe PMC"])
+                         ([], ["science", "science"], 1, 19, 1, [due[19]]))
+        self.assertEqual(jload("pedagogy/science/%s.json" % due[19])["indexes_that_did_not_answer"], ["Europe PMC"])
         # nothing is written against the one that fell, so the night's own note says why it fell
-        self.assertTrue(any(n.startswith("asked about and did not stand while an index was away, nothing written: %s (0 of 0 quotes found in 3 sources)" % due[5]) for n in rec["notes"]))
+        self.assertTrue(any(n.startswith("asked about and did not stand while an index was away, nothing written: %s (0 of 0 quotes found in 3 sources)" % due[18]) for n in rec["notes"]))
 
     def test_with_the_engine_off_nothing_is_asked_and_the_tables_are_still_rebuilt(self):
         jsave("tutorial_results.json", LESSONS)

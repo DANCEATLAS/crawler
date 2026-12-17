@@ -499,6 +499,16 @@ PERSON_READ_IN = (
     "dance_and_good_mood", "dancing_and_feeling_less_alone", "what_keeps_people_from_dancing",
     "a_first_step_for_a_person_who_does_not_move", "moving_in_a_heavy_body", "speaking_without_pressure", "one_habit_opens_the_door_to_others")
 PERSON_SCIENCE.sort(key=lambda item: PERSON_READ_IN.index(item[0]))        # a subject with no place in the order fails here, at import
+# What leans on the field of human-like AI (the owner, 17 December 2026, 11:54): how an active conversation is made, in which BDF is the one
+# who starts, asks and wants to try something, "is not that critical right now", because "in the end we will have to lean on some development
+# in this field"; it goes on "unless it takes no resources". What is most important today, in his words, is what is human: the dance styles
+# and the knowledge around them, and teaching. So these subjects are read last: after the subjects about what does a person good or harm,
+# about what dancing does and about the first step, and after the subjects of the older strands that are asked again. Six short questions a
+# night come out of the free questions the night leaves unused (666 of about 1,000 were asked on 16 December); they take nothing from the lessons.
+LEANS_ON_THE_FIELD = ("finding_what_a_person_likes_by_showing", "signs_of_interest_in_a_person", "reading_a_feeling_from_a_face", "the_smallest_reactions",
+                      "reading_a_feeling_from_a_voice", "rapport_with_a_figure_on_a_screen", "how_a_figure_moves_when_it_talks", "a_figure_almost_human",
+                      "how_a_talk_with_a_machine_is_begun", "a_machine_that_speaks_first", "taking_turns_with_a_machine", "a_figure_that_stays_with_a_person_for_months")
+assert all(key in PERSON_READ_IN for key in LEANS_ON_THE_FIELD)
 SCIENCE += PERSON_SCIENCE
 PERSON_TOPICS = tuple(key for key, _, _, _ in PERSON_SCIENCE)
 LISTED = frozenset(key for key, _, _, _ in SCIENCE)        # the subjects somebody chose; a paper of the open search is not one of them
@@ -1250,6 +1260,9 @@ def science_sources(item, away_tonight=None):
         if index_away(e):
             skip.add(name)
         warn("science " + name, key, type(e).__name__)
+    reads = (["arXiv"] if key in ARXIV else []) + (["Europe PMC"] if query else [])
+    if reads and all(name in skip for name in reads):      # every index this subject is read from was found away tonight: it is left, and its page is not fetched for nothing
+        return Found([], reads)
     if wiki:
         try:
             from .sources import wiki_page
@@ -1326,12 +1339,13 @@ def pick_science(notes, n, today=None):
     first, due = {k: i for i, k in enumerate(FIRST_TOPICS)}, []
     for pos, item in enumerate(SCIENCE):
         rec = notes.get(item[0])
+        last = len(first) + 2 if item[0] in LEANS_ON_THE_FIELD else None     # read when nothing that comes first can be: it costs nothing
         if not rec:
-            due.append(((0, first.get(item[0], len(first)), pos), item))
+            due.append(((0, last or first.get(item[0], len(first)), pos), item))
         elif rec.get("status") in ("thin", "no_sources") and int(rec.get("question") or 1) < QUESTION:
             # Asked an older question and nothing stood: it was never really read. The subjects about the person take their place in the
             # order they are read in ("the most important thing in this product"); the older strands follow them.
-            due.append(((0, first[item[0]] if item[0] in PERSON_TOPICS else len(first) + 1, pos), item))
+            due.append(((0, last or (first[item[0]] if item[0] in PERSON_TOPICS else len(first) + 1), pos), item))
         elif _days_since(rec.get("written_at"), today) >= (7 if rec.get("indexes_that_did_not_answer") else
                                                              {"ok": SCIENCE_REFRESH_DAYS, "no_sources": 7, "failed": 2}.get(rec.get("status"), RETRY_DAYS)):
             due.append(((1, 0, pos), item))        # no source found cost no question: searched again after a week, not a month;
@@ -1701,11 +1715,12 @@ def run(budget=8, science=None, only=None, looks=None):
     todo, unread, dead, away, away_tonight, want, asked, fell = [], 0, False, {}, set(), 0, 0, []
     if live:
         want = env("SCIENCE_BUDGET", "3") if science is None else science
-        # Four times the subjects a night reads are taken, in their order, and the night stops at the number it reads. 17 December 2026
+        # Every subject that is due is taken, in its order, and the night stops at the number it asks about. 17 December 2026
         # (atlas_daily 129): the first index had been away since the evening before, the six subjects due were five that only it holds and one that did
         # not stand without it, and behind them stood eight subjects the second index could have given. A subject left for an index that
-        # is away costs nothing and must not stand in the way of the next.
-        todo = [(item, None, None) for item in pick_science(notes, 4 * want)]
+        # is away costs nothing and must not stand in the way of the next. (Four times the night's number were taken at first; since the
+        # subjects that lean on the field are read last, that window could end before them.)
+        todo = [(item, None, None) for item in pick_science(notes, len(SCIENCE) if want else 0)]
         try:
             todo += [((paper_key(p), "", "", []), [p], p["title"]) for p in discover_papers(state, notes, env("PAPER_BUDGET", "2") if science is None else 0)]
             jsave(STATE, state)

@@ -2,6 +2,7 @@
 
 The vision is kept up to date: what he says about what the product is for is added here in his words on the day he says
 it (rule 19 of the ledger). 'what_one_process_does' and 'how_it_is_worked_on' are from his second talk of that day, 12:52.
+'what_comes_first' is of 17 December 2026, 11:54.
 
 He asked that every platform that works on this vision understand it completely: "what we are doing is the vision, and it
 is a much bigger vision than being an online dance workshop." The door of the library (manifest.json) and the mentor's
@@ -14,7 +15,7 @@ from collections import OrderedDict
 
 SAID_ON = "2026-12-16"
 PURPOSE = OrderedDict((
-    ("said_by", "the owner of Dance Atlas, 16 December 2026, in two talks that day (translated from Hebrew, shortened)"),
+    ("said_by", "the owner of Dance Atlas, 16 December 2026, in two talks that day, and 17 December for what comes first (translated from Hebrew, shortened)"),
     ("it_is_not", "An online dance workshop. 'What we are doing is the vision, and it is a much bigger vision.'"),
     ("the_time_it_is_made_for", "Artificial personalities are taking a human face: a friend, a partner for life, a human touch. Soon one cannot be told from a natural "
                                 "personality. People already surround themselves with a human illusion; some are led by it into addictive friendships, away from the world, "
@@ -44,6 +45,16 @@ PURPOSE = OrderedDict((
         "Whoever takes up the work goes back to the vision and the list every time, reads them in full (VISION_AND_LIST.md), and draws from them, better each time, how the product can be brought closer to the vision.",
         "The owner is not asked what is missing. What exists and what is new is studied all the time: the knowledge of the dances and of everything around their culture, how a dance is taught, "
         "how an interaction with a person is begun and kept moving, and every technology by which an AI behaves naturally with a person."]),
+    ("what_comes_first", [
+        "The owner, 17 December 2026: what is most important today is what is human. The dance styles and the knowledge around them, everything that can be known; and the ability to teach: "
+        "one, to build a positive image; two, to teach a specific dance.",
+        "Much knowledge is to be gathered in both, possibly over many years, and joined into a view of the world: in teaching, and in the dance styles.",
+        "It has to be certain that the information held is the right information, and that comes through cross-references. The way, in his words of the same day: find every bit, "
+        "cross-reference, build a big picture from crumbs.",
+        "How an active conversation is made, in which BDF is the one who starts, asks and wants to try something, will lean in the end on what the field of human-like AI develops. It is not "
+        "critical now and goes on only where it takes no resources. It is fitted in when it reaches an interaction between friends that is not passive, is interesting and has the human dimension; "
+        "then it is very important.",
+        "The database is to be the healthiest, so that on the day it can pass to an agent that handles the platform and gives everything."]),
     ("what_this_asks", [
         "That BDF cannot harm is not given by dancing being good: it is built into what a visit does and shown. The body moves, the visit ends, the person is led to other people.",
         "Time spent is not the measure of success (the owner, 13 December 2026): what happened to the person is.",
