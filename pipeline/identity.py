@@ -70,6 +70,14 @@ def card(style, rec=None):
     return "\n".join(lines)
 
 
+def name_card(style, rec=None):
+    """What the reader of a film of the dance is given before it writes down what it sees: the dance's names and where
+    it belongs, and nothing of what the dance is or how it is danced. A reader that was told what the profile says cannot
+    witness it (17 December 2026; VULNERABILITIES.md, J33). Whether the film shows this dance is judged afterwards, from
+    what was written down, against the whole card (`check`)."""
+    return "\n".join(line for line in card(style, rec).split("\n") if line.startswith(("DANCE: ", "ALSO CALLED: ", "WHERE AND WHEN: ")))
+
+
 def tells(card_text):
     """A card can tell a dance from its namesake only when it says what the dance is."""
     return "\nWHAT IT IS: " in card_text

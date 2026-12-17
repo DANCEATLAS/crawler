@@ -199,10 +199,23 @@ def measure(root=".", today=None):
             "dances_read_against_a_work_of_scholarship_so_far", "works_of_scholarship_read_against", "dances_the_index_of_scholarship_did_not_answer_for"))
         put("witness", "%d dances are read against the other sources gathered for them and %d wait; of %d statements read, a source of another kind states %d too in its own words and %d in the same words, "
                        "only the same encyclopedia in another language %d, and a source states %d otherwise; %d readings were thrown away by a control; %d dances were read against a work of scholarship; "
-                       "tonight: %d questions, %d works of scholarship, the index of scholarship did not answer for %d dances" % (read, waits, stated, other, copied, same, against, thrown, with_study, asked, studies, no_index),
+                       "tonight: %d questions, %d works of scholarship%s, no index of scholarship answered for %d dances"
+                       % (read, waits, stated, other, copied, same, against, thrown, with_study, asked, studies,
+                          (" (" + ", ".join("%s %d" % (k[len("works_read_from_"):], int(v or 0)) for k, v in sorted(c.items()) if k.startswith("works_read_from_")) + ")") if any(k.startswith("works_read_from_") for k in c) else "", no_index),
             read < waits or (stated >= 50 and other * 10 < stated), dances_read=read, dances_waiting=waits, statements_read=stated, stated_too_by_another_kind=other,
             stated_too_in_the_same_words=copied, stated_too_only_by_the_same_encyclopedia=same, a_source_states_otherwise=against, thrown_away_by_a_control=thrown,
             dances_read_against_a_work_of_scholarship=with_study, questions_tonight=asked, works_of_scholarship_tonight=studies, index_of_scholarship_away_for=no_index)
+    # the dossier, counted (17 December 2026; the plan of 30 November, its first step): what lies side by side and is compared by nothing
+    c = _c(last, "dossier")
+    if c:
+        two, bare, compared, held, alone, one_family, told, dances = (int(c.get(k) or 0) for k in (
+            "subjects_of_a_dance_two_kinds_or_more_speak_of", "of_those_nothing_compares", "subjects_of_a_dance_whose_witnesses_are_compared", "of_those_held", "dances_known_by_words_alone",
+            "of_them_with_texts_of_one_family_only", "dances_whose_only_film_was_read_by_a_reader_told_what_the_profile_says", "dances"))
+        put("dossier", "of %d subjects of a dance that two kinds of source or more speak of, nothing compares %d; witnesses are set side by side on %d subjects and hold on %d; of %d published dances "
+                       "%d are known by words alone, %d of them from texts of one family; for %d dances the only film was read by a reader that had been told what the profile says"
+                       % (two, bare, compared, held, dances, alone, one_family, told),
+            two >= 50 and bare * 2 > two, subjects_two_kinds_speak_of=two, of_those_nothing_compares=bare, subjects_compared=compared, subjects_held=held, dances_known_by_words_alone=alone,
+            of_them_from_texts_of_one_family=one_family, dances_whose_only_film_reader_was_told=told)
     c = _c(last, "moves")
     if c:
         n, d, w = int(c.get("steps_named") or 0), int(c.get("different_names") or 0), int(c.get("words_shared_by_five_dances") or 0)

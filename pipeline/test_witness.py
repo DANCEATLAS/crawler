@@ -199,46 +199,97 @@ class Reading(unittest.TestCase):
 
 
 class Scholarship(unittest.TestCase):
-    """The open index of scholarship, asked one question a dance (17 December 2026: "find every bit, cross ref")."""
-    def answer(self, *works):
+    """The open indexes of scholarship, each asked one question a dance (17 December 2026: "find every bit, cross ref"; the same day, 16:50:
+    "everything that is found in academic research ... in every source of knowledge")."""
+    LONG = staticmethod(lambda start: (start + " " + "and the study goes on with more words about method and findings " * 6).strip())
+
+    def openalex(self, *works):
         inverted = lambda text: {w: [n for n, x in enumerate(text.split()) if x == w] for w in set(text.split())}
         return {"meta": {"count": len(works)}, "results": [dict(w, abstract_inverted_index=inverted(w["abstract"]) if w.get("abstract") else None) for w in works]}
 
-    def test_a_work_is_kept_when_its_title_and_abstract_name_the_dance_and_speak_of_dancing(self):
-        long = lambda start: (start + " " + "and the study goes on with more words about method and findings " * 6).strip()
-        j = self.answer({"id": "https://openalex.org/W1", "doi": "https://doi.org/10.1000/abakua", "title": "Masked dancers of the Abakuá", "abstract": long("The Abakuá society was founded in Regla in 1836 and its masked dancers, the íremes, dance at its ceremonies.")},
-                        {"id": "https://openalex.org/W2", "doi": None, "title": "Abakuá lodges and the port of Havana", "abstract": long("The Abakuá lodges controlled the hiring of dock workers in Havana.")},          # names it, no word of dancing
-                        {"id": "https://openalex.org/W3", "doi": None, "title": "Ritual dance in Cuba", "abstract": long("Dances of the Lucumí are described and the dance of each orisha is set out.")},             # speaks of dancing, another subject
-                        {"id": "https://openalex.org/W4", "doi": None, "title": "The dance of the Abakuá", "abstract": "The Abakuá dance."},                                                               # no abstract to speak of
-                        {"id": "https://openalex.org/W5", "doi": None, "title": "Abakua dance and the body", "abstract": long("Abakua dancing is read here as a record of the body in the dance of the ireme.")})
+    def ask(self, by_host, key="", away=None, rec=None):
+        """studies_of with each index answering what by_host gives for its host (a dict, or an exception to raise)."""
         asked = []
         def index(url, timeout=0, retries=0):
             asked.append(url)
-            return j
-        with patch.object(W, "get_json", side_effect=index), patch.dict("os.environ", {"OPENALEX_API_KEY": "a-secret-key"}), patch.object(W, "warn") as said:
-            found, answered = W.studies_of(record(), set())
-        self.assertEqual((answered, [(s["url"], s["kind"]) for s in found]), (True, [("https://doi.org/10.1000/abakua", "study"), ("https://openalex.org/W5", "study")]))
+            host = url.split("/")[2]
+            if isinstance(by_host.get(host), Exception):
+                raise by_host[host]
+            return by_host.get(host) or {}
+        with patch.object(W, "get_json", side_effect=index), patch.dict("os.environ", {"OPENALEX_API_KEY": key}), patch.object(W, "warn") as said:
+            return W.studies_of(rec or record(), away if away is not None else set()), asked, said
+
+    def test_a_work_is_kept_when_its_title_and_abstract_name_the_dance_and_speak_of_dancing(self):
+        long = self.LONG
+        j = self.openalex({"id": "https://openalex.org/W1", "doi": "https://doi.org/10.1000/abakua", "title": "Masked dancers of the Abakuá", "abstract": long("The Abakuá society was founded in Regla in 1836 and its masked dancers, the íremes, dance at its ceremonies.")},
+                          {"id": "https://openalex.org/W2", "doi": None, "title": "Abakuá lodges and the port of Havana", "abstract": long("The Abakuá lodges controlled the hiring of dock workers in Havana.")},          # names it, no word of dancing
+                          {"id": "https://openalex.org/W3", "doi": None, "title": "Ritual dance in Cuba", "abstract": long("Dances of the Lucumí are described and the dance of each orisha is set out.")},             # speaks of dancing, another subject
+                          {"id": "https://openalex.org/W4", "doi": None, "title": "The dance of the Abakuá", "abstract": "The Abakuá dance."},                                                               # no abstract to speak of
+                          {"id": "https://openalex.org/W5", "doi": None, "title": "Abakua dance and the body", "abstract": long("Abakua dancing is read here as a record of the body in the dance of the ireme.")})
+        (found, answered, gave), asked, said = self.ask({"api.openalex.org": j}, key="a-secret-key")
+        self.assertEqual((answered, [(s["url"], s["kind"], s["index"]) for s in found]), (True, [("https://doi.org/10.1000/abakua", "study", "openalex"), ("https://openalex.org/W5", "study", "openalex")]))
         self.assertTrue(found[0]["text"].startswith("Masked dancers of the Abakuá. The Abakuá society was founded in Regla in 1836"))       # the abstract is put back in its order
-        # one question, the name as a phrase with a word for dancing; the key goes with the question and reaches no record and no word of the log
-        self.assertEqual((len(asked), "%22Abaku%C3%A1%22+AND+%28dance+OR" in asked[0], "api_key=a-secret-key" in asked[0], "a-secret-key" in repr(found) + repr(said.call_args_list)), (1, True, True, False))
+        # every index is asked one question: the name as a phrase with a word for dancing. The key goes with the question of the index that asks for it, and reaches no
+        # other index, no record and no word of the log
+        self.assertEqual((gave, [u.split("/")[2] for u in asked]), ({"openalex": 2, "doaj": 0, "hal": 0, "eric": 0}, ["api.openalex.org", "doaj.org", "api.archives-ouvertes.fr", "api.ies.ed.gov"]))
+        self.assertEqual(("%22Abaku%C3%A1%22+AND+%28dance+OR" in asked[0], "api_key=a-secret-key" in asked[0], [("a-secret-key" in u) for u in asked[1:]], "a-secret-key" in repr(found) + repr(gave) + repr(said.call_args_list)),
+                         (True, True, [False, False, False], False))
+        self.assertEqual(("%22Abaku%C3%A1%22%20AND%20%28dance%20OR%20danza" in asked[1], "tari" in asked[1], "q=%22Abaku%C3%A1%22+AND+%28dance+OR" in asked[2], "search=%22Abaku%C3%A1%22+AND+%28dance+OR+dancing%29" in asked[3]), (True,) * 4)
         # by rule: the dance named with a word for dancing, in any of its names; a text about what shares the name is not kept
         self.assertEqual([W.speaks_of(t, ["Bolero"]) for t in ("Ravel wrote his Bolero in 1928 for orchestra", "Le boléro est une danse espagnole à trois temps", "The bolero jacket and the dance of fashion")], [False, True, True])
 
-    def test_an_index_that_refuses_is_not_asked_again_that_night_and_no_key_is_needed(self):
-        away, calls = set(), []
-        def spent(url, timeout=0, retries=0):
-            calls.append(url)
-            raise common.HttpError(429, '{"reason": "daily_budget"}', url)
-        with patch.object(W, "get_json", side_effect=spent), patch.dict("os.environ", {"OPENALEX_API_KEY": ""}), patch.object(W, "warn") as said:
-            first, second = W.studies_of(record(), away), W.studies_of(record("kolo"), away)
-        self.assertEqual((first, second, len(calls), away, "api_key" in calls[0], said.call_args_list[0].args[-1]), (([], False), ([], False), 1, {"scholarship"}, False, "HTTP 429"))
+    def test_each_index_is_read_in_its_own_shape_and_the_works_are_taken_one_from_each_in_turn(self):
+        long = self.LONG
+        doaj = {"total": 3, "results": [
+            {"id": "d1", "bibjson": {"title": "Tari Abakuá dalam masyarakat", "abstract": long("Penelitian ini membahas tari Abakuá sebagai tarian topeng yang ditarikan para íreme."),
+                                     "identifier": [{"type": "eissn", "id": "2503-3883"}, {"type": "doi", "id": "https://doi.org/10.1000/Tari"}], "link": [{"type": "fulltext", "url": "https://journal.example.ac.id/article/1"}]}},
+            {"id": "d2", "bibjson": {"title": "Abakuá: danza y sociedad", "abstract": long("La danza de los íremes de la sociedad Abakuá se describe en sus ceremonias."), "link": [{"type": "fulltext", "url": "https://revista.example.cu/abakua"}]}},
+            {"id": "d3", "bibjson": {"title": "Masked dancers of the Abakuá", "abstract": long("The Abakuá society and its masked dancers, who dance at ceremonies, are described."), "identifier": [{"type": "doi", "id": "10.1000/ABAKUA"}]}}]}
+        hal = {"response": {"numFound": 1, "docs": [{"uri_s": "https://hal.science/hal-01", "title_s": ["Les danses masquées des Abakuá", "Masked dances"],
+                                                      "abstract_s": [long("Cette thèse décrit la danse des íremes de la société Abakuá à Regla."), "An English abstract of the same thesis on the Abakuá dance."]}]}}
+        eric = {"response": {"numFound": 2, "docs": [{"id": "ED100", "title": "Teaching the Abakuá dance in schools", "description": long("A unit of dance lessons on the Abakuá and its dancing is set out for teachers.")},
+                                                      {"id": "ED101", "title": "Dance in Cuba", "description": long("Cuban dance in the curriculum.")}]}}       # does not name the dance
+        oa = self.openalex({"id": "https://openalex.org/W1", "doi": "https://doi.org/10.1000/abakua", "title": "Masked dancers of the Abakuá", "abstract": long("The Abakuá society was founded in Regla in 1836 and its masked dancers dance.")})
+        (found, answered, gave), asked, _ = self.ask({"api.openalex.org": oa, "doaj.org": doaj, "api.archives-ouvertes.fr": hal, "api.ies.ed.gov": eric}, key="k")
+        # one from each index in turn; the work two indexes hold (one address, however it is written; or one title) is one work; five works a dance at most
+        self.assertEqual([(s["index"], s["url"]) for s in found], [("openalex", "https://doi.org/10.1000/abakua"), ("doaj", "https://doi.org/10.1000/Tari"), ("hal", "https://hal.science/hal-01"),
+                                                                    ("eric", "https://eric.ed.gov/?id=ED100"), ("doaj", "https://revista.example.cu/abakua")])
+        self.assertEqual((gave, answered, W.STUDIES_A_DANCE, all(s["kind"] == "study" and "title" not in s for s in found)), ({"openalex": 1, "doaj": 3, "hal": 1, "eric": 1}, True, 5, True))
+        self.assertTrue(found[2]["text"].startswith("Les danses masquées des Abakuá / Masked dances. Cette thèse décrit"))                  # every abstract a record carries is read
+        # a work of scholarship is its own family whatever host it stands on: two works of one archive are two witnesses, and neither is the encyclopedia
+        self.assertEqual(W.family("https://hal.science/hal-01") == W.family(EN), False)
+
+    def test_an_index_that_refuses_is_not_asked_again_that_night_and_the_others_still_are(self):
+        away = set()
+        spent = common.HttpError(429, '{"reason": "daily_budget"}', "https://doaj.org/api/search/articles/x")
+        hosts = {"doaj.org": spent, "api.archives-ouvertes.fr": {"response": {"docs": []}}, "api.ies.ed.gov": {"response": {"docs": []}}}
+        (found, answered, gave), asked, said = self.ask(hosts, away=away)
+        (_, answered2, gave2), asked2, _ = self.ask(hosts, away=away, rec=record("kolo"))
+        # with no key the index that asks for one is not asked at all; the one that refused is put away for the night; the two others answered, with nothing
+        self.assertEqual((found, answered, gave), ([], True, {"openalex": "not asked: it answers only with a key, and none is set", "doaj": "did not answer: HTTP 429", "hal": 0, "eric": 0}))
+        self.assertEqual((away, [u.split("/")[2] for u in asked], [u.split("/")[2] for u in asked2], gave2["doaj"], said.call_args_list[0].args[-1]),
+                         ({"doaj"}, ["doaj.org", "api.archives-ouvertes.fr", "api.ies.ed.gov"], ["api.archives-ouvertes.fr", "api.ies.ed.gov"], "not asked: it did not answer earlier in this run", "HTTP 429"))
+        # a reading is the whole of what scholarship says only when every index that can be asked now has answered: one made while an index was away, or before a key
+        # was set, is made again after a month and not after half a year
+        self.assertEqual((W.settled(gave), W.settled({"doaj": 0, "hal": 2, "eric": 0}), W.settled({}), W.settled({n: W.TOO_SHORT for n, _ in W.INDEXES})), (False, True, False, True))
+        stamp = lambda days: time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(time.time() - days * 86400))
+        entry = lambda days, gave: {"version": W.VERSION, "fingerprint": "f", "verdict": "read", "asked_at": stamp(days), "scholarship_asked": True, "scholarship": gave}
+        whole = {"doaj": 0, "hal": 2, "eric": 0}
+        with patch.dict("os.environ", {"OPENALEX_API_KEY": ""}):
+            self.assertEqual([W.due(entry(31, whole), "f", time.time()), W.due(entry(29, gave), "f", time.time()), W.due(entry(31, gave), "f", time.time())], [False, False, True])
+        with patch.dict("os.environ", {"OPENALEX_API_KEY": "a-key-set-later"}):                         # the key came after the reading: the dance is read again within a month
+            self.assertEqual((W.askable(), W.due(entry(31, whole), "f", time.time()), W.due(entry(31, dict(whole, openalex=1)), "f", time.time())), (["openalex", "doaj", "hal", "eric"], True, False))
+        # when no index answers, nothing of scholarship was asked
+        down = common.HttpError(503, "", "https://x")
+        (_, answered3, gave3), _, _ = self.ask({"doaj.org": down, "api.archives-ouvertes.fr": down, "api.ies.ed.gov": down})
+        self.assertEqual((answered3, sorted(set(gave3.values()))), (False, ["did not answer: HTTP 503", "not asked: it answers only with a key, and none is set"]))
 
     def test_the_works_found_are_read_as_sources_and_a_sentence_in_the_words_of_its_own_source_holds_nothing(self):
         rec = record(unesco="Abakuá is an initiatory fraternity of men in Cuba. It was there, in 1836, that Abakuá was formed in Regla. " * 3)
         study = {"url": "https://doi.org/10.1000/abakua", "kind": "study", "text": "Masked dancers of the Abakuá. The first Abakuá lodge was founded at Regla in 1836, and its masked dancers are the íremes. " * 3}
-        with patch.object(W, "wiki_text", side_effect=lambda url, limit: {EN: EN_TEXT, ES: ES_TEXT}[url]), patch.object(W, "book_text", return_value=BOOK_TEXT), patch.object(W, "studies_of", return_value=([study], True)):
-            sources, lost, answered = W.fetch(rec, set())
-        self.assertEqual(([s["kind"] for s in sources], lost, answered), (["encyclopedia", "encyclopedia", "register", "book", "study"], [], True))
+        with patch.object(W, "wiki_text", side_effect=lambda url, limit: {EN: EN_TEXT, ES: ES_TEXT}[url]), patch.object(W, "book_text", return_value=BOOK_TEXT), patch.object(W, "studies_of", return_value=([study], True, {"doaj": 1, "hal": 0, "eric": 0})):
+            sources, lost, answered, gave = W.fetch(rec, set())
+        self.assertEqual(([s["kind"] for s in sources], lost, answered, gave["doaj"]), (["encyclopedia", "encyclopedia", "register", "book", "study"], [], True, 1))
         cl, n1 = W.claims(rec), number("abakua", 2, 0)
         found = {"found": [{"statement": n1, "source": "S3", "says": "same", "quote": "It was there, in 1836, that Abakuá was formed in Regla."},                       # the register, in the encyclopedia's own words
                            {"statement": n1, "source": "S5", "says": "same", "quote": "The first Abakuá lodge was founded at Regla in 1836, and its masked dancers are the íremes."},
@@ -315,7 +366,7 @@ class Stage(TemporaryProject):
             return real_fetch(rec, away)
         real_fetch = W.fetch
         with patch.object(W, "LLM", return_value=llm), patch.object(W, "wiki_text", side_effect=page), patch.object(W, "book_text", return_value=BOOK_TEXT), patch.object(W, "fetch", side_effect=fetch), \
-                patch.object(W, "studies_of", return_value=([], True)) as index, patch.object(common, "log"), patch.object(common, "warn"), patch.object(W, "warn"), patch.object(W, "log"):
+                patch.object(W, "studies_of", return_value=([], True, {"doaj": 0, "hal": 0, "eric": 0})) as index, patch.object(common, "log"), patch.object(common, "warn"), patch.object(W, "warn"), patch.object(W, "log"):
             rec = W.run(budget=10)
         c = rec["counters"]
         self.assertEqual((rec["errors"], c["dances_waiting_to_be_read"], c["verdict_read"], c["left_for_a_day_its_sources_answer"], c["sources_that_did_not_come"]), ([], 1, 2, 1, 2))      # counted after the night: one still waits
@@ -323,7 +374,8 @@ class Stage(TemporaryProject):
         # the dance of one text: the index of scholarship was asked and had nothing that speaks of it. That is written, so that it is not asked every night; no model was asked about it
         self.assertEqual((index.call_count, c["verdict_nothing_to_read_against"], c["dances_the_index_of_scholarship_was_asked_about"], len(llm.asked)), (4, 1, 4, 3))
         self.assertEqual((sorted(__import__("os").listdir("research_witness")), jload("research_witness/abakua.json")["statements"][0]["said_too"][0]["kind"], jload("research_witness/one-text.json")["verdict"],
-                          jload("research_witness/abakua.json")["scholarship_asked"]), (["abakua.json", "kolo.json", "one-text.json"], "book", "nothing_to_read_against", True))
+                          jload("research_witness/abakua.json")["scholarship_asked"], jload("research_witness/abakua.json")["scholarship"], c["dances_doaj_answered_for"], c["works_read_from_hal"]),
+                         (["abakua.json", "kolo.json", "one-text.json"], "book", "nothing_to_read_against", True, {"doaj": 0, "hal": 0, "eric": 0}, 4, 0))
         # the comparison by rule: held by a source of another kind; the rest on one source; the dance of one text is counted as such
         self.save("public/catalog/d/abakua.json", {"slug": "abakua", "name": "Abakuá", "state": "building"})
         self.save("public/catalog/d/one-text.json", {"slug": "one-text", "name": "One", "state": "story_ready_teaching_withheld"})
