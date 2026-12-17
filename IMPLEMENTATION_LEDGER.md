@@ -1006,3 +1006,5 @@ The owner's third talk of the day (`PRODUCT_VISION.md`, 12:52; `LEDGER.md`, "Wha
 **Counted and measured that day**: `LEDGER.md`, open item 50.
 
 **Not run on the service when this was written.** The dossier was counted on the working copy with the stage's own code. The three indexes that ask for no key had not been asked from the night's machines. 462 tests.
+
+**The same day, after the first run** (pull request 104; `LEDGER.md`, open item 50, has the reading by eye). atlas_daily 134 by hand at 10:24 UTC, after pull request 103 was merged as `d34523d`: `witness,crossref,dossier,returns,checklist,door`, two and a half minutes, no error (commit `431dbae`). The three indexes that ask for no key answered for all twelve dances; 45 works were read against; none of their sentences stated a statement of a profile. `pipeline/witness.py`: a reading keeps the title of each work it read against. The list: A11.7 and A11.20 raised to "in part", each with what shows it; notes on X1.2, X1.6, X1.7. The order of what is not built changed: the reader of crumbs first. 462 tests.
