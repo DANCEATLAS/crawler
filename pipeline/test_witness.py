@@ -254,7 +254,7 @@ class Scholarship(unittest.TestCase):
         # one from each index in turn; the work two indexes hold (one address, however it is written; or one title) is one work; five works a dance at most
         self.assertEqual([(s["index"], s["url"]) for s in found], [("openalex", "https://doi.org/10.1000/abakua"), ("doaj", "https://doi.org/10.1000/Tari"), ("hal", "https://hal.science/hal-01"),
                                                                     ("eric", "https://eric.ed.gov/?id=ED100"), ("doaj", "https://revista.example.cu/abakua")])
-        self.assertEqual((gave, answered, W.STUDIES_A_DANCE, all(s["kind"] == "study" and "title" not in s for s in found)), ({"openalex": 1, "doaj": 3, "hal": 1, "eric": 1}, True, 5, True))
+        self.assertEqual((gave, answered, W.STUDIES_A_DANCE, all(s["kind"] == "study" for s in found), found[3]["title"]), ({"openalex": 1, "doaj": 3, "hal": 1, "eric": 1}, True, 5, True, "Teaching the Abakuá dance in schools"))
         self.assertTrue(found[2]["text"].startswith("Les danses masquées des Abakuá / Masked dances. Cette thèse décrit"))                  # every abstract a record carries is read
         # a work of scholarship is its own family whatever host it stands on: two works of one archive are two witnesses, and neither is the encyclopedia
         self.assertEqual(W.family("https://hal.science/hal-01") == W.family(EN), False)
@@ -286,7 +286,8 @@ class Scholarship(unittest.TestCase):
 
     def test_the_works_found_are_read_as_sources_and_a_sentence_in_the_words_of_its_own_source_holds_nothing(self):
         rec = record(unesco="Abakuá is an initiatory fraternity of men in Cuba. It was there, in 1836, that Abakuá was formed in Regla. " * 3)
-        study = {"url": "https://doi.org/10.1000/abakua", "kind": "study", "text": "Masked dancers of the Abakuá. The first Abakuá lodge was founded at Regla in 1836, and its masked dancers are the íremes. " * 3}
+        study = {"url": "https://doi.org/10.1000/abakua", "kind": "study", "index": "doaj", "title": "Masked dancers of the Abakuá",
+                 "text": "Masked dancers of the Abakuá. The first Abakuá lodge was founded at Regla in 1836, and its masked dancers are the íremes. " * 3}
         with patch.object(W, "wiki_text", side_effect=lambda url, limit: {EN: EN_TEXT, ES: ES_TEXT}[url]), patch.object(W, "book_text", return_value=BOOK_TEXT), patch.object(W, "studies_of", return_value=([study], True, {"doaj": 1, "hal": 0, "eric": 0})):
             sources, lost, answered, gave = W.fetch(rec, set())
         self.assertEqual(([s["kind"] for s in sources], lost, answered, gave["doaj"]), (["encyclopedia", "encyclopedia", "register", "book", "study"], [], True, 1))
@@ -301,6 +302,8 @@ class Scholarship(unittest.TestCase):
         entry = W.read("abakua", rec, cl, sources, [], W.control(cl), llm)
         first = entry["statements"][0]["said_too"]
         self.assertEqual([(w["kind"], bool(w.get("in_the_same_words"))) for w in first], [("register", True), ("study", False)])
+        # a reading keeps, for each work of scholarship it read against, the index it came from and its title: a night's readings can then be read by eye
+        self.assertEqual([(r.get("index"), r.get("title")) for r in entry["read_against"]], [(None, None)] * 4 + [("doaj", "Masked dancers of the Abakuá")])
         self.assertEqual((entry["tally"]["in_the_same_words"], entry["tally"]["part"], [(r["statement"], r["why"]) for r in entry["refused"]], "a work of scholarship (its title and abstract)" in llm.asked[0]["user"]), (1, 1, [(1, "part")], True))
         # the comparison by rule: held by the work of scholarship, which says it in its own words; the register's sentence is counted as copied
         s = crossref.said(cl, W.listed(rec), dict(entry, asked_at="2026-12-17T09:00:00Z"), W.fingerprint(rec))

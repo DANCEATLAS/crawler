@@ -171,16 +171,20 @@ This section is what one session read and measured that day about how the joinin
 | Index | What it holds | A key | Tried by hand that day |
 |---|---|---|---|
 | OpenAlex | the largest open index: works of every field, with abstracts | needed since February 2026 for any real use; free, from a person's account. The owner said yes at 16:50; the account is his to open | 157 works for a Greek dance, among them a study of how it is counted; 46 for a Mongolian dance. From the night's machines, without a key: refused (HTTP 429), twice |
-| The directory of open-access journals (DOAJ) | articles of open journals, many small and regional, in the language of the place | none | five articles on one dance of Sumatra, with abstracts in Indonesian and English; none for the Greek dance |
-| The open archive of French research (HAL) | theses, articles and chapters; ethnology | none | not tried: the session's reader is declined there. Its first night says what it brings |
-| The index of research on education (ERIC) | what was written on teaching, in English | none | one paper for a Cajun dance, of 1993 |
+| The directory of open-access journals (DOAJ) | articles of open journals, many small and regional, in the language of the place | none | five articles on one dance of Sumatra, with abstracts in Indonesian and English; none for the Greek dance. Run 134: answered for 12 dances of 12, 19 works read |
+| The open archive of French research (HAL) | theses, articles and chapters; ethnology | none | not tried by hand: the session's reader is declined there. Run 134: answered for 12 dances of 12, 18 works read |
+| The index of research on education (ERIC) | what was written on teaching, in English | none | one paper for a Cajun dance, of 1993. Run 134: answered for 12 dances of 12, 8 works read |
 
 The index of every publisher's records (Crossref) was tried and left out: asked for a dance by name it returned works by authors of that name. Each index is asked one question a dance; a work is kept when its title and abstract name the dance and speak of dancing; only the abstract is read.
 
+### The first run with three indexes (atlas_daily 134, the same day)
+
+All three indexes that ask for no key answered the night's machines. For twelve dances 45 works were read against, and not one of their sentences stated a statement of a profile. The ten works one index holds on one famous dance are about what is done with it: a programme of the dance for older people, a sensor that detects its steps, teacher training. None says where it began. Looking a dance up by its name brings works that use the dance, not works that describe it. They are crumbs of other rows of this plan (16, the body; 13, what learners struggle with; 18, motion data), and the reader of that day throws them away: it asks a source only whether it states what the profile already states.
+
 ### The order now
 
-1. **The join by a reader** (the list, X1.9): the written word beside a film read by the name alone, and beside a lesson, slot by slot, with another dance's film among the pairs. The work list is in `dossier.json`: 2,608 subjects.
-2. **The reader of a lesson is not told either**, and the reader that knows a name is tested with a film shown under another dance's name (X1.8).
-3. **The reader of crumbs** (X1.6): every source read for what it says, each thing said kept as one fact with its sentence, the same fact joined across sources of different kinds. The second witness of today checks what a profile already states; it takes nothing new from a source.
+1. **The reader of crumbs** (the list, X1.6): every source read for what it says, each thing said kept as one fact with its sentence and placed under a subject, the same fact joined across sources of different kinds. First after run 134: the second witness of today checks what a profile already states and takes nothing new from a source.
+2. **The join by a reader** (X1.9): the written word beside a film read by the name alone, and beside a lesson, slot by slot, with another dance's film among the pairs. The work list is in `dossier.json`: 2,608 subjects.
+3. **The reader of a lesson is not told either**, and the reader that knows a name is tested with a film shown under another dance's name (X1.8).
 4. **Kinds of source never asked**: old encyclopedias and books already transcribed; digitised newspapers; the national inventories of heritage; museums' objects; films in which a person talks about a dance without teaching it; the words of whole lessons.
 5. **A source's record** (rule 12 above), and the grade of every statement in the dance's own file and in the mentor's small file (the list, X7).
