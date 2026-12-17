@@ -96,6 +96,17 @@ class Rules(unittest.TestCase):
         self.assertFalse(W.stands_in("La sociedad Abakuá fue fundada en 1873 en el pueblo de Regla, frente a La Habana.", t))   # one year changed: not in the source
         self.assertFalse(W.stands_in("La sociedad Abakuá fue fundada en Regla", t))                                        # a word left out: not the source's sentence
         self.assertFalse(W.stands_in("fundada en 1836", t))                                                               # too short to be a sentence
+        # a book read by a machine: the reader mends a broken word as it copies, and the sentence still stands; a number that is not in the book does not
+        book = W._vnorm("The first lodge of the Abakua was fonnded at Regla in the year 1836 by men of the Carabali nation, who kept it secret for many years.")
+        mended = "The first lodge of the Abakua was founded at Regla in the year 1836 by men of the Carabali nation, who kept it secret for many years."
+        self.assertEqual((W.stands_in(mended, book), W.stands_in(mended, book, loose=True), W.stands_in(mended.replace("1836", "1873"), book, loose=True)), (False, True, False))
+        # in the same words: most of its runs of five words, or one run of eight words; a sentence in its own words is not
+        own = W._vnorm("Hand, shoulder and leg movements express aspects of Mongol herders' everyday lifestyle such as milking the cow, cooking and hunting.")
+        self.assertEqual([W.same_words(s, own) for s in (
+            "Hand, shoulder and leg movements express aspects of Mongol lifestyle including household labour, customs and traditions, as well as spiritual characteristics tied to different ethnic groups.",
+            "The dancers show the daily work of herders with their hands, shoulders and legs.",
+            "Movements express aspects of Mongol herders' everyday lifestyle.")], [True, False, True])
+        self.assertFalse(W.same_words("Any sentence at all.", ""))
         ja = W._vnorm("阿波踊りは徳島県を発祥とする盆踊りである。四百年の歴史がある。")
         self.assertEqual((W.stands_in("阿波踊りは徳島県を発祥とする盆踊りである", ja), W.stands_in("阿波踊りは高知県を発祥とする盆踊りである", ja)), (True, False))
 
