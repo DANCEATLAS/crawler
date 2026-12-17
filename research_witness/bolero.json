@@ -1,0 +1,117 @@
+{
+ "slug": "bolero",
+ "version": 1,
+ "fingerprint": "28580a90631257b6",
+ "asked_at": "2026-12-17T08:20:03Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Bolero",
+   "kind": "encyclopedia",
+   "chars": 10300
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Bolero",
+   "kind": "encyclopedia",
+   "chars": 7999
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Boléro_cubain",
+   "kind": "encyclopedia",
+   "chars": 3725
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Bolero",
+   "kind": "encyclopedia",
+   "chars": 2087
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Bolero_(Musikstil)",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/01990",
+   "kind": "register",
+   "chars": 1324
+  },
+  {
+   "url": "https://archive.org/details/dancesongsofnati00marz",
+   "kind": "book",
+   "chars": 3235
+  },
+  {
+   "url": "https://archive.org/details/b47857523",
+   "kind": "book",
+   "chars": 997
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Bolero is a music genre which originated in eastern Cuba in the late 19th century as part of the trova tradition.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bolero",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Pepe Sánchez is considered the father of this movement and the author of the first bolero, \"Tristezas\", written in 1883.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bolero",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Bolero",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Se acepta que el primer bolero fue «Tristezas», escrito por el cubano José Pepe Sánchez en Santiago de Cuba en 1883."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Bolero is an indispensable part of the Latin American sentimental song, with a strong lyrical character deeply rooted in Cuba and Mexico.",
+   "stands_on": "https://ich.unesco.org/en/RL/01990",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Slow boleros are danced in a closed embrace (con abrazo cerrado), sinnlich wie Stehblues quasi auf einer Stelle.",
+   "stands_on": "https://de.wikipedia.org/wiki/Bolero_(Musikstil)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Like some other Cuban dances, there are three steps to four beats, with the first step of a figure on the second beat, not the first.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bolero",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "En termes de rythme, il est plutôt étroitement lié au danzón et à la habanera, bien qu'il soit plus proche du son cubain.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Boléro_cubain",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 4,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 1,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0
+ },
+ "verdict": "read"
+}

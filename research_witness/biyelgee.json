@@ -1,0 +1,110 @@
+{
+ "slug": "biyelgee",
+ "version": 1,
+ "fingerprint": "08dc0ff30962238c",
+ "asked_at": "2026-12-17T08:19:06Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Biyelgee",
+   "kind": "encyclopedia",
+   "chars": 2410
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Biyelgee",
+   "kind": "encyclopedia",
+   "chars": 1777
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Bijelgee",
+   "kind": "encyclopedia",
+   "chars": 2549
+  },
+  {
+   "url": "https://ich.unesco.org/en/USL/00311",
+   "kind": "register",
+   "chars": 1638
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Biyelgee is performed while half-sitting or cross-legged.",
+   "stands_on": "https://en.wikipedia.org/wiki/Biyelgee",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Biyelgee",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La danse est souvent exécutée demi-assis ou jambes croisées dans l’espace restreint de l’intérieur des ger (ou yourte), les habitations nomades."
+    },
+    {
+     "source": "https://ich.unesco.org/en/USL/00311",
+     "kind": "register",
+     "the_same_encyclopedia": false,
+     "quote": "Biyelgee dances are typically confined to the small space inside the ger (nomadic dwelling) and are performed while half sitting or cross-legged."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Hand, shoulder and leg movements express aspects of Mongol herders' everyday lifestyle.",
+   "stands_on": "https://en.wikipedia.org/wiki/Biyelgee",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Bijelgee",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Hand-, Schulter- und Beinbewegungen drücken Aspekte des Alltags mongolischer Hirten aus, wie das Melken von Kühen, Kochen, Jagen, Hausarbeit, Bräuche und Traditionen usw., sowie spirituelle Merkmale, die mit verschiedenen ethnischen Gruppen verbunden sind."
+    },
+    {
+     "source": "https://ich.unesco.org/en/USL/00311",
+     "kind": "register",
+     "the_same_encyclopedia": false,
+     "quote": "Hand, shoulder and leg movements express aspects of Mongol lifestyle including household labour, customs and traditions, as well as spiritual characteristics tied to different ethnic groups."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The most common instruments used for accompaniment are the tovshuur and morin khuur.",
+   "stands_on": "https://en.wikipedia.org/wiki/Biyelgee",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Biyelgee is traditionally performed on the rather limited space before the hearth, so the dancers make practically no use of their feet.",
+   "stands_on": "https://en.wikipedia.org/wiki/Biyelgee",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Biyelgee dancers wear clothing and accessories featuring embroidery and artistic patterns.",
+   "stands_on": "https://ich.unesco.org/en/USL/00311",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 8,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 9,
+  "same": 4,
+  "otherwise": 0,
+  "part": 3,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0
+ },
+ "verdict": "read"
+}

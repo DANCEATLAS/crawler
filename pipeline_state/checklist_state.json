@@ -49,15 +49,15 @@
    "day": "2026-12-16"
   },
   {
-   "lines": 1192,
-   "by_hand": 513,
+   "lines": 1206,
+   "by_hand": 524,
    "by_the_machine": 0,
-   "questions": 472,
+   "questions": 513,
    "questions_by_the_machine": 47,
-   "ties": 942,
+   "ties": 985,
    "hold": 12,
    "do_not_fit": 37,
-   "the_owner_said": 138,
+   "the_owner_said": 147,
    "day": "2026-12-17"
   }
  ],
@@ -539,6 +539,12 @@
   "T.drill.what_learners_say": "partial",
   "T.drill.words_on_the_count": "nothing",
   "T.drill.cross_checked": "nothing",
+  "X1.1": "nothing",
+  "X1.2": "paper",
+  "X1.3": "nothing",
+  "X1.4": "kept",
+  "X1.5": "nothing",
+  "X1.6": "nothing",
   "W.drill.where_it_belongs": "nightly",
   "W.drill.on_the_map": "partial",
   "W.drill.three_pictures": "partial",
@@ -642,6 +648,7 @@
   "A3": "partial",
   "A6": "partial",
   "A7": "partial",
+  "A7.1": "paper",
   "A9": "partial",
   "A10": "partial",
   "A11": "paper",
@@ -677,7 +684,7 @@
   "A11.2": "unknown",
   "A11.3": "unknown",
   "A11.4": "unknown",
-  "A11.5": "unknown",
+  "A11.5": "nothing",
   "A11.6": "unknown",
   "A11.7": "unknown",
   "A11.8": "unknown",
@@ -1120,9 +1127,12 @@
   "A17.4": "unknown",
   "A17.5": "unknown",
   "A17.6": "nothing",
+  "A18": "nothing",
   "A16.9": "nothing",
   "O14.23": "paper",
   "T21": "unknown",
+  "T22": "nothing",
+  "T23": "partial",
   "V4.1": "nothing",
   "X14.1": "partial",
   "X14.2": "nothing",
@@ -1253,7 +1263,11 @@
   "T.topic.a_figure_that_stays_with_a_person_for_months": "partial",
   "T2.1": "partial",
   "T2.2": "nothing",
-  "T2.3": "nothing"
+  "T2.3": "nothing",
+  "T2.4": "paper",
+  "N.stage.witness": "partial",
+  "N.hole.J32": "gap",
+  "N.open.49": "gap"
  },
  "moved": [
   {
@@ -3628,6 +3642,111 @@
    "how": "better",
    "from": "nothing",
    "to": "partial"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "X1.1",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "X1.2",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "X1.3",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "X1.4",
+   "how": "new",
+   "to": "kept",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "X1.5",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "X1.6",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "A7.1",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "A11.5",
+   "how": "changed",
+   "from": "unknown",
+   "to": "nothing"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "A18",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "T22",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "T23",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "T2.4",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "N.stage.witness",
+   "how": "new",
+   "to": "partial",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "N.hole.J32",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "N.open.49",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
   }
  ]
 }

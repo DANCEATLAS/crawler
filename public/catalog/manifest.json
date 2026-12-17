@@ -1,10 +1,10 @@
 {
  "contract": "da_manifest_v1",
- "generated_at": "2026-12-17T04:12:07Z",
+ "generated_at": "2026-12-17T08:22:02Z",
  "library": "Dance Atlas",
  "what_this_is": "The whole Dance Atlas library, readable by a website or by any agent. Start here, read the rules, then index.json, then one file per dance.",
  "what_it_is_for": {
-  "said_by": "the owner of Dance Atlas, 16 December 2026, in two talks that day (translated from Hebrew, shortened)",
+  "said_by": "the owner of Dance Atlas, 16 December 2026, in two talks that day, and 17 December for what comes first (translated from Hebrew, shortened)",
   "it_is_not": "An online dance workshop. 'What we are doing is the vision, and it is a much bigger vision.'",
   "the_time_it_is_made_for": "Artificial personalities are taking a human face: a friend, a partner for life, a human touch. Soon one cannot be told from a natural personality. People already surround themselves with a human illusion; some are led by it into addictive friendships, away from the world, into harming themselves and into less and less healthy habits, because such a bond has no other people in it and nobody to answer to.",
   "what_bdf_is": "A human-like AI that has no ability to harm: 'this is the most important thing in this product.' The Best Dance Friend brings a person to their own body, and through movement to other people, to a feeling of connection and to a greater ability to cope. Every person in the world is to have one.",
@@ -31,6 +31,13 @@
   "how_it_is_worked_on": [
    "Whoever takes up the work goes back to the vision and the list every time, reads them in full (VISION_AND_LIST.md), and draws from them, better each time, how the product can be brought closer to the vision.",
    "The owner is not asked what is missing. What exists and what is new is studied all the time: the knowledge of the dances and of everything around their culture, how a dance is taught, how an interaction with a person is begun and kept moving, and every technology by which an AI behaves naturally with a person."
+  ],
+  "what_comes_first": [
+   "The owner, 17 December 2026: what is most important today is what is human. The dance styles and the knowledge around them, everything that can be known; and the ability to teach: one, to build a positive image; two, to teach a specific dance.",
+   "Much knowledge is to be gathered in both, possibly over many years, and joined into a view of the world: in teaching, and in the dance styles.",
+   "It has to be certain that the information held is the right information, and that comes through cross-references. The way, in his words of the same day: find every bit, cross-reference, build a big picture from crumbs.",
+   "How an active conversation is made, in which BDF is the one who starts, asks and wants to try something, will lean in the end on what the field of human-like AI develops. It is not critical now and goes on only where it takes no resources. It is fitted in when it reaches an interaction between friends that is not passive, is interesting and has the human dimension; then it is very important.",
+   "The database is to be the healthiest, so that on the day it can pass to an agent that handles the platform and gives everything."
   ],
   "what_this_asks": [
    "That BDF cannot harm is not given by dancing being good: it is built into what a visit does and shown. The body moves, the visit ends, the person is led to other people.",
@@ -81,7 +88,7 @@
    "file": "machine.json",
    "contract": "da_machine_v1",
    "holds": "how the machine is doing: the last nights, the pace, what holds pages back",
-   "bytes": 17243
+   "bytes": 17234
   },
   {
    "file": "site.json",
@@ -99,13 +106,13 @@
    "file": "research.json",
    "contract": "da_research_v1",
    "holds": "the mentor's reading list: every research topic and where it stands, what was found with its checked quotes, the papers of the open search",
-   "bytes": 446041
+   "bytes": 446032
   },
   {
    "file": "mentor_brief.json",
    "contract": "da_mentor_brief_v1",
    "holds": "the mentor in a few thousand words, sized for an agent's context: the default behaviour, the six moments, what to do when it is hard",
-   "bytes": 27291
+   "bytes": 28517
   },
   {
    "file": "bundles.json",
@@ -128,8 +135,8 @@
   {
    "file": "crossref.json",
    "contract": "da_crossref_v1",
-   "holds": "statements compared across witnesses that do not depend on each other, by rule: how teachers of different channels count a dance aloud, and how fast its music is by its research and by measured recordings; each with who holds it and who says otherwise",
-   "bytes": 304307
+   "holds": "statements compared across witnesses that do not depend on each other, by rule: how teachers of different channels count a dance aloud, how fast its music is by its research and by measured recordings, and what its profile states in words with the sources of another kind that state the same; each with who holds it and who says otherwise",
+   "bytes": 648065
   },
   {
    "file": "music_cards.json",
@@ -159,7 +166,7 @@
    "file": "checklist.json",
    "contract": "da_checklist_v1",
    "holds": "the checklist: every element BDF and Dance Atlas depend on, as one tree of lines with their state; the product as the owner defined it and what each of its four parts rests on; the conditions of the launch gate; the ties between lines (those that hold with what made them hold, those that do not fit, the open ones); the questions nobody has answered; the forecasts; what exists and has no line; an AI asked for a status reads this first, all of it",
-   "bytes": 671055
+   "bytes": 694350
   },
   {
    "file": "watch.json",
@@ -171,7 +178,7 @@
    "file": "returns.json",
    "contract": "da_returns_v1",
    "holds": "what each automation gave back for what it spent, by rule from the machine's own records every night: one sentence a stage and a mark on the stages that ran without error and gave little (the writer's new candidates that were not dances, lessons found and not watched, dances asked for a film with the same search, recordings gathered and read by nothing); the mark says where to look and is not a measure of quality",
-   "bytes": 9576
+   "bytes": 11229
   },
   {
    "file": "fit.json",
@@ -261,7 +268,7 @@
   ]
  },
  "whole_library": {
-  "bytes_behind_this_door": 63632900,
+  "bytes_behind_this_door": 64002814,
   "copy": "A dated copy of the whole repository is published every month: https://github.com/DANCEATLAS/crawler/releases",
   "note": "Small enough to keep on a phone or to load into an agent that works without a connection."
  },

@@ -1,7 +1,7 @@
 {
  "contract": "da_returns_v1",
  "what_this_is": "What each automation gave back for what it spent, read by rule from the machine's own records every night. A stage marked weak ran without error and gave little for what it spent; the mark says where to look and is not a measure of quality. The checklist shows the sentence beside the stage.",
- "updated": "2026-12-17T04:12:07Z",
+ "updated": "2026-12-17T08:22:02Z",
  "stages": {
   "research": {
    "says": "of 216 new candidates the writer researched in 7 days, 54 were published; 83 were not dances and 74 were second pages of listed dances; 0 candidates are queued; 139 listed dances were never researched",
@@ -17,7 +17,7 @@
    }
   },
   "pedagogy": {
-   "says": "221 lessons found wait to be watched; last night 99 were watched and 28 of them were not lessons; the steps question gave counted steps for 3 of 23 dances asked (15 teachers do not count aloud, 5 times the two readers differed)",
+   "says": "221 lessons found wait to be watched; last night 99 were watched and 28 of them were not lessons; the steps question gave counted steps for 3 of 23 dances asked (15 teachers do not count aloud, 5 times the two readers differed); of 910 lessons watched whose reader named the language, 554 are taught in English; 45 languages are named in all (after English: spanish 110, indonesian 50, portuguese 18)",
    "weak": true,
    "figures": {
     "lessons_waiting": 221,
@@ -26,7 +26,24 @@
     "steps_asked": 23,
     "steps_counted": 3,
     "teachers_do_not_count": 15,
-    "readers_differed": 5
+    "readers_differed": 5,
+    "lessons_with_a_language_named": 910,
+    "taught_in_english": 554,
+    "languages_named": 45,
+    "lessons_by_language": {
+     "english": 554,
+     "spanish": 110,
+     "indonesian": 50,
+     "portuguese": 18,
+     "italian": 14,
+     "french": 14,
+     "japanese": 14,
+     "hindi": 12,
+     "malay": 12,
+     "russian": 11,
+     "korean": 10,
+     "chinese": 8
+    }
    }
   },
   "teaching": {
@@ -95,11 +112,30 @@
    }
   },
   "crossref": {
-   "says": "the count is held by two teachers for 114 dances; for 273 one teacher counts and no second was found",
+   "says": "the count is held by two teachers for 114 dances; for 273 one teacher counts and no second was found; of 8371 statements the profiles make in words, 2 are held by a second source of another kind, 15 more are said too by the same encyclopedia in another language, a source says otherwise for 2; 465 dances were researched from one text and have nothing to be read against",
    "weak": true,
    "figures": {
     "held_by_two": 114,
-    "one_witness": 273
+    "one_witness": 273,
+    "statements": 8371,
+    "statements_held": 2,
+    "statements_said_too_by_the_same_encyclopedia": 15,
+    "statements_a_source_says_otherwise": 2,
+    "dances_researched_from_one_text": 465
+   }
+  },
+  "witness": {
+   "says": "12 dances are read against the other sources gathered for them and 781 wait; of 75 statements read, a source of another kind states 2 too, only the same encyclopedia in another language 15, and a source states 2 otherwise; 0 readings were thrown away by a control; tonight: 22 questions",
+   "weak": true,
+   "figures": {
+    "dances_read": 12,
+    "dances_waiting": 781,
+    "statements_read": 75,
+    "stated_too_by_another_kind": 2,
+    "stated_too_only_by_the_same_encyclopedia": 15,
+    "a_source_states_otherwise": 2,
+    "thrown_away_by_a_control": 0,
+    "questions_tonight": 22
    }
   },
   "moves": {
@@ -202,10 +238,10 @@
    }
   },
   "health": {
-   "says": "the night asked 666 questions of all kinds; about 1000 cheap ones are free each day; 221 lessons found wait to be watched",
+   "says": "the night asked 688 questions of all kinds; about 1000 cheap ones are free each day; 221 lessons found wait to be watched",
    "weak": false,
    "figures": {
-    "questions_asked_last_night": 666,
+    "questions_asked_last_night": 688,
     "cheap_questions_free_a_day": 1000,
     "lessons_waiting": 221
    }
@@ -244,7 +280,7 @@
   }
  },
  "the_free_day": {
-  "questions_asked_last_night": 666,
+  "questions_asked_last_night": 688,
   "cheap_questions_free_a_day": 1000,
   "lessons_waiting": 221
  },
@@ -325,11 +361,12 @@
     "pedagogy",
     "research",
     "teaching",
-    "tempo"
+    "tempo",
+    "witness"
    ],
    "ready": 202,
    "lessons_waiting": 221,
-   "questions": 666,
+   "questions": 688,
    "without_a_film": 276
   }
  ]

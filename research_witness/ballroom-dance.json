@@ -1,0 +1,130 @@
+{
+ "slug": "ballroom-dance",
+ "version": 1,
+ "fingerprint": "86ff953bc39b1d05",
+ "asked_at": "2026-12-17T08:18:47Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Ballroom_dance",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Baile_de_salón",
+   "kind": "encyclopedia",
+   "chars": 7999
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Danse_de_salon",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Dança_de_salão",
+   "kind": "encyclopedia",
+   "chars": 6914
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Ballo_da_sala",
+   "kind": "encyclopedia",
+   "chars": 1783
+  },
+  {
+   "url": "https://archive.org/details/sim_after-dark_1961-07_2_7",
+   "kind": "book",
+   "chars": 4331
+  },
+  {
+   "url": "https://archive.org/details/sim_after-dark_1961-12_2_12",
+   "kind": "book",
+   "chars": 3838
+  },
+  {
+   "url": "https://archive.org/details/sim_after-dark_1961-10_2_10",
+   "kind": "book",
+   "chars": 4055
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Ballroom dance is a set of partner dances enjoyed socially and competitively worldwide.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ballroom_dance",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Baile_de_salón",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Los bailes de salón (en inglés: ballroom dance) son un conjunto de bailes de pareja, que se disfrutan social y competitivamente en todo el mundo."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The term ballroom dancing derives from the Latin word ballare meaning to dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ballroom_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 1650, the minuet originated as a peasant dance of Poitou and was introduced into Paris.",
+   "stands_on": "https://es.wikipedia.org/wiki/Baile_de_salón",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Ballroom_dance",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "In 1650, the Minuet, originally a peasant dance of Poitou, was introduced into Paris and set to music by Jean-Baptiste Lully and danced by the King Louis XIV in public."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "International sport dance figures have been codified by the English.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Danse_de_salon",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Partner ballroom dance arrived in Brazil during the nineteenth century.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Dança_de_salão",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "An early systematic outline of ballroom dancing was published by Alex Moore in 1936.",
+   "stands_on": "https://it.wikipedia.org/wiki/Ballo_da_sala",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Official ballroom records are recorded by large orchestras playing special arrangements preferred by dancers.",
+   "stands_on": "https://archive.org/details/sim_after-dark_1961-10_2_10",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 8,
+  "names_nothing": 0,
+  "from_its_own_source": 4,
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 4,
+  "same": 2,
+  "otherwise": 0,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0
+ },
+ "verdict": "read"
+}

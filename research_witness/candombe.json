@@ -1,0 +1,159 @@
+{
+ "slug": "candombe",
+ "version": 1,
+ "fingerprint": "e235271177887b82",
+ "asked_at": "2026-12-17T08:21:01Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Candombe",
+   "kind": "encyclopedia",
+   "chars": 14342
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Candombe",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Candombe",
+   "kind": "encyclopedia",
+   "chars": 6333
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Candombe",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Candombe",
+   "kind": "encyclopedia",
+   "chars": 1982
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/00182",
+   "kind": "register",
+   "chars": 1401
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "UNESCO inscribed candombe in 2009.",
+   "stands_on": "https://en.wikipedia.org/wiki/Candombe",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Candombe",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le candombe est inscrit en 2009 par l'Unesco sur la liste représentative du patrimoine culturel immatériel de l’humanité."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Uruguayan candombe uses chico, repique, and piano drums.",
+   "stands_on": "https://en.wikipedia.org/wiki/Candombe",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Candombe",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Les trois sortes de tamborilles sont le chico (le plus aigu), le repique (registre medium) et le piano (grave)."
+    },
+    {
+     "source": "https://pt.wikipedia.org/wiki/Candombe",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "O candombe, na atualidade, é executado por três tipos distintos de tambores - tambor piano, tambor chico e tambor repique -, que são denominados, em conjunto, como cuerda."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Played during February carnival in Montevideo at llamadas.",
+   "stands_on": "https://en.wikipedia.org/wiki/Candombe",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Candombe",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Si bien el candombe se toca todo el año por las barriadas montevideanas, en febrero se realiza en los barrios Sur y Palermo de Montevideo el desfile de llamadas"
+    },
+    {
+     "source": "https://de.wikipedia.org/wiki/Candombe",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Am ersten Wochenende im Februar finden die traditionellen „llamadas“, im Rahmen des Karnevals, statt."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Etymology from Kikongo meaning pertaining to blacks.",
+   "stands_on": "https://en.wikipedia.org/wiki/Candombe",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Candombe",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "D’après Robert Farris Thompson, le terme candombe signifie « se rapporter aux Noirs » en kikongo."
+    },
+    {
+     "source": "https://pt.wikipedia.org/wiki/Candombe",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "O termo “candombe” vem de uma palavra kikongo que significa “relativo aos negros”"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "First written occurrence by Isidoro de María.",
+   "stands_on": "https://es.wikipedia.org/wiki/Candombe",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Found in several Argentine cities.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Candombe",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Candombe",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El candombe proveniente de tiempos del virreinato, puede encontrarse en Argentina en ciudades como las de Buenos Aires, La Plata, Santa Fe, Paraná, Chaco y Corrientes, entre otras."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Drum calls enliven Sur, Palermo and Cordón districts.",
+   "stands_on": "https://ich.unesco.org/en/RL/00182",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 13,
+  "names_nothing": 0,
+  "from_its_own_source": 3,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 11,
+  "same": 8,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0
+ },
+ "verdict": "read"
+}
