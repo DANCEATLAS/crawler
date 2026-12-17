@@ -956,7 +956,7 @@ class TeachingResearchTests(Project):
         self.assertTrue(any("did not answer tonight (Europe PMC" in n and "12 subjects left unread" in n for n in rec["notes"]))
 
     def test_a_subject_left_for_an_index_that_is_away_does_not_stand_in_the_way_of_the_next(self):
-        # 17 December 2026 (atlas_daily 129): the first index had been away for a day. The six subjects due were five that only it holds and one
+        # 17 December 2026 (atlas_daily 129): the first index had been away since the evening before. The six subjects due were five that only it holds and one
         # that did not stand without it; behind them stood eight that the second index could have given, and the night read nothing.
         down = common.HttpError(503, '{"errMsg": "Search service is temporarily unavailable"}', "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=x")
         stands = {"status": "ok", "written_at": "2026-12-17T03:29:00Z", "question": teaching.QUESTION}

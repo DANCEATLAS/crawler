@@ -1702,7 +1702,7 @@ def run(budget=8, science=None, only=None, looks=None):
     if live:
         want = env("SCIENCE_BUDGET", "3") if science is None else science
         # Four times the subjects a night reads are taken, in their order, and the night stops at the number it reads. 17 December 2026
-        # (atlas_daily 129): the first index had been away for a day, the six subjects due were five that only it holds and one that did
+        # (atlas_daily 129): the first index had been away since the evening before, the six subjects due were five that only it holds and one that did
         # not stand without it, and behind them stood eight subjects the second index could have given. A subject left for an index that
         # is away costs nothing and must not stand in the way of the next.
         todo = [(item, None, None) for item in pick_science(notes, 4 * want)]
