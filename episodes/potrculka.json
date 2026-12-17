@@ -2,7 +2,7 @@
  "slug": "potrculka",
  "name": "Potrčulka",
  "pack_version": "e2",
- "built_at": "2026-12-16T22:32:06Z",
+ "built_at": "2026-12-17T19:25:49Z",
  "researched_at": "2026-11-20T18:44:16Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -66,7 +66,7 @@
      "This is Potrčulka. 20th century (documented 1977)."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (djBBiORZ4QQ)",
      "Title card: Potrčulka · North Macedonia · 20th century (documented 1977)"
     ],
     "music": "theme (30 s)"
@@ -112,7 +112,7 @@
      "Watch for Hurrying Jumps."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (djBBiORZ4QQ)",
      "Captions name each signature move as it appears",
      "Formation: Half-circle formation."
     ],
@@ -707,7 +707,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "djBBiORZ4QQ",
+   "checked_by_vision_model": false,
+   "title": "КУД Илинден Битола - Овчеполска потрчулка"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -742,8 +746,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "364 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 364,
+  "source": "383 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 383,
   "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -757,13 +761,13 @@
    "1-2-3-4-5-6-7-8",
    "1 2 3 4",
    "5-6-7-8",
-   "1 2 3 4 5 6",
+   "remate",
    "step kick step kick",
    "hop back",
-   "un dos tres",
+   "golpe",
+   "1 2 3 4 5 6",
    "let's go",
-   "putar",
-   "adentro"
+   "putar"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -782,7 +786,7 @@
   "tempo (bpm)",
   "instruments",
   "a verified recording to listen to",
-  "a hero video",
+  "the hero video's vision check",
   "licensed images (3 needed)",
   "licensed reference footage",
   "two or more connections"
@@ -794,6 +798,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "0911fcbe236ec3da895eaaa97be32138afc36362e1c7cc30e369cf6f485d0b4d",
- "hero_checked": null
+ "input_fingerprint": "85f9c98907ed26c73b2a1c1ad6a5973b70cd1ac9267bac3dae20b6f825d3ef80",
+ "hero_checked": "fail"
 }

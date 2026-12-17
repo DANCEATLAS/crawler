@@ -115,6 +115,30 @@
     "named"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "BFFRWa0Cdj4",
+    "title": "Renaissance Dance Lessons! - Double Bransle and Washerwoman's Bransle",
+    "channel": "The Creative Contessa",
+    "level": "general",
+    "pos": 0,
+    "neg": 1,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "ax1WMexsdx8",
+    "title": "A Medieval \"Christmas\" Dance Lesson! // Branle de l'Official (Official Bransle)",
+    "channel": "The Creative Contessa",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "basse-danse",
    "gavotte",
@@ -369,20 +393,70 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "hZdQwceu1HY",
+   "url": "https://www.youtube.com/watch?v=hZdQwceu1HY",
+   "analysed_on": "2026-12-17",
+   "observation": {
+    "setting": "A spacious, bright studio or hall with a smooth floor and white/grey walls.",
+    "dancers": "A mixed group of ten dancers, five men and five women.",
+    "formation_and_space": "The dancers start in a line at the side and enter to form a large circle, holding hands and moving around the circle.",
+    "posture": "Upright torso, relaxed knees, weight shifting with steps.",
+    "footwork": "Stepping sideways along the circle, alternating steps with small hops or springs on the beat.",
+    "arms_and_hands": "Dancers hold hands in a circle, arms relaxed and swaying slightly with the steps.",
+    "hips_and_torso": "Torso remains upright and stable with gentle vertical movement from stepping.",
+    "partnering": "Holding hands in a circle; brief partner turns and lifts.",
+    "levels_jumps_turns": "Small jumps and hops while traveling in a circle; partners perform a jump/lift maneuver.",
+    "costume_and_props": "Historical-style clothing: women in long dresses with bodices in various colors (orange, blue, purple, green, pink); men in white shirts, breeches, and stockings with shoes. No props.",
+    "cannot_infer": "Exact foot placement and weight transfer cannot be determined precisely due to long skirts and camera distance.",
+    "music_heard": {
+     "instruments": [
+      "flute",
+      "percussion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 10,
+      "end_s": 20,
+      "what": "Dancers join hands in a circle and step sideways together while traveling clockwise."
+     },
+     {
+      "start_s": 44,
+      "end_s": 46,
+      "what": "Couples briefly break from the circle to lift their partners into the air."
+     },
+     {
+      "start_s": 121,
+      "end_s": 123,
+      "what": "Couples perform a synchronized jump lift while holding partners."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -392,6 +466,6 @@
   "polished": false,
   "file": "episodes/branle-france.json"
  },
- "fingerprint": "495d1cb4d3fc9f30",
- "updated": "2026-12-16"
+ "fingerprint": "a82964db2812e9c8",
+ "updated": "2026-12-17"
 }

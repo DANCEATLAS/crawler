@@ -1,8 +1,8 @@
 # Apanomeritis — episode pack
 
-*Status: draft · built 2026-12-16 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the music & instruments section; the costume & setting section; notable figures; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the music & instruments section; the costume & setting section; notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A focused Cretan folklore teacher who emphasizes steady pacing, communal alignment, and the crisp execution of the sheep-stamp.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Stamping Sheep of Crete
 NARRATION: This is Apanomeritis. 20th century.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (lAwXPohi2c8)
 ON SCREEN: Title card: Apanomeritis · Greece · 20th century
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: The dance is performed in a circle.
 NARRATION: Dancers hold hands palm-to-palm with their hands crossed down.
 NARRATION: The footwork consists of a ten-step pattern characterized by dancers stamping their feet against the ground, an action reminiscent of the movements of nervous sheep.
 NARRATION: Watch for Provatinistikos stamp.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (lAwXPohi2c8)
 ON SCREEN: Captions name each signature move as it appears
 MUSIC: diegetic (the video's own sound), underscore under narration
 
@@ -310,7 +310,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'lAwXPohi2c8', 'checked_by_vision_model': True, 'title': 'Απανωμερίτης - Λαογραφικός Όμιλος Τζανιδάκη γιορτή χορού 7/6/2023'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Interlocked palms held low with arms crossed, Dust kicking up from coordinated foot stamps on rural stone or earth, Central Cretan landscapes around Heraklion and Rethymno
@@ -320,9 +320,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 364 tutorial(s) of the folk-circle family studied · videos studied: 364
+Source: 383 tutorial(s) of the folk-circle family studied · videos studied: 383
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; 1 2 3 4 5 6; step kick step kick; hop back; un dos tres; let's go; putar; adentro
+Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; remate; step kick step kick; hop back; golpe; 1 2 3 4 5 6; let's go; putar
 
 Sources (2): https://en.wikipedia.org/wiki/Apanomeritis; https://www.wikidata.org/wiki/Q113103557

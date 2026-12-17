@@ -1,6 +1,6 @@
 # Trasucha — episode pack
 
-*Status: draft · built 2026-12-16 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed reference footage; the costume & setting section; notable figures
 
@@ -335,9 +335,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 364 tutorial(s) of the folk-circle family studied · videos studied: 364
+Source: 383 tutorial(s) of the folk-circle family studied · videos studied: 383
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; 1 2 3 4 5 6; step kick step kick; hop back; un dos tres; let's go; putar; adentro
+Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; remate; step kick step kick; hop back; golpe; 1 2 3 4 5 6; let's go; putar
 
 Sources (6): https://en.wikipedia.org/wiki/Polka; https://www.wikidata.org/wiki/Q153071; https://es.wikipedia.org/wiki/Polca; https://fr.wikipedia.org/wiki/Polka_(danse); https://pt.wikipedia.org/wiki/Polca; https://de.wikipedia.org/wiki/Polka

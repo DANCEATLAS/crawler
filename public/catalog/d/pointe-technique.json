@@ -689,6 +689,123 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "rYwgiLRS0-E",
+   "url": "https://www.youtube.com/watch?v=rYwgiLRS0-E",
+   "title": "Intermediate/Advanced Pointe Class | 30 Min Full Workout",
+   "channel": "Kathryn Morgan",
+   "analysed_on": "2026-12-17",
+   "level": "intermediate",
+   "language": "English",
+   "counting_scheme": "1-2-3-4 / 5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces the class as an intermediate/advanced pointe workout."
+    },
+    {
+     "t": "0:59",
+     "seconds": 59,
+     "segment": "warmup",
+     "note": "The teacher leads a series of prances to warm up the feet."
+    },
+    {
+     "t": "3:25",
+     "seconds": 205,
+     "segment": "breakdown",
+     "note": "The teacher breaks down a combination involving a slow tendu and quick relevés."
+    },
+    {
+     "t": "5:38",
+     "seconds": 338,
+     "segment": "breakdown",
+     "note": "The teacher breaks down a combination focusing on foot articulation and wrapping."
+    },
+    {
+     "t": "6:18",
+     "seconds": 378,
+     "segment": "mistakes",
+     "note": "The teacher explains that the movement should feel like landing from a jump."
+    }
+   ],
+   "steps": [
+    {
+     "name": "prances",
+     "counts": "1-2-3-4",
+     "description": "A series of small, quick movements to warm up the feet."
+    },
+    {
+     "name": "tendu",
+     "counts": "1-2-3-4",
+     "description": "A slow extension of the leg."
+    },
+    {
+     "name": "relevé",
+     "counts": "1-2-3-4",
+     "description": "Rising onto the tips of the toes."
+    }
+   ],
+   "cues": [
+    "Roll through the feet",
+    "Use your feet",
+    "Roll it up",
+    "Roll it down"
+   ],
+   "images": [
+    "This is like landing from a jump"
+   ],
+   "common_mistakes": [
+    "Not working hard enough if the exercise feels too easy"
+   ],
+   "safety": [
+    "Ensure you have done a warmup before starting"
+   ],
+   "teacher_style": "The teacher provides clear, direct instructions while demonstrating the movements herself. She emphasizes the physical intensity of the workout and encourages students to push their limits.",
+   "distinctive_method": "The teacher explicitly states that the class is not meant to be pretty, but rather a tough workout, emphasizing the functional and strength-building aspects of pointe work.",
+   "what_works": [
+    "The teacher provides clear, step-by-step breakdowns of the combinations.",
+    "The teacher demonstrates the movements clearly, making it easy to follow along."
+   ],
+   "what_hinders": [
+    "The pace of the class is quite fast, which might be challenging for some students."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher stands in front of the barre and explains the class structure.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 100,
+     "end_s": 110,
+     "topic": "movement",
+     "observation": "The teacher demonstrates prances while holding the barre.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 325,
+     "end_s": 335,
+     "topic": "movement",
+     "observation": "The teacher demonstrates a combination with a slow tendu and quick relevés.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "episodes": {
@@ -700,6 +817,6 @@
   "polished": false,
   "file": "episodes/pointe-technique.json"
  },
- "fingerprint": "757fe0178e2123fa",
- "updated": "2026-12-16"
+ "fingerprint": "b30174037e9879d0",
+ "updated": "2026-12-17"
 }

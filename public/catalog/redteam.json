@@ -1,28 +1,27 @@
 {
  "contract": "da_redteam_v1",
  "what_this_is": "The red team's nightly hunt for what nobody has named. Each night one chair (someone who would see what we do not) is seated before one part of the vision, shown what the library holds there and the gaps already known, and asked by two different free models what is missing. What a chair names is a candidate: it is not believed until a working session confirms it with a figure and enters it in the register (VULNERABILITIES.md). Nothing here reaches a learner.",
- "nights": 5,
+ "nights": 6,
  "tonight": {
   "sat": true,
-  "chair": "wheelchair_dancer",
-  "who": "a dancer who uses a wheelchair",
-  "part": "body_and_eyes",
+  "chair": "deaf_learner",
+  "who": "a learner who is deaf",
+  "part": "ground",
   "models": [
-   "gemini-3.1-flash-lite",
-   "gemini-3.5-flash-lite"
+   "gemini-3.1-flash-lite"
   ],
-  "named": 6,
-  "new": 6,
+  "named": 3,
+  "new": 3,
   "named_again": 0,
   "said_again_what_is_known": 0
  },
  "next": {
-  "chair": "deaf_learner",
-  "part": "ground"
+  "chair": "blind_learner",
+  "part": "mentor"
  },
  "candidates": {
-  "named_so_far": 26,
-  "waiting_for_a_judgement": 26,
+  "named_so_far": 29,
+  "waiting_for_a_judgement": 29,
   "confirmed": 0,
   "already_known": 0,
   "dismissed": 0,
@@ -367,6 +366,45 @@
    "models": [
     "gemini-3.5-flash-lite"
    ]
+  },
+  {
+   "id": "R27",
+   "what": "A tactile-to-kinetic translation library for non-auditory beat perception.",
+   "why": "A deaf learner cannot hear the music; without haptic patterns or visual pulses, they cannot synchronize movement to the rhythm, rendering the dance lesson impossible.",
+   "fill": "A mapping of musical BPM to haptic vibration patterns or high-contrast screen-edge strobe rhythms.",
+   "count": "1729 rhythm-visual mappings.",
+   "chairs": [
+    "deaf_learner"
+   ],
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
+  },
+  {
+   "id": "R28",
+   "what": "Visual-spatial syntax for 'rhythm' in sign language.",
+   "why": "Dance concepts like 'syncopation' or 'swing' lack standardized sign representations, causing a disconnect between the mentor's instructional language and the physical execution of the dance.",
+   "fill": "A lexicon of movement-specific signs for musical time and dynamic quality.",
+   "count": "500 standardized movement signs.",
+   "chairs": [
+    "deaf_learner"
+   ],
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
+  },
+  {
+   "id": "R29",
+   "what": "Standardized non-auditory alert protocols for session state changes.",
+   "why": "The mentor fails if it relies on audio 'beeps' or vocal commands to signal a pause, start, or error, which are invisible and inaudible to a deaf learner.",
+   "fill": "A protocol defining standardized peripheral visual flashes or screen-overlay icons for system status.",
+   "count": "12 universal visual status icons.",
+   "chairs": [
+    "deaf_learner"
+   ],
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
   }
  ],
  "the_team_measures_itself": {
@@ -415,6 +453,15 @@
     "waiting": 6,
     "sat": 1,
     "to_replace": false
+   },
+   "deaf_learner": {
+    "named": 3,
+    "confirmed": 0,
+    "already_known": 0,
+    "dismissed": 0,
+    "waiting": 3,
+    "sat": 1,
+    "to_replace": false
    }
   },
   "models": {
@@ -426,11 +473,11 @@
     "waiting": 11
    },
    "gemini-3.1-flash-lite": {
-    "named": 15,
+    "named": 18,
     "confirmed": 0,
     "already_known": 0,
     "dismissed": 0,
-    "waiting": 15
+    "waiting": 18
    }
   },
   "chairs_to_replace": []
@@ -489,6 +536,12 @@
    "model": "gemini-3.1-flash-lite",
    "on": "2026-12-16",
    "who": "A physical therapist specialized in wheelchair mobility and adaptive sports."
+  },
+  {
+   "by": "deaf_learner",
+   "model": "gemini-3.1-flash-lite",
+   "on": "2026-12-17",
+   "who": "A teacher of the deaf who specializes in kinesthetic learning through vibration and visual stimulus."
   }
  ],
  "said_to_be_wrong": [
@@ -499,5 +552,5 @@
    "says": "The existing list fails to distinguish between 'beginner' and 'geriatric beginner'; a seventy-year-old's 'beginner' is not the same as a thirty-year-old's."
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }

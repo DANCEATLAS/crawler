@@ -27,21 +27,74 @@
   "rhythm": "3/4 meter (also ternary 3/8 or 6/8)",
   "meter": "3/4",
   "tempo": "70-100 BPM",
-  "counted_steps_from_lessons": [],
+  "counted_steps_from_lessons": [
+   {
+    "name": "Basic step",
+    "counts": "1-2-3-4-5-6-7",
+    "from_lesson": "HYAx8FpurNo"
+   }
+  ],
   "avoid": "Avoid rushing the steps; emphasis must remain on posture, control, and rhythm rather than speed."
  },
  "teach": {
   "what_goes_wrong": [],
-  "what_teachers_say": [],
+  "what_teachers_say": [
+   "step over",
+   "lift"
+  ],
   "pictures_teachers_use": [],
   "care": [],
   "from": "the lessons studied for this dance, as a machine read them"
  },
- "show": [],
+ "show": [
+  {
+   "what": "breakdown",
+   "youtube_id": "HYAx8FpurNo",
+   "start": 61,
+   "end": 101,
+   "note": "The teacher demonstrates the basic step of the dance.",
+   "from": "the lesson study",
+   "part_ends": 123
+  },
+  {
+   "what": "count",
+   "youtube_id": "HYAx8FpurNo",
+   "start": 174,
+   "end": 186,
+   "note": "The teacher counts the rhythm of the dance.",
+   "from": "the lesson study"
+  },
+  {
+   "what": "slow",
+   "youtube_id": "HYAx8FpurNo",
+   "start": 123,
+   "end": 163,
+   "note": "The teacher repeats the basic step to allow for practice.",
+   "from": "the lesson study",
+   "part_ends": 174
+  },
+  {
+   "what": "practice",
+   "youtube_id": "HYAx8FpurNo",
+   "start": 186,
+   "end": 226,
+   "note": "The teacher performs the dance for the viewer to follow along.",
+   "from": "the lesson study"
+  }
+ ],
  "watch": {
   "film": "SaVyKsE1nuY",
   "film_published": "2011-03-14",
-  "lessons": []
+  "lessons": [
+   {
+    "youtube_id": "HYAx8FpurNo",
+    "title": "Learn Tsamiko for a Greek Wedding",
+    "level": "beginner",
+    "counting": "1-2-3-4-5-6-7",
+    "works": "The teacher breaks down the steps clearly and repeats them multiple times.",
+    "hinders": "The teacher does not provide a front-facing view of the steps, which could make it harder to follow along."
+   }
+  ]
  },
  "hear": [],
  "discover": {
@@ -140,5 +193,5 @@
   "clock_started": "2026-12-02"
  },
  "more": "d/tsamiko.json",
- "updated": "2026-12-15"
+ "updated": "2026-12-17"
 }

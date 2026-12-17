@@ -846,6 +846,140 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "y60nqyhwYoM",
+   "url": "https://www.youtube.com/watch?v=y60nqyhwYoM",
+   "title": "How To Tap Dance: Basic Steps",
+   "channel": "WatchMojo.com",
+   "analysed_on": "2026-12-17",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:03",
+     "seconds": 3,
+     "segment": "intro",
+     "note": "Host introduces Justin Jackson at Studio Biz for tap dancing tips."
+    },
+    {
+     "t": "0:10",
+     "seconds": 10,
+     "segment": "full_demo",
+     "note": "Instructor demonstrates a short tap dance routine."
+    },
+    {
+     "t": "0:22",
+     "seconds": 22,
+     "segment": "breakdown",
+     "note": "Instructor introduces the first basic element called toes."
+    },
+    {
+     "t": "0:51",
+     "seconds": 51,
+     "segment": "breakdown",
+     "note": "Instructor introduces the second basic element called heels."
+    },
+    {
+     "t": "1:20",
+     "seconds": 80,
+     "segment": "breakdown",
+     "note": "Instructor introduces toe taps side-to-side."
+    },
+    {
+     "t": "1:51",
+     "seconds": 111,
+     "segment": "breakdown",
+     "note": "Instructor introduces brush and drags footwork."
+    },
+    {
+     "t": "2:23",
+     "seconds": 143,
+     "segment": "full_demo",
+     "note": "Instructor puts all the taught elements together in a combination."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Toes",
+     "counts": "1-8",
+     "description": "Using only the front part of the shoe to tap right and left."
+    },
+    {
+     "name": "Heels",
+     "counts": "1-8",
+     "description": "Moving the movement from the front to the back of the foot using heels."
+    },
+    {
+     "name": "Toe Taps",
+     "counts": "1-8",
+     "description": "Bending the knee and tapping the toe out to the side."
+    },
+    {
+     "name": "Brush and Drag",
+     "counts": "1-8",
+     "description": "Fast footwork combining brushing and dragging motions."
+    }
+   ],
+   "cues": [
+    "Right and left",
+    "Give me toe",
+    "Give me heel",
+    "Brush and drag"
+   ],
+   "teacher_style": "The instructor breaks down fundamental tap movements clearly, demonstrating each step at close range with verbal counting. He builds the routine incrementally from basic toe and heel taps to more complex brush and drag combinations.",
+   "distinctive_method": "Isolating the shoe mechanics by showing front taps versus heel taps in separate, dedicated drills before combining them.",
+   "what_works": [
+    "Close-up camera shots on the feet make it easy to see foot placement.",
+    "Step-by-step progression from simple toe taps to complex combinations."
+   ],
+   "what_hinders": [
+    "Lack of mirror angles or verbal count-ins for practice."
+   ],
+   "evidence": [
+    {
+     "start_s": 29,
+     "end_s": 37,
+     "topic": "movement",
+     "observation": "Instructor demonstrates toe taps alternating right and left feet.",
+     "viewpoint": "front view, unknown mirror status",
+     "cannot_infer": "exact weight distribution nuances",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 103,
+     "end_s": 110,
+     "topic": "movement",
+     "observation": "Instructor demonstrates heel taps alternating right and left feet.",
+     "viewpoint": "front view, unknown mirror status",
+     "cannot_infer": "exact weight distribution nuances",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 135,
+     "end_s": 146,
+     "topic": "movement",
+     "observation": "Instructor performs side toe taps counting up to eight.",
+     "viewpoint": "front view, unknown mirror status",
+     "cannot_infer": "exact balance control",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 204,
+     "end_s": 222,
+     "topic": "movement",
+     "observation": "Instructor executes brush and drag footwork with close-up on shoes.",
+     "viewpoint": "front and side view, unknown mirror status",
+     "cannot_infer": "heel-toe exact timing dynamics",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -903,6 +1037,6 @@
   "polished": false,
   "file": "episodes/tap-dance.json"
  },
- "fingerprint": "ca3d02250c84f732",
- "updated": "2026-12-02"
+ "fingerprint": "92886403df09a8a8",
+ "updated": "2026-12-17"
 }

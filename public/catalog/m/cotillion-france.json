@@ -6,14 +6,14 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 7,
-  "missing": 22
+  "one_witness": 10,
+  "missing": 19
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
    "state": "missing",
-   "the_catalogues_were_asked": false
+   "the_catalogues_were_asked": true
   },
   "tradition": {
    "state": "one witness",
@@ -49,7 +49,13 @@
    ]
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to three or six",
+   "witnesses": [
+    "the teacher JAHZ for Fun, in a filmed lesson"
+   ],
+   "count": 3,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -62,7 +68,30 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Entrance and hand hold",
+     "counts": "1-2-3",
+     "teacher": "JAHZ for Fun",
+     "lesson": "-P3BWBy7Wwo"
+    },
+    {
+     "step": "Side step circle",
+     "counts": "1-8",
+     "teacher": "JAHZ for Fun",
+     "lesson": "-P3BWBy7Wwo"
+    },
+    {
+     "step": "Turn and bow",
+     "counts": "1-4",
+     "teacher": "JAHZ for Fun",
+     "lesson": "-P3BWBy7Wwo"
+    }
+   ],
+   "witnesses": [
+    "the teacher JAHZ for Fun, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -125,7 +154,28 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "3 steps forward",
+     "teachers": 1
+    },
+    {
+     "call": "Hawak kamay",
+     "teachers": 1
+    },
+    {
+     "call": "Taas ng kamay",
+     "teachers": 1
+    },
+    {
+     "call": "Turn around",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -149,5 +199,5 @@
   "the_tradition_is_named": "France, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }

@@ -1,0 +1,58 @@
+{
+ "youtube_id": "qcbesojdlBQ",
+ "slug": "kumi-odori-japan",
+ "dance": "Kumi Odori",
+ "kind": "performance",
+ "analysed_at": "2026-12-17T18:44:21Z",
+ "url": "https://www.youtube.com/watch?v=qcbesojdlBQ",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "indoor stage with a traditional golden screen backdrop and wooden flooring, with musicians seated on a red-carpeted tiered platform on the right side",
+  "dancers": "group of male and female dancers performing in character roles, including solo and small ensemble sections",
+  "formation_and_space": "linear procession moving across the stage, single file lines, and pairs facing each other",
+  "posture": "upright torso with soft knees and grounded weight, maintaining a theatrical posture",
+  "footwork": "measured, gliding steps and purposeful walking in rhythm with the music, foot lifts cannot be clearly distinguished due to long garments",
+  "arms_and_hands": "arms held slightly away from the body with graceful wrist and hand movements; holding props such as folding fans, sticks, and bundle packs on backs",
+  "hips_and_torso": "minimal torso movement, maintaining a mostly steady center while upper body gestures",
+  "partnering": "none; dancers move in coordination without physical contact between partners",
+  "levels_jumps_turns": "standing level throughout, subtle pivots and turns without jumps or floor work",
+  "costume_and_props": "traditional layered kimonos and robes in various colors and patterns (dark blue, patterned brocades, light yellow), straw hats (some decorated with ornaments), head coverings, dark split-toe socks (tabi), folding fans, long wooden staffs, and cloth bundles tied to backs",
+  "cannot_infer": "exact footwork details under long robes and low resolution of lower legs",
+  "music_heard": {
+   "instruments": [
+    "sanshin",
+    "fue (flute)",
+    "koto",
+    "taiko drum",
+    "kokyu"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": []
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-17T18:56:56Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A traditional Ryukyuan Kumi Odori narrative dance-drama performance.",
+    "why": "The video features the specific instrumentation, stage setup, and movement style characteristic of the classical Ryukyuan Kumi Odori dance-drama.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

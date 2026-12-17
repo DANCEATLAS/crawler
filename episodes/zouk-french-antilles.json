@@ -1,0 +1,841 @@
+{
+ "slug": "zouk-french-antilles",
+ "name": "Zouk",
+ "pack_version": "e2",
+ "built_at": "2026-12-17T19:25:50Z",
+ "researched_at": "2026-12-17T16:59:13Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An energetic Antillean dancer and historian who emphasizes cultural pride, musicality, and partner connection.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Zouk",
+   "Zouk béton",
+   "Zouk chiré",
+   "Zouk hard",
+   "Zouk-love"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Zouk",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Rhythm that Cured the Islands",
+     "This is Zouk. Late 1970s to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (ITRCYkFMqfk)",
+     "Title card: Zouk · Guadeloupe · Late 1970s to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Zouk was conceived in 1979 by Guadeloupean musician Pierre-Édouard Décimus, who set out to create an internationally resonant sound rooted in French Antillean heritage.",
+     "Teaming up with his brother Georges Décimus and guitarist Jacob Desvarieux, he established the band Kassav'.",
+     "The ensemble released their debut album, Love and Ka Dance, blending traditional Guadeloupean gwo ka drumming with studio synthesizers, drum machines, horn arrangements, and funk elements."
+    ],
+    "on_screen": [
+     "Map: Guadeloupe · Caribbean",
+     "Image — MISSING"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Originally, zouk lyrics tackled themes of political and cultural domination by France, serving as an assertion of Antillean identity rendered in Antillean Creole.",
+     "Over time, song themes shifted toward romance, heartbreak, and everyday life.",
+     "Despite these shifts, the dance retains its primary role as a celebration of life and communal joy, echoing its literal name: a party.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: ZOUK - PARTNER DANCE (https://archive.org/details/zouk-erola)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "In its classic partner format, zouk shares foundational mechanics with Haitian konpa dirék.",
+     "Partners maintain close torso contact: the lead wraps an arm tightly around the follower's back, while the follower drapes an arm over the lead's shoulder near the neck.",
+     "The footwork relies on continuous, smooth weight shifts and subtle hip movements, matching accents, pauses, and syncopations embedded in the percussive track.",
+     "Watch for Zouker."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (ITRCYkFMqfk)",
+     "Captions name each signature move as it appears",
+     "Formation: Close partner hold in a compact footprint, or unpartnered solo dancing in street parades."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "At its inception, zouk was defined by a rapid tempo ranging between 120 and 145 BPM, anchored by heavy percussion and punchy brass sections.",
+     "Kassav' introduced MIDI technology to Caribbean music, overlaying synthesizers and electric bass lines onto traditional rhythm foundations like gwo ka and kadans.",
+     "Listen for the Ka drums, Percussion, Synthesizers, MIDI instrumentation.",
+     "The pulse is 4/4 at about 132 beats a minute.",
+     "A punchy, high-energy mix of electronic synthesis and traditional Guadeloupean drumming, characterized by bright brass fanfares, steady bass synthesizer grooves, and Creole vocal leads."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Zouk la sé sèl médikaman nou ni — Kassav'; Maldòn — Zouk Machine; Love and Ka Dance — Kassav'",
+     "Waveform or rhythm-pattern graphic: Driving percussive polyrhythms based on gwo ka tambours paired with MIDI synth basslines."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Zouk is closely tied to public street carnivals, festive dance halls, and social gatherings across Guadeloupe and Martinique.",
+     "Dancers at street parades wear vibrant, lightweight carnival attire suited for high-tempo solo movement, while social hall and private house party dancers dress in contemporary party wear suitable for close partner contact."
+    ],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Pierre-Édouard Décimus, Georges Décimus, and Jacob Desvarieux stand as the foundational architects of zouk through their creation of Kassav'.",
+     "Key musicians who expanded the genre's reach include Jean-Philippe Marthély, Jocelyne Béroard, Jean-Claude Naimro, Patrick Saint-Éloi, and Claude Vamur.",
+     "Within the French Antilles, the two main musical and kinetic expressions are the high-tempo carnival style (zouk béton, zouk chiré, or zouk hard) and the smoother, slower partner style (zouk-love).",
+     "Zouk traces its stylistic lineage back to traditional Guadeloupean gwo ka, Martinican biguine, Haitian konpa, and kadans, infused with mid-20th-century African and Western pop styles."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Zouk is influence of Konpa: Zouk adapted partner mechanics and musical structures directly from Haitian konpa.",
+     "Zouk is parent of Gwoka: Traditional Guadeloupean drum rhythms serve as the foundational percussive engine for original zouk.",
+     "Zouk is child of Kizomba: Angolan semba merged with imported zouk music to form kizomba.",
+     "Zouk is child of Brazilian Zouk: Brazilian dancers adapted lambada technique to zouk music, creating a distinct derivative style."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Lead wraps right arm tightly around follower's upper back while follower drapes left arm over lead's shoulder.",
+     "Maintain continuous upper-body contact while shifting weight smoothly side to side.",
+     "Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "How a band of Antillean studio musicians fused ancient drums with MIDI synths to invent a global dance sensation.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the basic close-embrace weight shift",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the basic close-embrace weight shift.",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic Antillean dancer and historian who emphasizes cultural pride, musicality, and partner connection."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright yet relaxed, maintaining close torso contact in partner hold.",
+      "Lead's arm wrapped tightly around follower's back; follower's arm draped around lead's neck/shoulder.",
+      "Fluid hip movement (déhanchement) coordinated with core weight transfers."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Driving percussive polyrhythms based on gwo ka tambours paired with MIDI synth basslines..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 92 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Lead wraps right arm tightly around follower's upper back while follower drapes left arm over lead's shoulder.",
+      "Step 2: Maintain continuous upper-body contact while shifting weight smoothly side to side.",
+      "Footwork from the sources: Smooth, small weight-shifting steps keeping close contact with the floor.",
+      "Drill: Practice side-to-side weight shifts keeping feet grounded."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Execute subtle, fluid hip movements (dehanchement) matching the underlying percussive pulse.",
+      "Step 4: Incorporate distinct structural cuts, pauses, and rhythmic strikes as dictated by the drum track.",
+      "Drill: Isolate smooth hip movement while maintaining chest contact."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid pulling apart from the partner embrace or stiffening the hips."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform gentle side-to-side torso weight shifts and upper-body hip isolations in rhythm while seated. · For children: Carnival Freeze Dance: children dance solo ('zouker') to fast zouk béton beats and freeze whenever the percussive breaks stop."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform gentle side-to-side torso weight shifts and upper-body hip isolations in rhythm while seated.",
+      "For children: Carnival Freeze Dance: children dance solo ('zouker') to fast zouk béton beats and freeze whenever the percussive breaks stop."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 132 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the basic close-embrace weight shift.",
+      "Originally, zouk lyrics tackled themes of political and cultural domination by France, serving as an assertion of Antillean identity rendered in Antillean Creole.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Coordinate partner communication and pauses",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Coordinate partner communication and pauses.",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic Antillean dancer and historian who emphasizes cultural pride, musicality, and partner connection."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright yet relaxed, maintaining close torso contact in partner hold.",
+      "Lead's arm wrapped tightly around follower's back; follower's arm draped around lead's neck/shoulder.",
+      "Fluid hip movement (déhanchement) coordinated with core weight transfers."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Driving percussive polyrhythms based on gwo ka tambours paired with MIDI synth basslines..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 92 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Lead wraps right arm tightly around follower's upper back while follower drapes left arm over lead's shoulder.",
+      "Step 2: Maintain continuous upper-body contact while shifting weight smoothly side to side.",
+      "Drill: Lead and follow rhythm changes and musical cuts."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Execute subtle, fluid hip movements (dehanchement) matching the underlying percussive pulse.",
+      "Step 4: Incorporate distinct structural cuts, pauses, and rhythmic strikes as dictated by the drum track.",
+      "Zouker: Energetic body shaking and hip oscillation.",
+      "Drill: Execute close turns while maintaining upper-body connection."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid pulling apart from the partner embrace or stiffening the hips."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform gentle side-to-side torso weight shifts and upper-body hip isolations in rhythm while seated. · For children: Carnival Freeze Dance: children dance solo ('zouker') to fast zouk béton beats and freeze whenever the percussive breaks stop."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform gentle side-to-side torso weight shifts and upper-body hip isolations in rhythm while seated.",
+      "For children: Carnival Freeze Dance: children dance solo ('zouker') to fast zouk béton beats and freeze whenever the percussive breaks stop."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Close partner hold in a compact footprint, or unpartnered solo dancing in street parades."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 132 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Coordinate partner communication and pauses.",
+      "Pierre-Édouard Décimus, Georges Décimus, and Jacob Desvarieux stand as the foundational architects of zouk through their creation of Kassav'.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Zouk",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Zouk.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic Antillean dancer and historian who emphasizes cultural pride, musicality, and partner connection."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright yet relaxed, maintaining close torso contact in partner hold.",
+      "Lead's arm wrapped tightly around follower's back; follower's arm draped around lead's neck/shoulder.",
+      "Fluid hip movement (déhanchement) coordinated with core weight transfers."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Driving percussive polyrhythms based on gwo ka tambours paired with MIDI synth basslines..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 92 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Execute subtle, fluid hip movements (dehanchement) matching the underlying percussive pulse.",
+      "Step 2: Incorporate distinct structural cuts, pauses, and rhythmic strikes as dictated by the drum track."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Zouker: Energetic body shaking and hip oscillation."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid pulling apart from the partner embrace or stiffening the hips."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform gentle side-to-side torso weight shifts and upper-body hip isolations in rhythm while seated. · For children: Carnival Freeze Dance: children dance solo ('zouker') to fast zouk béton beats and freeze whenever the percussive breaks stop."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform gentle side-to-side torso weight shifts and upper-body hip isolations in rhythm while seated.",
+      "For children: Carnival Freeze Dance: children dance solo ('zouker') to fast zouk béton beats and freeze whenever the percussive breaks stop."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Close partner hold in a compact footprint, or unpartnered solo dancing in street parades."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 132 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Zouk.",
+      "Zouk traces its stylistic lineage back to traditional Guadeloupean gwo ka, Martinican biguine, Haitian konpa, and kadans, infused with mid-20th-century African and Western pop styles.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 132,
+  "meter": "4/4",
+  "rhythm_pattern": "Driving percussive polyrhythms based on gwo ka tambours paired with MIDI synth basslines.",
+  "instruments": [
+   "Ka drums",
+   "Percussion",
+   "Synthesizers",
+   "MIDI instrumentation",
+   "Electric bass",
+   "Brass section",
+   "Guitar"
+  ],
+  "vocal_style": "Antillean Creole vocal delivery, ranging from energetic group call-and-response to smooth solo melodic lines.",
+  "musical_form": "Verse-chorus structure with extended percussive breaks and brass stabs.",
+  "mood": [
+   "festive",
+   "energetic",
+   "percussive",
+   "sensual",
+   "modern"
+  ],
+  "sound_description": "A punchy, high-energy mix of electronic synthesis and traditional Guadeloupean drumming, characterized by bright brass fanfares, steady bass synthesizer grooves, and Creole vocal leads.",
+  "listen_before_composing": [
+   "Zouk la sé sèl médikaman nou ni — Kassav'",
+   "Maldòn — Zouk Machine",
+   "Love and Ka Dance — Kassav'",
+   "Love and Ka Dance — Kassav’ (1979)",
+   "Maldòn — Zouk Machine (1989)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Zouk (Guadeloupe). Meter 4/4. Tempo about 132 bpm. Rhythm pattern: Driving percussive polyrhythms based on gwo ka tambours paired with MIDI synth basslines.. Instruments: Ka drums, Percussion, Synthesizers, MIDI instrumentation, Electric bass, Brass section, Guitar. Vocal style: Antillean Creole vocal delivery, ranging from energetic group call-and-response to smooth solo melodic lines.. Form: Verse-chorus structure with extended percussive breaks and brass stabs.. Mood: festive, energetic, percussive, sensual, modern. It should sound like this: A punchy, high-energy mix of electronic synthesis and traditional Guadeloupean drumming, characterized by bright brass fanfares, steady bass synthesizer grooves, and Creole vocal leads. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 92
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 132
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "ITRCYkFMqfk",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Zouk is closely tied to public street carnivals, festive dance halls, and social gatherings across Guadeloupe and Martinique. Dancers at street parades wear vibrant, lightweight carnival attire suited for high-tempo solo movement, while social hall and private house party dancers dress in contemporary party wear suitable for close partner contact.",
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [
+   {
+    "title": "ZOUK - PARTNER DANCE",
+    "url": "https://archive.org/details/zouk-erola",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Zouk Trio",
+    "url": "https://archive.org/details/zouk-trio_202407",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Zouk Partner Dance",
+    "url": "https://archive.org/details/zouk_20240714",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Close-up shots of ka drum heads hit alongside electronic MIDI keyboards.",
+   "Vibrant street carnival crowds moving in sync.",
+   "Silhouetted partner pairs displaying subtle hip motion."
+  ],
+  "costume_notes": "Zouk is closely tied to public street carnivals, festive dance halls, and social gatherings across Guadeloupe and Martinique. Dancers at street parades wear vibrant, lightweight carnival attire suited for high-tempo solo movement, while social hall and private house party dancers dress in contemporary party wear suitable for close partner contact.",
+  "setting_notes": "Originally, zouk lyrics tackled themes of political and cultural domination by France, serving as an assertion of Antillean identity rendered in Antillean Creole. Over time, song themes shifted toward romance, heartbreak, and everyday life. Despite these shifts, the dance retains its primary role as a celebration of life and communal joy, echoing its literal name: a party.",
+  "map": {
+   "country": "Guadeloupe",
+   "region": "Caribbean",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "38 tutorial(s) of the latin-caribbean family studied",
+  "videos_studied": 38,
+  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 3"
+  ],
+  "cues": [
+   "change your weight",
+   "change the angle",
+   "one two three five six seven",
+   "forward on one back on five",
+   "march on the spot",
+   "walk forward",
+   "do it again",
+   "to the side",
+   "turn",
+   "tuck your elbows into your sides",
+   "keep your partner close to you",
+   "step to the left"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "slow_practice",
+   "full_demo",
+   "follow_along",
+   "recap",
+   "music_practice"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "licensed images (3 needed)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Zouk",
+  "https://www.wikidata.org/wiki/Q227045",
+  "https://es.wikipedia.org/wiki/Zouk",
+  "https://fr.wikipedia.org/wiki/Zouk",
+  "https://pt.wikipedia.org/wiki/Zouk",
+  "https://de.wikipedia.org/wiki/Zouk"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "ed515775bb4ca11ec4dec0afda70d1a67927fd0d50bf516a3c417ef7654a71c4",
+ "hero_checked": "pass"
+}

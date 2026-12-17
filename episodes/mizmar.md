@@ -1,6 +1,6 @@
 # Mizmar — episode pack
 
-*Status: draft · built 2026-12-16 · judge 9.45 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 9.45 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; notable figures; lineage; two or more connections; what to avoid / common mistakes
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Drum-Driven Dance of Hejaz
 NARRATION: This is Mizmar. 20th-21st century.
-ON SCREEN: Hero video, first 10 seconds (2hVXfKveu-0)
+ON SCREEN: Hero video, first 10 seconds (yp4H_iQgb_4)
 ON SCREEN: Title card: Mizmar · Saudi Arabia · 20th-21st century
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: Participants stand in two facing rows.
 NARRATION: Dancers twirl long bamboo canes while the rows act as choirs that respond to the songs led by the row leaders.
 NARRATION: The performance involves drumming and clapping.
 NARRATION: Watch for Cane twirling.
-ON SCREEN: Hero video full screen, 30–45 s (2hVXfKveu-0)
+ON SCREEN: Hero video full screen, 30–45 s (yp4H_iQgb_4)
 ON SCREEN: Captions name each signature move as it appears
 MUSIC: diegetic (the video's own sound), underscore under narration
 
@@ -289,7 +289,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Performers wear long white robes. The dance takes place during public festive occasions such as weddings and national events.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': '2hVXfKveu-0', 'checked_by_vision_model': False, 'title': 'Angella Kim - SAIDI 《Al Mizmar wa Rababa》'}
+Hero video: {'youtube_id': 'yp4H_iQgb_4', 'checked_by_vision_model': False, 'title': 'Mizmar & Arabia - Isis Wings bellydance'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: long bamboo canes, white robes, two facing rows of men

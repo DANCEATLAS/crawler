@@ -5,9 +5,9 @@
  "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
+  "held": 1,
   "one_witness": 12,
-  "missing": 17
+  "missing": 16
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -65,7 +65,7 @@
     "the teacher Tanita and Georges, in a filmed lesson"
    ],
    "count": 12,
-   "say_otherwise": 0
+   "say_otherwise": 1
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -78,7 +78,7 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
      "step": "Gankino Horo / Biala Roza first set",
@@ -97,10 +97,17 @@
      "counts": "9-10-11-12",
      "teacher": "Tanita and Georges",
      "lesson": "H6mNUlrNZyk"
+    },
+    {
+     "step": "Pasul de bază",
+     "counts": "1-2-3-4",
+     "teacher": "Școala de Dans Let's Dance",
+     "lesson": "ieuw8yFh-AU"
     }
    ],
    "witnesses": [
-    "the teacher Tanita and Georges, in a filmed lesson"
+    "the teacher Tanita and Georges, in a filmed lesson",
+    "the teacher Școala de Dans Let's Dance, in a filmed lesson"
    ]
   },
   "beat_grids": {
@@ -177,7 +184,20 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "Alergăm",
+     "teachers": 1
+    },
+    {
+     "call": "Ridicați genunchii",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -210,5 +230,5 @@
   "the_tradition_is_named": "Romania, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-08"
+ "updated": "2026-12-17"
 }

@@ -1,6 +1,6 @@
 # Maringa — episode pack
 
-*Status: draft · built 2026-12-16 · judge 9.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 9.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; notable figures; teaching steps written out; what to avoid / common mistakes
 
@@ -285,9 +285,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 68 tutorial(s) of the african-diaspora family studied · videos studied: 68
+Source: 71 tutorial(s) of the african-diaspora family studied · videos studied: 71
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: 1-2-3; rock step; have fun; bend your knees; side step; long long and low; flick the wrist; connect underneath the wrist; marcacin 1; marcacin 2; 1-2-3-4; 1-2-3-5-6-7-8
+Cues: rock step; 1-2-3; have fun; bend your knees; 1-2-3-4; triple step; y cierra; y uno dos tres cuatro cinco seis siete ocho; side step; breathe when you need to; make it bigger with more hands; corrida
 
 Sources (6): https://en.wikipedia.org/wiki/Music_of_the_Democratic_Republic_of_the_Congo; https://www.wikidata.org/wiki/Q1955040; https://pt.wikipedia.org/wiki/Música_da_República_Democrática_do_Congo; https://fr.wikipedia.org/wiki/Musique_de_la_république_démocratique_du_Congo; https://es.wikipedia.org/wiki/Música_de_la_República_Democrática_del_Congo; https://de.wikipedia.org/wiki/Musik_in_der_Demokratischen_Republik_Kongo

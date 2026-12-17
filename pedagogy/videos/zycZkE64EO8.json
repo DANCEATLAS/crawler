@@ -5,49 +5,69 @@
  "title": "Pachanga Basics Tutorial for Beginners + Practice Routine",
  "channel": "Dance Doctor",
  "viewer_ratio": 2.0,
- "analysed_at": "2026-11-04T19:21:52Z",
+ "analysed_at": "2026-12-17T18:19:55Z",
  "url": "https://www.youtube.com/watch?v=zycZkE64EO8",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
  "status": "ok",
  "extraction": {
-  "teacher_style": "The instructor is enthusiastic, encouraging, and structures her tutorial logically. She breaks down the foundational bounce and footwork step-by-step before adding music.",
+  "teacher_style": "The teacher is energetic and encouraging, using a clear, step-by-step approach. She breaks down complex movements into manageable parts, emphasizing the importance of rhythm and body mechanics.",
   "language": "English",
   "level": "beginner",
   "lesson_structure": [
    {
     "t": "0:00",
     "segment": "intro",
-    "note": "Tara the Dance Doctor introduces the pachanga basics tutorial."
+    "note": "The teacher introduces herself and the topic of the video."
    },
    {
     "t": "0:57",
-    "segment": "context",
-    "note": "Tara mentions her online courses and 3-day free trial."
+    "segment": "other",
+    "note": "The teacher promotes her premium courses and free trial."
    },
    {
     "t": "2:33",
     "segment": "breakdown",
-    "note": "Explains pachanga timing and the underlying bounce using salsa counts."
+    "note": "The teacher explains the timing and the bounce of the pachanga."
+   },
+   {
+    "t": "3:03",
+    "segment": "slow_practice",
+    "note": "The teacher demonstrates the basic step without the footwork."
    },
    {
     "t": "3:53",
-    "segment": "slow_practice",
-    "note": "Practices the bounce from the back angle without music."
+    "segment": "follow_along",
+    "note": "The teacher leads a practice session of the basic step."
    },
    {
     "t": "4:50",
     "segment": "music_practice",
-    "note": "Practices the bounce and body movement with music playing."
+    "note": "The teacher practices the basic step with music."
    },
    {
     "t": "5:34",
     "segment": "breakdown",
-    "note": "Introduces footwork, adding backward steps on count eight."
+    "note": "The teacher explains the footwork of the pachanga."
+   },
+   {
+    "t": "7:23",
+    "segment": "slow_practice",
+    "note": "The teacher demonstrates the footwork with the bounce."
    }
   ],
-  "counting_scheme": "1-2-3-5-6-7-8, entering on 8",
+  "counting_scheme": "1-2-3-4-5-6-7-8",
   "cues": [
-   "1-2-3-5-6-7-8",
-   "back and forward"
+   "back",
+   "together",
+   "one heel on the ground"
   ],
   "metaphors": [
    "pulling the rug out from under the other foot"
@@ -55,8 +75,7 @@
   "demonstration": {
    "angles": [
     "front",
-    "back",
-    "side"
+    "back"
    ],
    "tempo_progression": [
     "slow",
@@ -68,50 +87,82 @@
    "having two heels on the ground at the same time"
   ],
   "safety": [
-   "try not to ever have two heels on the ground at a time"
+   "maintain a constant bend in the knees"
   ],
   "steps_taught": [
    {
-    "name": "Pachanga bounce and basic footwork",
-    "counts": "8-1-2-3-5-6-7",
-    "description": "Hinging action in hips and knees with alternating back foot touches on eight."
+    "name": "pachanga basic",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "a grounded, knee-bouncing glide with a back-together footwork"
    }
   ],
   "absorbability": {
    "what_works": [
-    "Clear breakdown of timing and bounce before introducing steps",
-    "Repetition of counts and movements from different angles"
+    "clear verbal instructions",
+    "demonstrations from different angles",
+    "practice with music"
    ],
    "what_hinders": [
-    "Footstep sounds or music sometimes obscure spoken cues"
+    "the teacher's fast pace in some parts"
    ]
   },
   "quotes": [
    {
-    "t": "0:03",
-    "text": "I'm Tara, the Dance Doctor, welcome to my channel."
+    "t": "2:35",
+    "text": "The first thing that we need to talk about is the timing."
    },
    {
-    "t": "2:36",
-    "text": "If we're dancing salsa and we're going one, two, three, five, six, seven."
+    "t": "3:15",
+    "text": "In pachanga, there is this kind of hinging action with the hips and the knees."
    },
    {
-    "t": "6:42",
-    "text": "When we're dancing pachanga, we want to try not to ever have two heels on the ground at a time."
-   }
-  ]
- },
- "identity": {
-  "version": 1,
-  "asked_at": "2026-11-30T04:18:51Z",
-  "readings": [
+    "t": "6:41",
+    "text": "As a general rule, when we're dancing pachanga, we want to try not to ever have two heels on the ground at a time."
+   },
    {
-    "verdict": "this_dance",
-    "shows": "A tutorial teaching the foundational knee-bouncing footwork of the pachanga dance.",
-    "why": "The video teaches the specific knee-bending, gliding footwork and the 'no two heels on the ground' rule characteristic of the Cuban pachanga.",
-    "model": "gemini-3.1-flash-lite"
+    "t": "7:51",
+    "text": "My feet are making a lot of noise on the ground because I'm really brushing the ground as I go."
    }
   ],
-  "verdict": "this_dance"
- }
+  "evidence_segments": [
+   {
+    "start_s": 3,
+    "end_s": 10,
+    "topic": "teaching",
+    "observation": "The teacher stands in a studio and speaks directly to the camera.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 303,
+    "end_s": 315,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the basic step with a constant knee bend.",
+    "viewpoint": "side",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 353,
+    "end_s": 365,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the basic step from the back.",
+    "viewpoint": "back",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 450,
+    "end_s": 460,
+    "topic": "movement",
+    "observation": "The teacher practices the basic step with music.",
+    "viewpoint": "back",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher emphasizes the importance of the 'bounce' as the foundation for all movements in the pachanga."
+ },
+ "attempts": 2
 }

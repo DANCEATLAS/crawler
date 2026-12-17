@@ -2,7 +2,7 @@
  "slug": "zaramo",
  "name": "Zaramo",
  "pack_version": "e2",
- "built_at": "2026-12-11T04:48:51Z",
+ "built_at": "2026-12-17T19:25:50Z",
  "researched_at": "2026-11-05T18:08:28Z",
  "qc_score": 9.45,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Zaramo. Contemporary."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (ysiwnw_Pu90)",
      "Title card: Zaramo · North Macedonia, Greece · Contemporary"
     ],
     "music": "theme (30 s)"
@@ -107,7 +107,7 @@
      "Watch for Shoulder-hold line, Forward drag."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (ysiwnw_Pu90)",
      "Captions name each signature move as it appears"
     ],
     "music": "diegetic (the video's own sound), underscore under narration"
@@ -697,7 +697,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "ysiwnw_Pu90",
+   "checked_by_vision_model": true,
+   "title": "Λάσκα - Ζάραμο | Laska - Zaramo | ΡΙΖΕΣ ΦΕΣΤ 2025"
+  },
   "wardrobe": {
    "policy": "neutral dress: the sources do not describe the costume yet",
    "dress_the_narrator": false,
@@ -770,7 +774,6 @@
   "meter",
   "instruments",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "the music & instruments section",
@@ -785,6 +788,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "60b10935bac577517421b61fbecebf9f995b9b4a6237d3b9f1a62b9ba6e2cbb3",
- "hero_checked": null
+ "input_fingerprint": "736248f9fa7f5e57a61319c72c50cc862a81861cdfb2e003ea7e0cb4eb6b3f70",
+ "hero_checked": "pass"
 }

@@ -1,0 +1,60 @@
+{
+ "youtube_id": "uPvLMkJ4Tgg",
+ "slug": "lahasua",
+ "dance": "Lahasua",
+ "kind": "performance",
+ "analysed_at": "2026-12-17T18:44:32Z",
+ "url": "https://www.youtube.com/watch?v=uPvLMkJ4Tgg",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "Outdoor stage performance in daylight with an audience seated on the ground.",
+  "dancers": "A group of women dancers in a line or arc, plus a few men playing drums.",
+  "formation_and_space": "A curved line or chain of women dancers holding each other by the waist, moving in unison.",
+  "posture": "Torso tilted slightly forward, knees soft.",
+  "footwork": "Side-to-side stepping and weight shifts on the beat.",
+  "arms_and_hands": "Each dancer's arms are around the waist of the dancers adjacent to them.",
+  "hips_and_torso": "Slight forward torso bend and coordinated side-to-side sway.",
+  "partnering": "Dancers hold each other around the waist in a chain.",
+  "levels_jumps_turns": "Low level changes with slight knee bends, no jumps or turns.",
+  "costume_and_props": "Women wear matching white and red-bordered sarees, feather-like hair ornaments, and decorative sashes; men wear white dhotis and headwear while playing horizontal drums.",
+  "cannot_infer": "Exact foot placement and individual weight transfers are obscured by the long skirts and camera angle.",
+  "music_heard": {
+   "instruments": [
+    "drums"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "what": "The line of women dancers moves in a coordinated side-stepping pattern while linked at the waist."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-17T18:57:00Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A traditional Khadia-style Lahasua dance performed by women in a line.",
+    "why": "The video depicts the characteristic linear formation, rhythmic side-stepping, and musical accompaniment consistent with the Lahasua folk dance tradition of the Chota Nagpur region.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

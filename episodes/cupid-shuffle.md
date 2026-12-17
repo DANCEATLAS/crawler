@@ -1,6 +1,6 @@
 # Cupid Shuffle — episode pack
 
-*Status: draft · built 2026-12-16 · judge 10.0 · 6/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 10.0 · 6/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): two or more connections
 
@@ -74,7 +74,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Step to the right four times
 NARRATION: Step to the left four times
-NARRATION: Count it: 1-2-3-4-5-6-7-8.
+NARRATION: Count it: 1-2-3-4 / 5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -103,7 +103,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
+NARRATION: Count: 1-2-3-4 / 5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Steady four-on-the-floor R&B beat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -118,7 +118,7 @@ NARRATION: Drill: Four steps right with a clap
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Alternate heel touches in place four times
@@ -126,7 +126,7 @@ NARRATION: Step 4: Turn 90 degrees to the left while 'walking it out'
 NARRATION: Drill: Four steps left with a clap
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -145,7 +145,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform side-taps with feet while seated; use heel touches in front; march in place for the turn without rotating the chair. · For children: Follow the Leader: The 'caller' adds a funny arm movement to the 'walk it out' section that everyone must copy. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 1-2-3-4 / 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -176,7 +176,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
+NARRATION: Count: 1-2-3-4 / 5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Steady four-on-the-floor R&B beat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -190,7 +190,7 @@ NARRATION: Drill: Right heel touch and return
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Alternate heel touches in place four times
@@ -201,7 +201,7 @@ NARRATION: Drill: Left heel touch and return
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -221,7 +221,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform side-taps with feet while seated; use heel touches in front; march in place for the turn without rotating the chair. · For children: Follow the Leader: The 'caller' adds a funny arm movement to the 'walk it out' section that everyone must copy. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 1-2-3-4 / 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Dancers stand in rows, moving laterally and then rotating to face a new wall
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -252,7 +252,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
+NARRATION: Count: 1-2-3-4 / 5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Steady four-on-the-floor R&B beat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -266,7 +266,7 @@ NARRATION: Drill: Marching in place for 8 counts
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Walk it Out: A rhythmic 8-count turn to the left
@@ -274,7 +274,7 @@ NARRATION: Drill: Gradual 90-degree turn to the left over 8 counts
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -294,7 +294,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform side-taps with feet while seated; use heel touches in front; march in place for the turn without rotating the chair. · For children: Follow the Leader: The 'caller' adds a funny arm movement to the 'walk it out' section that everyone must copy. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 1-2-3-4 / 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Dancers stand in rows, moving laterally and then rotating to face a new wall
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -333,10 +333,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3-4-5-6-7-8
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
+Counting: 1-2-3-4 / 5-6-7-8
 Demonstration: views used by most teachers: mirror, front, back; tempo progression: full; repetitions per step: about 4
-Cues: four steps to the right; four steps to the left; four kicks; walk it out; four steps to your right; four steps to your left; kick it or touch; turn it; now walk it by yourself
+Cues: four steps to the left; walk it out; four steps to your right; four steps to your left; kick it or touch; turn it; now walk it by yourself; four moves to the right; four kicks here; four steps to the right; four kicks
 Common mistakes the studied teachers name: stiff movements
 
 Sources (2): https://en.wikipedia.org/wiki/Cupid_Shuffle; https://www.wikidata.org/wiki/Q5194509

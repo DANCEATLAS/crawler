@@ -5,8 +5,8 @@
  "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 4,
-  "one_witness": 13,
+  "held": 5,
+  "one_witness": 12,
   "missing": 12
  },
  "a_first_piece_could_be_asked_for": false,
@@ -69,7 +69,7 @@
     "the teacher Simply Polish, in a filmed lesson"
    ],
    "count": 3,
-   "say_otherwise": 0
+   "say_otherwise": 1
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -82,16 +82,23 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
      "step": "Basic Polka Step",
      "counts": "1 2 3",
      "teacher": "Simply Polish",
      "lesson": "fYm-N2qiV_Q"
+    },
+    {
+     "step": "Triple Step",
+     "counts": "1-and-2",
+     "teacher": "Country Dance X",
+     "lesson": "fzh4oZiO_sg"
     }
    ],
    "witnesses": [
+    "the teacher Country Dance X, in a filmed lesson",
     "the teacher Simply Polish, in a filmed lesson"
    ]
   },
@@ -570,6 +577,18 @@
     {
      "call": "1 2 3",
      "teachers": 1
+    },
+    {
+     "call": "Start and finish",
+     "teachers": 1
+    },
+    {
+     "call": "Triple step",
+     "teachers": 1
+    },
+    {
+     "call": "Yes and no",
+     "teachers": 1
     }
    ],
    "witnesses": [
@@ -598,5 +617,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }

@@ -2,7 +2,7 @@
  "slug": "tap-dance",
  "name": "Tap dance",
  "pack_version": "e2",
- "built_at": "2026-12-02T09:33:43Z",
+ "built_at": "2026-12-17T19:25:49Z",
  "researched_at": "2026-11-30T23:28:55Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -187,7 +187,7 @@
     "narration": [
      "Before we go, one step. heel drops",
      "toe drops",
-     "Count it: 1-2-3-4.",
+     "Count it: 1-2-3-4-5-6-7-8.",
      "Chapter 1 takes it slowly from here."
     ],
     "on_screen": [
@@ -251,7 +251,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: 1-2-3-4.",
+      "Count: 1-2-3-4-5-6-7-8.",
       "Rhythm pattern: syncopated jazz rhythms.",
       "Clap it first, then step it in place."
      ],
@@ -276,11 +276,11 @@
       "Drill: heel drops"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4",
+     "counts": "1-2-3-4-5-6-7-8",
      "repetitions": 3
     },
     {
@@ -296,7 +296,7 @@
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4",
+     "counts": "1-2-3-4-5-6-7-8",
      "repetitions": 3
     },
     {
@@ -340,7 +340,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: 1-2-3-4.",
+      "Count-in: 1-2-3-4-5-6-7-8.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -404,7 +404,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: 1-2-3-4.",
+      "Count: 1-2-3-4-5-6-7-8.",
       "Rhythm pattern: syncopated jazz rhythms.",
       "Clap it first, then step it in place."
      ],
@@ -427,11 +427,11 @@
       "Drill: shuffle"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4",
+     "counts": "1-2-3-4-5-6-7-8",
      "repetitions": 3
     },
     {
@@ -448,7 +448,7 @@
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4",
+     "counts": "1-2-3-4-5-6-7-8",
      "repetitions": 3
     },
     {
@@ -492,7 +492,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: 1-2-3-4.",
+      "Count-in: 1-2-3-4-5-6-7-8.",
       "Full tempo, the whole sequence, twice. Formation: solo, duets, lines, stage performances"
      ],
      "on_screen": [
@@ -556,7 +556,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: 1-2-3-4.",
+      "Count: 1-2-3-4-5-6-7-8.",
       "Rhythm pattern: syncopated jazz rhythms.",
       "Clap it first, then step it in place."
      ],
@@ -580,11 +580,11 @@
       "Drill: pullbacks"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4",
+     "counts": "1-2-3-4-5-6-7-8",
      "repetitions": 3
     },
     {
@@ -600,7 +600,7 @@
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4",
+     "counts": "1-2-3-4-5-6-7-8",
      "repetitions": 3
     },
     {
@@ -644,7 +644,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: 1-2-3-4.",
+      "Count-in: 1-2-3-4-5-6-7-8.",
       "Full tempo, the whole sequence, twice. Formation: solo, duets, lines, stage performances"
      ],
      "on_screen": [
@@ -855,15 +855,20 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
-  "counting": "1-2-3-4",
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
+  "counting": "1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → full"
+   "views used by most teachers: front, side, back",
+   "tempo progression: slow → full",
+   "repetitions per step: about 8"
   ],
   "cues": [
+   "right and left",
+   "give me toe",
+   "give me heel",
+   "brush and drag",
    "keep your body weight on top of the feet",
    "no straight legs",
    "shake out your feet",
@@ -879,10 +884,31 @@
   "segment_order": [
    "intro",
    "breakdown",
+   "full_demo",
    "slow_practice",
    "recap"
   ],
   "steps_as_taught": [
+   {
+    "name": "Toes",
+    "counts": "1-8",
+    "description": "Using only the front part of the shoe to tap right and left."
+   },
+   {
+    "name": "Heels",
+    "counts": "1-8",
+    "description": "Moving the movement from the front to the back of the foot using heels."
+   },
+   {
+    "name": "Toe Taps",
+    "counts": "1-8",
+    "description": "Bending the knee and tapping the toe out to the side."
+   },
+   {
+    "name": "Brush and Drag",
+    "counts": "1-8",
+    "description": "Fast footwork combining brushing and dragging motions."
+   },
    {
     "name": "Heel Drop",
     "counts": "1 beat",
@@ -927,6 +953,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "f7b87d1b26553a88d4075ec7fba93ed84e8183f5f430b23563a136b36cd02929",
+ "input_fingerprint": "bfc156d6196a0eed49930ecaa6dbc815b0f572731db2fa1d8538a42ea0df39bf",
  "hero_checked": "pass"
 }

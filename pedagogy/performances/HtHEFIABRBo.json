@@ -1,0 +1,70 @@
+{
+ "youtube_id": "HtHEFIABRBo",
+ "slug": "kolam-sri-lanka",
+ "dance": "Kolam",
+ "kind": "performance",
+ "analysed_at": "2026-12-17T18:52:35Z",
+ "url": "https://www.youtube.com/watch?v=HtHEFIABRBo",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor stage at night, decorated with palm leaves and a small shrine, likely a cultural performance",
+  "dancers": "one masked male dancer, three male drummers",
+  "formation_and_space": "the dancer moves in the center, drummers stand in a line behind him",
+  "posture": "knees bent, torso upright or slightly leaning forward, weight shifts between legs",
+  "footwork": "rhythmic stepping, stomping, and hopping, synchronized with the drum beats",
+  "arms_and_hands": "arms held out to the sides, hands often holding a staff or the drum, expressive gestures",
+  "hips_and_torso": "slight torso swaying and hip movements, mostly controlled",
+  "partnering": "none",
+  "levels_jumps_turns": "the dancer performs jumps, squats, and turns, maintaining a low center of gravity",
+  "costume_and_props": "the dancer wears a traditional mask with a long beard, a red and white skirt, and holds a staff; drummers wear white sarongs and headbands",
+  "cannot_infer": "the video contains cuts and camera movements that make it difficult to see the full sequence of steps or the exact weight transfer",
+  "music_heard": {
+   "instruments": [
+    "drums"
+   ],
+   "vocals": "solo",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 122,
+    "end_s": 130,
+    "what": "the masked dancer performs a series of rhythmic hops and stomps while holding a staff"
+   },
+   {
+    "start_s": 153,
+    "end_s": 158,
+    "what": "the dancer performs a low squat while maintaining a rhythmic movement with his feet"
+   },
+   {
+    "start_s": 211,
+    "end_s": 217,
+    "what": "the dancer performs a series of turns and jumps, emphasizing the mask's movement"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-17T19:01:34Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A traditional Sri Lankan Kolam masked dance-drama performance.",
+    "why": "The video features a masked performer and drummers performing a traditional Kolam dance-drama, consistent with the described cultural practice and performance style.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

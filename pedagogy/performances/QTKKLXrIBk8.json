@@ -1,0 +1,66 @@
+{
+ "youtube_id": "QTKKLXrIBk8",
+ "slug": "kalbelia-india",
+ "dance": "Kalbelia",
+ "kind": "performance",
+ "analysed_at": "2026-12-17T18:42:32Z",
+ "url": "https://www.youtube.com/watch?v=QTKKLXrIBk8",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "performance stage under a covered bamboo and thatched structure at night, with an audience seated in front",
+  "dancers": "one female solo dancer",
+  "formation_and_space": "solo dancer moving around the open wooden stage floor",
+  "posture": "upright torso with flexible upper body bends, slight knee bends, and shifts of weight onto the balls of the feet",
+  "footwork": "fast stepping and turning patterns executed barefoot on the balls of the feet; exact weight transfers obscured by wide skirt movement",
+  "arms_and_hands": "arms held mostly at shoulder or head height with expressive hand and wrist gestures; holding hanging tasselled props from wrists",
+  "hips_and_torso": "fluid torso and hip movement, including deep backward spinal bends and twisting while dancing",
+  "partnering": "none",
+  "levels_jumps_turns": "fast continuous spins, deep backward bends bringing the upper body and head close to the floor, and rolling/bending movements on the floor",
+  "costume_and_props": "traditional ornate black lehenga skirt with multicolored embroidery and mirrors, matching blouse, head veil draped over the head, extensive metallic jewelry, bangles, and hanging tasselled pom-pom props on wrists",
+  "cannot_infer": "exact foot placement and rapid weight shifts are partially obscured by the voluminous swirling skirt",
+  "music_heard": {
+   "instruments": [
+    "electronic rhythm backing / recorded folk instruments",
+    "percussion"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 46,
+    "end_s": 51,
+    "what": "fast spinning on the spot with the wide skirt flared out while one arm is raised overhead"
+   },
+   {
+    "start_s": 218,
+    "end_s": 224,
+    "what": "deep backward spinal bend with the head and upper body inverted towards the floor while balancing"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-17T18:53:54Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A solo Kalbelia performance featuring traditional attire, spinning, and acrobatic movements.",
+    "why": "The dancer wears traditional Kalbelia attire and performs characteristic spinning and acrobatic movements consistent with the folk dance of the Rajasthan community.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

@@ -1,6 +1,6 @@
 # Tango — episode pack
 
-*Status: draft · built 2026-12-16 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); the how-it-is-danced section
 
@@ -76,7 +76,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Four steps forward and back
 NARRATION: Circling
-NARRATION: Count it: 1-2-3-4-5-6-7-8 / quick-quick-slow.
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -105,7 +105,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8 / quick-quick-slow. The meter is 2/4 or 4/4 time.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4 or 4/4 time.
 NARRATION: Rhythm pattern: habanera or syncopated rhythmic pattern.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -121,7 +121,7 @@ NARRATION: Drill: Postural alignment in close embrace
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 / quick-quick-slow · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: The grape vine
@@ -129,7 +129,7 @@ NARRATION: Step 4: The draw
 NARRATION: Drill: Four steps forward and back
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 / quick-quick-slow · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -149,7 +149,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Seated upper-body embrace and weight shift drills mirroring tango walking rhythms. · For children: A rhythm-matching mirroring game in pairs focusing on walking on the beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8 / quick-quick-slow.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -180,7 +180,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8 / quick-quick-slow. The meter is 2/4 or 4/4 time.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4 or 4/4 time.
 NARRATION: Rhythm pattern: habanera or syncopated rhythmic pattern.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -194,7 +194,7 @@ NARRATION: Drill: Walking on the beat and off-beat
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 / quick-quick-slow · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Corté: A sudden pause or break in forward movement
@@ -203,7 +203,7 @@ NARRATION: Drill: Executing the Corté
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 / quick-quick-slow · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -223,7 +223,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Seated upper-body embrace and weight shift drills mirroring tango walking rhythms. · For children: A rhythm-matching mirroring game in pairs focusing on walking on the beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8 / quick-quick-slow.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couple in embrace moving along a line of dance in social venues
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -254,7 +254,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8 / quick-quick-slow. The meter is 2/4 or 4/4 time.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4 or 4/4 time.
 NARRATION: Rhythm pattern: habanera or syncopated rhythmic pattern.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -269,7 +269,7 @@ NARRATION: Drill: Open embrace transitions
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 / quick-quick-slow · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Corté: A sudden pause or break in forward movement
@@ -278,7 +278,7 @@ NARRATION: Drill: Body dissociation drills
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 / quick-quick-slow · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -298,7 +298,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Seated upper-body embrace and weight shift drills mirroring tango walking rhythms. · For children: A rhythm-matching mirroring game in pairs focusing on walking on the beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8 / quick-quick-slow.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couple in embrace moving along a line of dance in social venues
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -338,9 +338,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3-4-5-6-7-8 / quick-quick-slow
+Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 2
-Cues: side step; cross; change weight; fit together; slide to close; collect your legs; weight on the right
+Cues: side step; slide to close; collect your legs; weight on the right; cross; change weight; fit together
 Common mistakes the studied teachers name: taking a big step at the end of the giro/molinete, which can cause a collision
 
 Sources (9): https://en.wikipedia.org/wiki/Tango; https://www.wikidata.org/wiki/Q338450; https://es.wikipedia.org/wiki/Tango_(baile); https://fr.wikipedia.org/wiki/Tango_(danse); https://pt.wikipedia.org/wiki/Tango; https://it.wikipedia.org/wiki/Tango; https://ich.unesco.org/en/RL/00258; https://archive.org/details/danceman051

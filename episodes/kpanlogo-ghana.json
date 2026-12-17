@@ -1,0 +1,820 @@
+{
+ "slug": "kpanlogo-ghana",
+ "name": "Kpanlogo",
+ "pack_version": "e2",
+ "built_at": "2026-12-17T19:25:49Z",
+ "researched_at": "2026-12-17T17:26:06Z",
+ "qc_score": 9.85,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A knowledgeable percussionist or dance historian with a focus on Ghanaian urban traditions.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Kpanlogo",
+   "Gbadjo",
+   "Kpanlogo drumming"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Kpanlogo",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Beat of Independence: The Story of Kpanlogo",
+     "This is Kpanlogo. 1960s."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (DR3HZZsaACU)",
+     "Title card: Kpanlogo · Ghana · 1960s"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Kpanlogo originated in the early 1960s among the urban youth of the Ga ethnic group in Accra, Ghana.",
+     "Initially known as Gbadjo, it was created as an innovative, recreational style that allowed younger generations to distinguish themselves from their elders.",
+     "It was heavily influenced by American rock and roll and traditional Ga rhythms like gome, oge, and kolomashie."
+    ],
+    "on_screen": [
+     "Map: Ghana · Africa",
+     "Image — MISSING"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Kpanlogo is a recreational dance used for social gatherings and celebrations.",
+     "It also functions as a tool for education, social awareness, and the affirmation of identity, representing the commitment of urban youth to shaping the political vision of post-colonial Africa.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is performed in a low-to-the-ground posture with bent knees and a bowed back.",
+     "It features sweeping arm gestures, waist twisting, and quick footwork.",
+     "The movements are often described as sexually suggestive."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (DR3HZZsaACU)",
+     "Signature moves — MISSING"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration",
+    "needs": [
+     "signature_moves"
+    ]
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The ensemble consists of three types of instruments: the nono (metal bell), the fao (gourd rattle), and three kpanlogo drums.",
+     "The nono provides the timeline or bell pattern, which is identical to the Cuban son clave.",
+     "Listen for the Nono (metal bell), Fao (gourd rattle), Kpanlogo drums (three types: male voice, female voice, master drum).",
+     "The music is defined by the steady, metallic pulse of the nono bell, which acts as the anchor for the ensemble. The kpanlogo drums provide a layered, polyrhythmic texture, with the master drum adding improvisational depth while the fao rattle fills the frequency spectrum."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Son clave pattern (identical to the Cuban son clave and similar to the Bo Diddley beat)."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "costume_and_setting",
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "C. K. Ladzekpo, a Ghanaian master drummer, is a key figure who has documented and defined the cultural significance of the dance.",
+     "Kpanlogo draws from older Ga drumming traditions, specifically gome, oge, and kolomashie."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Kpanlogo is lineage of Gome: An older Ga drumming tradition that influenced Kpanlogo.",
+     "Kpanlogo is lineage of Oge: An older Ga drumming tradition that influenced Kpanlogo.",
+     "Kpanlogo is lineage of Kolomashie: An older Ga drumming tradition that influenced Kpanlogo."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Adopt a low stance with knees bent and back bowed.",
+     "Engage in rhythmic waist twisting.",
+     "Count it: .",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover the urban youth dance that defined a generation in post-colonial Ghana.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the grounded posture.",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the grounded posture..",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A knowledgeable percussionist or dance historian with a focus on Ghanaian urban traditions."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Low to the ground, knees bent, back bowed.",
+      "Sweeping arm gestures.",
+      "Rhythmic waist twisting."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Son clave pattern (identical to the Cuban son clave and similar to the Bo Diddley beat)..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Adopt a low stance with knees bent and back bowed.",
+      "Step 2: Engage in rhythmic waist twisting.",
+      "Footwork from the sources: Quick footwork synchronized with the bell pattern.",
+      "Drill: Maintain a bent-knee stance for 30 seconds."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Incorporate sweeping arm gestures in response to the music.",
+      "Step 4: Execute quick footwork patterns synchronized with the nono bell.",
+      "Drill: Practice rhythmic breathing while in a low position."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Perform the waist twists and arm gestures while seated, focusing on torso mobility. · For children: A storytelling game where children mimic the 'story' through movement."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the waist twists and arm gestures while seated, focusing on torso mobility.",
+      "For children: A storytelling game where children mimic the 'story' through movement."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the grounded posture..",
+      "Kpanlogo is a recreational dance used for social gatherings and celebrations.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Coordinate waist and arm movements.",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Coordinate waist and arm movements..",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A knowledgeable percussionist or dance historian with a focus on Ghanaian urban traditions."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Low to the ground, knees bent, back bowed.",
+      "Sweeping arm gestures.",
+      "Rhythmic waist twisting."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Son clave pattern (identical to the Cuban son clave and similar to the Bo Diddley beat)..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Adopt a low stance with knees bent and back bowed.",
+      "Step 2: Engage in rhythmic waist twisting.",
+      "Drill: Twist the waist in time with a 4/4 pulse."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Incorporate sweeping arm gestures in response to the music.",
+      "Step 4: Execute quick footwork patterns synchronized with the nono bell.",
+      "Drill: Add sweeping arm gestures to the waist twist."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Perform the waist twists and arm gestures while seated, focusing on torso mobility. · For children: A storytelling game where children mimic the 'story' through movement."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the waist twists and arm gestures while seated, focusing on torso mobility.",
+      "For children: A storytelling game where children mimic the 'story' through movement."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Coordinate waist and arm movements..",
+      "C. K. Ladzekpo, a Ghanaian master drummer, is a key figure who has documented and defined the cultural significance of the dance.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Kpanlogo",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Kpanlogo.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A knowledgeable percussionist or dance historian with a focus on Ghanaian urban traditions."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Low to the ground, knees bent, back bowed.",
+      "Sweeping arm gestures.",
+      "Rhythmic waist twisting."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Son clave pattern (identical to the Cuban son clave and similar to the Bo Diddley beat)..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Incorporate sweeping arm gestures in response to the music.",
+      "Step 2: Execute quick footwork patterns synchronized with the nono bell."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3,
+     "needs": [
+      "signature moves"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Perform the waist twists and arm gestures while seated, focusing on torso mobility. · For children: A storytelling game where children mimic the 'story' through movement."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the waist twists and arm gestures while seated, focusing on torso mobility.",
+      "For children: A storytelling game where children mimic the 'story' through movement."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Kpanlogo.",
+      "Kpanlogo draws from older Ga drumming traditions, specifically gome, oge, and kolomashie.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Son clave pattern (identical to the Cuban son clave and similar to the Bo Diddley beat).",
+  "instruments": [
+   "Nono (metal bell)",
+   "Fao (gourd rattle)",
+   "Kpanlogo drums (three types: male voice, female voice, master drum)"
+  ],
+  "vocal_style": "Choral singing that interprets stories.",
+  "musical_form": "Percussion-led ensemble with a master drummer improvising over a fixed bell timeline.",
+  "mood": [
+   "recreational",
+   "assertive",
+   "narrative",
+   "energetic"
+  ],
+  "sound_description": "The music is defined by the steady, metallic pulse of the nono bell, which acts as the anchor for the ensemble. The kpanlogo drums provide a layered, polyrhythmic texture, with the master drum adding improvisational depth while the fao rattle fills the frequency spectrum.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Kpanlogo (Ghana). Rhythm pattern: Son clave pattern (identical to the Cuban son clave and similar to the Bo Diddley beat).. Instruments: Nono (metal bell), Fao (gourd rattle), Kpanlogo drums (three types: male voice, female voice, master drum). Vocal style: Choral singing that interprets stories.. Form: Percussion-led ensemble with a master drummer improvising over a fixed bell timeline.. Mood: recreational, assertive, narrative, energetic. It should sound like this: The music is defined by the steady, metallic pulse of the nono bell, which acts as the anchor for the ensemble. The kpanlogo drums provide a layered, polyrhythmic texture, with the master drum adding improvisational depth while the fao rattle fills the frequency spectrum. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "DR3HZZsaACU",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress: the sources do not describe the costume yet",
+   "dress_the_narrator": false,
+   "restricted_attire": false,
+   "from_sources": null,
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [],
+  "motifs": [
+   "Close-ups of the nono bell.",
+   "Wide shots of the low, bent-knee posture.",
+   "Archival footage of Accra streets."
+  ],
+  "costume_notes": null,
+  "setting_notes": "Kpanlogo is a recreational dance used for social gatherings and celebrations. It also functions as a tool for education, social awareness, and the affirmation of identity, representing the commitment of urban youth to shaping the political vision of post-colonial Africa.",
+  "map": {
+   "country": "Ghana",
+   "region": "Africa",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "71 tutorial(s) of the african-diaspora family studied",
+  "videos_studied": 71,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "rock step",
+   "1-2-3",
+   "have fun",
+   "bend your knees",
+   "1-2-3-4",
+   "triple step",
+   "y cierra",
+   "y uno dos tres cuatro cinco seis siete ocho",
+   "side step",
+   "breathe when you need to",
+   "make it bigger with more hands",
+   "corrida"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "music_practice",
+   "follow_along",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "signature moves",
+  "the costume & setting section",
+  "what to avoid / common mistakes"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Kpanlogo",
+  "https://www.wikidata.org/wiki/Q16733731",
+  "https://fr.wikipedia.org/wiki/Kpanlogo_(danse)"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "024aecd56c323d3c1d47d264703c78c3509c2ef076f855b4dd79abacd9c59b4f",
+ "hero_checked": "pass"
+}

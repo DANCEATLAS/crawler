@@ -1,6 +1,6 @@
 # Egg dance — episode pack
 
-*Status: draft · built 2026-12-16 · judge 8.95 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 8.95 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); two or more connections; teaching steps written out
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Dancing on Eggshells
 NARRATION: This is Egg dance. 15th century.
-ON SCREEN: Hero video, first 10 seconds (IS7fiea_dE4)
+ON SCREEN: Hero video, first 10 seconds (xHjUtSU30MM)
 ON SCREEN: Title card: Egg dance · Germany · 15th century
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ MUSIC: underscore
 NARRATION: Dancers navigated around or between eggs laid on the floor without breaking them.
 NARRATION: Variations included couples holding hands on sand-covered spaces, solo dancers hopping on one foot, or performers moving blindfolded through a course of eggs to hornpipe music.
 NARRATION: Watch for blindfolded hornpipe.
-ON SCREEN: Hero video full screen, 30–45 s (IS7fiea_dE4)
+ON SCREEN: Hero video full screen, 30–45 s (xHjUtSU30MM)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: level space covered with sand with eggs distributed at certain distances
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -292,7 +292,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Settings ranged from rural lawns and sand-covered level spaces to formal court settings and professional theatre stages strewn with eggs and sometimes other objects like tea-things.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'IS7fiea_dE4', 'checked_by_vision_model': False, 'title': None}
+Hero video: {'youtube_id': 'xHjUtSU30MM', 'checked_by_vision_model': False, 'title': 'Nova Spirit - SCHEISS EIERTANZ 🥚 '}
 Images: 1 licensed — Pieter Aertsen / Wikimedia Commons / Public domain (Public domain)
 Footage: lum # 225 " modern dance" — https://archive.org/details/SamRenseiw-lum225ModernDance999
 Motifs: eggs scattered on sand, blindfolded performer, chalk circles
@@ -302,9 +302,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 364 tutorial(s) of the folk-circle family studied · videos studied: 364
+Source: 383 tutorial(s) of the folk-circle family studied · videos studied: 383
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; 1 2 3 4 5 6; step kick step kick; hop back; un dos tres; let's go; putar; adentro
+Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; remate; step kick step kick; hop back; golpe; 1 2 3 4 5 6; let's go; putar
 
 Sources (6): https://en.wikipedia.org/wiki/Egg_dance; https://www.wikidata.org/wiki/Q5347839; https://de.wikipedia.org/wiki/Eiertanz; https://archive.org/details/EasterCelebrations; https://archive.org/details/CLH_1913091001; https://archive.org/details/BME_1913082901

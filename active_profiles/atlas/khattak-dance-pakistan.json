@@ -1,0 +1,147 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "real swords",
+          "high-speed twirling",
+          "exhaustion"
+        ],
+        "counts": "5-step routine at half speed",
+        "duration_minutes": "3",
+        "game_version": "Circle game using handkerchiefs instead of swords to mimic rhythmic movement"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "heavy swords",
+          "full spins",
+          "exhaustion",
+          "uneven terrain"
+        ],
+        "counts": "5-step slow count",
+        "seated_version": "Seated arm and torso circles mimicking sword holds without weapons",
+        "standing_version": "Slow walking in a circle without swords or deep spins",
+        "tempo_and_range": "Reduced tempo, elimination of full spins and heavy weapons"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Holding one, two, or three swords with elbows outward, swords crossed over backs or held out to the sides",
+      "difficulty": "advanced",
+      "footwork": "5-step routine involving spins, exaggerated backward and forward strides, and rapid toe-twirling",
+      "formation_and_space": "Concentric circles around lanterns, bonfires, or musicians, moving across open terrain or hillsides",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Continuous twirling on toes and acrobatic feats around fires",
+      "partnering": "Individual solo interludes synchronized with group circle formations",
+      "posture": "Performed with the zeal of a hero, displaying physical fitness through upright, agile body movements",
+      "signature_moves": [
+        {
+          "description": "A single dancer performs with three swords, swinging two in the air while holding the third in his mouth.",
+          "name": "Braghoni"
+        },
+        {
+          "description": "A group of four performers holding two swords each execute stunts while moving in a circle.",
+          "name": "Laila"
+        }
+      ],
+      "tempo_feel": "Starts brisk or slow and irregular, rapidly accelerating into a fast, frenetic pace",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "dhol",
+        "piper",
+        "clarion",
+        "surnai",
+        "band",
+        "tom-toms"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "martial",
+        "swift",
+        "energetic",
+        "fierce"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "Slow and irregular drum beating transitioning into a rapid, accelerating uptempo pulse",
+      "sound_description": "Set to uptempo music featuring the piper, clarion, and stick-beaten drums, beginning with the slow and irregular beating of a dhol before accelerating into a fast, driving rhythm.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "High-pitched solo quotations ('Takkay') sung by performers"
+    },
+    "teaching": {
+      "basic_steps": [
+        "5-step routine with half and full spins",
+        "Exaggerated backward and forward strides",
+        "Air thrusts and parries with swords",
+        "Continuous toe-twirling in a circle"
+      ],
+      "formation": "Concentric circles around central lanterns, bonfires, or musicians",
+      "level_notes": "not described in sources",
+      "rhythm": "Begins with slow, irregular dhol beats, accelerating into a fast, driving uptempo rhythm"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "b1ea616d52cc2bad0ec3de4ee09728400ba918656c4aa0e028e3d956fa834dd6",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:khattak-dance-pakistan",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Khattak Dance",
+  "open_questions": [],
+  "research_file": "research_results/khattak-dance-pakistan.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "khattak-dance-pakistan",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Khattak_dance",
+    "https://www.wikidata.org/wiki/Q6400963",
+    "https://archive.org/details/NPTG19281005"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

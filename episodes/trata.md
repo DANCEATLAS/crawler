@@ -1,8 +1,8 @@
 # Trata — episode pack
 
-*Status: draft · built 2026-12-16 · judge 8.8 · 6/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 8.8 · 6/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the music & instruments section; the costume & setting section; notable figures; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the music & instruments section; the costume & setting section; notable figures; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** Warm cultural ethnographer and Greek folk dance specialist
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Hauling Nets by the Chapel: The Legacy of the Trata
 NARRATION: This is Trata. Ottoman Greece or older.
-ON SCREEN: Hero video, first 10 seconds (t6LfUh9w0Xs)
+ON SCREEN: Hero video, first 10 seconds (UKVEUWL6rWA)
 ON SCREEN: Title card: Trata · Greece · Ottoman Greece or older
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: The dance features physical movements that imitate the action of haul
 NARRATION: In Megara, women perform the dance together on the open space outside the chapel of Saint John the Dancer.
 NARRATION: In the Aegean Islands, the dance takes the form of a Syrtos, featuring specific movements performed during the chorus on islands such as Ikaria.
 NARRATION: Watch for Net-hauling motion.
-ON SCREEN: Hero video full screen, 30–45 s (t6LfUh9w0Xs)
+ON SCREEN: Hero video full screen, 30–45 s (UKVEUWL6rWA)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Group line or open circle executed in open space outside Saint John the Dancer chapel in Megara, or general social spaces in the Aegean Islands
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -98,7 +98,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6.
+NARRATION: Count: 1-2-3-4.
 NARRATION: Rhythm pattern: Syrtos rhythmic structure in island contexts.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -111,14 +111,14 @@ NARRATION: Drill: Practice hand and arm reaching motions simulating pulling fish
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Drill: Step in line formation to steady Greek folk beats
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
@@ -135,7 +135,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6.
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -164,7 +164,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6.
+NARRATION: Count: 1-2-3-4.
 NARRATION: Rhythm pattern: Syrtos rhythmic structure in island contexts.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -176,7 +176,7 @@ NEEDS: tempo, meter
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
@@ -184,7 +184,7 @@ NARRATION: Net-hauling motion: Hand and body movements imitating the pull of hau
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -200,7 +200,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6.
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Group line or open circle executed in open space outside Saint John the Dancer chapel in Megara, or general social spaces in the Aegean Islands
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -228,7 +228,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6.
+NARRATION: Count: 1-2-3-4.
 NARRATION: Rhythm pattern: Syrtos rhythmic structure in island contexts.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -240,7 +240,7 @@ NEEDS: tempo, meter
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
@@ -248,7 +248,7 @@ NARRATION: Net-hauling motion: Hand and body movements imitating the pull of hau
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -264,7 +264,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6.
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Group line or open circle executed in open space outside Saint John the Dancer chapel in Megara, or general social spaces in the Aegean Islands
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -293,7 +293,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 't6LfUh9w0Xs', 'checked_by_vision_model': False, 'title': 'Diego LaToo Trata la Seriedad #The #CuesDance Video oficial'}
+Hero video: {'youtube_id': 'UKVEUWL6rWA', 'checked_by_vision_model': True, 'title': 'Η ΤΡΑΤΑ, ΛΑΓΚΑΔΑ ΙΚΑΡΙΑ 2026 TRATA, LAGKADA IKARIA'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Open plaza before the tiny chapel of Saint John the Dancer, Synchronized arm pulls simulating fishing nets, Aegean coastal and island celebration settings
@@ -303,9 +303,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 1-2-3-4-5-6
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 1-2-3-4
 Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full
-Cues: tirare e lasciare; fuori la rete dentro la rete; sei passi
+Cues: kick 1 2 3; and 1 2 3; tirare e lasciare; fuori la rete dentro la rete; sei passi
 
 Sources (2): https://en.wikipedia.org/wiki/Trata_(dance); https://www.wikidata.org/wiki/Q7835768

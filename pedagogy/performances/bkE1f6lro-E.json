@@ -1,0 +1,80 @@
+{
+ "youtube_id": "bkE1f6lro-E",
+ "slug": "venezuelan-waltz",
+ "dance": "Venezuelan waltz",
+ "kind": "performance",
+ "analysed_at": "2026-12-17T18:53:21Z",
+ "url": "https://www.youtube.com/watch?v=bkE1f6lro-E",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "A large, empty room with wooden floors and beige walls, likely a dance studio or hall.",
+  "dancers": "One couple, a man and a woman.",
+  "formation_and_space": "The couple moves in a circular pattern around the room, often rotating as they travel.",
+  "posture": "Upright, elegant posture with the torso held straight and knees slightly bent.",
+  "footwork": "The footwork is a smooth, gliding step, typical of a waltz, with a clear 1-2-3 rhythm. The dancers move with a light, flowing quality.",
+  "arms_and_hands": "The couple maintains a standard ballroom hold, with the man's right hand on the woman's back and their left hands joined. The arms are held gracefully, with the woman's right hand extended.",
+  "hips_and_torso": "The torso is held relatively still, with subtle rotations as the couple turns.",
+  "partnering": "The couple maintains constant contact, with the man leading and the woman following.",
+  "levels_jumps_turns": "The dance involves continuous, smooth turns and rotations, with no jumps or floor work.",
+  "costume_and_props": "The man is wearing a white shirt, a red vest, and black trousers. The woman is wearing a black, calf-length dress.",
+  "cannot_infer": "The video is a low-resolution sample, so it is difficult to see the exact weight transfer or the speed of the footwork.",
+  "music_heard": {
+   "instruments": [
+    "Piano"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "triple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "what": "The couple begins with a basic waltz step, moving in a circular pattern."
+   },
+   {
+    "start_s": 15,
+    "end_s": 25,
+    "what": "The man leads the woman into a series of turns, with both dancers rotating smoothly."
+   },
+   {
+    "start_s": 40,
+    "end_s": 50,
+    "what": "The couple performs a series of turns, with the woman's dress swirling gracefully."
+   },
+   {
+    "start_s": 100,
+    "end_s": 110,
+    "what": "The couple continues to move in a circular pattern, with the man leading the woman into a series of turns."
+   },
+   {
+    "start_s": 200,
+    "end_s": 210,
+    "what": "The couple performs a series of turns, with the man leading the woman into a series of turns."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-17T19:03:46Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A couple performing a ballroom-style waltz to piano music.",
+    "why": "The description matches the refined salon branch of the Venezuelan waltz, which is characterized by piano accompaniment and standard ballroom waltz movements.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

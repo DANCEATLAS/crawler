@@ -2,7 +2,7 @@
  "slug": "apanomeritis",
  "name": "Apanomeritis",
  "pack_version": "e2",
- "built_at": "2026-12-16T22:32:05Z",
+ "built_at": "2026-12-17T19:25:48Z",
  "researched_at": "2026-11-11T17:26:53Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -67,7 +67,7 @@
      "This is Apanomeritis. 20th century."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (lAwXPohi2c8)",
      "Title card: Apanomeritis · Greece · 20th century"
     ],
     "music": "theme (30 s)"
@@ -111,7 +111,7 @@
      "Watch for Provatinistikos stamp."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (lAwXPohi2c8)",
      "Captions name each signature move as it appears"
     ],
     "music": "diegetic (the video's own sound), underscore under narration"
@@ -711,7 +711,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "lAwXPohi2c8",
+   "checked_by_vision_model": true,
+   "title": "Απανωμερίτης - Λαογραφικός Όμιλος Τζανιδάκη γιορτή χορού 7/6/2023"
+  },
   "wardrobe": {
    "policy": "neutral dress: the sources do not describe the costume yet",
    "dress_the_narrator": false,
@@ -746,8 +750,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "364 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 364,
+  "source": "383 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 383,
   "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -761,13 +765,13 @@
    "1-2-3-4-5-6-7-8",
    "1 2 3 4",
    "5-6-7-8",
-   "1 2 3 4 5 6",
+   "remate",
    "step kick step kick",
    "hop back",
-   "un dos tres",
+   "golpe",
+   "1 2 3 4 5 6",
    "let's go",
-   "putar",
-   "adentro"
+   "putar"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -786,7 +790,6 @@
   "tempo (bpm)",
   "instruments",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "the music & instruments section",
@@ -801,6 +804,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "b75d743baf36a579612acaafb8c9895f0592bd2bcf80df01068edb242cf4f7f0",
- "hero_checked": null
+ "input_fingerprint": "a47f62e3e71dc45ceb03f3db025037783dd3d86c8e3fc0a9c2923aedeb869f23",
+ "hero_checked": "pass"
 }

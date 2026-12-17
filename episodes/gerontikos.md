@@ -1,8 +1,8 @@
 # Gerontikos — episode pack
 
-*Status: draft · built 2026-12-16 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; notable figures; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; posture, arms and hands; notable figures; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An experienced folk dance researcher specializing in northern Greek and Balkan traditional dances.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Old Men's Dance of Florina
 NARRATION: This is Gerontikos. Ottoman rule to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (yy_oCk1k5bg)
 ON SCREEN: Title card: Gerontikos · Greece · Ottoman rule to present
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ NARRATION: The dance begins with very slow, deliberate steps performed by men.
 NARRATION: During performance, it often segues into the more up-tempo Leventikos (Pusteno).
 NARRATION: The underlying step pattern is structurally related to Berance, a dance found across the border in the Republic of Macedonia.
 NARRATION: Watch for Slow deliberate steps, Leventikos transition.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (yy_oCk1k5bg)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Stage performance line or circle by dance groups
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -309,7 +309,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Gerontikos is performed primarily on stage by dance groups in the Florina region of Greece, having largely transitioned away from recreational social dancing.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'yy_oCk1k5bg', 'checked_by_vision_model': False, 'title': 'gerontikos xoreftiko sperhiadas'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Florina stage performance settings, Men dancing in traditional line formation, Rhythmic emphasis on deliberate foot placement
@@ -319,9 +319,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 364 tutorial(s) of the folk-circle family studied · videos studied: 364
+Source: 383 tutorial(s) of the folk-circle family studied · videos studied: 383
 Counting: count the 12/8 (alternating measures of 7 and 5) bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; 1 2 3 4 5 6; step kick step kick; hop back; un dos tres; let's go; putar; adentro
+Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; remate; step kick step kick; hop back; golpe; 1 2 3 4 5 6; let's go; putar
 
 Sources (2): https://en.wikipedia.org/wiki/Gerontikos; https://www.wikidata.org/wiki/Q5552449

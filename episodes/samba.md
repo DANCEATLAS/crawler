@@ -1,6 +1,6 @@
 # Samba — episode pack
 
-*Status: draft · built 2026-12-16 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
@@ -77,7 +77,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Weight shift on alternate feet to the 2/4 batucada pulse
 NARRATION: Hip articulation synchronized with subtle knee flexion and extension
-NARRATION: Count it: 5-6-7-8 and 1-a-2-a.
+NARRATION: Count it: 1-and-2-3.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -106,7 +106,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8 and 1-a-2-a. The meter is 2/4.
+NARRATION: Count: 1-and-2-3. The meter is 2/4.
 NARRATION: Rhythm pattern: Syncopated batucada rhythm with prominent surdo bass accents on the beat and off-beat variations.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -121,13 +121,13 @@ NARRATION: Footwork from the sources: Quick, agile steps shifting weight between
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 and 1-a-2-a · repetitions: 3
+COUNTS: 1-and-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Circular hip and torso rotation characteristic of circle variants
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 and 1-a-2-a · repetitions: 3
+COUNTS: 1-and-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -139,15 +139,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Stiff locking of the knees or rigid torso posture that prevents natural rhythmic hip articulation
-NARRATION: Teachers of this dance warn against: letting the heel drop down instead of staying up on the ball of the foot in the back
 NARRATION: Teachers of this dance warn against: getting confused with the coordination of the arms
+NARRATION: Teachers of this dance warn against: letting the heel drop down instead of staying up on the ball of the foot in the back
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated rhythmic weight-shifting and upper body clapping to the 2/4 meter · For children: Call-and-response circle game mimicking leader movements in a mini-roda
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated rhythmic weight-shifting and upper body clapping to the 2/4 meter · For children: Call-and-response circle game mimicking leader movements in a mini-roda (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8 and 1-a-2-a.
+NARRATION: Count-in: 1-and-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -178,7 +178,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8 and 1-a-2-a. The meter is 2/4.
+NARRATION: Count: 1-and-2-3. The meter is 2/4.
 NARRATION: Rhythm pattern: Syncopated batucada rhythm with prominent surdo bass accents on the beat and off-beat variations.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -192,7 +192,7 @@ NARRATION: Step 2: Hip articulation synchronized with subtle knee flexion and ex
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 and 1-a-2-a · repetitions: 3
+COUNTS: 1-and-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Circular hip and torso rotation characteristic of circle variants
@@ -201,7 +201,7 @@ NARRATION: Umbigada: Bantu-derived navel-touch movement used to invite a success
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 and 1-a-2-a · repetitions: 3
+COUNTS: 1-and-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -213,15 +213,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Stiff locking of the knees or rigid torso posture that prevents natural rhythmic hip articulation
-NARRATION: Teachers of this dance warn against: letting the heel drop down instead of staying up on the ball of the foot in the back
 NARRATION: Teachers of this dance warn against: getting confused with the coordination of the arms
+NARRATION: Teachers of this dance warn against: letting the heel drop down instead of staying up on the ball of the foot in the back
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated rhythmic weight-shifting and upper body clapping to the 2/4 meter · For children: Call-and-response circle game mimicking leader movements in a mini-roda
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated rhythmic weight-shifting and upper body clapping to the 2/4 meter · For children: Call-and-response circle game mimicking leader movements in a mini-roda (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8 and 1-a-2-a.
+NARRATION: Count-in: 1-and-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo spot dancing or open community circles (roda) where participants take turns in the center
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -252,7 +252,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8 and 1-a-2-a. The meter is 2/4.
+NARRATION: Count: 1-and-2-3. The meter is 2/4.
 NARRATION: Rhythm pattern: Syncopated batucada rhythm with prominent surdo bass accents on the beat and off-beat variations.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -266,14 +266,14 @@ NARRATION: Step 2: Circular hip and torso rotation characteristic of circle vari
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 and 1-a-2-a · repetitions: 3
+COUNTS: 1-and-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Miudinho: Intricate, rapid footwork variation characteristic of traditional samba
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 and 1-a-2-a · repetitions: 3
+COUNTS: 1-and-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -285,15 +285,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Stiff locking of the knees or rigid torso posture that prevents natural rhythmic hip articulation
-NARRATION: Teachers of this dance warn against: letting the heel drop down instead of staying up on the ball of the foot in the back
 NARRATION: Teachers of this dance warn against: getting confused with the coordination of the arms
+NARRATION: Teachers of this dance warn against: letting the heel drop down instead of staying up on the ball of the foot in the back
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated rhythmic weight-shifting and upper body clapping to the 2/4 meter · For children: Call-and-response circle game mimicking leader movements in a mini-roda
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated rhythmic weight-shifting and upper body clapping to the 2/4 meter · For children: Call-and-response circle game mimicking leader movements in a mini-roda (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8 and 1-a-2-a.
+NARRATION: Count-in: 1-and-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo spot dancing or open community circles (roda) where participants take turns in the center
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -333,9 +333,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: 5-6-7-8 and 1-a-2-a
-Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full; repetitions per step: about 4
-Cues: side behind replace; ball flat; keep it up on the ball; up and over; step back one; take a small step forward; bring together; right left right left right left; 1 2 3; back front together
-Common mistakes the studied teachers name: letting the heel drop down instead of staying up on the ball of the foot in the back; getting confused with the coordination of the arms
+Counting: 1-and-2-3
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 4
+Cues: step back one; take a small step forward; bring together; right left right left right left; 1 2 3; back front together; side behind replace; ball flat; keep it up on the ball; up and over
+Common mistakes the studied teachers name: getting confused with the coordination of the arms; letting the heel drop down instead of staying up on the ball of the foot in the back
 
 Sources (8): https://en.wikipedia.org/wiki/Samba; https://www.wikidata.org/wiki/Q11403; https://pt.wikipedia.org/wiki/Samba; https://es.wikipedia.org/wiki/Samba_(música); https://fr.wikipedia.org/wiki/Samba_(musique); https://de.wikipedia.org/wiki/Samba_(Musik); https://ich.unesco.org/en/RL/00101; https://archive.org/details/potreroviewnovem10unse_2

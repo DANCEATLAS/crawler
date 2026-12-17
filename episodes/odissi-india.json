@@ -2,7 +2,7 @@
  "slug": "odissi-india",
  "name": "Odissi",
  "pack_version": "e2",
- "built_at": "2026-12-16T22:32:06Z",
+ "built_at": "2026-12-17T19:25:49Z",
  "researched_at": "2026-12-02T07:37:24Z",
  "qc_score": 10.0,
  "status": "withheld-chapters",
@@ -417,24 +417,62 @@
   ]
  },
  "teaching_formula": {
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
-  "counting": "",
-  "counting_basis": "missing",
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
+  "counting": "1-2-3-4-5-6-7-8",
+  "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front",
-   "tempo progression: slow",
-   "repetitions per step: about 1"
+   "views used by most teachers: front, side, mirror",
+   "tempo progression: slow → full",
+   "repetitions per step: about 8"
   ],
   "cues": [
-   "keep your body totally straight"
+   "keep your body totally straight",
+   "stretch it properly",
+   "do not bend your body",
+   "keep your knees straight",
+   "do it as much as you can"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "upper body bending during squats",
+   "raising heels off the floor",
+   "bending knees during standing stretch"
+  ],
   "segment_order": [
    "intro",
    "breakdown"
   ],
   "steps_as_taught": [
+   {
+    "name": "Pataka",
+    "counts": "",
+    "description": "A flat hand gesture with fingers held together."
+   },
+   {
+    "name": "Tripataka",
+    "counts": "",
+    "description": "A hand gesture with the ring finger bent."
+   },
+   {
+    "name": "Ardhapataka",
+    "counts": "",
+    "description": "A hand gesture with the ring and little fingers bent."
+   },
+   {
+    "name": "Kartarimukha",
+    "counts": "",
+    "description": "A hand gesture with the index and middle fingers separated."
+   },
+   {
+    "name": "Mayura",
+    "counts": "",
+    "description": "A hand gesture with the ring finger touching the thumb."
+   },
+   {
+    "name": "Ardhachandra",
+    "counts": "",
+    "description": "A hand gesture with the fingers curved like a crescent moon."
+   },
    {
     "name": "Pataka",
     "counts": "",
@@ -454,36 +492,6 @@
     "name": "Shikhara",
     "counts": "",
     "description": "Hand gesture mudra"
-   },
-   {
-    "name": "Katakamukha",
-    "counts": "",
-    "description": "Hand gesture mudra"
-   },
-   {
-    "name": "Hamsasya",
-    "counts": "",
-    "description": "Hand gesture mudra"
-   },
-   {
-    "name": "Dhanu Pada",
-    "counts": "",
-    "description": "Foot position with toe touching ground"
-   },
-   {
-    "name": "Prustadhanu Pada",
-    "counts": "",
-    "description": "Foot position behind the other leg"
-   },
-   {
-    "name": "Brush / Hill",
-    "counts": "",
-    "description": "Basic foot movement"
-   },
-   {
-    "name": "Chowka",
-    "counts": "",
-    "description": "Square position stance"
    }
   ]
  },
@@ -505,6 +513,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "533bac07ae2942faa70623c95063088a6358e0f49648c212aace3de2d60472bf",
+ "input_fingerprint": "33d610f7b1b426e862c4714301e5e246d504ec7ad6340e17ff31bd319daf239f",
  "hero_checked": "pass"
 }

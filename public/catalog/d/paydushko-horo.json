@@ -73,6 +73,17 @@
     "ratio": 0.25,
     "evidence": [],
     "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "_2Agk1AOYZI",
+    "title": "44. ПАЙДУШКО ХОРО 1/ Paidushko dance- урок по народни танци",
+    "channel": "Bulgarian folk dancing  tutorial with Petya",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.25,
+    "evidence": [],
+    "lesson_status": "candidate"
    }
   ],
   "related_slugs": [
@@ -406,6 +417,106 @@
    }
   },
   {
+   "youtube_id": "9Q426l8O3IU",
+   "url": "https://www.youtube.com/watch?v=9Q426l8O3IU",
+   "title": "45. ПАЙДУШКО ХОРО 2/ Paidushko dance- урок по народни танци ",
+   "channel": "Bulgarian folk dancing  tutorial with Petya",
+   "analysed_on": "2026-12-17",
+   "level": "beginner",
+   "language": "Bulgarian",
+   "counting_scheme": "1-2 / 2-2 / 3-2 / 4-2 / 5-2",
+   "parts": [
+    {
+     "t": "0:10",
+     "seconds": 10,
+     "segment": "full_demo",
+     "note": "Full demonstration of the dance in traditional costume"
+    },
+    {
+     "t": "2:07",
+     "seconds": 127,
+     "segment": "intro",
+     "note": "Introduction of the dance variant"
+    },
+    {
+     "t": "2:34",
+     "seconds": 154,
+     "segment": "breakdown",
+     "note": "Detailed step-by-step breakdown facing backwards"
+    },
+    {
+     "t": "4:05",
+     "seconds": 245,
+     "segment": "full_demo",
+     "note": "Demonstration with music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Пайдушко хоро (вариант)",
+     "counts": "1-2 до 10-2",
+     "description": "Limping dance in 5/8 meter with crossed steps and hops"
+    }
+   ],
+   "cues": [
+    "Кръстосено на десен",
+    "пред ляв крак",
+    "подскок на ляв крак"
+   ],
+   "teacher_style": "The instructor demonstrates the Bulgarian folk dance step-by-step while wearing traditional attire and then in modern clothes. She uses verbal counting paired with detailed body and foot placement explanations.",
+   "distinctive_method": "Teaches the folk dance facing away from the camera in practice clothes while counting out loud with compound counts (e.g., 1-2, 2-2).",
+   "what_works": [
+    "Clear counting along with body movements",
+    "Demonstration from different angles"
+   ],
+   "what_hinders": [
+    "Lack of slow tempo breakdown"
+   ],
+   "evidence": [
+    {
+     "start_s": 2,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "Title card and introduction screen",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 10,
+     "end_s": 30,
+     "topic": "movement",
+     "observation": "Teacher performing dance routine in folk costume",
+     "viewpoint": "front",
+     "cannot_infer": "weight transfer",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 234,
+     "end_s": 260,
+     "topic": "movement",
+     "observation": "Teacher demonstrating step breakdown facing away from camera",
+     "viewpoint": "back",
+     "cannot_infer": "foot precision",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 406,
+     "end_s": 430,
+     "topic": "movement",
+     "observation": "Teacher performing full dance outdoors",
+     "viewpoint": "side",
+     "cannot_infer": "ground contact",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "_2Agk1AOYZI",
    "url": "https://www.youtube.com/watch?v=_2Agk1AOYZI",
    "title": "44. ПАЙДУШКО ХОРО 1/ Paidushko dance- урок по народни танци",
@@ -509,6 +620,6 @@
   "polished": false,
   "file": "episodes/paydushko-horo.json"
  },
- "fingerprint": "58962ac34a65ef6f",
- "updated": "2026-12-16"
+ "fingerprint": "6873e7b11e1e542e",
+ "updated": "2026-12-17"
 }

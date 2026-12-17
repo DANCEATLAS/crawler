@@ -1,0 +1,162 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Explicit pelvic thrusts",
+          "Strenuous lower back hyper-extensions"
+        ],
+        "counts": "1-2-3-4 count rhythm.",
+        "duration_minutes": "15",
+        "game_version": "The Mole Digging Game: Children pretend to be darting moles, kicking up soil when the drum plays fast and freezing when the whistle blows."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Deep crouches",
+          "Vigorous leg kicking",
+          "Sudden pelvic thrusts"
+        ],
+        "counts": "4-beat steady cadence.",
+        "seated_version": "Perform arm-jerking motions and hand-clapping while seated in a sturdy chair, gently tapping the right heel.",
+        "standing_version": "Execute gentle waist swaying and soft right-leg rear taps holding onto a stable barre or chair back.",
+        "tempo_and_range": "Reduce movement speed by half; keep hip motion to small controlled circles."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Mole Kick Crouch Technique",
+          "source": "https://ich.unesco.org/en/RL/00169"
+        },
+        {
+          "description": "Acromatic Waist-Shaking and Hip Oscillations",
+          "source": "https://en.wikipedia.org/wiki/Mbende_Jerusarema_dance"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Jerking arm movements for men; rhythmic open arm positioning for women.",
+      "difficulty": "intermediate",
+      "footwork": "Vigorous right-leg ground kicks imitating a burrowing mole; rapid darting steps without heavy foot stamping.",
+      "formation_and_space": "Linear musician line facing an open circle/stage where couples take alternating turns.",
+      "hips_and_torso": "Acrobatic waist-shaking and rapid hip oscillations culminating in pelvic thrusts.",
+      "levels_and_jumps": "Low crouched floor work transitions to dynamic standing thrusts; no aerial jumps described.",
+      "partnering": "Male and female couple pairing facing each other in sync.",
+      "posture": "Low athletic crouch for men; upright yet fluid waist position for women.",
+      "signature_moves": [
+        {
+          "description": "Deep crouch while jerking both arms and forcefully kicking the ground with the right leg.",
+          "name": "Mole Kick"
+        },
+        {
+          "description": "Rapid sensual hip rotation and waist-shaking performed by female dancers.",
+          "name": "Acromatic Waist-Shake"
+        }
+      ],
+      "tempo_feel": "Fast, driving, and darting.",
+      "what_to_avoid": "Do not stamp heavy feet or use flat static postures."
+    },
+    "music_profile": {
+      "instruments": [
+        "Mutumba drum",
+        "Woodblock clappers (maja/manja)",
+        "Rattles",
+        "Whistles"
+      ],
+      "meter": "Polyrhythmic",
+      "mood_keywords": [
+        "energetic",
+        "sensual",
+        "acrobatic",
+        "driving"
+      ],
+      "musical_form": "Continuous drum-driven polyrhythmic repeat built around dancer solo entrances.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Single master drum syncopation over steady hardwood clapper beat and hand-clapping.",
+      "sound_description": "A high-energy, lyricless polyrhythmic ensemble dominated by a resonant mutumba log drum, hard clacking wooden clappers, sharp whistles, yodels, and fast hand-clapping.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Yodelling, high-pitched vocal calls, and whistle blowing without lyrics or songs."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Low crouch posture with torso leaned forward.",
+        "Vigorous arm jerking paired with right-leg ground kick.",
+        "Acrobatic waist-shaking and rapid hip rotation for women.",
+        "Synchronized pairing turn and forward pelvic thrust."
+      ],
+      "formation": "Line of musicians facing an open area where pairs take turns dancing.",
+      "level_notes": "Requires strong leg strength for deep crouching and precise hip isolation.",
+      "rhythm": "Polyrhythmic driving beat delivered by single master drum, woodblock clappers, and hand-clapping."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "17e00a5303622cf09cf4d3036ba36eddeaa0522f44658fefb99b5de9a66fd26a",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "interaction: feedback_rules, social_formats, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What is the exact musical tempo (BPM) and metrical breakdown of the master mutumba drum rhythm during modern field performances? Evidence needed: Field audio recordings or visual footage of authentic Murewa district master drummers."
+    ]
+  },
+  "id": "atlas:mbende-jerusarema-zimbabwe",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Mbende Jerusarema",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "f70f7443939c9d4d",
+      "next_evidence": "Field audio recordings or visual footage of authentic Murewa district master drummers.",
+      "question": "What is the exact musical tempo (BPM) and metrical breakdown of the master mutumba drum rhythm during modern field performances?",
+      "source": "https://ich.unesco.org/en/RL/00169",
+      "status": "candidate_unreviewed",
+      "why_needed": "Required to program precise audio loops and visual rhythm indicators for interactive learning."
+    }
+  ],
+  "research_file": "research_results/mbende-jerusarema-zimbabwe.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "mbende-jerusarema-zimbabwe",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mbende_Jerusarema_dance",
+    "https://www.wikidata.org/wiki/Q2285047",
+    "https://fr.wikipedia.org/wiki/Mbende-Jerusarema",
+    "https://ich.unesco.org/en/RL/00169"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

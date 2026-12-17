@@ -1,6 +1,6 @@
 # Morris dance — episode pack
 
-*Status: complete · built 2026-12-16 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: complete · built 2026-12-17 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A seasoned 'Squire' of a Morris side, wearing a tattered top hat and baldrick, blending historical authority with a sense of fun.
@@ -77,7 +77,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Rhythmic stepping (often starting on the right foot)
 NARRATION: Double step (step-step-step-hop)
-NARRATION: Count it: 1-2-3-hop.
+NARRATION: Count it: right-left-right-hop / 1-2-3.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -106,7 +106,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-hop. The meter is 6/8 or 4/4.
+NARRATION: Count: right-left-right-hop / 1-2-3. The meter is 6/8 or 4/4.
 NARRATION: Rhythm pattern: Strongly accented downbeats to match the stepping and bell-ringing..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -121,7 +121,7 @@ NARRATION: Drill: Step-step-step-hop in place
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-hop · repetitions: 3
+COUNTS: right-left-right-hop / 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Capers (high-energy jumping steps)
@@ -129,7 +129,7 @@ NARRATION: Step 4: Handkerchief flicking or stick clashing on specific beats
 NARRATION: Drill: Step-step-step-hop moving forward and back
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-hop · repetitions: 3
+COUNTS: right-left-right-hop / 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -142,16 +142,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid limp wrist movements with handkerchiefs; ensure stick clashes are controlled to avoid injury.
+NARRATION: Teachers of this dance warn against: don't anticipate the backward movement
+NARRATION: Teachers of this dance warn against: don't start coming back until you finished the second double step
 NARRATION: Teachers of this dance warn against: lifting your knees up too high
-NARRATION: Teachers of this dance warn against: letting one of the legs trail behind when travelling
-NARRATION: Teachers of this dance warn against: stopping after each caper
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform arm movements and handkerchief flicks while seated; tap feet rhythmically to simulate stepping. · For children: A 'follow the leader' processional using brightly colored ribbons instead of sticks.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform arm movements and handkerchief flicks while seated; tap feet rhythmically to simulate stepping. · For children: A 'follow the leader' processional using brightly colored ribbons instead of sticks. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-hop.
+NARRATION: Count-in: right-left-right-hop / 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 110 bpm
@@ -182,7 +182,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-hop. The meter is 6/8 or 4/4.
+NARRATION: Count: right-left-right-hop / 1-2-3. The meter is 6/8 or 4/4.
 NARRATION: Rhythm pattern: Strongly accented downbeats to match the stepping and bell-ringing..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -195,7 +195,7 @@ NARRATION: Drill: The 'up-and-down' handkerchief flick
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-hop · repetitions: 3
+COUNTS: right-left-right-hop / 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Caper: A high, exaggerated leap or jump used for emphasis in the music.
@@ -204,7 +204,7 @@ NARRATION: Drill: Basic stick clashing with a partner on beat 4
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-hop · repetitions: 3
+COUNTS: right-left-right-hop / 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -217,16 +217,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid limp wrist movements with handkerchiefs; ensure stick clashes are controlled to avoid injury.
+NARRATION: Teachers of this dance warn against: don't anticipate the backward movement
+NARRATION: Teachers of this dance warn against: don't start coming back until you finished the second double step
 NARRATION: Teachers of this dance warn against: lifting your knees up too high
-NARRATION: Teachers of this dance warn against: letting one of the legs trail behind when travelling
-NARRATION: Teachers of this dance warn against: stopping after each caper
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform arm movements and handkerchief flicks while seated; tap feet rhythmically to simulate stepping. · For children: A 'follow the leader' processional using brightly colored ribbons instead of sticks.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform arm movements and handkerchief flicks while seated; tap feet rhythmically to simulate stepping. · For children: A 'follow the leader' processional using brightly colored ribbons instead of sticks. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-hop.
+NARRATION: Count-in: right-left-right-hop / 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Sets of 6 or 8 in two lines; processional movement in North West style.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 110 bpm
@@ -257,7 +257,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-hop. The meter is 6/8 or 4/4.
+NARRATION: Count: right-left-right-hop / 1-2-3. The meter is 6/8 or 4/4.
 NARRATION: Rhythm pattern: Strongly accented downbeats to match the stepping and bell-ringing..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -270,7 +270,7 @@ NARRATION: Step 2: Figures such as 'Foot Up', 'Half Gyp', and 'Cross Over'
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-hop · repetitions: 3
+COUNTS: right-left-right-hop / 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Caper: A high, exaggerated leap or jump used for emphasis in the music.
@@ -278,7 +278,7 @@ NARRATION: The Lock: In sword dances, the interlocking of blades to form a star 
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-hop · repetitions: 3
+COUNTS: right-left-right-hop / 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -290,16 +290,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid limp wrist movements with handkerchiefs; ensure stick clashes are controlled to avoid injury.
+NARRATION: Teachers of this dance warn against: don't anticipate the backward movement
+NARRATION: Teachers of this dance warn against: don't start coming back until you finished the second double step
 NARRATION: Teachers of this dance warn against: lifting your knees up too high
-NARRATION: Teachers of this dance warn against: letting one of the legs trail behind when travelling
-NARRATION: Teachers of this dance warn against: stopping after each caper
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform arm movements and handkerchief flicks while seated; tap feet rhythmically to simulate stepping. · For children: A 'follow the leader' processional using brightly colored ribbons instead of sticks.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform arm movements and handkerchief flicks while seated; tap feet rhythmically to simulate stepping. · For children: A 'follow the leader' processional using brightly colored ribbons instead of sticks. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-hop.
+NARRATION: Count-in: right-left-right-hop / 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Sets of 6 or 8 in two lines; processional movement in North West style.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 110 bpm
@@ -338,10 +338,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 1-2-3-hop
-Demonstration: views used by most teachers: front, side; tempo progression: slow → full
-Cues: 1-2-3-hop; 1-hop 2-hop; keep moving forwards; don't lift your knees up
-Common mistakes the studied teachers name: lifting your knees up too high; letting one of the legs trail behind when travelling; stopping after each caper
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: right-left-right-hop / 1-2-3
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
+Cues: right left right hop; feet together jump; go home; 1-2-3-hop; 1-hop 2-hop; keep moving forwards; don't lift your knees up
+Common mistakes the studied teachers name: don't anticipate the backward movement; don't start coming back until you finished the second double step; lifting your knees up too high; letting one of the legs trail behind when travelling; stopping after each caper
 
 Sources (8): https://en.wikipedia.org/wiki/Morris_dance; https://www.wikidata.org/wiki/Q1900271; https://es.wikipedia.org/wiki/Danza_Morris; https://fr.wikipedia.org/wiki/Morris_dance; https://pt.wikipedia.org/wiki/Dança_Morris; https://it.wikipedia.org/wiki/Ballo_del_Morris; https://archive.org/details/AncientMysteriesDescribed; https://archive.org/details/alytellgesterob00rimbgoog

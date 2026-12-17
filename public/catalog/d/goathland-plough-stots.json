@@ -34,6 +34,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Goathland_Plough_Stots",
   "wikidata_qid": "Q1533457",
   "unesco": false,
+  "hero_video_youtube_id": "zkwyrp4WVRI",
+  "video_stack": [
+   {
+    "youtube_id": "zkwyrp4WVRI",
+    "role": "hero",
+    "title": "Goathland Plough Stots Traditional Sword Dance Weekend May 2012",
+    "channel": "smacmillan13",
+    "hd": false
+   },
+   {
+    "youtube_id": "Y_YVzqi5WL4",
+    "role": "rendition",
+    "title": "Goathland Plough Stots Day of Dance . Saturday 17th.January 2015 at Birch Hall Inn, Beck Hole",
+    "channel": "Glenys Crampton",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -70,7 +87,15 @@
    }
   ],
   "movie_ready": false,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-17T17:49:15Z",
+   "soft_fail": [
+    "hd"
+   ]
+  }
  },
  "profile": {
   "teaching": {
@@ -240,7 +265,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 7,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -252,40 +277,83 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "lesson_plan",
     "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "zkwyrp4WVRI",
+   "url": "https://www.youtube.com/watch?v=zkwyrp4WVRI",
+   "analysed_on": "2026-12-17",
+   "observation": {
+    "setting": "Outdoor public space, likely a village street or square, during a festival or event.",
+    "dancers": "Groups of men, with some children in one group, performing in separate teams.",
+    "formation_and_space": "Circular formation, with dancers moving in a ring and occasionally weaving in and out.",
+    "posture": "Upright torso, with knees slightly bent and active, maintaining a steady weight distribution.",
+    "footwork": "Rhythmic stepping, often involving a skip or a hop on the beat; precise footwork is difficult to discern due to camera movement and distance.",
+    "arms_and_hands": "Dancers hold onto the swords of their neighbors, creating a linked chain; arms are held at chest or shoulder height.",
+    "hips_and_torso": "Generally held upright and relatively still, with some slight rotation during turns.",
+    "partnering": "Dancers are connected through the swords they hold, forming a continuous loop.",
+    "levels_jumps_turns": "Occasional small jumps and turns; no floor work is visible.",
+    "costume_and_props": "Various costumes including matching shirts, trousers, and hats; some groups wear sashes; all groups hold swords.",
+    "cannot_infer": "Precise footwork and weight transfer are difficult to determine due to camera movement and distance.",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "fiddle",
+      "flute"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 15,
+      "end_s": 21,
+      "what": "Dancers in a circle, holding swords and moving in a rhythmic, weaving pattern."
+     },
+     {
+      "start_s": 151,
+      "end_s": 157,
+      "what": "Dancers in a circle, holding swords and moving in a rhythmic, weaving pattern."
+     },
+     {
+      "start_s": 208,
+      "end_s": 214,
+      "what": "Dancers in a circle, holding swords and moving in a rhythmic, weaving pattern."
+     },
+     {
+      "start_s": 253,
+      "end_s": 259,
+      "what": "Dancers in a circle, holding swords and moving in a rhythmic, weaving pattern."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 15,
+  "gaps": 14,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/goathland-plough-stots.json"
  },
- "fingerprint": "c8b382e00ea7db28",
- "updated": "2026-12-04"
+ "fingerprint": "39ebc65a9d66447a",
+ "updated": "2026-12-17"
 }

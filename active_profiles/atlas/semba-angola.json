@@ -1,0 +1,157 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Close waist-to-waist contact",
+          "Complex tricks"
+        ],
+        "counts": "Simplified 4-count rhythm",
+        "duration_minutes": "15",
+        "game_version": "Rhythm-based movement game"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "Complex tricks",
+          "Rapid balance shifts"
+        ],
+        "counts": "Simplified counts",
+        "seated_version": "Seated rhythm and upper body movement",
+        "standing_version": "Supported standing with partner",
+        "tempo_and_range": "Reduced tempo and range of motion"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Man holds woman by the waist",
+      "difficulty": "intermediate",
+      "footwork": "Fast, syncopated steps",
+      "formation_and_space": "Partner dance",
+      "hips_and_torso": "Belly contact (umbigada)",
+      "levels_and_jumps": "Includes jumps and tricks (cabriolas)",
+      "partnering": "Close contact, waist-to-waist",
+      "posture": "Upright, partner-focused",
+      "signature_moves": [
+        {
+          "description": "A gesture where partners pull each other close to make contact at the level of the belly.",
+          "name": "Umbigada"
+        },
+        {
+          "description": "Complicated tricks or jumps performed by the couple.",
+          "name": "Cabriolas"
+        }
+      ],
+      "tempo_feel": "Variable, from slow to very fast",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Dikanzas",
+        "Undu",
+        "Kokoa",
+        "Percussion",
+        "Electric instruments"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "Witty",
+        "Energetic",
+        "Social"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "Syncopated rhythm based on percussion",
+      "sound_description": "A percussion-heavy, syncopated sound featuring the distinct scraping of dikanzas and the melodic interplay of guitars, often accompanied by vocal storytelling.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Witty rhetoric, storytelling, sung in Kimbundu"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Partner hold with waist contact",
+        "Rhythmic weight transfer",
+        "The umbigada (belly contact gesture)"
+      ],
+      "formation": "Partner dance",
+      "level_notes": "not described in sources",
+      "rhythm": "Syncopated rhythm"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "41a21e8d61c5d721f5d88732440518a764e56126a30593a3dac976712bd2ea64",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic counts used in standard semba footwork? Evidence needed: Dance pedagogy manuals or expert interviews."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:semba-angola",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Semba",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "50c2d1c4fe01e6f5",
+      "next_evidence": "Dance pedagogy manuals or expert interviews.",
+      "question": "What are the specific rhythmic counts used in standard semba footwork?",
+      "source": "https://ich.unesco.org/en/RL/02420",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate teaching material for the movement_profile."
+    }
+  ],
+  "research_file": "research_results/semba-angola.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "semba-angola",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Semba",
+    "https://www.wikidata.org/wiki/Q1470503",
+    "https://pt.wikipedia.org/wiki/Semba",
+    "https://es.wikipedia.org/wiki/Semba",
+    "https://fr.wikipedia.org/wiki/Semba_(musique)",
+    "https://de.wikipedia.org/wiki/Semba_(Tanz)",
+    "https://ich.unesco.org/en/RL/02420"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

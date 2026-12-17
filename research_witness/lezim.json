@@ -1,0 +1,163 @@
+{
+ "slug": "lezim",
+ "version": 4,
+ "fingerprint": "a79065296646a218",
+ "asked_at": "2026-12-17T19:33:30Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Lezim",
+   "kind": "encyclopedia",
+   "chars": 3085
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Lezim",
+   "kind": "encyclopedia",
+   "chars": 2026
+  },
+  {
+   "url": "https://archive.org/details/celebrationoflif0000pani",
+   "kind": "book",
+   "chars": 1890
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Lezim is a folk dance form from the state of Maharashtra in India.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lezim",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Lezim",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Lezim (लेझिम) o lazium es una forma de danza folclórica, del estado de Maharashtra en la India."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is named after the wooden idiophone instrument with metal discs used by the dancers.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lezim",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Lezim",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Esta danza lleva el nombre de un idiófono de madera al que se le colocan delgados discos de metal que producen un tintineo y los bailarines lo utilizan mientras bailan."
+    },
+    {
+     "source": "https://archive.org/details/celebrationoflif0000pani",
+     "kind": "book",
+     "the_same_encyclopedia": false,
+     "quote": "The dance is named after a wooden idiophone to which is loosely fitted thin metal pieces that produces a sonorous sound when shaken by the dancers while dancing.",
+     "in_the_same_words": true
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "A traditional Lezim performance requires a minimum of 20 dancers.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lezim",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Lezim",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Hay un mínimo de 20 bailarines."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is used as a fitness drill in schools and militias due to its strenuous calisthenic moves.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lezim",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Lezim",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Se utiliza con frecuencia como ejercicio de acondicionamiento físico en las escuelas de Maharashtra, las milicias y otras instituciones porque implica muchos movimientos de calistenia y puede ser bastante extenuante."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "A 5-minute performance can involve 25 different steps performed in unison.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lezim",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Lezim",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Por lo tanto, una actuación de lezim de 5 minutos puede constar de 25 pasos diferentes bailados al unísono."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Step changes are signaled by a leader using a whistle.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lezim",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Lezim",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Los cambios en los pasos son \"anunciados\" por un líder de ring usando un silbato."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is a living tradition performed during the Ganesh festival and village processions.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lezim",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Lezim",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Los lezim son especialmente populares en las zonas rurales de Maharashtra, a menudo se realizan durante el festival de Ganesh (गणेशोत्सव), en las Jatras (procesiones religiosas) de la aldea y en las escuelas como parte del régimen de ejercicios."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 9,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 10,
+  "same": 8,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 1
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://archive.org/details/celebrationoflif0000pani",
+   "quote": "Such a dance is jL e%im prevalent in Maharastra.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

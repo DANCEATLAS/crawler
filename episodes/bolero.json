@@ -2,7 +2,7 @@
  "slug": "bolero",
  "name": "Bolero",
  "pack_version": "e2",
- "built_at": "2026-12-16T22:32:05Z",
+ "built_at": "2026-12-17T19:25:48Z",
  "researched_at": "2026-12-06T19:20:45Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -276,7 +276,7 @@
       "Drill: Weight shift on standing foot"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -422,7 +422,7 @@
       "Drill: Cuban hip isolation drill"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -570,7 +570,7 @@
       "Drill: Open embrace basic turn"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -791,25 +791,31 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, back",
-   "tempo progression: slow → full"
+   "views used by most teachers: front, back, mirror",
+   "tempo progression: slow → full",
+   "repetitions per step: about 2"
   ],
   "cues": [
    "uno dos abro tres punta cuatro",
    "izquierdo adelante regreso al centro tres al centro",
-   "arrastro"
+   "arrastro",
+   "un dos tres cuatro",
+   "cinco seis siete ocho"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
    "breakdown",
+   "context",
+   "slow_practice",
    "full_demo",
-   "layering"
+   "layering",
+   "music_practice"
   ],
   "steps_as_taught": [
    {
@@ -831,6 +837,16 @@
     "name": "Arrastre",
     "counts": "1-2-3-4",
     "description": "A variation where the point is replaced by a drag."
+   },
+   {
+    "name": "paso básico",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "A basic step involving weight transfers across 4/4 time."
+   },
+   {
+    "name": "giro a la izquierda",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "A turn initiated by the leader's back movement."
    }
   ]
  },
@@ -851,6 +867,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "58ce5bab99e152250172ecd7b4365a60f992a5ada5f28b10f1ba91352afbb16d",
+ "input_fingerprint": "e8781e102c9a8ad159a0a8cd590b8f906c39437ebee2d518bf8a4e19b81cd90c",
  "hero_checked": "pass"
 }

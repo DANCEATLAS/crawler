@@ -1,0 +1,81 @@
+{
+ "youtube_id": "Z93FI4MHars",
+ "slug": "tippani",
+ "dance": "Tippani",
+ "kind": "performance",
+ "analysed_at": "2026-12-17T18:48:55Z",
+ "url": "https://www.youtube.com/watch?v=Z93FI4MHars",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "Stage performance with a projection screen in the background showing historical footage of women working with tools.",
+  "dancers": "Group of 8 women.",
+  "formation_and_space": "The dancers move in a circle, lines, and occasionally break into smaller groups, traveling across the stage.",
+  "posture": "Torso is upright, knees are slightly bent, and weight is shifted to accommodate the rhythmic striking of the floor.",
+  "footwork": "Rhythmic stepping pattern that aligns with the beat of the music, involving striking the floor with the tipani tool.",
+  "arms_and_hands": "Arms are used to hold and manipulate the tipani (a long wooden pole with a metal base), striking the floor in a rhythmic motion.",
+  "hips_and_torso": "Torso remains relatively stable while the arms and legs perform the rhythmic movements.",
+  "partnering": "None.",
+  "levels_jumps_turns": "The dancers perform turns and maintain a consistent level, occasionally bending their knees.",
+  "costume_and_props": "Traditional Gujarati attire: colorful ghagra choli (skirt and blouse) with a dupatta (head covering). The dancers hold tipani tools.",
+  "cannot_infer": "The exact weight transfer and fast footwork are difficult to determine due to the camera angles and the speed of the movements.",
+  "music_heard": {
+   "instruments": [
+    "Dhol",
+    "Percussion"
+   ],
+   "vocals": "Chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 5,
+    "what": "The dancers rhythmically strike the floor with the tipani tool while moving in a circle."
+   },
+   {
+    "start_s": 15,
+    "end_s": 20,
+    "what": "The dancers perform a coordinated turn while holding the tipani tool upright."
+   },
+   {
+    "start_s": 40,
+    "end_s": 45,
+    "what": "The group moves in a line, striking the floor with the tipani in unison."
+   },
+   {
+    "start_s": 110,
+    "end_s": 115,
+    "what": "The dancers form a circle and strike the floor with the tipani in a synchronized rhythm."
+   },
+   {
+    "start_s": 220,
+    "end_s": 225,
+    "what": "The dancers perform a series of rhythmic strikes while moving in a circular formation."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-17T19:00:57Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A stage performance of the Gujarati Tippani folk dance.",
+    "why": "The video features women in traditional attire using the characteristic tippani tools to strike the floor in rhythm, consistent with the dance's historical origins.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

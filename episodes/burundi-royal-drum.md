@@ -1,6 +1,6 @@
 # Ritual Dance of the Royal Drum — episode pack
 
-*Status: withheld-chapters · built 2026-12-16 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-17 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed reference footage; two or more connections
 
@@ -113,9 +113,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 84 tutorial(s) of the ritual-sacred family studied · videos studied: 84
+Source: 95 tutorial(s) of the ritual-sacred family studied · videos studied: 95
 Counting: count the Polyrhythmic / compound meter bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; uno dos; 1-2-3-4; deong-ttakki-deongtta-eolssu; 1 is a tap 2 is body weight; king king king; one two three; acel aryo; wot wot; kaki bentuk v; bahu sama siku sejajar; siku ditarik ke belakang
+Cues: 1-2-3; deong-ttakki-deongtta-eolssu; satu dua tiga empat; uno dos; one two three; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; dhalangu thakadhi thakatha thikithathom; thakka dhimmi thakka jonnu; keep those shoulders down
 
 Sources (5): https://en.wikipedia.org/wiki/Ritual_dance_of_the_royal_drum; https://www.wikidata.org/wiki/Q96213183; https://fr.wikipedia.org/wiki/Danse_rituelle_au_tambour_royal; https://it.wikipedia.org/wiki/Danza_rituale_dei_tamburi_reali; https://ich.unesco.org/en/RL/00989

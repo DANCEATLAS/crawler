@@ -1,0 +1,61 @@
+{
+ "youtube_id": "WbOg3Hdd_fM",
+ "slug": "khattak-dance-pashtun",
+ "dance": "Khattak Dance",
+ "kind": "performance",
+ "analysed_at": "2026-12-17T18:43:14Z",
+ "url": "https://www.youtube.com/watch?v=WbOg3Hdd_fM",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor evening gathering, likely a village celebration, with spectators seated on cots",
+  "dancers": "group of men, dancing solo in turns and then together",
+  "formation_and_space": "circular movement around the space, with dancers entering and exiting the center",
+  "posture": "upright torso, knees bent, weight shifted from side to side",
+  "footwork": "rhythmic stepping, hopping, and jumping, with feet landing on the beat; precise footwork is difficult to see due to low resolution",
+  "arms_and_hands": "arms held out to the sides or raised above the head, often moving in circular or waving motions",
+  "hips_and_torso": "torso remains relatively upright, with some swaying and turning",
+  "partnering": "none",
+  "levels_jumps_turns": "jumps, squats, and turns are frequent",
+  "costume_and_props": "traditional shalwar kameez, some wearing vests; one dancer uses a charpai (cot) as a prop",
+  "cannot_infer": "precise footwork and weight transfer are difficult to see due to low resolution and camera movement",
+  "music_heard": {
+   "instruments": [
+    "dhol",
+    "flute"
+   ],
+   "vocals": "none",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 5,
+    "what": "a dancer hopping on one foot while the other leg is bent at the knee"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-17T18:56:06Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A traditional Pashtun group dance performed at a village celebration.",
+    "why": "The setting, group formation, and traditional attire align with the Khattak dance, despite the absence of swords in this specific performance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "youtube_id": "01q-904dmSM",
+ "slug": "pirgousikos",
+ "dance": "Pirgousikos",
+ "kind": "performance",
+ "analysed_at": "2026-12-17T18:52:11Z",
+ "url": "https://www.youtube.com/watch?v=01q-904dmSM",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "television studio, during a talk show",
+  "dancers": "one man and one woman, a couple",
+  "formation_and_space": "the couple dances in a small, open space in the studio, moving in a circular path",
+  "posture": "upright torso, relaxed knees, weight shifts between feet",
+  "footwork": "a rhythmic, repetitive stepping pattern, with small steps and occasional pivots, keeping time with the music",
+  "arms_and_hands": "the dancers hold hands, with arms extended and sometimes raised, creating a frame",
+  "hips_and_torso": "the torso remains relatively still, with subtle movements following the steps",
+  "partnering": "the couple holds hands throughout the dance, maintaining a connection and coordinating their movements",
+  "levels_jumps_turns": "the dance involves small, controlled turns and pivots, with no significant jumps or floor work",
+  "costume_and_props": "the dancers wear traditional Greek costumes, including embroidered vests, skirts, and headpieces",
+  "cannot_infer": "the low-resolution video makes it difficult to see the precise footwork and weight transfer",
+  "music_heard": {
+   "instruments": [
+    "violin",
+    "laouto"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 155,
+    "end_s": 160,
+    "what": "the couple performs a synchronized turn while holding hands, maintaining their connection"
+   },
+   {
+    "start_s": 219,
+    "end_s": 224,
+    "what": "the woman turns under the man's raised arm, a characteristic move in this dance"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-17T19:01:29Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A traditional Greek dance from Chios performed by a couple.",
+    "why": "The video features the correct regional dance and music; the variation in group size (couple vs. trio) is common in modern stage performances.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

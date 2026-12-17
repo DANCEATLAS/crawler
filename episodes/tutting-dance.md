@@ -1,6 +1,6 @@
 # Tutting (dance) — episode pack
 
-*Status: draft · built 2026-12-16 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed); the costume & setting section
 
@@ -330,9 +330,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 196 tutorial(s) of the street-urban family studied · videos studied: 196
+Source: 203 tutorial(s) of the street-urban family studied · videos studied: 203
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two three four; 5-6-7-8; cross; hit; bend your knees; let's go; right left right; 1-2-3-4; drop; here we go; kick; four steps to the right
+Cues: one two three four; cross; 5-6-7-8; let's go; hit; bend your knees; side step; right left right left; four steps to the right; step touch; out; in
 
 Sources (6): https://en.wikipedia.org/wiki/Popping; https://www.wikidata.org/wiki/Q937440; https://es.wikipedia.org/wiki/Popping; https://fr.wikipedia.org/wiki/Popping; https://pt.wikipedia.org/wiki/Popping; https://de.wikipedia.org/wiki/Popping

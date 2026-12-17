@@ -1,6 +1,6 @@
 # Ballet de cour — episode pack
 
-*Status: draft · built 2026-12-16 · judge 9.55 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 9.55 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed reference footage; posture, arms and hands; the how-it-is-danced section; teaching steps written out; what to avoid / common mistakes
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The King's Geometry: When France Danced Politics
 NARRATION: This is Ballet de cour. 16th to 17th century.
-ON SCREEN: Hero video, first 10 seconds (ahtN4XSsTcs)
+ON SCREEN: Hero video, first 10 seconds (9gp1Itm-BmE)
 ON SCREEN: Title card: Ballet de cour · France · 16th to 17th century
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Figure geometric patterns, Entrée, Grand Ballet.
-ON SCREEN: Hero video full screen, 30–45 s (ahtN4XSsTcs)
+ON SCREEN: Hero video full screen, 30–45 s (9gp1Itm-BmE)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Geometric floor patterns, intricate turns, sinuosities, interlacings, confrontations, and retreats viewed from three sides overhead.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -294,7 +294,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'ahtN4XSsTcs', 'checked_by_vision_model': False, 'title': '#OS34 - História da ópera: A ópera na França – Ballet de Cour'}
+Hero video: {'youtube_id': '9gp1Itm-BmE', 'checked_by_vision_model': False, 'title': 'Ballet De Cour'}
 Images: 3 licensed — Jacques Patin / Wikimedia Commons / Public domain (Public domain); Unknown authorUnknown author / Wikimedia Commons / Public domain (Public domain); anonymous / Wikimedia Commons / Public domain (Public domain)
 Footage: MISSING
 Motifs: High-angle overhead shots showing complex human geometric figures on parquet floors, Tiered wooden viewing scaffolds filled with candlelit audiences, Elaborate wooden pageant floats and mechanical fountains wheeled across palace halls, Costumed courtiers holding printed livret librettos
@@ -304,9 +304,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 67 tutorial(s) of the classical-court family studied · videos studied: 67
+Source: 76 tutorial(s) of the classical-court family studied · videos studied: 76
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: shoulders down; sindhet; one two; neutralize your pelvis; shoulders are dropped; squeeze your abs; keep your eyes locked; 1 2 3 4; boure; pas coup; c'est ici qu'on se spare; push over the shoe
+Cues: one two; sindhet; shoulders down; 1; 2; 3; 4; 5; 6; left foot forward; left foot back; bend both of your knees
 
 Sources (5): https://en.wikipedia.org/wiki/Ballet_de_cour; https://www.wikidata.org/wiki/Q2881262; https://es.wikipedia.org/wiki/Ballet_cortesano; https://fr.wikipedia.org/wiki/Ballet_de_cour; https://de.wikipedia.org/wiki/Ballet_de_cour

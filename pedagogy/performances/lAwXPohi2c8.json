@@ -1,0 +1,61 @@
+{
+ "youtube_id": "lAwXPohi2c8",
+ "slug": "apanomeritis",
+ "dance": "Apanomeritis",
+ "kind": "performance",
+ "analysed_at": "2026-12-17T18:46:37Z",
+ "url": "https://www.youtube.com/watch?v=lAwXPohi2c8",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor stage in front of a stone wall, public performance",
+  "dancers": "large group of mixed gender, mostly young adults and teenagers",
+  "formation_and_space": "a long line that curves into a circle, moving counter-clockwise",
+  "posture": "upright, torso held straight",
+  "footwork": "rhythmic stepping, including hops and small jumps, with a consistent beat; precise footwork is difficult to see due to camera distance",
+  "arms_and_hands": "dancers hold hands at shoulder height, with the leader holding a handkerchief in their raised right hand",
+  "hips_and_torso": "minimal movement, torso remains relatively still",
+  "partnering": "none, group is connected in a line",
+  "levels_jumps_turns": "small hops and jumps on the beat",
+  "costume_and_props": "dancers wear matching black outfits; the leader holds a white handkerchief",
+  "cannot_infer": "exact footwork details are obscured by the camera distance and the number of dancers",
+  "music_heard": {
+   "instruments": [
+    "lyra",
+    "laouto"
+   ],
+   "vocals": "solo",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "what": "the group moves in a line with a rhythmic, hopping step, led by a dancer with a raised handkerchief"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-17T18:59:34Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A performance of the Cretan folk dance Apanomeritis by a group.",
+    "why": "The video title explicitly names the dance, and the performance features a group line formation with traditional Cretan music, consistent with the dance's regional origin.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

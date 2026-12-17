@@ -134,7 +134,7 @@
  "attempts": 1,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-12-16T22:01:59Z",
+  "asked_at": "2026-12-17T18:36:00Z",
   "window": {
    "start_s": 129,
    "end_s": 609,
@@ -149,28 +149,35 @@
     "steps": [
      {
       "t": "2:31",
-      "name": "step right, step left, step right, step left, touch right",
+      "name": "step right, step left, step right, step left, lift left",
       "counts": "1-2-3-4-5",
-      "feet": "right foot forward, left foot forward, right foot forward, left foot forward, right foot touches the floor",
-      "body": "arms are bent at the elbows, hands at shoulder height, palms facing forward"
+      "feet": "right foot steps forward, left foot steps forward, right foot steps forward, left foot steps forward, right foot stays on ground, left foot lifts",
+      "body": "arms are bent at elbows, hands at shoulder height, palms facing forward"
+     },
+     {
+      "t": "2:36",
+      "name": "step left, step right, step left, step right, lift right",
+      "counts": "1-2-3-4-5",
+      "feet": "left foot steps forward, right foot steps forward, left foot steps forward, right foot steps forward, left foot stays on ground, right foot lifts",
+      "body": "arms are bent at elbows, hands at shoulder height, palms facing forward"
      },
      {
       "t": "3:00",
       "name": "step right, step left, step right",
       "counts": "1-2-3",
-      "feet": "right foot forward, left foot forward, right foot forward",
-      "body": "arms are bent at the elbows, hands at shoulder height, palms facing forward"
+      "feet": "right foot steps forward, left foot steps forward, right foot steps forward",
+      "body": "arms are bent at elbows, hands at shoulder height, palms facing forward"
      },
      {
       "t": "3:47",
       "name": "step left, step right",
       "counts": "1-2",
       "feet": "left foot steps back, right foot steps back",
-      "body": "arms are bent at the elbows, hands at shoulder height, palms facing forward"
+      "body": "arms are bent at elbows, hands at shoulder height, palms facing forward"
      }
     ],
-    "pattern": "The dance is a sequence of three steps, repeated in a continuous loop.",
-    "cannot_tell": "The speed of the music is not specified, and the language is English.",
+    "pattern": "The dance is a simple, repetitive sequence of steps moving forward and backward, performed in a line.",
+    "cannot_tell": "The exact number of steps in the full dance, as the video only shows a breakdown of the basic steps.",
     "model": "gemini-3.1-flash-lite"
    }
   ],

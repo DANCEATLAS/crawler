@@ -479,6 +479,102 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "XdPT_a8UbbM",
+   "url": "https://www.youtube.com/watch?v=XdPT_a8UbbM",
+   "title": "USF Colorguard/ Winterguard Social Distance Dance Tutorial- Intermediate",
+   "channel": "USF Colorguard, Feature Twirlers, & Winterguard",
+   "analysed_on": "2026-12-17",
+   "level": "intermediate",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "full_demo",
+     "note": "Front view demonstration with music"
+    },
+    {
+     "t": "0:41",
+     "seconds": 41,
+     "segment": "full_demo",
+     "note": "Back view demonstration with music"
+    },
+    {
+     "t": "1:22",
+     "seconds": 82,
+     "segment": "full_demo",
+     "note": "Front view demonstration with counts"
+    },
+    {
+     "t": "2:19",
+     "seconds": 139,
+     "segment": "full_demo",
+     "note": "Back view demonstration with counts"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Full routine choreography",
+     "counts": "1-8",
+     "description": "Combination of turns, leaps, footwork, and floor movements to Falling by Harry Styles."
+    }
+   ],
+   "teacher_style": "The teacher demonstrates the routine cleanly with full body movement, providing both front and back view demonstrations. She counts aloud synchronously with her execution to guide timing.",
+   "distinctive_method": "Presents the entire dance consecutively in four variations (front with music, back with music, front with counts, back with counts) without stopping for a step-by-step breakdown.",
+   "what_works": [
+    "Provides both front and back views",
+    "Offers versions with music and with verbal counts"
+   ],
+   "what_hinders": [
+    "No verbal breakdown or slow practice sections",
+    "Does not explain specific technique details"
+   ],
+   "evidence": [
+    {
+     "start_s": 5,
+     "end_s": 36,
+     "topic": "movement",
+     "observation": "Performs choreography from the front view with background music playing.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact foot placement details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 41,
+     "end_s": 115,
+     "topic": "movement",
+     "observation": "Performs choreography from the back view with background music playing.",
+     "viewpoint": "back, unknown",
+     "cannot_infer": "exact foot placement details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 122,
+     "end_s": 218,
+     "topic": "teaching",
+     "observation": "Demonstrates the full routine from the front view while speaking counts aloud.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "instructional breakdown",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 219,
+     "end_s": 316,
+     "topic": "teaching",
+     "observation": "Demonstrates the full routine from the back view while speaking counts aloud.",
+     "viewpoint": "back, unknown",
+     "cannot_infer": "instructional breakdown",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -542,6 +638,6 @@
   "polished": false,
   "file": "episodes/winterguard.json"
  },
- "fingerprint": "279994f2c0565d2b",
- "updated": "2026-12-14"
+ "fingerprint": "615b0d4d73be1984",
+ "updated": "2026-12-17"
 }

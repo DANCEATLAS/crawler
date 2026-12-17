@@ -1,0 +1,124 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "stylized conventional gestures",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "complete openness on stage without proscenium or curtains",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "slow, ceremonial tempo",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "nōkan",
+        "ōtsuzumi",
+        "kotsuzumi",
+        "taiko"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "ceremonial",
+        "solemn",
+        "minimalist"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "Jo-ha-kyū",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "",
+      "vocal_style": "chant"
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "Open stage with main stage and bridgeway (hashigakari)",
+      "level_notes": "Actors begin their training as young children, traditionally at the age of three.",
+      "rhythm": "Jo-ha-kyū (beginning, breaking, rapid)"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "c1f269d458a99b7a69034829351034474292d4873bb36b68d8ac5a4a92364b37",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter, sound_description",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the precise footwork counts and step nomenclature taught within the five major shite schools? Evidence needed: Primary training manuals or instructional texts from the Kanze or Konparu schools."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:noh-japan",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Noh",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "b9dc399c19d880b0",
+      "next_evidence": "Primary training manuals or instructional texts from the Kanze or Konparu schools.",
+      "question": "What are the precise footwork counts and step nomenclature taught within the five major shite schools?",
+      "source": "https://en.wikipedia.org/wiki/Noh",
+      "status": "candidate_unreviewed",
+      "why_needed": "To enable accurate interactive teaching and movement breakdown."
+    }
+  ],
+  "research_file": "research_results/noh-japan.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "noh-japan",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Noh",
+    "https://www.wikidata.org/wiki/Q1037119",
+    "https://fr.wikipedia.org/wiki/Nōgaku",
+    "https://pt.wikipedia.org/wiki/Nogaku",
+    "https://de.wikipedia.org/wiki/Nōgaku"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

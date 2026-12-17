@@ -199,45 +199,39 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "Somalia in the 80s | Somali Folk Dance",
+    "url": "https://archive.org/details/youtube-OGY3OXehpZ4",
+    "year": 2012,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "SUBSCRIBE for Daily High-Definition Videos from Somalia Hosted by http://www.keydmedia.net - Somalia has many traditional dances. Among them are dhantur, buraanbur, gaaleeyso, diisoow, boondheere, jaandheer, kabeebey, luumbi and Niiko. Dances like dhantur (also known as dhaanto) are performed by gro",
+    "source": "archive"
+   },
+   {
+    "title": "Somalia: Somalis in the 80s",
+    "url": "https://archive.org/details/youtube-9LnuthLxz0M",
+    "year": 2012,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "SUBSCRIBE for Daily High-Definition Videos from Somalia Hosted by http://www.keydmedia.net - Somalia has many traditional dances. Among them are dhantur, buraanbur, gaaleeyso, diisoow, boondheere, jaandheer, kabeebey, luumbi and Niiko. Dances like dhantur (also known as dhaanto) are performed by gro",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-16T20:21:18Z",
   "qc_score": 8.3
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 12,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "lesson_plan",
@@ -246,14 +240,65 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "EmC_qs_edOk",
+   "url": "https://www.youtube.com/watch?v=EmC_qs_edOk",
+   "analysed_on": "2026-12-17",
+   "observation": {
+    "setting": "A stage in a large auditorium with a live audience, during a cultural celebration.",
+    "dancers": "A group of 10 dancers, mixed gender (men and women).",
+    "formation_and_space": "The dancers move in a circle, sometimes breaking into smaller groups or pairs, and travel across the stage.",
+    "posture": "Upright torso, knees are slightly bent, and weight is shifted from side to side.",
+    "footwork": "Rhythmic stepping, with feet moving in time to the beat; the specific footwork is difficult to see due to the long garments and camera angles.",
+    "arms_and_hands": "Arms are held in various positions, often raised or extended, and hands are used for expressive gestures.",
+    "hips_and_torso": "The torso and hips show rhythmic movement, including gentle swaying and isolations.",
+    "partnering": "There is some interaction between dancers, including holding hands and moving in pairs, but no formal lead-and-follow.",
+    "levels_jumps_turns": "The dancers maintain a relatively consistent level, with some bending of the knees and occasional turns.",
+    "costume_and_props": "The women wear long, white and red patterned dresses with headscarves. The men wear white shirts and trousers with green sashes, and some wear traditional patterned wraps (macawiis).",
+    "cannot_infer": "The specific footwork is obscured by the long garments and the camera angles, making it difficult to determine the exact weight transfer or the complexity of the steps.",
+    "music_heard": {
+     "instruments": [
+      "drums",
+      "keyboard"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 124,
+      "end_s": 134,
+      "what": "The group forms a circle, holding hands and moving in a rhythmic, swaying motion."
+     },
+     {
+      "start_s": 241,
+      "end_s": 250,
+      "what": "Two women perform a rhythmic, expressive dance with arm and hand movements while the men move around them."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -263,6 +308,6 @@
   "polished": false,
   "file": "episodes/dhaanto.json"
  },
- "fingerprint": "693240fe551bf3cf",
- "updated": "2026-12-16"
+ "fingerprint": "41285d4acacc2068",
+ "updated": "2026-12-17"
 }

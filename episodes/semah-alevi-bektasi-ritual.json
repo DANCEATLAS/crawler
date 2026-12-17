@@ -2,9 +2,9 @@
  "slug": "semah-alevi-bektasi-ritual",
  "name": "Semah, Alevi-Bektaşi ritual",
  "pack_version": "e2",
- "built_at": "2026-12-16T22:32:06Z",
- "researched_at": "2026-11-18T20:22:14Z",
- "qc_score": 9.45,
+ "built_at": "2026-12-17T19:25:49Z",
+ "researched_at": "2026-12-17T15:55:39Z",
+ "qc_score": 10.0,
  "status": "withheld-chapters",
  "release_status": "not_validated",
  "sacred": true,
@@ -45,12 +45,13 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A knowledgeable member of the Alevi community or a cultural historian.",
+   "persona": "A respectful, knowledgeable elder or cultural educator from the Alevi-Bektaşi community explaining the sacred context of the Cem.",
    "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
   },
   "pronunciation": [
    "Semah, Alevi-Bektaşi ritual",
-   "Sama"
+   "Sama",
+   "Sema"
   ]
  },
  "episode_1": {
@@ -61,7 +62,7 @@
     "title": "Cold open",
     "duration_s": 35,
     "narration": [
-     "The Crane's Path: Understanding Semah",
+     "The Dance of the Sacred Crane",
      "This is Semah, Alevi-Bektaşi ritual. 10th century to present."
     ],
     "on_screen": [
@@ -75,9 +76,8 @@
     "title": "Where and when",
     "duration_s": 70,
     "narration": [
-     "Semah is rooted in the Alevi-Bektaşi tradition, a belief system centered on admiration for Ali, the fourth caliph.",
-     "It has been practiced for centuries as part of the Cem ritual.",
-     "In 2010, the Semah was inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity."
+     "Semah derives its name from the Arabic word sama, meaning listening or hearing, historically associated with Sufi dhikr (remembrance of God) practiced across various mystical orders since the tenth century.",
+     "In Sufi tradition, early roots connect to figures such as Abu Sa'id (born 967 CE / 357 AH in Mayhana) who introduced music, poetry, and dance into collective devotional assemblies, and Rumi, whose ecstatic turning upon hearing goldbeaters in the marketplace inspired the wider Mevlevi tradition."
     ],
     "on_screen": [
      "Map: Turkey · Middle East",
@@ -90,12 +90,13 @@
     "title": "When it is danced",
     "duration_s": 60,
     "narration": [
-     "Semah is performed during the Cem ceremony as one of twelve mandatory services.",
-     "It symbolizes the spiritual journey of humanity, the cycle of life, and the unity of all creation with God.",
+     "Semah constitutes one of the twelve mandatory duties performed during the Cem religious assembly.",
+     "Its overarching spiritual purpose is the attainment of unity with God as part of a cyclical cosmic existence where humanity originates from God and returns to God.",
+     "The double rotation—whirling on one's axis while traveling in a circle—symbolizes the motion of planets around the sun and the unending cycles of nature.",
      "Today it is a living tradition."
     ],
     "on_screen": [
-     "Footage — MISSING (use images)"
+     "Footage: The dance (https://archive.org/details/Flickr-14285389916)"
     ],
     "music": "underscore"
    },
@@ -104,14 +105,15 @@
     "title": "Watch it",
     "duration_s": 75,
     "narration": [
-     "Dancers move in circular paths and rotate around their own axes.",
-     "The right hand is held palm-up, and the left hand is held palm-down.",
-     "Movements alternate between slow and fast, often imitating the flight of a crane.",
-     "Watch for Turnalar semahı."
+     "Semah is performed by participants known as semahçıs, featuring men and women dancing side by side in circular formations or facing each other in pairs and small groups.",
+     "Dancers alternate between slow and fast steps, traveling along the circular perimeter and shifting toward the central point of the space.",
+     "A defining signature move is the axial turn, where dancers spin on their own axes while simultaneously moving along an orbital track.",
+     "Watch for Turnalar Semahı flight gesture, Right up, left down hand gesture, Axial orbit turn."
     ],
     "on_screen": [
      "Hero video full screen, 30–45 s (e2zsCoNnfg8)",
-     "Captions name each signature move as it appears"
+     "Captions name each signature move as it appears",
+     "Formation: Communal circles moving along an orbital pathway, with dancers either turning individually or facing one another in pairs or small groups."
     ],
     "music": "diegetic (the video's own sound), underscore under narration"
    },
@@ -120,11 +122,11 @@
     "title": "Listen",
     "duration_s": 70,
     "narration": [
-     "The primary instrument is the saz, a long-necked lute.",
-     "The music is defined by the aksak rhythm, a complex meter characteristic of the region.",
+     "Music for Semah is provided by devout musicians playing the saz, a long-necked fretted lute.",
+     "The compositions are built upon the aksak rhythmic meter (usul), characterized by its asymmetrical structures, which alternates between deliberate, slow sections and rapid, accelerating cadences.",
      "Listen for the saz.",
-     "The pulse is Aksak.",
-     "The music is driven by the rhythmic, plucked strings of the saz, which provides a melodic and percussive foundation for the vocal chanting of spiritual poetry."
+     "The pulse is aksak.",
+     "The sound of Semah is defined by the acoustic resonance of the saz long-necked lute playing aksak rhythmic patterns, accompanied by devotional vocalists chanting spiritual hymns dedicated to Allah, Mohammed, and Ali that shift from contemplative slowness to urgent, fast-paced intensity."
     ],
     "on_screen": [
      "Instrument names on screen as each is mentioned",
@@ -155,39 +157,36 @@
     "title": "The people",
     "duration_s": 60,
     "narration": [
-     "Forms include the turnalar semahı (crane dance) and the kırklar semahı (dance of the forty).",
-     "Part of the broader Sufi tradition of Sama, though distinct in its Alevi-Bektaşi context."
+     "Notable spiritual figures central to the history and song texts of Semah include Ali (the fourth caliph and Prophet Muhammed's cousin), the Prophet Mohammed, Hızır, the Sufi master Rumi (associated with the founding narratives of sama), Abu Sa'id (967 CE, an early pioneer of Sufi music and dance in Khurasan), and Hacı Bektaş Veli, whose annual festival hosts community semah assemblies.",
+     "Specific individual master dancers or contemporary choreographers are not named in the sources.",
+     "Alevi-Bektaşi communities across Turkey maintain various forms of Semah, each distinguished by local rhythmic characteristics and musical variations.",
+     "Semah forms part of the broader Sufi sama lineage, which traces back to tenth-century dhikr practices, Abu Sa'id's tenth-century assemblies in Mayhana, and thirteenth-century traditions inspired by Rumi."
     ],
     "on_screen": [
      "Names on screen as they are spoken",
      "Variant names as a small list"
     ],
-    "music": "underscore",
-    "needs": [
-     "notable_figures"
-    ]
+    "music": "underscore"
    },
    {
     "code": "family",
     "title": "Family tree",
     "duration_s": 40,
     "narration": [
-     "Semah, Alevi-Bektaşi ritual is sibling of Sufi whirling: Both are forms of Sama, but Semah is specific to Alevi-Bektaşi rituals."
+     "Semah, Alevi-Bektaşi ritual is sibling of Mevlevi Sama: Both stem from the historical Sufi sama tradition of spiritual listening and axial whirling, though Mevlevi historically featured solo male initiates.",
+     "Semah, Alevi-Bektaşi ritual is variant of Tannoura: Egyptian Sufi and folk adaptation of the Mevlevi whirling ceremony."
     ],
     "on_screen": [
      "Graph: the connections with their relation labels"
     ],
-    "music": "underscore",
-    "needs": [
-     "connections"
-    ]
+    "music": "underscore"
    },
    {
     "code": "first_step",
     "title": "A respectful note",
     "duration_s": 30,
     "narration": [
-     "Semah is a sacred ritual service within the Alevi-Bektaşi Cem ceremony. Outsiders should observe with respect and follow local guidance regarding participation and photography."
+     "Semah is one of the twelve sacred duties of the Alevi Cem ceremony. İçeri Semahs are strictly private ritual worship reserved for adherents within the cemevi; outsiders may only observe or participate in non-sacred Dışarı Semahs staged for educational or cultural purposes."
     ],
     "on_screen": [
      "Calm wide shot, no demonstration"
@@ -199,7 +198,7 @@
     "title": "Until next time",
     "duration_s": 25,
     "narration": [
-     "Discover the sacred circular dance that connects the Alevi-Bektaşi community to the divine.",
+     "Inside the Cem meetinghouse, men and women step side by side into an ancient cosmic circle, channeling the flight of the crane and the harmony of the universe.",
      "Sources: 5 references are listed with the profile."
     ],
     "on_screen": [
@@ -216,21 +215,23 @@
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
   "tempo_bpm": null,
-  "meter": "Aksak",
+  "meter": "aksak",
   "rhythm_pattern": null,
   "instruments": [
    "saz"
   ],
-  "vocal_style": "Devotional singing of hymns and poetry",
-  "musical_form": "Ritual accompaniment",
+  "vocal_style": "Devotional singing of spiritual hymns and poetry honoring Allah, Mohammed, Ali, and Hızır.",
+  "musical_form": "Devotional songs alternating between slow introductory phases and accelerating sections under the aksak usul.",
   "mood": [
    "mystical",
+   "contemplative",
    "devotional",
-   "rhythmic"
+   "cyclical",
+   "ecstatic"
   ],
-  "sound_description": "The music is driven by the rhythmic, plucked strings of the saz, which provides a melodic and percussive foundation for the vocal chanting of spiritual poetry.",
+  "sound_description": "The sound of Semah is defined by the acoustic resonance of the saz long-necked lute playing aksak rhythmic patterns, accompanied by devotional vocalists chanting spiritual hymns dedicated to Allah, Mohammed, and Ali that shift from contemplative slowness to urgent, fast-paced intensity.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Semah, Alevi-Bektaşi ritual (Turkey). Meter Aksak. Instruments: saz. Vocal style: Devotional singing of hymns and poetry. Form: Ritual accompaniment. Mood: mystical, devotional, rhythmic. It should sound like this: The music is driven by the rhythmic, plucked strings of the saz, which provides a melodic and percussive foundation for the vocal chanting of spiritual poetry. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Semah, Alevi-Bektaşi ritual (Turkey). Meter aksak. Instruments: saz. Vocal style: Devotional singing of spiritual hymns and poetry honoring Allah, Mohammed, Ali, and Hızır.. Form: Devotional songs alternating between slow introductory phases and accelerating sections under the aksak usul.. Mood: mystical, contemplative, devotional, cyclical, ecstatic. It should sound like this: The sound of Semah is defined by the acoustic resonance of the saz long-necked lute playing aksak rhythmic patterns, accompanied by devotional vocalists chanting spiritual hymns dedicated to Allah, Mohammed, and Ali that shift from contemplative slowness to urgent, fast-paced intensity. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -327,14 +328,23 @@
     "description": "A watercolour painting in the Shirazi style depicting Shaykh Ṣafī al-Dīn dancing in a sama from illustrated copy of Ṣafvat al-Ṣafā, the life of Shaykh Ṣafī al-Dīn, by Ismāʿil bin Bazzāz, completed in Shaʿbān 990/September 1582 in Shirāz. It is notable that four women and a child are part of the circle, suggesting their initiation into the practices of the order."
    }
   ],
-  "footage": [],
+  "footage": [
+   {
+    "title": "The dance",
+    "url": "https://archive.org/details/Flickr-14285389916",
+    "year": 2014,
+    "license": "https://creativecommons.org/licenses/by-nd/2.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
   "motifs": [
-   "Circular movement patterns",
-   "The saz instrument",
-   "Crane imagery"
+   "Contrasting palms pointing simultaneously toward sky and ground.",
+   "The long fretted neck and plucked strings of the saz lute.",
+   "Orbital circular paths tracing the motion of planets around a focal center.",
+   "Sweeping crane-wing arm extensions flowing in unison."
   ],
   "costume_notes": null,
-  "setting_notes": "Semah is performed during the Cem ceremony as one of twelve mandatory services. It symbolizes the spiritual journey of humanity, the cycle of life, and the unity of all creation with God.",
+  "setting_notes": "Semah constitutes one of the twelve mandatory duties performed during the Cem religious assembly. Its overarching spiritual purpose is the attainment of unity with God as part of a cyclical cosmic existence where humanity originates from God and returns to God. The double rotation—whirling on one's axis while traveling in a circle—symbolizes the motion of planets around the sun and the unending cycles of nature. Animal mimicry carries heavy sacred weight: the turnalar semahı honors the crane (turna), an animal sacred to Alevis whose long migrations establish it as a symbolic bridge between lovers and between humanity and the divine, echoing ancient Central Asian concepts. Internal (İçeri) Semahs are reserved strictly for members during Cem services, whereas external (Dışarı) Semahs are presented publicly to pass cultural heritage to younger generations.",
   "map": {
    "country": "Turkey",
    "region": "Middle East",
@@ -347,9 +357,9 @@
   ]
  },
  "teaching_formula": {
-  "source": "84 tutorial(s) of the ritual-sacred family studied",
-  "videos_studied": 84,
-  "counting": "count the Aksak bar out loud, then in pairs of bars",
+  "source": "95 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 95,
+  "counting": "count the aksak bar out loud, then in pairs of bars",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
    "views used by most teachers: front, back, side",
@@ -358,17 +368,17 @@
   ],
   "cues": [
    "1-2-3",
-   "uno dos",
-   "1-2-3-4",
    "deong-ttakki-deongtta-eolssu",
-   "1 is a tap 2 is body weight",
-   "king king king",
+   "satu dua tiga empat",
+   "uno dos",
    "one two three",
-   "acel aryo",
-   "wot wot",
-   "kaki bentuk v",
-   "bahu sama siku sejajar",
-   "siku ditarik ke belakang"
+   "1-2-3-4",
+   "call out strongly to your boys",
+   "count four times slap",
+   "show your muscles eyeball your foe",
+   "dhalangu thakadhi thakatha thikithathom",
+   "thakka dhimmi thakka jonnu",
+   "keep those shoulders down"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -386,10 +396,7 @@
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
-  "licensed reference footage",
-  "the costume & setting section",
-  "notable figures",
-  "two or more connections"
+  "the costume & setting section"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Sama_(Sufism)",
@@ -398,9 +405,9 @@
   "https://it.wikipedia.org/wiki/Semah",
   "https://ich.unesco.org/en/RL/00384"
  ],
- "claims_verified": 6,
- "claims": 6,
+ "claims_verified": 10,
+ "claims": 10,
  "polished": false,
- "input_fingerprint": "490de8ecbdfaf5c92538bc6ea1c10f760e3e0fbba8d11a7ffae11f8182615f9b",
+ "input_fingerprint": "be33b4838e72b39c6606eafe3502af86d9ec91b7984db2dd473d060d73bb98ae",
  "hero_checked": "pass"
 }

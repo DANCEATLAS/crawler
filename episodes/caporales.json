@@ -2,7 +2,7 @@
  "slug": "caporales",
  "name": "Caporales",
  "pack_version": "e2",
- "built_at": "2026-12-16T22:32:05Z",
+ "built_at": "2026-12-17T19:25:48Z",
  "researched_at": "2026-12-10T01:03:36Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -797,12 +797,12 @@
    "repetitions per step: about 4"
   ],
   "cues": [
-   "puntero",
-   "abajo sol",
-   "arriba sol",
    "siempre reboto en ambos pies",
    "siempre tus rodillas",
-   "siempre sonriendo siempre coqueta"
+   "siempre sonriendo siempre coqueta",
+   "puntero",
+   "abajo sol",
+   "arriba sol"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -816,6 +816,11 @@
   ],
   "steps_as_taught": [
    {
+    "name": "Paso básico de los Caporales",
+    "counts": "1-2-3-4",
+    "description": "Basic step with rebound on half-points alternating feet"
+   },
+   {
     "name": "Paso básico",
     "counts": "1-2",
     "description": "basic bouncing step starting on the left foot"
@@ -824,11 +829,6 @@
     "name": "Triángulo",
     "counts": "1-2-3-4",
     "description": "stepping in a triangular pattern with ankle and arm coordination"
-   },
-   {
-    "name": "Paso básico de los Caporales",
-    "counts": "1-2-3-4",
-    "description": "Basic step with rebound on half-points alternating feet"
    }
   ]
  },
@@ -846,6 +846,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "52b33368cf3a074db3e129400da0f346948fdac9304a436f6ec60f224d8c278b",
+ "input_fingerprint": "08bea1cd73b6ddb6e186839d14310f04b06b8048625c90f67397646c62cfeb2e",
  "hero_checked": "pass"
 }

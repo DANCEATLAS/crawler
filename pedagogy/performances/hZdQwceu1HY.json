@@ -1,0 +1,71 @@
+{
+ "youtube_id": "hZdQwceu1HY",
+ "slug": "branle-france",
+ "dance": "Branle",
+ "kind": "performance",
+ "analysed_at": "2026-12-17T18:42:19Z",
+ "url": "https://www.youtube.com/watch?v=hZdQwceu1HY",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "A spacious, bright studio or hall with a smooth floor and white/grey walls.",
+  "dancers": "A mixed group of ten dancers, five men and five women.",
+  "formation_and_space": "The dancers start in a line at the side and enter to form a large circle, holding hands and moving around the circle.",
+  "posture": "Upright torso, relaxed knees, weight shifting with steps.",
+  "footwork": "Stepping sideways along the circle, alternating steps with small hops or springs on the beat.",
+  "arms_and_hands": "Dancers hold hands in a circle, arms relaxed and swaying slightly with the steps.",
+  "hips_and_torso": "Torso remains upright and stable with gentle vertical movement from stepping.",
+  "partnering": "Holding hands in a circle; brief partner turns and lifts.",
+  "levels_jumps_turns": "Small jumps and hops while traveling in a circle; partners perform a jump/lift maneuver.",
+  "costume_and_props": "Historical-style clothing: women in long dresses with bodices in various colors (orange, blue, purple, green, pink); men in white shirts, breeches, and stockings with shoes. No props.",
+  "cannot_infer": "Exact foot placement and weight transfer cannot be determined precisely due to long skirts and camera distance.",
+  "music_heard": {
+   "instruments": [
+    "flute",
+    "percussion"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 10,
+    "end_s": 20,
+    "what": "Dancers join hands in a circle and step sideways together while traveling clockwise."
+   },
+   {
+    "start_s": 44,
+    "end_s": 46,
+    "what": "Couples briefly break from the circle to lift their partners into the air."
+   },
+   {
+    "start_s": 121,
+    "end_s": 123,
+    "what": "Couples perform a synchronized jump lift while holding partners."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-17T18:53:35Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A Renaissance-style group circle dance with historical steps and costumes.",
+    "why": "The video depicts a group circle dance with side-stepping, matching the historical description of a Branle, despite the addition of modern-style partner lifts.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

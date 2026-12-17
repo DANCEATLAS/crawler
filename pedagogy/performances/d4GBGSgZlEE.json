@@ -1,0 +1,61 @@
+{
+ "youtube_id": "d4GBGSgZlEE",
+ "slug": "valse-a-deux-temps",
+ "dance": "Valse à deux temps",
+ "kind": "performance",
+ "analysed_at": "2026-12-17T18:44:58Z",
+ "url": "https://www.youtube.com/watch?v=d4GBGSgZlEE",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "A large indoor wooden dance studio with a maroon curtain background.",
+  "dancers": "One couple, consisting of one man and one woman.",
+  "formation_and_space": "Closed couple formation traveling across the wooden floor in a circular path of travel.",
+  "posture": "Upright torso with slight leaning and facing variations, knees soft, weight shifting between feet.",
+  "footwork": "Stepping and turning movements synchronized with the music, involving alternating steps and pivots.",
+  "arms_and_hands": "Closed ballroom dance hold, with one hand joined and the other arm around the partner's waist/shoulder.",
+  "hips_and_torso": "Torso rotates as a unit with the couple's turns; hips follow the stepping and turning motion.",
+  "partnering": "Closed dance frame with continuous physical contact and partner rotation.",
+  "levels_jumps_turns": "Continuous rotational turns moving across the floor at a single standing level.",
+  "costume_and_props": "The man wears a dark button-down shirt and dark trousers. The woman wears a white top, a blue skirt, and white shoes. No props are used.",
+  "cannot_infer": "Precise foot-to-floor weight transfer details are obscured by distance and low resolution.",
+  "music_heard": {
+   "instruments": [
+    "strings",
+    "piano"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "triple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 14,
+    "what": "Continuous rotational waltz steps in closed ballroom hold, traveling in a circle across the floor"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-17T18:57:12Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A couple performing a 19th-century ballroom waltz in closed hold.",
+    "why": "The title explicitly references the Cellarius version, a historical authority on the Valse à deux temps, and the description matches the ballroom context.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

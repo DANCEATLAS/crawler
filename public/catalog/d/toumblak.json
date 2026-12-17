@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "toumblak",
  "name": "Toumblak",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GP"
@@ -14,9 +14,9 @@
   "country_code": "GP",
   "region": "Caribbean",
   "era": "Colonial/slavery-era origins; living tradition",
-  "tagline": "Joyful gwoka rhythm of love, fertility and celebration.",
-  "profile": "Toumblak is among the best-known of the seven gwoka rhythms, a lively, festive rhythm associated with love, fertility, joy and the earth, generating sensual, undulating hip movements and suggestive postures. A faster, accelerated variant is called toumblak chire. Played on the ka drums (two boula plus make soloist) with chacha and responsorial Creole song, it is danced in the lawonn circle during lewoz gatherings and is often compared to African fertility dances such as the kalenda (Wikipedia: Gwo ka; Comite du Tourisme des Iles de Guadeloupe).",
-  "insight": "Toumblak is frequently described as the most famous and widespread gwoka rhythm, embodying celebration and courtship amid the hardship of enslaved life.",
+  "tagline": "The joyful gwoka rhythm of love, fertility, and the undulating belly dance.",
+  "profile": "Toumblak is one of the seven fundamental rhythms of the Gwoka tradition in Guadeloupe, characterized by its fast tempo and association with love and fertility. It is performed within a circular gathering known as a lawonn, where a soloist dancer interacts directly with the makè (lead drummer). The dance is distinguished by its sensual, undulating hip movements and is often described as a form of belly dance. Historically rooted in the 17th-century plantation era, it remains a living expression of resistance and joy, recently recognized by UNESCO as part of the Intangible Cultural Heritage of Humanity.",
+  "insight": "While other gwoka rhythms like Lewoz signal war, Toumblak is the pulse of life, a fast 2-beat rhythm used to celebrate fertility and courtship in the lawonn circle.",
   "aliases": [
    "Toumblack",
    "Tumblak",
@@ -28,17 +28,59 @@
    "Graj",
    "Kalenda"
   ],
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Gwo_ka",
+  "wikidata_qid": "Q2915789",
   "publish_gate": "publish",
   "updated_at": "2026-06-08",
   "sources": [
    "https://en.wikipedia.org/wiki/Gwo_ka",
-   "https://www.guadeloupe-islands.com/7-rhythms-of-gwo-ka/"
+   "https://www.guadeloupe-islands.com/7-rhythms-of-gwo-ka/",
+   "https://www.wikidata.org/wiki/Q2915789",
+   "https://fr.wikipedia.org/wiki/Gwoka",
+   "https://es.wikipedia.org/wiki/Gwoka"
   ],
   "unesco": true,
   "_is_sacred": false,
   "lat": 16.25,
   "lng": -61.58,
+  "flag_emoji": "🇬🇵",
+  "family": "folk-circle",
   "hero_video_youtube_id": "L-M5sguFcTc",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-17T17:14:00Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Toumblak emerged in the 17th century within the plantation society of Guadeloupe, born from the creolization of West African musical traditions and the harsh realities of the transatlantic slave trade. As one of the seven core rhythms of Gwoka, it served as a vital tool for communication and emotional release when the Code Noir restricted the movements and expressions of enslaved people. While rhythms like the Lewoz were associated with war and incantations, Toumblak was dedicated to the themes of love, fertility, and the celebration of life. It is fundamentally a participatory art form, traditionally held during fortnightly Saturday gatherings near plantations, known as léwôz, or during the carnival season.\n\nThe performance takes place within a 'lawonn' (circle) formed by the community. At the heart of this circle, the music is driven by at least two types of 'ka' drums: the boula, which maintains the steady central rhythm, and the makè (or markeur), a smaller, higher-pitched drum that improvises in direct response to the dancer's movements. The dancer enters the circle to engage in a rhythmic dialogue with the makè player, who must 'mark' every step and gesture with specific drum phrases. This interaction creates a spontaneous, improvisational performance where the music and body are inseparable.\n\nTechnically, Toumblak is a fast, two-beat rhythm. The dance is characterized by its focus on the torso and hips, often described in historical and contemporary accounts as a 'belly dance' or fertility dance. It involves undulating movements and suggestive postures that contrast with the more rigid or work-oriented movements of other Gwoka styles like the Graj (agricultural work) or Padjanbèl (cane cutting). The atmosphere of a Toumblak performance is festive and bright, often accompanied by responsorial singing where a soloist leads and the 'lawonn' responds in a guttural, nasal, or sometimes smooth vocal style.\n\nIn the modern era, Toumblak has transitioned from the rural plantation setting to urban stages and international recognition. The 1980s saw a formalization of the genre through the works of Gérard Lockel and the creation of the Festival de Gwoka Sentann. Despite these modern adaptations, which sometimes include electric bass and congas, the fundamental seven rhythms—including the vibrant Toumblak—remain the bedrock of Guadeloupean identity. In 2014, this tradition was inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity, ensuring that the 'Dance of Life' continues to be practiced by new generations in both its traditional and modernized forms.",
+  "album_candidates": [
+   {
+    "title": "Message Ka",
+    "artist": "William Flessel",
+    "source": "https://en.wikipedia.org/wiki/Gwo_ka",
+    "verified": false
+   },
+   {
+    "title": "Traité de Gwoka modên",
+    "artist": "Gérard Lockel",
+    "source": "https://en.wikipedia.org/wiki/Gwo_ka",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Balafon_Jamie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/80/Balafon_Jamie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 690,
+    "height": 1038,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Jamie Price / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABalafon_Jamie.jpg",
+    "description": "And more love."
+   }
+  ],
+  "tier": "content_ready",
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_weak",
   "hero_qc": {
    "verdict": "pass",
@@ -52,6 +94,242 @@
    "calinda"
   ]
  },
- "fingerprint": "58c2a816a6aeb9f3",
- "updated": "2026-11-21"
+ "profile": {
+  "sections": {
+   "origins_and_history": "Toumblak originated in the 17th century during the transatlantic slave trade in Guadeloupe. It developed as a creolized form of West African traditions, specifically from the Guinea Gulf and Congo regions. When drums were banned by the Code Noir, enslaved people used vocal techniques like bouladjèl to maintain these rhythms. Toumblak was historically performed at léwôz gatherings on Saturday nights near sugar cane, coffee, and banana plantations.",
+   "how_it_is_danced": "The dance is an improvisation of the moment performed inside a circle called a lawonn. A dancer enters the center to engage in a duel or dialogue with the makè drummer. The movement is characterized by undulating hip and belly movements, reflecting its status as a fertility dance. The makè must follow the dancer's steps precisely, creating a physical-musical synchronization.",
+   "music_and_instruments": "The music relies on the ka (drum) family. At least two boula drums play the basic 2-beat rhythm at a fast tempo, while one makè (markeur) soloist improvises. Supporting instruments include the chacha (a calabash shaker) and ti-bwa (wooden sticks played on the side of the drum). The singing follows a call-and-response pattern between a soloist and the audience.",
+   "costume_and_setting": "Traditionally performed outdoors in rural settings during léwôz or kout’tanbou gatherings. The setting is defined by the lawonn (the circle of spectators and participants). While historical costumes were the everyday clothes of agricultural workers, modern performances may feature traditional Creole dress or contemporary attire, depending on whether it is a participatory léwôz or a presentational stage performance.",
+   "occasions_and_meaning": "Toumblak is performed for joy, love, and fertility. It is a staple of léwôz events, carnival, and cultural manifestations throughout the year. It represents resilience and the 'Dance of Life,' serving as a counterpoint to the hardships of plantation labor. It is also occasionally present in funeral rites, such as the 'véyé' (wake).",
+   "notable_figures": "Key figures in the preservation and modernization of the rhythm include Marcel Lollia (known as Vélo), Gérard Lockel (who formalized 'gwoka modèn'), and William Flessel. Traditional masters associated with the léwôz tradition include Antoine Sopta and François Mauléon (Carnot).",
+   "regional_variants": "A faster, more intense version is known as Toumblak chire. While the core seven rhythms are consistent across Guadeloupe, the North Basse-Terre region (Sainte Rose, Lamentin) is noted for its strong adherence to the swaré léwôz tradition.",
+   "lineage": "Toumblak is a primary rhythm of the Gwoka family. It shares historical roots with other Caribbean traditions like the Martinican bèlè, Cuban rumba, and Puerto Rican bomba. It is considered a sibling to the Kaladja rhythm, which also deals with themes of love but at a slower tempo."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Enter the lawonn (circle) and establish eye contact with the makè drummer.",
+    "Initiate a 2-beat rhythmic step to match the boula drums.",
+    "Execute undulating movements of the hips and torso (belly dance style).",
+    "Perform improvisational gestures or footwork 'phrases' for the makè to mimic.",
+    "Exit the circle to allow the next dancer to enter."
+   ],
+   "rhythm": "2-beat, fast tempo",
+   "formation": "Lawonn (circle) with a central soloist",
+   "level_notes": "Requires high physical coordination between the torso and feet, and the ability to improvise in response to live drumming."
+  },
+  "claims": [
+   {
+    "text": "Toumblak is a rhythm associated with love and fertility.",
+    "source": "https://en.wikipedia.org/wiki/Gwo_ka"
+   },
+   {
+    "text": "The rhythm is characterized as a fast 2-beat pattern.",
+    "source": "https://fr.wikipedia.org/wiki/Gwoka"
+   },
+   {
+    "text": "The dance involves a dialogue between the dancer and the lead drummer.",
+    "source": "https://fr.wikipedia.org/wiki/Gwoka"
+   },
+   {
+    "text": "Gwoka was recognized by UNESCO in 2014.",
+    "source": "https://en.wikipedia.org/wiki/Gwo_ka"
+   },
+   {
+    "text": "The music is played on drums made from recycled meat kegs.",
+    "source": "https://en.wikipedia.org/wiki/Gwo_ka"
+   },
+   {
+    "text": "The dance is performed within a circle called a lawonn.",
+    "source": "https://fr.wikipedia.org/wiki/Gwoka"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Balafon Jamie.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Balafon_Jamie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/80/Balafon_Jamie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 690,
+    "height": 1038,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Jamie Price",
+    "description": "And more love.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABalafon_Jamie.jpg",
+    "attribution": "Jamie Price / Wikimedia Commons / CC BY 2.0"
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "Fast",
+   "meter": "2/4",
+   "rhythm_pattern": "Repetitive 2-beat foundation with syncopated improvisations on the weak times.",
+   "instruments": [
+    "Boula (large drum)",
+    "Makè (lead drum)",
+    "Chacha (calabash shaker)",
+    "Ti-bwa (wooden sticks)"
+   ],
+   "vocal_style": "Responsorial (call and response), guttural, nasal, and rough.",
+   "musical_form": "Repetitive base with soloist improvisation.",
+   "mood_keywords": [
+    "joyful",
+    "festive",
+    "sensual",
+    "energetic"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Message Ka",
+     "artist": "William Flessel"
+    }
+   ],
+   "sound_description": "A driving, fast-paced 2-beat drum rhythm characterized by the deep, steady pulse of the boula and the sharp, conversational snapping of the makè, accompanied by gritty call-and-response vocals."
+  },
+  "movement_profile": {
+   "posture": "Flexible torso with a focus on the center of gravity in the hips.",
+   "footwork": "Improvisational steps that dictate the rhythm for the lead drummer.",
+   "arms_and_hands": "Used for balance and expressive gestures during the 'belly dance' undulations.",
+   "hips_and_torso": "Undulating, sensual movements; frequently described as a belly dance.",
+   "formation_and_space": "Soloist in the center of a community circle (lawonn).",
+   "partnering": "Dialogue between the dancer and the makè drummer.",
+   "tempo_feel": "Fast and energetic.",
+   "signature_moves": [
+    {
+     "name": "Belly undulation",
+     "description": "Fluid, wave-like movements of the abdominal muscles and hips."
+    }
+   ],
+   "levels_and_jumps": "Primarily grounded with occasional level changes to emphasize the hip work.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Avoid rigid posture; the dance requires 'instinct' and 'resilience' in movement."
+  },
+  "episode_brief": {
+   "title_hook": "The Pulse of Fertility",
+   "logline": "Discover Toumblak, the vibrant heart of Guadeloupean Gwoka, where the drum must follow the dancer's every move in a celebration of love.",
+   "beats": [
+    "A nighttime léwôz gathering in rural Basse-Terre, the air thick with the sound of the boula.",
+    "The construction of a 'ka' from a recycled meat keg and goat skin.",
+    "A dancer enters the lawonn, her hips beginning the signature Toumblak undulation.",
+    "Close-up on the makè drummer's hands as they 'mark' a sudden foot stomp from the dancer.",
+    "The community joining in the responsorial chant, building the energy to a 'Toumblak chire' peak.",
+    "A transition to a modern stage where electric bass meets the traditional ka."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Basics",
+     "goal": "Find the 2-beat pulse",
+     "drills": [
+      "Step-touch on the 1 and 2",
+      "Isolating the hips in a circular motion",
+      "Coordinating the chacha shake with the step"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "The Undulation",
+     "drills": [
+      "Vertical torso waves",
+      "Combining hip circles with the 2-beat step",
+      "Varying the speed of the undulation"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "The Drummer Dialogue",
+     "drills": [
+      "Improvising a 4-count 'phrase' for a partner to clap back",
+      "Executing a 'break' or stop that the drummer must catch",
+      "Sustaining energy in a high-tempo Toumblak chire"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "The lawonn circle",
+    "Goat skin tensioned with ropes",
+    "Undulating silhouettes against firelight or stage lights"
+   ],
+   "instructor_persona": "A seasoned 'maître-ka' who emphasizes that the dance is 'instinct' and 'resistance.'",
+   "music_cue": "Start with a solo boula rhythm, then layer in the chacha and the first guttural vocal call."
+  },
+  "connections": [
+   {
+    "name": "Kaladja",
+    "relation": "sibling",
+    "note": "Both deal with love themes, but Kaladja is slower (2-beat)."
+   },
+   {
+    "name": "Lewoz",
+    "relation": "sibling",
+    "note": "A 2-beat rhythm of war, contrasting with Toumblak's focus on fertility."
+   },
+   {
+    "name": "Bèlè",
+    "relation": "variant",
+    "note": "Martinican cousin of the Gwoka tradition."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Focus on upper body undulations and arm gestures while seated.",
+    "standing_version": "Gentle hip swaying with hand support on a chair.",
+    "tempo_and_range": "Reduce tempo significantly; focus on fluid rather than percussive movement.",
+    "counts": "Simple 1-2 march.",
+    "avoid": [
+     "Rapid hip snapping",
+     "Deep knee bends",
+     "Fast pivots"
+    ]
+   },
+   "children": {
+    "game_version": "A 'follow the leader' game where the 'drummer' must clap whenever the 'dancer' jumps.",
+    "duration_minutes": "15",
+    "counts": "1-2, 1-2",
+    "avoid": [
+     "Overly suggestive movements",
+     "Complex syncopation"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-17T17:14:00Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
+   }
+  ]
+ },
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 4,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/toumblak.json"
+ },
+ "fingerprint": "e286bf36d7aae251",
+ "updated": "2026-12-17"
 }

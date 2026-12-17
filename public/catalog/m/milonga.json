@@ -5,8 +5,8 @@
  "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 3,
-  "one_witness": 15,
+  "held": 4,
+  "one_witness": 14,
   "missing": 11
  },
  "a_first_piece_could_be_asked_for": false,
@@ -84,7 +84,7 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
      "step": "forward and backward step",
@@ -103,10 +103,23 @@
      "counts": "1-2-3-4",
      "teacher": "Danceflow",
      "lesson": "E5HjwTNI3cI"
+    },
+    {
+     "step": "square step",
+     "counts": "1-2-3-4",
+     "teacher": "MIRIAM LEONARDO Tango",
+     "lesson": "xldJEOsmUCg"
+    },
+    {
+     "step": "syncopation",
+     "counts": "quick-quick-slow",
+     "teacher": "MIRIAM LEONARDO Tango",
+     "lesson": "xldJEOsmUCg"
     }
    ],
    "witnesses": [
-    "the teacher Danceflow, in a filmed lesson"
+    "the teacher Danceflow, in a filmed lesson",
+    "the teacher MIRIAM LEONARDO Tango, in a filmed lesson"
    ]
   },
   "beat_grids": {
@@ -263,6 +276,10 @@
     {
      "call": "change your weight",
      "teachers": 1
+    },
+    {
+     "call": "quick, quick, slow",
+     "teachers": 1
     }
    ],
    "witnesses": [
@@ -291,5 +308,5 @@
   "the_tradition_is_named": "Argentina, South America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-17"
 }

@@ -2,7 +2,7 @@
  "slug": "milonga",
  "name": "Milonga",
  "pack_version": "e2",
- "built_at": "2026-12-16T22:32:06Z",
+ "built_at": "2026-12-17T19:25:49Z",
  "researched_at": "2026-12-03T12:28:44Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -283,7 +283,7 @@
       "Drill: Walking to the 2/4 beat in a straight line"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -328,7 +328,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "dangerous sudden moves like boleos that collide with neighboring couples in a crowded ronda"
+      "dangerous sudden moves like boleos that collide with neighboring couples in a crowded ronda",
+      "Teachers of this dance warn against: dancing milonga too high",
+      "Teachers of this dance warn against: putting toes together instead of keeping them open"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -433,7 +435,7 @@
       "Drill: Navigating counter-clockwise traffic safely"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -477,7 +479,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "dangerous sudden moves like boleos that collide with neighboring couples in a crowded ronda"
+      "dangerous sudden moves like boleos that collide with neighboring couples in a crowded ronda",
+      "Teachers of this dance warn against: dancing milonga too high",
+      "Teachers of this dance warn against: putting toes together instead of keeping them open"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -582,7 +586,7 @@
       "Drill: Milonga con traspié double-step weight shifts"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -626,7 +630,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "dangerous sudden moves like boleos that collide with neighboring couples in a crowded ronda"
+      "dangerous sudden moves like boleos that collide with neighboring couples in a crowded ronda",
+      "Teachers of this dance warn against: dancing milonga too high",
+      "Teachers of this dance warn against: putting toes together instead of keeping them open"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -804,22 +810,31 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3-4 / 1-2-3",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
    "views used by most teachers: front, back, side",
-   "tempo progression: slow → full"
+   "tempo progression: slow → full",
+   "repetitions per step: about 2"
   ],
   "cues": [
    "change your weight",
-   "change the angle"
+   "change the angle",
+   "side step front front side",
+   "quick quick slow",
+   "knees together heels together"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "dancing milonga too high",
+   "putting toes together instead of keeping them open"
+  ],
   "segment_order": [
    "intro",
+   "context",
    "breakdown",
+   "slow_practice",
    "music_practice"
   ],
   "steps_as_taught": [
@@ -837,6 +852,16 @@
     "name": "square with turning",
     "counts": "1-2-3-4",
     "description": "Square exercise incorporating turns"
+   },
+   {
+    "name": "square step",
+    "counts": "1-2-3-4",
+    "description": "a basic step with a resolution"
+   },
+   {
+    "name": "syncopation",
+    "counts": "quick-quick-slow",
+    "description": "a rhythmic variation used to spice up the dance"
    }
   ]
  },
@@ -859,6 +884,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "461c29a810962d801bb0fd62209706828c0b8c853456e6a599fdde127e12fa95",
+ "input_fingerprint": "f91eb17666784ff436d7a8dfe14c7417476a0df54ef572c51945f8cab9384322",
  "hero_checked": "pass"
 }

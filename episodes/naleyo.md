@@ -1,8 +1,8 @@
 # Naleyo — episode pack
 
-*Status: draft · built 2026-12-16 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; notable figures; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An authoritative Karamajong cultural practitioner guiding students through athletic jumping mechanics, community etiquette, and respectful partner interaction.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Leaping for Love in Karamoja
 NARRATION: This is Naleyo. Traditional.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (VhswIOq9mBM)
 ON SCREEN: Title card: Naleyo · Uganda · Traditional
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: The dance is performed in two parallel lines with women in one line a
 NARRATION: Dancers face each other across the divide and execute energetic, high vertical jumps.
 NARRATION: In this setting, women actively choose their male dancing partners as the two lines interact.
 NARRATION: Watch for High courtship leap.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (VhswIOq9mBM)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Two opposing linear ranks positioned facing each other in an open communal space.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -307,7 +307,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Men wear traditional attire including a headdress made of animal skin, an animal hide skirt, and a beaded belt. Women dress in an animal hide skirt and beaded necklaces. The dance is held outdoors during the post-harvest period in North Eastern Uganda.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'VhswIOq9mBM', 'checked_by_vision_model': True, 'title': 'NALEYO & EKAARO by Ndere Troupe- Traditional dance from KARAMOJA'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Close-ups of beadwork shifting against animal hides during vertical leaps., Slow-motion side profiles of dancers airborne against the savannah horizon., Opposing line geometry showing women and men locked in direct eye contact.
@@ -317,9 +317,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 68 tutorial(s) of the african-diaspora family studied · videos studied: 68
+Source: 71 tutorial(s) of the african-diaspora family studied · videos studied: 71
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: 1-2-3; rock step; have fun; bend your knees; side step; long long and low; flick the wrist; connect underneath the wrist; marcacin 1; marcacin 2; 1-2-3-4; 1-2-3-5-6-7-8
+Cues: rock step; 1-2-3; have fun; bend your knees; 1-2-3-4; triple step; y cierra; y uno dos tres cuatro cinco seis siete ocho; side step; breathe when you need to; make it bigger with more hands; corrida
 
 Sources (2): https://en.wikipedia.org/wiki/Naleyo; https://www.wikidata.org/wiki/Q124339531

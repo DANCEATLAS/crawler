@@ -79,6 +79,19 @@
   "publish_gate": "publish",
   "movie_ready": true,
   "tradition_status": "living",
+  "tutorials": [
+   {
+    "youtube_id": "kmqmdx3QT-U",
+    "title": "How to Do Bone Breaking & Flexing | Street Dance",
+    "channel": "Howcast",
+    "level": "general",
+    "pos": 0,
+    "neg": 1,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "salsa",
    "charleston",
@@ -305,13 +318,9 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
@@ -322,6 +331,7 @@
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "rhythm": "lesson",
    "study_video": "lesson"
   }
@@ -376,9 +386,18 @@
    ],
    "steps": [
     {
-     "name": "Dead Arm Bone Break",
-     "counts": "5-6-7-8",
-     "description": "Place left hand on right elbow and slowly bend arm down"
+     "name": "Dead arm",
+     "counts": "1-2-3-4",
+     "description": "standing still, feet apart; left hand on right elbow, right arm bent and pulled down, then arm is pulled back and around",
+     "t": "1:28",
+     "seconds": 88
+    },
+    {
+     "name": "Single-jointed bone break",
+     "counts": "1-2-3-4",
+     "description": "standing still, feet apart; hands interlocked, middle fingers touching, arms pulled up and then slowly pulled back",
+     "t": "2:19",
+     "seconds": 139
     }
    ],
    "cues": [
@@ -427,6 +446,18 @@
      "verification": "model_candidate"
     }
    ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 19,
+    "to_s": 499,
+    "asked_on": "2026-12-17",
+    "checked_by_a_person": false
+   },
    "seen": {
     "from_s": 0,
     "to_s": 480,
@@ -443,6 +474,6 @@
   "polished": false,
   "file": "episodes/flexing.json"
  },
- "fingerprint": "5f1755d560633e5c",
- "updated": "2026-12-16"
+ "fingerprint": "a502b767e1ff94db",
+ "updated": "2026-12-17"
 }

@@ -1,0 +1,163 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex Baroque arm styling"
+        ],
+        "counts": "1-2-3-4 hop!",
+        "duration_minutes": "15",
+        "game_version": "Play a freeze-hop game stopping instantly when the 8-bar phrase ends."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "Hopping",
+          "Rapid directional turns"
+        ],
+        "counts": "1, 2, 1, 2",
+        "seated_version": "Perform rhythmic foot taps and light heel lifts in duple count while seated.",
+        "standing_version": "Perform low gentle knees bends and step-touches in place without jumping.",
+        "tempo_and_range": "Reduce tempo by 20% and keep steps low to the floor."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Held naturally at side height or joined in circle formations.",
+      "difficulty": "intermediate",
+      "footwork": "Crisp hopping steps (pas de rigaudon) performed primarily in place without drifting.",
+      "formation_and_space": "Circle or double-line partner formations dancing within localized boundaries.",
+      "hips_and_torso": "Stable torso supporting quick leg action and vertical rebounds.",
+      "levels_and_jumps": "Frequent low vertical springs and light hopping rebounds.",
+      "partnering": "Couples facing or dancing within circle groupings.",
+      "posture": "Upright, light, and buoyant posture suited for continuous elevation and quick foot placement.",
+      "signature_moves": [
+        {
+          "description": "A rapid hopping step executed virtually in place to mark phrase endings.",
+          "name": "Pas de rigaudon"
+        }
+      ],
+      "tempo_feel": "Brisk, springy, and driving.",
+      "what_to_avoid": "Avoid heavy, flat-footed landings or sprawling spatial travel."
+    },
+    "music_profile": {
+      "instruments": [
+        "Harpsichord",
+        "Violin",
+        "Baroque orchestra",
+        "Folk voice",
+        "Organ"
+      ],
+      "meter": "2/2, 2/4, or alla breve",
+      "mood_keywords": [
+        "sprightly",
+        "lively",
+        "festive",
+        "cheerful",
+        "galant"
+      ],
+      "musical_form": "Regular eight-measure phrases, often binary A-B or repeating couplets.",
+      "reference_recordings": [
+        {
+          "artist": "Jean-Philippe Rameau",
+          "title": "Rigaudon de Dardanus"
+        },
+        {
+          "artist": "Henry Purcell",
+          "title": "Riggadoon in C major (Z. 653)"
+        }
+      ],
+      "rhythm_pattern": "Quarter-note anacrusis followed by brisk quarter- and eighth-note hopping pulses.",
+      "sound_description": "Bright, quick duple-time music opening on an upbeat, characterized by driving quarter and eighth notes structured in balanced eight-bar phrases.",
+      "tempo_bpm": "110-130",
+      "vocal_style": "Clear, rhythmic folk singing or vocal calling for social dancing."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Begin with a light quarter-note pickup step (anacrusis) on the upbeat.",
+        "Execute hopping or spring steps (pas de rigaudon) keeping the feet tight and controlled.",
+        "Maintain step patterns in place without excessive forward or backward drift.",
+        "Finish movement phrases crisply at the end of eight-bar musical sections."
+      ],
+      "formation": "Circle formation or couples facing.",
+      "level_notes": "Beginners focus on maintaining steady duple bounce rhythm and crisp eight-bar phrase timing.",
+      "rhythm": "Lively duple metre (2/2, 2/4, or alla breve) with a quarter-note pickup."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "8c99da48a0a6d3197a684971f52481b2c41f79af501eb8a36a8c1c4747a4e668",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact foot angles and weight transfers required for traditional regional variants of the pas de rigaudon? Evidence needed: High-speed multi-angle video recordings of regional traditional dancers in Dauphiné."
+    ]
+  },
+  "id": "atlas:rigaudon-france",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Rigaudon",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "c8142ba7b5bdfd01",
+      "next_evidence": "High-speed multi-angle video recordings of regional traditional dancers in Dauphiné.",
+      "question": "What are the exact foot angles and weight transfers required for traditional regional variants of the pas de rigaudon?",
+      "source": "https://fr.wikipedia.org/wiki/Rigaudon",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure correct technical instruction for interactive motion-tracking software."
+    }
+  ],
+  "research_file": "research_results/rigaudon-france.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "rigaudon-france",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Rigaudon",
+    "https://www.wikidata.org/wiki/Q383845",
+    "https://fr.wikipedia.org/wiki/Rigaudon",
+    "https://es.wikipedia.org/wiki/Rigodón",
+    "https://de.wikipedia.org/wiki/Rigaudon",
+    "https://it.wikipedia.org/wiki/Rigaudon",
+    "https://archive.org/details/birch_122up",
+    "https://archive.org/details/birch_023up"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

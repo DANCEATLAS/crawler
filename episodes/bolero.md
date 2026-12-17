@@ -1,6 +1,6 @@
 # Bolero — episode pack
 
-*Status: draft · built 2026-12-16 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed)
 
@@ -121,7 +121,7 @@ NARRATION: Step 1: Step on the left foot on the second beat of the measure
 NARRATION: Step 2: Transfer weight to the standing foot while executing a gentle lateral Cuban hip movement
 NARRATION: Footwork from the sources: Three steps across four beats, stepping on beat two for traditional bolero-son or beat one for American rhythm
 NARRATION: Drill: Weight shift on standing foot
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -192,7 +192,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Step on the left foot on the second beat of the measure
 NARRATION: Step 2: Transfer weight to the standing foot while executing a gentle lateral Cuban hip movement
 NARRATION: Drill: Cuban hip isolation drill
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -265,7 +265,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Transfer weight to the standing foot while executing a gentle lateral Cuban hip movement
 NARRATION: Step 2: Take remaining steps in accordance with the 4/4 or 2/4 meter without foot-flicks
 NARRATION: Drill: Open embrace basic turn
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -334,9 +334,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: uno dos abro tres punta cuatro; izquierdo adelante regreso al centro tres al centro; arrastro
+Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full; repetitions per step: about 2
+Cues: uno dos abro tres punta cuatro; izquierdo adelante regreso al centro tres al centro; arrastro; un dos tres cuatro; cinco seis siete ocho
 
 Sources (9): https://en.wikipedia.org/wiki/Bolero; https://www.wikidata.org/wiki/Q15830404; https://es.wikipedia.org/wiki/Bolero; https://fr.wikipedia.org/wiki/Boléro_cubain; https://pt.wikipedia.org/wiki/Bolero; https://de.wikipedia.org/wiki/Bolero_(Musikstil); https://ich.unesco.org/en/RL/01990; https://archive.org/details/dancesongsofnati00marz

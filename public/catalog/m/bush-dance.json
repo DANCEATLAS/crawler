@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 6,
-  "missing": 23
+  "one_witness": 5,
+  "missing": 24
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -31,7 +31,7 @@
   },
   "described": {
    "state": "one witness",
-   "value": "Bush dance music is driven by the melodic interplay of fiddle, accordion, concertina, or tin whistle over the rhythmic strumming of guitar or banjo, grounded by bush bass and percussive rattle from the lagerphone. The tunes comprise traditional Irish and British dance melodies played in reel, jig, march, waltz, or hornpipe meters.",
+   "value": "A lively folk sound driven by fiddles, accordions, acoustic string instruments, and bush percussion like the lagerphone, playing traditional British and Irish dance tunes with optional electric bass amplification.",
    "witnesses": [
     "the dance's research"
    ]
@@ -43,7 +43,7 @@
   },
   "meter": {
    "state": "one witness",
-   "value": "Reel, jig, march, waltz, and hornpipe meters",
+   "value": "Reel, Jig, March, Waltz, Hornpipe",
    "witnesses": [
     "the dance's research"
    ]
@@ -71,16 +71,17 @@
     "Fiddle",
     "Piano",
     "Piano accordion",
-    "Melodeon",
-    "Concertina (English and Anglo)",
+    "Melodeon accordion",
+    "English concertina",
+    "Anglo concertina",
     "Tin whistle",
     "Bush bass",
     "Guitar",
     "Banjo",
-    "Percussion",
     "Lagerphone",
-    "Electric guitar",
-    "Electric bass guitar"
+    "Percussion",
+    "Electric bass guitar",
+    "Electric guitar"
    ],
    "witnesses": [
     "the dance's research"
@@ -102,11 +103,7 @@
  },
  "form": {
   "form": {
-   "state": "one witness",
-   "value": "Traditional UK and Irish folk dance tunes arranged for bush band",
-   "witnesses": [
-    "the dance's research"
-   ]
+   "state": "missing"
   },
   "length": {
    "state": "missing"
@@ -156,5 +153,5 @@
   "the_tradition_is_named": "Australia, Oceania",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-08"
+ "updated": "2026-12-17"
 }

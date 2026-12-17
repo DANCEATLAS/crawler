@@ -1,6 +1,6 @@
 # Dappankuthu — episode pack
 
-*Status: draft · built 2026-12-16 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed); licensed reference footage
 
@@ -342,10 +342,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 5-6-7-8
 Demonstration: views used by most teachers: mirror, front; tempo progression: slow → full; repetitions per step: about 4
-Cues: fold it in front; fold it to your side; take it back; jump in your left foot; bounce on your right leg; one two three four; bounce up; forward back
+Cues: fold it in front; fold it to your side; take it back; jump in your left foot; bounce on your right leg; one two three four; bounce up; forward back; 5-6-7-go; 1-2-and; clap
 Common mistakes the studied teachers name: going down to the floor incorrectly; not keeping feet wide open
 
 Sources (2): https://en.wikipedia.org/wiki/Dappankuthu; https://www.wikidata.org/wiki/Q5221793

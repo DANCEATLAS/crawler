@@ -2,7 +2,7 @@
  "slug": "polka-mazurka",
  "name": "polka-mazurka",
  "pack_version": "e2",
- "built_at": "2026-12-16T22:32:06Z",
+ "built_at": "2026-12-17T19:25:49Z",
  "researched_at": "2026-11-06T17:53:29Z",
  "qc_score": 9.1,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is polka-mazurka. 19th century."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (wG2zg9YeAJk)",
      "Title card: polka-mazurka · Austria · 19th century"
     ],
     "music": "theme (30 s)"
@@ -108,7 +108,7 @@
      "Watch for Polka-Mazurka Step."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (wG2zg9YeAJk)",
      "Captions name each signature move as it appears",
      "Formation: Couples dance in rotation or straight lines."
     ],
@@ -700,7 +700,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "wG2zg9YeAJk",
+   "checked_by_vision_model": true,
+   "title": "Transylvania Dance Group Kitchener | Polka-Mazurka, Fliege mit mir in die Heimat"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -746,8 +750,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "44 tutorial(s) of the ballroom-partner family studied",
-  "videos_studied": 44,
+  "source": "48 tutorial(s) of the ballroom-partner family studied",
+  "videos_studied": 48,
   "counting": "1-2-3, 2-2-3 (three counts a bar)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -759,15 +763,15 @@
    "side close side",
    "slow slow quick quick",
    "1 2 3",
-   "side",
-   "triple step",
    "side step",
-   "side together side",
+   "side",
    "1-2-3",
-   "man starts with right foot forward",
-   "lady starts with left foot back",
-   "one beat per step",
-   "five six seven and"
+   "side together side",
+   "triple step",
+   "heel heel ball ball flat",
+   "side together",
+   "gentlemen left lady right",
+   "step point step point"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -775,7 +779,6 @@
    "context",
    "full_demo",
    "breakdown",
-   "follow_along",
    "recap",
    "music_practice"
   ],
@@ -785,7 +788,6 @@
   "tempo (bpm)",
   "instruments",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "posture, arms and hands",
@@ -802,6 +804,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "fa0deffcb53fa6871b9834b51c21636da1c1c7df61c0587a273d2e89ecc7757c",
- "hero_checked": null
+ "input_fingerprint": "894455462bd3e37e74f2a3c87d473dc600d78e2cf1546e415934e6be58567f38",
+ "hero_checked": "pass"
 }

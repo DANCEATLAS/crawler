@@ -1,6 +1,6 @@
 # Xibelani — episode pack
 
-*Status: draft · built 2026-12-01 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; signature moves; two or more connections
 
@@ -130,8 +130,7 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: moving shoulders or upper body instead of keeping it still
-NARRATION: Teachers of this dance warn against: boxing or trying to fight someone with arms
+NARRATION: Teachers of this dance warn against: moving shoulders or upper body like boxing or trying to fight someone
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -195,8 +194,7 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: moving shoulders or upper body instead of keeping it still
-NARRATION: Teachers of this dance warn against: boxing or trying to fight someone with arms
+NARRATION: Teachers of this dance warn against: moving shoulders or upper body like boxing or trying to fight someone
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -260,8 +258,7 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: moving shoulders or upper body instead of keeping it still
-NARRATION: Teachers of this dance warn against: boxing or trying to fight someone with arms
+NARRATION: Teachers of this dance warn against: moving shoulders or upper body like boxing or trying to fight someone
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -306,7 +303,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2-3-4
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 4
-Cues: make sure that you are wearing comfortable shoes; stand properly; don't do that
-Common mistakes the studied teachers name: moving shoulders or upper body instead of keeping it still; boxing or trying to fight someone with arms
+Cues: make sure that you are standing properly; don't do that; one two three four
+Common mistakes the studied teachers name: moving shoulders or upper body like boxing or trying to fight someone
 
 Sources (2): https://en.wikipedia.org/wiki/Xibelani_dance; https://www.wikidata.org/wiki/Q8044343

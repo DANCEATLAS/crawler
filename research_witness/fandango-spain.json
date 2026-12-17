@@ -1,0 +1,198 @@
+{
+ "slug": "fandango-spain",
+ "version": 4,
+ "fingerprint": "d8b8b45eed5777af",
+ "asked_at": "2026-12-17T19:28:56Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Fandango",
+   "kind": "encyclopedia",
+   "chars": 9992
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Fandango_(baile)",
+   "kind": "encyclopedia",
+   "chars": 7316
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Fandango",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Fandango",
+   "kind": "encyclopedia",
+   "chars": 5516
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Fandango",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://ich.unesco.org/en/Art18/00502",
+   "kind": "register",
+   "chars": 1527
+  },
+  {
+   "url": "https://archive.org/details/elfandangobailes00unse_0",
+   "kind": "book",
+   "chars": 3666
+  },
+  {
+   "url": "https://archive.org/details/elfandangobailes00unse",
+   "kind": "book",
+   "chars": 3794
+  },
+  {
+   "url": "https://archive.org/details/hartley00535538",
+   "kind": "book",
+   "chars": 3234
+  },
+  {
+   "url": "http://www.centrodedocumentacionmusicaldeandalucia.es/opencms/documentacion/revistas/articulos-mos/el-fandango-en-malaga-del-cante-bailado-al-cante-desgarrado.html",
+   "kind": "study",
+   "chars": 802,
+   "index": "doaj",
+   "title": "El fandango en Málaga: del cante bailado al cante desgarrado"
+  },
+  {
+   "url": "https://hal.parisnanterre.fr/hal-04681826v1",
+   "kind": "study",
+   "chars": 1377,
+   "index": "hal",
+   "title": "Danses, musiques et (trans)nationalismes / Dance, Music and (Trans)nationalisms"
+  },
+  {
+   "url": "http://www.centrodedocumentacionmusicaldeandalucia.es/ojs/index.php/mos/article/view/228",
+   "kind": "study",
+   "chars": 779,
+   "index": "doaj",
+   "title": "El fandango en la dramaturgia musical tonadillesca: el gesto en su contexto"
+  },
+  {
+   "url": "https://hal.science/hal-02892757v1",
+   "kind": "study",
+   "chars": 1627,
+   "index": "hal",
+   "title": "Bernard Herrmann et Alfred Hitchcock"
+  },
+  {
+   "url": "http://www.centrodedocumentacionmusicaldeandalucia.es/ojs/index.php/mos/article/view/210",
+   "kind": "study",
+   "chars": 2139,
+   "index": "doaj",
+   "title": "Aspectos Musicales del Joropo de Venezuela y Colombia"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The earliest fandango melody is found in the anonymous 'Libro de diferentes cifras de guitarra' from 1705.",
+   "stands_on": "https://en.wikipedia.org/wiki/Fandango",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Fandango_(baile)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El primer ejemplo de fandango registrado en escritura musical data de 1705. Se recoge en una tablatura manuscrita anónima guardada en la Biblioteca Nacional de Madrid, \"Libro de diferentes cifras de guitarra\"."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was condemned by the Church in the 17th century as a godless dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Fandango",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Fandango is typically performed in triple meter with guitars and castanets.",
+   "stands_on": "https://en.wikipedia.org/wiki/Fandango",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Fandango_(baile)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Ejecutado por una pareja de movimiento vivo, tiene compás ternario y versos octosílabos, y el frecuente empleo de guitarra y castañuelas marca un estrecho parentesco con la jota."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Fandango Caiçara was recognized as a Brazilian cultural heritage in 2011.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Fandango",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The fandango is a fundamental palo of flamenco.",
+   "stands_on": "https://es.wikipedia.org/wiki/Fandango_(baile)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In the Philippines, the fandango is used in devotional dances.",
+   "stands_on": "https://en.wikipedia.org/wiki/Fandango",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 2,
+  "otherwise": 0,
+  "part": 2,
+  "no": 1,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://pt.wikipedia.org/wiki/Fandango",
+   "quote": "No século XVIII o fandango na região foi proibido, conforme Ordenanças Reais e petição da Igreja Católica, onde ambas consideravam a prática um ato atentatório aos bons costumes por permitir bebidas alcoólicas e danças.",
+   "why": "the two readers differed"
+  },
+  {
+   "statement": 3,
+   "source": "https://ich.unesco.org/en/Art18/00502",
+   "quote": "Fandango's Living Museum \"BR\" 2011 Register of Good Safeguarding Practices",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://en.wikipedia.org/wiki/Fandango",
+   "quote": "The fandangos grandes (big fandangos) are normally danced by couples, which start out slowly with gradually increasing tempo. Many varieties are derived from this one. The fandanguillos (little fandangos) are livelier, more festive derivati",
+   "why": "no"
+  },
+  {
+   "statement": 5,
+   "source": "https://es.wikipedia.org/wiki/Fandango_(baile)",
+   "quote": "Al igual que en las provincias americanas, también fue ampliamente adaptado e interpretado en Filipinas.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 9,
+  "hal": 3,
+  "eric": 0
+ }
+}

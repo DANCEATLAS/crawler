@@ -32,6 +32,27 @@
    "said_otherwise": 0,
    "said_to_anyone": 0,
    "on": "2026-12-16"
+  },
+  {
+   "start": 600,
+   "end": 1200,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 4,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not show any partner work or floor exercises.",
+   "made_for": "Seniors and Beginners",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "said elsewhere",
+    "said to anyone",
+    "invented"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-17"
   }
  ],
  "moves": [
@@ -56,10 +77,54 @@
    "reader": "gemini-3.5-flash-lite",
    "checker": "gemini-3.1-flash-lite",
    "stretch": 0
+  },
+  {
+   "t": "12:58",
+   "who": "",
+   "kind": "about_them",
+   "says": "The teacher encourages the learners by sharing that there are only four moves in each dance.",
+   "cue": "There's just four moves",
+   "case": "These learners are beginners.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "13:17",
+   "who": "",
+   "kind": "about_them",
+   "says": "The teacher celebrates their progress by telling them they are twenty-five percent done.",
+   "cue": "25% done",
+   "case": "These learners are beginners who may need encouragement.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "15:06",
+   "who": "",
+   "kind": "safety",
+   "says": "The teacher warns them to be careful when turning to avoid twisting their knee.",
+   "cue": "Be careful when you turn",
+   "case": "These learners are seniors who need to protect their joints.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "16:22",
+   "who": "",
+   "kind": "their_choice",
+   "says": "The teacher offers an alternative option to skip the turn if they don't like it and just do four grapevines instead.",
+   "cue": "If you don't like that turn, just do four grapevines",
+   "case": "These learners can choose to modify steps if they prefer.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
   }
  ],
  "tries": {},
- "read_to": 600,
+ "read_to": 1200,
  "speakers": [],
  "people_of_the_craft": [],
  "made_for": "Seniors and Beginners"

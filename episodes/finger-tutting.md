@@ -1,6 +1,6 @@
 # Finger Tutting — episode pack
 
-*Status: draft · built 2026-12-16 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
 
@@ -80,7 +80,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. The Box: Create a square shape using the index fingers and thumbs of both hands.
 NARRATION: The Staircase: Stack fingers horizontally one above the other in a stepped pattern.
-NARRATION: Count it: 1-2-3-4.
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -109,7 +109,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4. The meter is 4/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Sharp, percussive hits with occasional glitchy or rapid subdivisions..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -123,7 +123,7 @@ NARRATION: Drill: Thumb-to-thumb connection
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: The Pivot: Rotate one hand 90 degrees while keeping a finger joint connected to the other hand.
@@ -131,7 +131,7 @@ NARRATION: Step 4: Finger Isolation: Lift or fold one finger at a time while kee
 NARRATION: Drill: Index-to-index connection
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -152,7 +152,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Inherently performed seated; excellent for fine motor skill maintenance. · For children: Shadow puppets: create shapes and have others guess the object. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 100 bpm
@@ -183,7 +183,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4. The meter is 4/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Sharp, percussive hits with occasional glitchy or rapid subdivisions..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -197,7 +197,7 @@ NARRATION: Drill: The 'Finger Walk' across a flat palm
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: The Pivot: Rotate one hand 90 degrees while keeping a finger joint connected to the other hand.
@@ -208,7 +208,7 @@ NARRATION: Drill: Folding individual fingers while keeping others extended
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -229,7 +229,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Inherently performed seated; excellent for fine motor skill maintenance. · For children: Shadow puppets: create shapes and have others guess the object. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Small, localized space directly in front of the dancer's body.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 100 bpm
@@ -260,7 +260,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4. The meter is 4/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Sharp, percussive hits with occasional glitchy or rapid subdivisions..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -274,7 +274,7 @@ NARRATION: Drill: Transitioning from a box to a staircase
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The King Tut Box: Creating a perfect square using the thumbs and index fingers.
@@ -283,7 +283,7 @@ NARRATION: Drill: The 'Mirror' drill (both hands mimicking each other)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -304,7 +304,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Inherently performed seated; excellent for fine motor skill maintenance. · For children: Shadow puppets: create shapes and have others guess the object. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Small, localized space directly in front of the dancer's body.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 100 bpm
@@ -344,9 +344,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 4 tutorial(s) of this dance studied · videos studied: 4
-Counting: 1-2-3-4
+Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, overhead; tempo progression: slow → full; repetitions per step: about 4
-Cues: make an l; close the box; make a little heart; make these two touch at the top; start rotating your finger gesture on beat; take things slow; make it nice make it neat; make sure you keep your thumbs connected
+Cues: make an l; close the box; make a little heart; make these two touch at the top; make it nice make it neat; make sure you keep your thumbs connected; start rotating your finger gesture on beat; take things slow
 Common mistakes the studied teachers name: trying to do finger tutting with tense or stiff hands; tech vomit
 
 Sources (2): https://en.wikipedia.org/wiki/Finger-tutting; https://www.wikidata.org/wiki/Q25041058

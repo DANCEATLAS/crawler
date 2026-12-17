@@ -1,6 +1,6 @@
 # Huayno — episode pack
 
-*Status: draft · built 2026-12-14 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
 
@@ -81,7 +81,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Wayñukuy: The man offers his right arm or places a handkerchief on the woman's shoulder to invite her.
 NARRATION: Paseo: The couple walks together around the dance area to establish the space.
-NARRATION: Count it: 1-2 / 1-2-3-4.
+NARRATION: Count it: 1-2-3-4-5-hey.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -110,7 +110,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2 / 1-2-3-4. The meter is 2/4.
+NARRATION: Count: 1-2-3-4-5-hey. The meter is 2/4.
 NARRATION: Rhythm pattern: One stressed beat followed by two short beats (quarter note, two eighth notes)..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -125,7 +125,7 @@ NARRATION: Drill: Clap the long-short-short rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2 / 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4-5-hey · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Zapateo: Agile and vigorous stamping of the feet in time with the 2/4 rhythm.
@@ -133,7 +133,7 @@ NARRATION: Step 4: Shoulder Brush: Partners face each other and turn, lightly to
 NARRATION: Drill: March in place to the stressed first beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2 / 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4-5-hey · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -152,7 +152,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 2/4 rhythm using hand-clapping on the lap and gentle heel-tapping. · For children: A 'follow the leader' game using the handkerchief invitation and the 'paseo' walk. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2 / 1-2-3-4.
+NARRATION: Count-in: 1-2-3-4-5-hey.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 100 bpm
@@ -183,7 +183,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2 / 1-2-3-4. The meter is 2/4.
+NARRATION: Count: 1-2-3-4-5-hey. The meter is 2/4.
 NARRATION: Rhythm pattern: One stressed beat followed by two short beats (quarter note, two eighth notes)..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -196,7 +196,7 @@ NARRATION: Drill: Perform the wayñukuy arm offer
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2 / 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4-5-hey · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Zapateo: Vigorous rhythmic stamping of the feet against the ground.
@@ -205,7 +205,7 @@ NARRATION: Drill: Execute low-impact rhythmic stamping
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2 / 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4-5-hey · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -224,7 +224,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 2/4 rhythm using hand-clapping on the lap and gentle heel-tapping. · For children: A 'follow the leader' game using the handkerchief invitation and the 'paseo' walk. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2 / 1-2-3-4.
+NARRATION: Count-in: 1-2-3-4-5-hey.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Independent couples; often involves a promenade (paseo) followed by dancing in place or in a circle.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 100 bpm
@@ -255,7 +255,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2 / 1-2-3-4. The meter is 2/4.
+NARRATION: Count: 1-2-3-4-5-hey. The meter is 2/4.
 NARRATION: Rhythm pattern: One stressed beat followed by two short beats (quarter note, two eighth notes)..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -269,7 +269,7 @@ NARRATION: Drill: Increase stamping speed for the fuga section
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2 / 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4-5-hey · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Zapateo: Vigorous rhythmic stamping of the feet against the ground.
@@ -278,7 +278,7 @@ NARRATION: Drill: Maintain roguish facial expressions while dancing
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2 / 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4-5-hey · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -297,7 +297,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 2/4 rhythm using hand-clapping on the lap and gentle heel-tapping. · For children: A 'follow the leader' game using the handkerchief invitation and the 'paseo' walk. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2 / 1-2-3-4.
+NARRATION: Count-in: 1-2-3-4-5-hey.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Independent couples; often involves a promenade (paseo) followed by dancing in place or in a circle.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 100 bpm
@@ -336,9 +336,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 1-2 / 1-2-3-4
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 1-2-3-4-5-hey
 Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: marchas marchas marchas; un dos un dos; adelante atrs
+Cues: adelante atrs; piso me elevo; derecho izquierdo; marchas marchas marchas; un dos un dos
 
 Sources (6): https://en.wikipedia.org/wiki/Huayno; https://www.wikidata.org/wiki/Q2307786; https://es.wikipedia.org/wiki/Huayno; https://fr.wikipedia.org/wiki/Huayno; https://pt.wikipedia.org/wiki/Huaino; https://de.wikipedia.org/wiki/Huayno

@@ -2,7 +2,7 @@
  "slug": "polka",
  "name": "Polka",
  "pack_version": "e2",
- "built_at": "2026-12-16T22:32:06Z",
+ "built_at": "2026-12-17T19:25:49Z",
  "researched_at": "2026-12-10T01:04:48Z",
  "qc_score": 9.65,
  "status": "complete",
@@ -319,7 +319,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Avoid large, sweeping steps; the polka requires compact, precise footwork to maintain speed and avoid colliding with other couples."
+      "Avoid large, sweeping steps; the polka requires compact, precise footwork to maintain speed and avoid colliding with other couples.",
+      "Teachers of this dance warn against: zigzagging instead of staying in a straight line",
+      "Teachers of this dance warn against: blurring the lines of which triple has the turn"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -469,7 +471,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Avoid large, sweeping steps; the polka requires compact, precise footwork to maintain speed and avoid colliding with other couples."
+      "Avoid large, sweeping steps; the polka requires compact, precise footwork to maintain speed and avoid colliding with other couples.",
+      "Teachers of this dance warn against: zigzagging instead of staying in a straight line",
+      "Teachers of this dance warn against: blurring the lines of which triple has the turn"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -617,7 +621,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Avoid large, sweeping steps; the polka requires compact, precise footwork to maintain speed and avoid colliding with other couples."
+      "Avoid large, sweeping steps; the polka requires compact, precise footwork to maintain speed and avoid colliding with other couples.",
+      "Teachers of this dance warn against: zigzagging instead of staying in a straight line",
+      "Teachers of this dance warn against: blurring the lines of which triple has the turn"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -827,31 +833,45 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front",
+   "views used by most teachers: front, side",
    "tempo progression: slow → full"
   ],
   "cues": [
    "right foot left foot right foot",
-   "1 2 3"
+   "1 2 3",
+   "triple step",
+   "start and finish",
+   "yes and no"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "zigzagging instead of staying in a straight line",
+   "blurring the lines of which triple has the turn"
+  ],
   "segment_order": [
    "intro",
+   "full_demo",
    "context",
    "breakdown",
    "follow_along",
-   "recap"
+   "layering",
+   "recap",
+   "slow_practice"
   ],
   "steps_as_taught": [
    {
     "name": "Basic Polka Step",
     "counts": "1 2 3",
     "description": "Three steps with a hop"
+   },
+   {
+    "name": "Triple Step",
+    "counts": "1-and-2",
+    "description": "Three quick steps moving side to side in a straight line"
    }
   ]
  },
@@ -869,6 +889,6 @@
  "claims_verified": 6,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "c4ef7ea5f4cbc56751ccc24135d3c03f775f91d6b1580c9e04ab4cce0589b075",
+ "input_fingerprint": "d54f69097c9fd36dbfa01758043830edafd0c484503ee2c98d5d002ca9a77d52",
  "hero_checked": "pass"
 }

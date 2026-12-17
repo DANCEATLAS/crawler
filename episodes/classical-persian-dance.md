@@ -1,6 +1,6 @@
 # Classical Persian Dance — episode pack
 
-*Status: draft · built 2026-12-16 · judge 9.3 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 9.3 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; signature moves; notable figures; teaching steps written out
 
@@ -98,7 +98,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4.
+NARRATION: Count: 1-2-3.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -108,17 +108,17 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Footwork from the sources: Delicate footwork influenced by ballet principles introduced in 1928
 NARRATION: Drill: Upright spine alignment holding an imaginary jeweled aigrette headpiece
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Drill: Slow walking balance drill focusing on silent toe-heel weight transfers
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
@@ -131,15 +131,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Heavy or stomping footwork, which contradicts the core aesthetic of lightness
-NARRATION: Teachers of this dance warn against: صادقانه بالا بردن دست بدون شکست مچ
-NARRATION: Teachers of this dance warn against: صاف آوردن دست بالا
+NARRATION: Teachers of this dance warn against: moving hands in the same line
+NARRATION: Teachers of this dance warn against: not keeping the chest facing forward
+NARRATION: Teachers of this dance warn against: keeping the shoulder up while moving the hands
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform seated in an upright chair, maintaining regal head carriage and performing gentle stepping motions with toes on the floor. · For children: 'The Royal Messenger': Dancers move across the room as lightly as feathers without making a sound to deliver a jewel to the Shah.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform seated in an upright chair, maintaining regal head carriage and performing gentle stepping motions with toes on the floor. · For children: 'The Royal Messenger': Dancers move across the room as lightly as feathers without making a sound to deliver a jewel to the Shah. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -168,7 +169,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4.
+NARRATION: Count: 1-2-3.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -177,17 +178,17 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Drill: Light stepping drills maintaining elevated posture across small spaces
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Drill: Directional changes maintaining lightness and upper-body stillness
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 NEEDS: signature moves
 
 ### 6. Put it together (120 s) · `combine`
@@ -200,15 +201,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Heavy or stomping footwork, which contradicts the core aesthetic of lightness
-NARRATION: Teachers of this dance warn against: صادقانه بالا بردن دست بدون شکست مچ
-NARRATION: Teachers of this dance warn against: صاف آوردن دست بالا
+NARRATION: Teachers of this dance warn against: moving hands in the same line
+NARRATION: Teachers of this dance warn against: not keeping the chest facing forward
+NARRATION: Teachers of this dance warn against: keeping the shoulder up while moving the hands
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform seated in an upright chair, maintaining regal head carriage and performing gentle stepping motions with toes on the floor. · For children: 'The Royal Messenger': Dancers move across the room as lightly as feathers without making a sound to deliver a jewel to the Shah.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform seated in an upright chair, maintaining regal head carriage and performing gentle stepping motions with toes on the floor. · For children: 'The Royal Messenger': Dancers move across the room as lightly as feathers without making a sound to deliver a jewel to the Shah. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo or concert stage presentation
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -236,7 +238,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4.
+NARRATION: Count: 1-2-3.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -245,17 +247,17 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Drill: Choreographic phrase matching a slow melodic line
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Drill: Stage entry and bow reflecting historical court decorum
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 NEEDS: signature moves
 
 ### 6. Put it together (120 s) · `combine`
@@ -268,15 +270,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Heavy or stomping footwork, which contradicts the core aesthetic of lightness
-NARRATION: Teachers of this dance warn against: صادقانه بالا بردن دست بدون شکست مچ
-NARRATION: Teachers of this dance warn against: صاف آوردن دست بالا
+NARRATION: Teachers of this dance warn against: moving hands in the same line
+NARRATION: Teachers of this dance warn against: not keeping the chest facing forward
+NARRATION: Teachers of this dance warn against: keeping the shoulder up while moving the hands
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform seated in an upright chair, maintaining regal head carriage and performing gentle stepping motions with toes on the floor. · For children: 'The Royal Messenger': Dancers move across the room as lightly as feathers without making a sound to deliver a jewel to the Shah.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform seated in an upright chair, maintaining regal head carriage and performing gentle stepping motions with toes on the floor. · For children: 'The Royal Messenger': Dancers move across the room as lightly as feathers without making a sound to deliver a jewel to the Shah. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo or concert stage presentation
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -313,10 +316,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 1-2-3-4
-Demonstration: views used by most teachers: front, side; tempo progression: slow → full
-Cues: say the count before the move; name the body part, then the direction; one correction at a time
-Common mistakes the studied teachers name: صادقانه بالا بردن دست بدون شکست مچ; صاف آوردن دست بالا
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 1-2-3
+Demonstration: views used by most teachers: front, mirror, side; tempo progression: slow → full; repetitions per step: about 8
+Cues: start with three needle moves to the side; take a big step with the opposite leg; twist your wrist from up to down; bring down the upper hand; brush up the other hand from your hip; try to kick your shoulders forward and backward
+Common mistakes the studied teachers name: moving hands in the same line; not keeping the chest facing forward; keeping the shoulder up while moving the hands; صادقانه بالا بردن دست بدون شکست مچ; صاف آوردن دست بالا
 
 Sources (2): https://en.wikipedia.org/wiki/Classical_Persian_dance; https://www.wikidata.org/wiki/Q6199945

@@ -5,15 +5,19 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 9,
-  "missing": 20
+  "held": 2,
+  "one_witness": 10,
+  "missing": 17
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "held",
+   "value": "Chaconne",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "a work's own title"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -125,7 +129,22 @@
  },
  "canon": {
   "songs": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Chaconne in D minor",
+     "by": null,
+     "year": null,
+     "wikidata": "Q5066120",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
   },
   "performers": {
    "state": "missing"
@@ -134,7 +153,19 @@
    "state": "missing"
   },
   "recordings": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "title": "Partita no. 2 in D minor, BWV 1004: V. Ciaccona",
+     "performer": "Johann Sebastian Bach",
+     "musicbrainz": "964975b6-98e1-442d-9831-2e416e2d944e",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found"
+   ]
   },
   "free_recordings": {
    "state": "missing",
@@ -167,5 +198,5 @@
   "the_tradition_is_named": "Spain, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }

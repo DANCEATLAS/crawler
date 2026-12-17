@@ -1,6 +1,6 @@
 # Irish dance — episode pack
 
-*Status: draft · built 2026-12-02 · judge 10.0 · 7/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 10.0 · 7/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
@@ -340,7 +340,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-and
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full
 Cues: right foot point; switch point; touch the floor with our big toe; push off your back foot

@@ -1,6 +1,6 @@
 # Tambor (dance) — episode pack
 
-*Status: withheld-chapters · built 2026-12-16 · judge 8.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-17 · judge 8.7 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the origins & history section; the occasions & meaning section; the how-it-is-danced section; signature moves; the music & instruments section; the costume & setting section; notable figures; lineage; two or more connections
 
@@ -97,9 +97,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 68 tutorial(s) of the african-diaspora family studied · videos studied: 68
+Source: 71 tutorial(s) of the african-diaspora family studied · videos studied: 71
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: 1-2-3; rock step; have fun; bend your knees; side step; long long and low; flick the wrist; connect underneath the wrist; marcacin 1; marcacin 2; 1-2-3-4; 1-2-3-5-6-7-8
+Cues: rock step; 1-2-3; have fun; bend your knees; 1-2-3-4; triple step; y cierra; y uno dos tres cuatro cinco seis siete ocho; side step; breathe when you need to; make it bigger with more hands; corrida
 
 Sources (2): https://en.wikipedia.org/wiki/Tambor_(dance); https://www.wikidata.org/wiki/Q7681054

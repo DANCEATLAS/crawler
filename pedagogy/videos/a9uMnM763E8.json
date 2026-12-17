@@ -1,0 +1,157 @@
+{
+ "youtube_id": "a9uMnM763E8",
+ "slug": "kecak-bali-indonesia",
+ "dance": "Kecak",
+ "title": "Belajar Tari Kecak: Memadukan Suara Cak 3",
+ "channel": "Ketut Suardina",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-17T18:11:56Z",
+ "url": "https://www.youtube.com/watch?v=a9uMnM763E8",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher demonstrates vocal percussion techniques clearly, breaking down three types of 'cak 3' patterns individually before combining them. He uses on-screen text labels and split-screen layouts to demonstrate how the vocal parts layer together.",
+  "language": "Indonesian",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:26",
+    "segment": "intro",
+    "note": "Teacher greets with 'Om Swastyastu' and introduces the lesson on combining three types of Cak 3 vocal sounds."
+   },
+   {
+    "t": "1:01",
+    "segment": "breakdown",
+    "note": "Demonstrates 'Cak 3.1' (Cak 3 polos)."
+   },
+   {
+    "t": "1:41",
+    "segment": "breakdown",
+    "note": "Demonstrates 'Cak 3.2' (Cak 3 sangsih)."
+   },
+   {
+    "t": "2:20",
+    "segment": "breakdown",
+    "note": "Demonstrates 'Cak 3.3' (Cak 3 selon)."
+   },
+   {
+    "t": "3:00",
+    "segment": "layering",
+    "note": "Combines Cak 3 polos and Cak 3 sangsih using a split-screen layout."
+   },
+   {
+    "t": "3:45",
+    "segment": "layering",
+    "note": "Combines all three Cak 3 sounds using a three-way split screen."
+   }
+  ],
+  "counting_scheme": "silang / interlocking vocal rhythms",
+  "cues": [
+   "Silakan disimak dengan baik"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Cak 3 Polos",
+    "counts": "interlocking vocal",
+    "description": "First variation of the Cak 3 vocal pattern."
+   },
+   {
+    "name": "Cak 3 Sangsih",
+    "counts": "interlocking vocal",
+    "description": "Second variation of the Cak 3 vocal pattern."
+   },
+   {
+    "name": "Cak 3 Selon",
+    "counts": "interlocking vocal",
+    "description": "Third variation of the Cak 3 vocal pattern."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Breaking down each vocal pattern individually before combining them",
+    "Using split-screen video to show how multiple vocal parts layer together"
+   ],
+   "what_hinders": [
+    "Lack of physical dance movement demonstration"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:32",
+    "text": "dalam kesempatan ini saya akan mencoba memadukan tiga jenis suara kecak"
+   },
+   {
+    "t": "2:52",
+    "text": "berikutnya adalah penggabungan antara cak tiga polos dan cak tiga sangsih"
+   },
+   {
+    "t": "3:32",
+    "text": "yang terakhir penggabungan antara cak tiga polos, cak tiga sangsih dan cak tiga selon"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 27,
+    "end_s": 45,
+    "topic": "teaching",
+    "observation": "Teacher speaks directly to camera with traditional headwear, greeting and explaining the lesson plan.",
+    "viewpoint": "front, unknown",
+    "cannot_infer": "audio-visual synchronization",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 300,
+    "end_s": 330,
+    "topic": "movement",
+    "observation": "Split screen shows two recordings of the teacher demonstrating two different vocal parts simultaneously.",
+    "viewpoint": "front, unknown",
+    "cannot_infer": "exact acoustic mixing",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Uses multi-screen video editing to demonstrate how multiple interlocking vocal parts fit together harmoniously."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-17T18:35:53Z",
+  "window": {
+   "start_s": 41,
+   "end_s": 521,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4",
+    "steps": [],
+    "pattern": "The teacher teaches three distinct rhythmic vocal patterns, then demonstrates how to combine them.",
+    "cannot_tell": "The feet are not shown in the video, only the upper body and hand gestures.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts"
+ }
+}

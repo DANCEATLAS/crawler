@@ -38,14 +38,21 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Kumi_Odori",
   "wikidata_qid": "Q2656133",
   "unesco": true,
-  "hero_video_youtube_id": "FAyYAv3fAQU",
+  "hero_video_youtube_id": "qcbesojdlBQ",
   "video_stack": [
    {
-    "youtube_id": "FAyYAv3fAQU",
+    "youtube_id": "qcbesojdlBQ",
     "role": "hero",
-    "title": "The Path of Kumiodori - A Monkey Lured Him To Stage, It Taught Him To Love Dance // Viddsee.com",
-    "channel": "Viddsee",
-    "hd": true
+    "title": "組踊が世界文化遺産Kumiodori  Intangible　Cultural Heritage",
+    "channel": "沖縄タイムス公式動画チャンネル",
+    "hd": false
+   },
+   {
+    "youtube_id": "rCU214Bb1Ik",
+    "role": "rendition",
+    "title": "組踊「二童敵討」②鶴松、亀千代と母親の別れ　The Kumiodori Nidou Tekiuchi",
+    "channel": "沖縄タイムス公式動画チャンネル",
+    "hd": false
    }
   ],
   "tier": "content_ready",
@@ -85,11 +92,13 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-16T20:59:07Z",
-   "soft_fail": []
+   "verdict": "pass",
+   "checked_at": "2026-12-17T17:41:24Z",
+   "soft_fail": [
+    "hd"
+   ]
   },
   "related_slugs": [
    "noh",
@@ -337,37 +346,66 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "qcbesojdlBQ",
+   "url": "https://www.youtube.com/watch?v=qcbesojdlBQ",
+   "analysed_on": "2026-12-17",
+   "observation": {
+    "setting": "indoor stage with a traditional golden screen backdrop and wooden flooring, with musicians seated on a red-carpeted tiered platform on the right side",
+    "dancers": "group of male and female dancers performing in character roles, including solo and small ensemble sections",
+    "formation_and_space": "linear procession moving across the stage, single file lines, and pairs facing each other",
+    "posture": "upright torso with soft knees and grounded weight, maintaining a theatrical posture",
+    "footwork": "measured, gliding steps and purposeful walking in rhythm with the music, foot lifts cannot be clearly distinguished due to long garments",
+    "arms_and_hands": "arms held slightly away from the body with graceful wrist and hand movements; holding props such as folding fans, sticks, and bundle packs on backs",
+    "hips_and_torso": "minimal torso movement, maintaining a mostly steady center while upper body gestures",
+    "partnering": "none; dancers move in coordination without physical contact between partners",
+    "levels_jumps_turns": "standing level throughout, subtle pivots and turns without jumps or floor work",
+    "costume_and_props": "traditional layered kimonos and robes in various colors and patterns (dark blue, patterned brocades, light yellow), straw hats (some decorated with ornaments), head coverings, dark split-toe socks (tabi), folding fans, long wooden staffs, and cloth bundles tied to backs",
+    "cannot_infer": "exact footwork details under long robes and low resolution of lower legs",
+    "music_heard": {
+     "instruments": [
+      "sanshin",
+      "fue (flute)",
+      "koto",
+      "taiko drum",
+      "kokyu"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    }
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 6,
+  "gaps": 5,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/kumi-odori-japan.json"
  },
- "fingerprint": "b6e2a4f60613130f",
- "updated": "2026-12-16"
+ "fingerprint": "7195f1bf7e5001ba",
+ "updated": "2026-12-17"
 }

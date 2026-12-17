@@ -143,5 +143,63 @@
   ],
   "distinctive_method": "Detailed anatomical posture guidance combined with precise prop handling rules for traditional fan and kimono etiquette."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-17T18:36:11Z",
+  "window": {
+   "start_s": 12,
+   "end_s": 492,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:32",
+      "name": "Seiza",
+      "counts": "",
+      "feet": "kneeling on the floor, sitting on heels",
+      "body": "upright posture, facing forward"
+     },
+     {
+      "t": "0:56",
+      "name": "Ojigi",
+      "counts": "",
+      "feet": "kneeling on the floor",
+      "body": "hands placed on the floor in a triangle shape, bowing forward"
+     },
+     {
+      "t": "2:12",
+      "name": "Opening the fan",
+      "counts": "",
+      "feet": "kneeling on the floor",
+      "body": "right thumb pushes the fan open while left hand pulls the bottom part"
+     },
+     {
+      "t": "4:13",
+      "name": "Stowing the fan",
+      "counts": "",
+      "feet": "kneeling on the floor",
+      "body": "fan is inserted between the layers of the obi"
+     },
+     {
+      "t": "6:20",
+      "name": "Standing up",
+      "counts": "",
+      "feet": "from kneeling, toes curl under, then standing up",
+      "body": "upright posture"
+     }
+    ],
+    "pattern": "The dance begins with a bow, followed by the handling of the fan, and concludes with standing up.",
+    "cannot_tell": "The speed of the movements is slow and deliberate, and the language is Japanese.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts"
+ }
 }

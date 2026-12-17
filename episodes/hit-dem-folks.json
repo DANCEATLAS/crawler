@@ -2,7 +2,7 @@
  "slug": "hit-dem-folks",
  "name": "Hit Dem Folks",
  "pack_version": "e2",
- "built_at": "2026-12-16T22:32:05Z",
+ "built_at": "2026-12-17T19:25:48Z",
  "researched_at": "2026-12-03T12:08:53Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -320,9 +320,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
+      "Teachers of this dance warn against: bringing the leg up too far to the side resembling an a shape",
       "Teachers of this dance warn against: doing the hit in the wrong part of the music",
-      "Teachers of this dance warn against: being too lazy to try the move",
-      "Teachers of this dance warn against: doing it without a bounce"
+      "Teachers of this dance warn against: being too lazy to try the move"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -472,9 +472,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
+      "Teachers of this dance warn against: bringing the leg up too far to the side resembling an a shape",
       "Teachers of this dance warn against: doing the hit in the wrong part of the music",
-      "Teachers of this dance warn against: being too lazy to try the move",
-      "Teachers of this dance warn against: doing it without a bounce"
+      "Teachers of this dance warn against: being too lazy to try the move"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -622,9 +622,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
+      "Teachers of this dance warn against: bringing the leg up too far to the side resembling an a shape",
       "Teachers of this dance warn against: doing the hit in the wrong part of the music",
-      "Teachers of this dance warn against: being too lazy to try the move",
-      "Teachers of this dance warn against: doing it without a bounce"
+      "Teachers of this dance warn against: being too lazy to try the move"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -770,6 +770,8 @@
    "tempo progression: slow → full"
   ],
   "cues": [
+   "tree pose",
+   "flex",
    "hit dem folks",
    "slam that mother down",
    "pay attention to how i'm knocking my head",
@@ -779,16 +781,14 @@
    "in",
    "hit",
    "cross",
-   "pull",
-   "tree pose",
-   "flex"
+   "pull"
   ],
   "common_mistakes": [
+   "bringing the leg up too far to the side resembling an a shape",
    "doing the hit in the wrong part of the music",
    "being too lazy to try the move",
    "doing it without a bounce",
-   "having your arm too close in your face",
-   "bringing the leg up too far to the side resembling an a shape"
+   "having your arm too close in your face"
   ],
   "segment_order": [
    "intro",
@@ -798,6 +798,21 @@
    "recap"
   ],
   "steps_as_taught": [
+   {
+    "name": "Tree pose leg lift",
+    "counts": "",
+    "description": "Lift leg up like climbing stairs"
+   },
+   {
+    "name": "Flex arm",
+    "counts": "",
+    "description": "Flex the opposite arm of the lifted leg"
+   },
+   {
+    "name": "Chest/body hit",
+    "counts": "",
+    "description": "Hand on chest or lower down taking a bow"
+   },
    {
     "name": "Hit Dem Folks",
     "counts": "1-2",
@@ -828,21 +843,6 @@
     "name": "Hit Dem Folks",
     "counts": "1-2-3 and 4 5-6-7 and 8",
     "description": "Cross arms twice, pull up and hit with leg lift"
-   },
-   {
-    "name": "Tree pose leg lift",
-    "counts": "",
-    "description": "Lift leg up like climbing stairs"
-   },
-   {
-    "name": "Flex arm",
-    "counts": "",
-    "description": "Flex the opposite arm of the lifted leg"
-   },
-   {
-    "name": "Chest/body hit",
-    "counts": "",
-    "description": "Hand on chest or lower down taking a bow"
    }
   ]
  },
@@ -861,6 +861,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "95bef38142268ea4895f0ff8690a659e81ec183d5f67cc26d423b039ca692295",
+ "input_fingerprint": "fbdc127820587982991f7666a8a4643a56fadb0628017a2423d447fb19a81ebd",
  "hero_checked": "pass"
 }

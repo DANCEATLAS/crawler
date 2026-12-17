@@ -37,13 +37,13 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Duranguense",
   "wikidata_qid": "Q907799",
   "unesco": false,
-  "hero_video_youtube_id": "1NN75WsbB-0",
+  "hero_video_youtube_id": "zqNNxhWv3Ls",
   "video_stack": [
    {
-    "youtube_id": "1NN75WsbB-0",
+    "youtube_id": "zqNNxhWv3Ls",
     "role": "hero",
-    "title": "PASITO DURANGUENSE | SU HISTORIA 2022",
-    "channel": "Nexus Project",
+    "title": "Destiny bailando  duranguense",
+    "channel": "Angel Orea",
     "hd": true
    }
   ],
@@ -73,13 +73,11 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-16T20:59:24Z",
-   "soft_fail": [
-    "camera_ok"
-   ]
+   "verdict": "pass",
+   "checked_at": "2026-12-17T17:43:10Z",
+   "soft_fail": []
   },
   "tutorials": [
    {
@@ -311,36 +309,19 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 14,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    }
   ],
   "via": {
    "footwork_counts": "lesson",
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
    "signature_moves": "lesson",
    "lesson_plan": "lesson",
    "study_video": "lesson"
@@ -704,15 +685,72 @@
    }
   }
  ],
+ "performances": [
+  {
+   "youtube_id": "zqNNxhWv3Ls",
+   "url": "https://www.youtube.com/watch?v=zqNNxhWv3Ls",
+   "analysed_on": "2026-12-17",
+   "observation": {
+    "setting": "Indoors in a party hall or restaurant with tables, seated guests, and colored floor lighting.",
+    "dancers": "Three children: two boys flanking a younger girl, mixed group.",
+    "formation_and_space": "Standing in a line side-by-side facing forward, occasionally shifting into pairs or holding hands while turning in place.",
+    "posture": "Torso upright, knees slightly bent with weight shifting side to side on the beat.",
+    "footwork": "Stepping side to side or bouncing on the spot, shifting weight rhythmically between feet; exact foot placement is obscured by low-resolution video.",
+    "arms_and_hands": "Arms bent at elbows with hands near waist or hips, occasionally swinging or removing hats; holding hands with partner during partnered sections.",
+    "hips_and_torso": "Subtle side-to-side torso movement matching the bounce of the steps.",
+    "partnering": "Brief partnered sections where the boys hold the girl's hands or lift her up.",
+    "levels_jumps_turns": "Small bounces on the balls of the feet; lifting the girl up at the end of the dance.",
+    "costume_and_props": "Matching red-and-black plaid button-down shirts, blue jeans, white cowboy hats (pink for the girl), denim mini-skirt on the girl, and white cowgirl/cowboy boots.",
+    "cannot_infer": "Exact footwork details and weight transfers are obscured by camera angle and low resolution.",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "electronic drums",
+      "bass"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 30,
+      "end_s": 36,
+      "what": "Dancers bounce rhythmically to the beat while swinging their cowboy hats in circles."
+     },
+     {
+      "start_s": 54,
+      "end_s": 62,
+      "what": "The girl dances with one boy in a closed partner hold while turning."
+     },
+     {
+      "start_s": 139,
+      "end_s": 146,
+      "what": "The children spin individually under their raised arms while maintaining a line."
+     },
+     {
+      "start_s": 206,
+      "end_s": 218,
+      "what": "The girl is dipped low by one partner while the other boy dances nearby."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 10,
+  "gaps": 9,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/duranguense.json"
  },
- "fingerprint": "814aed8b4b79ebb8",
- "updated": "2026-12-16"
+ "fingerprint": "8192ec6888ca3695",
+ "updated": "2026-12-17"
 }

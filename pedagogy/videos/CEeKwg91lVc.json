@@ -171,5 +171,158 @@
   ],
   "distinctive_method": "The teacher uses a combination of verbal instruction and visual demonstration to teach the movements."
  },
- "attempts": 2
+ "attempts": 2,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-17T18:35:19Z",
+  "window": {
+   "start_s": 41,
+   "end_s": 521,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:41",
+      "name": "Plies on demi-pointe",
+      "counts": "",
+      "feet": "Plié in first position and press to toes",
+      "body": "Both hands on the barre"
+     },
+     {
+      "t": "1:02",
+      "name": "Tandis and port de bras",
+      "counts": "",
+      "feet": "Tandis front, side, back; demipoint and fourth arabesque to side",
+      "body": "One hand on the barre, port de bras with torso leaning sideways"
+     },
+     {
+      "t": "1:50",
+      "name": "Plies with heel lifts and releve",
+      "counts": "",
+      "feet": "Plie, lift heels, plie, tandu to second; repeat in 2nd and 5th position",
+      "body": "One hand on the barre"
+     },
+     {
+      "t": "2:36",
+      "name": "Calf stretch and forward bend",
+      "counts": "",
+      "feet": "Stretch calves, feet wide",
+      "body": "Face barre, forward fold with bed bend"
+     },
+     {
+      "t": "3:26",
+      "name": "Combination: demipulies and grand plies",
+      "counts": "",
+      "feet": "Two demi-pliés and two grand pliés with port de bras in 1st, 2nd, 4th, 5th",
+      "body": "One hand on the barre, port de bras forward and back"
+     }
+    ],
+    "pattern": "Barre exercises repeated on both legs, combining pliés, tandis, stretches, and port de bras in various ballet positions.",
+    "cannot_tell": "The exact musical counts and tempo.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:41",
+      "name": "demi-plié",
+      "counts": "",
+      "feet": "feet in first position, heels stay on the floor, knees bend over toes",
+      "body": "hands on the barre, upright posture"
+     },
+     {
+      "t": "0:52",
+      "name": "relevé",
+      "counts": "",
+      "feet": "press into the toes, heels lift off the floor, weight on the balls of the feet",
+      "body": "upright posture"
+     },
+     {
+      "t": "1:02",
+      "name": "tendu",
+      "counts": "",
+      "feet": "slide one foot along the floor until fully extended, toes pointed",
+      "body": "upright posture"
+     },
+     {
+      "t": "1:10",
+      "name": "démi-rond de jambe",
+      "counts": "",
+      "feet": "one leg extends to the side, toes pointed",
+      "body": "torso leans to the side, arm extends overhead"
+     },
+     {
+      "t": "1:17",
+      "name": "battement tendu",
+      "counts": "",
+      "feet": "one leg extends to the side, toes pointed",
+      "body": "upright posture"
+     },
+     {
+      "t": "1:50",
+      "name": "plié and relevé",
+      "counts": "",
+      "feet": "bend knees in first position, then rise onto toes",
+      "body": "upright posture"
+     },
+     {
+      "t": "1:55",
+      "name": "plié and tendu",
+      "counts": "",
+      "feet": "bend knees in first position, then extend one leg to second position",
+      "body": "upright posture"
+     },
+     {
+      "t": "2:12",
+      "name": "plié and relevé in fifth position",
+      "counts": "",
+      "feet": "bend knees in fifth position, then rise onto toes",
+      "body": "upright posture"
+     },
+     {
+      "t": "2:17",
+      "name": "relevé and sur le cou-de-pied",
+      "counts": "",
+      "feet": "rise onto toes, then one foot rests on the ankle of the supporting leg",
+      "body": "upright posture"
+     },
+     {
+      "t": "2:37",
+      "name": "calf stretch",
+      "counts": "",
+      "feet": "one foot steps back, heel presses into the floor",
+      "body": "leaning forward, hands on the barre"
+     },
+     {
+      "t": "2:48",
+      "name": "forward fold",
+      "counts": "",
+      "feet": "feet wide, legs straight",
+      "body": "torso folds forward over the legs"
+     },
+     {
+      "t": "2:58",
+      "name": "bad bend",
+      "counts": "",
+      "feet": "feet wide, legs straight",
+      "body": "torso arches backward"
+     }
+    ],
+    "pattern": "The steps are performed in a sequence of exercises at the barre, starting with demi-plié and progressing through various leg extensions and stretches, repeating for each leg.",
+    "cannot_tell": "The video does not include audio of the teacher counting, and the specific rhythm of the music is not explicitly stated.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

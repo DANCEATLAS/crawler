@@ -1,6 +1,6 @@
 # Milonga — episode pack
 
-*Status: draft · built 2026-12-16 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); teaching steps written out
 
@@ -123,7 +123,7 @@ NARRATION: Step 1: Walking forward and backward in time with the 2/4 beat (milon
 NARRATION: Step 2: Executing rapid, syncopated double steps in tight spaces (milonga con traspié)
 NARRATION: Footwork from the sources: continuous walking on beats or rapid syncopated double steps (traspié)
 NARRATION: Drill: Walking to the 2/4 beat in a straight line
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 / 1-2-3 · repetitions: 3
@@ -146,6 +146,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: dangerous sudden moves like boleos that collide with neighboring couples in a crowded ronda
+NARRATION: Teachers of this dance warn against: dancing milonga too high
+NARRATION: Teachers of this dance warn against: putting toes together instead of keeping them open
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper-body weight shifts and foot-tapping matching the 2/4 milonga rhythm. · For children: A rhythmic matching game walking to the upbeat guitar pulse.
 MUSIC: silence
@@ -194,7 +196,7 @@ NEEDS: tempo
 NARRATION: Step 1: Walking forward and backward in time with the 2/4 beat (milonga lisa)
 NARRATION: Step 2: Executing rapid, syncopated double steps in tight spaces (milonga con traspié)
 NARRATION: Drill: Navigating counter-clockwise traffic safely
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 / 1-2-3 · repetitions: 3
@@ -218,6 +220,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: dangerous sudden moves like boleos that collide with neighboring couples in a crowded ronda
+NARRATION: Teachers of this dance warn against: dancing milonga too high
+NARRATION: Teachers of this dance warn against: putting toes together instead of keeping them open
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper-body weight shifts and foot-tapping matching the 2/4 milonga rhythm. · For children: A rhythmic matching game walking to the upbeat guitar pulse.
 MUSIC: silence
@@ -266,7 +270,7 @@ NEEDS: tempo
 NARRATION: Step 1: Walking forward and backward in time with the 2/4 beat (milonga lisa)
 NARRATION: Step 2: Executing rapid, syncopated double steps in tight spaces (milonga con traspié)
 NARRATION: Drill: Milonga con traspié double-step weight shifts
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 / 1-2-3 · repetitions: 3
@@ -290,6 +294,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: dangerous sudden moves like boleos that collide with neighboring couples in a crowded ronda
+NARRATION: Teachers of this dance warn against: dancing milonga too high
+NARRATION: Teachers of this dance warn against: putting toes together instead of keeping them open
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper-body weight shifts and foot-tapping matching the 2/4 milonga rhythm. · For children: A rhythmic matching game walking to the upbeat guitar pulse.
 MUSIC: silence
@@ -335,9 +341,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4 / 1-2-3
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full
-Cues: change your weight; change the angle
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 2
+Cues: change your weight; change the angle; side step front front side; quick quick slow; knees together heels together
+Common mistakes the studied teachers name: dancing milonga too high; putting toes together instead of keeping them open
 
 Sources (9): https://en.wikipedia.org/wiki/Milonga_(music); https://www.wikidata.org/wiki/Q942955; https://es.wikipedia.org/wiki/Milonga_(música); https://pt.wikipedia.org/wiki/Milonga; https://fr.wikipedia.org/wiki/Milonga_pampeana; https://de.wikipedia.org/wiki/Milonga; https://archive.org/details/modernmusicmusic05newy; https://archive.org/details/tangolessons00unse

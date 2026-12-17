@@ -1,40 +1,92 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Real swords",
+          "Heavy weapons",
+          "High-impact landings"
+        ],
+        "counts": "Basic call-and-response counts.",
+        "duration_minutes": "10",
+        "game_version": "A 'follow the leader' poetry game where children mimic the rhythmic chants and simple hops."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Leaping",
+          "Heavy weights",
+          "Sudden landings"
+        ],
+        "counts": "Simple 4/4 pulse for handclaps.",
+        "seated_version": "Focus on the antiphonal chanting and rhythmic handclapping while seated in facing rows.",
+        "standing_version": "Gentle rhythmic swaying in place while holding a lightweight stick instead of a sword.",
+        "tempo_and_range": "Reduced tempo; eliminate all jumping and weapon tossing."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
     "movement_profile": {
-      "arms_and_hands": "Not described in sources.",
-      "difficulty": "Not described in sources.",
-      "footwork": "Not described in sources.",
-      "formation_and_space": "Not described in sources.",
-      "hips_and_torso": "Not described in sources.",
-      "levels_and_jumps": "Not described in sources.",
-      "partnering": "Not described in sources.",
-      "posture": "Not described in sources.",
-      "signature_moves": [],
-      "tempo_feel": "Not described in sources.",
-      "what_to_avoid": "Not described in sources."
+      "arms_and_hands": "Carrying and brandishing heavy swords and shields; throwing and catching the sword.",
+      "difficulty": "advanced",
+      "footwork": "Vertical leaps followed by a stable, non-faltering landing.",
+      "formation_and_space": "Two facing rows in an outdoor space called Al-Maqam.",
+      "hips_and_torso": "Engaged for stability during the leap and weapon handling.",
+      "levels_and_jumps": "High vertical leaps.",
+      "partnering": "None; individual displays within a group formation.",
+      "posture": "Upright and martial; dancers must show no weakness upon landing from a leap.",
+      "signature_moves": [
+        {
+          "description": "A high vertical jump while carrying a heavy sword, requiring a perfectly steady landing.",
+          "name": "The Razha Leap"
+        },
+        {
+          "description": "Throwing the sword into the air and catching it to demonstrate prowess.",
+          "name": "Sword Toss"
+        }
+      ],
+      "tempo_feel": "Stately but punctuated by explosive athletic movements.",
+      "what_to_avoid": "Faltering or stumbling upon landing from the leap, which is seen as a sign of weakness."
     },
     "music_profile": {
-      "instruments": [],
-      "meter": "Not described in sources.",
-      "mood_keywords": [],
-      "musical_form": "Not described in sources.",
+      "instruments": [
+        "Kasir",
+        "Rahmani",
+        "Al-Burgham"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "martial",
+        "proud",
+        "rhythmic",
+        "communal"
+      ],
+      "musical_form": "Exchange of Nabati poetry verses.",
       "reference_recordings": [],
-      "rhythm_pattern": "Not described in sources.",
-      "sound_description": "Not described in sources.",
-      "tempo_bpm": "Not described in sources.",
-      "vocal_style": "Not described in sources."
+      "rhythm_pattern": "Polyrhythmic structures created by crossing drum beats and handclaps.",
+      "sound_description": "A rhythmic dialogue between deep Rahmani drums and sharper Kasir beats, punctuated by the resonant call of the Al-Burgham horn and the synchronized chanting of male voices.",
+      "tempo_bpm": "",
+      "vocal_style": "Antiphonal chanting with a lead singer and dual chorus."
     },
     "teaching": {
-      "basic_steps": [],
-      "formation": "Not described in sources.",
-      "level_notes": "Not described in sources.",
-      "rhythm": "Not described in sources."
+      "basic_steps": [
+        "Stand in one of two facing rows, maintaining a firm posture.",
+        "Engage in the antiphonal chanting of Nabati poetry verses.",
+        "Grip the heavy sword firmly in one hand.",
+        "Leap vertically into the air while maintaining control of the weapon.",
+        "Land with both feet, ensuring total stability without faltering."
+      ],
+      "formation": "Two facing rows of men.",
+      "level_notes": "Requires significant physical strength for the sword leap and landing.",
+      "rhythm": "Driven by the Kasir and Rahmani drums, often featuring polyrhythmic handclaps."
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "83c4bd06134f767e3bbe1ab3d7d264acb83f9d2bbf7aabcc4928007b723a29c6",
+  "fingerprint": "4e7675d47c10e93aac2a1f08bdbbe05bf984f0f90a4f4178f8320aab04ee2903",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -42,9 +94,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific rhythmic variations (funun) that distinguish a 'victory' Razha from a 'mediation' Razha? Evidence needed: https://fr.wikipedia.org/wiki/Musique_omanie"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -60,7 +112,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What is the exact height and duration of the traditional Razha leap in a competitive context? Evidence needed: https://ich.unesco.org/en/RL/01965"
     ]
   },
   "id": "atlas:razha",
@@ -71,7 +124,26 @@
   ],
   "music_options": [],
   "name": "Razha",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "ab21f408c1ae6ff7",
+      "next_evidence": "https://ich.unesco.org/en/RL/01965",
+      "question": "What is the exact height and duration of the traditional Razha leap in a competitive context?",
+      "source": "https://ich.unesco.org/en/RL/01965",
+      "status": "candidate_unreviewed",
+      "why_needed": "To set accurate sensor thresholds for a 'stability' metric in an interactive system."
+    },
+    {
+      "domain": "research",
+      "id": "6c476149f4505db5",
+      "next_evidence": "https://fr.wikipedia.org/wiki/Musique_omanie",
+      "question": "Are there specific rhythmic variations (funun) that distinguish a 'victory' Razha from a 'mediation' Razha?",
+      "source": "https://fr.wikipedia.org/wiki/Musique_omanie",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide correct musical context for different narrative scenarios in a lesson."
+    }
+  ],
   "research_file": "research_results/razha.json",
   "runtime_active": false,
   "scope": {
@@ -83,8 +155,10 @@
   },
   "slug": "razha",
   "sources": [
-    "https://en.wikipedia.org/wiki/List_of_ethnic,_regional,_and_folk_dances_by_origin",
-    "https://www.wikidata.org/wiki/Q17081111"
+    "https://en.wikipedia.org/wiki/Music_of_Oman",
+    "https://www.wikidata.org/wiki/Q3328734",
+    "https://fr.wikipedia.org/wiki/Musique_omanie",
+    "https://ich.unesco.org/en/RL/01965"
   ],
   "state": "researching",
   "video_evidence": []

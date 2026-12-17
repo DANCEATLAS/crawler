@@ -1,0 +1,168 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Heavy waist drums",
+          "Complex stilt-walking"
+        ],
+        "counts": "Exaggerate the 'one-step-back' as a funny surprise move.",
+        "duration_minutes": "10",
+        "game_version": "Follow-the-leader style using the 'Dragon Waves Its Tail' formation."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Stilts",
+          "Deep knee bends",
+          "Rapid spiraling turns"
+        ],
+        "counts": "Keep the 1-2-3-pause count clear and slow.",
+        "seated_version": "Perform the rhythmic arm swings and torso swaying while seated; use hand fans for visual effect.",
+        "standing_version": "Perform the 'three-forward, one-back' step with a smaller stride or while holding a chair for balance.",
+        "tempo_and_range": "Reduce the vigor of the arm swings to shoulder height."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Swinging in coordination with the steps; often holding fans or ribbons",
+      "difficulty": "beginner",
+      "footwork": "Three quick steps forward, one step backward, pause",
+      "formation_and_space": "Single file lines, large circles, or intricate patterns like spirals",
+      "hips_and_torso": "Swaying and swinging movements (historically suggestive in rural versions)",
+      "levels_and_jumps": "Primarily ground-level; stilt versions add significant verticality",
+      "partnering": "Generally group-based; some 2-3 person sub-groups in Shaanxi",
+      "posture": "Upright but fluid, allowing for rhythmic swaying of the torso",
+      "signature_moves": [
+        {
+          "description": "A spiraling group movement",
+          "name": "Double Cabbage Heart"
+        },
+        {
+          "description": "A snakelike line formation",
+          "name": "Dragon Waves Its Tail"
+        }
+      ],
+      "tempo_feel": "Brisk and free",
+      "what_to_avoid": "Excessive makeup or 'erotic' movements in the reform style; ensure stilt safety in Gaoqiao variants"
+    },
+    "music_profile": {
+      "instruments": [
+        "Drum",
+        "Trumpet (Suona)",
+        "Gong",
+        "Waist drum (Yaogu)"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "Exuberant",
+        "Loud",
+        "Happy",
+        "Spirited"
+      ],
+      "musical_form": "Continuous percussive cycles; quatrains of seven stanzas in opera versions",
+      "reference_recordings": [
+        {
+          "artist": "China National Opera (1942)",
+          "title": "Brothers and Sisters Opening up the Wasteland"
+        }
+      ],
+      "rhythm_pattern": "Three active beats followed by a rhythmic pause",
+      "sound_description": "A loud, festive wall of sound characterized by high-pitched suona trumpets and driving percussion from gongs and drums.",
+      "tempo_bpm": "",
+      "vocal_style": "Call and response; improvised verses by the leader"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step forward with the right foot",
+        "Step forward with the left foot",
+        "Step forward with the right foot",
+        "Step backward with the left foot",
+        "Pause and reset"
+      ],
+      "formation": "Line or circle",
+      "level_notes": "The basic 'reform' step is beginner-friendly, while stilt yangge requires advanced balance.",
+      "rhythm": "Four-beat cycle (1-2-3-pause)"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "c3d074f2d26e5e24b2052f396305bf23a0dcbeda5df9bdb2025e4aa8eb9e0407",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific 'intricate patterns' formed after the initial circle in Shaanxi yangge? Evidence needed: https://en.wikipedia.org/wiki/Yangge"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific hand-grip techniques for the 'Umbrella' and 'Stick' props in Shandong style? Evidence needed: https://en.wikipedia.org/wiki/Yangge"
+    ]
+  },
+  "id": "atlas:yangge-china",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Yangge",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "f605c05faa7f1a13",
+      "next_evidence": "https://en.wikipedia.org/wiki/Yangge",
+      "question": "What are the specific hand-grip techniques for the 'Umbrella' and 'Stick' props in Shandong style?",
+      "source": "https://en.wikipedia.org/wiki/Yangge",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure accurate prop handling in interactive tutorials."
+    },
+    {
+      "domain": "research",
+      "id": "a2a574939056d0ac",
+      "next_evidence": "https://en.wikipedia.org/wiki/Yangge",
+      "question": "What are the specific 'intricate patterns' formed after the initial circle in Shaanxi yangge?",
+      "source": "https://en.wikipedia.org/wiki/Yangge",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide advanced spatial choreography for group learning units."
+    }
+  ],
+  "research_file": "research_results/yangge-china.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "yangge-china",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Yangge",
+    "https://www.wikidata.org/wiki/Q3268872",
+    "https://fr.wikipedia.org/wiki/Yangge"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

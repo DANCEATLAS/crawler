@@ -1,0 +1,77 @@
+{
+ "youtube_id": "c506Pzz36MU",
+ "slug": "milonguero-style",
+ "dance": "Milonguero style",
+ "kind": "performance",
+ "analysed_at": "2026-12-17T18:44:41Z",
+ "url": "https://www.youtube.com/watch?v=c506Pzz36MU",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "a room with a light wood floor, dark curtains with patterned white swags in the background, and stage lights on the sides",
+  "dancers": "one couple; a man and a woman",
+  "formation_and_space": "a single couple dancing on the spot and moving around each other",
+  "posture": "upright, leaning slightly into each other with chest contact, knees slightly bent",
+  "footwork": "stepping with the ball of the foot and toes, crossing legs, stepping diagonally, weight changes",
+  "arms_and_hands": "closed embrace: the man holds the woman's back/waist with his right hand and her right hand with his left; the woman's left arm rests on the man's right shoulder/arm",
+  "hips_and_torso": "chests in contact, upper bodies moving together as a unit",
+  "partnering": "closed embrace with torso contact, lead and follow",
+  "levels_jumps_turns": "stepping at one level, walking turns",
+  "costume_and_props": "woman wears a black dress with sheer sleeves, cropped black trousers underneath, and heeled dance shoes; man wears a white button-down shirt, blue trousers, and dress shoes",
+  "cannot_infer": "exact weight transfer details are partially obscured by long clothing and camera angles",
+  "music_heard": {
+   "instruments": [
+    "accordion",
+    "bandoneon",
+    "string instruments"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 29,
+    "end_s": 39,
+    "what": "The couple steps together in a closed embrace, moving diagonally with crossed feet."
+   },
+   {
+    "start_s": 56,
+    "end_s": 65,
+    "what": "The man demonstrates side steps and diagonal weight shifts around the woman."
+   },
+   {
+    "start_s": 117,
+    "end_s": 132,
+    "what": "The couple performs 'ochos' moving diagonally backward in a closed embrace."
+   },
+   {
+    "start_s": 196,
+    "end_s": 223,
+    "what": "Close-up footwork showing the woman stepping on the ball of her foot and toes while crossing legs close to the man."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-17T18:57:06Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A couple dancing Argentine tango in a close embrace.",
+    "why": "The video depicts the close embrace, torso contact, and specific footwork characteristic of the Milonguero style of tango.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

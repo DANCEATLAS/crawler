@@ -1,6 +1,6 @@
 # Adumu — episode pack
 
-*Status: draft · built 2026-12-16 · judge 9.6 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 9.6 · 6/6 claims verified · narration polished by the model and verified*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; notable figures
 
@@ -11,7 +11,7 @@
 ## Episode 1 · Meet Adumu · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: The Warriors Who Touch the Sky
+NARRATION: The warriors who touch the sky.
 NARRATION: This is Adumu. Traditional.
 ON SCREEN: Hero video, first 10 seconds (SzTyn3qxi8s)
 ON SCREEN: Title card: Adumu · Kenya and Tanzania · Traditional
@@ -35,7 +35,7 @@ MUSIC: underscore
 NARRATION: Dancers stand in a circle and take turns jumping in the air.
 NARRATION: The primary objective is to jump as high as possible while keeping the body straight and upright.
 NARRATION: It is a competitive performance where warriors are judged on the height of their jumps and the dexterity of their movements.
-NARRATION: Watch for The Vertical Leap.
+NARRATION: Watch for the vertical leap.
 ON SCREEN: Hero video full screen, 30–45 s (SzTyn3qxi8s)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Dancers stand in a circle; individuals or small groups move to the center to perform their jumps.
@@ -44,7 +44,7 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 ### 5. Listen (70 s) · `music`
 NARRATION: The dance is accompanied by traditional Maasai songs and chants.
 NARRATION: Instruments used include drums, rattles, and horns, which provide the rhythmic and melodic foundation.
-NARRATION: Listen for the Drums, Rattles, Horns.
+NARRATION: Listen for the drums, rattles, horns.
 NARRATION: The sound is defined by deep, rhythmic vocal chanting from the circle of warriors, punctuated by the sounds of drums and rattles. The pitch and intensity often rise to match the height of the jumps.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
@@ -53,7 +53,7 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 NEEDS: tempo, meter
 
 ### 6. The costume and the setting (60 s) · `costume`
-NARRATION: Participants wear traditional shukas (colorful cloths, often red) wrapped in a specific way.
+NARRATION: Participants wear traditional shukas, colorful cloths often red, wrapped in a specific way.
 NARRATION: They are adorned with beaded jewelry, including necklaces and earrings made of beads and cowrie shells.
 NARRATION: Warriors also carry spears and shields during the performance.
 ON SCREEN: Image gallery: 2 licensed images with attribution
@@ -76,8 +76,8 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Form a circle with other participants
-NARRATION: Stand with feet close together, weight on the balls of the feet
+NARRATION: Before we go, one step. Form a circle with other participants.
+NARRATION: Stand with feet close together, weight on the balls of the feet.
 NARRATION: Count it: .
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
@@ -93,9 +93,9 @@ MUSIC: theme (20 s)
 ## Chapter 1 · First steps — Master the rigid posture · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the rigid posture.
+NARRATION: Chapter 1, first steps. Today, master the rigid posture.
 NARRATION: Level: 1. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A respected Maasai elder or senior warrior who emphasizes discipline, strength, and the connection to ancestral training.
+NARRATION: Your instructor: a respected Maasai elder or senior warrior who emphasizes discipline, strength, and the connection to ancestral training.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -116,18 +116,18 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Form a circle with other participants
-NARRATION: Step 2: Stand with feet close together, weight on the balls of the feet
-NARRATION: Footwork from the sources: Vertical jumping from the balls of the feet; heels should not touch the ground.
-NARRATION: Drill: Practice standing on the balls of the feet with a straight spine
+NARRATION: Step 1: form a circle with other participants.
+NARRATION: Step 2: stand with feet close together, weight on the balls of the feet.
+NARRATION: Footwork from the sources: vertical jumping from the balls of the feet; heels should not touch the ground.
+NARRATION: Drill: practice standing on the balls of the feet with a straight spine.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Keep the torso and legs rigid and upright
-NARRATION: Step 4: Spring vertically into the air using the calves
-NARRATION: Drill: Tensing the core and legs while maintaining steady breathing
+NARRATION: Step 3: keep the torso and legs rigid and upright.
+NARRATION: Step 4: spring vertically into the air using the calves.
+NARRATION: Drill: tensing the core and legs while maintaining steady breathing.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -154,7 +154,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the rigid posture.
+NARRATION: You can now master the rigid posture.
 NARRATION: Adumu is performed during significant ceremonies such as weddings and the Eunoto rite of passage.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -164,9 +164,9 @@ MUSIC: theme (10 s)
 ## Chapter 2 · Building the dance — Develop calf power · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Develop calf power.
+NARRATION: Chapter 2, building the dance. Today, develop calf power.
 NARRATION: Level: 2. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A respected Maasai elder or senior warrior who emphasizes discipline, strength, and the connection to ancestral training.
+NARRATION: Your instructor: a respected Maasai elder or senior warrior who emphasizes discipline, strength, and the connection to ancestral training.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -187,16 +187,16 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Land softly on the balls of the feet without letting heels touch the ground
-NARRATION: Step 2: Maintain a straight posture throughout the flight and landing
-NARRATION: Drill: Small, repetitive vertical hops without letting heels touch the floor
+NARRATION: Step 1: land softly on the balls of the feet without letting heels touch the ground.
+NARRATION: Step 2: maintain a straight posture throughout the flight and landing.
+NARRATION: Drill: small, repetitive vertical hops without letting heels touch the floor.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: The Vertical Leap: A high, straight-bodied jump performed from a standing start.
-NARRATION: Drill: Maintaining a straight line from head to toe during the hop
+NARRATION: The vertical leap: a high, straight-bodied jump performed from a standing start.
+NARRATION: Drill: maintaining a straight line from head to toe during the hop.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -224,7 +224,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Develop calf power.
+NARRATION: You can now develop calf power.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -233,9 +233,9 @@ MUSIC: theme (10 s)
 ## Chapter 3 · Dancing it fully — The Full Adumu Leap · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: The Full Adumu Leap.
+NARRATION: Chapter 3, dancing it fully. Today, the full Adumu leap.
 NARRATION: Level: 3. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A respected Maasai elder or senior warrior who emphasizes discipline, strength, and the connection to ancestral training.
+NARRATION: Your instructor: a respected Maasai elder or senior warrior who emphasizes discipline, strength, and the connection to ancestral training.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -256,16 +256,16 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Land softly on the balls of the feet without letting heels touch the ground
-NARRATION: Step 2: Maintain a straight posture throughout the flight and landing
-NARRATION: Drill: Explosive vertical jumps from a standing start
+NARRATION: Step 1: land softly on the balls of the feet without letting heels touch the ground.
+NARRATION: Step 2: maintain a straight posture throughout the flight and landing.
+NARRATION: Drill: explosive vertical jumps from a standing start.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: The Vertical Leap: A high, straight-bodied jump performed from a standing start.
-NARRATION: Drill: Landing silently and immediately preparing for the next leap
+NARRATION: The vertical leap: a high, straight-bodied jump performed from a standing start.
+NARRATION: Drill: landing silently and immediately preparing for the next leap.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -293,7 +293,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Full Adumu Leap.
+NARRATION: You now know the full Adumu leap.
 NARRATION: Adumu is closely linked to the Enkipaata and Eunoto ceremonies.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -323,9 +323,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 364 tutorial(s) of the folk-circle family studied · videos studied: 364
+Source: 383 tutorial(s) of the folk-circle family studied · videos studied: 383
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; 1 2 3 4 5 6; step kick step kick; hop back; un dos tres; let's go; putar; adentro
+Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; remate; step kick step kick; hop back; golpe; 1 2 3 4 5 6; let's go; putar
 
 Sources (6): https://en.wikipedia.org/wiki/Adumu; https://www.wikidata.org/wiki/Q64144927; https://es.wikipedia.org/wiki/Adumu; https://fr.wikipedia.org/wiki/Adumu; https://de.wikipedia.org/wiki/Adumu; https://it.wikipedia.org/wiki/Adumu

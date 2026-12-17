@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "yarkhushta",
  "name": "Yarkhushta",
- "state": "listed",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "AM"
@@ -12,7 +12,9 @@
   "name": "Yarkhushta",
   "country": "Armenia",
   "country_code": "AM",
+  "flag_emoji": "🇦🇲",
   "region": "Caucasus",
+  "family": "ritual-sacred",
   "era": "Early Middle Ages",
   "tagline": "Sasun's trance-inducing martial clap dance",
   "profile": "Yarkhushta (Յարխուշտա) is an Armenian folk and martial dance associated with the highlands of historic Sasun in Western Armenia, belonging to the category of Armenian \"clap dances\" (tsap parer). Men face one another in pairs, rapidly approach and vigorously clap the palms of the opposite dancer (Wikipedia). It is mentioned in the works of Movses Khorenatsi, Faustus of Byzantium and Grigor Magistros, indicating early-medieval origins, and was traditionally danced by soldiers before combat to cast off fear.",
@@ -20,7 +22,9 @@
   "aliases": [
    "Yarkhushtah",
    "Yarkhushta",
-   "Tsap par (clap dance)"
+   "Tsap par (clap dance)",
+   "Tsap-par",
+   "Dance of Sasun"
   ],
   "related": [
    "Kochari",
@@ -29,7 +33,8 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Yarkhushta",
-   "https://karinfolk.am/en/dance/yarxushta/"
+   "https://karinfolk.am/en/dance/yarxushta/",
+   "https://www.wikidata.org/wiki/Q13054170"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Yarkhushta",
   "wikidata_qid": "Q13054170",
@@ -107,6 +112,70 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-17T16:04:36Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Yarkhushta is an Armenian folk and martial dance associated with the highlands of historical Sasun in Western Armenia, belonging to the broader category of Armenian clap dances (tsap-parer). Believed to have originated in the early Middle Ages, early accounts of the tradition appear in the historical works of Movses Khorenatsi, Faustus of Byzantium, and Grigor Magistros. The dance began as a martial training game combining competition, mock combat, and physical interaction between opposing sides, gradually evolving into a structured ceremonial dance. Armenian soldiers traditionally performed Yarkhushta before combat engagements to dispel fear, build psychological momentum, and enhance battle spirit for hand-to-hand combat, though it was also performed during non-military occasions such as pilgrimages, weddings, and church celebrations.\n\nThe dance is performed by men positioned in two opposing facing rows or pairs. The defining kinetic feature is a synchronized forward movement where dancers rapidly approach one another across the floor and strike their open palms directly against the hands of the opposing row. Choreographically, two distinct modes of clapping exist: one-handed clapping, in which one dancer acts as the attacker while the opponent defends, and two-handed clapping, in which both opposing dancers attack and strike simultaneously. The dynamic interaction requires collective physical coordination to respond to partners' movements and maintain a shared rhythm.\n\nMusically, Yarkhushta relies on an intense sonic arrangement performed intentionally at high volume. The instrumentation consists of two zurna or pku hornpipes playing high-frequency, continuous melodies, accompanied by one or more double-headed bass drums. Each drum is struck simultaneously on opposite sides of its cylinder using a heavy mallet on one side and a thin stick on the other. The combination of high-frequency hornpipe tones and deep, low-frequency drum beats produces wide peak-to-peak sound amplitudes designed to induce an adrenaline rush and a state of euphoric trance among the dancers.\n\nFollowing the Armenian genocide, survivors from Sasun preserved Yarkhushta as a living cultural heritage within refugee settlements across Armenia, particularly in villages along the slopes of Mount Aragats and near the towns of Talin, Aparan, and Ashtarak. During the Soviet period, the dance transitioned onto the theatrical stage; ethnographer Srbuhi Lisitsian recorded Yarkhushta in formal notation during a 1932 expedition to the Sasuntsi village of Ashnak, subsequently introducing it into the curriculum of the Yerevan Dance College. In 1957, folklorist Vahram Aristakesian further refined its staging for a folk troupe from Ashnak. Participatory social performance was revived in the 1980s through ethnographic ensembles such as Maratuk and Karin. In 2017, Karin artistic director Gagik Ginosyan initiated a project incorporating Yarkhushta into the physical training program of the Armed Forces of Armenia.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Armenian_martial_dance_Yarkhushta_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/32/Armenian_martial_dance_Yarkhushta_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 960,
+    "height": 640,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Hablabar / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AArmenian_martial_dance_Yarkhushta_2.jpg",
+    "description": "Armenian martial dance Yarkhushta"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Armenian_martial_dance_Yarkhushta_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Armenian_martial_dance_Yarkhushta_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 960,
+    "height": 640,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Hablabar / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AArmenian_martial_dance_Yarkhushta_4.jpg",
+    "description": "Армянский боевой танец Ярхушта"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Armenian_martial_dance_Yarkhushta_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/88/Armenian_martial_dance_Yarkhushta_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 960,
+    "height": 641,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Hablabar / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AArmenian_martial_dance_Yarkhushta_5.jpg",
+    "description": "Armenian martial dance Yarkhushta"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Armenian_martial_dance_Yarkhushta_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Armenian_martial_dance_Yarkhushta_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 960,
+    "height": 786,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Hablabar / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AArmenian_martial_dance_Yarkhushta_7.jpg",
+    "description": "Armenian martial dance Yarkhushta"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Armenian_martial_dance_Yarkhushta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Armenian_martial_dance_Yarkhushta.jpg/1280px-Armenian_martial_dance_Yarkhushta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1919,
+    "height": 1165,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Hablabar / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AArmenian_martial_dance_Yarkhushta.jpg",
+    "description": "Armenian martial dance Yarkhushta"
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -120,6 +189,412 @@
    "berd"
   ]
  },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Yarkhushta originates in the highlands of Sasun in Western Armenia, with early historical mentions found in the medieval texts of Movses Khorenatsi, Faustus of Byzantium, and Grigor Magistros. It originated as a martial training game, combining physical competition and mock combat before developing into a recognized dance. Armenian soldiers historically performed it before battle to cast away fear and boost combat spirit. In addition to military preparation, it was performed during non-combat events such as pilgrimages, church celebrations, and weddings. Following the Armenian genocide, Sasun survivors preserved the dance in new settlements near Mount Aragats, Talin, Aparan, and Ashtarak. In 1932, ethnographer Srbuhi Lisitsian documented the dance in Ashnak, leading to its inclusion in stage repertoires and instruction at the Yerevan Dance College. Choreographer Vahram Aristakesian staged it in 1957, while the folk groups Maratuk and Karin led a participatory revival in the 1980s.",
+   "how_it_is_danced": "The dance is performed by men structured into two facing rows or paired formations. Dancers maintain a shared rhythm while executing forward movements where opposing rows rapidly advance toward each other. The focal action is striking open palms against the palms of the opposite row. Two primary clapping techniques are used: one-handed clapping, where one side acts as attacker and the other as defender, and two-handed clapping, where both sides strike simultaneously. The dance requires precise collective physical coordination to sync forward strikes with partners across the floor.",
+   "music_and_instruments": "The music of Yarkhushta is played intentionally at high volume to create an adrenaline rush and euphoric trance. The melodic line is carried by two zurna or pku hornpipes emitting high-frequency tones. Rhythmic drive comes from one or more double-headed bass drums. Each drum is played from opposite sides of the cylinder using a mallet on one head and a stick on the other head, creating a high-amplitude balance of deep low-frequency beats and bright percussion.",
+   "costume_and_setting": "Historically performed in open-air fields, church grounds, and village gathering spaces, Yarkhushta is performed by facing rows of men. In modern times, performance settings range from traditional village celebrations along Mount Aragats to formal concert stages, military training grounds, and cultural festivals.",
+   "occasions_and_meaning": "Originally a martial preparation ritual and physical training exercise to boost morale before combat, Yarkhushta also holds deep communal significance. It was performed during pilgrimages, weddings, and major church holidays. In contemporary Armenia, it serves as a symbol of cultural identity, Sasun heritage, and collective endurance.",
+   "notable_figures": "Key figures in the documentation and preservation of Yarkhushta include ethnographer Srbuhi Lisitsian, who recorded it in Ashnak in 1932; choreographer Vahram Aristakesian, who staged it in 1957; Gevorg Emin, who wrote the 1975 poem 'Dance of Sassoun'; and Gagik Ginosyan, founder of the Karin Traditional Song and Dance Group, director of the 2004 documentary 'Yarkhushta', and initiator of the 2017 project to teach martial dances to the Armed Forces of Armenia.",
+   "regional_variants": "Technique not described in sources.",
+   "lineage": "Belongs to the broader category of Armenian clap dances (tsap-parer) and traditional martial dances of historical Sasun."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Form two equal facing rows of dancers.",
+    "Advance rapidly toward the opposite line in rhythmic cadence.",
+    "Vigorously clap open palms against the palms of the opposing dancer (one-handed or two-handed).",
+    "Retreat back to formation maintaining the drum beat."
+   ],
+   "rhythm": "Driven by loud double-headed bass drum strokes using stick and mallet.",
+   "formation": "Two opposing lines or facing pairs.",
+   "level_notes": "Requires physical coordination, explosive forward acceleration, and precise clapping contact."
+  },
+  "claims": [
+   {
+    "text": "Yarkhushta is associated with the highlands of the historical region of Sasun in Western Armenia and belongs to the Armenian clap dances category.",
+    "source": "https://en.wikipedia.org/wiki/Yarkhushta"
+   },
+   {
+    "text": "The key movement involves dancers facing in pairs, rapidly approaching one another, and vigorously clapping open palms.",
+    "source": "https://en.wikipedia.org/wiki/Yarkhushta"
+   },
+   {
+    "text": "Early history links Yarkhushta to writers Movses Khorenatsi, Faustus of Byzantium, and Grigor Magistros.",
+    "source": "https://en.wikipedia.org/wiki/Yarkhushta"
+   },
+   {
+    "text": "Originally a martial training game, Yarkhushta was danced by soldiers before combat and during weddings, pilgrimages, and church events.",
+    "source": "https://en.wikipedia.org/wiki/Yarkhushta"
+   },
+   {
+    "text": "The dance utilizes both one-handed and two-handed clapping techniques.",
+    "source": "https://en.wikipedia.org/wiki/Yarkhushta"
+   },
+   {
+    "text": "The music features high-volume zurna or pku hornpipes and double-headed bass drums struck with a mallet and stick.",
+    "source": "https://en.wikipedia.org/wiki/Yarkhushta"
+   },
+   {
+    "text": "Srbuhi Lisitsian recorded Yarkhushta during a 1932 expedition in Ashnak and taught it at Yerevan Dance College.",
+    "source": "https://en.wikipedia.org/wiki/Yarkhushta"
+   },
+   {
+    "text": "In 2017, Gagik Ginosyan introduced traditional Armenian martial dances including Yarkhushta into the training curriculum of the Armed Forces of Armenia.",
+    "source": "https://en.wikipedia.org/wiki/Yarkhushta"
+   }
+  ],
+  "citation": {
+   "claims": 8,
+   "supported": 8,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Armenian martial dance Yarkhushta 2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Armenian_martial_dance_Yarkhushta_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/32/Armenian_martial_dance_Yarkhushta_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 960,
+    "height": 640,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Hablabar",
+    "description": "Armenian martial dance Yarkhushta",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AArmenian_martial_dance_Yarkhushta_2.jpg",
+    "attribution": "Hablabar / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Armenian martial dance Yarkhushta 4.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Armenian_martial_dance_Yarkhushta_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Armenian_martial_dance_Yarkhushta_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 960,
+    "height": 640,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Hablabar",
+    "description": "Армянский боевой танец Ярхушта",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AArmenian_martial_dance_Yarkhushta_4.jpg",
+    "attribution": "Hablabar / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Armenian martial dance Yarkhushta 5.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Armenian_martial_dance_Yarkhushta_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/88/Armenian_martial_dance_Yarkhushta_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 960,
+    "height": 641,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Hablabar",
+    "description": "Armenian martial dance Yarkhushta",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AArmenian_martial_dance_Yarkhushta_5.jpg",
+    "attribution": "Hablabar / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Armenian martial dance Yarkhushta 7.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Armenian_martial_dance_Yarkhushta_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Armenian_martial_dance_Yarkhushta_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 960,
+    "height": 786,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Hablabar",
+    "description": "Armenian martial dance Yarkhushta",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AArmenian_martial_dance_Yarkhushta_7.jpg",
+    "attribution": "Hablabar / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Armenian martial dance Yarkhushta.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Armenian_martial_dance_Yarkhushta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Armenian_martial_dance_Yarkhushta.jpg/1280px-Armenian_martial_dance_Yarkhushta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1919,
+    "height": 1165,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Hablabar",
+    "description": "Armenian martial dance Yarkhushta",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AArmenian_martial_dance_Yarkhushta.jpg",
+    "attribution": "Hablabar / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "gaps": [
+   "Specific musical tempo (BPM) and formal musical meter are not detailed in sources.",
+   "Detailed posture, lower body footwork mechanics, torso movements, and level/jump descriptions are not specified in sources."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "",
+   "meter": "not described in sources",
+   "rhythm_pattern": "Heavy dual-head bass drum patterns struck with mallet on one side and stick on the opposite side.",
+   "instruments": [
+    "zurna",
+    "pku",
+    "double-headed bass drum"
+   ],
+   "vocal_style": "not described in sources",
+   "musical_form": "High-volume repetitive martial music driven by high-frequency hornpipes and low-frequency bass drums.",
+   "mood_keywords": [
+    "energetic",
+    "martial",
+    "euphoric",
+    "intense",
+    "communal"
+   ],
+   "reference_recordings": [],
+   "sound_description": "High-frequency dual hornpipes (zurna or pku) play sustained continuous lines over loud, deep, double-headed bass drums struck simultaneously with a mallet and stick."
+  },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "Rapid forward approach toward opposing dancers followed by coordinated retreat.",
+   "arms_and_hands": "One-handed or two-handed vigorous striking of open palms against opposing dancers' palms.",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Two facing rows of dancers in paired alignment advancing and receding across a shared axis.",
+   "partnering": "Facing pairs engaging in mock combat hand striking.",
+   "tempo_feel": "Adrenaline-driven, energetic, and rhythmic.",
+   "signature_moves": [
+    {
+     "name": "One-handed clap",
+     "description": "One dancer advances as attacker striking one palm while the opposing dancer acts as defender."
+    },
+    {
+     "name": "Two-handed clap",
+     "description": "Both opposing dancers advance simultaneously to strike both palms together in mid-air."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "Clashing Palms of Sasun",
+   "logline": "Explore Yarkhushta, the ancient Armenian warrior clap dance that transforms battle prep into high-energy rhythmic combat.",
+   "beats": [
+    "Introduce the village of Ashnak along Mount Aragats where Sasun descendants keep Yarkhushta alive.",
+    "Demonstrate the sound of the zurna and the double-headed bass drum played with stick and mallet.",
+    "Break down the two-line dynamic and the distinction between one-handed and two-handed claps.",
+    "Show how dancers coordinate rapid forward rushes to hit open palms without losing drum rhythm.",
+    "Highlight the modern integration of Yarkhushta into military training and participatory folk festivals."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master facing alignment and static two-handed palm claps to drum cues.",
+     "drills": [
+      "Practice drum-synced palm striking with a partner.",
+      "Execute one-handed attack/defend palm contacts."
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Coordinate forward advancing steps with dynamic palm strikes.",
+     "drills": [
+      "Practice rapid forward step-approach in two lines.",
+      "Time palm strikes on the accent of the bass drum stick-and-mallet hit."
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Perform full line transitions maintaining continuous speed and energy.",
+     "drills": [
+      "Execute full sequence with live zurna and bass drum accompaniment.",
+      "Maintain high physical intensity and rapid line retreats."
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Two rows of men charging forward with outstretched arms.",
+    "Slow-motion impact of open palms meeting in mid-air.",
+    "Close-up of double-headed bass drum being struck with mallet and stick simultaneously."
+   ],
+   "instructor_persona": "Commanding, grounded, focused on rhythm, shared energy, and precision combat dynamic.",
+   "music_cue": "Loud dual zurna melodies backed by heavy dual-stroke bass drum cadence."
+  },
+  "connections": [
+   {
+    "name": "Kochari",
+    "relation": "same_region",
+    "note": "Traditional Armenian folk dance sharing cultural roots in historical Western Armenia."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Participants sit facing each other in two rows and execute one-handed and two-handed palm claps on drum beats without forward stepping.",
+    "standing_version": "Perform static step-touch in facing lines without rapid forward rushing, striking palms at close range.",
+    "tempo_and_range": "Reduce approach speed and palm impact force.",
+    "counts": "Clap on counts 1 and 3 of every 4-beat cycle.",
+    "avoid": [
+     "Rapid forward acceleration",
+     "Hard hand impacts",
+     "Sudden direction changes"
+    ]
+   },
+   "children": {
+    "game_version": "Organize into two teams acting as 'attackers' and 'defenders' taking turns advancing to touch palms on signal.",
+    "duration_minutes": "10",
+    "counts": "Advance 4 steps, clap on count 5, retreat 4 steps.",
+    "avoid": [
+     "Overly aggressive hand slaps",
+     "Colliding into partners during advance"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-17T16:04:36Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 15,
+  "of": 15,
+  "via": {
+   "footwork_counts": "lesson",
+   "posture": "performance",
+   "rhythm": "lesson",
+   "mistakes": "lesson",
+   "study_video": "lesson"
+  },
+  "ritual_context": true
+ },
+ "lessons": [
+  {
+   "youtube_id": "cZg93ZLGbAY",
+   "url": "https://www.youtube.com/watch?v=cZg93ZLGbAY",
+   "title": "YARKHUSHTA - ЯРХУШТА - ՅԱՐԽՈՒՇՏԱ (DANCE LESSON) [russian, english, french subtitles]",
+   "channel": "Tigran Madoyan",
+   "analysed_on": "2026-12-17",
+   "level": "beginner",
+   "language": "Armenian",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:07",
+     "seconds": 7,
+     "segment": "intro",
+     "note": "The teacher introduces the dance and its cultural significance."
+    },
+    {
+     "t": "0:28",
+     "seconds": 28,
+     "segment": "context",
+     "note": "The teacher explains the etymology of the word 'Yarkhushta'."
+    },
+    {
+     "t": "0:56",
+     "seconds": 56,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates the basic steps of the dance."
+    },
+    {
+     "t": "1:07",
+     "seconds": 67,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the first movement of the dance."
+    },
+    {
+     "t": "1:30",
+     "seconds": 90,
+     "segment": "breakdown",
+     "note": "The teacher explains the second movement of the dance."
+    },
+    {
+     "t": "4:21",
+     "seconds": 261,
+     "segment": "breakdown",
+     "note": "The teacher explains the second part of the dance."
+    },
+    {
+     "t": "6:17",
+     "seconds": 377,
+     "segment": "recap",
+     "note": "The teacher summarizes the steps taught in the lesson."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic step",
+     "counts": "1-2-3-4",
+     "description": "A simple step forward and back."
+    },
+    {
+     "name": "Clapping step",
+     "counts": "1-2-3-4",
+     "description": "A step forward with a clap."
+    }
+   ],
+   "cues": [
+    "Right foot up, left foot jump",
+    "Left foot jump, right foot forward",
+    "Right foot, left foot, right foot"
+   ],
+   "images": [
+    "The dance is like a conversation between two people.",
+    "The dance is like a battle between two people."
+   ],
+   "common_mistakes": [
+    "Not keeping the rhythm",
+    "Not keeping the correct posture"
+   ],
+   "safety": [
+    "Keep your back straight",
+    "Keep your knees slightly bent"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions with a focus on the cultural context and the mechanics of the dance. He uses a combination of verbal explanations, demonstrations, and counting to guide the learner through the movements.",
+   "distinctive_method": "The teacher uses a combination of verbal explanations, demonstrations, and counting to guide the learner through the movements.",
+   "what_works": [
+    "The teacher's clear explanations and demonstrations.",
+    "The use of counting to guide the learner."
+   ],
+   "what_hinders": [
+    "The lack of music in the lesson."
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 5,
+     "topic": "movement",
+     "observation": "Two men are dancing and clapping their hands.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 107,
+     "end_s": 115,
+     "topic": "teaching",
+     "observation": "The teacher is demonstrating the first step of the dance.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 130,
+     "end_s": 135,
+     "topic": "teaching",
+     "observation": "The teacher is explaining the second step of the dance.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 421,
+     "end_s": 425,
+     "topic": "teaching",
+     "observation": "The teacher is explaining the second part of the dance.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "cZg93ZLGbAY",
@@ -166,6 +641,15 @@
    }
   }
  ],
- "fingerprint": "ecdf87d0d4509dd3",
- "updated": "2026-12-06"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 5,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/yarkhushta.json"
+ },
+ "fingerprint": "1dcf3675c208d152",
+ "updated": "2026-12-17"
 }

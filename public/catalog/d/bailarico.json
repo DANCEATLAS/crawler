@@ -29,6 +29,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Bailarico",
   "wikidata_qid": "Q4848300",
   "unesco": false,
+  "hero_video_youtube_id": "ejhQNzraz5k",
+  "video_stack": [
+   {
+    "youtube_id": "ejhQNzraz5k",
+    "role": "hero",
+    "title": "Descasca de Marmelete 2011 - O Bailarico",
+    "channel": "refoias",
+    "hd": true
+   },
+   {
+    "youtube_id": "HXpziiC5A-k",
+    "role": "rendition",
+    "title": "Adrian y Anita Word Team Project. Team Zürich BailaRico",
+    "channel": "Victor Ortega",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -41,7 +58,13 @@
   "pipeline_version": "v3.3",
   "profile_long": "Bailarico (also known as bailharico) is an established Portuguese folk dance that captures the communal spirit of rural social gatherings across Portugal. Structured as a social circle dance performed in partnered pairs, the dance reflects Portuguese community celebrations where music and coordinated spatial movement unite participants of all ages. Historical origins and regional specificities remain largely unrecorded in accessible international documentation, but its classification as a classic Portuguese folk dance aligns it with the vibrant festive heritage of the country.\n\nThe dance is distinguished by a clear two-part choreographic structure matching the phrasing of its accompanying music. Dancers form a large circle composed of couples where partners face directly toward one another without initial contact, turning their backs to the neighboring pairs. In the opening section of the music, the circle rotates continuously. During this circular progression, the men move forward toward their partners while the women back away, both executing light baby bouncing steps. Throughout this introductory promenade, both male and female dancers hold their hands raised in the air, creating a striking communal silhouette.\n\nWhen the second part of the musical arrangement begins, the character of the movement shifts dramatically from independent stepping to close contact. The partners close the distance between them, embrace, and transition into a waltz step. Rather than travelling along the circle during this waltz section, the couple remains anchored in one spot, spinning vigorously in place first to one side and then reversing direction to spin toward the other side. This alternation between uncoupled linear advances and tightly paired rotational figures defines the energetic arc of Bailarico.\n\nWhile specific instruments, vocal traditions, regional variants, and named historical practitioners are not described in sources, the physical interplay of Bailarico reflects the social courting and festive dynamics common to traditional European community dances. Its simple binary progression—moving from collective circle orientation to intimate paired spinning—makes it accessible yet lively, maintaining its position within the broader tapestry of Portuguese folk choreographies.",
   "movie_ready": false,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-17T17:46:58Z",
+   "soft_fail": []
+  }
  },
  "profile": {
   "sections": {
@@ -225,7 +248,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -237,36 +260,76 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "ejhQNzraz5k",
+   "url": "https://www.youtube.com/watch?v=ejhQNzraz5k",
+   "analysed_on": "2026-12-17",
+   "observation": {
+    "setting": "A large, brightly lit indoor hall with a tiled floor, likely a community center or event space, with an audience seated on chairs along the walls.",
+    "dancers": "Multiple couples, mixed gender and age, including adults and children.",
+    "formation_and_space": "Couples are scattered across the floor, moving in a general counter-clockwise direction around the room.",
+    "posture": "Upright, relaxed torso, with knees slightly bent to accommodate the stepping.",
+    "footwork": "A simple, rhythmic stepping pattern, with weight shifting from one foot to the other in time with the music; precise footwork is difficult to see due to the camera angle and distance.",
+    "arms_and_hands": "Couples hold each other in a standard ballroom-style embrace, with one hand joined and the other placed on the partner's back or shoulder.",
+    "hips_and_torso": "The torso remains relatively stable, with slight swaying or rotation in the hips as the couples move.",
+    "partnering": "Couples maintain a close, continuous hold throughout the dance, with the man leading and the woman following.",
+    "levels_jumps_turns": "The dance is performed at a single level, with no jumps, squats, or floor work; occasional simple turns are performed by some couples.",
+    "costume_and_props": "Casual, everyday clothing; no specific props are used.",
+    "cannot_infer": "The exact footwork and weight transfer are difficult to discern due to the low resolution and distance of the camera.",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "electronic keyboard"
+     ],
+     "vocals": "male solo",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "Couples moving in a close, rhythmic embrace, stepping in time with the music."
+     },
+     {
+      "start_s": 110,
+      "end_s": 115,
+      "what": "A dancer lifting a child onto their back while continuing to move in the dance formation."
+     },
+     {
+      "start_s": 210,
+      "end_s": 215,
+      "what": "A couple performing a simple, graceful turn while maintaining their hold."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 13,
+  "gaps": 12,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/bailarico.json"
  },
- "fingerprint": "0a7c9afaf0ac3484",
- "updated": "2026-11-21"
+ "fingerprint": "d5afd9a69daec2bd",
+ "updated": "2026-12-17"
 }

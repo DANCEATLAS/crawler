@@ -262,7 +262,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -270,19 +270,61 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "signature_moves": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "mUM8GyFdYRs",
+   "url": "https://www.youtube.com/watch?v=mUM8GyFdYRs",
+   "analysed_on": "2026-12-17",
+   "observation": {
+    "setting": "outdoor stage at a public festival",
+    "dancers": "group of 10, mixed gender",
+    "formation_and_space": "couples in a line, moving in a circle",
+    "posture": "upright torso, knees slightly bent, weight shifts between feet",
+    "footwork": "small, rhythmic steps, shifting weight on the beat; exact footwork is obscured by the camera angle and distance",
+    "arms_and_hands": "arms held at shoulder height, hands making gentle, fluid gestures",
+    "hips_and_torso": "subtle swaying of the hips and torso",
+    "partnering": "couples dance, maintaining a distance, no physical contact",
+    "levels_jumps_turns": "dancers occasionally squat and rise, no jumps or complex turns",
+    "costume_and_props": "traditional Malay attire: women in kebaya and sarong, men in baju melayu and songkok",
+    "cannot_infer": "exact footwork and weight transfer are difficult to see due to camera distance and low resolution",
+    "music_heard": {
+     "instruments": [
+      "drums",
+      "keyboard"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 1,
+      "end_s": 10,
+      "what": "couples moving in a line with rhythmic, small steps"
+     },
+     {
+      "start_s": 208,
+      "end_s": 214,
+      "what": "dancers squatting in unison while maintaining arm gestures"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -292,6 +334,6 @@
   "polished": false,
   "file": "episodes/joget.json"
  },
- "fingerprint": "dc67bcbefaf4b286",
- "updated": "2026-12-16"
+ "fingerprint": "76a5f2eda7403b3b",
+ "updated": "2026-12-17"
 }

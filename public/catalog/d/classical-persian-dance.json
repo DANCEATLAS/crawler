@@ -53,6 +53,19 @@
    "checked_at": "2026-11-07T17:40:22Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "O54Ph5AZFOg",
+    "title": "persian dance tutorial/فیگورهای رقص کلاسیک ایرانی#persian #dance",
+    "channel": "Sahar Fit Dance",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "belly-dance",
    "ballet"
@@ -348,6 +361,148 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "eTv6rdfh3ng",
+   "url": "https://www.youtube.com/watch?v=eTv6rdfh3ng",
+   "title": "بخش سوم آموزش رقص کلاسیک ایرانی شب یلدا با آهنگ همایون شجریان | Persian Classical Dance Training",
+   "channel": "iamladydivine",
+   "analysed_on": "2026-12-17",
+   "level": "beginner",
+   "language": "Persian",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces the third part of the Persian classical dance training."
+    },
+    {
+     "t": "0:13",
+     "seconds": 13,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the first movement, starting from the end of the second part."
+    },
+    {
+     "t": "1:10",
+     "seconds": 70,
+     "segment": "breakdown",
+     "note": "The teacher explains the hand movements for the first figure."
+    },
+    {
+     "t": "1:54",
+     "seconds": 114,
+     "segment": "follow_along",
+     "note": "The teacher combines the hand and leg movements."
+    },
+    {
+     "t": "3:11",
+     "seconds": 191,
+     "segment": "breakdown",
+     "note": "The teacher introduces the second figure and explains the hand movements."
+    },
+    {
+     "t": "7:30",
+     "seconds": 450,
+     "segment": "breakdown",
+     "note": "The teacher explains the leg movements for the final figure."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Needle move",
+     "counts": "1-2-3",
+     "description": "A small step to the side with a needle-like movement."
+    },
+    {
+     "name": "Big step",
+     "counts": "1",
+     "description": "A large step with the opposite leg followed by a pause."
+    },
+    {
+     "name": "Wrist twist",
+     "counts": "1-2-3",
+     "description": "A rotation of the wrist from the palm to the back of the hand."
+    }
+   ],
+   "cues": [
+    "Start with three needle moves to the side",
+    "Take a big step with the opposite leg",
+    "Twist your wrist from up to down",
+    "Bring down the upper hand",
+    "Brush up the other hand from your hip",
+    "Try to kick your shoulders forward and backward"
+   ],
+   "images": [
+    "The movement of the hands is described as a circle.",
+    "The movement of the hands is compared to the number 7."
+   ],
+   "common_mistakes": [
+    "Moving hands in the same line.",
+    "Not keeping the chest facing forward.",
+    "Keeping the shoulder up while moving the hands."
+   ],
+   "safety": [
+    "Keep your shoulders down while brushing your hands above your head."
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions, breaking down complex movements into manageable parts. She maintains a professional and encouraging tone throughout the tutorial.",
+   "distinctive_method": "The teacher uses a mirror to help students learn the movements, which is a common and effective teaching method in dance.",
+   "what_works": [
+    "The teacher breaks down the movements into small, manageable parts.",
+    "The teacher uses clear and concise verbal cues.",
+    "The teacher provides a mirror view, which helps with learning the movements."
+   ],
+   "what_hinders": [
+    "The video does not have any music, which makes it difficult to understand the rhythm of the dance."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher stands in front of a mirror and explains the lesson.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 20,
+     "end_s": 30,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the needle move.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 110,
+     "end_s": 120,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the hand movements.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 154,
+     "end_s": 164,
+     "topic": "movement",
+     "observation": "The teacher combines the hand and leg movements.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 311,
+     "end_s": 321,
+     "topic": "teaching",
+     "observation": "The teacher explains the second figure.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -420,6 +575,6 @@
   "polished": false,
   "file": "episodes/classical-persian-dance.json"
  },
- "fingerprint": "89a561002fa8e299",
- "updated": "2026-12-16"
+ "fingerprint": "4998d579a700a9ea",
+ "updated": "2026-12-17"
 }

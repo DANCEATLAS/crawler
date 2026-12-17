@@ -1,0 +1,68 @@
+{
+ "youtube_id": "1AYZeGBTvRk",
+ "slug": "contradanza",
+ "dance": "Contradanza",
+ "kind": "performance",
+ "analysed_at": "2026-12-17T18:47:16Z",
+ "url": "https://www.youtube.com/watch?v=1AYZeGBTvRk",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "not_the_dance",
+ "observation": {
+  "setting": "A stage with a large screen in the background displaying changing patterns and a flag, during a public performance.",
+  "dancers": "A group of 10 dancers, mixed men and women.",
+  "formation_and_space": "The dancers move in lines, circles, and pairs, frequently changing formations across the stage.",
+  "posture": "The torso is generally upright, with knees slightly bent and flexible, maintaining a grounded stance.",
+  "footwork": "The footwork is rhythmic and energetic, involving quick, precise steps, hops, and taps that align with the beat. The low-resolution video makes it difficult to discern the exact weight transfer.",
+  "arms_and_hands": "The dancers hold small, colorful sticks or batons in their hands, which they wave, raise, and move in coordination with their steps.",
+  "hips_and_torso": "The torso remains relatively stable while the hips and legs engage in rhythmic movements.",
+  "partnering": "The dancers interact in pairs, occasionally holding hands or moving in synchronized patterns, but there is no close contact or lead-and-follow partnering.",
+  "levels_jumps_turns": "The dancers perform small jumps, hops, and occasional turns, maintaining a consistent level throughout the performance.",
+  "costume_and_props": "The dancers wear colorful, traditional-style costumes with hats and hold small, colorful sticks or batons.",
+  "cannot_infer": "The low-resolution video makes it difficult to discern the exact weight transfer or the speed of the footwork.",
+  "music_heard": {
+   "instruments": [
+    "percussion",
+    "string instruments"
+   ],
+   "vocals": "none",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "what": "The dancers move in a synchronized, rhythmic pattern, waving their batons in the air while performing quick, light steps."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-17T18:59:46Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "Peruvian folk dance (Contradanza de Huamachuco)",
+    "why": "The video depicts a specific Peruvian folk dance from the Andes, which is distinct from the 18th-century Cuban salon dance described.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "Peruvian Contradanza dance",
+    "why": "The video title and details specify 'Ritmos y Matices del Perú' with dancers holding batons, which is a Peruvian folk dance, not the Cuban contradanza.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
+}

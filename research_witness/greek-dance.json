@@ -1,0 +1,141 @@
+{
+ "slug": "greek-dance",
+ "version": 4,
+ "fingerprint": "b480b09c61d6e70d",
+ "asked_at": "2026-12-17T19:31:41Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Greek_dances",
+   "kind": "encyclopedia",
+   "chars": 7400
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Griechischer_Tanz",
+   "kind": "encyclopedia",
+   "chars": 7792
+  },
+  {
+   "url": "https://archive.org/details/antiquegreekdan00emmagoog",
+   "kind": "book",
+   "chars": 4346
+  },
+  {
+   "url": "https://archive.org/details/cu31924019239668",
+   "kind": "book",
+   "chars": 4316
+  },
+  {
+   "url": "https://doi.org/10.26773/smj.190204",
+   "kind": "study",
+   "chars": 1147,
+   "index": "doaj",
+   "title": "Evaluating Dancers’ Participation Motives: The Use of the Greek Version of the BRSQ"
+  },
+  {
+   "url": "https://hal.science/hal-05909970v1",
+   "kind": "study",
+   "chars": 2874,
+   "index": "hal",
+   "title": "Immediate effects of tango, greek dance and physical exercise in young adults / Effets immédiats d’une séance de tango, de danse grecque et d’exercice physique chez des jeunes adultes"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ793166",
+   "kind": "study",
+   "chars": 1035,
+   "index": "eric",
+   "title": "The Folk Dance as Theatrical Performance and the Training of Dance Teachers"
+  },
+  {
+   "url": "https://doi.org/10.6092/issn.2036-1599/7676",
+   "kind": "study",
+   "chars": 1227,
+   "index": "doaj",
+   "title": "Zorba’s Dance: evolution af a modern myth"
+  },
+  {
+   "url": "https://shs.hal.science/halshs-01429455v1",
+   "kind": "study",
+   "chars": 937,
+   "index": "hal",
+   "title": "Jean-Georges Noverre's ballets inspired by ancient Greece"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "There are over 10,000 traditional dances that come from all regions of Greece.",
+   "stands_on": "https://en.wikipedia.org/wiki/Greek_dances",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Traditional Greek dancing has a primarily social function.",
+   "stands_on": "https://en.wikipedia.org/wiki/Greek_dances",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Epirote dances are the most slow and heavy in all of Greece.",
+   "stands_on": "https://en.wikipedia.org/wiki/Greek_dances",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Since 1976, the Greek Orthodox Metropolis of San Francisco has held a convention that allows Greek Dance groups",
+   "stands_on": "https://en.wikipedia.org/wiki/Greek_dances",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Einer der ältesten Griechischen Tänze, der Kalamatianós, ist vermutlich schon zur Zeit Homers getanzt worden.",
+   "stands_on": "https://de.wikipedia.org/wiki/Griechischer_Tanz",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Der Sirtaki ist heute Teil des Repertoires vieler griechischer Volkstanzgruppen.",
+   "stands_on": "https://de.wikipedia.org/wiki/Griechischer_Tanz",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 1,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 0,
+  "otherwise": 0,
+  "part": 0,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 5,
+   "source": "https://doi.org/10.6092/issn.2036-1599/7676",
+   "quote": "the syrtaki as “new tardition”, especially created for Cacoyannis’ movie in 1964: a “new myth”.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 8,
+  "hal": 3,
+  "eric": 4
+ }
+}

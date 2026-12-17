@@ -1,6 +1,6 @@
 # Clogging — episode pack
 
-*Status: draft · built 2026-11-24 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to
 
@@ -140,8 +140,7 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: doing steps too big to speed up later
-NARRATION: Teachers of this dance warn against: making sounds behind your body like a wall
+NARRATION: Teachers of this dance warn against: moving the feet behind the body instead of keeping them in front
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform heel taps and toe drops while seated upright in a sturdy chair. · For children: A rhythm-matching game where children mimic the caller's foot taps to a fiddle tune.
 MUSIC: silence
@@ -211,8 +210,7 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: doing steps too big to speed up later
-NARRATION: Teachers of this dance warn against: making sounds behind your body like a wall
+NARRATION: Teachers of this dance warn against: moving the feet behind the body instead of keeping them in front
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform heel taps and toe drops while seated upright in a sturdy chair. · For children: A rhythm-matching game where children mimic the caller's foot taps to a fiddle tune.
 MUSIC: silence
@@ -281,8 +279,7 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: doing steps too big to speed up later
-NARRATION: Teachers of this dance warn against: making sounds behind your body like a wall
+NARRATION: Teachers of this dance warn against: moving the feet behind the body instead of keeping them in front
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform heel taps and toe drops while seated upright in a sturdy chair. · For children: A rhythm-matching game where children mimic the caller's foot taps to a fiddle tune.
 MUSIC: silence
@@ -329,7 +326,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 5-6-7-8
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 8
-Cues: left foot go; brush brush step; double step rock step
-Common mistakes the studied teachers name: doing steps too big to speed up later; making sounds behind your body like a wall
+Cues: brush brush step; double step rock step
+Common mistakes the studied teachers name: moving the feet behind the body instead of keeping them in front
 
 Sources (5): https://en.wikipedia.org/wiki/Clogging; https://www.wikidata.org/wiki/Q488656; https://fr.wikipedia.org/wiki/Clogging; https://de.wikipedia.org/wiki/Clogging; https://archive.org/details/ERIC_ED376006

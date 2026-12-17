@@ -1,0 +1,199 @@
+{
+ "slug": "mazurka",
+ "version": 4,
+ "fingerprint": "b3ebb711b4b4fa78",
+ "asked_at": "2026-12-17T19:34:33Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Mazurka",
+   "kind": "encyclopedia",
+   "chars": 13162
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Mazurca",
+   "kind": "encyclopedia",
+   "chars": 4007
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Mazurka",
+   "kind": "encyclopedia",
+   "chars": 7999
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Mazurca",
+   "kind": "encyclopedia",
+   "chars": 1324
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Mazurka",
+   "kind": "encyclopedia",
+   "chars": 5579
+  },
+  {
+   "url": "https://archive.org/details/danceman235",
+   "kind": "book",
+   "chars": 4406
+  },
+  {
+   "url": "https://archive.org/details/latinamericanpia00newy",
+   "kind": "book",
+   "chars": 1008
+  },
+  {
+   "url": "https://archive.org/details/albumoffivepiece00debu",
+   "kind": "book",
+   "chars": 828
+  },
+  {
+   "url": "https://doi.org/10.15385/jmo.2026.17.1.2",
+   "kind": "study",
+   "chars": 1562,
+   "index": "doaj",
+   "title": "A Man Without a Nation: An Examination of Chopin’s Polish Sympathies in His Life and Music"
+  },
+  {
+   "url": "https://media.hal.science/medihal-01987733v1",
+   "kind": "study",
+   "chars": 1051,
+   "index": "hal",
+   "title": "Fonds Francine Lancelot - Les sociétés de farandole en Provence et en Languedoc : verso de la carte postale représentant la Mazurka de la Font de Sant Bertoumieu par le groupe \"Lou Mimosa\" dans les an"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED482840",
+   "kind": "study",
+   "chars": 761,
+   "index": "eric",
+   "title": "How To Dance through Time. Volume I: The Romance of Mid-19th Century Couple Dances. Beginning Level. [Videotape]."
+  },
+  {
+   "url": "https://doi.org/10.16926/em.2019.14.14",
+   "kind": "study",
+   "chars": 2417,
+   "index": "doaj",
+   "title": "Manuscripts of violin works by Marceli Popławski from the collections of the National Library in Warsaw"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED482844",
+   "kind": "study",
+   "chars": 752,
+   "index": "eric",
+   "title": "How To Dance through Time. Volume V: Victorian Era Couple Dances. [Videotape]."
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The mazurka features strong accents placed irregularly on the second or third beat.",
+   "stands_on": "https://en.wikipedia.org/wiki/Mazurka",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The mazurka is a cycle of three folk dances: the mazur, kujawiak, and oberek.",
+   "stands_on": "https://en.wikipedia.org/wiki/Mazurka",
+   "said_too": [
+    {
+     "source": "https://doi.org/10.15385/jmo.2026.17.1.2",
+     "kind": "study",
+     "the_same_encyclopedia": false,
+     "quote": "The mazurka is a broad term for a group of dances that include the mazur, the oberek and the kujawiak."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Chopin composed 58 mazurkas, significantly stylizing the form for the concert hall.",
+   "stands_on": "https://en.wikipedia.org/wiki/Mazurka",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Mazurca",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Especialmente fue Frédéric Chopin el principal precursor de esta estilizada forma musical en la música clásica y de concierto. Escribió 61 mazurcas, en las que claramente se establece su ritmo característico."
+    },
+    {
+     "source": "https://de.wikipedia.org/wiki/Mazurka",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "International bekannt wurde die Mazurka durch Frédéric Chopin, der an die 60 Mazurkas für Klavier komponierte und diesen Tanz damit auch in die Kunstmusik einführte."
+    }
+   ]
+  },
+  {
+   "text": "The Irish version of the mazurka is consistently accented on the second beat.",
+   "stands_on": "https://en.wikipedia.org/wiki/Mazurka",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The mazurka was a prominent dance in the ballrooms of the Russian Empire.",
+   "stands_on": "https://en.wikipedia.org/wiki/Mazurka",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In the French Antilles, the mazurka evolved into the 'mazouk' and later 'zouk'.",
+   "stands_on": "https://en.wikipedia.org/wiki/Mazurka",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance requires a majestic and proud attitude with extreme flexibility.",
+   "stands_on": "https://archive.org/details/danceman235",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 1,
+  "otherwise": 2,
+  "part": 2,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Mazurca",
+   "quote": "Una forma estilizada de la música sobre la base de una de las 3 danzas: mazur, oberek o kujawiak.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://es.wikipedia.org/wiki/Mazurca",
+   "quote": "Se convirtió en el baile de moda de las grandes capitales europeas durante este siglo.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://fr.wikipedia.org/wiki/Mazurka",
+   "quote": "Elle est une composante de la musique et des danses traditionnelles de la Martinique, appartenant aux musiques dites de « Saint-Pierre », du nom de cette ville, ancienne capitale de la Martinique.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 6,
+  "hal": 9,
+  "eric": 2
+ }
+}

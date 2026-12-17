@@ -1,8 +1,8 @@
 # Chukchu — episode pack
 
-*Status: draft · built 2026-12-16 · judge 9.7 · 6/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 9.7 · 6/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the music & instruments section; notable figures; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the music & instruments section; notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An Andean cultural historian and festival performer passionate about regional theatrical traditions.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Dancing the Outbreak in the Andes
 NARRATION: This is Chukchu. Historical origin ongoing.
-ON SCREEN: Hero video, first 10 seconds (rKlvRzbXMFM)
+ON SCREEN: Hero video, first 10 seconds (oOaE_OAOYyU)
 ON SCREEN: Title card: Chukchu · Peru · Historical origin ongoing
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ MUSIC: underscore
 NARRATION: The dance is structured around theatrical interaction between distinct character roles: sick individuals, doctors, nurses, assistants, and mosquitoes.
 NARRATION: The troupe performs energetic choreography that includes throwing flour over spectators to physically imitate the spread of malaria.
 NARRATION: Watch for Flour throwing.
-ON SCREEN: Hero video full screen, 30–45 s (rKlvRzbXMFM)
+ON SCREEN: Hero video full screen, 30–45 s (oOaE_OAOYyU)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Troupe-based parade and open crowd spaces during public festivals.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -290,7 +290,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'rKlvRzbXMFM', 'checked_by_vision_model': False, 'title': 'Chukchu awlsam taka tih rem dan tha ber || Ui leh zawhte an zun leh rim awlsam taka tih reh dan🤗'}
+Hero video: {'youtube_id': 'oOaE_OAOYyU', 'checked_by_vision_model': True, 'title': 'HUAROCONDO VIRGEN DEL CARMEN 2009 CHUKCHU'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Sickly plantation masks, White clouds of thrown flour in festival streets, Dramatic medical satire props and characters
@@ -300,9 +300,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 364 tutorial(s) of the folk-circle family studied · videos studied: 364
+Source: 383 tutorial(s) of the folk-circle family studied · videos studied: 383
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; 1 2 3 4 5 6; step kick step kick; hop back; un dos tres; let's go; putar; adentro
+Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; remate; step kick step kick; hop back; golpe; 1 2 3 4 5 6; let's go; putar
 
 Sources (2): https://en.wikipedia.org/wiki/Chukchu; https://www.wikidata.org/wiki/Q17042142

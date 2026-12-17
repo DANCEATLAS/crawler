@@ -256,7 +256,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -264,27 +264,64 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "arms": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "R3cV1KE_gAA",
+   "url": "https://www.youtube.com/watch?v=R3cV1KE_gAA",
+   "analysed_on": "2026-12-17",
+   "observation": {
+    "setting": "stage performance in a theater with painted set pieces",
+    "dancers": "group of children; boys in white trousers and vests dancing, girls in traditional dresses standing in a line watching",
+    "formation_and_space": "a line of boys holding shoulders/arms who form a circle and squat together",
+    "posture": "upright torso when standing, bending knees into deep squats",
+    "footwork": "stepping side to side, grapevines, and springing motions while in circular movement; precise footwork occluded by distance and camera angle",
+    "arms_and_hands": "arms extended and held across neighbors' shoulders in a line or circle",
+    "hips_and_torso": "torso upright, bending at knees for deep squatting drops",
+    "partnering": "group hold by shoulders/arms",
+    "levels_jumps_turns": "standing and deep squatting levels, circular turning",
+    "costume_and_props": "boys wear white trousers, white shirts with wide sleeves, dark vests, and headwear; girls wear traditional long skirts, aprons, blouses, and head coverings",
+    "cannot_infer": "exact weight transfers and intricate footwork details due to wide camera angle and resolution",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "clarinet",
+      "percussion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 27,
+      "end_s": 32,
+      "what": "the line of boys closes into a circle and all drop down into deep squats while maintaining their shoulder hold"
+     },
+     {
+      "start_s": 39,
+      "end_s": 44,
+      "what": "dancers in deep squat position shuffle or step in a circle before rising back up"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -294,6 +331,6 @@
   "polished": false,
   "file": "episodes/loulouvikos.json"
  },
- "fingerprint": "7b95b3617799c03e",
- "updated": "2026-12-16"
+ "fingerprint": "76e5f7e1ff96a60d",
+ "updated": "2026-12-17"
 }

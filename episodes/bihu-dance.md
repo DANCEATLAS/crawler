@@ -1,6 +1,6 @@
 # Bihu — episode pack
 
-*Status: draft · built 2026-12-16 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); notable figures; two or more connections
 
@@ -327,7 +327,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 8
-Cues: 1 2 3 4 5 6 7 8; kokal bhanga; hori gita; sereki pak; pakhila pak; mourai sali dhora; takuri pak; hauli pak
+Cues: 1 2 3 4 5 6 7 8; sereki pak; pakhila pak; mourai sali dhora; takuri pak; hauli pak; kokal bhanga; hori gita
 Common mistakes the studied teachers name: bending the knees too much while breaking the waist; moving too roughly instead of smoothly; placing hands on the sides of the waist instead of the back; moving shoulders and back instead of hips
 
 Sources (4): https://en.wikipedia.org/wiki/Bihu_dance; https://www.wikidata.org/wiki/Q3351768; https://archive.org/details/kacharis009491mbp; https://archive.org/details/celebrationoflif0000pani

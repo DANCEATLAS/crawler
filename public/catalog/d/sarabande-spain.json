@@ -45,7 +45,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Sarabande",
   "wikidata_qid": "Q208593",
   "unesco": false,
-  "hero_video_youtube_id": "7uQVRwOKPRY",
+  "hero_video_youtube_id": "nPJ64_BnE3w",
+  "video_stack": [
+   {
+    "youtube_id": "nPJ64_BnE3w",
+    "role": "hero",
+    "title": "Understanding Form: The Sarabande",
+    "channel": "Musica Universalis",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -89,11 +98,8 @@
   "hero_source": "crawler:qc_failed_pending_recrawl",
   "hero_qc": {
    "verdict": "fail",
-   "checked_at": "2026-11-11T18:47:57Z",
-   "soft_fail": [
-    "named",
-    "not_talking_head"
-   ]
+   "checked_at": "2026-12-17T17:41:28Z",
+   "soft_fail": []
   },
   "related_slugs": [
    "chaconne-spain",
@@ -304,6 +310,18 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "La Naissance de Vénus",
+    "url": "https://archive.org/details/Naissance_de_Venus",
+    "year": 2008,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "La Naissance de Vénus Zinzendorfhaus 12te April 18h Barbara Leitherer, Tanz François Joubert-Caillet, Orchester Ballet Royal de la Naissance de Vénus (1665) Jean-Baptiste Lully (1632-1687) Ouverture Premier Entrée Madame representans Vénus sortant de la mer 3e Entrée Æole & les 4 Vents Bourée pour l",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-16T20:27:10Z",
   "qc_score": 9.85
  },
@@ -336,6 +354,6 @@
   "polished": false,
   "file": "episodes/sarabande-spain.json"
  },
- "fingerprint": "190789f6008fb935",
- "updated": "2026-12-16"
+ "fingerprint": "cae682247c8d6315",
+ "updated": "2026-12-17"
 }

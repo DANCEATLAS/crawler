@@ -1,0 +1,223 @@
+{
+ "youtube_id": "_ca2i1zeLFw",
+ "slug": "siciliana",
+ "dance": "siciliana",
+ "title": "Come ballare la tarantella siciliana , imparare i  balli di gruppo . Scuola danza con Raffaella",
+ "channel": "Marco",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-17T18:18:49Z",
+ "url": "https://www.youtube.com/watch?v=_ca2i1zeLFw",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher demonstrates steps clearly in a studio with students, breaking down movements step-by-step and speaking directly to the camera and class. She uses verbal prompts and repetitions to ensure students understand the choreography.",
+  "language": "Italian",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:09",
+    "segment": "breakdown",
+    "note": "Teacher breaks down the first step, 'destra e sinistra'."
+   },
+   {
+    "t": "0:21",
+    "segment": "breakdown",
+    "note": "Teacher repeats the step breakdown and explains direction."
+   },
+   {
+    "t": "0:34",
+    "segment": "breakdown",
+    "note": "Teacher introduces the 'sciuri sciuri' step variant."
+   },
+   {
+    "t": "1:02",
+    "segment": "breakdown",
+    "note": "Teacher explains the next part with walking steps and turns."
+   },
+   {
+    "t": "1:34",
+    "segment": "music_practice",
+    "note": "Students practice the steps with music playing."
+   },
+   {
+    "t": "2:40",
+    "segment": "mistakes",
+    "note": "Teacher discusses common mistakes regarding turning directions."
+   }
+  ],
+  "counting_scheme": "destra-sinistra / 1-2-3 / 4 volte",
+  "cues": [
+   "destra",
+   "sinistra",
+   "sciuri sciuri"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": 4
+  },
+  "common_mistakes": [
+   "turning the wrong way on the right and left turns"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "destra sinistra",
+    "counts": "1-2",
+    "description": "Stepping right and left with arm movements."
+   },
+   {
+    "name": "sciuri sciuri",
+    "counts": "1-2-3",
+    "description": "Folk step sequence with turns and arm gestures."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "repetitive breakdown of steps",
+    "demonstrating slowly before adding music"
+   ],
+   "what_hinders": [
+    "some side angles or blocked views from other students"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:09",
+    "text": "Attenzione, questo lo sapete fare."
+   },
+   {
+    "t": "0:20",
+    "text": "Ripeto."
+   },
+   {
+    "t": "0:52",
+    "text": "Ricapitolando sciuri sciuri."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 9,
+    "end_s": 20,
+    "topic": "teaching",
+    "observation": "Teacher demonstrates footwork and arm placement facing the camera in a studio setting.",
+    "viewpoint": "front, unknown mirror",
+    "cannot_infer": "exact weight distribution",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Breaking down folk steps into verbalized directional components ('destra', 'sinistra') combined with vocalizing song lyrics ('sciuri sciuri') while teaching."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-17T18:41:41Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "destra / sinistra / 1-2-3",
+    "steps": [
+     {
+      "t": "0:12",
+      "name": "sciuri sciuri",
+      "counts": "",
+      "feet": "step right to right side, then left to left side",
+      "body": "arms move circularly, turning slightly"
+     },
+     {
+      "t": "0:35",
+      "name": "sciuri sciuri turn",
+      "counts": "",
+      "feet": "step right and turn right, then left and turn left",
+      "body": "arms up, turning in place"
+     },
+     {
+      "t": "1:03",
+      "name": "stropa",
+      "counts": "sinistra / 1-2-3",
+      "feet": "step left and cross, then step and tap",
+      "body": "hands on hips"
+     },
+     {
+      "t": "1:10",
+      "name": "stropa right",
+      "counts": "destra / 1-2-3",
+      "feet": "step right and cross, then step and tap",
+      "body": "hands on hips"
+     },
+     {
+      "t": "1:16",
+      "name": "sciuri sciuri travel",
+      "counts": "",
+      "feet": "step right, step left, turning",
+      "body": "arms up, turning"
+     }
+    ],
+    "pattern": "sciuri sciuri turns and travelling steps alternating with stropa steps",
+    "cannot_tell": "none",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "destra-sinistra",
+    "steps": [
+     {
+      "t": "0:12",
+      "name": "sciuri sciuri",
+      "counts": "",
+      "feet": "step right, step left",
+      "body": "arms move in a circular motion"
+     },
+     {
+      "t": "0:35",
+      "name": "sciuri sciuri",
+      "counts": "",
+      "feet": "step right, step left",
+      "body": "turn to the right, then to the left"
+     },
+     {
+      "t": "1:03",
+      "name": "strofa",
+      "counts": "1-2-3",
+      "feet": "step left, step left, step right",
+      "body": "arms at waist"
+     },
+     {
+      "t": "1:10",
+      "name": "strofa",
+      "counts": "1-2-3",
+      "feet": "step right, step right, step left",
+      "body": "arms at waist"
+     }
+    ],
+    "pattern": "The dance consists of a repeating sciuri sciuri step followed by a strofa step.",
+    "cannot_tell": "The exact speed of the dance and the full choreography beyond the steps shown.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 1.0
+ }
+}

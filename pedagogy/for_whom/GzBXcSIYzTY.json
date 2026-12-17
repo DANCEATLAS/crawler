@@ -31,6 +31,27 @@
    "said_otherwise": 1,
    "said_to_anyone": 0,
    "on": "2026-12-16"
+  },
+  {
+   "start": 600,
+   "end": 1103,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.1-flash-lite",
+   "proposed": 6,
+   "outside_the_stretch": 0,
+   "limits": "The stretch does not show any specific instructions for learners with physical limitations or those who are not standing.",
+   "made_for": "people wanting to beat stress and boost their mood",
+   "checker": "gemini-3.5-flash-lite",
+   "controls": [
+    "said elsewhere",
+    "said to anyone",
+    "invented"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 5,
+   "on": "2026-12-17"
   }
  ],
  "moves": [
@@ -110,10 +131,21 @@
    "reader": "gemini-3.5-flash-lite",
    "checker": "gemini-3.1-flash-lite",
    "stretch": 0
+  },
+  {
+   "t": "15:55",
+   "who": "",
+   "kind": "about_them",
+   "says": "The teacher encourages the learners to make the movement their own, emphasizing that they should focus on releasing tension rather than performing perfectly.",
+   "cue": "I want you to make it your own.",
+   "case": "These learners want to beat stress.",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 600
   }
  ],
  "tries": {},
- "read_to": 600,
+ "read_to": 1103,
  "speakers": [],
  "people_of_the_craft": [],
  "made_for": "Beat Stress & Boost Your Mood | 18-Min Belly Dance Workout"

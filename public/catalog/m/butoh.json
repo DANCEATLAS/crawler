@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 3,
-  "missing": 26
+  "one_witness": 4,
+  "missing": 25
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -50,7 +50,36 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "qualities of air",
+     "counts": "improvisational",
+     "teacher": "shadowbody",
+     "lesson": "1ZV_eXjDHtE"
+    },
+    {
+     "step": "qualities of water",
+     "counts": "improvisational",
+     "teacher": "shadowbody",
+     "lesson": "1ZV_eXjDHtE"
+    },
+    {
+     "step": "qualities of fire",
+     "counts": "improvisational",
+     "teacher": "shadowbody",
+     "lesson": "1ZV_eXjDHtE"
+    },
+    {
+     "step": "qualities of earth",
+     "counts": "improvisational",
+     "teacher": "shadowbody",
+     "lesson": "1ZV_eXjDHtE"
+    }
+   ],
+   "witnesses": [
+    "the teacher shadowbody, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -104,6 +133,10 @@
    "state": "one witness",
    "value": [
     {
+     "call": "become that water",
+     "teachers": 1
+    },
+    {
      "call": "Crossed eye",
      "teachers": 1
     },
@@ -138,10 +171,6 @@
     {
      "call": "Subtle movement",
      "teachers": 1
-    },
-    {
-     "call": "White eye",
-     "teachers": 1
     }
    ],
    "witnesses": [
@@ -170,5 +199,5 @@
   "the_tradition_is_named": "Japan, Japan",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-17"
 }

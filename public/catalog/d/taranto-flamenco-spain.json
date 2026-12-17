@@ -260,28 +260,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 6,
+  "have": 11,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
    },
    {
     "key": "lesson_plan",
@@ -292,16 +276,69 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "cCBxy8n8KFM",
+   "url": "https://www.youtube.com/watch?v=cCBxy8n8KFM",
+   "analysed_on": "2026-12-17",
+   "observation": {
+    "setting": "indoor stage with arched back wall, potted plants, and brick-faced apron, lit performance space",
+    "dancers": "one female solo dancer, accompanied by three male performers on stage",
+    "formation_and_space": "solo dancer moving across the front of the stage while musicians and singers remain seated or standing at the back",
+    "posture": "upright torso, erect carriage with chest lifted, knees slightly bent during footwork",
+    "footwork": "fast percussive footwork with heel drops and toe taps striking the wooden stage, travelling steps, turns on heels",
+    "arms_and_hands": "expressive arm movements with rounded elbows, wrists circling, hands fluttering or holding the edges of the skirt",
+    "hips_and_torso": "torso turns and slight bends, subtle hip shifts as weight transfers during turns and footwork",
+    "partnering": "none",
+    "levels_jumps_turns": "frequent rapid spins and turns on the spot, staying at one vertical level without jumps",
+    "costume_and_props": "female dancer wears a black patterned top, a long red ruffled skirt with black underskirt ruffles, and a decorative shawl; hair tied back with red flower; accompanying men in dark suits",
+    "cannot_infer": "exact tempo meter feel and fine details of footwork articulation due to video compression and distance",
+    "music_heard": {
+     "instruments": [
+      "guitar"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "moderate",
+     "meter_feel": "free"
+    },
+    "signature_moments": [
+     {
+      "start_s": 57,
+      "end_s": 64,
+      "what": "rapid footwork section with heel-toe drumming while holding the skirt out wide"
+     },
+     {
+      "start_s": 138,
+      "end_s": 147,
+      "what": "continuous rapid turns with one arm raised high and skirt flaring"
+     },
+     {
+      "start_s": 248,
+      "end_s": 257,
+      "what": "percussive footwork sequence combined with upper body twists and sharp arm gestures"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -311,6 +348,6 @@
   "polished": false,
   "file": "episodes/taranto-flamenco-spain.json"
  },
- "fingerprint": "461f7175f060d2f7",
- "updated": "2026-12-16"
+ "fingerprint": "d1317d779e14b045",
+ "updated": "2026-12-17"
 }

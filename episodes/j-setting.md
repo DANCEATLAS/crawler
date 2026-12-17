@@ -1,6 +1,6 @@
 # J-Setting — episode pack
 
-*Status: draft · built 2026-12-16 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -333,9 +333,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 68 tutorial(s) of the african-diaspora family studied · videos studied: 68
+Source: 71 tutorial(s) of the african-diaspora family studied · videos studied: 71
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: 1-2-3; rock step; have fun; bend your knees; side step; long long and low; flick the wrist; connect underneath the wrist; marcacin 1; marcacin 2; 1-2-3-4; 1-2-3-5-6-7-8
+Cues: rock step; 1-2-3; have fun; bend your knees; 1-2-3-4; triple step; y cierra; y uno dos tres cuatro cinco seis siete ocho; side step; breathe when you need to; make it bigger with more hands; corrida
 
 Sources (2): https://en.wikipedia.org/wiki/J-Setting; https://www.wikidata.org/wiki/Q16973422

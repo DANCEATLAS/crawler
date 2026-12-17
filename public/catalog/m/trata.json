@@ -5,8 +5,8 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 9,
+  "held": 1,
+  "one_witness": 8,
   "missing": 20
  },
  "a_first_piece_could_be_asked_for": false,
@@ -51,7 +51,7 @@
     "the teacher Juan Carlos Battilani, in a filmed lesson"
    ],
    "count": 6,
-   "say_otherwise": 0
+   "say_otherwise": 1
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -64,7 +64,7 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
      "step": "sirtos",
@@ -83,9 +83,16 @@
      "counts": "6",
      "teacher": "Juan Carlos Battilani",
      "lesson": "05lnmJ4YITg"
+    },
+    {
+     "step": "Trata step",
+     "counts": "1-2-3-4",
+     "teacher": "Jim Gold International",
+     "lesson": "lQzcTm5qigo"
     }
    ],
    "witnesses": [
+    "the teacher Jim Gold International, in a filmed lesson",
     "the teacher Juan Carlos Battilani, in a filmed lesson"
    ]
   },
@@ -183,5 +190,5 @@
   "the_tradition_is_named": "Greece, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }

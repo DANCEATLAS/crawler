@@ -2,7 +2,7 @@
  "slug": "treble-reel",
  "name": "Treble reel",
  "pack_version": "e2",
- "built_at": "2026-12-16T22:32:06Z",
+ "built_at": "2026-12-17T19:25:50Z",
  "researched_at": "2026-11-29T17:59:04Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -320,9 +320,9 @@
      "duration_s": 60,
      "narration": [
       "Excessive arm movement, torso swaying, or falling behind the steady 2/2 pulse.",
+      "Teachers of this dance warn against: not pulling up enough",
       "Teachers of this dance warn against: dropping heels and creating extra sounds that muddy the rhythm",
-      "Teachers of this dance warn against: knees going out instead of staying together and turned out",
-      "Teachers of this dance warn against: not pulling up enough"
+      "Teachers of this dance warn against: knees going out instead of staying together and turned out"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -471,9 +471,9 @@
      "duration_s": 60,
      "narration": [
       "Excessive arm movement, torso swaying, or falling behind the steady 2/2 pulse.",
+      "Teachers of this dance warn against: not pulling up enough",
       "Teachers of this dance warn against: dropping heels and creating extra sounds that muddy the rhythm",
-      "Teachers of this dance warn against: knees going out instead of staying together and turned out",
-      "Teachers of this dance warn against: not pulling up enough"
+      "Teachers of this dance warn against: knees going out instead of staying together and turned out"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -619,9 +619,9 @@
      "duration_s": 60,
      "narration": [
       "Excessive arm movement, torso swaying, or falling behind the steady 2/2 pulse.",
+      "Teachers of this dance warn against: not pulling up enough",
       "Teachers of this dance warn against: dropping heels and creating extra sounds that muddy the rhythm",
-      "Teachers of this dance warn against: knees going out instead of staying together and turned out",
-      "Teachers of this dance warn against: not pulling up enough"
+      "Teachers of this dance warn against: knees going out instead of staying together and turned out"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -794,6 +794,10 @@
    "repetitions per step: about 2"
   ],
   "cues": [
+   "bang step",
+   "bang step treble hop toe heel down",
+   "down treble switch treble up",
+   "down treble treble step in",
    "bang",
    "step",
    "treble",
@@ -801,16 +805,12 @@
    "7-2-3 and 8-2-3",
    "treble hop back",
    "treble step in",
-   "let's try this all together",
-   "bang step",
-   "bang step treble hop toe heel down",
-   "down treble switch treble up",
-   "down treble treble step in"
+   "let's try this all together"
   ],
   "common_mistakes": [
+   "not pulling up enough",
    "dropping heels and creating extra sounds that muddy the rhythm",
-   "knees going out instead of staying together and turned out",
-   "not pulling up enough"
+   "knees going out instead of staying together and turned out"
   ],
   "segment_order": [
    "intro",
@@ -822,26 +822,6 @@
    "recap"
   ],
   "steps_as_taught": [
-   {
-    "name": "Beginner Treble Reel First Step",
-    "counts": "2-3 and",
-    "description": "A percussive combination featuring a bang, step, treble, and hop back in third position."
-   },
-   {
-    "name": "Treble hop back",
-    "counts": "7-2-3 and 8-2-3",
-    "description": "Starts with a treble, step, treble, hop back combination."
-   },
-   {
-    "name": "Treble step in",
-    "counts": "7-2-3 and 8-2-3",
-    "description": "Treble followed by stepping in instead of hopping back."
-   },
-   {
-    "name": "Combined treble reel routine",
-    "counts": "7-2-3-and-8-2-3",
-    "description": "Combines four beginner steps into a continuous treble reel sequence."
-   },
    {
     "name": "bang step",
     "counts": "7-2-3 and 8-2-3",
@@ -861,6 +841,26 @@
     "name": "step in",
     "counts": "1-2-3",
     "description": "A final step-in movement."
+   },
+   {
+    "name": "Beginner Treble Reel First Step",
+    "counts": "2-3 and",
+    "description": "A percussive combination featuring a bang, step, treble, and hop back in third position."
+   },
+   {
+    "name": "Treble hop back",
+    "counts": "7-2-3 and 8-2-3",
+    "description": "Starts with a treble, step, treble, hop back combination."
+   },
+   {
+    "name": "Treble step in",
+    "counts": "7-2-3 and 8-2-3",
+    "description": "Treble followed by stepping in instead of hopping back."
+   },
+   {
+    "name": "Combined treble reel routine",
+    "counts": "7-2-3-and-8-2-3",
+    "description": "Combines four beginner steps into a continuous treble reel sequence."
    }
   ]
  },
@@ -880,6 +880,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "edcdf022405f7a40dd39580944344542d06159f35b037f3dde229fd21d487145",
+ "input_fingerprint": "fc1d33a25606691e04bb58812ba3b7eaab092e9e7dfb93b5af8cee1fcd8c0d11",
  "hero_checked": "pass"
 }

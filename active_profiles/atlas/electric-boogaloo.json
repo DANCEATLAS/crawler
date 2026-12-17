@@ -1,41 +1,51 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
     "movement_profile": {
-      "arms_and_hands": "Arms out in Creepin; pointing hand gesture to challenge an opponent.",
-      "difficulty": "intermediate",
-      "footwork": "Fluid leg-oriented style including footwalks like Crazy legs and Walk-out.",
-      "formation_and_space": "Side-to-side movement in The Slot or Fresno.",
-      "hips_and_torso": "Utilizing rolls of the hips, knees, legs, and head; twisting various parts in sequence like a Rubik's Cube in Twist-o-flex.",
+      "arms_and_hands": "Arms are often extended during steps like the Creepin; hands may be used to push or pull body parts during the Twist-o-flex.",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "Utilizes rolls of the hips and torso to create fluid, wave-like motion.",
       "levels_and_jumps": "not described in sources",
       "partnering": "not described in sources",
       "posture": "not described in sources",
       "signature_moves": [
         {
-          "description": "A foundational step of Boogaloo done in Oakland inspired by cartoon's Goofy, typically done as an entry and exit step with arms out, legs extended.",
-          "name": "Creepin"
-        },
-        {
-          "description": "A footwalk created by Poppin Pete by watching a boy called Crazy Legs.",
-          "name": "Crazy legs"
-        },
-        {
-          "description": "A side-to-side movement ending in a hard pose or hit with the leg and arm of the side moved to.",
-          "name": "Fresno / The Slot"
-        },
-        {
-          "description": "A technique creating the impression of unnatural body joints by moving and twisting parts in sequence.",
+          "description": "Sequential twisting of body parts to create the impression of unnatural joints.",
           "name": "Twist-o-flex"
+        },
+        {
+          "description": "Side-to-side movement with a hit on each turn.",
+          "name": "The Slot"
         }
       ],
       "tempo_feel": "not described in sources",
       "what_to_avoid": "not described in sources"
     },
     "music_profile": {
-      "instruments": [
-        "not described in sources"
-      ],
+      "instruments": [],
       "meter": "not described in sources",
       "mood_keywords": [
         "funk"
@@ -43,19 +53,15 @@
       "musical_form": "not described in sources",
       "reference_recordings": [],
       "rhythm_pattern": "not described in sources",
-      "sound_description": "Danced to funk music, with specific tempo and instrumentation not detailed in the sources.",
+      "sound_description": "not described in sources",
       "tempo_bpm": "not described in sources",
       "vocal_style": "not described in sources"
     },
     "teaching": {
       "basic_steps": [
-        "Creepin",
-        "Crazy legs",
-        "The Slot / Fresno",
-        "Neck-o-flex",
-        "Old man",
-        "Twist-o-flex",
-        "Walk-out"
+        "Creepin: Entry step with arms out and legs extended.",
+        "The Slot: Side-to-side movement ending in a hard hit.",
+        "Twist-o-flex: Sequential twisting of body parts while keeping others still."
       ],
       "formation": "not described in sources",
       "level_notes": "not described in sources",
@@ -63,7 +69,7 @@
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "9bd727ad48f2e979c48e9f9a3d27c2677bad140a558b6236d708497c04f88c1f",
+  "fingerprint": "323917ccf5764cbf487080ee7bb38ddb90ae1366a07fd4b354438ef10fcb7c6e",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -71,9 +77,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "movement: posture, what_to_avoid",
-      "music_structure: meter, rhythm_pattern",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture, formation_and_space, what_to_avoid",
+      "music_structure: meter, rhythm_pattern, sound_description",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific musical characteristics (tempo, meter) that define the funk music used for electric boogaloo? Evidence needed: Musicological analysis of 1970s funk tracks associated with the Electric Boogaloos."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -97,7 +104,17 @@
   ],
   "music_options": [],
   "name": "electric boogaloo",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "bbf630a4aa6e2449",
+      "next_evidence": "Musicological analysis of 1970s funk tracks associated with the Electric Boogaloos.",
+      "question": "What are the specific musical characteristics (tempo, meter) that define the funk music used for electric boogaloo?",
+      "source": "https://en.wikipedia.org/wiki/Electric_boogaloo_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current sources only mention 'funk music' generally, which is insufficient for a music profile."
+    }
+  ],
   "research_file": "research_results/electric-boogaloo.json",
   "runtime_active": false,
   "scope": {

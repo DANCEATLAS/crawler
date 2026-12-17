@@ -30,6 +30,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Podaraki",
   "wikidata_qid": "Q7206621",
   "unesco": false,
+  "hero_video_youtube_id": "gmJ19lu4Ma4",
+  "video_stack": [
+   {
+    "youtube_id": "gmJ19lu4Ma4",
+    "role": "hero",
+    "title": "Podaraki. Dance greek. Choreography seniors.",
+    "channel": "Academia Bunicilor ",
+    "hd": true
+   },
+   {
+    "youtube_id": "zaQtIwTKavs",
+    "role": "rendition",
+    "title": "Danza Podaraki (Griega) - Danza Circular",
+    "channel": "Danzas del Mundo Chile",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -43,6 +60,12 @@
   "profile_long": "Podaraki is a historical Greek dance rooted in the Pontos region with documentation dating as far back as the 10th century. Over centuries of cultural continuity and geographic shift, the tradition has maintained its presence and is now actively performed in modern-day Turkey as well as the northern Thrace region. The name of the dance, Podaraki, translates from Greek as \"small foot,\" an ironic descriptor given that the physical execution centers heavily on powerful stomping performed with the 'podia', or feet, of the dancers. As a social form, Podaraki is danced by both men and women. Participants typically join together in an open circle formation, with straight-line formations appearing only rarely.\n\nThe auditory foundation of Podaraki is tied to a specific female song known alternatively as 'mpate koritsia sto horo', which translates to \"go girls to the dance.\" Lyrically, the song features a persona urging her peers to go out, dance, and embrace joy prior to entering marriage. As the song progresses into its second half, the thematic tone shifts into traditional social commentary. The protagonist voices sharp criticism directed at her husband, mother-in-law, and father-in-law for attempting to restrict her from dancing and seeking leisure. The narrative culminates as the singer details the methods she uses to exact revenge upon her husband, in-laws, and even her children for these constraints, blending playful rebellion with stark folk storytelling. Classified broadly under Greek folk dance traditions, Podaraki bridges ancient regional heritage with communal expression through its characteristic footwork and vocal accompaniment.",
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-17T17:47:30Z",
+   "soft_fail": []
+  },
   "tutorials": [
    {
     "youtube_id": "yH2LysZkqTA",
@@ -223,32 +246,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 13,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    },
    {
     "key": "picture",
@@ -257,8 +260,11 @@
   ],
   "via": {
    "footwork_counts": "lesson",
+   "posture": "performance",
+   "arms": "performance",
    "signature_moves": "lesson",
    "rhythm": "lesson",
+   "sound": "performance",
    "lesson_plan": "lesson",
    "study_video": "lesson"
   }
@@ -423,15 +429,61 @@
    }
   }
  ],
+ "performances": [
+  {
+   "youtube_id": "gmJ19lu4Ma4",
+   "url": "https://www.youtube.com/watch?v=gmJ19lu4Ma4",
+   "analysed_on": "2026-12-17",
+   "observation": {
+    "setting": "Indoor stage with blue backdrop and wooden flooring, performance event",
+    "dancers": "Group of 14 mature women and one man, mixed group",
+    "formation_and_space": "Semicircular line formation, facing inward/forward, staying stationary on the stage",
+    "posture": "Upright torso, relaxed knees, weight shifting from foot to foot",
+    "footwork": "Stepping side to side with small steps, rhythmic weight transfers synchronized with the music",
+    "arms_and_hands": "Dancers hold hands in a continuous line at waist height; arms slightly bent",
+    "hips_and_torso": "Minimal torso movement, gentle swaying corresponding to the stepping rhythm",
+    "partnering": "None, group hand-hold in a line",
+    "levels_jumps_turns": "No jumps, turns, or floor work; standing level throughout",
+    "costume_and_props": "Matching red embroidered vests over white shirts, dark trousers, red sashes; no props",
+    "cannot_infer": "Exact foot placement details and precise weight distribution are obscured by camera distance and stage lighting",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "percussion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 9,
+      "end_s": 25,
+      "what": "The group starts stepping in unison to the side while holding hands in a semicircular line"
+     },
+     {
+      "start_s": 25,
+      "end_s": 50,
+      "what": "Continuous rhythmic stepping to the left and right along the line formation"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 13,
+  "gaps": 12,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/podaraki.json"
  },
- "fingerprint": "51806793c2649382",
- "updated": "2026-11-29"
+ "fingerprint": "4beaf26a220538e0",
+ "updated": "2026-12-17"
 }

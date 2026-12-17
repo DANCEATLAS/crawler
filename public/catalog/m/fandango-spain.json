@@ -2,18 +2,22 @@
  "contract": "da_music_card_v1",
  "slug": "fandango-spain",
  "name": "Fandango",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 1,
-  "one_witness": 8,
-  "missing": 20
+  "held": 3,
+  "one_witness": 9,
+  "missing": 17
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "held",
+   "value": "Fandango",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "a work's own title"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -114,7 +118,22 @@
  },
  "canon": {
   "songs": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Fandango du Pays Basque",
+     "by": "Luis Mariano",
+     "year": null,
+     "wikidata": "Q131376530",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
   },
   "performers": {
    "state": "missing"
@@ -131,6 +150,13 @@
      "musicbrainz": "d7be04fa-4801-4269-9a2f-6fa3ba1a4808",
      "named_by": "the dance's research",
      "the_name_stands_in_a_checked_source": true
+    },
+    {
+     "title": "Fandango du Pays basque",
+     "performer": "Luis Mariano",
+     "musicbrainz": "c2a73a06-cfbe-41b6-a693-244d4b324ea1",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
     }
    ],
    "witnesses": [
@@ -140,7 +166,7 @@
   },
   "free_recordings": {
    "state": "missing",
-   "candidates_not_read": 0
+   "candidates_not_read": 6
   }
  },
  "teaching": {
@@ -151,7 +177,16 @@
    "state": "missing"
   },
   "what_goes_wrong_with_the_music": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "says": "The teacher notes that the step can become complex due to the speed of the music and the combinations used.",
+     "teacher": "Angie Glez"
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   }
  },
  "judgement": {
@@ -169,5 +204,5 @@
   "the_tradition_is_named": "Spain, Global",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }

@@ -253,31 +253,78 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 10,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "c506Pzz36MU",
+   "url": "https://www.youtube.com/watch?v=c506Pzz36MU",
+   "analysed_on": "2026-12-17",
+   "observation": {
+    "setting": "a room with a light wood floor, dark curtains with patterned white swags in the background, and stage lights on the sides",
+    "dancers": "one couple; a man and a woman",
+    "formation_and_space": "a single couple dancing on the spot and moving around each other",
+    "posture": "upright, leaning slightly into each other with chest contact, knees slightly bent",
+    "footwork": "stepping with the ball of the foot and toes, crossing legs, stepping diagonally, weight changes",
+    "arms_and_hands": "closed embrace: the man holds the woman's back/waist with his right hand and her right hand with his left; the woman's left arm rests on the man's right shoulder/arm",
+    "hips_and_torso": "chests in contact, upper bodies moving together as a unit",
+    "partnering": "closed embrace with torso contact, lead and follow",
+    "levels_jumps_turns": "stepping at one level, walking turns",
+    "costume_and_props": "woman wears a black dress with sheer sleeves, cropped black trousers underneath, and heeled dance shoes; man wears a white button-down shirt, blue trousers, and dress shoes",
+    "cannot_infer": "exact weight transfer details are partially obscured by long clothing and camera angles",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "bandoneon",
+      "string instruments"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 29,
+      "end_s": 39,
+      "what": "The couple steps together in a closed embrace, moving diagonally with crossed feet."
+     },
+     {
+      "start_s": 56,
+      "end_s": 65,
+      "what": "The man demonstrates side steps and diagonal weight shifts around the woman."
+     },
+     {
+      "start_s": 117,
+      "end_s": 132,
+      "what": "The couple performs 'ochos' moving diagonally backward in a closed embrace."
+     },
+     {
+      "start_s": 196,
+      "end_s": 223,
+      "what": "Close-up footwork showing the woman stepping on the ball of her foot and toes while crossing legs close to the man."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -287,6 +334,6 @@
   "polished": false,
   "file": "episodes/milonguero-style.json"
  },
- "fingerprint": "b1e800b4e2f477a3",
- "updated": "2026-12-16"
+ "fingerprint": "095b491b8b6ff17a",
+ "updated": "2026-12-17"
 }

@@ -2,7 +2,7 @@
  "slug": "hakken",
  "name": "Hakken",
  "pack_version": "e2",
- "built_at": "2026-12-16T22:32:05Z",
+ "built_at": "2026-12-17T19:25:48Z",
  "researched_at": "2026-11-14T16:29:23Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -770,18 +770,18 @@
    "tempo progression: slow → full"
   ],
   "cues": [
-   "lift your foot",
-   "then kick your leg",
-   "lift your other foot",
-   "stay smooth",
-   "don't tense your legs",
-   "get a feeling for it",
-   "then get faster",
+   "stap 1",
+   "stap 2",
+   "stap 3",
+   "stap 4",
+   "stap 5",
+   "stap 6",
    "get your foot up to knee height",
    "start with small steps at a walking pace",
    "pump your arms to the beat",
-   "stap 1",
-   "stap 2"
+   "lift your foot",
+   "then kick your leg",
+   "lift your other foot"
   ],
   "common_mistakes": [
    "tensing your legs"
@@ -795,9 +795,24 @@
   ],
   "steps_as_taught": [
    {
-    "name": "Frontstep",
+    "name": "Basisbeweging",
     "counts": "",
-    "description": "Lift foot, kick leg, and alternate while moving"
+    "description": "Lifting and kicking the lower leg rapidly while hopping on the supporting foot."
+   },
+   {
+    "name": "Het overstapje",
+    "counts": "",
+    "description": "Crossing one foot over the other during the rapid steps."
+   },
+   {
+    "name": "Voetje tikken",
+    "counts": "",
+    "description": "Tapping the foot rhythmically to handle irregular beats."
+   },
+   {
+    "name": "De Cripple",
+    "counts": "",
+    "description": "Advanced variation used during intermediate beats or pauses."
    },
    {
     "name": "Basic Hakken Step",
@@ -820,24 +835,9 @@
     "description": "Jumping and clicking heels together in mid-air."
    },
    {
-    "name": "Basisbeweging",
+    "name": "Frontstep",
     "counts": "",
-    "description": "Lifting and kicking the lower leg rapidly while hopping on the supporting foot."
-   },
-   {
-    "name": "Het overstapje",
-    "counts": "",
-    "description": "Crossing one foot over the other during the rapid steps."
-   },
-   {
-    "name": "Voetje tikken",
-    "counts": "",
-    "description": "Tapping the foot rhythmically to handle irregular beats."
-   },
-   {
-    "name": "De Cripple",
-    "counts": "",
-    "description": "Advanced variation used during intermediate beats or pauses."
+    "description": "Lift foot, kick leg, and alternate while moving"
    }
   ]
  },
@@ -856,6 +856,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "54829bb05818db26501f1153d8853fff60f47c56b91a6d749ae33cea61dc791a",
+ "input_fingerprint": "ae97d18a28877c6639448cd1357138453925be282bbb6af37412c0ebd3a212f8",
  "hero_checked": "pass"
 }

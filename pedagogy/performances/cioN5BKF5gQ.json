@@ -1,0 +1,80 @@
+{
+ "youtube_id": "cioN5BKF5gQ",
+ "slug": "gumrag",
+ "dance": "Gumrag",
+ "kind": "performance",
+ "analysed_at": "2026-12-17T18:47:25Z",
+ "url": "https://www.youtube.com/watch?v=cioN5BKF5gQ",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "indoor studio with wooden floor and black curtain backdrop",
+  "dancers": "five women",
+  "formation_and_space": "a line that shifts into a circle and back to a line",
+  "posture": "upright torso, knees slightly bent, weight shifts between feet",
+  "footwork": "rhythmic stepping, side-to-side, and turning; precise footwork is obscured by the long skirts",
+  "arms_and_hands": "arms are held at chest or shoulder height, hands move in rhythmic gestures, sometimes clapping",
+  "hips_and_torso": "gentle swaying and rhythmic movement of the torso",
+  "partnering": "none",
+  "levels_jumps_turns": "mostly at one level, with some turning and slight bending of the knees",
+  "costume_and_props": "traditional Mising attire: colorful blouses, patterned skirts, and beaded necklaces; some dancers wear wrist ornaments",
+  "cannot_infer": "the long skirts obscure the precise footwork and weight transfer; the fast tempo and camera movements make it difficult to see every detail of the hand gestures",
+  "music_heard": {
+   "instruments": [
+    "percussion"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 6,
+    "end_s": 12,
+    "what": "dancers in a line clapping in unison while swaying"
+   },
+   {
+    "start_s": 22,
+    "end_s": 26,
+    "what": "dancers bend forward while moving arms in a rhythmic, sweeping motion"
+   },
+   {
+    "start_s": 121,
+    "end_s": 128,
+    "what": "dancers form a circle, holding hands up and moving in a rhythmic, circular pattern"
+   },
+   {
+    "start_s": 152,
+    "end_s": 157,
+    "what": "dancers in a circle, raising and lowering arms in a synchronized, wave-like motion"
+   },
+   {
+    "start_s": 206,
+    "end_s": 212,
+    "what": "dancers in a circle, moving arms in a rhythmic, inward-outward motion"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-17T19:00:39Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Mising community folk dance performed by women in a studio setting",
+    "why": "The dancers wear traditional Mising attire and perform rhythmic circular movements accompanied by percussion and vocals, consistent with the Gumrag folk dance tradition.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

@@ -29,6 +29,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Sadi_Moma",
   "wikidata_qid": "Q7397895",
   "unesco": false,
+  "hero_video_youtube_id": "VSL1fc8kkBM",
+  "video_stack": [
+   {
+    "youtube_id": "VSL1fc8kkBM",
+    "role": "hero",
+    "title": "Teaching Sadi Moma, Bulgarian Folk Dance",
+    "channel": "Riki Adivi",
+    "hd": true
+   },
+   {
+    "youtube_id": "AhGCT0GTzbs",
+    "role": "rendition",
+    "title": "Sadi Moma",
+    "channel": "Alien baby",
+    "hd": false
+   },
+   {
+    "youtube_id": "umSHLQiQ0TE",
+    "role": "rendition",
+    "title": "Sadi Moma",
+    "channel": "Folk Dance with Henry",
+    "hd": true
+   },
+   {
+    "youtube_id": "t0bTsjgfL74",
+    "role": "rendition",
+    "title": "MAN MUST BE FREE and SADI MOMA: two folk songs in 7/8 meter",
+    "channel": "Steven Riihikoski",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -41,7 +72,13 @@
   "pipeline_version": "v3.3",
   "profile_long": "Sadi Moma, translating to 'A Girl Plants', represents a well-known Bulgarian folk tradition where music and movement are closely interwoven. Rooted in the rich rural folklore of Bulgaria, the tradition centres on a narrative song paired with a collective circle dance. The narrative tells of a young girl who plants a white wine grapevine, briefly regretting her labor before it produces a massive yield—nine barrels of wine and a tenth barrel of clear, potent rakija. The story takes a dramatic turn when a young soldier discovers the haul and goes on a week-long drinking spree, eventually gambling or drinking away his own black horse. This blend of agricultural labor, humor, and cautionary storytelling is typical of traditional Eastern European song-dance genres.\n\nIn performance, Sadi Moma brings dancers together in one or multiple open circles, a classic spatial arrangement for Balkan line and circle dances. Participants maintain continuous contact through held hands positioned in a W-position, elevated at shoulder level. This upper-body connection helps stabilize the line as dancers navigate the distinctive metric structure of the accompaniment. The spatial pathway moves dynamically along the arc of the open circle, led by the dancer at the open end of the line.\n\nMusically, Sadi Moma is defined by its uneven or additive meter. It is written in 7/8 time, structured internally into a three-part rhythmic division of slow-quick-quick (SQQ). Dancers and musicians internalize this meter as an elongated first beat followed by two shorter beats. The driving folk melody gained unexpected global recognition in modern digital culture when programmer and activist Richard Stallman borrowed its tune to compose the anthem for the free software movement, the 'Free Software Song'.\n\nAs a living artifact of Bulgarian expressive culture, Sadi Moma demonstrates how traditional folk dance uses communal spatial structures and asymmetric rhythms to engage dancers across generations. While the song text preserves traditional village imagery of grape harvests and soldier tales, the accompanying dance offers an accessible yet rhythmically precise entry into the complex world of Balkan folk choreographies.",
   "movie_ready": false,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-17T17:48:20Z",
+   "soft_fail": []
+  }
  },
  "profile": {
   "sections": {
@@ -192,48 +229,90 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 13,
   "of": 15,
   "missing": [
-   {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
    },
    {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "signature_moves": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "VSL1fc8kkBM",
+   "url": "https://www.youtube.com/watch?v=VSL1fc8kkBM",
+   "analysed_on": "2026-12-17",
+   "observation": {
+    "setting": "A dance studio with wooden floors, benches, and plants in the background.",
+    "dancers": "One woman, solo.",
+    "formation_and_space": "The dancer moves in a small, confined space, traveling in a short line and then turning to face the center.",
+    "posture": "Upright torso, knees slightly bent, weight shifts between feet.",
+    "footwork": "The footwork consists of walking steps and a side-cross-step pattern, which is synchronized with the music's rhythm. The specific weight transfer and fast footwork are difficult to see due to the camera angle and resolution.",
+    "arms_and_hands": "The arms are held at shoulder height with elbows bent, hands open and moving up and down in rhythm with the steps.",
+    "hips_and_torso": "The torso remains relatively still, with minimal movement.",
+    "partnering": "None, the dancer is performing solo.",
+    "levels_jumps_turns": "The dancer stays on one level, with no jumps or floor work.",
+    "costume_and_props": "The dancer is wearing a blue t-shirt and jeans. No props are used.",
+    "cannot_infer": "The exact weight transfer and fast footwork are difficult to see due to the camera angle and resolution.",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "clarinet",
+      "percussion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "7/8"
+    },
+    "signature_moments": [
+     {
+      "start_s": 46,
+      "end_s": 50,
+      "what": "Three walking steps followed by two quick steps while turning to face the center."
+     },
+     {
+      "start_s": 54,
+      "end_s": 56,
+      "what": "Two steps backward with arms moving down."
+     },
+     {
+      "start_s": 102,
+      "end_s": 106,
+      "what": "A side-cross-in-front and side-cross-behind step pattern."
+     },
+     {
+      "start_s": 114,
+      "end_s": 117,
+      "what": "A side-step-cross pattern with arms moving up."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 11,
+  "gaps": 10,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/sadi-moma.json"
  },
- "fingerprint": "4edd5d9013bc7482",
- "updated": "2026-11-27"
+ "fingerprint": "681553bd0033e1fd",
+ "updated": "2026-12-17"
 }

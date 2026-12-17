@@ -1,6 +1,6 @@
 # Etighi — episode pack
 
-*Status: draft · built 2026-12-16 · judge 8.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 8.7 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; the music & instruments section; the costume & setting section; two or more connections; teaching steps written out
 

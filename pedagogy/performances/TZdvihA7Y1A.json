@@ -1,10 +1,11 @@
 {
  "youtube_id": "TZdvihA7Y1A",
- "slug": "the-jerk",
- "dance": "The Jerk",
+ "slug": "watusi",
+ "dance": "Watusi",
  "kind": "performance",
- "analysed_at": "2026-11-17T21:34:26Z",
+ "analysed_at": "2026-12-17T18:43:44Z",
  "url": "https://www.youtube.com/watch?v=TZdvihA7Y1A",
+ "identity_card": false,
  "observation_window": {
   "start_s": 0,
   "end_s": 300,
@@ -14,40 +15,65 @@
  },
  "status": "ok",
  "observation": {
-  "setting": "Stage set designed to look like a club or television studio performance space, black and white footage with overlaid text.",
-  "dancers": "Group of men in matching suits and ties performing synchronized choreography on stage.",
-  "formation_and_space": "Line formation across the stage, facing forward towards the audience.",
-  "posture": "Torso upright, knees slightly bent with a bouncing action matching the beat.",
-  "footwork": "Stepping side to side and shifting weight on the beat, though exact foot placement is partially obscured by clothing and camera angles.",
-  "arms_and_hands": "Arms bent at the elbows, hands held up near chest level, making sharp pushing and pulling motions outward and upward.",
-  "hips_and_torso": "Subtle hip and shoulder movements accompanying the arm thrusts and foot steps.",
-  "partnering": "None, solo dancing in a group formation.",
-  "levels_jumps_turns": "Staying at a constant standing level with bouncy knee bends, no major jumps or floor work visible.",
-  "costume_and_props": "Matching dark suits with white shirts and dark ties.",
-  "cannot_infer": "Exact foot placement and weight transfer are difficult to see clearly due to low contrast and baggy suit trousers.",
+  "setting": "television studio, stage with band, audience in background",
+  "dancers": "mixed group of men and women, solo and group",
+  "formation_and_space": "soloists in front of band, group in lines",
+  "posture": "upright torso, knees bent, weight shifts side to side",
+  "footwork": "stepping side to side, tapping, shifting weight on the beat",
+  "arms_and_hands": "arms bent at elbows, hands moving in rhythmic, repetitive motions, sometimes held at shoulder height or above head",
+  "hips_and_torso": "hips swaying, torso twisting",
+  "partnering": "none",
+  "levels_jumps_turns": "mostly standing, some small jumps and knee bends",
+  "costume_and_props": "1960s formal wear, suits, dresses, skirts",
+  "cannot_infer": "low resolution, camera cuts, fast movement",
   "music_heard": {
    "instruments": [
-    "drums",
-    "bass",
-    "guitar",
-    "horns"
+    "electric guitar",
+    "bass guitar",
+    "drums"
    ],
-   "vocals": "chorus",
+   "vocals": "solo",
    "tempo_feel": "fast",
    "meter_feel": "duple"
   },
-  "signature_moments": []
+  "signature_moments": [
+   {
+    "start_s": 2,
+    "end_s": 10,
+    "what": "arms bent at elbows, hands moving in rhythmic, repetitive motions, sometimes held at shoulder height or above head"
+   },
+   {
+    "start_s": 21,
+    "end_s": 26,
+    "what": "side-to-side stepping with arms moving in rhythmic, repetitive motions"
+   },
+   {
+    "start_s": 102,
+    "end_s": 108,
+    "what": "side-to-side stepping with arms moving in rhythmic, repetitive motions"
+   },
+   {
+    "start_s": 216,
+    "end_s": 228,
+    "what": "side-to-side stepping with arms moving in rhythmic, repetitive motions"
+   },
+   {
+    "start_s": 235,
+    "end_s": 248,
+    "what": "side-to-side stepping with arms moving in rhythmic, repetitive motions"
+   }
+  ]
  },
  "verification": "model_candidate",
- "attempts": 1,
+ "attempts": 2,
  "identity": {
-  "version": 1,
-  "asked_at": "2026-11-30T04:22:43Z",
+  "version": 2,
+  "asked_at": "2026-12-17T18:56:29Z",
   "readings": [
    {
     "verdict": "this_dance",
-    "shows": "A group performing the 1960s Jerk dance in a studio setting.",
-    "why": "The description of sharp, jerky arm movements and solo dancing in a group formation matches the historical characteristics of the 1960s Jerk dance.",
+    "shows": "1960s solo dance craze featuring rhythmic arm movements and stepping",
+    "why": "The description matches the 1960s solo dance craze style, including the characteristic rhythmic arm movements and the context of 1960s pop culture.",
     "model": "gemini-3.1-flash-lite"
    }
   ],

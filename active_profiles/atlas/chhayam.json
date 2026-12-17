@@ -1,13 +1,60 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "82c5366e7e82da5d43f534e8663b0aa7f411ef1f724795af5f643f1cb5f8b659",
+  "fingerprint": "d5a4cdd3cada42838517ebf38d1bd62209c1bc981ae144b55b17ac4603c300b3",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +62,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
       "movement: footwork, posture, formation_and_space, what_to_avoid",
       "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific regional communities or festivals in Cambodia feature Chhayam? Evidence needed: Field ethnochorēgraphic documentation from Cambodia."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +92,18 @@
   ],
   "music_options": [],
   "name": "Chhayam",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "81f8b39de398107c",
+      "next_evidence": "Field ethnochorēgraphic documentation from Cambodia.",
+      "question": "What specific regional communities or festivals in Cambodia feature Chhayam?",
+      "source": "https://en.wikipedia.org/wiki/Folk_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Current sources only mention the name in a list without cultural context."
+    }
+  ],
+  "research_file": "research_results/chhayam.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +114,12 @@
   },
   "slug": "chhayam",
   "sources": [
-    "https://en.wikipedia.org/wiki/Dance_in_Cambodia",
-    "https://en.wikipedia.org/wiki/Chhayam"
+    "https://en.wikipedia.org/wiki/Folk_dance",
+    "https://www.wikidata.org/wiki/Q201022",
+    "https://es.wikipedia.org/wiki/Danza_folclórica",
+    "https://fr.wikipedia.org/wiki/Danse_traditionnelle",
+    "https://pt.wikipedia.org/wiki/Dança_folclórica",
+    "https://de.wikipedia.org/wiki/Volkstanz"
   ],
   "state": "researching",
   "video_evidence": []

@@ -1,0 +1,77 @@
+{
+ "youtube_id": "zqNNxhWv3Ls",
+ "slug": "duranguense",
+ "dance": "Duranguense",
+ "kind": "performance",
+ "analysed_at": "2026-12-17T18:45:13Z",
+ "url": "https://www.youtube.com/watch?v=zqNNxhWv3Ls",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "Indoors in a party hall or restaurant with tables, seated guests, and colored floor lighting.",
+  "dancers": "Three children: two boys flanking a younger girl, mixed group.",
+  "formation_and_space": "Standing in a line side-by-side facing forward, occasionally shifting into pairs or holding hands while turning in place.",
+  "posture": "Torso upright, knees slightly bent with weight shifting side to side on the beat.",
+  "footwork": "Stepping side to side or bouncing on the spot, shifting weight rhythmically between feet; exact foot placement is obscured by low-resolution video.",
+  "arms_and_hands": "Arms bent at elbows with hands near waist or hips, occasionally swinging or removing hats; holding hands with partner during partnered sections.",
+  "hips_and_torso": "Subtle side-to-side torso movement matching the bounce of the steps.",
+  "partnering": "Brief partnered sections where the boys hold the girl's hands or lift her up.",
+  "levels_jumps_turns": "Small bounces on the balls of the feet; lifting the girl up at the end of the dance.",
+  "costume_and_props": "Matching red-and-black plaid button-down shirts, blue jeans, white cowboy hats (pink for the girl), denim mini-skirt on the girl, and white cowgirl/cowboy boots.",
+  "cannot_infer": "Exact footwork details and weight transfers are obscured by camera angle and low resolution.",
+  "music_heard": {
+   "instruments": [
+    "accordion",
+    "electronic drums",
+    "bass"
+   ],
+   "vocals": "solo",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 30,
+    "end_s": 36,
+    "what": "Dancers bounce rhythmically to the beat while swinging their cowboy hats in circles."
+   },
+   {
+    "start_s": 54,
+    "end_s": 62,
+    "what": "The girl dances with one boy in a closed partner hold while turning."
+   },
+   {
+    "start_s": 139,
+    "end_s": 146,
+    "what": "The children spin individually under their raised arms while maintaining a line."
+   },
+   {
+    "start_s": 206,
+    "end_s": 218,
+    "what": "The girl is dipped low by one partner while the other boy dances nearby."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-17T18:57:18Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Children performing Pasito Duranguense at a party.",
+    "why": "The music, cowboy attire, and rhythmic side-to-side footwork are consistent with the Pasito Duranguense style performed in social settings.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

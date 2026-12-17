@@ -1,13 +1,108 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Forming the interlocked pinkie grip for line and circle formations.",
+          "source": "https://en.wikipedia.org/wiki/Tamzara"
+        },
+        {
+          "description": "Recognizing and stepping to the asymmetric 9/8 meter with two accented beats at measure end.",
+          "source": "https://en.wikipedia.org/wiki/Tamzara"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Group open line or closed circle with interlocked pinkies.",
+          "source": "https://en.wikipedia.org/wiki/Tamzara"
+        },
+        {
+          "description": "Trio or duo partner formation standing shoulder-to-shoulder facing forward with arms wrapped around waistlines.",
+          "source": "https://en.wikipedia.org/wiki/Tamzara"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Interlocked pinkies in line/circle formation; or arms wrapped around partners' waists when standing shoulder-to-shoulder",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "Line dance or circle dance; shoulder-to-shoulder trio/duo formation facing forward",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Pinkie hold in line/circle; shoulder-to-shoulder waist hold in trio/duo variant",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Dancers join in line or circle with pinkie fingers interlocked.",
+          "name": "Pinkie Interlock Hold"
+        },
+        {
+          "description": "One man and one or two women stand shoulder-to-shoulder with arms around each other's waists.",
+          "name": "Waist Wrap Trio Formation"
+        }
+      ],
+      "tempo_feel": "Asymmetric 9/8 pulse with strong accenting on the final two beats",
+      "what_to_avoid": "Breaking the pinkie grip connection during line movement."
+    },
+    "music_profile": {
+      "instruments": [
+        "davul",
+        "zurna"
+      ],
+      "meter": "9/8",
+      "mood_keywords": [
+        "festive",
+        "rhythmic",
+        "celebratory",
+        "traditional"
+      ],
+      "musical_form": "Strophic dance song with repeating melodic cycles in 9/8 time",
+      "reference_recordings": [
+        {
+          "artist": "Traditional",
+          "title": "Armenian Davul-Zurna Tamzara"
+        },
+        {
+          "artist": "Richard Hagopian",
+          "title": "Armenian Tamzara"
+        }
+      ],
+      "rhythm_pattern": "9/8 meter with two accented beats at the end of each measure",
+      "sound_description": "Driven by the resonant thrum of the davul bass drum and the sharp, double-reed piercing tones of the zurna, the music moves in a distinct asymmetric 9/8 time signature that builds tension until resolving on two clear accented beats at the end of every measure.",
+      "tempo_bpm": "",
+      "vocal_style": "Wedding song vocals and group folk singing"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Interlock pinkie fingers with adjacent dancers to form a continuous line or circle.",
+        "Step laterally to the 9/8 meter, accentuating the final two beats of each measure.",
+        "In partner variant: stand shoulder-to-shoulder, wrap arms around partner waists, and step in unison facing forward."
+      ],
+      "formation": "Line dance or circle dance with interlocked pinkies; alternatively small groups (one man, 1-2 women) shoulder-to-shoulder with arms at waists",
+      "level_notes": "Beginners should focus on maintaining the pinkie connection and recognizing the two accented beats at the end of the 9/8 measure.",
+      "rhythm": "9/8 meter with two accented beats at the end of each measure"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "dc4b2e71636e795ffe38810182467d3278fb82ec3d7464730b0b0e87065dd55d",
+  "fingerprint": "79a38f7231295b34b7f893108ca18ad21a1d6f8ab58329b07f3b06db0bc51fc2",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +110,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture",
+      "interaction: feedback_rules, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -33,8 +126,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What precise footwork sequence (e.g. direction, taps, step-hops) accompanies the 9/8 meter across different regional variants? Evidence needed: Video analysis or field documentation of step breakdowns by ensembles like Karin Folk Ensemble."
     ]
   },
   "id": "atlas:tamzara",
@@ -45,8 +138,18 @@
   ],
   "music_options": [],
   "name": "Tamzara",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "5cd37065cdd28e89",
+      "next_evidence": "Video analysis or field documentation of step breakdowns by ensembles like Karin Folk Ensemble.",
+      "question": "What precise footwork sequence (e.g. direction, taps, step-hops) accompanies the 9/8 meter across different regional variants?",
+      "source": "https://en.wikipedia.org/wiki/Tamzara",
+      "status": "candidate_unreviewed",
+      "why_needed": "Footwork details are missing in existing texts, which prevents step-by-step interactive instructional mapping."
+    }
+  ],
+  "research_file": "research_results/tamzara.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +161,16 @@
   "slug": "tamzara",
   "sources": [
     "https://en.wikipedia.org/wiki/Tamzara",
-    "Source: Tamzara on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Tamzara"
+    "https://www.wikidata.org/wiki/Q106729545",
+    "https://fr.wikipedia.org/wiki/Tamzara",
+    "https://pt.wikipedia.org/wiki/Tamzara"
   ],
-  "state": "researching",
-  "video_evidence": []
+  "state": "teaching_withheld",
+  "video_evidence": [
+    {
+      "file": "pedagogy/videos/uIyZ0yxy5XY.json",
+      "status": "candidate_unreviewed",
+      "url": "https://www.youtube.com/watch?v=uIyZ0yxy5XY"
+    }
+  ]
 }

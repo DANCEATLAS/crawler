@@ -5,8 +5,8 @@
  "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 10,
+  "held": 1,
+  "one_witness": 9,
   "missing": 19
  },
  "a_first_piece_could_be_asked_for": false,
@@ -51,7 +51,7 @@
     "the teacher Tahiti Dance Fitness, in a filmed lesson"
    ],
    "count": 5,
-   "say_otherwise": 0
+   "say_otherwise": 1
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -64,8 +64,26 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
+    {
+     "step": "'a'iri tamo",
+     "counts": "5-6-7-8",
+     "teacher": "Dance in Paradise",
+     "lesson": "5lJMem05rSI"
+    },
+    {
+     "step": "pa'ucha",
+     "counts": "5-6-7-8",
+     "teacher": "Dance in Paradise",
+     "lesson": "5lJMem05rSI"
+    },
+    {
+     "step": "varu",
+     "counts": "5-6-7-8",
+     "teacher": "Dance in Paradise",
+     "lesson": "5lJMem05rSI"
+    },
     {
      "step": "Tamau front and back count",
      "counts": "1-2-3-4-5",
@@ -86,6 +104,7 @@
     }
    ],
    "witnesses": [
+    "the teacher Dance in Paradise, in a filmed lesson",
     "the teacher Tahiti Dance Fitness, in a filmed lesson"
    ]
   },
@@ -158,11 +177,31 @@
    "state": "one witness",
    "value": [
     {
+     "call": "bent knees",
+     "teachers": 1
+    },
+    {
+     "call": "breathe",
+     "teachers": 1
+    },
+    {
+     "call": "keep going",
+     "teachers": 1
+    },
+    {
      "call": "Move those hips",
      "teachers": 1
     },
     {
+     "call": "push push push",
+     "teachers": 1
+    },
+    {
      "call": "There you go",
+     "teachers": 1
+    },
+    {
+     "call": "turn",
      "teachers": 1
     },
     {
@@ -196,5 +235,5 @@
   "the_tradition_is_named": "France, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-17"
 }

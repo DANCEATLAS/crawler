@@ -1,6 +1,6 @@
 # Sundanese dance — episode pack
 
-*Status: draft · built 2026-12-16 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; posture, arms and hands; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -315,6 +315,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4
 Demonstration: views used by most teachers: back, front; tempo progression: full
-Cues: atas kanan; atas kiri; kanan kiri; ke bawah; ayo
+Cues: ayo; atas kanan; atas kiri; kanan kiri; ke bawah
 
 Sources (2): https://en.wikipedia.org/wiki/Sundanese_dances; https://www.wikidata.org/wiki/Q7639201

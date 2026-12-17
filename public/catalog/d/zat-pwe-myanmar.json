@@ -228,36 +228,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "lesson_plan",
@@ -266,13 +242,80 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "EYAWwfAX3bY",
+   "url": "https://www.youtube.com/watch?v=EYAWwfAX3bY",
+   "analysed_on": "2026-12-17",
+   "observation": {
+    "setting": "a stage in a theater, with a traditional Burmese orchestra (saung gauk, drums, gongs) in the background",
+    "dancers": "mixed group of men and women; soloists and small groups",
+    "formation_and_space": "the dancers move across the stage, often in pairs or solo, with others sitting on the floor in the background",
+    "posture": "the torso is often held upright, but the dancers frequently bend their knees and lower their center of gravity, sometimes to a deep squat",
+    "footwork": "the footwork is intricate, with small, precise steps, often involving heel-toe movements and quick, rhythmic shifts of weight",
+    "arms_and_hands": "the arms and hands are very expressive, with fluid, graceful movements, often held in specific, stylized positions with fingers extended",
+    "hips_and_torso": "the torso is generally held with a slight, elegant curve, and there are subtle, controlled movements of the hips and shoulders",
+    "partnering": "there is some interaction between dancers, but it is not a traditional partner dance; they move in coordination with each other",
+    "levels_jumps_turns": "the dancers frequently change levels, from standing to deep squats, and perform small, controlled jumps and turns",
+    "costume_and_props": "the dancers wear traditional Burmese costumes, including long, flowing skirts (longyi), ornate jackets, and headpieces",
+    "cannot_infer": "the video is a compilation of different performances, so it is difficult to determine the exact context of each segment; the low resolution and fast-paced editing make it difficult to see the fine details of the footwork and hand movements",
+    "music_heard": {
+     "instruments": [
+      "saung gauk",
+      "drums",
+      "gongs"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "varied",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "a dancer in a deep squat, with arms extended and hands in a stylized pose, moving with fluid, graceful motions"
+     },
+     {
+      "start_s": 15,
+      "end_s": 25,
+      "what": "a dancer performing a series of quick, precise steps, with arms and hands moving in a rhythmic, expressive pattern"
+     },
+     {
+      "start_s": 40,
+      "end_s": 50,
+      "what": "a dancer performing a graceful turn, with arms held in a specific, stylized position"
+     },
+     {
+      "start_s": 130,
+      "end_s": 140,
+      "what": "a dancer in a deep squat, with arms and hands moving in a fluid, expressive pattern, while another dancer moves around them"
+     },
+     {
+      "start_s": 230,
+      "end_s": 240,
+      "what": "a group of dancers performing a coordinated sequence of movements, with arms and hands moving in unison"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -282,6 +325,6 @@
   "polished": false,
   "file": "episodes/zat-pwe-myanmar.json"
  },
- "fingerprint": "de6bd0513143ee87",
- "updated": "2026-12-16"
+ "fingerprint": "550c6c2170b9576a",
+ "updated": "2026-12-17"
 }

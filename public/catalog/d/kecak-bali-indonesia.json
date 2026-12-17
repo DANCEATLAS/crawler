@@ -164,9 +164,23 @@
     "not_talking_head"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "NSDdz0Deg40",
+    "title": "Tutorial terbaru belajar kecak dengan Loop Station",
+    "channel": "made agus wardana",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "baris",
-   "legong"
+   "legong",
+   "pendet"
   ]
  },
  "profile": {
@@ -525,19 +539,16 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -662,6 +673,108 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "a9uMnM763E8",
+   "url": "https://www.youtube.com/watch?v=a9uMnM763E8",
+   "title": "Belajar Tari Kecak: Memadukan Suara Cak 3",
+   "channel": "Ketut Suardina",
+   "analysed_on": "2026-12-17",
+   "level": "beginner",
+   "language": "Indonesian",
+   "counting_scheme": "silang / interlocking vocal rhythms",
+   "parts": [
+    {
+     "t": "0:26",
+     "seconds": 26,
+     "segment": "intro",
+     "note": "Teacher greets with 'Om Swastyastu' and introduces the lesson on combining three types of Cak 3 vocal sounds."
+    },
+    {
+     "t": "1:01",
+     "seconds": 61,
+     "segment": "breakdown",
+     "note": "Demonstrates 'Cak 3.1' (Cak 3 polos)."
+    },
+    {
+     "t": "1:41",
+     "seconds": 101,
+     "segment": "breakdown",
+     "note": "Demonstrates 'Cak 3.2' (Cak 3 sangsih)."
+    },
+    {
+     "t": "2:20",
+     "seconds": 140,
+     "segment": "breakdown",
+     "note": "Demonstrates 'Cak 3.3' (Cak 3 selon)."
+    },
+    {
+     "t": "3:00",
+     "seconds": 180,
+     "segment": "layering",
+     "note": "Combines Cak 3 polos and Cak 3 sangsih using a split-screen layout."
+    },
+    {
+     "t": "3:45",
+     "seconds": 225,
+     "segment": "layering",
+     "note": "Combines all three Cak 3 sounds using a three-way split screen."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Cak 3 Polos",
+     "counts": "interlocking vocal",
+     "description": "First variation of the Cak 3 vocal pattern."
+    },
+    {
+     "name": "Cak 3 Sangsih",
+     "counts": "interlocking vocal",
+     "description": "Second variation of the Cak 3 vocal pattern."
+    },
+    {
+     "name": "Cak 3 Selon",
+     "counts": "interlocking vocal",
+     "description": "Third variation of the Cak 3 vocal pattern."
+    }
+   ],
+   "cues": [
+    "Silakan disimak dengan baik"
+   ],
+   "teacher_style": "The teacher demonstrates vocal percussion techniques clearly, breaking down three types of 'cak 3' patterns individually before combining them. He uses on-screen text labels and split-screen layouts to demonstrate how the vocal parts layer together.",
+   "distinctive_method": "Uses multi-screen video editing to demonstrate how multiple interlocking vocal parts fit together harmoniously.",
+   "what_works": [
+    "Breaking down each vocal pattern individually before combining them",
+    "Using split-screen video to show how multiple vocal parts layer together"
+   ],
+   "what_hinders": [
+    "Lack of physical dance movement demonstration"
+   ],
+   "evidence": [
+    {
+     "start_s": 27,
+     "end_s": 45,
+     "topic": "teaching",
+     "observation": "Teacher speaks directly to camera with traditional headwear, greeting and explaining the lesson plan.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "audio-visual synchronization",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 300,
+     "end_s": 330,
+     "topic": "movement",
+     "observation": "Split screen shows two recordings of the teacher demonstrating two different vocal parts simultaneously.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact acoustic mixing",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -716,6 +829,6 @@
   "polished": false,
   "file": "episodes/kecak-bali-indonesia.json"
  },
- "fingerprint": "382fd0b5afe6e794",
- "updated": "2026-12-16"
+ "fingerprint": "1142b4eb6f09ed5e",
+ "updated": "2026-12-17"
 }

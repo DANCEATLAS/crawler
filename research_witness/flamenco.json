@@ -1,0 +1,182 @@
+{
+ "slug": "flamenco",
+ "version": 4,
+ "fingerprint": "bd3d6fdffe060ec1",
+ "asked_at": "2026-12-17T19:29:57Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Flamenco",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Flamenco",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Flamenco",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Flamenco",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Flamenco",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/00363",
+   "kind": "register",
+   "chars": 1447
+  },
+  {
+   "url": "https://doi.org/10.23754/telethusa.182006.2025",
+   "kind": "study",
+   "chars": 1621,
+   "index": "doaj",
+   "title": "Estudio de la cinemática de la vuelta de pecho en el baile flamenco"
+  },
+  {
+   "url": "https://shs.hal.science/halshs-00914116v1",
+   "kind": "study",
+   "chars": 2337,
+   "index": "hal",
+   "title": "El baile dans tous ses espaces"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED280306",
+   "kind": "study",
+   "chars": 542,
+   "index": "eric",
+   "title": "The Dance of Spain: Classical Folkloric Flamenco."
+  },
+  {
+   "url": "https://doi.org/10.25965/flamme.1805",
+   "kind": "study",
+   "chars": 1025,
+   "index": "doaj",
+   "title": "La traduction de chants flamencos en français, récente illustration de la mondialité"
+  },
+  {
+   "url": "https://hal.science/hal-01443285v1",
+   "kind": "study",
+   "chars": 949,
+   "index": "hal",
+   "title": "La Danse Flamenca"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Flamenco is a fusion of song, dance, and musicianship from Andalusia.",
+   "stands_on": "https://ich.unesco.org/en/RL/00363",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Gitano community played an essential role in its development.",
+   "stands_on": "https://ich.unesco.org/en/RL/00363",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Male and female dance techniques differ in their physical focus.",
+   "stands_on": "https://ich.unesco.org/en/RL/00363",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The earliest written record of flamenco dates to 1774.",
+   "stands_on": "https://en.wikipedia.org/wiki/Flamenco",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Flamenco",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "A primeira vez que o flamenco foi mencionado na literatura remonta a 1774 no livro \"Cartas marruecas\", de José Cadalso."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The cajón was introduced to flamenco from Peru by Paco de Lucía.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Flamenco",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Flamenco is practiced in Japan, where there are many academies.",
+   "stands_on": "https://es.wikipedia.org/wiki/Flamenco",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 8,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 1,
+  "otherwise": 0,
+  "part": 4,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://pt.wikipedia.org/wiki/Flamenco",
+   "quote": "Flamenco é uma manifestação artística universal que mistura a música, a guitarra, o canto, a dança e a percussão",
+   "why": "part"
+  },
+  {
+   "statement": 0,
+   "source": "https://shs.hal.science/halshs-00914116v1",
+   "quote": "En tant que tel, il est souvent défini par la combinaison complexe d'un chant, el cante, d'une danse, el baile, et d'une musique, el toque.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://en.wikipedia.org/wiki/Flamenco",
+   "quote": "Flamenco is closely associated with the gitanos of the Romani ethnicity, who have contributed significantly to its origin and professionalization.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://de.wikipedia.org/wiki/Flamenco",
+   "quote": "Seit den ersten Manifestationen des Flamenco spielt dabei die Bevölkerungsgruppe der andalusischen Gitanos eine herausragende Rolle.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://hal.science/hal-01443285v1",
+   "quote": "Ainsi a-t-il été possible de définir, dans le monde hétérogène de la Danse Flamenca, les styles emblématiques contrastés qui la constituent et lui donnent son identité plurielle.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 8,
+  "hal": 7,
+  "eric": 6
+ }
+}

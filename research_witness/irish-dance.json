@@ -1,0 +1,170 @@
+{
+ "slug": "irish-dance",
+ "version": 4,
+ "fingerprint": "4ccea3a57ee67e38",
+ "asked_at": "2026-12-17T19:32:10Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Irish_dance",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Danza_irlandesa",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Danse_irlandaise",
+   "kind": "encyclopedia",
+   "chars": 5924
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Irish_Dance",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Danza_irlandese",
+   "kind": "encyclopedia",
+   "chars": 977
+  },
+  {
+   "url": "https://archive.org/details/aschersirishdancefolio",
+   "kind": "book",
+   "chars": 554
+  },
+  {
+   "url": "https://doi.org/10.32603/2412-8562-2024-10-5-115-128",
+   "kind": "study",
+   "chars": 2999,
+   "index": "doaj",
+   "title": "Terminological Features of Studying the Language of Choreography (Based on Irish Dance Terms)"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ1279683",
+   "kind": "study",
+   "chars": 1345,
+   "index": "eric",
+   "title": "Steps, Style and Sensing the Difference: Transmission and the Re-Contextualisation of Molyneaux&apos;s Traditional Set Dances within the Irish Traditional Dance Competitive Arena"
+  },
+  {
+   "url": "https://doi.org/10.1097/ph9.0000000000000023",
+   "kind": "study",
+   "chars": 1659,
+   "index": "doaj",
+   "title": "Premier Highland dancer sports injuries"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ1162878",
+   "kind": "study",
+   "chars": 1164,
+   "index": "eric",
+   "title": "The Jig Experiment: Development and Evaluation of a Cultural Dance Active Video Game for Promoting Youth Fitness"
+  },
+  {
+   "url": "https://doi.org/10.2478/v10231-011-0019-2",
+   "kind": "study",
+   "chars": 2565,
+   "index": "doaj",
+   "title": "One, Mad Hornpipe: Dance as a Tool of Subversion in Brian Friel’s Molly Sweeney"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "In 1674 Richard Head wrote in reference to Ireland, 'In every field a fiddle, and the lasses footing till they all of a foam,' suggesting some type of Irish dancing or dance with heavy foot movement.",
+   "stands_on": "https://en.wikipedia.org/wiki/Irish_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Irish stepdance was popularized from 1994 onwards by shows such as Riverdance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Irish_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 1929, the League formed An Coimisiún Le Rincí Gaelacha (CLRG, The Irish Dancing Commission) in order to codify and standardise stepdancing competition and education.",
+   "stands_on": "https://en.wikipedia.org/wiki/Irish_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Solo Irish dance includes the most well-known form of Irish dance, Irish stepdance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Irish_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Ceili dance, practised both competitively and socially, is performed by groups of two to sixteen people, and often uses traditional or codified dances and formations.",
+   "stands_on": "https://en.wikipedia.org/wiki/Irish_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The soft shoes, which are called ghillies, are black leather lace-up shoes similar to ballet slippers.",
+   "stands_on": "https://en.wikipedia.org/wiki/Irish_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "La danza irlandesa fue popularizada en 1994 por el famoso programa Riverdance.",
+   "stands_on": "https://es.wikipedia.org/wiki/Danza_irlandesa",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Irish_dance",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Solo Irish dance includes the most well-known form of Irish dance, Irish stepdance, which was popularized from 1994 onwards by shows such as Riverdance"
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 1,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Danza_irlandesa",
+   "quote": "La danza irlandesa fue popularizada en 1994 por el famoso programa Riverdance.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://de.wikipedia.org/wiki/Irish_Dance",
+   "quote": "1929 wurde die Irische Tanzkommission (An Cóimisiún lé rínci’ Gaelacha) gegründet, um Regeln für Unterricht, Werten und Wettbewerbe zu etablieren.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 6,
+  "hal": 0,
+  "eric": 2
+ }
+}

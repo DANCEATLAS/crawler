@@ -119,6 +119,17 @@
   },
   "tutorials": [
    {
+    "youtube_id": "XnoaUNBycMA",
+    "title": "Elizabeth Dodd - How to Dance a Tudor Pavan",
+    "channel": "Higham Hall",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
     "youtube_id": "HWMubox5iO0",
     "title": "Step by Step Tutorial on How to Dance the Carolingian Pavane | SCA Renaissance Dance",
     "channel": "Lynne Fairchild",
@@ -467,6 +478,83 @@
    }
   },
   {
+   "youtube_id": "XI6ucYD97aE",
+   "url": "https://www.youtube.com/watch?v=XI6ucYD97aE",
+   "title": "Historischer Tanz   Pavane La Battaglia   with Tutorial   Arbon eV",
+   "channel": "Danzas",
+   "analysed_on": "2026-12-17",
+   "level": "beginner",
+   "language": "German",
+   "counting_scheme": "sample links / sample rechts / double links",
+   "parts": [
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "intro",
+     "note": "Title screen for Pavane La Battaglia tutorial"
+    },
+    {
+     "t": "0:07",
+     "seconds": 7,
+     "segment": "breakdown",
+     "note": "Teacher explains the initial simple and double step sequence"
+    },
+    {
+     "t": "1:31",
+     "seconds": 91,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates and walks through the next part of the dance with the group"
+    },
+    {
+     "t": "5:19",
+     "seconds": 319,
+     "segment": "music_practice",
+     "note": "Full dance demonstration with music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Simple step",
+     "counts": "sample links / sample rechts",
+     "description": "Single step to the side or forward."
+    },
+    {
+     "name": "Double step",
+     "counts": "double",
+     "description": "Double step sequence."
+    }
+   ],
+   "cues": [
+    "simple links",
+    "simple rechts",
+    "double links"
+   ],
+   "teacher_style": "The instructor calmly calls out step patterns and counts while standing apart from the line of dancers. He explains choreographic sequences verbally, detailing directional changes and partner interactions.",
+   "distinctive_method": "The instructor verbally cues every single foot movement and directional change in real-time as the dancers execute them.",
+   "what_works": [
+    "Clear spoken counts and consistent repetition of patterns"
+   ],
+   "what_hinders": [
+    "No close-ups of footwork or mirrored demonstration"
+   ],
+   "evidence": [
+    {
+     "start_s": 7,
+     "end_s": 25,
+     "topic": "teaching",
+     "observation": "Teacher stands off to the side explaining steps while participants practice in place.",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "exact foot placement details due to distance",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "XnoaUNBycMA",
    "url": "https://www.youtube.com/watch?v=XnoaUNBycMA",
    "title": "Elizabeth Dodd - How to Dance a Tudor Pavan",
@@ -621,6 +709,6 @@
   "polished": false,
   "file": "episodes/pavane.json"
  },
- "fingerprint": "96e8fb3f0eae6622",
- "updated": "2026-12-16"
+ "fingerprint": "ea43992a0b14c558",
+ "updated": "2026-12-17"
 }

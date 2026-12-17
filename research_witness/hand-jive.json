@@ -1,0 +1,92 @@
+{
+ "slug": "hand-jive",
+ "version": 4,
+ "fingerprint": "e62f8ce360454d26",
+ "asked_at": "2026-12-17T19:31:44Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Hand_jive",
+   "kind": "encyclopedia",
+   "chars": 3999
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Hand_jive",
+   "kind": "encyclopedia",
+   "chars": 4232
+  },
+  {
+   "url": "https://history-of-rock.com/dancing_in_the_fifties.htm",
+   "kind": "site",
+   "chars": 12000
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ833716",
+   "kind": "study",
+   "chars": 813,
+   "index": "eric",
+   "title": "Born to Hand Jive: Connecting Music, Dance, Culture, and Algebra"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "no sentence that stands was offered for any statement"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The hand jive was invented in 1957 at The Cat's Whisker coffee bar in Soho, London, by Leon Bell.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hand_jive",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was created because the venue was too crowded for traditional dancing.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hand_jive",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The hand jive involves specific hand and arm movements including thigh slapping and hitchhike gestures.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hand_jive",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is associated with the Bo Diddley beat.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hand_jive",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is performed with a hunched posture to facilitate quick movements.",
+   "stands_on": "https://history-of-rock.com/dancing_in_the_fifties.htm",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The hand jive is a living tradition featured in modern media.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hand_jive",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 1,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0
+ },
+ "refused": [],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 1
+ }
+}

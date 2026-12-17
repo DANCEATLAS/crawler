@@ -1,0 +1,841 @@
+{
+ "slug": "kaladja",
+ "name": "Kaladja",
+ "pack_version": "e2",
+ "built_at": "2026-12-17T19:25:49Z",
+ "researched_at": "2026-12-17T16:27:15Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An experienced Guadeloupian dancer and léwoz regular who explains the emotional weight of kaladja with patience, focusing on listening to the drum before moving.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Kaladja",
+   "Kalandja",
+   "Gwo ka kaladja"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Kaladja",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Drum That Answers the Heart",
+     "This is Kaladja. 17th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (L-M5sguFcTc)",
+     "Title card: Kaladja · Guadeloupe · 17th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Kaladja developed as an integral branch of the Guadeloupean gwoka tradition, emerging in the seventeenth century during the transatlantic slave trade.",
+     "Enslaved African laborers on sugar, coffee, and banana plantations retained West African musical frameworks despite the harsh prohibitions of the Code Noir, which banned drum playing.",
+     "In response to restrictions, workers invented bouladjèl—a vocal technique mimicking drum sounds—and built drums from discarded salted meat kegs."
+    ],
+    "on_screen": [
+     "Map: Guadeloupe · Caribbean",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Traditionally associated with themes of hardship, kaladja specifically symbolises the struggle in love (simboliza las dificultades del amor).",
+     "Beyond regular social léwoz gatherings, gwoka rhythms are performed across life occasions, including wakes (véyé), ninth-day memorial gatherings (vénérés), carnival manifestations, and cultural festivals such as the Festival de Gwoka Sentann in Sainte-Anne.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance takes place within the lawonn, a circular space formed by spectators and musicians at a léwoz.",
+     "Dancers step into the circle to dance solo or interactively, moving to the slow two-beat tempo.",
+     "Gwoka is described as an improvisational dance of the instinct and the moment, where the dancer's steps directly provoke and answer the strokes of the lead makè drummer.",
+     "Watch for Lawonn entry."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (L-M5sguFcTc)",
+     "Captions name each signature move as it appears",
+     "Formation: Within the open center of a circular gathering of spectators and musicians (lawonn)"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Kaladja is played in a slow two-beat meter (rythme à 2 temps, lentement).",
+     "The core instrumental group requires at least two boula drums that play the foundational rhythmic pattern in unison and one makè (or markeur) drum that handles melodic flourishes and improvisations corresponding to the dancer's feet.",
+     "Listen for the Boula (large hand drum), Makè (lead hand drum), Chacha (shaker), Ti-bwa (wooden sticks).",
+     "The pulse is 2/4.",
+     "A slow, deep two-beat rhythmic pulse anchored by low and mid-tone hand strikes on boula keg drums, layered with dry rattling chacha shakers and ti-bwa rim strikes, over which a solo voice chants in Antillean Creole and a higher-pitched makè drum cuts through with sharp, reactive rhythmic commentary."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Message Ka — William Flessel",
+     "Waveform or rhythm-pattern graphic: Slow two-beat syncopated pattern with repetitive boula foundation and improvised makè accents"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Kaladja is danced in open community gatherings known as swaré léwoz, which historically took place on Saturday evenings on rural sugar plantations and continue in cultural events, wakes (véyé), and festivals.",
+     "The setting is informal and participatory: the audience forms a circle (lawonn) leaving the center clear for dancers.",
+     "Specific theatrical costumes are not required in the traditional social format; participants wear standard everyday clothing suited to outdoor gathering and movement."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Renowned figures in the gwoka drumming tradition include legendary master Marcel Lollia (known as Vélo), Antoine Sopta, Christian Aigle, François Mauléon (Carnot), and Henri Délos, particularly rooted in the northern Basse-Terre region.",
+     "In 1981, musician Gérard Lockel published the Traité de Gwoka modên to formalize the genre's modal characteristics, while lawyer and activist Félix Cotellon founded the Festival de Gwoka Sentann in 1988.",
+     "The heartland of the swaré léwoz tradition is northern Basse-Terre, encompassing towns such as Sainte-Rose, Lamentin, and Baie-Mahault, historical centers of Guadeloupe's sugar cane industry.",
+     "Kaladja descends from West African percussive, vocal, and dance traditions brought to the Caribbean during the transatlantic slave trade."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Kaladja is parent of Gwoka: Kaladja is one of the seven foundational drum rhythms and dances making up the Guadeloupean gwoka complex.",
+     "Kaladja is sibling of Toumblak: Both touch on themes of love, but toumblak is danced fast while kaladja is played slowly.",
+     "Kaladja is sibling of Léwôz: A sibling gwoka rhythm characterized as a war cadence with a repriz, contrasting with kaladja's focus on love's hardship.",
+     "Kaladja is influence of Bèlè: A related Afro-Caribbean drum-dance tradition from neighboring Martinique developed under similar colonial plantation history."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Enter the lawonn circle facing the drummers to establish contact with the makè",
+     "Shift weight between feet on the slow two-beat pulse",
+     "Count it: 1-2, 1-2 (two beats a bar; practice pulse only).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Inside Guadeloupe's traditional lawonn circle, a dancer steps forward to negotiate the pain and resilience of love against the improvising makè drum in the slow rhythm of kaladja.",
+     "Sources: 4 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Internalize the slow two-beat tempo without losing connection to the boula rhythm",
+   "level": "Level 1: Grounding the 2-Beat",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Internalize the slow two-beat tempo without losing connection to the boula rhythm.",
+      "Level: Level 1: Grounding the 2-Beat. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced Guadeloupian dancer and léwoz regular who explains the emotional weight of kaladja with patience, focusing on listening to the drum before moving."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Rhythm pattern: Slow two-beat syncopated pattern with repetitive boula foundation and improvised makè accents.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Enter the lawonn circle facing the drummers to establish contact with the makè",
+      "Step 2: Shift weight between feet on the slow two-beat pulse",
+      "Footwork from the sources: Improvised footsteps responding directly to the lead makè drum within a slow two-beat meter",
+      "Drill: Listen to the boula pulse and clap on the two main counts"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Execute improvised rhythmic steps toward the makè drum",
+      "Step 4: Conclude the improvisation and bow or turn to yield the lawonn",
+      "Drill: Step in place on counts 1 and 2 with relaxed knees"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Maintain the slow pulse while stepping forward into an imagined circle"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Perform the slow two-beat foot taps while seated on a sturdy chair, focusing on responsive rhythmic coordination with hand claps · For children: Dancer and Drummer Mirror: one child steps into a chalk circle and makes a two-count move, while a partner taps the table to match the step"
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the slow two-beat foot taps while seated on a sturdy chair, focusing on responsive rhythmic coordination with hand claps",
+      "For children: Dancer and Drummer Mirror: one child steps into a chalk circle and makes a two-count move, while a partner taps the table to match the step"
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Internalize the slow two-beat tempo without losing connection to the boula rhythm.",
+      "Traditionally associated with themes of hardship, kaladja specifically symbolises the struggle in love (simboliza las dificultades del amor).",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Practice deliberate entry and exit while staying oriented to the percussionist",
+   "level": "Level 2: Entering the Lawonn",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Practice deliberate entry and exit while staying oriented to the percussionist.",
+      "Level: Level 2: Entering the Lawonn. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced Guadeloupian dancer and léwoz regular who explains the emotional weight of kaladja with patience, focusing on listening to the drum before moving."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Rhythm pattern: Slow two-beat syncopated pattern with repetitive boula foundation and improvised makè accents.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Enter the lawonn circle facing the drummers to establish contact with the makè",
+      "Step 2: Shift weight between feet on the slow two-beat pulse",
+      "Drill: Execute a three-step entry into the center of the space"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Execute improvised rhythmic steps toward the makè drum",
+      "Step 4: Conclude the improvisation and bow or turn to yield the lawonn",
+      "Lawonn entry: Stepping ostentatiously into the open circular area to claim the dance space and summon the makè drummer",
+      "Drill: Turn to face the lead makè drummer on count 2"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Retreat smoothly back into the edge of the circle"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Perform the slow two-beat foot taps while seated on a sturdy chair, focusing on responsive rhythmic coordination with hand claps · For children: Dancer and Drummer Mirror: one child steps into a chalk circle and makes a two-count move, while a partner taps the table to match the step"
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the slow two-beat foot taps while seated on a sturdy chair, focusing on responsive rhythmic coordination with hand claps",
+      "For children: Dancer and Drummer Mirror: one child steps into a chalk circle and makes a two-count move, while a partner taps the table to match the step"
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Within the open center of a circular gathering of spectators and musicians (lawonn)"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Practice deliberate entry and exit while staying oriented to the percussionist.",
+      "Renowned figures in the gwoka drumming tradition include legendary master Marcel Lollia (known as Vélo), Antoine Sopta, Christian Aigle, François Mauléon (Carnot), and Henri Délos, particularly rooted in the northern Basse-Terre region.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Initiate simple rhythmic accents for the makè drummer to catch and mirror",
+   "level": "Level 3: Drum Dialogue",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Initiate simple rhythmic accents for the makè drummer to catch and mirror.",
+      "Level: Level 3: Drum Dialogue. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced Guadeloupian dancer and léwoz regular who explains the emotional weight of kaladja with patience, focusing on listening to the drum before moving."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Rhythm pattern: Slow two-beat syncopated pattern with repetitive boula foundation and improvised makè accents.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Execute improvised rhythmic steps toward the makè drum",
+      "Step 2: Conclude the improvisation and bow or turn to yield the lawonn",
+      "Drill: Deliver a deliberate heel stamp on count 2 and pause for the drum response"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Lawonn entry: Stepping ostentatiously into the open circular area to claim the dance space and summon the makè drummer",
+      "Drill: Execute a two-step syncopated phrase across two bars"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Conclude an improvised sequence with a clear stopping gesture toward the drum"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Perform the slow two-beat foot taps while seated on a sturdy chair, focusing on responsive rhythmic coordination with hand claps · For children: Dancer and Drummer Mirror: one child steps into a chalk circle and makes a two-count move, while a partner taps the table to match the step"
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the slow two-beat foot taps while seated on a sturdy chair, focusing on responsive rhythmic coordination with hand claps",
+      "For children: Dancer and Drummer Mirror: one child steps into a chalk circle and makes a two-count move, while a partner taps the table to match the step"
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Within the open center of a circular gathering of spectators and musicians (lawonn)"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Initiate simple rhythmic accents for the makè drummer to catch and mirror.",
+      "Kaladja descends from West African percussive, vocal, and dance traditions brought to the Caribbean during the transatlantic slave trade.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "2/4",
+  "rhythm_pattern": "Slow two-beat syncopated pattern with repetitive boula foundation and improvised makè accents",
+  "instruments": [
+   "Boula (large hand drum)",
+   "Makè (lead hand drum)",
+   "Chacha (shaker)",
+   "Ti-bwa (wooden sticks)"
+  ],
+  "vocal_style": "Guttural, nasal, rough or smooth Creole singing in call-and-response form",
+  "musical_form": "Repetitive cyclic boula ostinato under solo vocal exposition and makè improvisation",
+  "mood": [
+   "slow",
+   "reflective",
+   "emotional",
+   "somber",
+   "expressive"
+  ],
+  "sound_description": "A slow, deep two-beat rhythmic pulse anchored by low and mid-tone hand strikes on boula keg drums, layered with dry rattling chacha shakers and ti-bwa rim strikes, over which a solo voice chants in Antillean Creole and a higher-pitched makè drum cuts through with sharp, reactive rhythmic commentary.",
+  "listen_before_composing": [
+   "Message Ka — William Flessel"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Kaladja (Guadeloupe). Meter 2/4. Rhythm pattern: Slow two-beat syncopated pattern with repetitive boula foundation and improvised makè accents. Instruments: Boula (large hand drum), Makè (lead hand drum), Chacha (shaker), Ti-bwa (wooden sticks). Vocal style: Guttural, nasal, rough or smooth Creole singing in call-and-response form. Form: Repetitive cyclic boula ostinato under solo vocal exposition and makè improvisation. Mood: slow, reflective, emotional, somber, expressive. It should sound like this: A slow, deep two-beat rhythmic pulse anchored by low and mid-tone hand strikes on boula keg drums, layered with dry rattling chacha shakers and ti-bwa rim strikes, over which a solo voice chants in Antillean Creole and a higher-pitched makè drum cuts through with sharp, reactive rhythmic commentary. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "L-M5sguFcTc",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Kaladja is danced in open community gatherings known as swaré léwoz, which historically took place on Saturday evenings on rural sugar plantations and continue in cultural events, wakes (véyé), and festivals. The setting is informal and participatory: the audience forms a circle (lawonn) leaving the center clear for dancers. Specific theatrical costumes are not required in the traditional social format; participants wear standard everyday clothing suited to outdoor gathering and movement.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ABalafon_Jamie.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Balafon_Jamie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/80/Balafon_Jamie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Jamie Price / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABalafon_Jamie.jpg",
+    "description": "And more love."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "The circular human boundary of the lawonn in outdoor light",
+   "Hands striking goat skins on cured meat barrel drums",
+   "Dancer's feet making sharp, intentional contact with the floor directly in front of the makè drum"
+  ],
+  "costume_notes": "Kaladja is danced in open community gatherings known as swaré léwoz, which historically took place on Saturday evenings on rural sugar plantations and continue in cultural events, wakes (véyé), and festivals. The setting is informal and participatory: the audience forms a circle (lawonn) leaving the center clear for dancers. Specific theatrical costumes are not required in the traditional social format; participants wear standard everyday clothing suited to outdoor gathering and movement.",
+  "setting_notes": "Traditionally associated with themes of hardship, kaladja specifically symbolises the struggle in love (simboliza las dificultades del amor). Beyond regular social léwoz gatherings, gwoka rhythms are performed across life occasions, including wakes (véyé), ninth-day memorial gatherings (vénérés), carnival manifestations, and cultural festivals such as the Festival de Gwoka Sentann in Sainte-Anne.",
+  "map": {
+   "country": "Guadeloupe",
+   "region": "Caribbean",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "383 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 383,
+  "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3",
+   "1-2-3-4-5-6-7-8",
+   "1 2 3 4",
+   "5-6-7-8",
+   "remate",
+   "step kick step kick",
+   "hop back",
+   "golpe",
+   "1 2 3 4 5 6",
+   "let's go",
+   "putar"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "posture, arms and hands",
+  "what to avoid / common mistakes"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Gwo_ka",
+  "https://www.wikidata.org/wiki/Q2915789",
+  "https://fr.wikipedia.org/wiki/Gwoka",
+  "https://es.wikipedia.org/wiki/Gwoka"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "bdf4bf107ba0be16cf372cc32cfd87cbbf874885a37be63b49c8d75158ad58f4",
+ "hero_checked": "pass"
+}

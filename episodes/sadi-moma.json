@@ -2,7 +2,7 @@
  "slug": "sadi-moma",
  "name": "Sadi Moma",
  "pack_version": "e2",
- "built_at": "2026-12-16T22:32:06Z",
+ "built_at": "2026-12-17T19:25:49Z",
  "researched_at": "2026-11-27T19:52:14Z",
  "qc_score": 9.3,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Sadi Moma. Traditional."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (VSL1fc8kkBM)",
      "Title card: Sadi Moma · Bulgaria · Traditional"
     ],
     "music": "theme (30 s)"
@@ -104,7 +104,7 @@
     "duration_s": 75,
     "narration": [],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (VSL1fc8kkBM)",
      "Signature moves — MISSING",
      "Formation: One or more open circles moving in a line structure"
     ],
@@ -687,7 +687,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "VSL1fc8kkBM",
+   "checked_by_vision_model": true,
+   "title": "Teaching Sadi Moma, Bulgarian Folk Dance"
+  },
   "wardrobe": {
    "policy": "neutral dress: the sources do not describe the costume yet",
    "dress_the_narrator": false,
@@ -721,8 +725,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "364 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 364,
+  "source": "383 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 383,
   "counting": "count the 7/8 bar out loud, then in pairs of bars",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -736,13 +740,13 @@
    "1-2-3-4-5-6-7-8",
    "1 2 3 4",
    "5-6-7-8",
-   "1 2 3 4 5 6",
+   "remate",
    "step kick step kick",
    "hop back",
-   "un dos tres",
+   "golpe",
+   "1 2 3 4 5 6",
    "let's go",
-   "putar",
-   "adentro"
+   "putar"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -761,7 +765,6 @@
   "tempo (bpm)",
   "instruments",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "the how-it-is-danced section",
@@ -777,6 +780,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "664a46bd5194a06fab34fa6d342d94ca3b6820bfefb33ef3207a87b147a00241",
- "hero_checked": null
+ "input_fingerprint": "4ae82ab78a6379e899285375a07c15cd18288cbcf9d3bc865afebebaae621b1e",
+ "hero_checked": "pass"
 }

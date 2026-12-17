@@ -6,7 +6,7 @@
  "teacher": "LIttle Starダンスレッスンチャンネル",
  "teacher_key": "little-star",
  "teacher_score": 43.4,
- "analysed_at": "2026-11-23T02:59:31Z",
+ "analysed_at": "2026-12-17T17:56:07Z",
  "url": "https://www.youtube.com/watch?v=97adPgS5tjI",
  "comments_read": 60,
  "schema": 3,
@@ -17,88 +17,86 @@
   "human_verified": false
  },
  "method": {
-  "teacher_system": "The teacher demonstrates a series of 15 basic dance steps sequentially in front of a mirror. Each step is introduced with on-screen step names and brief instructional bullet points, performed continuously to music.",
-  "signature": "",
+  "teacher_system": "The teacher demonstrates a series of 15 basic dance steps in a mirror-view format. Each step is introduced with its name on screen, followed by a brief, repetitive demonstration of the movement. The teacher performs the steps continuously to music, allowing the learner to follow along.",
+  "signature": "The video provides a comprehensive, rapid-fire summary of 15 distinct dance steps in a single, continuous, follow-along format, making it ideal for quick review or high-intensity practice.",
   "screen": {
    "views": [
-    "front",
     "mirror"
    ],
    "on_screen": [
-    "step_names",
-    "captions"
+    "step_names"
    ],
    "editing": []
   },
   "practices": [
    {
-    "tag": "chunking",
-    "t": "0:09",
-    "what": "Demonstrates the box step to the right with on-screen bullet points explaining foot movement and arm freedom."
+    "tag": "repetition",
+    "t": "0:10",
+    "what": "The teacher performs the box step repeatedly, allowing the learner to follow the movement in the mirror."
    },
    {
-    "tag": "chunking",
-    "t": "0:26",
-    "what": "Demonstrates the box step to the left."
+    "tag": "repetition",
+    "t": "0:44",
+    "what": "The teacher demonstrates the kick step, focusing on the rhythmic kicking motion."
    },
    {
-    "tag": "chunking",
-    "t": "0:43",
-    "what": "Demonstrates the kick step with on-screen notes about kicking forward and jumping."
-   },
-   {
-    "tag": "chunking",
+    "tag": "repetition",
     "t": "1:01",
-    "what": "Demonstrates the Biz Markie step with a note on light jumps when extending arms."
+    "what": "The teacher performs the Biz Markie step, emphasizing the arm and jump coordination."
    },
    {
-    "tag": "chunking",
-    "t": "1:18",
-    "what": "Demonstrates the paddle box step, showing sideways and backwards foot positioning and body angle changes."
+    "tag": "repetition",
+    "t": "1:19",
+    "what": "The teacher demonstrates the pas de bourrée, focusing on the footwork and body orientation."
    },
    {
-    "tag": "chunking",
+    "tag": "repetition",
     "t": "1:36",
-    "what": "Demonstrates the Charleston step with foot in-out movements and lifting one leg on even counts."
+    "what": "The teacher performs the Charleston, emphasizing the in-and-out foot movement."
    },
    {
-    "tag": "chunking",
-    "t": "1:53",
-    "what": "Demonstrates the running man step with back foot lifts and front drops."
+    "tag": "repetition",
+    "t": "1:54",
+    "what": "The teacher demonstrates the running man, focusing on the lifting and placing of the feet."
    },
    {
-    "tag": "chunking",
-    "t": "2:10",
-    "what": "Demonstrates the Brooklyn step, pulling elbows back and angling the body."
+    "tag": "repetition",
+    "t": "2:11",
+    "what": "The teacher performs the Brooklyn step, emphasizing the arm and body angle."
    },
    {
-    "tag": "chunking",
-    "t": "2:28",
-    "what": "Demonstrates the shuffle step involving kicking, landing, and stepping back."
+    "tag": "repetition",
+    "t": "2:31",
+    "what": "The teacher demonstrates the shuffle, focusing on the kick-step-back sequence."
    },
    {
-    "tag": "chunking",
+    "tag": "repetition",
     "t": "2:46",
-    "what": "Demonstrates the SpongeBob step, kicking while jumping outward on the standing leg."
+    "what": "The teacher performs the SpongeBob step, emphasizing the jump and kick coordination."
    },
    {
-    "tag": "chunking",
-    "t": "3:03",
-    "what": "Demonstrates the club open step by moving toes and heels."
+    "tag": "repetition",
+    "t": "3:04",
+    "what": "The teacher demonstrates the club open step, focusing on the toe and heel movement."
    },
    {
-    "tag": "chunking",
-    "t": "3:21",
-    "what": "Demonstrates the club close step using toe and heel movements."
+    "tag": "repetition",
+    "t": "3:41",
+    "what": "The teacher performs the Roger Rabbit, emphasizing the backward movement and chest engagement."
+   },
+   {
+    "tag": "repetition",
+    "t": "3:59",
+    "what": "The teacher demonstrates the popcorn step, focusing on the kicking and lifting motion."
    }
   ],
   "adaptations": [],
   "entry_points": [
-   "feet_first"
+   "watch_first"
   ],
   "pace": {
    "talk_vs_move": "mostly_move",
-   "seconds_before_first_movement": 9,
+   "seconds_before_first_movement": 10,
    "pieces_taught": 15
   },
   "mentor": {
@@ -133,52 +131,43 @@
   "learner_voice": {
    "struggles": [
     {
-     "theme": "Steps are too fast or difficult for complete beginners",
-     "tag": "other",
-     "count": 14
-    },
-    {
-     "theme": "Cannot make movements look as cool as the teacher",
-     "tag": "other",
-     "count": 4
-    },
-    {
-     "theme": "Gets out of breath or physically exhausted quickly",
+     "theme": "Difficulty keeping up with the speed of the steps",
      "tag": "other",
      "count": 3
+    },
+    {
+     "theme": "Feeling physically uncoordinated or unable to replicate the style",
+     "tag": "other",
+     "count": 5
     }
    ],
    "clicked": [
     {
-     "theme": "Clear, easy to follow, and helpful explanations",
+     "theme": "The clear, step-by-step demonstration makes it easy to follow",
      "tag": "other",
-     "count": 21
-    },
+     "count": 12
+    }
+   ],
+   "requests": [
     {
-     "theme": "Great for practicing school dance routines or P.E. classes",
+     "theme": "Asking for the name of the background music",
      "tag": "other",
-     "count": 9
-    },
+     "count": 4
+    }
+   ],
+   "meant": [
     {
-     "theme": "Fun and provides a good workout or cardio",
+     "theme": "Provides a fun and effective workout",
      "tag": "other",
      "count": 3
     }
-   ],
-   "requests": [],
-   "meant": [
-    {
-     "theme": "Grateful for a beginner-friendly resource to practice daily",
-     "tag": "other",
-     "count": 6
-    }
    ]
   },
-  "limits": "There is no spoken audio instruction or direct verbal commentary from the teacher; only on-screen text and background music are present."
+  "limits": "The video does not provide verbal explanations or slow-motion breakdowns for the steps, relying entirely on visual demonstration."
  },
  "kind": "lesson",
  "status": "ok",
- "attempts": 1,
+ "attempts": 2,
  "mentor_look": {
   "at": "2026-11-23T03:02:10Z",
   "attempts": 1,

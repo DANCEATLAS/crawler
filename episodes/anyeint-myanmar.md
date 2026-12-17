@@ -1,8 +1,8 @@
 # Anyeint — episode pack
 
-*Status: draft · built 2026-12-16 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; signature moves; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; signature moves; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An experienced Burmese theatrical artist who demonstrates both the formal refinement of court dance postures and the sharp comedic timing of stage pwe.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Laughter and Grace: The Story of Anyeint
 NARRATION: This is Anyeint. Traditional to present.
-ON SCREEN: Hero video, first 10 seconds (SU7xASpT6m4)
+ON SCREEN: Hero video, first 10 seconds (tEjNVoODJP0)
 ON SCREEN: Title card: Anyeint · Myanmar · Traditional to present
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ MUSIC: underscore
 NARRATION: The performance centers on the lead female dancer (anyeint minthami), who performs solo and group dances.
 NARRATION: Her costume and physical posture mirror traditional marionette puppets.
 NARRATION: The show begins with ancient verse recitations and a formal introductory speech (*pari kamma*), followed by introductory slapstick by male clowns (*lu shwin daw*).
-ON SCREEN: Hero video full screen, 30–45 s (SU7xASpT6m4)
+ON SCREEN: Hero video full screen, 30–45 s (tEjNVoODJP0)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Solo female dancer centered on stage, surrounded by interacting clowns and supported by an on-stage or side male orchestra
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -289,7 +289,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The costumes worn by female dancers are identical to those worn by marionettes in traditional puppet theater. Male comedians typically wear checkered-patterned *Taungshay*-style longyi (sarongs) with loose coats, an aesthetic developed by U Po Sein. Shows take place on stage at festivals, theatres, and community events, and are widely consumed via VCD recordings.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'SU7xASpT6m4', 'checked_by_vision_model': False, 'title': None}
+Hero video: {'youtube_id': 'tEjNVoODJP0', 'checked_by_vision_model': True, 'title': 'Thin Thin Aung   anyeint V4r'}
 Images: 1 licensed — wimcp / Wikimedia Commons / CC BY 2.0 (CC BY 2.0)
 Footage: MISSING
 Motifs: Pattala bamboo xylophone keys and mallets, Marionette-inspired silk costumes and elaborate headpieces, Checkered Taungshay longyi sarongs worn by comedians
@@ -299,9 +299,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 364 tutorial(s) of the folk-circle family studied · videos studied: 364
+Source: 383 tutorial(s) of the folk-circle family studied · videos studied: 383
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; 1 2 3 4 5 6; step kick step kick; hop back; un dos tres; let's go; putar; adentro
+Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; remate; step kick step kick; hop back; golpe; 1 2 3 4 5 6; let's go; putar
 
 Sources (2): https://en.wikipedia.org/wiki/Anyeint; https://www.wikidata.org/wiki/Q4778246

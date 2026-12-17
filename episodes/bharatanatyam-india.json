@@ -2,7 +2,7 @@
  "slug": "bharatanatyam-india",
  "name": "Bharatanatyam",
  "pack_version": "e2",
- "built_at": "2026-12-16T22:32:05Z",
+ "built_at": "2026-12-17T19:25:48Z",
  "researched_at": "2026-11-30T23:34:52Z",
  "qc_score": 10.0,
  "status": "withheld-chapters",
@@ -437,8 +437,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
   "counting": "dhalangu-thakadhi-thakatha-thikithathom-thakka-dhimmi-thakka",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -449,6 +449,7 @@
   "cues": [
    "dhalangu thakadhi thakatha thikithathom",
    "thakka dhimmi thakka jonnu",
+   "ta-ka-di-mi-ta-ka-ja-nu",
    "flag",
    "scissors",
    "peacock",
@@ -461,7 +462,9 @@
   "common_mistakes": [],
   "segment_order": [
    "intro",
-   "breakdown"
+   "follow_along",
+   "breakdown",
+   "recap"
   ],
   "steps_as_taught": [
    {
@@ -473,6 +476,26 @@
     "name": "Mulumandi jumps",
     "counts": "dhalangu-thakadhi-thakatha-thikithathom-thakka-dhimmi-thakka",
     "description": "Jumps performed from a semi-seated position."
+   },
+   {
+    "name": "Nattadavu 1",
+    "counts": "ta-ka-di-mi-ta-ka-ja-nu",
+    "description": "A basic step involving a side-to-side movement with a bent knee."
+   },
+   {
+    "name": "Nattadavu 2",
+    "counts": "ta-ka-di-mi-ta-ka-ja-nu",
+    "description": "A variation of Nattadavu 1 with a slightly different foot placement."
+   },
+   {
+    "name": "Nattadavu 3",
+    "counts": "ta-ka-di-mi-ta-ka-ja-nu",
+    "description": "A variation of Nattadavu 1 with a more pronounced knee bend."
+   },
+   {
+    "name": "Nattadavu 4",
+    "counts": "ta-ka-di-mi-ta-ka-ja-nu",
+    "description": "A variation of Nattadavu 1 with a more dynamic movement."
    },
    {
     "name": "pataaka",
@@ -493,26 +516,6 @@
     "name": "kartareemukha",
     "counts": "",
     "description": "scissors"
-   },
-   {
-    "name": "mayura",
-    "counts": "",
-    "description": "peacock"
-   },
-   {
-    "name": "ardhachandra",
-    "counts": "",
-    "description": "half moon"
-   },
-   {
-    "name": "araala",
-    "counts": "",
-    "description": "peak of the mountain"
-   },
-   {
-    "name": "shukatunda",
-    "counts": "",
-    "description": "parrot's beak"
    }
   ]
  },
@@ -533,6 +536,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "67940aef81513155f16c7c7fc140b6d55272a662e6cfe24726f2c913592162f5",
+ "input_fingerprint": "c015f8f64d95f84c2d6f6bed3f7e265ba6183da64c4ec687dc01fa3b9026b736",
  "hero_checked": "pass"
 }

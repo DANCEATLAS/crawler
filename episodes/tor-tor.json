@@ -2,7 +2,7 @@
  "slug": "tor-tor",
  "name": "Tor-Tor",
  "pack_version": "e2",
- "built_at": "2026-12-16T22:32:06Z",
+ "built_at": "2026-12-17T19:25:50Z",
  "researched_at": "2026-12-06T19:23:58Z",
  "qc_score": 9.6,
  "status": "withheld-chapters",
@@ -373,41 +373,40 @@
   ]
  },
  "teaching_formula": {
-  "source": "84 tutorial(s) of the ritual-sacred family studied",
-  "videos_studied": 84,
-  "counting": "",
-  "counting_basis": "missing",
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3-4-5-6-7-8",
+  "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
+   "views used by most teachers: front, side",
+   "tempo progression: slow",
+   "repetitions per step: about 8"
   ],
   "cues": [
-   "1-2-3",
-   "uno dos",
-   "1-2-3-4",
-   "deong-ttakki-deongtta-eolssu",
-   "1 is a tap 2 is body weight",
-   "king king king",
-   "one two three",
-   "acel aryo",
-   "wot wot",
-   "kaki bentuk v",
-   "bahu sama siku sejajar",
-   "siku ditarik ke belakang"
+   "putar",
+   "sombah",
+   "mangurdot"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "the teacher emphasizes that the body should not be stiff or overly dramatic, but rather fluid and controlled"
+  ],
   "segment_order": [
    "intro",
    "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
+   "breakdown"
   ],
-  "steps_as_taught": []
+  "steps_as_taught": [
+   {
+    "name": "Mangurdot",
+    "counts": "1-8",
+    "description": "A rhythmic stomping of the feet, accompanied by hand movements."
+   },
+   {
+    "name": "Sombah",
+    "counts": "1-8",
+    "description": "A hand movement that signifies respect and prayer."
+   }
+  ]
  },
  "gaps": [
   "tempo (bpm)",
@@ -425,6 +424,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "897315ae7f66aec1f55134ca68110de6e00fda051e410929ddb83d01e254751c",
+ "input_fingerprint": "e3819d0cb0665ba115dd00bf95ce3ac57403e27ca5bee336392f9b50e4d952f8",
  "hero_checked": "pass"
 }

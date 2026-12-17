@@ -1,60 +1,70 @@
 {
  "youtube_id": "NwD17O1MQBg",
  "slug": "the-running-man",
- "dance": "The Running Man",
+ "dance": "the running man",
  "title": "L1: The Running Man",
  "channel": "Shanon | Midlife Shuffle",
  "viewer_ratio": 12.0,
- "analysed_at": "2026-11-04T19:22:32Z",
+ "analysed_at": "2026-12-17T18:31:10Z",
  "url": "https://www.youtube.com/watch?v=NwD17O1MQBg",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
  "status": "ok",
  "extraction": {
-  "teacher_style": "The teacher breaks down the running man step into small muscle memory chunks with clear verbal instructions. She demonstrates from various angles and provides supportive tips and common mistake corrections.",
+  "teacher_style": "The teacher uses a highly structured, step-by-step approach to break down complex movements into manageable components. She emphasizes muscle memory and provides clear, actionable feedback to help students overcome common technical hurdles.",
   "language": "English",
   "level": "beginner",
   "lesson_structure": [
    {
-    "t": "0:00",
-    "segment": "intro",
-    "note": "Introduction and overview of the running man tutorial"
+    "t": "0:11",
+    "segment": "context",
+    "note": "Explains the importance of the Running Man as a foundational move for shuffle dancing."
    },
    {
     "t": "0:59",
     "segment": "breakdown",
-    "note": "Breaking down the running man into four components"
+    "note": "Introduces the four components of the move."
    },
    {
-    "t": "1:08",
+    "t": "1:09",
     "segment": "breakdown",
-    "note": "Step 1: The perch forward back motion"
+    "note": "Teaches the 'perch forward back' component."
    },
    {
     "t": "2:26",
     "segment": "breakdown",
-    "note": "Step 2: Two footed flat foot split"
+    "note": "Teaches the 'two-footed flat foot split' component."
    },
    {
-    "t": "4:25",
+    "t": "4:26",
     "segment": "breakdown",
-    "note": "Step 3: Weighted foot hop back"
+    "note": "Teaches the 'weighted foot hop-back' component."
    },
    {
-    "t": "5:57",
-    "segment": "layering",
-    "note": "Step 4: Putting it all together"
+    "t": "5:58",
+    "segment": "full_demo",
+    "note": "Combines all components into the full Running Man move."
    }
   ],
-  "counting_scheme": "",
+  "counting_scheme": "the teacher does not use a standard musical count, instead u",
   "cues": [
-   "tabletop position",
-   "split the line",
-   "land flat footed",
-   "perch up",
-   "hop back"
+   "Perch forward back",
+   "Two-footed flat foot split",
+   "Weighted foot hop-back",
+   "Land at the same time",
+   "Split the line"
   ],
   "metaphors": [
-   "tabletop position",
-   "center line"
+   "Tabletop position for the raised knee",
+   "Center line to split with the legs",
+   "A-shape for the landing position"
   ],
   "demonstration": {
    "angles": [
@@ -68,75 +78,100 @@
    "repetitions_per_step": null
   },
   "common_mistakes": [
-   "landing like a jog instead of both feet landing at the same time",
-   "leaning too far forward or too far back"
+   "Leaning too far forward or backward, causing one foot to land before the other.",
+   "Landing in a lunge-like position instead of the required A-shape."
   ],
   "safety": [
-   "take support like a wall or chair if you need confidence for the hop back"
+   "Suggests using a wall or chair for support if the student lacks the ankle strength or confidence to perform the hop-back."
   ],
   "steps_taught": [
    {
-    "name": "The Perch Forward Back",
+    "name": "Perch forward back",
     "counts": "",
-    "description": "Standing on one foot with the other knee in a tabletop position, bringing the foot down in front and back to center"
+    "description": "Standing on one leg with the other knee raised, then stepping forward and returning to center."
    },
    {
-    "name": "Two Footed Flat Foot Split",
+    "name": "Two-footed flat foot split",
     "counts": "",
-    "description": "Hopping to split the center line with both feet landing flat footed at the same time"
+    "description": "Hopping to land with feet split on either side of a center line."
    },
    {
-    "name": "Weighted Foot Hop Back",
+    "name": "Weighted foot hop-back",
     "counts": "",
-    "description": "Standing on one foot and hopping backward without putting the raised foot down on the center line"
+    "description": "Hopping backward on a single weighted foot."
    }
   ],
   "absorbability": {
    "what_works": [
-    "breaking the move into small distinct chunks",
-    "using props like a chair for balance support",
-    "explaining common mistakes and body posture"
+    "Breaking the move into small, logical components.",
+    "Providing clear, descriptive names for each component.",
+    "Offering modifications for those who lack the necessary strength or confidence."
    ],
    "what_hinders": [
-    "complex terminology for basic steps"
+    "The lack of a rhythmic count can make it difficult to apply the move to music."
    ]
   },
   "quotes": [
    {
-    "t": "0:21",
-    "text": "it's the absolute foundation"
+    "t": "0:22",
+    "text": "It's the absolute foundation."
    },
    {
-    "t": "1:18",
-    "text": "kind of like a tabletop position here"
+    "t": "1:02",
+    "text": "I'm gonna try to force the muscle memory in these really, really small chunks."
    },
    {
-    "t": "2:38",
-    "text": "pretend you're kind of on a center line here"
+    "t": "2:58",
+    "text": "Make sure that your feet are landing at exactly the same time."
    },
    {
-    "t": "4:49",
-    "text": "it's because you don't have the ankle strength"
-   }
-  ]
- },
- "identity": {
-  "version": 2,
-  "asked_at": "2026-12-08T01:30:51Z",
-  "readings": [
-   {
-    "verdict": "another",
-    "shows": "fitness exercises for ankle strength and balance",
-    "why": "The steps described are balance and hopping drills for fitness, not the rhythmic sliding gait and coordination required for the Running Man dance.",
-    "model": "gemini-3.1-flash-lite"
+    "t": "4:48",
+    "text": "That is perfectly 100% normal."
    },
    {
-    "verdict": "this_dance",
-    "shows": "A tutorial breaking down The Running Man street dance step.",
-    "why": "The video title and step breakdowns explicitly teach the Running Man street dance move described in the library record.",
-    "model": "gemini-3.5-flash-lite"
+    "t": "5:54",
+    "text": "Almost every single shuffle move has backward movement."
    }
   ],
-  "verdict": "unsure"
- }
+  "evidence_segments": [
+   {
+    "start_s": 1,
+    "end_s": 10,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the full Running Man move, showing the rhythmic, sliding gait and arm swings.",
+    "viewpoint": "front, mirrored",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 110,
+    "end_s": 120,
+    "topic": "teaching",
+    "observation": "The teacher demonstrates the 'perch' position, lifting one knee into a 'tabletop' position.",
+    "viewpoint": "side",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 240,
+    "end_s": 250,
+    "topic": "teaching",
+    "observation": "The teacher demonstrates the 'two-footed flat foot split', hopping to land with feet split.",
+    "viewpoint": "side",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 430,
+    "end_s": 440,
+    "topic": "teaching",
+    "observation": "The teacher demonstrates the 'weighted foot hop-back', hopping backward on one foot.",
+    "viewpoint": "back",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher uses a 'component-based' approach, isolating specific mechanics (perch, split, hop-back) and teaching them as distinct, named steps before integrating them into the final move."
+ },
+ "attempts": 2
 }

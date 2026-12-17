@@ -1,6 +1,6 @@
 # Haka — episode pack
 
-*Status: complete · built 2026-12-16 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: complete · built 2026-12-17 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A respected Kaumātua (elder) or Kapa Haka champion who emphasizes that the power comes from the 'ihi' (essential force) within.
@@ -331,9 +331,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 84 tutorial(s) of the ritual-sacred family studied · videos studied: 84
+Source: 95 tutorial(s) of the ritual-sacred family studied · videos studied: 95
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; uno dos; 1-2-3-4; deong-ttakki-deongtta-eolssu; 1 is a tap 2 is body weight; king king king; one two three; acel aryo; wot wot; kaki bentuk v; bahu sama siku sejajar; siku ditarik ke belakang
+Cues: 1-2-3; deong-ttakki-deongtta-eolssu; satu dua tiga empat; uno dos; one two three; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; dhalangu thakadhi thakatha thikithathom; thakka dhimmi thakka jonnu; keep those shoulders down
 
 Sources (7): https://en.wikipedia.org/wiki/Haka; https://www.wikidata.org/wiki/Q3595586; https://es.wikipedia.org/wiki/Haka; https://fr.wikipedia.org/wiki/Haka; https://pt.wikipedia.org/wiki/Haka; https://de.wikipedia.org/wiki/Haka; https://archive.org/details/NPCM19311208

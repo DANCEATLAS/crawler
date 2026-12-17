@@ -35,6 +35,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Payung_dance",
   "wikidata_qid": "Q16861359",
   "unesco": false,
+  "hero_video_youtube_id": "Pn2lDdx95lo",
+  "video_stack": [
+   {
+    "youtube_id": "Pn2lDdx95lo",
+    "role": "hero",
+    "title": "Tari Payung Fantasi",
+    "channel": "Restutina A",
+    "hd": true
+   },
+   {
+    "youtube_id": "Hnb6JyTvnmA",
+    "role": "rendition",
+    "title": "Materi Praktek tari payung oleh siswa SMAN 2 Bukittinggi",
+    "channel": "YUQICO (Ayu Rahayu)",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -116,11 +133,28 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-17T17:49:32Z",
+   "soft_fail": []
+  },
   "tutorials": [
    {
     "youtube_id": "0Aq0DUD39zM",
     "title": "[Tutorial] TARI PAYUNG Babendi - Sumatera Barat Minangkabau Dance - KBRI Abu Dhabi [HD]",
     "channel": "sri wisnu",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.25,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "c3O13K-Q_ZM",
+    "title": "Latihan Tari Payung Syofyani! Belajar Menari Ragam Full 1 2 3",
+    "channel": "Riza Tanjung",
     "level": "general",
     "pos": 0,
     "neg": 0,
@@ -359,28 +393,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 7,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "lesson_plan",
@@ -389,13 +407,13 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    }
   ],
   "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -483,15 +501,66 @@
    }
   }
  ],
+ "performances": [
+  {
+   "youtube_id": "Pn2lDdx95lo",
+   "url": "https://www.youtube.com/watch?v=Pn2lDdx95lo",
+   "analysed_on": "2026-12-17",
+   "observation": {
+    "setting": "outdoor school courtyard, daytime, public performance",
+    "dancers": "group of 8 women, all wearing hijabs",
+    "formation_and_space": "initially two lines, then moving into a circle, then back to lines",
+    "posture": "upright torso, knees slightly bent, weight shifts between feet",
+    "footwork": "small, rhythmic steps, shuffling, and side-to-side movements, keeping time with the music",
+    "arms_and_hands": "arms move in fluid, graceful motions, often holding and manipulating umbrellas",
+    "hips_and_torso": "gentle swaying of the torso, hips move in coordination with the steps",
+    "partnering": "none",
+    "levels_jumps_turns": "mostly standing, with occasional gentle squats while holding the umbrellas",
+    "costume_and_props": "traditional-style long skirts and blouses, hijabs, and colorful handheld umbrellas",
+    "cannot_infer": "the specific footwork details are obscured by the long skirts and the camera angle",
+    "music_heard": {
+     "instruments": [
+      "keyboard",
+      "percussion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "dancers hold umbrellas in front of them and sway gently"
+     },
+     {
+      "start_s": 22,
+      "end_s": 28,
+      "what": "dancers open their umbrellas and perform a synchronized turn"
+     },
+     {
+      "start_s": 45,
+      "end_s": 50,
+      "what": "dancers move in a circle while holding their umbrellas aloft"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 12,
+  "gaps": 11,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/payung-dance.json"
  },
- "fingerprint": "8d8aa22511cf5e57",
- "updated": "2026-12-16"
+ "fingerprint": "aec9075ab451f45e",
+ "updated": "2026-12-17"
 }

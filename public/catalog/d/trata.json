@@ -35,14 +35,14 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Trata_(dance)",
   "wikidata_qid": "Q7835768",
   "unesco": false,
-  "hero_video_youtube_id": "t6LfUh9w0Xs",
+  "hero_video_youtube_id": "UKVEUWL6rWA",
   "video_stack": [
    {
-    "youtube_id": "t6LfUh9w0Xs",
+    "youtube_id": "UKVEUWL6rWA",
     "role": "hero",
-    "title": "Diego LaToo Trata la Seriedad #The #CuesDance Video oficial",
-    "channel": "Yovainer ",
-    "hd": false
+    "title": "Η ΤΡΑΤΑ, ΛΑΓΚΑΔΑ ΙΚΑΡΙΑ 2026 TRATA, LAGKADA IKARIA",
+    "channel": "eimai o kanenas",
+    "hd": true
    }
   ],
   "tier": "content_ready",
@@ -66,15 +66,25 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-24T22:12:58Z",
-   "soft_fail": [
-    "hd",
-    "camera_ok"
-   ]
+   "verdict": "pass",
+   "checked_at": "2026-12-17T17:43:55Z",
+   "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "05lnmJ4YITg",
+    "title": "I Trata,Grecia,Didattica, Tutorial, with Juancarlos Battilani",
+    "channel": "Juan Carlos Battilani",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.25,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "syrtos",
    "ikariotikos",
@@ -244,28 +254,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 13,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    },
    {
     "key": "picture",
@@ -274,8 +268,10 @@
   ],
   "via": {
    "footwork_counts": "lesson",
+   "posture": "performance",
    "signature_moves": "lesson",
    "rhythm": "lesson",
+   "sound": "performance",
    "lesson_plan": "lesson",
    "study_video": "lesson"
   },
@@ -408,17 +404,140 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "lQzcTm5qigo",
+   "url": "https://www.youtube.com/watch?v=lQzcTm5qigo",
+   "title": "Athens dance class  Trata from Megara",
+   "channel": "Jim Gold International",
+   "analysed_on": "2026-12-17",
+   "level": "mixed",
+   "language": "en",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "breakdown",
+     "note": "Demonstrating footwork and kicks"
+    },
+    {
+     "t": "0:23",
+     "seconds": 23,
+     "segment": "follow_along",
+     "note": "Class joins hands in a circle and dances"
+    },
+    {
+     "t": "1:23",
+     "seconds": 83,
+     "segment": "breakdown",
+     "note": "Instructor demonstrates footwork facing the group"
+    },
+    {
+     "t": "1:48",
+     "seconds": 108,
+     "segment": "music_practice",
+     "note": "Dancing in a circle with music playing"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Trata step",
+     "counts": "1-2-3-4",
+     "description": "Step, kick, and step sequence characteristic of the Trata dance."
+    }
+   ],
+   "cues": [
+    "kick 1 2 3",
+    "and 1 2 3"
+   ],
+   "teacher_style": "The teacher leads the class by demonstrating steps directly in front of the group and counting aloud. She provides vocal prompts and encourages participants as they form a circle and dance together.",
+   "distinctive_method": "Teaching directly within the group setting, transitioning smoothly from isolated footwork breakdown to circle dancing with hand holds.",
+   "what_works": [
+    "Clear demonstration by the instructor facing the students."
+   ],
+   "what_hinders": [
+    "Partial view due to camera movement and other participants passing in front."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 6,
+     "topic": "movement",
+     "observation": "Instructor demonstrates footwork steps with kicks in front of the class",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "exact weight transfer details",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "UKVEUWL6rWA",
+   "url": "https://www.youtube.com/watch?v=UKVEUWL6rWA",
+   "analysed_on": "2026-12-17",
+   "observation": {
+    "setting": "outdoor stone-paved square under trees at a daytime festival or gathering with a large crowd",
+    "dancers": "large mixed group of men and women, adults and youth, forming a line and a circle",
+    "formation_and_space": "open circle or curved line of dancers holding hands, moving counter-clockwise",
+    "posture": "upright torso for group dancers; leader bends deeply, kneels, and leans backward",
+    "footwork": "side-step and cross-step travelling along the circle; leader performs low kneeling, lunges, and floor drops",
+    "arms_and_hands": "held in shoulder-height or side-extended hand-hold with neighbors; leader uses free arm or holds hand of neighbor while dropping low",
+    "hips_and_torso": "minimal hip movement; dramatic torso bends, leaning, and kneeling by the dance leader",
+    "partnering": "hand-in-hand hold in a circle, no closed couple contact",
+    "levels_jumps_turns": "frequent level changes from upright standing to deep kneeling, dropping to knees, leaning back on knees, and rising back up",
+    "costume_and_props": "casual modern summer clothing: t-shirts, shirts, jeans, shorts, skirts",
+    "cannot_infer": "exact foot placement details obscured by low camera angles and shadows on stone pavement",
+    "music_heard": {
+     "instruments": [
+      "clarinet",
+      "percussion",
+      "accordion or synthesizer"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 42,
+      "end_s": 60,
+      "what": "leader drops to both knees and leans backward close to the ground while holding hands with the line"
+     },
+     {
+      "start_s": 111,
+      "end_s": 121,
+      "what": "leader slides and drops to one knee with leg extended, sweeping low to the ground"
+     },
+     {
+      "start_s": 249,
+      "end_s": 257,
+      "what": "leader drops onto knees and performs a backward lean close to the stone floor supported by the line"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
   }
  ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 12,
+  "gaps": 11,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/trata.json"
  },
- "fingerprint": "78bc0a01db95909e",
- "updated": "2026-12-16"
+ "fingerprint": "6dad9c304ba0346e",
+ "updated": "2026-12-17"
 }

@@ -1,6 +1,6 @@
 # Salsa — episode pack
 
-*Status: draft · built 2026-12-16 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to
 
@@ -345,10 +345,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-5-6-7
-Demonstration: views used by most teachers: back, side, front; tempo progression: slow → full; repetitions per step: about 3
-Cues: one two three five six seven; forward on one back on five; left right left; right left right; shift your weight; hands above the waist
-Common mistakes the studied teachers name: lifting up feet on counts instead of transferring weight on the ball of the foot; not shifting weight; looking down at feet; feeling robotic
+Demonstration: views used by most teachers: back, front, side; tempo progression: slow → full; repetitions per step: about 3
+Cues: one two three five six seven; forward on one back on five; left right left; right left right; shift your weight; hands above the waist; step forward left replace back right close; step back right replace left close; side replace together
+Common mistakes the studied teachers name: lifting up feet on counts instead of transferring weight on the ball of the foot; not shifting weight; looking down at feet; feeling robotic; just tapping instead of putting weight into the foot; moving the arms too much
 
 Sources (5): https://en.wikipedia.org/wiki/Salsa_(dance); https://www.wikidata.org/wiki/Q189825; https://es.wikipedia.org/wiki/Salsa_(baile); https://de.wikipedia.org/wiki/Salsa_(Tanz); https://it.wikipedia.org/wiki/Salsa_(danza)

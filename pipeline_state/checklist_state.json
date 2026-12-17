@@ -52,12 +52,12 @@
    "lines": 1214,
    "by_hand": 529,
    "by_the_machine": 0,
-   "questions": 550,
+   "questions": 555,
    "questions_by_the_machine": 47,
    "ties": 1000,
    "hold": 12,
    "do_not_fit": 37,
-   "the_owner_said": 154,
+   "the_owner_said": 155,
    "day": "2026-12-17"
   }
  ],
@@ -689,7 +689,7 @@
   "A11.4": "unknown",
   "A11.5": "nothing",
   "A11.6": "unknown",
-  "A11.7": "paper",
+  "A11.7": "partial",
   "A11.8": "unknown",
   "A11.9": "unknown",
   "A11.10": "unknown",
@@ -701,7 +701,7 @@
   "A11.16": "unknown",
   "A11.17": "unknown",
   "A11.19": "unknown",
-  "A11.20": "paper",
+  "A11.20": "partial",
   "A11.18": "unknown",
   "N.stage.bootstrap": "unknown",
   "N.stage.health": "nightly",
@@ -1079,7 +1079,7 @@
   "X.chair.physiotherapist": "partial",
   "X.chair.older_beginner": "partial",
   "X.chair.wheelchair_dancer": "partial",
-  "X.chair.deaf_learner": "nothing",
+  "X.chair.deaf_learner": "partial",
   "X.chair.blind_learner": "nothing",
   "X.chair.keeper_of_a_tradition": "nothing",
   "X.chair.musician_of_the_style": "nothing",
@@ -1244,9 +1244,9 @@
   "T.topic.a_figure_almost_human": "nothing",
   "T.topic.machines_that_befriend_and_loneliness": "partial",
   "T.topic.dependence_on_a_machine_that_talks": "partial",
-  "T.topic.bonds_with_one_side_only": "nothing",
-  "T.topic.answering_to_another_person": "nothing",
-  "T.topic.dancing_together_and_pain": "nothing",
+  "T.topic.bonds_with_one_side_only": "partial",
+  "T.topic.answering_to_another_person": "partial",
+  "T.topic.dancing_together_and_pain": "partial",
   "T.topic.dance_and_troubles_of_the_mind": "nothing",
   "T.topic.dance_and_sleep": "nothing",
   "T.topic.dance_and_how_a_person_sees_themselves": "nothing",
@@ -1259,9 +1259,9 @@
   "T.topic.dance_and_the_brain": "nothing",
   "T.topic.dance_and_good_mood": "nothing",
   "T.topic.dancing_and_feeling_less_alone": "nothing",
-  "T.topic.moving_in_place_of_a_screen_that_holds": "nothing",
-  "T.topic.a_passion_that_is_good_and_one_that_holds": "nothing",
-  "T.topic.when_moving_itself_becomes_a_compulsion": "nothing",
+  "T.topic.moving_in_place_of_a_screen_that_holds": "partial",
+  "T.topic.a_passion_that_is_good_and_one_that_holds": "partial",
+  "T.topic.when_moving_itself_becomes_a_compulsion": "partial",
   "T.topic.how_a_talk_with_a_machine_is_begun": "nothing",
   "T.topic.a_machine_that_speaks_first": "nothing",
   "T.topic.taking_turns_with_a_machine": "partial",
@@ -3839,6 +3839,69 @@
    "how": "new",
    "to": "gap",
    "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "A11.7",
+   "how": "better",
+   "from": "paper",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "A11.20",
+   "how": "better",
+   "from": "paper",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "X.chair.deaf_learner",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "T.topic.bonds_with_one_side_only",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "T.topic.answering_to_another_person",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "T.topic.dancing_together_and_pain",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "T.topic.moving_in_place_of_a_screen_that_holds",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "T.topic.a_passion_that_is_good_and_one_that_holds",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "T.topic.when_moving_itself_becomes_a_compulsion",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
   }
  ]
 }

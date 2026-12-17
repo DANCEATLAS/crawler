@@ -2,7 +2,7 @@
  "slug": "salsa",
  "name": "Salsa",
  "pack_version": "e2",
- "built_at": "2026-12-16T22:32:06Z",
+ "built_at": "2026-12-17T19:25:49Z",
  "researched_at": "2026-11-30T12:26:01Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -837,12 +837,12 @@
   ]
  },
  "teaching_formula": {
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
   "counting": "1-2-3-5-6-7",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: back, side, front",
+   "views used by most teachers: back, front, side",
    "tempo progression: slow → full",
    "repetitions per step: about 3"
   ],
@@ -852,18 +852,24 @@
    "left right left",
    "right left right",
    "shift your weight",
-   "hands above the waist"
+   "hands above the waist",
+   "step forward left replace back right close",
+   "step back right replace left close",
+   "side replace together"
   ],
   "common_mistakes": [
    "lifting up feet on counts instead of transferring weight on the ball of the foot",
    "not shifting weight",
    "looking down at feet",
-   "feeling robotic"
+   "feeling robotic",
+   "just tapping instead of putting weight into the foot",
+   "moving the arms too much"
   ],
   "segment_order": [
    "intro",
    "count_in",
-   "breakdown"
+   "breakdown",
+   "music_practice"
   ],
   "steps_as_taught": [
    {
@@ -900,6 +906,16 @@
     "name": "Open break",
     "counts": "1-2-3, 5-6-7",
     "description": "A basic step with an open break, performed both back and forward."
+   },
+   {
+    "name": "Fwd & Back Basic Step",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Forward and back basic step shifting weight on 1-3 and 5-7 with pauses on 4 and 8."
+   },
+   {
+    "name": "Side Basic Step",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Side basic step moving side-to-side with weight changes."
    }
   ]
  },
@@ -916,6 +932,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "eb35c7dc80102089b4e5f1668f755a77fa02497bba1cd9241f8aaafc91a2ce6d",
+ "input_fingerprint": "e574e20f54de295f2a26cea27f4bc0eab5f0b166684b3830823cc31db3c53b21",
  "hero_checked": "pass"
 }

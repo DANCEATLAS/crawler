@@ -1,0 +1,135 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Clapping",
+      "difficulty": "beginner",
+      "footwork": "Rhythmic pacing",
+      "formation_and_space": "Circle formation with a central pacing line",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "Starts slow and increases to a spectacular swirl",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "mizmar",
+        "shindo",
+        "jabwah",
+        "jasser",
+        "Peeper"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "plaintive",
+        "haunting",
+        "spirited"
+      ],
+      "musical_form": "Starts with a mizmar solo followed by ensemble drumming and singing",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "The music features a sharp, oboe-like mizmar melody tuned to an eastern tonic scale, accompanied by a four-drum percussion section that builds in intensity over 25 minutes.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Swahili language singing"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Clap and dance in place within a circle",
+        "Join a line to pace rhythmically around the inside of the circle"
+      ],
+      "formation": "Large circle with a central mizmar player and drummers",
+      "level_notes": "The dance begins with a slow tempo and gradually increases in pace.",
+      "rhythm": "not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "b5c44c558358ed8143378fb0ed4780fad51124fa34bf602cc3a8bc3384ed835d",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: posture, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic counts used in the pacing of the inner circle? Evidence needed: Ethnomusicological field recordings or instructional manuals."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:liwa-gulf",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Liwa",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "acb9b2b7c5201be7",
+      "next_evidence": "Ethnomusicological field recordings or instructional manuals.",
+      "question": "What are the specific rhythmic counts used in the pacing of the inner circle?",
+      "source": "https://en.wikipedia.org/wiki/Liwa_(music)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate teaching material for the movement_profile."
+    }
+  ],
+  "research_file": "research_results/liwa-gulf.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "liwa-gulf",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Liwa_(music)",
+    "https://www.wikidata.org/wiki/Q5684704"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

@@ -1,6 +1,6 @@
 # Bird Dance — episode pack
 
-*Status: withheld-chapters · built 2026-12-16 · judge 9.1 · 5/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-17 · judge 9.1 · 5/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage; signature moves; the costume & setting section; two or more connections
 
@@ -110,9 +110,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 84 tutorial(s) of the ritual-sacred family studied · videos studied: 84
+Source: 95 tutorial(s) of the ritual-sacred family studied · videos studied: 95
 Counting: count the 5-8 time noted for some songs bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; uno dos; 1-2-3-4; deong-ttakki-deongtta-eolssu; 1 is a tap 2 is body weight; king king king; one two three; acel aryo; wot wot; kaki bentuk v; bahu sama siku sejajar; siku ditarik ke belakang
+Cues: 1-2-3; deong-ttakki-deongtta-eolssu; satu dua tiga empat; uno dos; one two three; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; dhalangu thakadhi thakatha thikithathom; thakka dhimmi thakka jonnu; keep those shoulders down
 
 Sources (6): https://en.wikipedia.org/wiki/Chicken_Dance; https://www.wikidata.org/wiki/Q1344584; https://es.wikipedia.org/wiki/El_baile_de_los_pajaritos; https://fr.wikipedia.org/wiki/La_Danse_des_canards; https://pt.wikipedia.org/wiki/Baile_dos_Passarinhos; https://archive.org/details/yumanyaquimusic00dens

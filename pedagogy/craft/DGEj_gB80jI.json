@@ -79,6 +79,24 @@
     "said elsewhere"
    ],
    "on": "2026-12-16"
+  },
+  {
+   "start": 1800,
+   "end": 1998,
+   "status": "read",
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 3,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not show physical demonstrations of movement techniques or step-by-step dance instruction in the studio.",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "invented",
+    "said elsewhere"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-17"
   }
  ],
  "moves": [
@@ -279,13 +297,46 @@
    "reader": "gemini-3.1-flash-lite",
    "checker": "gemini-3.5-flash-lite",
    "stretch": 1200
+  },
+  {
+   "t": "30:08",
+   "who": "Polly Bennett",
+   "kind": "image_or_cue",
+   "says": "Using a baseball instruction cue as a physical prompt to remind the performer of subtle nuances in physicality.",
+   "cue": "baseball kind of instruction",
+   "case": "Elvis",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 1800
+  },
+  {
+   "t": "30:35",
+   "who": "Polly Bennett",
+   "kind": "other",
+   "says": "Studying everyday physical behavior and archive footage to understand how a person moves outside of performances.",
+   "cue": "",
+   "case": "Elvis",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 1800
+  },
+  {
+   "t": "31:35",
+   "who": "Mandy Walker",
+   "kind": "other",
+   "says": "Writing copious notes on emotional cues for each scene and holding regular meetings with the movement team to align camera work and lighting.",
+   "cue": "",
+   "case": "Elvis",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 1800
   }
  ],
  "tries": {
   "0": 0,
   "1800": 1
  },
- "read_to": 1800,
+ "read_to": 1998,
  "speakers": [
   {
    "name": "Tyler Coates",

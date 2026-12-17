@@ -1,6 +1,6 @@
 # Viennese Waltz — episode pack
 
-*Status: draft · built 2026-12-16 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed)
 
@@ -118,7 +118,7 @@ NARRATION: Step 1: Natural Turn (clockwise rotation)
 NARRATION: Step 2: Reverse Turn (counter-clockwise rotation)
 NARRATION: Footwork from the sources: Six steps per two measures; constant rotation.
 NARRATION: Drill: Weight transfer in 3/4 time
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 1
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3 / 4-5-6 · repetitions: 3
@@ -141,6 +141,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive rising in the feet; keep knees flexible.
 NARRATION: Teachers of this dance warn against: head becomes dizzy from continuous turns
+NARRATION: Teachers of this dance warn against: shifting during the dance
+NARRATION: Teachers of this dance warn against: spotting on one spot
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated rotation with upper body focus. · For children: Circle dance with simple 1-2-3 steps.
 MUSIC: silence
@@ -189,7 +191,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Natural Turn (clockwise rotation)
 NARRATION: Step 2: Reverse Turn (counter-clockwise rotation)
 NARRATION: Drill: Natural turn practice
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 1
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3 / 4-5-6 · repetitions: 3
@@ -215,6 +217,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive rising in the feet; keep knees flexible.
 NARRATION: Teachers of this dance warn against: head becomes dizzy from continuous turns
+NARRATION: Teachers of this dance warn against: shifting during the dance
+NARRATION: Teachers of this dance warn against: spotting on one spot
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated rotation with upper body focus. · For children: Circle dance with simple 1-2-3 steps.
 MUSIC: silence
@@ -263,7 +267,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Reverse Turn (counter-clockwise rotation)
 NARRATION: Step 2: Closed Change steps
 NARRATION: Drill: Continuous rotation without stopping
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 1
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3 / 4-5-6 · repetitions: 3
@@ -288,6 +292,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive rising in the feet; keep knees flexible.
 NARRATION: Teachers of this dance warn against: head becomes dizzy from continuous turns
+NARRATION: Teachers of this dance warn against: shifting during the dance
+NARRATION: Teachers of this dance warn against: spotting on one spot
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated rotation with upper body focus. · For children: Circle dance with simple 1-2-3 steps.
 MUSIC: silence
@@ -333,10 +339,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3 / 4-5-6
-Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: heel toe toe heel; toe heel ball of the foot flat; 1 2 3; side; cross
-Common mistakes the studied teachers name: head becomes dizzy from continuous turns
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 1
+Cues: heel toe toe heel; toe heel ball of the foot flat; 1 2 3; side; cross; keep your right hip forward; stay left and away from partner; step down the line of dance; keep solid contact with the floor
+Common mistakes the studied teachers name: head becomes dizzy from continuous turns; shifting during the dance; spotting on one spot
 
 Sources (5): https://en.wikipedia.org/wiki/Viennese_waltz; https://www.wikidata.org/wiki/Q878948; https://de.wikipedia.org/wiki/Wiener_Walzer; https://es.wikipedia.org/wiki/Vals_vienés; https://fr.wikipedia.org/wiki/Valse_viennoise

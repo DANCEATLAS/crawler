@@ -1,8 +1,8 @@
 # Duranguense — episode pack
 
-*Status: draft · built 2026-12-16 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); posture, arms and hands; the how-it-is-danced section; signature moves; the costume & setting section; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); posture, arms and hands; the how-it-is-danced section; signature moves; the costume & setting section; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Chicago Sound of Durango
 NARRATION: This is Duranguense. 1990s-2000s.
-ON SCREEN: Hero video, first 10 seconds (1NN75WsbB-0)
+ON SCREEN: Hero video, first 10 seconds (zqNNxhWv3Ls)
 ON SCREEN: Title card: Duranguense · Mexico · 1990s-2000s
 MUSIC: theme (30 s)
 
@@ -32,7 +32,7 @@ ON SCREEN: Footage: File:Pasito duranguense - plaza de armas.mpg (https://upload
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-ON SCREEN: Hero video full screen, 30–45 s (1NN75WsbB-0)
+ON SCREEN: Hero video full screen, 30–45 s (zqNNxhWv3Ls)
 ON SCREEN: Signature moves — MISSING
 MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: how_it_is_danced, signature_moves
@@ -96,7 +96,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: derecha-izquierda / derecha-izquierda. The meter is 2/4.
+NARRATION: Count: 7-and / 1-2-3-4-5-6-7-8. The meter is 2/4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -107,13 +107,13 @@ NEEDS: tempo
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: derecha-izquierda / derecha-izquierda · repetitions: 3
+COUNTS: 7-and / 1-2-3-4-5-6-7-8 · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: derecha-izquierda / derecha-izquierda · repetitions: 3
+COUNTS: 7-and / 1-2-3-4-5-6-7-8 · repetitions: 3
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
@@ -130,7 +130,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: derecha-izquierda / derecha-izquierda.
+NARRATION: Count-in: 7-and / 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -159,7 +159,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: derecha-izquierda / derecha-izquierda. The meter is 2/4.
+NARRATION: Count: 7-and / 1-2-3-4-5-6-7-8. The meter is 2/4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -170,13 +170,13 @@ NEEDS: tempo
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: derecha-izquierda / derecha-izquierda · repetitions: 3
+COUNTS: 7-and / 1-2-3-4-5-6-7-8 · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: derecha-izquierda / derecha-izquierda · repetitions: 3
+COUNTS: 7-and / 1-2-3-4-5-6-7-8 · repetitions: 3
 NEEDS: signature moves
 
 ### 6. Put it together (120 s) · `combine`
@@ -193,7 +193,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: derecha-izquierda / derecha-izquierda.
+NARRATION: Count-in: 7-and / 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -222,7 +222,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: derecha-izquierda / derecha-izquierda. The meter is 2/4.
+NARRATION: Count: 7-and / 1-2-3-4-5-6-7-8. The meter is 2/4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -233,13 +233,13 @@ NEEDS: tempo
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: derecha-izquierda / derecha-izquierda · repetitions: 3
+COUNTS: 7-and / 1-2-3-4-5-6-7-8 · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: derecha-izquierda / derecha-izquierda · repetitions: 3
+COUNTS: 7-and / 1-2-3-4-5-6-7-8 · repetitions: 3
 NEEDS: signature moves
 
 ### 6. Put it together (120 s) · `combine`
@@ -256,7 +256,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: derecha-izquierda / derecha-izquierda.
+NARRATION: Count-in: 7-and / 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -283,7 +283,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': '1NN75WsbB-0', 'checked_by_vision_model': False, 'title': 'PASITO DURANGUENSE | SU HISTORIA 2022'}
+Hero video: {'youtube_id': 'zqNNxhWv3Ls', 'checked_by_vision_model': True, 'title': 'Destiny bailando  duranguense'}
 Images: 1 licensed — Codo . / Wikimedia Commons / CC BY-SA 2.0 (CC BY-SA 2.0)
 Footage: File:Pasito duranguense - plaza de armas.mpg — https://upload.wikimedia.org/wikipedia/commons/0/01/Pasito_duranguense_-_plaza_de_armas.mpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; File:DURANGUENSE danza.mpg — https://upload.wikimedia.org/wikipedia/commons/9/92/DURANGUENSE_danza.mpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; File:Sintesis de Pasito Duranguense -Primera Parte.mpg — https://upload.wikimedia.org/wikipedia/commons/9/9b/Sintesis_de_Pasito_Duranguense_-Primera_Parte.mpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 Motifs: Korg synthesizers, Brass sections, Chicago dance halls
@@ -294,8 +294,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: derecha-izquierda / derecha-izquierda
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
-Cues: derecha izquierda derecha izquierda; adelante y atrs movidito; eso muy bien; posicin de t-rex; lado a lado
+Counting: 7-and / 1-2-3-4-5-6-7-8
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full
+Cues: posicin de t-rex; lado a lado; derecha izquierda derecha izquierda; adelante y atrs movidito; eso muy bien
 
 Sources (5): https://en.wikipedia.org/wiki/Duranguense; https://www.wikidata.org/wiki/Q907799; https://es.wikipedia.org/wiki/Duranguense; https://fr.wikipedia.org/wiki/Pasito_duranguense; https://de.wikipedia.org/wiki/Duranguense

@@ -2,7 +2,7 @@
  "slug": "waacking",
  "name": "Waacking",
  "pack_version": "e2",
- "built_at": "2026-12-16T22:32:06Z",
+ "built_at": "2026-12-17T19:25:50Z",
  "researched_at": "2026-11-07T16:11:11Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -814,13 +814,13 @@
    "back",
    "out",
    "up",
-   "hold the position",
-   "hit the points",
-   "from the start",
    "roll your arm up",
    "touch your hand to the shoulder",
    "push it away",
-   "hit the back of your shoulder"
+   "hit the back of your shoulder",
+   "hold the position",
+   "hit the points",
+   "from the start"
   ],
   "common_mistakes": [
    "going outwards instead of staying close to the ears"
@@ -842,6 +842,11 @@
     "description": "Rapid rotational arm sweeps and overhead arm placements."
    },
    {
+    "name": "Single Arm Roll",
+    "counts": "1-2-3-4",
+    "description": "A rotational arm movement that involves rolling the arm up and hitting the back of the shoulder."
+   },
+   {
     "name": "side step with arm hits",
     "counts": "1&2&",
     "description": "step side left and right with knees; arms strike outward on beats",
@@ -851,11 +856,6 @@
     "name": "Waacking pose and arm rolls",
     "counts": "1-2-3-4-5-6-7-8",
     "description": "Holding initial waist pose, shifting hands to shoulders, and performing rotational arm sweeps."
-   },
-   {
-    "name": "Single Arm Roll",
-    "counts": "1-2-3-4",
-    "description": "A rotational arm movement that involves rolling the arm up and hitting the back of the shoulder."
    }
   ]
  },
@@ -873,6 +873,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "636802184ab47ec34a0fd8536b6985090d334ad940a9ee3067be4f926c9a0321",
+ "input_fingerprint": "3c80cad7f5916d5185f37f7e134c4ee87fc8b332fd76bf001fbfc8fc4061133f",
  "hero_checked": "pass"
 }

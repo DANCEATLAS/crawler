@@ -1,6 +1,6 @@
 # Charme — episode pack
 
-*Status: draft · built 2026-12-16 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -111,7 +111,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Synchronized group passinhos
 NARRATION: Footwork from the sources: Synchronized hybrid steps called passinhos
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -174,7 +174,7 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Synchronized group passinhos
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -238,7 +238,7 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Synchronized group passinhos
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -301,9 +301,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4
-Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full
-Cues: chuta chuta joga pra trs; anda pra frente joga o p; 1 2 3 e 4
+Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full; repetitions per step: about 4
+Cues: chuta chuta joga pra trs; anda pra frente joga o p; 1 2 3 e 4; 1-2-3-4; direita esquerda esquerda direita; perna na frente voltou girou
 
 Sources (7): https://en.wikipedia.org/wiki/Charme_(dance); https://www.wikidata.org/wiki/Q18243472; https://pt.wikipedia.org/wiki/Charme_(música); https://es.wikipedia.org/wiki/Charme; https://fr.wikipedia.org/wiki/Charme_(musique); https://archive.org/details/LBT_1990071301; https://archive.org/details/ashma

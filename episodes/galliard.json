@@ -1,0 +1,839 @@
+{
+ "slug": "galliard",
+ "name": "Galliard",
+ "pack_version": "e2",
+ "built_at": "2026-12-17T19:25:48Z",
+ "researched_at": "2026-12-17T17:07:30Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A rigorous historical dance specialist who treats Renaissance choreography as high-intensity physical training.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Galliard",
+   "Gagliarda",
+   "Gaillarde",
+   "Cinque-pace",
+   "Sinkapace"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Galliard",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Six Galliards Before Breakfast",
+     "This is Galliard. 16th century Renaissance."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (kM-eJ42lmGE)",
+     "Title card: Galliard · Italy · 16th century Renaissance"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The galliard originated in Lombardy around 1480, expanding across Europe during the 16th century as a favorite court and ballroom dance.",
+     "It is documented in major historical manuals from Italy, France, England, Spain, and Germany, including the works of Fabritio Caroso, Cesare Negri, and Thoinot Arbeau."
+    ],
+    "on_screen": [
+     "Map: Italy · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Performed at royal courts, state celebrations, and social gatherings, the galliard demonstrated physical vitality, youthful agility, and social grace among the aristocracy, occasionally used as a morale-boosting spectacle.",
+     "Today it is a historical tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is performed in choreographed patterns, most characteristically utilizing five steps per measure (cinque passi) consisting of three quick hops with alternating feet followed by a major jump (cadence) and a posture landing.",
+     "Advanced variations include the intimate lavolta lift and spinning tassel kicks.",
+     "Watch for Cinque passi, Lavolta, Salto del fiocco."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (kM-eJ42lmGE)",
+     "Captions name each signature move as it appears",
+     "Formation: Couple dance formations with linear progressions and progressive partner changes"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Musical compositions in 6/4 or 6/8 meter accompanied the dance, traditionally serving as a lively after-dance following a pavane.",
+     "Instruments included lutes, fifes, and brass consorts, with surviving repertoire published by Pierre Attaingnant, Claude Gervaise, and others.",
+     "Listen for the fifes, lutes, flutes.",
+     "The pulse is 6/4 or 6/8 compound meter.",
+     "A lively compound binary rhythm of six beats per measure, traditionally following a slow and austere pavane. The music drives athletic leaps and jumps, performed with consorts of lutes, flutes, and fifes."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Gaillarde de la guerre — Claude Gervaise; Gagliarde del principe di Venosa — Carlo Gesualdo",
+     "Waveform or rhythm-pattern graphic: Distinctive six beats to the phrase with hemiola variations"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Dancers performed in formal Renaissance court attire, including velvet doublets, stiffened collars, and heavy layered gowns, within royal ballrooms, palaces, and open-air decks during naval campaigns."
+    ],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Queen Elizabeth I of England was a famously dedicated practitioner; John of Austria used the dance to rally troops before Lepanto; dancing masters Fabritio Caroso, Cesare Negri, and Thoinot Arbeau documented its technique.",
+     "Variants included the Spanish galliard, French adaptations detailed by Arbeau, and the Lyonnoise variant which introduced continuous partner-switching to engage all attendees.",
+     "The galliard developed from earlier Italian movement forms, shared ancestry with the saltarello and tourdion, and functioned as the dynamic counterpart to the pavane in Renaissance suite structures."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Galliard is sibling of Pavane: The galliard traditionally followed the pavane as its lively after-dance.",
+     "Galliard is sibling of Saltarello: A similar lively Italian dance sharing structural movement characteristics."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Step right foot to the side or forward",
+     "Step left foot",
+     "Count it: count the 6/4 or 6/8 compound meter bar out loud, then in pairs of bars.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Explore the athletic Renaissance court dance that powered Queen Elizabeth I through her mornings and set 16th-century Europe leaping.",
+     "Sources: 9 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the five-step walking pattern (sinkapace).",
+   "level": "beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the five-step walking pattern (sinkapace)..",
+      "Level: beginner. Difficulty of the dance overall: advanced.",
+      "Your instructor: A rigorous historical dance specialist who treats Renaissance choreography as high-intensity physical training."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, balanced, and alert to prepare for sudden vertical acceleration and jumps"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the 6/4 or 6/8 compound meter bar out loud, then in pairs of bars. The meter is 6/4 or 6/8 compound meter.",
+      "Rhythm pattern: Distinctive six beats to the phrase with hemiola variations.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step right foot to the side or forward",
+      "Step 2: Step left foot",
+      "Footwork from the sources: Five steps per measure (cinque passi): three quick alternating steps followed by a major jump cadence and posture landing",
+      "Drill: Step right, step left, step right, step left."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 6/4 or 6/8 compound meter bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Step right foot",
+      "Step 4: Step left foot",
+      "Drill: Practice the weight transfer on the final cadence landing."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 6/4 or 6/8 compound meter bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Seated foot-tapping and rhythmic arm movements matching the 6/4 meter. · For children: A rhythm-copying game mimicking animal hops and leaps to a 6-beat count."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated foot-tapping and rhythmic arm movements matching the 6/4 meter.",
+      "For children: A rhythm-copying game mimicking animal hops and leaps to a 6-beat count."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the 6/4 or 6/8 compound meter bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the five-step walking pattern (sinkapace)..",
+      "Performed at royal courts, state celebrations, and social gatherings, the galliard demonstrated physical vitality, youthful agility, and social grace among the aristocracy, occasionally used as a morale-boosting spectacle.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Add hops and spatial changes.",
+   "level": "intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Add hops and spatial changes..",
+      "Level: intermediate. Difficulty of the dance overall: advanced.",
+      "Your instructor: A rigorous historical dance specialist who treats Renaissance choreography as high-intensity physical training."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, balanced, and alert to prepare for sudden vertical acceleration and jumps"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the 6/4 or 6/8 compound meter bar out loud, then in pairs of bars. The meter is 6/4 or 6/8 compound meter.",
+      "Rhythm pattern: Distinctive six beats to the phrase with hemiola variations.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Execute a major jump (cadence) and land in posture",
+      "Drill: Incorporate alternating quick hops preceding the cadence."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 6/4 or 6/8 compound meter bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Cinque passi: Five basic steps consisting of three quick steps or hops, a major jump, and a posture landing.",
+      "Lavolta: An intimate hold where the woman is lifted into the air and the couple turns 270 degrees in six beats.",
+      "Drill: Try the lyonnoise partner-switching sequence."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 6/4 or 6/8 compound meter bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Seated foot-tapping and rhythmic arm movements matching the 6/4 meter. · For children: A rhythm-copying game mimicking animal hops and leaps to a 6-beat count."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated foot-tapping and rhythmic arm movements matching the 6/4 meter.",
+      "For children: A rhythm-copying game mimicking animal hops and leaps to a 6-beat count."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the 6/4 or 6/8 compound meter bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Couple dance formations with linear progressions and progressive partner changes"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Add hops and spatial changes..",
+      "Queen Elizabeth I of England was a famously dedicated practitioner; John of Austria used the dance to rally troops before Lepanto; dancing masters Fabritio Caroso, Cesare Negri, and Thoinot Arbeau documented its technique.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Execute airborne figures and turns.",
+   "level": "advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Execute airborne figures and turns..",
+      "Level: advanced. Difficulty of the dance overall: advanced.",
+      "Your instructor: A rigorous historical dance specialist who treats Renaissance choreography as high-intensity physical training."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, balanced, and alert to prepare for sudden vertical acceleration and jumps"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the 6/4 or 6/8 compound meter bar out loud, then in pairs of bars. The meter is 6/4 or 6/8 compound meter.",
+      "Rhythm pattern: Distinctive six beats to the phrase with hemiola variations.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step left foot",
+      "Step 2: Execute a major jump (cadence) and land in posture",
+      "Drill: Practice the lavolta grip and lift with a partner."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 6/4 or 6/8 compound meter bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Salto del fiocco: A tassel kick involving a spin of 180 to 540 degrees to strike a suspended ribbon.",
+      "Drill: Attempt a 180-degree spin targeting a suspended ribbon."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 6/4 or 6/8 compound meter bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Seated foot-tapping and rhythmic arm movements matching the 6/4 meter. · For children: A rhythm-copying game mimicking animal hops and leaps to a 6-beat count."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated foot-tapping and rhythmic arm movements matching the 6/4 meter.",
+      "For children: A rhythm-copying game mimicking animal hops and leaps to a 6-beat count."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the 6/4 or 6/8 compound meter bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Couple dance formations with linear progressions and progressive partner changes"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute airborne figures and turns..",
+      "The galliard developed from earlier Italian movement forms, shared ancestry with the saltarello and tourdion, and functioned as the dynamic counterpart to the pavane in Renaissance suite structures.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "6/4 or 6/8 compound meter",
+  "rhythm_pattern": "Distinctive six beats to the phrase with hemiola variations",
+  "instruments": [
+   "fifes",
+   "lutes",
+   "flutes"
+  ],
+  "vocal_style": null,
+  "musical_form": "After-dance following a pavane in musical suites",
+  "mood": [
+   "vigorous",
+   "lively",
+   "cheerful",
+   "athletic"
+  ],
+  "sound_description": "A lively compound binary rhythm of six beats per measure, traditionally following a slow and austere pavane. The music drives athletic leaps and jumps, performed with consorts of lutes, flutes, and fifes.",
+  "listen_before_composing": [
+   "Gaillarde de la guerre — Claude Gervaise",
+   "Gagliarde del principe di Venosa — Carlo Gesualdo"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Galliard (Italy). Meter 6/4 or 6/8 compound meter. Rhythm pattern: Distinctive six beats to the phrase with hemiola variations. Instruments: fifes, lutes, flutes. Form: After-dance following a pavane in musical suites. Mood: vigorous, lively, cheerful, athletic. It should sound like this: A lively compound binary rhythm of six beats per measure, traditionally following a slow and austere pavane. The music drives athletic leaps and jumps, performed with consorts of lutes, flutes, and fifes. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "kM-eJ42lmGE",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Dancers performed in formal Renaissance court attire, including velvet doublets, stiffened collars, and heavy layered gowns, within royal ballrooms, palaces, and open-air decks during naval campaigns.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ARobert_Dudley_Elizabeth_Dancing.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AAntiochus_and_Stratonice_Detail.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Robert_Dudley_Elizabeth_Dancing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Robert_Dudley_Elizabeth_Dancing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Possibly Marcus Gheeraerts (according to Brissenden) / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARobert_Dudley_Elizabeth_Dancing.jpg",
+    "description": "Queen Elizabeth I Dancing with Robert Dudley, Earl of Leicester . Artist unknown  possibly Marcus Gheeraerts / French Valois school, c . 1580 . Dancing the la volta. Courtesy of Penshurst Palace, Kent \n\n\nFormerly thought to be Queen Elizabeth I of England dancing with Robert Dudley, Earl of Leicester. Now the title of the painting, at Penshurst Place in Kent, is thought to be ironic or mocking, as"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Antiochus_and_Stratonice_Detail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/09/Antiochus_and_Stratonice_Detail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Michele Ciampanti / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAntiochus_and_Stratonice_Detail.jpg",
+    "description": "Detail of ‘Antiochus and Stratonice’ (c. 1470) by Michele Ciampanti (d. 1521)"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "A velvet doublet and embroidered long gown swirling under candlelight.",
+   "Feet striking the wooden floor in precise six-beat phrasing.",
+   "A suspended ribbon swaying between waist and knee height."
+  ],
+  "costume_notes": "Dancers performed in formal Renaissance court attire, including velvet doublets, stiffened collars, and heavy layered gowns, within royal ballrooms, palaces, and open-air decks during naval campaigns.",
+  "setting_notes": "Performed at royal courts, state celebrations, and social gatherings, the galliard demonstrated physical vitality, youthful agility, and social grace among the aristocracy, occasionally used as a morale-boosting spectacle.",
+  "map": {
+   "country": "Italy",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "76 tutorial(s) of the classical-court family studied",
+  "videos_studied": 76,
+  "counting": "count the 6/4 or 6/8 compound meter bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, side, back",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "one two",
+   "sindhet",
+   "shoulders down",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "left foot forward",
+   "left foot back",
+   "bend both of your knees"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "warmup",
+   "breakdown",
+   "full_demo",
+   "slow_practice",
+   "follow_along",
+   "music_practice"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "what to avoid / common mistakes"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Galliard",
+  "https://www.wikidata.org/wiki/Q288824",
+  "https://it.wikipedia.org/wiki/Gagliarda",
+  "https://es.wikipedia.org/wiki/Gallarda",
+  "https://fr.wikipedia.org/wiki/Gaillarde",
+  "https://pt.wikipedia.org/wiki/Galharda",
+  "https://archive.org/details/histoireanecdot00unkngoog",
+  "https://archive.org/details/danceman023",
+  "https://archive.org/details/danceman219"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "fe32133f75c3443f725c8e0b31c923b8337f5f454ff00cd89cbd83efb7422673",
+ "hero_checked": "pass"
+}

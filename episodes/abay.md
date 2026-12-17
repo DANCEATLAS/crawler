@@ -1,6 +1,6 @@
 # Abayı — episode pack
 
-*Status: draft · built 2026-12-16 · judge 10.0 · 7/8 claims verified · narration polished by the model and verified*
+*Status: draft · built 2026-12-17 · judge 10.0 · 7/8 claims verified · narration polished by the model and verified*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; posture, arms and hands; the costume & setting section; notable figures; two or more connections
 
@@ -11,7 +11,7 @@
 ## Episode 1 · Meet Abayı · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: The Humor of Middle Age in Shaki.
+NARRATION: The humor of middle age in Shaki.
 NARRATION: This is Abayı. Traditional.
 ON SCREEN: Hero video, first 10 seconds (Lw9W3d8YFD0)
 ON SCREEN: Title card: Abayı · Azerbaijan · Traditional
@@ -19,7 +19,7 @@ MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
 NARRATION: Abayı originated in the Shaki and Zaqatala regions of Azerbaijan.
-NARRATION: The dance takes its name from the local terminology in these areas, where middle-aged people are called "Abayı." The melody of the dance was created by composers from Shaki.
+NARRATION: The dance takes its name from local terminology in these areas, where middle-aged people are called "Abayı." The melody was created by composers from Shaki.
 NARRATION: Historically, Abayı began as a group performance before evolving into an individual solo dance style.
 ON SCREEN: Map: Azerbaijan · Europe
 ON SCREEN: Image — MISSING
@@ -37,7 +37,7 @@ MUSIC: underscore
 NARRATION: The dance is performed at a slow tempo by either middle-aged men or women.
 NARRATION: Performers use slightly exaggerated and humorous movements to convey the theme of middle age.
 NARRATION: Originally executed in group formations, modern practice focuses on individual solo performance.
-NARRATION: Watch for Middle-age exaggeration.
+NARRATION: Watch for middle-age exaggeration.
 ON SCREEN: Hero video full screen, 30–45 s (Lw9W3d8YFD0)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Individual solo dance space; historically performed in groups.
@@ -46,8 +46,8 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 ### 5. Listen (70 s) · `music`
 NARRATION: The melody of Abayı was composed by Shaki composers.
 NARRATION: The performance is set to a slow tempo and is traditionally accompanied by Azerbaijani musical instruments, including the long-necked plucked lute (tar), bowed spike fiddle (kamancha), plucked folk lute (saz), and frame drum (daf).
-NARRATION: Listen for the tar, kamancha, saz, daf.
-NARRATION: The music features melody composed by Shaki musicians, driven by the rhythmic framing of the daf alongside the melodic interplay of the tar, saz, and kamancha at a slow, measured tempo suitable for comedic pantomime.
+NARRATION: Listen for the tar, kamancha, saz, and daf.
+NARRATION: The music features a melody composed by Shaki musicians, driven by the rhythmic framing of the daf alongside the melodic interplay of the tar, saz, and kamancha at a slow, measured tempo suitable for comedic pantomime.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: 
@@ -67,13 +67,13 @@ MUSIC: underscore
 NEEDS: notable_figures
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Abayı is same region of Agir Karadagi: Shares regional Azerbaijani folk dance origins and slow movement characteristics.
+NARRATION: Abayı is in the same region as Agir Karadagi, sharing regional Azerbaijani folk dance origins and slow movement characteristics.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Adopt an exaggerated, humorous posture appropriate for portraying middle age.
+NARRATION: Before we go, try one step. Adopt an exaggerated, humorous posture appropriate for portraying middle age.
 NARRATION: Execute slow, deliberate steps matched to the measured tempo of the tar and daf.
 NARRATION: Count it: .
 NARRATION: Chapter 1 takes it slowly from here.
@@ -309,9 +309,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 364 tutorial(s) of the folk-circle family studied · videos studied: 364
+Source: 383 tutorial(s) of the folk-circle family studied · videos studied: 383
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; 1 2 3 4 5 6; step kick step kick; hop back; un dos tres; let's go; putar; adentro
+Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; remate; step kick step kick; hop back; golpe; 1 2 3 4 5 6; let's go; putar
 
 Sources (2): https://en.wikipedia.org/wiki/Abayi; https://www.wikidata.org/wiki/Q4663610

@@ -10,10 +10,109 @@
    "end": 479,
    "status": "no reader",
    "on": "2026-12-15"
+  },
+  {
+   "start": 0,
+   "end": 479,
+   "status": "read",
+   "reader": "gemini-3.1-flash-lite",
+   "proposed": 7,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not show how the actor is taught to warm up or how they are taught to interact with other actors.",
+   "checker": "gemini-3.5-flash-lite",
+   "controls": [
+    "invented",
+    "said elsewhere"
+   ],
+   "not_said": 0,
+   "said_otherwise": 1,
+   "said_to_anyone": 0,
+   "on": "2026-12-17"
   }
  ],
- "moves": [],
+ "moves": [
+  {
+   "t": "0:30",
+   "who": "Vanessa Ewan",
+   "kind": "studying_the_mover",
+   "says": "The actor looks at paintings to collect body stories that inform the character's movement.",
+   "cue": "",
+   "case": "Nora",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "0:54",
+   "who": "Vanessa Ewan",
+   "kind": "other",
+   "says": "Holding a still pose from a painting helps the actor to inform their body.",
+   "cue": "",
+   "case": "Nora",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "2:16",
+   "who": "Vanessa Ewan",
+   "kind": "image_or_cue",
+   "says": "The actor is given three qualities to guide their movement: indirect, light, and sustained.",
+   "cue": "indirect, light, and sustained",
+   "case": "Nora",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "3:08",
+   "who": "Vanessa Ewan",
+   "kind": "studying_the_mover",
+   "says": "The actor studies an animal's physicality to find a movement that a human could never invent.",
+   "cue": "",
+   "case": "Nora",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "5:16",
+   "who": "Vanessa Ewan",
+   "kind": "image_or_cue",
+   "says": "The actor is told to imagine a man is puppeteering them into a backward motion.",
+   "cue": "a man is puppeteering you",
+   "case": "Nora",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "6:46",
+   "who": "Vanessa Ewan",
+   "kind": "other",
+   "says": "The actor is encouraged to explore how the costume restricts or allows movement to understand the character.",
+   "cue": "",
+   "case": "Nora",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 0
+  }
+ ],
  "tries": {
   "0": 0
- }
+ },
+ "read_to": 479,
+ "speakers": [
+  {
+   "name": "Vanessa Ewan",
+   "role": "movement director"
+  },
+  {
+   "name": "Emily Plumtree",
+   "role": "actor"
+  }
+ ],
+ "people_of_the_craft": [
+  "Vanessa Ewan"
+ ]
 }

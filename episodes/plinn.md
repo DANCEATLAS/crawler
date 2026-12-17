@@ -1,8 +1,8 @@
 # Plinn — episode pack
 
-*Status: draft · built 2026-12-16 · judge 8.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 8.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; the hero video's vision check; licensed images (3 needed); licensed reference footage; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; licensed images (3 needed); licensed reference footage; two or more connections; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A local Breton dance practitioner familiar with both traditional and modern interpretations.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: In the Pays Plinn, dancers perform a fast, physical chain, often entering a 'tribal trance' by hammering the same relentless rhythm for hours, a practice Alan Stivell later fused with electric rock in 1971.
 NARRATION: This is Plinn. Traditional, popularized in 1971.
-ON SCREEN: Hero video, first 10 seconds (5JrqcsbHQ2c)
+ON SCREEN: Hero video, first 10 seconds (lGqOKNqYHpg)
 ON SCREEN: Title card: Plinn · France · Traditional, popularized in 1971
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ MUSIC: underscore
 NARRATION: The Plinn is a fast and physical chain dance.
 NARRATION: Dancers hold the arms of their neighbors and perform two small jumps as part of the rhythmic sequence.
 NARRATION: Watch for Plinn jumps.
-ON SCREEN: Hero video full screen, 30–45 s (5JrqcsbHQ2c)
+ON SCREEN: Hero video full screen, 30–45 s (lGqOKNqYHpg)
 ON SCREEN: Captions name each signature move as it appears
 MUSIC: diegetic (the video's own sound), underscore under narration
 
@@ -304,7 +304,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The dance is traditionally performed at festoù-noz, which are social gatherings in Brittany. No specific costume is described in sources, though it is a traditional folk dance setting.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': '5JrqcsbHQ2c', 'checked_by_vision_model': False, 'title': None}
+Hero video: {'youtube_id': 'lGqOKNqYHpg', 'checked_by_vision_model': True, 'title': 'Danse bretonne : Finale 2024 de la Dañs Plinn/Fañch chantée par Nanda et Iffig Troadec à Gourin'}
 Images: 1 licensed — XIIIfromTOKYO / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: MISSING
 Motifs: Breton countryside, Fest-noz dance floor, Biniou and bombarde players, Electric guitar strings
@@ -314,9 +314,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 364 tutorial(s) of the folk-circle family studied · videos studied: 364
+Source: 383 tutorial(s) of the folk-circle family studied · videos studied: 383
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; 1 2 3 4 5 6; step kick step kick; hop back; un dos tres; let's go; putar; adentro
+Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; remate; step kick step kick; hop back; golpe; 1 2 3 4 5 6; let's go; putar
 
 Sources (3): https://en.wikipedia.org/wiki/Pop_Plinn; https://www.wikidata.org/wiki/Q3397878; https://fr.wikipedia.org/wiki/Pop_Plinn

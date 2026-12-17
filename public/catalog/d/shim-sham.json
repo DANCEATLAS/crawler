@@ -527,7 +527,7 @@
    "url": "https://www.youtube.com/watch?v=BklRTYVvrUk",
    "title": "Learn the Shim Sham - for Lindy Hop and Swing Dance",
    "channel": "Laura Glaess",
-   "analysed_on": "2026-11-03",
+   "analysed_on": "2026-12-17",
    "level": "beginner",
    "language": "English",
    "counting_scheme": "5-6-7-8",
@@ -536,107 +536,166 @@
      "t": "0:00",
      "seconds": 0,
      "segment": "intro",
-     "note": "Laura introduces herself and the dance."
+     "note": "The teacher introduces herself and the dance."
     },
     {
-     "t": "0:05",
-     "seconds": 5,
-     "segment": "context",
-     "note": "Shows footage of people dancing the Shim Sham in various settings."
-    },
-    {
-     "t": "1:32",
-     "seconds": 92,
+     "t": "1:43",
+     "seconds": 103,
      "segment": "breakdown",
-     "note": "Explains the timing and counts of the main body of the Shim Sham."
+     "note": "The teacher breaks down the rhythm of the dance by clapping."
     },
     {
      "t": "2:09",
      "seconds": 129,
      "segment": "breakdown",
-     "note": "Demonstrates move number one: Shim Sham."
+     "note": "The teacher demonstrates the first move, the Shim Sham."
     },
     {
      "t": "2:36",
      "seconds": 156,
      "segment": "breakdown",
-     "note": "Demonstrates building move number two: Cross Over and Pushes."
+     "note": "The teacher demonstrates the second move, the Cross Over."
     },
     {
-     "t": "3:50",
-     "seconds": 230,
+     "t": "3:01",
+     "seconds": 181,
      "segment": "breakdown",
-     "note": "Demonstrates building move number three: Tack Annie."
+     "note": "The teacher demonstrates the Pushes."
     },
     {
-     "t": "4:14",
-     "seconds": 254,
+     "t": "3:51",
+     "seconds": 231,
      "segment": "breakdown",
-     "note": "Demonstrates building move number four: Half Break."
+     "note": "The teacher demonstrates the third move, Tack Annie."
+    },
+    {
+     "t": "4:15",
+     "seconds": 255,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates the fourth move, the Half Break."
     },
     {
      "t": "5:09",
      "seconds": 309,
-     "segment": "layering",
-     "note": "Gives pointers on footwork and technique for the Shim Sham and Tack Annie."
+     "segment": "other",
+     "note": "The teacher provides tips on how to improve the dance."
     },
     {
-     "t": "6:32",
-     "seconds": 392,
-     "segment": "full_demo",
-     "note": "Dances through the entire routine with music and voiceover cues."
+     "t": "6:49",
+     "seconds": 409,
+     "segment": "follow_along",
+     "note": "The teacher leads a follow-along session of the full routine."
     }
    ],
    "steps": [
     {
      "name": "Shim Sham",
-     "counts": "5-6-7-8",
-     "description": "The foundational step of the routine starting on eight."
+     "counts": "8-count",
+     "description": "The first move of the routine."
     },
     {
      "name": "Cross Over",
-     "counts": "5-6-7-8",
-     "description": "Crossing feet over during the movement."
+     "counts": "8-count",
+     "description": "The second move of the routine."
     },
     {
      "name": "Pushes",
-     "counts": "5-6-7-8",
-     "description": "Pushing movement incorporated into the choreography."
+     "counts": "8-count",
+     "description": "A variation of the Cross Over."
     },
     {
      "name": "Tack Annie",
-     "counts": "5-6-7-8",
-     "description": "A rhythmic footwork movement featuring a stomp off."
+     "counts": "8-count",
+     "description": "The third move of the routine."
     },
     {
      "name": "Half Break",
-     "counts": "5-6-7-8",
-     "description": "A transitional break step in the dance."
+     "counts": "8-count",
+     "description": "The fourth move of the routine."
     }
    ],
    "cues": [
-    "5-6-7-8-hold",
-    "lets build it up",
-    "now put them together"
+    "5-6-7-8",
+    "Keep going",
+    "And stop"
    ],
    "images": [
-    "tap national anthem"
+    "Think of smaller steps",
+    "As though they are making the sound without any support"
    ],
    "common_mistakes": [
-    "making steps too big instead of using rhythm",
-    "being too upright during stomp-off instead of using body movement",
-    "making the kick too big instead of letting the movement do the work"
+    "Making steps too big",
+    "Being too upright"
    ],
-   "teacher_style": "Laura Glaess breaks down the Shim Sham step-by-step with clear verbal guidance and visual demonstrations. She emphasizes rhythm, body mechanics, and musicality while encouraging personal expression.",
+   "teacher_style": "The teacher is encouraging and emphasizes the importance of rhythm and personal expression in dance. She uses clear, step-by-step instructions and visual aids to help students understand the mechanics of each move.",
+   "distinctive_method": "The teacher uses a split-screen comparison to show the correct and incorrect way to perform a move.",
    "what_works": [
-    "breaking down each move incrementally",
-    "visualizing correct versus incorrect technique",
-    "dancing along with verbal reminders during music practice"
+    "The teacher breaks down the dance into smaller, manageable steps.",
+    "The teacher provides clear visual demonstrations of each move.",
+    "The teacher uses a consistent counting scheme."
    ],
    "what_hinders": [
-    "lack of back or side angle demonstrations during the footwork breakdown"
+    "The video does not provide a slow-motion breakdown of the steps."
+   ],
+   "evidence": [
+    {
+     "start_s": 2,
+     "end_s": 5,
+     "topic": "teaching",
+     "observation": "The teacher is speaking directly to the camera, introducing the dance.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 143,
+     "end_s": 146,
+     "topic": "teaching",
+     "observation": "The teacher is clapping to demonstrate the rhythm of the dance.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 212,
+     "end_s": 215,
+     "topic": "movement",
+     "observation": "The teacher is demonstrating the Shim Sham move.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 237,
+     "end_s": 240,
+     "topic": "movement",
+     "observation": "The teacher is demonstrating the Cross Over move.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 352,
+     "end_s": 355,
+     "topic": "movement",
+     "observation": "The teacher is demonstrating the Tack Annie move.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 416,
+     "end_s": 419,
+     "topic": "movement",
+     "observation": "The teacher is demonstrating the Half Break move.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
    ],
    "seen": {
+    "from_s": 0,
+    "to_s": 480,
     "checked_by_a_person": false
    }
   },
@@ -807,6 +866,6 @@
   "polished": false,
   "file": "episodes/shim-sham.json"
  },
- "fingerprint": "024ef9b1fb93558c",
- "updated": "2026-12-16"
+ "fingerprint": "6aab7fae2887eccf",
+ "updated": "2026-12-17"
 }

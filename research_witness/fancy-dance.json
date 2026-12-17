@@ -1,0 +1,131 @@
+{
+ "slug": "fancy-dance",
+ "version": 4,
+ "fingerprint": "e39b7d5f77389bd8",
+ "asked_at": "2026-12-17T19:28:04Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Fancy_dance",
+   "kind": "encyclopedia",
+   "chars": 6439
+  },
+  {
+   "url": "https://archive.org/details/ERIC_ED451021",
+   "kind": "book",
+   "chars": 4321
+  },
+  {
+   "url": "https://doi.org/10.4000/lisa.2766",
+   "kind": "study",
+   "chars": 1406,
+   "index": "doaj",
+   "title": "Tradition et évolution dans l’art du Powwow contemporain"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED451021",
+   "kind": "study",
+   "chars": 1057,
+   "index": "eric",
+   "title": "Your Guide to Understanding and Enjoying Pow Wows."
+  },
+  {
+   "url": "http://www.globalbuddhism.org/jgb/index.php/jgb/article/view/146",
+   "kind": "study",
+   "chars": 938,
+   "index": "doaj",
+   "title": "Down-to-Earth Zen: Zen Buddhism in Japanese Manga and Movies"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED366477",
+   "kind": "study",
+   "chars": 1346,
+   "index": "eric",
+   "title": "Shannon: An Ojibway Dancer."
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED247065",
+   "kind": "study",
+   "chars": 1210,
+   "index": "eric",
+   "title": "A Brief History of the Flathead Tribes."
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The dance was created by the Ponca tribe in the 1920s and 1930s to preserve culture.",
+   "stands_on": "https://en.wikipedia.org/wiki/Fancy_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Gus McDonald was the first World Champion Fancy War Dancer.",
+   "stands_on": "https://en.wikipedia.org/wiki/Fancy_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is based on the double step of the grass dance but with increased speed.",
+   "stands_on": "https://archive.org/details/ERIC_ED451021",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers must strike a pose exactly when the drum beat stops.",
+   "stands_on": "https://en.wikipedia.org/wiki/Fancy_dance",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://archive.org/details/ERIC_ED451021",
+     "kind": "book",
+     "the_same_encyclopedia": false,
+     "quote": "They, too, must follow the changing beat of the drum, stop when the music does and have both feet on the ground."
+    }
+   ]
+  },
+  {
+   "text": "Elmer Sugar Brown added back flips to the dance in the 1940s.",
+   "stands_on": "https://en.wikipedia.org/wiki/Fancy_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The regalia includes twin feather bustles and a roach with a rocker.",
+   "stands_on": "https://en.wikipedia.org/wiki/Fancy_dance",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 2,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 0,
+  "otherwise": 1,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 2,
+  "hal": 0,
+  "eric": 3
+ }
+}

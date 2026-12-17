@@ -1,0 +1,179 @@
+{
+ "slug": "madison",
+ "version": 4,
+ "fingerprint": "137fe7833f7ac205",
+ "asked_at": "2026-12-17T19:34:00Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Madison_(dance)",
+   "kind": "encyclopedia",
+   "chars": 4163
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Madison_(baile)",
+   "kind": "encyclopedia",
+   "chars": 1797
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Madison_(danse)",
+   "kind": "encyclopedia",
+   "chars": 5345
+  },
+  {
+   "url": "https://archive.org/details/childandchildho01chamgoog",
+   "kind": "book",
+   "chars": 1093
+  },
+  {
+   "url": "https://doi.org/10.18061/ijsd.v1i0.6137",
+   "kind": "study",
+   "chars": 360,
+   "index": "doaj",
+   "title": "When Dance is Imagined In Cinema: Disclosure in Dance Practice"
+  },
+  {
+   "url": "https://hal.science/hal-03193407v1",
+   "kind": "study",
+   "chars": 1016,
+   "index": "hal",
+   "title": "Jérôme Camal : Creolized Aurality, Guadeloupean Gwoka and Post Colonial Politics"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ700801",
+   "kind": "study",
+   "chars": 952,
+   "index": "eric",
+   "title": "Hip-Hop and Youth Culture: Contemplations of an Emerging Cultural Phenomenon"
+  },
+  {
+   "url": "https://doi.org/10.18061/ijsd.v1i0.6144",
+   "kind": "study",
+   "chars": 357,
+   "index": "doaj",
+   "title": "The Spectacle of Difference: Dance and Disability on Screen"
+  },
+  {
+   "url": "https://shs.hal.science/halshs-00612744v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal",
+   "title": "De la nécessité d'une Déclaration des droits au Premier Amendement : quelques enjeux du débat entre Jefferson et Madison"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Madison is a novelty dance that was popular in the late 1950s to mid-1960s.",
+   "stands_on": "https://en.wikipedia.org/wiki/Madison_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "It was created and first danced in Columbus, Ohio, in 1957.",
+   "stands_on": "https://en.wikipedia.org/wiki/Madison_(dance)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Madison_(baile)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El Madison se creó y bailó por primera vez en Columbus, Ohio, en 1957."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Buddy Deane Show in Baltimore helped popularize the Madison nationally in 1960.",
+   "stands_on": "https://en.wikipedia.org/wiki/Madison_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The basic Madison step sequence includes stepping left forward, placing right beside left with a clap, stepping back on right, moving left foot back and across right, then left foot to the left and back across right.",
+   "stands_on": "https://en.wikipedia.org/wiki/Madison_(dance)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Madison_(baile)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Pie izquierdo, paso adelante\nColoque el pie derecho al lado del izquierdo y aplauda\nPie derecho, paso atrás\nMueva el pie izquierdo hacia atrás y cruce el derecho\nMueva el pie izquierdo hacia la izquierda\nMueva el pie izquierdo hacia atrás y cruce el derecho"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Ray Bryant recorded 'Madison Time' in 1959, a key recording for the dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Madison_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Madison remains very popular in Cambodia and Mekong delta, introduced there in the 1960s.",
+   "stands_on": "https://en.wikipedia.org/wiki/Madison_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The largest Madison dance in the world took place in Siem Reap, Cambodia, on 15 April 2023 with 4,999 participants.",
+   "stands_on": "https://en.wikipedia.org/wiki/Madison_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In France, the Madison started to be danced in 1962, influenced by American media and films.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Madison_(danse)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 8,
+  "same": 2,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Madison_(danse)",
+   "quote": "Différentes villes américaines se disputent la paternité du madison, telles Columbus (Ohio) dès 1957",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://es.wikipedia.org/wiki/Madison_(baile)",
+   "quote": "Ray Bryant grabó “Madison Time” con el sello Columbia Records en 1959.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://fr.wikipedia.org/wiki/Madison_(danse)",
+   "quote": "Le second titre a été créé par Ray Bryant et s'intitule Madison Time.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 2,
+  "hal": 4,
+  "eric": 6
+ }
+}

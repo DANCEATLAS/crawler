@@ -84,7 +84,9 @@
    ]
   },
   "related_slugs": [
-   "highland-fling"
+   "highland-fling",
+   "reel-scotland",
+   "schottische-bohemia"
   ]
  },
  "profile": {
@@ -299,23 +301,220 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "lf7ShnUZv0Q",
+   "url": "https://www.youtube.com/watch?v=lf7ShnUZv0Q",
+   "title": "Tutorial 3 of Moira Stacey's Scottish Dancing - Strathspey Travelling and Setting",
+   "channel": "Moira Stacey",
+   "analysed_on": "2026-12-17",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "ready and step close step through / step close step hop",
+   "parts": [
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "intro",
+     "note": "Teacher introduces the third video on Strathspey time"
+    },
+    {
+     "t": "0:20",
+     "seconds": 20,
+     "segment": "full_demo",
+     "note": "Dancers demonstrate full Strathspey traveling step with music"
+    },
+    {
+     "t": "1:08",
+     "seconds": 68,
+     "segment": "breakdown",
+     "note": "Teacher explains how the traveling step is built up rhythm first"
+    },
+    {
+     "t": "1:31",
+     "seconds": 91,
+     "segment": "breakdown",
+     "note": "Teacher explains adding the hop at the end of the step"
+    },
+    {
+     "t": "1:54",
+     "seconds": 114,
+     "segment": "slow_practice",
+     "note": "Dancers practice traveling step slowly with hop"
+    },
+    {
+     "t": "3:24",
+     "seconds": 204,
+     "segment": "full_demo",
+     "note": "Dancers demonstrate Strathspey setting step with music"
+    },
+    {
+     "t": "3:59",
+     "seconds": 239,
+     "segment": "breakdown",
+     "note": "Teacher shows foot positions for the setting step close-up"
+    },
+    {
+     "t": "5:10",
+     "seconds": 310,
+     "segment": "slow_practice",
+     "note": "Dancer practices setting step slowly with music close-up"
+    },
+    {
+     "t": "5:31",
+     "seconds": 331,
+     "segment": "music_practice",
+     "note": "Dancer practices setting step at full speed with music"
+    },
+    {
+     "t": "6:08",
+     "seconds": 368,
+     "segment": "music_practice",
+     "note": "Dancers practice combined setting and traveling steps together"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Strathspey Travelling Step",
+     "counts": "4/4",
+     "description": "Step, close, step, through with a hop on the transition"
+    },
+    {
+     "name": "Strathspey Setting Step",
+     "counts": "4/4",
+     "description": "Step, close, step, lift with hop in third position"
+    }
+   ],
+   "cues": [
+    "step, close, step, through",
+    "step, close, step, hop"
+   ],
+   "common_mistakes": [
+    "doing the hop too early before the end of the step"
+   ],
+   "teacher_style": "Moira Stacey gives verbal guidance and choreographic explanations while two dancers demonstrate the steps in a home setting. She breaks down the rhythm and footwork progressively from slow counts to dancing with music.",
+   "distinctive_method": "Isolating the rhythm and foot placement first without the hop before adding the hop element into the movement sequence.",
+   "what_works": [
+    "building up the steps progressively from rhythm to adding hops",
+    "showing close-up footwork demonstrations"
+   ],
+   "what_hinders": [
+    "limited camera angles for full-body observation of both dancers"
+   ],
+   "evidence": [
+    {
+     "start_s": 32,
+     "end_s": 39,
+     "topic": "movement",
+     "observation": "Two dancers perform traveling steps moving across the room from behind view",
+     "viewpoint": "back, unknown if mirrored",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 118,
+     "end_s": 127,
+     "topic": "teaching",
+     "observation": "Dancers walk through traveling steps slowly following verbal prompt",
+     "viewpoint": "back, unknown if mirrored",
+     "cannot_infer": "upper body posture details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 410,
+     "end_s": 422,
+     "topic": "movement",
+     "observation": "Close-up of footwork demonstrating step, close behind, step, lift at back",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "full body alignment",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "fkGo5XYUVJQ",
+   "url": "https://www.youtube.com/watch?v=fkGo5XYUVJQ",
+   "analysed_on": "2026-12-17",
+   "observation": {
+    "setting": "outdoor Highland games, on a wooden stage, with a grassy field and spectators in the background",
+    "dancers": "four women, group",
+    "formation_and_space": "a line, facing the audience, moving in place",
+    "posture": "upright, torso held straight, knees bent during jumps",
+    "footwork": "precise, intricate steps involving hops, kicks, and toe-heel movements, performed on the balls of the feet",
+    "arms_and_hands": "arms held high above the head, hands in a specific position with fingers curled, sometimes moving to the hips",
+    "hips_and_torso": "torso remains relatively still and upright, hips are stable",
+    "partnering": "none",
+    "levels_jumps_turns": "frequent jumps, hops, and kicks, no floor work or turns",
+    "costume_and_props": "traditional Scottish Highland dance attire: tartan kilts, matching socks, and fitted jackets",
+    "cannot_infer": "the exact weight transfer and speed of footwork due to the video's resolution and camera angle",
+    "music_heard": {
+     "instruments": [
+      "bagpipes"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 2,
+      "what": "dancers stand in a line with hands on hips, then bow"
+     },
+     {
+      "start_s": 12,
+      "end_s": 15,
+      "what": "dancers perform a series of hops and kicks with arms raised high"
+     },
+     {
+      "start_s": 27,
+      "end_s": 30,
+      "what": "dancers execute a jump with one leg extended to the side"
+     },
+     {
+      "start_s": 46,
+      "end_s": 49,
+      "what": "dancers perform a sequence of intricate footwork while hopping on one leg"
+     },
+     {
+      "start_s": 100,
+      "end_s": 103,
+      "what": "dancers perform a jump with legs tucked"
+     },
+     {
+      "start_s": 200,
+      "end_s": 203,
+      "what": "dancers finish with a bow"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -325,6 +524,6 @@
   "polished": false,
   "file": "episodes/strathspey-scotland.json"
  },
- "fingerprint": "ee987de24e9935fa",
- "updated": "2026-12-16"
+ "fingerprint": "874e5a3164342e1e",
+ "updated": "2026-12-17"
 }

@@ -394,25 +394,112 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "Kalbelia Dance",
+    "url": "https://archive.org/details/dni.ncaa.RS-175-MDV",
+    "year": 2004,
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Internet Archive",
+    "description": "Administrative Source Rupayan Sansthan, Jodhpur ( RS ) Collection Shri Kuldeep Kothari Identifier 175 Title Kalbelia Dance Alternative RS-175-MDV Medium Mini DV (Sony) ExtentOriginal 00:29:39 Spatial Arna Jharna: The Desert Museum of Rajasthan, Jodhpur Temporal Documentation Created 08.09.2004 Condi",
+    "source": "archive"
+   },
+   {
+    "title": "Kalbelia Dance of Rajasthan",
+    "url": "https://archive.org/details/dni.ncaa.RS-176-MDV",
+    "year": 2004,
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Internet Archive",
+    "description": "Administrative Source Rupayan Sansthan, Jodhpur ( RS ) Collection Shri Kuldeep Kothari Identifier 176 Title Kalbelia Dance of Rajasthan Alternative RS-176-MDV Medium Mini Digital Video (Sony) ExtentOriginal 00:21:06 Spatial Arna Jharna: The Desert Musuem of Rajasthan Temporal Documentation Created 0",
+    "source": "archive"
+   },
+   {
+    "title": "Gulabo- Kalbeliya dancer, Rajasthan",
+    "url": "https://archive.org/details/dni.ncaa.CVI-BETA_714-BC",
+    "year": 1999,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Administrative Source Cinema Vision India, Mumbai ( CVI ) Collection Surabhi TV Series Identifier BETA/714 Title Gulabo- Kalbeliya dancer, Rajasthan Alternative CVI-BETA_714-BC Medium Betacam ExtentOriginal 01:13:12 Spatial Rajasthan Temporal Feature Story for television broadcast Created 25.11.1999",
+    "source": "archive"
+   },
+   {
+    "title": "Bhawai Kalbeliya: Folk Performance by Ms. Aditi Sharma",
+    "url": "https://archive.org/details/dni.ncaa.ICCR-2555-VHS",
+    "year": 1998,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Administrative Source Indian Council for Cultural Relations, Delhi ( ICCR ) Identifier 2555 Title Bhawai Kalbeliya: Folk Performance by Ms. Aditi Sharma Alternative ICCR-2555-VHS Medium Video Home System ExtentOriginal 00:26:24 Spatial Udaipur (Rajasthan) Temporal Cultural Programme Created 27.08.19",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-16T20:39:36Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "QTKKLXrIBk8",
+   "url": "https://www.youtube.com/watch?v=QTKKLXrIBk8",
+   "analysed_on": "2026-12-17",
+   "observation": {
+    "setting": "performance stage under a covered bamboo and thatched structure at night, with an audience seated in front",
+    "dancers": "one female solo dancer",
+    "formation_and_space": "solo dancer moving around the open wooden stage floor",
+    "posture": "upright torso with flexible upper body bends, slight knee bends, and shifts of weight onto the balls of the feet",
+    "footwork": "fast stepping and turning patterns executed barefoot on the balls of the feet; exact weight transfers obscured by wide skirt movement",
+    "arms_and_hands": "arms held mostly at shoulder or head height with expressive hand and wrist gestures; holding hanging tasselled props from wrists",
+    "hips_and_torso": "fluid torso and hip movement, including deep backward spinal bends and twisting while dancing",
+    "partnering": "none",
+    "levels_jumps_turns": "fast continuous spins, deep backward bends bringing the upper body and head close to the floor, and rolling/bending movements on the floor",
+    "costume_and_props": "traditional ornate black lehenga skirt with multicolored embroidery and mirrors, matching blouse, head veil draped over the head, extensive metallic jewelry, bangles, and hanging tasselled pom-pom props on wrists",
+    "cannot_infer": "exact foot placement and rapid weight shifts are partially obscured by the voluminous swirling skirt",
+    "music_heard": {
+     "instruments": [
+      "electronic rhythm backing / recorded folk instruments",
+      "percussion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 46,
+      "end_s": 51,
+      "what": "fast spinning on the spot with the wide skirt flared out while one arm is raised overhead"
+     },
+     {
+      "start_s": 218,
+      "end_s": 224,
+      "what": "deep backward spinal bend with the head and upper body inverted towards the floor while balancing"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -422,6 +509,6 @@
   "polished": false,
   "file": "episodes/kalbelia-india.json"
  },
- "fingerprint": "eb2ab3e5d2b3a95e",
- "updated": "2026-12-16"
+ "fingerprint": "5753335540ad617c",
+ "updated": "2026-12-17"
 }

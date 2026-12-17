@@ -280,9 +280,134 @@
   "of": 15,
   "via": {
    "signature_moves": "performance",
-   "study_video": "performance"
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "HYAx8FpurNo",
+   "url": "https://www.youtube.com/watch?v=HYAx8FpurNo",
+   "title": "Learn Tsamiko for a Greek Wedding",
+   "channel": "Greek Things",
+   "analysed_on": "2026-12-17",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces the dance and its historical context."
+    },
+    {
+     "t": "1:01",
+     "seconds": 61,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates the basic step of the dance."
+    },
+    {
+     "t": "2:03",
+     "seconds": 123,
+     "segment": "slow_practice",
+     "note": "The teacher repeats the basic step to allow for practice."
+    },
+    {
+     "t": "2:54",
+     "seconds": 174,
+     "segment": "count_in",
+     "note": "The teacher counts the rhythm of the dance."
+    },
+    {
+     "t": "3:06",
+     "seconds": 186,
+     "segment": "follow_along",
+     "note": "The teacher performs the dance for the viewer to follow along."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic step",
+     "counts": "1-2-3-4-5-6-7",
+     "description": "A series of steps to the right, followed by a kick or lift."
+    }
+   ],
+   "cues": [
+    "step over",
+    "lift"
+   ],
+   "teacher_style": "The teacher provides a brief historical context for the dance before demonstrating the basic steps. He uses clear, repetitive verbal cues and counts to guide the viewer through the movements.",
+   "distinctive_method": "The teacher uses a combination of historical context and clear, repetitive verbal cues to teach the dance.",
+   "what_works": [
+    "The teacher breaks down the steps clearly and repeats them multiple times.",
+    "The teacher provides a clear count for the steps."
+   ],
+   "what_hinders": [
+    "The teacher does not provide a front-facing view of the steps, which could make it harder to follow along."
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher is kneeling on the floor and talking to the camera.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 101,
+     "end_s": 110,
+     "topic": "movement",
+     "observation": "The teacher is standing and demonstrating the basic step of the dance.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 123,
+     "end_s": 133,
+     "topic": "movement",
+     "observation": "The teacher is demonstrating the basic step of the dance, counting out loud.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 203,
+     "end_s": 213,
+     "topic": "movement",
+     "observation": "The teacher is demonstrating the basic step of the dance, counting out loud.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 254,
+     "end_s": 264,
+     "topic": "teaching",
+     "observation": "The teacher is kneeling on the floor and counting the rhythm of the dance.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 306,
+     "end_s": 316,
+     "topic": "movement",
+     "observation": "The teacher is standing and demonstrating the basic step of the dance, counting out loud.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "SaVyKsE1nuY",
@@ -345,6 +470,6 @@
   "polished": false,
   "file": "episodes/tsamiko.json"
  },
- "fingerprint": "271ae629ec040718",
- "updated": "2026-12-14"
+ "fingerprint": "9133c96395695c08",
+ "updated": "2026-12-17"
 }

@@ -1,47 +1,46 @@
 # electric boogaloo — episode pack
 
-*Status: draft · built 2026-12-02 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the costume & setting section
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); the costume & setting section
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A street dance historian and veteran popping practitioner.
+**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
 **Say it:** electric boogaloo, electric boogie
 
 ## Episode 1 · Meet electric boogaloo · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: Electric Boogaloo: Beyond the Robot
+NARRATION: The Rubik's Cube of Dance
 NARRATION: This is electric boogaloo. 1970s.
 ON SCREEN: Hero video, first 10 seconds (twkQ4ToK5D0)
 ON SCREEN: Title card: electric boogaloo · United States · 1970s
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
-NARRATION: Developed around 1975 in Fresno, California, and independently in New York, electric boogaloo emerged as part of the old school hip-hop dance tradition and funk street dance.
-NARRATION: It is closely related to the earlier Boogaloo street dance performed in Oakland and to popping, eventually becoming the signature style of the mid-1970s dance group the Electric Boogaloos.
+NARRATION: Developed around 1975 in Fresno and Oakland, California, the style evolved alongside popping.
+NARRATION: It was popularized by the group the Electric Boogaloos and is considered part of the Old School hip-hop dance tradition.
 ON SCREEN: Map: United States · North America
 ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
-NARRATION: Performed as a street dance style originating in the mid-1970s.
-ON SCREEN: Footage — MISSING (use images)
+NARRATION: The dance is a form of street dance often used in competitive or performance contexts, such as challenging an opponent with specific gestures.
+NARRATION: Today it is a living tradition.
+ON SCREEN: Footage: Soul Train -Season 9, Episode 24: Captain and Tennille / The Ritchie Family (https://archive.org/details/soul-train-season-9-episode-24-captain-and-tennille-the-ritchie-family)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-NARRATION: Characterized as a fluid, leg-oriented style utilizing rolls of the hips, knees, legs, and head, combined with popping and the illusion of waves flowing through the body.
-NARRATION: Key foundational steps include Creepin, Crazy legs, The Slot (such as the Fresno), Neck-o-flex, Old man, Twist-o-flex, and Walk-out.
-NARRATION: Watch for Creepin, Crazy legs, Fresno / The Slot.
+NARRATION: The dance utilizes fluid movements including hip, knee, and leg rolls.
+NARRATION: Specific steps include the 'Creepin' (an entry step with arms out), 'Crazy Legs' (a footwalk), 'The Slot' (side-to-side movement with a hit), 'Neck-o-flex' (neck movement), 'Old Man' (a specific gait), 'Twist-o-flex' (sequential body twisting), and 'Walk-out' (a travel step).
+NARRATION: Watch for Twist-o-flex, The Slot.
 ON SCREEN: Hero video full screen, 30–45 s (twkQ4ToK5D0)
 ON SCREEN: Captions name each signature move as it appears
-ON SCREEN: Formation: Side-to-side movement in The Slot or Fresno.
 MUSIC: diegetic (the video's own sound), underscore under narration
 
 ### 5. Listen (70 s) · `music`
-NARRATION: Danced to funk music.
-NARRATION: Specific instrumentation and musical structure are not detailed in the sources.
-NARRATION: Danced to funk music, with specific tempo and instrumentation not detailed in the sources.
+NARRATION: The dance is performed to funk music.
+NARRATION: The rhythm is often punctuated by 'hits' or hard poses that align with the musical beat.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: 
@@ -55,28 +54,22 @@ MUSIC: underscore
 NEEDS: costume_and_setting, images
 
 ### 7. The people (60 s) · `people`
-NARRATION: Electric Boogaloos (mid-1970s dance group)
-
-Poppin Pete (created Crazy legs)
-
-John Murphy (created The Slot and Fresno)
-
-Boogaloo Sam (created Old man style)
-NARRATION: Referred to as electric boogie on the East Coast of the United States; developed independently in New York and Fresno, California.
-NARRATION: Rooted in earlier Boogaloo street dance from Oakland and connected to popping and old school hip-hop dance.
+NARRATION: Boogaloo Sam (creator of the 'Old Man' style), Poppin Pete (creator of 'Crazy Legs'), and John Murphy (creator of 'The Slot').
+NARRATION: The style is known as 'electric boogie' on the East Coast of the United States.
+NARRATION: Closely related to Oakland boogaloo and popping.
 ON SCREEN: Names on screen as they are spoken
 ON SCREEN: Variant names as a small list
 MUSIC: underscore
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: electric boogaloo is variant of popping: Electric boogaloo combines modern popping techniques and earlier boogaloo forms.
-NARRATION: electric boogaloo is parent of boogaloo: Combines earlier boogaloo forms from Oakland with popping.
+NARRATION: electric boogaloo is related of popping: Electric boogaloo combines modern popping techniques with earlier boogaloo forms.
+NARRATION: electric boogaloo is parent of boogaloo: Electric boogaloo is closely related to the earlier Boogaloo street dance performed in Oakland.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Crazy legs
-NARRATION: The Slot / Fresno
+NARRATION: Before we go, one step. Creepin: Entry step with arms out and legs extended.
+NARRATION: The Slot: Side-to-side movement ending in a hard hit.
 NARRATION: Count it: base-snare.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
@@ -84,23 +77,23 @@ ON SCREEN: Count on screen
 MUSIC: lesson_slow
 
 ### 10. Until next time (25 s) · `close`
-NARRATION: Explore the fluid street dance style that combined Oakland boogaloo with popping to create a new funk movement.
+NARRATION: Discover the mechanical fluidity of electric boogaloo, a street dance that turns the human body into a series of interconnected, moving parts.
 NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn basic entry steps · 13 min
+## Chapter 1 · First steps — the first steps of electric boogaloo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn basic entry steps.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A street dance historian and veteran popping practitioner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of electric boogaloo.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
+NARRATION: Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Arms out in Creepin; pointing hand gesture to challenge an opponent.
-NARRATION: Utilizing rolls of the hips, knees, legs, and head; twisting various parts in sequence like a Rubik's Cube in Twist-o-flex.
+NARRATION: Arms are often extended during steps like the Creepin; hands may be used to push or pull body parts during the Twist-o-flex.
+NARRATION: Utilizes rolls of the hips and torso to create fluid, wave-like motion.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -113,18 +106,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Crazy legs
-NARRATION: Step 2: The Slot / Fresno
-NARRATION: Footwork from the sources: Fluid leg-oriented style including footwalks like Crazy legs and Walk-out.
-NARRATION: Drill: Creepin footwork with arms out
+NARRATION: Step 1: Creepin: Entry step with arms out and legs extended.
+NARRATION: Step 2: The Slot: Side-to-side movement ending in a hard hit.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: base-snare · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Neck-o-flex
-NARRATION: Step 4: Twist-o-flex
+NARRATION: Step 3: Twist-o-flex: Sequential twisting of body parts while keeping others still.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: base-snare · repetitions: 3
@@ -150,25 +140,25 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn basic entry steps.
-NARRATION: Performed as a street dance style originating in the mid-1970s.
+NARRATION: You can now: the first steps of electric boogaloo.
+NARRATION: The dance is a form of street dance often used in competitive or performance contexts, such as challenging an opponent with specific gestures.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute side-to-side hits · 13 min
+## Chapter 2 · Building the dance — the building the dance of electric boogaloo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute side-to-side hits.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A street dance historian and veteran popping practitioner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of electric boogaloo.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
+NARRATION: Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Arms out in Creepin; pointing hand gesture to challenge an opponent.
-NARRATION: Utilizing rolls of the hips, knees, legs, and head; twisting various parts in sequence like a Rubik's Cube in Twist-o-flex.
+NARRATION: Arms are often extended during steps like the Creepin; hands may be used to push or pull body parts during the Twist-o-flex.
+NARRATION: Utilizes rolls of the hips and torso to create fluid, wave-like motion.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -181,16 +171,17 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Walk-out
-NARRATION: Drill: The Slot / Fresno side movement
+NARRATION: Step 1: Creepin: Entry step with arms out and legs extended.
+NARRATION: Step 2: The Slot: Side-to-side movement ending in a hard hit.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: base-snare · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Creepin: A foundational step of Boogaloo done in Oakland inspired by cartoon's Goofy, typically done as an entry and exit step with arms out, legs extended.
-NARRATION: Crazy legs: A footwalk created by Poppin Pete by watching a boy called Crazy Legs.
+NARRATION: Step 3: Twist-o-flex: Sequential twisting of body parts while keeping others still.
+NARRATION: Twist-o-flex: Sequential twisting of body parts to create the impression of unnatural joints.
+NARRATION: The Slot: Side-to-side movement with a hit on each turn.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,37 +202,31 @@ MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: base-snare.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Side-to-side movement in The Slot or Fresno.
+NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute side-to-side hits.
-NARRATION: Electric Boogaloos (mid-1970s dance group)
-
-Poppin Pete (created Crazy legs)
-
-John Murphy (created The Slot and Fresno)
-
-Boogaloo Sam (created Old man style)
+NARRATION: You can now: the building the dance of electric boogaloo.
+NARRATION: Boogaloo Sam (creator of the 'Old Man' style), Poppin Pete (creator of 'Crazy Legs'), and John Murphy (creator of 'The Slot').
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Isolate and twist joints · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of electric boogaloo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Isolate and twist joints.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A street dance historian and veteran popping practitioner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of electric boogaloo.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
+NARRATION: Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Arms out in Creepin; pointing hand gesture to challenge an opponent.
-NARRATION: Utilizing rolls of the hips, knees, legs, and head; twisting various parts in sequence like a Rubik's Cube in Twist-o-flex.
+NARRATION: Arms are often extended during steps like the Creepin; hands may be used to push or pull body parts during the Twist-o-flex.
+NARRATION: Utilizes rolls of the hips and torso to create fluid, wave-like motion.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -254,17 +239,16 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Twist-o-flex
-NARRATION: Step 2: Walk-out
-NARRATION: Drill: Twist-o-flex sequence
+NARRATION: Step 1: The Slot: Side-to-side movement ending in a hard hit.
+NARRATION: Step 2: Twist-o-flex: Sequential twisting of body parts while keeping others still.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: base-snare · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Fresno / The Slot: A side-to-side movement ending in a hard pose or hit with the leg and arm of the side moved to.
-NARRATION: Twist-o-flex: A technique creating the impression of unnatural body joints by moving and twisting parts in sequence.
+NARRATION: Twist-o-flex: Sequential twisting of body parts to create the impression of unnatural joints.
+NARRATION: The Slot: Side-to-side movement with a hit on each turn.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -285,14 +269,14 @@ MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: base-snare.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Side-to-side movement in The Slot or Fresno.
+NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Isolate and twist joints.
-NARRATION: Rooted in earlier Boogaloo street dance from Oakland and connected to popping and old school hip-hop dance.
+NARRATION: You can now: the dancing it fully of electric boogaloo.
+NARRATION: Closely related to Oakland boogaloo and popping.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -300,7 +284,7 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of electric boogaloo (United States). Mood: funk. It should sound like this: Danced to funk music, with specific tempo and instrumentation not detailed in the sources. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of electric boogaloo (United States). Mood: funk. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
 Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
@@ -313,8 +297,8 @@ Care: every element traceable to the costume notes or a licensed image; nothing 
 
 Hero video: {'youtube_id': 'twkQ4ToK5D0', 'checked_by_vision_model': True, 'title': "Breakin' 2: Electric Boogaloo (1984) Ozone  Shabba Doo Turbo Michael Chambers Susie Coelho WARPITER"}
 Images: 1 licensed — Stefan Bootin / Wikimedia Commons / CC BY-SA 2.5 (CC BY-SA 2.5)
-Footage: MISSING
-Motifs: Rubik's cube body joints, Side-to-side hits, Fluid leg rolls
+Footage: Soul Train -Season 9, Episode 24: Captain and Tennille / The Ritchie Family — https://archive.org/details/soul-train-season-9-episode-24-captain-and-tennille-the-ritchie-family; Electric Boogie -- Greenroom Productions — https://archive.org/details/electric-boogie-greenroom-productions
+Motifs: Rubik's Cube, Pinball machine, Clay modeling
 
 
 Rules: Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen. No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe. Licensed images and footage are shown with their attribution and licence text.

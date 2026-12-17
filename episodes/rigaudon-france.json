@@ -1,0 +1,826 @@
+{
+ "slug": "rigaudon-france",
+ "name": "Rigaudon",
+ "pack_version": "e2",
+ "built_at": "2026-12-17T19:25:49Z",
+ "researched_at": "2026-12-17T16:50:09Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An energetic Baroque dance scholar and French folk revivalist.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Rigaudon",
+   "Rigadon",
+   "rigadoon",
+   "rigaudon de Provence",
+   "rigodon"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Rigaudon",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Hopping Dance of Court and Country",
+     "This is Rigaudon. 17th-18th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (bfHj2x_nag8)",
+     "Title card: Rigaudon · France · 17th-18th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The rigaudon originated in the 17th century as a lively folk dance for couples in the southern French regions of Provence, Languedoc, Vivarais, and Dauphiné.",
+     "Historical accounts debate the origin of its name: Jean-Jacques Rousseau's 1787 Dictionnaire de la musique recorded a popular claim that it was invented by a Parisian dance-master named M. Rigaud, while linguistic theories connect it to Italian forms like rigodone or Latin gaudere."
+    ],
+    "on_screen": [
+     "Map: France · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Historically, the rigaudon bridged high art and seasonal community life.",
+     "At court, it served as a display of aristocratic grace, agility, and refined galant playfulness—a quality reflected in the 17th-century French verb rigaudonner, meaning lighthearted banter.",
+     "In rural Dauphiné, it marked crucial social milestones: Sunday dances in cafes or barns, New Year celebrations, Carnival, July 14 festivities, patronal festivals (vogues), and weddings.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Performed in lively duple metre (2/2, 2/4, or alla breve), the rigaudon features a bright, hopping footwork pattern historically known as the pas de rigaudon.",
+     "Danced in circle formations or by individual couples, the movement requires dancers to execute steps largely in place or within structured figures without excessive spatial drifting.",
+     "The rhythm typically opens with a quarter-note pickup (anacrusis), creating a buoyant, forward-driving impulse into regular eight-measure phrases.",
+     "Watch for Pas de rigaudon."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (bfHj2x_nag8)",
+     "Captions name each signature move as it appears",
+     "Formation: Circle or double-line partner formations dancing within localized boundaries."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Music for the rigaudon is defined by bright duple time, animated tempo, and clear, balanced eight-bar phrasing.",
+     "The structure often features an expressive quarter-note pickup followed by regular quarter- and eighth-note rhythmic patterns.",
+     "Listen for the Harpsichord, Violin, Baroque orchestra, Folk voice.",
+     "The pulse is 2/2, 2/4, or alla breve at about 120 beats a minute.",
+     "Bright, quick duple-time music opening on an upbeat, characterized by driving quarter and eighth notes structured in balanced eight-bar phrases."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Rigaudon de Dardanus — Jean-Philippe Rameau; Riggadoon in C major (Z. 653) — Henry Purcell",
+     "Waveform or rhythm-pattern graphic: Quarter-note anacrusis followed by brisk quarter- and eighth-note hopping pulses."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Courtly performances of the rigaudon during the 17th and 18th centuries demanded formal French Baroque attire, including structured doublets, embroidered coats, side-hooped gowns, and hard-soled dancing shoes capable of executing precise jumping steps.",
+     "In rural regional settings, dancers wore regional working or festival dress suitable for seasonal agricultural gatherings, winter veillées, and village squares."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Historical figures associated with the rigaudon include Paris dance-master M. Rigaud, credited by Rousseau with its invention, and Madame de Sévigné, who documented her admiration for the dance in provincial high society in 1672.",
+     "Major composers who immortalized the form include Jean-Philippe Rameau (notably in Dardanus), Henry Purcell, André Campra, and François Couperin.",
+     "Beyond its origin points in Provence and Languedoc, the rigaudon developed deep local roots in Dauphiné, where mountain populations adapted the dance into a defining regional style.",
+     "The rigaudon forms part of the historical family of French duple-metre folk and court dances, sharing close rhythmic affinities with the bourrée and gavotte."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Rigaudon is sibling of Bourrée: Shares duple time and French rustic origins, but rigaudon has simpler, regular phrasing.",
+     "Rigaudon is sibling of Gavotte: Related French duple Baroque dance form, though gavotte is generally more stately."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Begin with a light quarter-note pickup step (anacrusis) on the upbeat.",
+     "Execute hopping or spring steps (pas de rigaudon) keeping the feet tight and controlled.",
+     "Count it: count the 2/2, 2/4, or alla breve bar out loud, then in pairs of bars.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a rustic southern French jump became the toast of Versailles and survived in mountain villages.",
+     "Sources: 8 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the duple pulse and upbeat pickup",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the duple pulse and upbeat pickup.",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic Baroque dance scholar and French folk revivalist."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, light, and buoyant posture suited for continuous elevation and quick foot placement.",
+      "Held naturally at side height or joined in circle formations.",
+      "Stable torso supporting quick leg action and vertical rebounds."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the 2/2, 2/4, or alla breve bar out loud, then in pairs of bars. The meter is 2/2, 2/4, or alla breve.",
+      "Rhythm pattern: Quarter-note anacrusis followed by brisk quarter- and eighth-note hopping pulses..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 84 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Begin with a light quarter-note pickup step (anacrusis) on the upbeat.",
+      "Step 2: Execute hopping or spring steps (pas de rigaudon) keeping the feet tight and controlled.",
+      "Footwork from the sources: Crisp hopping steps (pas de rigaudon) performed primarily in place without drifting.",
+      "Drill: Count 2/2 metre while stepping on beat one after an upbeat impulse"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 2/2, 2/4, or alla breve bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Maintain step patterns in place without excessive forward or backward drift.",
+      "Step 4: Finish movement phrases crisply at the end of eight-bar musical sections.",
+      "Drill: Practice small in-place ankle bounces on quarter notes"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 2/2, 2/4, or alla breve bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid heavy, flat-footed landings or sprawling spatial travel."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform rhythmic foot taps and light heel lifts in duple count while seated. · For children: Play a freeze-hop game stopping instantly when the 8-bar phrase ends."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform rhythmic foot taps and light heel lifts in duple count while seated.",
+      "For children: Play a freeze-hop game stopping instantly when the 8-bar phrase ends."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the 2/2, 2/4, or alla breve bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 120 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the duple pulse and upbeat pickup.",
+      "Historically, the rigaudon bridged high art and seasonal community life.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute the classic pas de rigaudon hopping step",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute the classic pas de rigaudon hopping step.",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic Baroque dance scholar and French folk revivalist."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, light, and buoyant posture suited for continuous elevation and quick foot placement.",
+      "Held naturally at side height or joined in circle formations.",
+      "Stable torso supporting quick leg action and vertical rebounds."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the 2/2, 2/4, or alla breve bar out loud, then in pairs of bars. The meter is 2/2, 2/4, or alla breve.",
+      "Rhythm pattern: Quarter-note anacrusis followed by brisk quarter- and eighth-note hopping pulses..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 84 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Begin with a light quarter-note pickup step (anacrusis) on the upbeat.",
+      "Step 2: Execute hopping or spring steps (pas de rigaudon) keeping the feet tight and controlled.",
+      "Drill: Combine small spring leaps with clean foot placement in place"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 2/2, 2/4, or alla breve bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Maintain step patterns in place without excessive forward or backward drift.",
+      "Step 4: Finish movement phrases crisply at the end of eight-bar musical sections.",
+      "Pas de rigaudon: A rapid hopping step executed virtually in place to mark phrase endings.",
+      "Drill: Dance 8-bar phrases turning to face partner on measure eight"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 2/2, 2/4, or alla breve bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid heavy, flat-footed landings or sprawling spatial travel."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform rhythmic foot taps and light heel lifts in duple count while seated. · For children: Play a freeze-hop game stopping instantly when the 8-bar phrase ends."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform rhythmic foot taps and light heel lifts in duple count while seated.",
+      "For children: Play a freeze-hop game stopping instantly when the 8-bar phrase ends."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the 2/2, 2/4, or alla breve bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Circle or double-line partner formations dancing within localized boundaries."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 120 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute the classic pas de rigaudon hopping step.",
+      "Historical figures associated with the rigaudon include Paris dance-master M. Rigaud, credited by Rousseau with its invention, and Madame de Sévigné, who documented her admiration for the dance in provincial high society in 1672.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Rigaudon",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Rigaudon.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic Baroque dance scholar and French folk revivalist."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, light, and buoyant posture suited for continuous elevation and quick foot placement.",
+      "Held naturally at side height or joined in circle formations.",
+      "Stable torso supporting quick leg action and vertical rebounds."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the 2/2, 2/4, or alla breve bar out loud, then in pairs of bars. The meter is 2/2, 2/4, or alla breve.",
+      "Rhythm pattern: Quarter-note anacrusis followed by brisk quarter- and eighth-note hopping pulses..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 84 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Maintain step patterns in place without excessive forward or backward drift.",
+      "Step 2: Finish movement phrases crisply at the end of eight-bar musical sections."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 2/2, 2/4, or alla breve bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Pas de rigaudon: A rapid hopping step executed virtually in place to mark phrase endings."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 2/2, 2/4, or alla breve bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid heavy, flat-footed landings or sprawling spatial travel."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform rhythmic foot taps and light heel lifts in duple count while seated. · For children: Play a freeze-hop game stopping instantly when the 8-bar phrase ends."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform rhythmic foot taps and light heel lifts in duple count while seated.",
+      "For children: Play a freeze-hop game stopping instantly when the 8-bar phrase ends."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the 2/2, 2/4, or alla breve bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Circle or double-line partner formations dancing within localized boundaries."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 120 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Rigaudon.",
+      "The rigaudon forms part of the historical family of French duple-metre folk and court dances, sharing close rhythmic affinities with the bourrée and gavotte.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 120,
+  "meter": "2/2, 2/4, or alla breve",
+  "rhythm_pattern": "Quarter-note anacrusis followed by brisk quarter- and eighth-note hopping pulses.",
+  "instruments": [
+   "Harpsichord",
+   "Violin",
+   "Baroque orchestra",
+   "Folk voice",
+   "Organ"
+  ],
+  "vocal_style": "Clear, rhythmic folk singing or vocal calling for social dancing.",
+  "musical_form": "Regular eight-measure phrases, often binary A-B or repeating couplets.",
+  "mood": [
+   "sprightly",
+   "lively",
+   "festive",
+   "cheerful",
+   "galant"
+  ],
+  "sound_description": "Bright, quick duple-time music opening on an upbeat, characterized by driving quarter and eighth notes structured in balanced eight-bar phrases.",
+  "listen_before_composing": [
+   "Rigaudon de Dardanus — Jean-Philippe Rameau",
+   "Riggadoon in C major (Z. 653) — Henry Purcell"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Rigaudon (France). Meter 2/2, 2/4, or alla breve. Tempo about 120 bpm. Rhythm pattern: Quarter-note anacrusis followed by brisk quarter- and eighth-note hopping pulses.. Instruments: Harpsichord, Violin, Baroque orchestra, Folk voice, Organ. Vocal style: Clear, rhythmic folk singing or vocal calling for social dancing.. Form: Regular eight-measure phrases, often binary A-B or repeating couplets.. Mood: sprightly, lively, festive, cheerful, galant. It should sound like this: Bright, quick duple-time music opening on an upbeat, characterized by driving quarter and eighth notes structured in balanced eight-bar phrases. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 84
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 120
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "bfHj2x_nag8",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Courtly performances of the rigaudon during the 17th and 18th centuries demanded formal French Baroque attire, including structured doublets, embroidered coats, side-hooped gowns, and hard-soled dancing shoes capable of executing precise jumping steps. In rural regional settings, dancers wore regional working or festival dress suitable for seasonal agricultural gatherings, winter veillées, and village squares. Today, historical reenactments showcase formal Baroque court dress, while traditional folk ensembles perform in regional 19th-century peasant costume.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AFeuillet_notation.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Feuillet_notation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Feuillet_notation.jpg/1280px-Feuillet_notation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "baldwinn / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFeuillet_notation.jpg",
+    "description": "Feuillet's dance notation for a rigadoon by Isaac, first published in Orchesography or the Art of Dancing ... an Exact and Just Translation from the French of Monsieur Feuillet. By John Weaver, Dancing Master. Second edition. London, ca. 1721."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Footwork close-ups showing light vertical hops in historical shoes",
+   "Archival dance notation charts from 18th-century manuals",
+   "Rustic village squares contrasted with Baroque opera stages"
+  ],
+  "costume_notes": "Courtly performances of the rigaudon during the 17th and 18th centuries demanded formal French Baroque attire, including structured doublets, embroidered coats, side-hooped gowns, and hard-soled dancing shoes capable of executing precise jumping steps. In rural regional settings, dancers wore regional working or festival dress suitable for seasonal agricultural gatherings, winter veillées, and village squares. Today, historical reenactments showcase formal Baroque court dress, while traditional folk ensembles perform in regional 19th-century peasant costume.",
+  "setting_notes": "Historically, the rigaudon bridged high art and seasonal community life. At court, it served as a display of aristocratic grace, agility, and refined galant playfulness—a quality reflected in the 17th-century French verb rigaudonner, meaning lighthearted banter. In rural Dauphiné, it marked crucial social milestones: Sunday dances in cafes or barns, New Year celebrations, Carnival, July 14 festivities, patronal festivals (vogues), and weddings. It also served as a essential pastime during seasonal migrations, when workers from Dauphiné and the Cévennes traveled to Provence for harvest work. In modern France, the rigodon tradition was recognized in 2022 by inclusion on the French inventory of Intangible Cultural Heritage.",
+  "map": {
+   "country": "France",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "383 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 383,
+  "counting": "count the 2/2, 2/4, or alla breve bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3",
+   "1-2-3-4-5-6-7-8",
+   "1 2 3 4",
+   "5-6-7-8",
+   "remate",
+   "step kick step kick",
+   "hop back",
+   "golpe",
+   "1 2 3 4 5 6",
+   "let's go",
+   "putar"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Rigaudon",
+  "https://www.wikidata.org/wiki/Q383845",
+  "https://fr.wikipedia.org/wiki/Rigaudon",
+  "https://es.wikipedia.org/wiki/Rigodón",
+  "https://de.wikipedia.org/wiki/Rigaudon",
+  "https://it.wikipedia.org/wiki/Rigaudon",
+  "https://archive.org/details/birch_122up",
+  "https://archive.org/details/birch_023up"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "bf61db089960be2acb26000264a8cf85cd0df5bc71aa624874417ad75a130a3a",
+ "hero_checked": "pass"
+}

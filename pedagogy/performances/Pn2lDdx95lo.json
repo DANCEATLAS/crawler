@@ -1,0 +1,77 @@
+{
+ "youtube_id": "Pn2lDdx95lo",
+ "slug": "payung-dance",
+ "dance": "Payung dance",
+ "kind": "performance",
+ "analysed_at": "2026-12-17T18:52:03Z",
+ "url": "https://www.youtube.com/watch?v=Pn2lDdx95lo",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor school courtyard, daytime, public performance",
+  "dancers": "group of 8 women, all wearing hijabs",
+  "formation_and_space": "initially two lines, then moving into a circle, then back to lines",
+  "posture": "upright torso, knees slightly bent, weight shifts between feet",
+  "footwork": "small, rhythmic steps, shuffling, and side-to-side movements, keeping time with the music",
+  "arms_and_hands": "arms move in fluid, graceful motions, often holding and manipulating umbrellas",
+  "hips_and_torso": "gentle swaying of the torso, hips move in coordination with the steps",
+  "partnering": "none",
+  "levels_jumps_turns": "mostly standing, with occasional gentle squats while holding the umbrellas",
+  "costume_and_props": "traditional-style long skirts and blouses, hijabs, and colorful handheld umbrellas",
+  "cannot_infer": "the specific footwork details are obscured by the long skirts and the camera angle",
+  "music_heard": {
+   "instruments": [
+    "keyboard",
+    "percussion"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 5,
+    "what": "dancers hold umbrellas in front of them and sway gently"
+   },
+   {
+    "start_s": 22,
+    "end_s": 28,
+    "what": "dancers open their umbrellas and perform a synchronized turn"
+   },
+   {
+    "start_s": 45,
+    "end_s": 50,
+    "what": "dancers move in a circle while holding their umbrellas aloft"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-17T19:01:16Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a group choreography of women using umbrellas",
+    "why": "The dance is a solo or small group partner dance-drama between a man and woman, not a group performance by women only.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "this_dance",
+    "shows": "Indonesian Payung umbrella dance performed by a group of women.",
+    "why": "The video features traditional costumes and handheld umbrellas performing the regional Indonesian folk dance Tari Payung.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "unsure"
+ }
+}

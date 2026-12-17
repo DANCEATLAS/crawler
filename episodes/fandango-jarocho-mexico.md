@@ -1,6 +1,6 @@
 # Fandango Jarocho — episode pack
 
-*Status: complete · built 2026-12-16 · judge 9.65 · 5/6 claims verified · narration assembled from the profile*
+*Status: complete · built 2026-12-17 · judge 9.65 · 5/6 claims verified · narration assembled from the profile*
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A seasoned 'sonero' who emphasizes that the feet are part of the band.
@@ -78,7 +78,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Step onto the tarima to establish the percussive base
 NARRATION: Execute the 'café con pan' rhythm with the heels and soles
-NARRATION: Count it: 1-2-3.
+NARRATION: Count it: 2-3 / pa-pa-pam.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -107,7 +107,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3. The meter is 6/8 and 3/4.
+NARRATION: Count: 2-3 / pa-pa-pam. The meter is 6/8 and 3/4.
 NARRATION: Rhythm pattern: 1/8 - 1/4 - 1/4 - 1/8 (café con pan).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -119,10 +119,10 @@ NARRATION: Step 1: Step onto the tarima to establish the percussive base
 NARRATION: Step 2: Execute the 'café con pan' rhythm with the heels and soles
 NARRATION: Footwork from the sources: Percussive zapateado using heels and soles to create rhythmic patterns like 'café con pan'.
 NARRATION: Drill: Clapping the 6/8 pattern
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 7
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 2-3 / pa-pa-pam · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Perform 'mudanzas' (softer traveling steps) during the vocal pregón
@@ -130,7 +130,7 @@ NARRATION: Step 4: Execute 'redobles' (loud percussive stamps) during instrument
 NARRATION: Drill: Walking the rhythm on the floor
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 2-3 / pa-pa-pam · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -150,7 +150,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 'café con pan' rhythm using palms on thighs or feet while seated. · For children: The 'Iguana' game: dancers mimic the animal's movements on the floor during the chorus. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: 2-3 / pa-pa-pam.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -181,7 +181,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3. The meter is 6/8 and 3/4.
+NARRATION: Count: 2-3 / pa-pa-pam. The meter is 6/8 and 3/4.
 NARRATION: Rhythm pattern: 1/8 - 1/4 - 1/4 - 1/8 (café con pan).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -191,10 +191,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Maintain a dialogue with the jarana player's strumming
 NARRATION: Drill: Soft stepping during a vocal track
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 7
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 2-3 / pa-pa-pam · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Redobles: Rapid, loud percussive stamps performed during instrumental breaks.
@@ -203,7 +203,7 @@ NARRATION: Drill: Switching to stamps when the harp solos
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 2-3 / pa-pa-pam · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -223,7 +223,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 'café con pan' rhythm using palms on thighs or feet while seated. · For children: The 'Iguana' game: dancers mimic the animal's movements on the floor during the chorus. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: 2-3 / pa-pa-pam.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Dancers occupy the limited space of the tarima, often facing a partner or in a line of women.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -254,7 +254,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3. The meter is 6/8 and 3/4.
+NARRATION: Count: 2-3 / pa-pa-pam. The meter is 6/8 and 3/4.
 NARRATION: Rhythm pattern: 1/8 - 1/4 - 1/4 - 1/8 (café con pan).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -264,10 +264,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute 'redobles' (loud percussive stamps) during instrumental figures
 NARRATION: Step 2: Maintain a dialogue with the jarana player's strumming
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 7
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 2-3 / pa-pa-pam · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Redobles: Rapid, loud percussive stamps performed during instrumental breaks.
@@ -275,7 +275,7 @@ NARRATION: Mudanzas: Lighter, traveling steps used while the singer is performin
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 2-3 / pa-pa-pam · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -294,7 +294,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 'café con pan' rhythm using palms on thighs or feet while seated. · For children: The 'Iguana' game: dancers mimic the animal's movements on the floor during the chorus. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: 2-3 / pa-pa-pam.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Dancers occupy the limited space of the tarima, often facing a partner or in a line of women.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -333,10 +333,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 1-2-3
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: golpe sale tacn regresa punta; golpe tacn punta golpe; suena el tacn suena la punta
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 2-3 / pa-pa-pam
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 7
+Cues: pa pa pam; remate; mquinas; golpe; golpe sale tacn regresa punta; golpe tacn punta golpe; suena el tacn suena la punta
 Common mistakes the studied teachers name: not making the tacón and punta sounds clearly
 
 Sources (6): https://en.wikipedia.org/wiki/Son_jarocho; https://www.wikidata.org/wiki/Q1797650; https://es.wikipedia.org/wiki/Son_jarocho; https://fr.wikipedia.org/wiki/Son_jarocho; https://pt.wikipedia.org/wiki/Son_jarocho; https://it.wikipedia.org/wiki/Son_jarocho

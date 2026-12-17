@@ -2,7 +2,7 @@
  "slug": "indang",
  "name": "Indang",
  "pack_version": "e2",
- "built_at": "2026-12-16T22:32:05Z",
+ "built_at": "2026-12-17T19:25:48Z",
  "researched_at": "2026-12-16T05:46:07Z",
  "qc_score": 8.85,
  "status": "withheld-chapters",
@@ -351,41 +351,67 @@
   ]
  },
  "teaching_formula": {
-  "source": "84 tutorial(s) of the ritual-sacred family studied",
-  "videos_studied": 84,
-  "counting": "",
-  "counting_basis": "missing",
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3-4-5-6-7-8",
+  "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
+   "views used by most teachers: front",
+   "tempo progression: slow → full"
   ],
   "cues": [
-   "1-2-3",
-   "uno dos",
-   "1-2-3-4",
-   "deong-ttakki-deongtta-eolssu",
-   "1 is a tap 2 is body weight",
-   "king king king",
-   "one two three",
-   "acel aryo",
-   "wot wot",
-   "kaki bentuk v",
-   "bahu sama siku sejajar",
-   "siku ditarik ke belakang"
+   "satu dua tiga empat",
+   "lima enam tujuh delapan"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
-   "context",
-   "full_demo",
    "breakdown",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
+   "full_demo",
+   "music_practice"
   ],
-  "steps_as_taught": []
+  "steps_as_taught": [
+   {
+    "name": "Masuk Panggung",
+    "counts": "1x8",
+    "description": "Entrance movement to the stage."
+   },
+   {
+    "name": "Sikap Hormat",
+    "counts": "1x8",
+    "description": "Respectful greeting movement."
+   },
+   {
+    "name": "Menuju Duduk",
+    "counts": "1x8",
+    "description": "Transition movement to a seated position."
+   },
+   {
+    "name": "Tangan ke Depan",
+    "counts": "2x8",
+    "description": "Hand movement to the front."
+   },
+   {
+    "name": "Tepuk Lantai",
+    "counts": "1x8 + 1x6",
+    "description": "Clapping the floor."
+   },
+   {
+    "name": "Petik Jari",
+    "counts": "2x8",
+    "description": "Finger snapping movement."
+   },
+   {
+    "name": "Tangan Disilangkan di Paha",
+    "counts": "1x8",
+    "description": "Crossing hands on the thighs."
+   },
+   {
+    "name": "Tepuk Dindin Badindin",
+    "counts": "2x8",
+    "description": "Clapping movement to the song 'Dindin Badindin'."
+   }
+  ]
  },
  "gaps": [
   "tempo (bpm)",
@@ -403,6 +429,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "6f16268db6a3c1ad1aa11f0c0861b70bae71411a1a916a33068224ffa9a18c61",
+ "input_fingerprint": "17d6c5d915e035c261d3ad7bf02682cbcbf039d95c094cf3a6e0acc5e712e93f",
  "hero_checked": "pass"
 }

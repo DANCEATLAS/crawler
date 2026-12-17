@@ -1,6 +1,6 @@
 # Swing — episode pack
 
-*Status: draft · built 2026-12-04 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; teaching steps written out
 
@@ -119,7 +119,7 @@ NARRATION: Step 1: Triple step (triple-step, triple-step)
 NARRATION: Step 2: Rock step (back, replace)
 NARRATION: Footwork from the sources: Triple steps and rock steps are common in 6-count variations.
 NARRATION: Drill: Triple step rhythm practice
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -190,7 +190,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Triple step (triple-step, triple-step)
 NARRATION: Step 2: Rock step (back, replace)
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -260,7 +260,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Triple step (triple-step, triple-step)
 NARRATION: Step 2: Rock step (back, replace)
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -326,10 +326,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4
-Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: side step; rock step; have fun
+Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 3
+Cues: rock step; side step; have fun; triple step; side close side
 Common mistakes the studied teachers name: tapping instead of stepping and changing weight
 
 Sources (8): https://en.wikipedia.org/wiki/Swing_(dance); https://www.wikidata.org/wiki/Q123704; https://es.wikipedia.org/wiki/Swing_(baile); https://fr.wikipedia.org/wiki/Swing_(danse); https://pt.wikipedia.org/wiki/Swing_(dança); https://de.wikipedia.org/wiki/Swing_(Tanz); https://archive.org/details/childrensliterat0000curr; https://archive.org/details/smash-hits-1981-03-19

@@ -1,6 +1,6 @@
 # Odissi — episode pack
 
-*Status: withheld-chapters · built 2026-12-16 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-17 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; two or more connections
 
@@ -108,9 +108,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 
-Demonstration: views used by most teachers: front; tempo progression: slow; repetitions per step: about 1
-Cues: keep your body totally straight
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
+Counting: 1-2-3-4-5-6-7-8
+Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full; repetitions per step: about 8
+Cues: keep your body totally straight; stretch it properly; do not bend your body; keep your knees straight; do it as much as you can
+Common mistakes the studied teachers name: upper body bending during squats; raising heels off the floor; bending knees during standing stretch
 
 Sources (7): https://en.wikipedia.org/wiki/Odissi; https://www.wikidata.org/wiki/Q2014687; https://es.wikipedia.org/wiki/Odissi; https://fr.wikipedia.org/wiki/Odissi; https://pt.wikipedia.org/wiki/Odissi; https://de.wikipedia.org/wiki/Odissi; https://archive.org/details/odissidance00cent

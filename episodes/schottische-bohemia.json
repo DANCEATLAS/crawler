@@ -1,0 +1,836 @@
+{
+ "slug": "schottische-bohemia",
+ "name": "Schottische",
+ "pack_version": "e2",
+ "built_at": "2026-12-17T19:25:49Z",
+ "researched_at": "2026-12-17T16:51:53Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "Enthusiastic dance historian and partner dance instructor",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Schottische",
+   "Schottisch",
+   "chotis",
+   "schottis",
+   "reinlender"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Schottische",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Misnamed Dance That Conquered Five Continents",
+     "This is Schottische. 1840s to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (wXeb9PiLS_I)",
+     "Title card: Schottische · Czechia · 1840s to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The schottische is a partnered country dance of continental European origin that emerged from Bohemia.",
+     "In the 1840s and 1850s, it swept through European ballrooms alongside the polka craze.",
+     "It entered Great Britain in 1848 under the name 'German polka' and arrived in Parisian salons two years later as the 'shottish'."
+    ],
+    "on_screen": [
+     "Map: Czechia · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Originally created as a salon fashion during the Bohemian folk-dance boom, the schottische transitioned into a widespread folk tradition.",
+     "In Spain, it serves as the core dance of local street festivals in Madrid.",
+     "In Brazil, it became an foundational social dance in the Sertão region under the name xote, underpinning popular forró gatherings.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Country Dancing with Anita Williams: The Cowboy Schottische (https://archive.org/details/country-dancing-with-anita-williams-the-cowboy-schottische-1993-dance-vhs)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The classic European schottische sequence spans four bars of binary meter.",
+     "Dancers begin in partnered closed position.",
+     "In bar one, the leader executes a side-close-side-hop step to the left while the follower mirrors to the right.",
+     "Watch for Chotis Madrileño pivot."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (wXeb9PiLS_I)",
+     "Captions name each signature move as it appears",
+     "Formation: Couples moving counterclockwise around a room or rotating on a spot"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Schottische music is written in binary or quaternary meter with a steady, moderately paced tempo that is slower than a standard polka.",
+     "In standard ballroom arrangements, brass, woodwinds, and piano provide the accompaniment.",
+     "Listen for the accordion, guitar, barrel organ, brass.",
+     "The pulse is 2/4 or 4/4 at about 95 beats a minute.",
+     "Binary dance music driven by regular accordion or brass accents, featuring clear four-bar phrasing with a polka-like pulse slightly relaxed in tempo."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Madrid, Madrid, Madrid — Agustín Lara; Any Rags — Thomas S. Allen",
+     "Waveform or rhythm-pattern graphic: Dotted or steady eighth-note patterns with accented quarter-note bar endings"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Ballroom performers in the Victorian era wore formal evening dresses and tailcoats.",
+     "In traditional urban Madrid verbenas, women wear a silk mantón de Manila over their shoulders with a pañolón covering half their head, while men wear a vest, striped trousers, and a flat cap known as a parpusa.",
+     "In Scottish ceilidhs, men wear pleated kilts that flare during the vigorous hopping turns."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Composers of schottische music include Henry Marsh and Christian Helleman in Australia, Sep.",
+     "Winner and Thomas S. Allen in the United States, and Mexican composer Agustín Lara.",
+     "In Scandinavia, the dance is known as reinlender in Norway and schottis or jenkka in Sweden and Finland, where tempos are generally faster.",
+     "The schottische descends from Bohemian folk dances and shares structural traits with the polka and the German Hopser."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Schottische is parent of Polka: The schottische emerged as a slower, modified form of the Bohemian polka.",
+     "Schottische is child of Chamamé: The Argentine schottische mixed with regional styles to form modern chamamé."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Side-close-side-hop to the left (leader)",
+     "Side-close-side-hop to the right (leader)",
+     "Count it: 1-2, 1-2 (two beats a bar; practice pulse only).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a Bohemian ballroom craze misnamed 'Scottish' transformed into Madrid's signature street dance and Brazil's forró rhythm.",
+     "Sources: 8 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the side-close-side-hop pattern",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the side-close-side-hop pattern.",
+      "Level: Beginner. Difficulty of the dance overall: beginner.",
+      "Your instructor: Enthusiastic dance historian and partner dance instructor"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright closed partner stance",
+      "Closed ballroom position or joined hands at shoulder height",
+      "Controlled torso frame with slight elevation during hops"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.",
+      "Rhythm pattern: Dotted or steady eighth-note patterns with accented quarter-note bar endings.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 66 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Side-close-side-hop to the left (leader)",
+      "Step 2: Side-close-side-hop to the right (leader)",
+      "Footwork from the sources: Side-close-side step followed by a hop; four pivoting turning steps on alternating feet",
+      "Drill: Practice lateral steps solo to binary count"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Four hopping pivot steps turning clockwise as a couple",
+      "Drill: Add small hop on count 4"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Partner up in closed hold"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Over-hopping on hard surfaces; losing partner connection during tight rotations."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform side-to-side steps while seated, tapping feet on counts 1-3 and lifting the knee slightly on count 4. · For children: Hop-along circle game where partners freeze on the fourth count."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform side-to-side steps while seated, tapping feet on counts 1-3 and lifting the knee slightly on count 4.",
+      "For children: Hop-along circle game where partners freeze on the fourth count."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 95 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the side-close-side-hop pattern.",
+      "Originally created as a salon fashion during the Bohemian folk-dance boom, the schottische transitioned into a widespread folk tradition.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Schottische",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Schottische.",
+      "Level: intermediate. Difficulty of the dance overall: beginner.",
+      "Your instructor: Enthusiastic dance historian and partner dance instructor"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright closed partner stance",
+      "Closed ballroom position or joined hands at shoulder height",
+      "Controlled torso frame with slight elevation during hops"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.",
+      "Rhythm pattern: Dotted or steady eighth-note patterns with accented quarter-note bar endings.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 66 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Side-close-side-hop to the left (leader)",
+      "Step 2: Side-close-side-hop to the right (leader)"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Four hopping pivot steps turning clockwise as a couple",
+      "Chotis Madrileño pivot: Leader turns on his axis on a single tile while the follower circles him."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Over-hopping on hard surfaces; losing partner connection during tight rotations."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform side-to-side steps while seated, tapping feet on counts 1-3 and lifting the knee slightly on count 4. · For children: Hop-along circle game where partners freeze on the fourth count."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform side-to-side steps while seated, tapping feet on counts 1-3 and lifting the knee slightly on count 4.",
+      "For children: Hop-along circle game where partners freeze on the fourth count."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Couples moving counterclockwise around a room or rotating on a spot"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 95 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Schottische.",
+      "Composers of schottische music include Henry Marsh and Christian Helleman in Australia, Sep.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Schottische",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Schottische.",
+      "Level: advanced. Difficulty of the dance overall: beginner.",
+      "Your instructor: Enthusiastic dance historian and partner dance instructor"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright closed partner stance",
+      "Closed ballroom position or joined hands at shoulder height",
+      "Controlled torso frame with slight elevation during hops"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.",
+      "Rhythm pattern: Dotted or steady eighth-note patterns with accented quarter-note bar endings.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 66 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Side-close-side-hop to the right (leader)",
+      "Step 2: Four hopping pivot steps turning clockwise as a couple"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Chotis Madrileño pivot: Leader turns on his axis on a single tile while the follower circles him."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Over-hopping on hard surfaces; losing partner connection during tight rotations."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform side-to-side steps while seated, tapping feet on counts 1-3 and lifting the knee slightly on count 4. · For children: Hop-along circle game where partners freeze on the fourth count."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform side-to-side steps while seated, tapping feet on counts 1-3 and lifting the knee slightly on count 4.",
+      "For children: Hop-along circle game where partners freeze on the fourth count."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Couples moving counterclockwise around a room or rotating on a spot"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 95 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Schottische.",
+      "The schottische descends from Bohemian folk dances and shares structural traits with the polka and the German Hopser.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 95,
+  "meter": "2/4 or 4/4",
+  "rhythm_pattern": "Dotted or steady eighth-note patterns with accented quarter-note bar endings",
+  "instruments": [
+   "accordion",
+   "guitar",
+   "barrel organ",
+   "brass",
+   "woodwinds"
+  ],
+  "vocal_style": "Instrumental dance music, occasionally accompanied by social yelps or vocal calls",
+  "musical_form": "Four-bar symmetrical phrases arranged in repeating sections",
+  "mood": [
+   "bouncy",
+   "spirited",
+   "rhythmic",
+   "lively"
+  ],
+  "sound_description": "Binary dance music driven by regular accordion or brass accents, featuring clear four-bar phrasing with a polka-like pulse slightly relaxed in tempo.",
+  "listen_before_composing": [
+   "Madrid, Madrid, Madrid — Agustín Lara",
+   "Any Rags — Thomas S. Allen"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Schottische (Czechia). Meter 2/4 or 4/4. Tempo about 95 bpm. Rhythm pattern: Dotted or steady eighth-note patterns with accented quarter-note bar endings. Instruments: accordion, guitar, barrel organ, brass, woodwinds. Vocal style: Instrumental dance music, occasionally accompanied by social yelps or vocal calls. Form: Four-bar symmetrical phrases arranged in repeating sections. Mood: bouncy, spirited, rhythmic, lively. It should sound like this: Binary dance music driven by regular accordion or brass accents, featuring clear four-bar phrasing with a polka-like pulse slightly relaxed in tempo. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 66
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 95
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "wXeb9PiLS_I",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Ballroom performers in the Victorian era wore formal evening dresses and tailcoats. In traditional urban Madrid verbenas, women wear a silk mantón de Manila over their shoulders with a pañolón covering half their head, while men wear a vest, striped trousers, and a flat cap known as a parpusa. In Scottish ceilidhs, men wear pleated kilts that flare during the vigorous hopping turns. In the American West, dancers perform in country-western wear across promenade floors following dances like the Cotton-Eyed Joe.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3APareja_bailando_Chotis_en_Madrid_03.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Pareja_bailando_Chotis_en_Madrid_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Pareja_bailando_Chotis_en_Madrid_03.jpg/1280px-Pareja_bailando_Chotis_en_Madrid_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Javier Perez Montes / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APareja_bailando_Chotis_en_Madrid_03.jpg",
+    "description": "Couple dancing Schottische during the festivities of San Cayetano in Madrid (August 2017)."
+   }
+  ],
+  "footage": [
+   {
+    "title": "Country Dancing with Anita Williams: The Cowboy Schottische",
+    "url": "https://archive.org/details/country-dancing-with-anita-williams-the-cowboy-schottische-1993-dance-vhs",
+    "year": 1993,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Rocksteady Rondalla performs \"Chotis\" at Philippines Cultural Day 2019, University of Southern California Pacific Asia Museum",
+    "url": "https://archive.org/details/calauem_000806",
+    "year": 2019,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Streets of Madrid with organillos",
+   "Victorian ballroom sheet music",
+   "Traditional Manila shawls"
+  ],
+  "costume_notes": "Ballroom performers in the Victorian era wore formal evening dresses and tailcoats. In traditional urban Madrid verbenas, women wear a silk mantón de Manila over their shoulders with a pañolón covering half their head, while men wear a vest, striped trousers, and a flat cap known as a parpusa. In Scottish ceilidhs, men wear pleated kilts that flare during the vigorous hopping turns. In the American West, dancers perform in country-western wear across promenade floors following dances like the Cotton-Eyed Joe.",
+  "setting_notes": "Originally created as a salon fashion during the Bohemian folk-dance boom, the schottische transitioned into a widespread folk tradition. In Spain, it serves as the core dance of local street festivals in Madrid. In Brazil, it became an foundational social dance in the Sertão region under the name xote, underpinning popular forró gatherings. In Norway and Sweden, local variants such as reinlender and schottis form key elements of Scandinavian traditional social dancing.",
+  "map": {
+   "country": "Czechia",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "48 tutorial(s) of the ballroom-partner family studied",
+  "videos_studied": 48,
+  "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → full",
+   "repetitions per step: about 3"
+  ],
+  "cues": [
+   "side close side",
+   "slow slow quick quick",
+   "1 2 3",
+   "side step",
+   "side",
+   "1-2-3",
+   "side together side",
+   "triple step",
+   "heel heel ball ball flat",
+   "side together",
+   "gentlemen left lady right",
+   "step point step point"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "recap",
+   "music_practice"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "licensed images (3 needed)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Schottische",
+  "https://www.wikidata.org/wiki/Q329385",
+  "https://es.wikipedia.org/wiki/Chotis",
+  "https://fr.wikipedia.org/wiki/Scottish",
+  "https://pt.wikipedia.org/wiki/Chotiça",
+  "https://de.wikipedia.org/wiki/Schottisch_(Tanz)",
+  "https://archive.org/details/concertinahowtop00devi",
+  "https://archive.org/details/winnerstunesofwo00winn"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "e4614092f91dfaf1b0ae24603911e5b7737e0db20265c09755835f7c55ff9a90",
+ "hero_checked": "pass"
+}

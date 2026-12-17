@@ -1,0 +1,120 @@
+{
+ "slug": "jota-aragonesa",
+ "version": 4,
+ "fingerprint": "05de4d6a679140e9",
+ "asked_at": "2026-12-17T19:32:26Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Jota_(music)",
+   "kind": "encyclopedia",
+   "chars": 7408
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Jota_(música)",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Jota",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Jota_(música)",
+   "kind": "encyclopedia",
+   "chars": 7999
+  },
+  {
+   "url": "https://archive.org/details/birch_122up",
+   "kind": "book",
+   "chars": 4104
+  },
+  {
+   "url": "https://univ-sorbonne-nouvelle.hal.science/hal-02521354v1",
+   "kind": "study",
+   "chars": 1598,
+   "index": "hal",
+   "title": "Con el tono de… Canciones patrióticas y emoción liberal en la I Guerra carlista"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The jota is a genre of music and the associated dance known throughout Spain, most likely originating in either Aragon or the Valencian Community.",
+   "stands_on": "https://en.wikipedia.org/wiki/Jota_(music)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Aragonese jota dates back to the 18th century and reached its peak in the 19th century.",
+   "stands_on": "https://en.wikipedia.org/wiki/Jota_(music)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Jota_(música)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Su origen podría estar hacia finales del siglo XVIII, y tuvo su mayor esplendor durante el siglo XIX"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The jota typically uses a 3/4 rhythm, though some argue for 6/8.",
+   "stands_on": "https://en.wikipedia.org/wiki/Jota_(music)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Jota_(música)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Su ritmo suele ser compaseado en 3/4, aunque algunos autores sostienen que el 6/8 se adapta mejor a la estructura del ciclo coreográfico y estrófico."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was declared a representative manifestation of intangible cultural heritage in 2023.",
+   "stands_on": "https://es.wikipedia.org/wiki/Jota_(música)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 2,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Jota_(música)",
+   "quote": "La jota es una forma de danza y canto folclórico extendida por gran parte de España.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 1,
+  "eric": 0
+ }
+}

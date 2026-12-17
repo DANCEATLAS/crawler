@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-16T19:30:35Z",
- "qc_records_considered": 1797,
+ "updated_at": "2026-12-17T15:52:20Z",
+ "qc_records_considered": 1820,
  "gate_failures": [
   [
    "sections_filled",
@@ -8,23 +8,23 @@
   ],
   [
    "not_duplicate",
-   200
+   199
   ],
   [
    "banned_phrasing",
-   159
+   163
   ],
   [
    "citations",
-   105
+   110
   ],
   [
    "insight_concrete",
-   99
+   98
   ],
   [
    "profile_long_len",
-   89
+   88
   ],
   [
    "country",
@@ -32,11 +32,11 @@
   ],
   [
    "sources",
-   54
+   57
   ],
   [
    "sacred_handled",
-   37
+   36
   ],
   [
    "profile_len",
@@ -46,7 +46,7 @@
  "reasons": [
   [
    "sacred",
-   440
+   445
   ],
   [
    "not_a_dance",
@@ -58,27 +58,27 @@
   ],
   [
    "not_duplicate",
-   200
+   199
   ],
   [
    "banned_phrasing",
-   159
+   163
   ],
   [
    "citations",
-   105
+   110
   ],
   [
    "insight_concrete",
-   99
+   98
   ],
   [
    "doubts=1",
-   91
+   94
   ],
   [
    "profile_long_len",
-   89
+   88
   ],
   [
    "country",
@@ -92,11 +92,11 @@
   ],
   [
    "judge notes mention 'unsupported'",
-   21
+   20
   ],
   [
    "judge notes mention 'thin'",
-   17
+   18
   ],
   [
    "judge notes mention 'placeholder'",
@@ -104,53 +104,53 @@
   ],
   [
    "judge notes mention 'generic'",
-   7
+   6
   ],
   [
    "judge notes mention 'stereotyp'",
    3
   ],
   [
-   "doubt: Technique not described in sources.",
-   2
-  ],
-  [
    "judge notes mention 'inaccura'",
    2
   ],
   [
-   "doubt: The claim that the dance is a 'living tradition in Malaysia' is not explicitly supported by the provided evidence quote,",
+   "doubt: Technique not described in sources.",
+   2
+  ],
+  [
+   "doubt: Attributing the original composition of the traditional folk song Manang Biday to Florante Aguilar is historically inacc",
    1
   ],
   [
-   "doubt: The specific statistic of 20,000 members for the Hanayagi-ryu school is not supported by the available quote in the evid",
+   "doubt: P'aquchi is identified in archival and genealogical data repositories as a Bolivian dance tradition.",
    1
   ]
  ],
  "episode_gaps_top": [
   [
    "a verified recording to listen to",
-   1062
+   1093
   ],
   [
    "tempo (bpm)",
-   1009
+   1036
   ],
   [
    "licensed reference footage",
-   826
+   852
   ],
   [
    "licensed images (3 needed)",
-   815
+   841
   ],
   [
    "meter",
-   724
+   741
   ],
   [
    "two or more connections",
-   539
+   551
   ],
   [
    "what to avoid / common mistakes",
@@ -158,61 +158,61 @@
   ],
   [
    "notable figures",
-   289
+   296
   ],
   [
    "instruments",
-   282
+   287
   ],
   [
    "signature moves",
-   262
+   267
   ],
   [
    "the how-it-is-danced section",
-   252
+   258
   ],
   [
    "teaching steps written out",
-   252
+   256
   ]
  ],
  "avoid": [
   "fewer than four sections had real content — fill every section the sources allow; say 'not described in sources' only when they truly do not (243 pages in 30 days)",
-  "banned phrasing slipped in — no hype, no 'the sources say', no AI talk (159 pages in 30 days)",
-  "too few claims had an exact quote from a source — give 6 or more claims, each with its verbatim quote (105 pages in 30 days)",
-  "the insight line was vague — put a person, a place, a year or a number in it (99 pages in 30 days)",
-  "profile_long was too short — 600 to 1200 words of continuous prose from the sections (89 pages in 30 days)"
+  "banned phrasing slipped in — no hype, no 'the sources say', no AI talk (163 pages in 30 days)",
+  "too few claims had an exact quote from a source — give 6 or more claims, each with its verbatim quote (110 pages in 30 days)",
+  "the insight line was vague — put a person, a place, a year or a number in it (98 pages in 30 days)",
+  "profile_long was too short — 600 to 1200 words of continuous prose from the sections (88 pages in 30 days)"
  ],
  "help_most": [
   {
    "gap": "a verified recording to listen to",
-   "pages": 1062,
+   "pages": 1093,
    "what_helps": "a recording title the composer can verify in MusicBrainz (an album or single named in a source)"
   },
   {
    "gap": "tempo (bpm)",
-   "pages": 1009,
+   "pages": 1036,
    "what_helps": "a source that states the tempo — a teacher's page or a music reference, added via pipeline_state/sources_extra.json"
   },
   {
    "gap": "licensed reference footage",
-   "pages": 826,
+   "pages": 852,
    "what_helps": "a Commons video or an Internet Archive film naming the dance in its title"
   },
   {
    "gap": "licensed images (3 needed)",
-   "pages": 815,
+   "pages": 841,
    "what_helps": "a Wikimedia Commons category or file link in an editor note"
   },
   {
    "gap": "meter",
-   "pages": 724,
+   "pages": 741,
    "what_helps": "a source that states the time signature"
   },
   {
    "gap": "two or more connections",
-   "pages": 539,
+   "pages": 551,
    "what_helps": "sources that relate the dance to its relatives"
   }
  ]

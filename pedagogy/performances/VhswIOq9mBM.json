@@ -1,0 +1,70 @@
+{
+ "youtube_id": "VhswIOq9mBM",
+ "slug": "naleyo",
+ "dance": "Naleyo",
+ "kind": "performance",
+ "analysed_at": "2026-12-17T18:47:37Z",
+ "url": "https://www.youtube.com/watch?v=VhswIOq9mBM",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor stone-paved stage at night, decorated with Ugandan flags and drums",
+  "dancers": "group of mixed men and women in traditional attire",
+  "formation_and_space": "lines and semi-circles, moving in place and traveling across the space",
+  "posture": "upright torso with soft knees, bouncing into the beat",
+  "footwork": "fast, rhythmic stepping and stomping, lifting feet high in jumps and light hops",
+  "arms_and_hands": "arms held out, sometimes bent at elbows or holding sticks and microphones",
+  "hips_and_torso": "bouncing and swaying hips",
+  "partnering": "none",
+  "levels_jumps_turns": "frequent high vertical jumps and low crouching squats",
+  "costume_and_props": "red and yellow plaid skirts, bead necklaces, headbands, and wooden sticks",
+  "cannot_infer": "exact acoustic instrument details beyond drums and vocals; precise footwork details obscured by speed and low light",
+  "music_heard": {
+   "instruments": [
+    "drums"
+   ],
+   "vocals": "call and response",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 36,
+    "end_s": 42,
+    "what": "high vertical jumping with legs tucked"
+   },
+   {
+    "start_s": 149,
+    "end_s": 158,
+    "what": "group marching and stepping energetically with sticks raised"
+   },
+   {
+    "start_s": 226,
+    "end_s": 235,
+    "what": "synchronized side-to-side stomping in a line"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-17T19:00:40Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Karamojong traditional dance performance by the Ndere Troupe",
+    "why": "The video features the characteristic high vertical jumps and line formations associated with the Karamojong Naleyo dance performed by a professional troupe.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

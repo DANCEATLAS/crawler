@@ -261,7 +261,8 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "added": "2026-12-14",
-   "from": "COST_AND_CONTINUITY.md"
+   "from": "COST_AND_CONTINUITY.md",
+   "thrown_out": "2026-12-17"
   },
   {
    "id": "N1.m1",
@@ -285,7 +286,8 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "added": "2026-12-14",
-   "from": "COST_AND_CONTINUITY.md"
+   "from": "COST_AND_CONTINUITY.md",
+   "thrown_out": "2026-12-17"
   },
   {
    "id": "R1.m1",
@@ -307,7 +309,8 @@
     "proposed": "gemini-3.5-flash-lite",
     "confirmed": "gemini-3.1-flash-lite"
    },
-   "added": "2026-12-15"
+   "added": "2026-12-15",
+   "thrown_out": "2026-12-17"
   },
   {
    "id": "P2.m1",
@@ -318,7 +321,8 @@
     "proposed": "gemini-3.5-flash-lite",
     "confirmed": "gemini-3.1-flash-lite"
    },
-   "added": "2026-12-15"
+   "added": "2026-12-15",
+   "thrown_out": "2026-12-17"
   },
   {
    "id": "P2.m2",
@@ -329,7 +333,8 @@
     "proposed": "gemini-3.5-flash-lite",
     "confirmed": "gemini-3.1-flash-lite"
    },
-   "added": "2026-12-15"
+   "added": "2026-12-15",
+   "thrown_out": "2026-12-17"
   },
   {
    "id": "N16.m1",
@@ -341,7 +346,8 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "added": "2026-12-15",
-   "from": "EDITORIAL_LOG.md"
+   "from": "EDITORIAL_LOG.md",
+   "thrown_out": "2026-12-17"
   },
   {
    "id": "T6.m1",
@@ -397,7 +403,8 @@
     "proposed": "gemini-3.5-flash-lite",
     "confirmed": "gemini-3.1-flash-lite"
    },
-   "added": "2026-12-16"
+   "added": "2026-12-16",
+   "thrown_out": "2026-12-17"
   },
   {
    "id": "C10.m2",
@@ -2813,11 +2820,12 @@
    "proposed": 160,
    "refused": 53,
    "confirmed": 105,
-   "thrown_out_by_a_session": 7
+   "thrown_out_by_a_session": 14
   },
   "gemini-3.1-flash-lite": {
    "checked": 158,
-   "failed_the_control": 1
+   "failed_the_control": 1,
+   "proposed": 4
   }
  },
  "contract": "da_checklist_machine_v1",

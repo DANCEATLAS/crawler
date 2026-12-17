@@ -1,6 +1,6 @@
 # Hora (dance) — episode pack
 
-*Status: draft · built 2026-12-08 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to
 
@@ -147,6 +147,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid breaking grip in fast lines or pulling down on neighbors' shoulders.
 NARRATION: Teachers of this dance warn against: mixing up the irregular beats and directional changes
+NARRATION: Teachers of this dance warn against: nu încrucișați picioarele
+NARRATION: Teachers of this dance warn against: nu încrucișați brațele
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the arm-holding connections and tap foot sequence (three steps forward tap, one step back tap) while seated in a supportive circle. · For children: Create a spinning spiral game where the lead dancer winds the group into a snail shape and unwinds them without breaking hands.
 MUSIC: silence
@@ -219,6 +221,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid breaking grip in fast lines or pulling down on neighbors' shoulders.
 NARRATION: Teachers of this dance warn against: mixing up the irregular beats and directional changes
+NARRATION: Teachers of this dance warn against: nu încrucișați picioarele
+NARRATION: Teachers of this dance warn against: nu încrucișați brațele
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the arm-holding connections and tap foot sequence (three steps forward tap, one step back tap) while seated in a supportive circle. · For children: Create a spinning spiral game where the lead dancer winds the group into a snail shape and unwinds them without breaking hands.
 MUSIC: silence
@@ -292,6 +296,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid breaking grip in fast lines or pulling down on neighbors' shoulders.
 NARRATION: Teachers of this dance warn against: mixing up the irregular beats and directional changes
+NARRATION: Teachers of this dance warn against: nu încrucișați picioarele
+NARRATION: Teachers of this dance warn against: nu încrucișați brațele
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the arm-holding connections and tap foot sequence (three steps forward tap, one step back tap) while seated in a supportive circle. · For children: Create a spinning spiral game where the lead dancer winds the group into a snail shape and unwinds them without breaking hands.
 MUSIC: silence
@@ -337,10 +343,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4 and-5-6-7-8-9-10-11-12
-Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: one two three four and; five six seven eight; nine ten eleven twelve
-Common mistakes the studied teachers name: mixing up the irregular beats and directional changes
+Demonstration: views used by most teachers: back, front; tempo progression: slow → full
+Cues: one two three four and; five six seven eight; nine ten eleven twelve; stngul dreptul stngul apropii; dm drumul la brae; ridicai genunchii; alergm
+Common mistakes the studied teachers name: mixing up the irregular beats and directional changes; nu încrucișați picioarele; nu încrucișați brațele
 
 Sources (5): https://en.wikipedia.org/wiki/Hora_(dance); https://www.wikidata.org/wiki/Q653485; https://es.wikipedia.org/wiki/Hora_(baile); https://fr.wikipedia.org/wiki/Hora_(danse); https://de.wikipedia.org/wiki/Horo_(Tanz)

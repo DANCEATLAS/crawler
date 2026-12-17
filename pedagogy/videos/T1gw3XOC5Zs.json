@@ -168,7 +168,7 @@
  "attempts": 1,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-12-16T22:04:04Z",
+  "asked_at": "2026-12-17T18:39:40Z",
   "window": {
    "start_s": 36,
    "end_s": 516,
@@ -182,39 +182,85 @@
     "counting": "1-and-2-and-3-and-4-and-5-and-6-and-7-and-8-and",
     "steps": [
      {
+      "t": "1:07",
+      "name": "kick",
+      "counts": "1",
+      "feet": "weight on left, brush and kick right foot forward",
+      "body": ""
+     },
+     {
+      "t": "1:32",
+      "name": "weight change",
+      "counts": "2",
+      "feet": "place right foot back down with weight",
+      "body": ""
+     },
+     {
+      "t": "1:33",
+      "name": "step left",
+      "counts": "&",
+      "feet": "step in place on left",
+      "body": ""
+     },
+     {
+      "t": "1:35",
+      "name": "step right",
+      "counts": "3",
+      "feet": "step in place on right",
+      "body": ""
+     },
+     {
+      "t": "1:47",
+      "name": "left kick",
+      "counts": "4",
+      "feet": "brush and kick left foot forward",
+      "body": ""
+     }
+    ],
+    "pattern": "8-count basic starting with a kick on the right foot, then alternating steps and kicks.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-and-2-and-3-and-4-and-5-and-6-and-7-and-8-and",
+    "steps": [
+     {
       "t": "1:17",
       "name": "kick",
       "counts": "1",
       "feet": "right foot kicks forward, weight on left",
-      "body": "arms move up"
+      "body": "arms move up and down"
      },
      {
       "t": "1:18",
       "name": "step",
       "counts": "and",
       "feet": "right foot steps back, weight on right",
-      "body": "arms move down"
+      "body": "arms move up and down"
      },
      {
       "t": "1:19",
       "name": "step",
       "counts": "2",
       "feet": "left foot steps in place, weight on left",
-      "body": "arms move up"
+      "body": "arms move up and down"
      },
      {
       "t": "1:20",
       "name": "step",
       "counts": "and",
       "feet": "right foot steps in place, weight on right",
-      "body": "arms move down"
+      "body": "arms move up and down"
      }
     ],
-    "pattern": "The basic step is a 4-step sequence repeated twice to complete an 8-count pattern.",
-    "cannot_tell": "The video is filmed in a vertical format, which cuts off the teacher's head and feet at various points.",
+    "pattern": "The basic step is an 8-count pattern that repeats.",
+    "cannot_tell": "The video is in portrait mode, and the teacher's head is sometimes cut off.",
     "model": "gemini-3.1-flash-lite"
    }
   ],
-  "status": "one_reading"
+  "status": "differ",
+  "likeness": 0.67
  }
 }

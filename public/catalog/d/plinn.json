@@ -37,7 +37,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Pop_Plinn",
   "wikidata_qid": "Q3397878",
   "unesco": true,
-  "hero_video_youtube_id": "5JrqcsbHQ2c",
+  "hero_video_youtube_id": "lGqOKNqYHpg",
+  "video_stack": [
+   {
+    "youtube_id": "lGqOKNqYHpg",
+    "role": "hero",
+    "title": "Danse bretonne : Finale 2024 de la Dañs Plinn/Fañch chantée par Nanda et Iffig Troadec à Gourin",
+    "channel": "Tristan Gloaguen - Muzik-Dañs de Bretagne",
+    "hd": true
+   }
+  ],
   "image_significance": "The flat-footed Pays Fañch chain suite. A representative image shows folk dress and patterned partner or group figures — Brittany (Kreiz Breizh), France.",
   "tier": "content_ready",
   "_is_sacred": false,
@@ -61,13 +70,11 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-03T18:29:52Z",
-   "soft_fail": [
-    "camera_ok"
-   ]
+   "verdict": "pass",
+   "checked_at": "2026-12-17T17:40:18Z",
+   "soft_fail": []
   },
   "related_slugs": [
    "flamenco",
@@ -258,7 +265,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 7,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -266,44 +273,70 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
     "key": "signature_moves",
     "label": "two or more signature moves"
    },
    {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "formation": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "lGqOKNqYHpg",
+   "url": "https://www.youtube.com/watch?v=lGqOKNqYHpg",
+   "analysed_on": "2026-12-17",
+   "observation": {
+    "setting": "outdoor covered stage, public performance or competition",
+    "dancers": "large group of mixed men and women",
+    "formation_and_space": "large circle, moving counter-clockwise",
+    "posture": "upright torso, knees slightly bent, weight centered",
+    "footwork": "rhythmic stepping pattern, weight transfer on the beat, small hops",
+    "arms_and_hands": "arms linked with neighbors, held at waist level",
+    "hips_and_torso": "minimal movement, torso remains relatively still",
+    "partnering": "none, group dance in a circle",
+    "levels_jumps_turns": "small, low-level hops",
+    "costume_and_props": "casual clothing, some wearing numbered bibs",
+    "cannot_infer": "exact weight transfer and fast footwork details due to camera angle and distance",
+    "music_heard": {
+     "instruments": [
+      "accordion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "rhythmic, synchronized hopping and stepping in a circle with linked arms"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 7,
+  "gaps": 6,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/plinn.json"
  },
- "fingerprint": "8de00c1cf8b771cc",
- "updated": "2026-11-21"
+ "fingerprint": "5532e23b8c96822d",
+ "updated": "2026-12-17"
 }

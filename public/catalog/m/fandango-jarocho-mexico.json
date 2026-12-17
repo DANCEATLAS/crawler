@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 12,
-  "missing": 17
+  "one_witness": 13,
+  "missing": 16
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -80,6 +80,18 @@
   "where_the_steps_land": {
    "state": "one witness",
    "value": [
+    {
+     "step": "Paso 1 (Carretilla con variación / cepillado)",
+     "counts": "pa pa-pam pa-pam pa-pam",
+     "teacher": "Vive el Folklore",
+     "lesson": "ZwXSVfYiMzM"
+    },
+    {
+     "step": "Paso 2 (Máquinas)",
+     "counts": "pa pa-pam pa-pam pa-pam",
+     "teacher": "Vive el Folklore",
+     "lesson": "ZwXSVfYiMzM"
+    },
     {
      "step": "cepillo sencillo",
      "counts": "1-2-3",
@@ -184,7 +196,28 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "golpe",
+     "teachers": 1
+    },
+    {
+     "call": "máquinas",
+     "teachers": 1
+    },
+    {
+     "call": "pa pa pam",
+     "teachers": 1
+    },
+    {
+     "call": "remate",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -208,5 +241,5 @@
   "the_tradition_is_named": "Mexico, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }

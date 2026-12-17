@@ -5,8 +5,8 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 4,
-  "one_witness": 10,
+  "held": 5,
+  "one_witness": 9,
   "missing": 15
  },
  "a_first_piece_could_be_asked_for": false,
@@ -59,7 +59,7 @@
     "the teacher Edison Anchundia (Danza Patrimonial), in a filmed lesson"
    ],
    "count": 3,
-   "say_otherwise": 0
+   "say_otherwise": 1
   },
   "rhythm_cell": {
    "state": "missing"
@@ -68,8 +68,20 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
+    {
+     "step": "Paso base",
+     "counts": "1-2-3-4",
+     "teacher": "Henry Muñoz ",
+     "lesson": "P19DvNB4pCY"
+    },
+    {
+     "step": "Paso abierto",
+     "counts": "1-2-3-4",
+     "teacher": "Henry Muñoz ",
+     "lesson": "P19DvNB4pCY"
+    },
     {
      "step": "Marcha simple",
      "counts": "1-2-3",
@@ -93,22 +105,11 @@
      "counts": "1-2",
      "teacher": "Edison Anchundia (Danza Patrimonial)",
      "lesson": "p2Af4_KVWqI"
-    },
-    {
-     "step": "Triple bajo cruzado atrás",
-     "counts": "1-2-3",
-     "teacher": "Edison Anchundia (Danza Patrimonial)",
-     "lesson": "p2Af4_KVWqI"
-    },
-    {
-     "step": "Triple bajo cruzado delante",
-     "counts": "1-2-3",
-     "teacher": "Edison Anchundia (Danza Patrimonial)",
-     "lesson": "p2Af4_KVWqI"
     }
    ],
    "witnesses": [
-    "the teacher Edison Anchundia (Danza Patrimonial), in a filmed lesson"
+    "the teacher Edison Anchundia (Danza Patrimonial), in a filmed lesson",
+    "the teacher Henry Muñoz , in a filmed lesson"
    ]
   },
   "beat_grids": {
@@ -231,6 +232,18 @@
     {
      "call": "Pasos ligeros",
      "teachers": 1
+    },
+    {
+     "call": "pie derecho adelante",
+     "teachers": 1
+    },
+    {
+     "call": "pie derecho atrás",
+     "teachers": 1
+    },
+    {
+     "call": "punta",
+     "teachers": 1
     }
    ],
    "witnesses": [
@@ -259,5 +272,5 @@
   "the_tradition_is_named": "Ecuador and Colombia, South America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }

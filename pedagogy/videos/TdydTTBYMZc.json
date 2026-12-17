@@ -1,0 +1,133 @@
+{
+ "youtube_id": "TdydTTBYMZc",
+ "slug": "morris-dance",
+ "dance": "Morris dance",
+ "title": "Adderbury Tutorial - Morris Dance - John Sweeney",
+ "channel": "John Sweeney",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-17T18:22:14Z",
+ "url": "https://www.youtube.com/watch?v=TdydTTBYMZc",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher demonstrates Morris dance figures solo in a studio, speaking directly to the camera to explain counts, hand positions, and footwork. He methodically breaks down individual steps and coordinates upper body handkerchief or stick movements with lower body steps.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:01",
+    "segment": "intro",
+    "note": "Introduction to Adderbury Morris dance tradition and stick holding"
+   },
+   {
+    "t": "0:14",
+    "segment": "breakdown",
+    "note": "Breakdown of stepping with stick"
+   },
+   {
+    "t": "1:27",
+    "segment": "context",
+    "note": "Transition to hankie dances section"
+   },
+   {
+    "t": "1:33",
+    "segment": "breakdown",
+    "note": "Explanation and demonstration of hand movements with hankies"
+   },
+   {
+    "t": "2:14",
+    "segment": "context",
+    "note": "Explanation of Black Joke dance structure"
+   },
+   {
+    "t": "3:24",
+    "segment": "context",
+    "note": "Explanation of The Lollipop Man and The Bell dances"
+   }
+  ],
+  "counting_scheme": "right-left-right-hop / 1-2-3",
+  "cues": [
+   "right left right hop",
+   "feet together jump",
+   "go home"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "side",
+    "back"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "Don't anticipate the backward movement",
+   "Don't start coming back until you finished the second double step"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "stepping",
+    "counts": "right left right hop left right left hop",
+    "description": "Two double steps, two single steps, feet together jump"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear verbal breakdown of footwork combined with hand movements",
+    "Demonstration from multiple angles"
+   ],
+   "what_hinders": [
+    "Lacks music during early breakdowns",
+    "Fast transitions between different dance variations"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:04",
+    "text": "We dance this as a right foot tradition."
+   },
+   {
+    "t": "0:47",
+    "text": "To get a good start to all the moves, you need to hop on the anacrusis."
+   },
+   {
+    "t": "1:03",
+    "text": "A half gip looks like this. Don't anticipate the backward movement."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 15,
+    "end_s": 22,
+    "topic": "movement",
+    "observation": "Instructor demonstrates footwork pattern moving forward in studio",
+    "viewpoint": "front, unknown if mirrored",
+    "cannot_infer": "weight transfer",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 36,
+    "end_s": 45,
+    "topic": "movement",
+    "observation": "Instructor demonstrates walking forward and turning sideways",
+    "viewpoint": "side, unknown if mirrored",
+    "cannot_infer": "occlusion",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Systematic breakdown of traditional English Morris dances by separating hand props (stick vs. hankie) and specific tune structures (Black Joke, Lollipop Man)."
+ },
+ "attempts": 1
+}

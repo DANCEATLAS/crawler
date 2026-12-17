@@ -1,78 +1,85 @@
 {
  "youtube_id": "0l-IrUpWEUI",
- "slug": "swing-dance",
- "dance": "swing dance",
+ "slug": "swing",
+ "dance": "Swing",
  "title": "How To Swing Dance For Beginners (East Coast Swing)",
  "channel": "Passion4dancing",
- "viewer_ratio": 12.0,
- "analysed_at": "2026-11-08T17:28:16Z",
+ "viewer_ratio": 13.0,
+ "analysed_at": "2026-12-17T18:35:19Z",
  "url": "https://www.youtube.com/watch?v=0l-IrUpWEUI",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
  "status": "ok",
  "extraction": {
-  "teacher_style": "The lead instructor explains footwork step by step while his partner demonstrates alongside or with him. They use structured breakdowns followed by practice with music.",
+  "teacher_style": "The lead instructor explains steps clearly with a helpful partner demonstrating alongside him. They break down the counts and mechanics step-by-step for beginners.",
   "language": "English",
   "level": "beginner",
   "lesson_structure": [
    {
-    "t": "0:00",
+    "t": "0:14",
     "segment": "intro",
-    "note": "Introduction and overview of lesson format"
+    "note": "Introduction of the teachers and overview of East Coast Swing basics"
    },
    {
     "t": "0:42",
     "segment": "breakdown",
-    "note": "Breakdown of Swing Basic #1"
+    "note": "Breakdown of Swing Basic #1 solo steps"
    },
    {
     "t": "1:31",
     "segment": "count_in",
-    "note": "Counting scheme for basic steps"
+    "note": "Counting out the steps for Basic #1"
    },
    {
     "t": "2:18",
     "segment": "breakdown",
-    "note": "Breakdown of hold and connection"
+    "note": "Breakdown of Basic #1 in partner hold"
    },
    {
     "t": "3:57",
     "segment": "music_practice",
-    "note": "Practicing basic #1 to music"
+    "note": "Practicing Basic #1 to music in partner hold"
    },
    {
     "t": "4:28",
     "segment": "breakdown",
-    "note": "Breakdown of Swing Basic #2 turning the basic"
+    "note": "Breakdown of turning Basic #1"
    },
    {
     "t": "6:49",
     "segment": "music_practice",
-    "note": "Practicing turns to music"
+    "note": "Practicing the turn to music"
    },
    {
     "t": "7:19",
     "segment": "breakdown",
-    "note": "Breakdown of Swing Basic #3 closed to open hold"
+    "note": "Breakdown of going from closed hold to open hold"
    }
   ],
-  "counting_scheme": "rock-step / triple-step / triple-step",
+  "counting_scheme": "rock-step / triple step / triple step or 1-2-3-4-5-6",
   "cues": [
    "rock step",
-   "side close side",
    "triple step",
-   "rock, step, triple, step, triple, step"
+   "side close side"
   ],
   "metaphors": [],
   "demonstration": {
    "angles": [
     "front",
-    "back",
-    "side"
+    "back"
    ],
    "tempo_progression": [
     "slow",
     "full"
    ],
-   "repetitions_per_step": null
+   "repetitions_per_step": 3
   },
   "common_mistakes": [],
   "safety": [],
@@ -80,58 +87,61 @@
    {
     "name": "Swing Basic #1",
     "counts": "rock-step, triple-step, triple-step",
-    "description": "Basic rock step followed by two triple steps to either side."
+    "description": "Basic rock step followed by two triple steps moving side-to-side."
    },
    {
-    "name": "Swing Basic #2",
+    "name": "Turning Basic",
     "counts": "rock-step, triple-step, triple-step",
     "description": "Turning the basic step on the spot."
    },
    {
-    "name": "Swing Basic #3",
+    "name": "Closed Hold to Open Hold",
     "counts": "rock-step, triple-step, triple-step",
-    "description": "Transitioning from closed hold to open hold."
+    "description": "Transitioning from a closed partner frame to an open one-hand connection."
    }
   ],
   "absorbability": {
    "what_works": [
-    "Clear breakdown of footwork for leaders and followers separately",
-    "Demonstration from multiple angles"
+    "Clear verbal explanations paired with back and front demonstrations",
+    "Progressing from solo practice to partnered hold and then music"
    ],
-   "what_hinders": [
-    "None noted"
-   ]
+   "what_hinders": []
   },
   "quotes": [
    {
     "t": "0:43",
-    "text": "Now we're going to be teaching you the most basic step of the swing"
+    "text": "Now we're going to be teaching you the most basic step of the swing."
    },
    {
     "t": "1:31",
-    "text": "Now in terms of the counts, we're going to keep it very simple"
+    "text": "Now in terms of the counts, we're going to keep it very simple."
    },
    {
-    "t": "2:19",
-    "text": "So now let's do it together in couples"
-   },
-   {
-    "t": "4:29",
-    "text": "We're going to show you how you can turn this basic on one spot"
-   }
-  ]
- },
- "identity": {
-  "version": 2,
-  "asked_at": "2026-12-08T01:30:19Z",
-  "readings": [
-   {
-    "verdict": "this_dance",
-    "shows": "East Coast Swing dance instruction for beginners",
-    "why": "East Coast Swing is explicitly listed as a style within the swing dance category provided in the library description.",
-    "model": "gemini-3.1-flash-lite"
+    "t": "2:18",
+    "text": "So now let's do it together in couples."
    }
   ],
-  "verdict": "this_dance"
- }
+  "evidence_segments": [
+   {
+    "start_s": 43,
+    "end_s": 70,
+    "topic": "teaching",
+    "observation": "Teacher demonstrates solo footwork facing away from the camera.",
+    "viewpoint": "back, unknown if mirrored",
+    "cannot_infer": "partner connection details",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 218,
+    "end_s": 260,
+    "topic": "movement",
+    "observation": "Instructors demonstrate the frame and hold positions for partners.",
+    "viewpoint": "front, unknown if mirrored",
+    "cannot_infer": "exact pressure intensity",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Breaking down every pattern solo facing backward first, then turning around to demonstrate with a partner before adding music."
+ },
+ "attempts": 2
 }

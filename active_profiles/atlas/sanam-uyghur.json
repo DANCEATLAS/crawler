@@ -1,0 +1,139 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "Not derivable yet",
+        "duration_minutes": "Not derivable yet",
+        "game_version": "Not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "Not derivable yet",
+        "seated_version": "Not derivable yet",
+        "standing_version": "Not derivable yet",
+        "tempo_and_range": "Not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Movements of the elbows and fingers.",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "Dancers and singers are separated.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Characteristic neck slides.",
+          "name": "Neck movements"
+        },
+        {
+          "description": "Movements of the elbows, eyes, and fingers.",
+          "name": "Upper body gestures"
+        }
+      ],
+      "tempo_feel": "Improvisational, following the music's acceleration.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "naghra",
+        "sunay"
+      ],
+      "meter": "4/4 (four-beat rhythm)",
+      "mood_keywords": [
+        "festive",
+        "vivid",
+        "accelerating"
+      ],
+      "musical_form": "Suite of six to thirteen songs.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Moderate four-beat rhythm transitioning to a faster four-beat rhythm.",
+      "sound_description": "A suite of songs played by naghra-sunay bands that begins with a moderate four-beat rhythm and gradually increases in tempo.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "Dancers and singers are separated.",
+      "level_notes": "not described in sources",
+      "rhythm": "Four-beat rhythm, accelerating from moderate to fast."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "219b1076b51b3bfb70537692ddb32d038e0770e68ddb3189f13e84d369134e33",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture, what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific footwork patterns associated with regional Sanam variations? Evidence needed: Ethnographic field recordings or dance manuals from Xinjiang."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:sanam-uyghur",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Sanam",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "135df0bbdef7dc85",
+      "next_evidence": "Ethnographic field recordings or dance manuals from Xinjiang.",
+      "question": "What are the specific footwork patterns associated with regional Sanam variations?",
+      "source": "https://en.wikipedia.org/wiki/Sanam_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current sources only describe upper body movements, leaving the lower body technique undefined."
+    }
+  ],
+  "research_file": "research_results/sanam-uyghur.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "sanam-uyghur",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sanam_(dance)",
+    "https://www.wikidata.org/wiki/Q2797513"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

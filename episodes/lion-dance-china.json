@@ -1,0 +1,907 @@
+{
+ "slug": "lion-dance-china",
+ "name": "Lion Dance",
+ "pack_version": "e2",
+ "built_at": "2026-12-17T19:25:49Z",
+ "researched_at": "2026-12-17T16:35:08Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A focused martial arts master and seasoned lion head performer detailing structural mechanics and symbolic intent.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Lion Dance",
+   "Wu shi",
+   "Shi wu",
+   "Chinese lion dance",
+   "Nan shi"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Lion Dance",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Awakening the Auspicious Beast",
+     "This is Lion Dance. Recorded from the Tang dynasty (618–907 CE) and earlier."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (Bs0GuU0cUtw)",
+     "Title card: Lion Dance · China · Recorded from the Tang dynasty (618–907 CE) and earlier"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Dancers wearing masks to resemble beasts exist in Chinese historical records dating back to antiquity, including bear-skin masked exorcists in the Qin dynasty and animal mimes in the Han dynasty.",
+     "Because lions were not native to China, lions brought as gifts from Central Asia and Parthia inspired new theatrical forms.",
+     "Ethnomusicologist Laurence Picken noted that the Chinese word for lion, shi, likely derives from the Persian šer."
+    ],
+    "on_screen": [
+     "Map: China · East Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Lion dances are performed to bring good luck, prosperity, and joy while driving away evil spirits.",
+     "Major occasions include Lunar New Year festivities, temple parades, business grand openings, and wedding ceremonies.",
+     "A signature ceremonial act is 'choy chang' ('plucking the greens'), in which the lion 'eats' lettuce hanging outside shops to claim a red envelope of monetary reward.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Shinoro Lion Dance 2015.webm (https://upload.wikimedia.org/wikipedia/commons/5/56/Shinoro_Lion_Dance_2015.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is performed by one or two dancers acting as the lion.",
+     "In two-person lions, one dancer manipulates the head, mouth, ears, and eyes using interior strings and handles, while the second dancer stoops to form the back and tail.",
+     "Fundamental stances and movements are derived from traditional Chinese martial arts, requiring strong leg stability, explosive jumping, and precise coordination between head and tail performers.",
+     "Watch for Choy Chang."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (Bs0GuU0cUtw)",
+     "Captions name each signature move as it appears",
+     "Formation: Linear paths, circular probing, and vertical climbing on stool towers or elevated metal posts"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The dance is driven by a loud percussion ensemble.",
+     "Central to the musical accompaniment is a large Chinese barrel drum (shigu), played with wooden beaters, accompanied by heavy brass cymbals and gongs.",
+     "Listen for the Shigu (Chinese barrel drum), Luogu (cymbals), Gong.",
+     "The pulse is 4/4 at about 110 beats a minute.",
+     "A resonant, driving soundscape created by heavy wooden drumstick strikes on a tight hide drumhead, accompanied by sharp brass cymbal crashes and booming gong accents."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Syncopated accent patterns led by drum rolls, gong strikes, and rhythmic cymbal clashes"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Southern lion heads are traditionally crafted from papier-mâché over a bamboo frame, decorated with fur, painted patterns, pop-up eyes, moving ears, and a central horn.",
+     "Northern lion costumes feature golden wooden heads with long shaggy red, orange, and yellow fur.",
+     "Performances take place in public streets, outdoor plazas, performance stages, or atop tiered wooden stools and elevated poles (jongs)."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Tang dynasty poet Bai Juyi documented foreign hu lion dancers in his poem Western Liang Arts.",
+     "In the late 19th and early 20th centuries, Feng Gengzhang of Heshan County, Guangdong, established the Hok San style by designing lion movements inspired by cats and introducing specialized drum patterns.",
+     "The tradition branches into Northern (Bei Shi) and Southern (Nan Shi) forms.",
+     "Historically passed down within imperial courts, Buddhist temples, and Southern Chinese martial arts schools (kung fu kwoons)."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Lion Dance is sibling of Dragon Dance: Also performed during Lunar New Year, but uses a multi-person pole-held structure instead of a two-person costume.",
+     "Lion Dance is variant of Shishi-mai: Japanese adaptation introduced via China and Korea as early as the 8th century."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Establish deep martial arts horse stance (Ma Bu) for structural balance",
+     "Head dancer manipulates interior pull-strings to control eye winks and ear twitches",
+     "Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how two dancers combine martial strength, percussion, and intricate puppetry to bring China's ancient lion dance to life.",
+     "Sources: 7 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master footwork rhythm and interior head control mechanics",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master footwork rhythm and interior head control mechanics.",
+      "Level: Beginner. Difficulty of the dance overall: advanced.",
+      "Your instructor: A focused martial arts master and seasoned lion head performer detailing structural mechanics and symbolic intent."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Low, grounded stance with bent knees derived from traditional Chinese martial arts horse stances",
+      "Head dancer holds weight of frame overhead while pulling control cords for eyes, mouth, and ears",
+      "Tail dancer maintains bent spine, transferring weight to support head dancer during high lifts"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Syncopated accent patterns led by drum rolls, gong strikes, and rhythmic cymbal clashes.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 77 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Establish deep martial arts horse stance (Ma Bu) for structural balance",
+      "Step 2: Head dancer manipulates interior pull-strings to control eye winks and ear twitches",
+      "Drill: Practice horse stance holding weight overhead"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Tail dancer bends forward at hips, gripping the head dancer's waist belt",
+      "Step 4: Coordinate forward steps in rhythm with the main barrel drum beat",
+      "Drill: Operate eye and ear cord pulls in time with simple drumbeats"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid breaking synchronization between head and tail, or dropping structural alignment during lifts."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 110 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master footwork rhythm and interior head control mechanics.",
+      "Lion dances are performed to bring good luck, prosperity, and joy while driving away evil spirits.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Lion Dance",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Lion Dance.",
+      "Level: intermediate. Difficulty of the dance overall: advanced.",
+      "Your instructor: A focused martial arts master and seasoned lion head performer detailing structural mechanics and symbolic intent."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Low, grounded stance with bent knees derived from traditional Chinese martial arts horse stances",
+      "Head dancer holds weight of frame overhead while pulling control cords for eyes, mouth, and ears",
+      "Tail dancer maintains bent spine, transferring weight to support head dancer during high lifts"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Syncopated accent patterns led by drum rolls, gong strikes, and rhythmic cymbal clashes.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 77 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Perform the 'choy chang' routine: approach target lettuce, inspect cautiously, consume, and bow"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Choy Chang: The lion approaches hanging lettuce, inspects it with feline curiosity, swallows it, and spits the leaves for good luck."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid breaking synchronization between head and tail, or dropping structural alignment during lifts."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Linear paths, circular probing, and vertical climbing on stool towers or elevated metal posts"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 110 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Lion Dance.",
+      "Tang dynasty poet Bai Juyi documented foreign hu lion dancers in his poem Western Liang Arts.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Lion Dance",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Lion Dance.",
+      "Level: advanced. Difficulty of the dance overall: advanced.",
+      "Your instructor: A focused martial arts master and seasoned lion head performer detailing structural mechanics and symbolic intent."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Low, grounded stance with bent knees derived from traditional Chinese martial arts horse stances",
+      "Head dancer holds weight of frame overhead while pulling control cords for eyes, mouth, and ears",
+      "Tail dancer maintains bent spine, transferring weight to support head dancer during high lifts"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Syncopated accent patterns led by drum rolls, gong strikes, and rhythmic cymbal clashes.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 77 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Coordinate forward steps in rhythm with the main barrel drum beat",
+      "Step 2: Perform the 'choy chang' routine: approach target lettuce, inspect cautiously, consume, and bow"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Choy Chang: The lion approaches hanging lettuce, inspects it with feline curiosity, swallows it, and spits the leaves for good luck."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid breaking synchronization between head and tail, or dropping structural alignment during lifts."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Linear paths, circular probing, and vertical climbing on stool towers or elevated metal posts"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 110 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Lion Dance.",
+      "Historically passed down within imperial courts, Buddhist temples, and Southern Chinese martial arts schools (kung fu kwoons).",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 110,
+  "meter": "4/4",
+  "rhythm_pattern": "Syncopated accent patterns led by drum rolls, gong strikes, and rhythmic cymbal clashes",
+  "instruments": [
+   "Shigu (Chinese barrel drum)",
+   "Luogu (cymbals)",
+   "Gong"
+  ],
+  "vocal_style": "Instrumental accompaniment; historical court versions included large vocal choruses.",
+  "musical_form": "Sectional and cue-driven, changing rhythm and tempo according to the lion's narrative actions.",
+  "mood": [
+   "festive",
+   "energetic",
+   "auspicious",
+   "dramatic",
+   "percussive"
+  ],
+  "sound_description": "A resonant, driving soundscape created by heavy wooden drumstick strikes on a tight hide drumhead, accompanied by sharp brass cymbal crashes and booming gong accents.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Lion Dance (China). Meter 4/4. Tempo about 110 bpm. Rhythm pattern: Syncopated accent patterns led by drum rolls, gong strikes, and rhythmic cymbal clashes. Instruments: Shigu (Chinese barrel drum), Luogu (cymbals), Gong. Vocal style: Instrumental accompaniment; historical court versions included large vocal choruses.. Form: Sectional and cue-driven, changing rhythm and tempo according to the lion's narrative actions.. Mood: festive, energetic, auspicious, dramatic, percussive. It should sound like this: A resonant, driving soundscape created by heavy wooden drumstick strikes on a tight hide drumhead, accompanied by sharp brass cymbal crashes and booming gong accents. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 77
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 110
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "Bs0GuU0cUtw",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Southern lion heads are traditionally crafted from papier-mâché over a bamboo frame, decorated with fur, painted patterns, pop-up eyes, moving ears, and a central horn. Northern lion costumes feature golden wooden heads with long shaggy red, orange, and yellow fur. Performances take place in public streets, outdoor plazas, performance stages, or atop tiered wooden stools and elevated poles (jongs).",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AKorean_dance-Bukcheong_Saja_Noreum-01.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AKorean_mask_dance-Eunyul_talchum-07.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AHasedera_monzenmachi_Sakurai_Nara_pref_Japan06bs.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Korean_dance-Bukcheong_Saja_Noreum-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Korean_dance-Bukcheong_Saja_Noreum-01.jpg/1280px-Korean_dance-Bukcheong_Saja_Noreum-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "hojusaram / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKorean_dance-Bukcheong_Saja_Noreum-01.jpg",
+    "description": "Bukcheong Saja Noreum (Lion mask play of Bukcheong) performed for Hi! Seoul Festival in May 2008."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Korean_mask_dance-Eunyul_talchum-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Korean_mask_dance-Eunyul_talchum-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "by lismith28 at Flickr / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKorean_mask_dance-Eunyul_talchum-07.jpg",
+    "description": "Eunyul talchum, a Korean mask dance originated in Eunyul, Hwanghae Province, now North Korea"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Hasedera_monzenmachi_Sakurai_Nara_pref_Japan06bs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Hasedera_monzenmachi_Sakurai_Nara_pref_Japan06bs.jpg/1280px-Hasedera_monzenmachi_Sakurai_Nara_pref_Japan06bs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "663highland / Wikimedia Commons / CC BY 2.5",
+    "license": "CC BY 2.5",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHasedera_monzenmachi_Sakurai_Nara_pref_Japan06bs.jpg",
+    "description": "at the temple town of Hase-dera in Sakurai, Nara prefecture, Japan"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Barong%2C_Batubulan_Village%2C_Bali_1601.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Barong%2C_Batubulan_Village%2C_Bali_1601.jpg/1280px-Barong%2C_Batubulan_Village%2C_Bali_1601.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Michael Gunther / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABarong%2C_Batubulan_Village%2C_Bali_1601.jpg",
+    "description": "The Barong makes its first appearance, posing on the steps that lead down to the stage."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Lion_dance2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Lion_dance2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Gap chuen / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALion_dance2015.jpg",
+    "description": "Lion dance"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Hok_San_Association_Singapore_-_Lion_Dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Hok_San_Association_Singapore_-_Lion_Dance.jpg/1280px-Hok_San_Association_Singapore_-_Lion_Dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Jnzl's Public Domain Photos / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHok_San_Association_Singapore_-_Lion_Dance.jpg",
+    "description": "Lion Dance at Hok San Association in Singapore"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/ChinNewYr-dragon2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/69/ChinNewYr-dragon2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Buchanan-Hermit (talk) (Uploads). / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChinNewYr-dragon2.jpg",
+    "description": "Chinese New Year's celebrations in Richmond, British Columbia, Canada (a suburb of Vancouver). Taken February 5th, 2006 by me (Buchanan-Hermit|)."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/2018_Asian_Games_opening_ceremony_22_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/16/2018_Asian_Games_opening_ceremony_22_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Amir Hosseini / Wikimedia Commons / CC BY 4.0",
+    "license": "CC BY 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A2018_Asian_Games_opening_ceremony_22_%28cropped%29.jpg",
+    "description": "2018 Asian Games opening ceremony"
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Shinoro Lion Dance 2015.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Shinoro_Lion_Dance_2015.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 3.0",
+    "attribution": "禁樹なずな / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Okadama Lion Dance 2015.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Okadama_Lion_Dance_2015.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 3.0",
+    "attribution": "禁樹なずな / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Lion dance in Shikina-en.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Lion_dance_in_Shikina-en.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Martinbayo / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Shishimai - Japanese Lion Dance - Hachijoji matsuri - 2015 8 8.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Shishimai_-_Japanese_Lion_Dance_-_Hachijoji_matsuri_-_2015_8_8.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Nesnad / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Shioyamachi Shishimai performed in the 61st Jumangoku festival.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Shioyamachi_Shishimai_performed_in_the_61st_Jumangoku_festival.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "大黒敬一郎 / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Lion Dance 2025.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Lion_Dance_2025.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 4.0",
+    "attribution": "FeaturingDallas / Wikimedia Commons / CC BY 4.0"
+   },
+   {
+    "title": "[Chinese Lion Dance: Marysville, California]",
+    "url": "https://archive.org/details/ChineseL1925",
+    "year": 1925,
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Vibrant papier-mâché head with popping eyes and glowing mirror",
+   "Synchronized leg work beneath colorful silk fur tail",
+   "Red envelopes (lai see) suspended with lettuce leaves"
+  ],
+  "costume_notes": "Southern lion heads are traditionally crafted from papier-mâché over a bamboo frame, decorated with fur, painted patterns, pop-up eyes, moving ears, and a central horn. Northern lion costumes feature golden wooden heads with long shaggy red, orange, and yellow fur. Performances take place in public streets, outdoor plazas, performance stages, or atop tiered wooden stools and elevated poles (jongs).",
+  "setting_notes": "Lion dances are performed to bring good luck, prosperity, and joy while driving away evil spirits. Major occasions include Lunar New Year festivities, temple parades, business grand openings, and wedding ceremonies. A signature ceremonial act is 'choy chang' ('plucking the greens'), in which the lion 'eats' lettuce hanging outside shops to claim a red envelope of monetary reward.",
+  "map": {
+   "country": "China",
+   "region": "East Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "95 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 95,
+  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "deong-ttakki-deongtta-eolssu",
+   "satu dua tiga empat",
+   "uno dos",
+   "one two three",
+   "1-2-3-4",
+   "call out strongly to your boys",
+   "count four times slap",
+   "show your muscles eyeball your foe",
+   "dhalangu thakadhi thakatha thikithathom",
+   "thakka dhimmi thakka jonnu",
+   "keep those shoulders down"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Lion_dance",
+  "https://www.wikidata.org/wiki/Q713866",
+  "https://es.wikipedia.org/wiki/Danza_del_león",
+  "https://fr.wikipedia.org/wiki/Danse_du_lion",
+  "https://pt.wikipedia.org/wiki/Dança_do_leão",
+  "https://de.wikipedia.org/wiki/Löwentanz",
+  "https://archive.org/details/chinesepapercutscatalogue"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "48be8dad2c8061d0222a788bb8c1b73986dae5a2e675e5f2540c8abe082d5478",
+ "hero_checked": "pass"
+}

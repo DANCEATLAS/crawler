@@ -1,6 +1,6 @@
 # Shim Sham — episode pack
 
-*Status: draft · built 2026-12-16 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); two or more connections
 
@@ -136,9 +136,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: making steps too big instead of using rhythm
-NARRATION: Teachers of this dance warn against: being too upright during stomp-off instead of using body movement
-NARRATION: Teachers of this dance warn against: making the kick too big instead of letting the movement do the work
+NARRATION: Teachers of this dance warn against: making steps too big
+NARRATION: Teachers of this dance warn against: being too upright
+NARRATION: Teachers of this dance warn against: doing a full foot stomp instead of a toe stomp
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -209,9 +209,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: making steps too big instead of using rhythm
-NARRATION: Teachers of this dance warn against: being too upright during stomp-off instead of using body movement
-NARRATION: Teachers of this dance warn against: making the kick too big instead of letting the movement do the work
+NARRATION: Teachers of this dance warn against: making steps too big
+NARRATION: Teachers of this dance warn against: being too upright
+NARRATION: Teachers of this dance warn against: doing a full foot stomp instead of a toe stomp
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -279,9 +279,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: making steps too big instead of using rhythm
-NARRATION: Teachers of this dance warn against: being too upright during stomp-off instead of using body movement
-NARRATION: Teachers of this dance warn against: making the kick too big instead of letting the movement do the work
+NARRATION: Teachers of this dance warn against: making steps too big
+NARRATION: Teachers of this dance warn against: being too upright
+NARRATION: Teachers of this dance warn against: doing a full foot stomp instead of a toe stomp
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -327,8 +327,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 5-6-7-8
-Demonstration: views used by most teachers: back, front; tempo progression: slow → full; repetitions per step: about 3
-Cues: 5-6-7-8-hold; lets build it up; now put them together; left foot; right foot; step; touch; stomp off; push; stomp spank step; stomp spank ball change; step heel step heel step
-Common mistakes the studied teachers name: making steps too big instead of using rhythm; being too upright during stomp-off instead of using body movement; making the kick too big instead of letting the movement do the work; doing a full foot stomp instead of a toe stomp
+Demonstration: views used by most teachers: back, front, mirror; tempo progression: slow → full; repetitions per step: about 3
+Cues: 5-6-7-8; keep going; and stop; left foot; right foot; step; touch; stomp off; push; stomp spank step; stomp spank ball change; step heel step heel step
+Common mistakes the studied teachers name: making steps too big; being too upright; doing a full foot stomp instead of a toe stomp
 
 Sources (4): https://en.wikipedia.org/wiki/Shim_Sham; https://www.wikidata.org/wiki/Q1428390; https://pt.wikipedia.org/wiki/Shim_Sham_Shimmy; https://de.wikipedia.org/wiki/Shim_Sham

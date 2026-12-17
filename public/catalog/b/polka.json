@@ -31,29 +31,56 @@
     "name": "Basic Polka Step",
     "counts": "1 2 3",
     "from_lesson": "fYm-N2qiV_Q"
+   },
+   {
+    "name": "Triple Step",
+    "counts": "1-and-2",
+    "from_lesson": "fzh4oZiO_sg"
    }
   ],
   "avoid": "Avoid large, sweeping steps; the polka requires compact, precise footwork to maintain speed and avoid colliding with other couples."
  },
  "teach": {
-  "what_goes_wrong": [],
+  "what_goes_wrong": [
+   "Zigzagging instead of staying in a straight line",
+   "Blurring the lines of which triple has the turn"
+  ],
   "what_teachers_say": [
    "right foot left foot right foot",
-   "1 2 3"
+   "1 2 3",
+   "Triple step",
+   "Start and finish"
   ],
   "pictures_teachers_use": [
-   "the polka is an exercise"
+   "the polka is an exercise",
+   "Walking a tightrope with polka"
   ],
   "care": [],
   "from": "the lessons studied for this dance, as a machine read them"
  },
  "show": [
   {
+   "what": "demo",
+   "youtube_id": "fzh4oZiO_sg",
+   "start": 14,
+   "end": 31,
+   "note": "Demonstration of country polka dancing",
+   "from": "the lesson study"
+  },
+  {
    "what": "breakdown",
    "youtube_id": "fYm-N2qiV_Q",
    "start": 24,
    "end": 41,
    "note": "demonstrates basic footwork solo",
+   "from": "the lesson study"
+  },
+  {
+   "what": "slow",
+   "youtube_id": "fzh4oZiO_sg",
+   "start": 350,
+   "end": 390,
+   "note": "Close-up footwork breakdown for turns and triples",
    "from": "the lesson study"
   },
   {
@@ -74,9 +101,24 @@
     "youtube_id": "fYm-N2qiV_Q",
     "title": "POLKA Dancing Lesson - American Style Part 1",
     "level": "beginner",
+    "published": "2021-09-27",
+    "minutes": 4,
     "counting": "1-2-3",
     "works": "breaking down solo footwork before partnering",
-    "hinders": "none noted"
+    "hinders": "none noted",
+    "learners": {
+     "comments_read": 51,
+     "say_they_are_stuck": 0,
+     "say_it_fell_into_place": 1
+    }
+   },
+   {
+    "youtube_id": "fzh4oZiO_sg",
+    "title": "Polka Dance Basic Steps - COUNTRY POLKA DANCING BEGINNER",
+    "level": "beginner",
+    "counting": "1-and-2 / 3-and-4 / triple-1 / triple-2",
+    "works": "Breaking down turns into specific triples (turns on the first, recovers on the second)",
+    "hinders": "Frequent conversational tangents can dilute the technical focus"
    }
   ]
  },
@@ -207,9 +249,10 @@
  },
  "next": {
   "entry": {
-   "score": 37,
+   "score": 52,
    "because": [
     "its profile says of its difficulty: intermediate",
+    "a lesson was found",
     "its steps are on record with counts",
     "its page holds everything on the starting line"
    ],
@@ -279,8 +322,8 @@
    "oldest_since": "2026-12-02"
   },
   "lesson": {
-   "held": 0,
-   "oldest_since": null
+   "held": 1,
+   "oldest_since": "2026-12-17"
   },
   "picture": {
    "held": 6,
@@ -293,5 +336,5 @@
   "clock_started": "2026-12-02"
  },
  "more": "d/polka.json",
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }

@@ -31,6 +31,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Zaramo_(dance)",
   "wikidata_qid": "Q8066598",
   "unesco": false,
+  "hero_video_youtube_id": "ysiwnw_Pu90",
+  "video_stack": [
+   {
+    "youtube_id": "ysiwnw_Pu90",
+    "role": "hero",
+    "title": "Λάσκα - Ζάραμο | Laska - Zaramo | ΡΙΖΕΣ ΦΕΣΤ 2025",
+    "channel": "Λάσκα / Laska ",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -44,6 +54,12 @@
   "profile_long": "Zaramo is a traditional shoulder-hold dance practiced in North Macedonia and the Florina region of Macedonia, Greece. It is a communal dance that relies on the physical connection of dancers holding each other by the shoulders, creating a unified line or circle. The movement is defined by a specific, rhythmic progression that begins with a step toward the center on the left foot, accompanied by a drag of the right foot. This initial movement sets the pace for the rest of the sequence. Following the drag, the dancers perform a lift. The execution of this lift is gender-specific: men bring the right knee forward into a distinct lift, while women perform a more subtle variation, lifting the right leg only slightly off the ground. After the lift, the dancers execute a step-behind-step figure, which moves the line in the established direction of the dance. In North Macedonia and its diaspora communities, the dance holds a specific relationship with Teshkoto. When the line consists only of men, Zaramo may evolve into this more difficult, technically demanding dance. In the Florina region, the dance often functions as a prelude to other styles. It frequently segues directly into an up-tempo dance known as Hasapiko. In this transition, the movement shifts from the steady, rhythmic steps of Zaramo to the intricate, syncopated hops and steps of Hasapiko, which are performed almost in place. Because the sources are thin, many aspects of the dance remain undocumented. There is no information regarding the specific musical instruments used, the traditional costumes worn, or the specific occasions—beyond general popularity—that trigger the performance of the dance. Furthermore, the specific tempo, meter, and rhythmic patterns are not described in sources. The dance is considered a living tradition, as it is practiced today in North Macedonia and the Florina region, though its full cultural context and historical development are not described in sources.",
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-17T17:46:39Z",
+   "soft_fail": []
+  },
   "tutorials": [
    {
     "youtube_id": "o034qLnYwVI",
@@ -223,28 +239,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 13,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    },
    {
     "key": "picture",
@@ -253,7 +253,9 @@
   ],
   "via": {
    "footwork_counts": "lesson",
+   "arms": "performance",
    "rhythm": "lesson",
+   "sound": "performance",
    "study_video": "lesson"
   }
  },
@@ -370,15 +372,58 @@
    }
   }
  ],
+ "performances": [
+  {
+   "youtube_id": "ysiwnw_Pu90",
+   "url": "https://www.youtube.com/watch?v=ysiwnw_Pu90",
+   "analysed_on": "2026-12-17",
+   "observation": {
+    "setting": "outdoor evening stage performance with a large crowd gathered around in circles",
+    "dancers": "large group of mixed men and women in the audience area",
+    "formation_and_space": "multiple concentric circles and lines holding hands, traveling in circular paths",
+    "posture": "upright torso, relaxed knees, weight shifting side-to-side",
+    "footwork": "stepping side to side, crossing feet, cannot see precise weight transfer due to crowd density and low light",
+    "arms_and_hands": "arms extended and joined with neighboring dancers at shoulder or arm height",
+    "hips_and_torso": "minimal torso movement, natural sway with steps",
+    "partnering": "group circle hold with adjacent dancers",
+    "levels_jumps_turns": "upright level, no jumps, rotational movement along the circle path",
+    "costume_and_props": "casual modern everyday clothing worn by dancers",
+    "cannot_infer": "exact footwork details, precise weight transfer, and intricate leg movements are occluded by darkness and crowd density",
+    "music_heard": {
+     "instruments": [
+      "clarinet",
+      "violin",
+      "electric guitar",
+      "drums"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 236,
+      "end_s": 242,
+      "what": "dancers holding hands in a large circle sway and step together to the rhythm"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 11,
+  "gaps": 10,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/zaramo.json"
  },
- "fingerprint": "c8e5872739e8dba6",
- "updated": "2026-12-11"
+ "fingerprint": "80d81b2cdc3fd6c0",
+ "updated": "2026-12-17"
 }

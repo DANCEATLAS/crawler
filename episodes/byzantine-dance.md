@@ -1,6 +1,6 @@
 # Byzantine dance — episode pack
 
-*Status: draft · built 2026-12-16 · judge 8.95 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 8.95 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the how-it-is-danced section
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Dancing Through Byzantium: From Sacred Circles to Imperial Courts
 NARRATION: This is Byzantine dance. 4th to 15th century.
-ON SCREEN: Hero video, first 10 seconds (IxGLXtAWREQ)
+ON SCREEN: Hero video, first 10 seconds (4CNqlbzmJBQ)
 ON SCREEN: Title card: Byzantine dance · Byzantine Empire (centered in Constantinople) · 4th to 15th century
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Circle formation, Hand wave, Kerchief or cymbal play.
-ON SCREEN: Hero video full screen, 30–45 s (IxGLXtAWREQ)
+ON SCREEN: Hero video full screen, 30–45 s (4CNqlbzmJBQ)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Circle or procession, men and women separated, maintaining formation throughout
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -305,7 +305,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'IxGLXtAWREQ', 'checked_by_vision_model': False, 'title': 'Singapore Youth Festival Arts Presentation 2021 - Byzantine Dances(Concert Band B)'}
+Hero video: {'youtube_id': '4CNqlbzmJBQ', 'checked_by_vision_model': False, 'title': 'Byzantine Dances'}
 Images: 1 licensed — Wikimedia Commons / Public domain (Public domain)
 Footage: MISSING
 Motifs: Long flowing sleeves waving, Colorful court garments with gold bands, Kerchiefs and cymbals in dancers’ hands, Ancient frescoes and manuscript illustrations, Musical instruments like lyres and flutes
@@ -315,9 +315,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 364 tutorial(s) of the folk-circle family studied · videos studied: 364
+Source: 383 tutorial(s) of the folk-circle family studied · videos studied: 383
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; 1 2 3 4 5 6; step kick step kick; hop back; un dos tres; let's go; putar; adentro
+Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; remate; step kick step kick; hop back; golpe; 1 2 3 4 5 6; let's go; putar
 
 Sources (4): https://en.wikipedia.org/wiki/Byzantine_dance; https://www.wikidata.org/wiki/Q3556796; https://pt.wikipedia.org/wiki/Dança_bizantina; https://it.wikipedia.org/wiki/Danza_bizantina

@@ -201,6 +201,19 @@
    "checked_at": "2026-11-01T17:53:08Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "mINwlMSJhB0",
+    "title": "Cotswold Morris Dance Basics Tutorial - John Sweeney",
+    "channel": "John Sweeney",
+    "level": "beginner",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "beni-ngoma",
    "sword-dance",
@@ -589,6 +602,105 @@
  },
  "lessons": [
   {
+   "youtube_id": "TdydTTBYMZc",
+   "url": "https://www.youtube.com/watch?v=TdydTTBYMZc",
+   "title": "Adderbury Tutorial - Morris Dance - John Sweeney",
+   "channel": "John Sweeney",
+   "analysed_on": "2026-12-17",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "right-left-right-hop / 1-2-3",
+   "parts": [
+    {
+     "t": "0:01",
+     "seconds": 1,
+     "segment": "intro",
+     "note": "Introduction to Adderbury Morris dance tradition and stick holding"
+    },
+    {
+     "t": "0:14",
+     "seconds": 14,
+     "segment": "breakdown",
+     "note": "Breakdown of stepping with stick"
+    },
+    {
+     "t": "1:27",
+     "seconds": 87,
+     "segment": "context",
+     "note": "Transition to hankie dances section"
+    },
+    {
+     "t": "1:33",
+     "seconds": 93,
+     "segment": "breakdown",
+     "note": "Explanation and demonstration of hand movements with hankies"
+    },
+    {
+     "t": "2:14",
+     "seconds": 134,
+     "segment": "context",
+     "note": "Explanation of Black Joke dance structure"
+    },
+    {
+     "t": "3:24",
+     "seconds": 204,
+     "segment": "context",
+     "note": "Explanation of The Lollipop Man and The Bell dances"
+    }
+   ],
+   "steps": [
+    {
+     "name": "stepping",
+     "counts": "right left right hop left right left hop",
+     "description": "Two double steps, two single steps, feet together jump"
+    }
+   ],
+   "cues": [
+    "right left right hop",
+    "feet together jump",
+    "go home"
+   ],
+   "common_mistakes": [
+    "Don't anticipate the backward movement",
+    "Don't start coming back until you finished the second double step"
+   ],
+   "teacher_style": "The teacher demonstrates Morris dance figures solo in a studio, speaking directly to the camera to explain counts, hand positions, and footwork. He methodically breaks down individual steps and coordinates upper body handkerchief or stick movements with lower body steps.",
+   "distinctive_method": "Systematic breakdown of traditional English Morris dances by separating hand props (stick vs. hankie) and specific tune structures (Black Joke, Lollipop Man).",
+   "what_works": [
+    "Clear verbal breakdown of footwork combined with hand movements",
+    "Demonstration from multiple angles"
+   ],
+   "what_hinders": [
+    "Lacks music during early breakdowns",
+    "Fast transitions between different dance variations"
+   ],
+   "evidence": [
+    {
+     "start_s": 15,
+     "end_s": 22,
+     "topic": "movement",
+     "observation": "Instructor demonstrates footwork pattern moving forward in studio",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "weight transfer",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 36,
+     "end_s": 45,
+     "topic": "movement",
+     "observation": "Instructor demonstrates walking forward and turning sideways",
+     "viewpoint": "side, unknown if mirrored",
+     "cannot_infer": "occlusion",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "mINwlMSJhB0",
    "url": "https://www.youtube.com/watch?v=mINwlMSJhB0",
    "title": "Cotswold Morris Dance Basics Tutorial - John Sweeney",
@@ -764,11 +876,8 @@
   "gaps": 0,
   "runtime_min": 50,
   "polished": false,
-  "languages": [
-   "es"
-  ],
   "file": "episodes/morris-dance.json"
  },
- "fingerprint": "a3f1f847faa58071",
- "updated": "2026-12-16"
+ "fingerprint": "647c853eb45824bc",
+ "updated": "2026-12-17"
 }

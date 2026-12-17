@@ -1,6 +1,6 @@
 # Butoh — episode pack
 
-*Status: draft · built 2026-12-16 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; the music & instruments section; teaching steps written out; what to avoid / common mistakes
 
@@ -289,9 +289,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 3 tutorial(s) of this dance studied · videos studied: 3
+Source: 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 
-Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: very very slow movement; shift it over to your whole body; let gravity do a lot of the work; neutral face; gradual face; silent scream; hand face; subtle movement; wild tongue; crossed eye; disjointed eye; rotten eye
+Demonstration: views used by most teachers: front, side; tempo progression: slow → full
+Cues: become that water; what does it feel like; neutral face; gradual face; silent scream; hand face; subtle movement; wild tongue; crossed eye; disjointed eye; rotten eye; white eye
 
 Sources (6): https://en.wikipedia.org/wiki/Butoh; https://www.wikidata.org/wiki/Q1018001; https://es.wikipedia.org/wiki/Butō; https://fr.wikipedia.org/wiki/Butō; https://pt.wikipedia.org/wiki/Butoh; https://de.wikipedia.org/wiki/Butoh

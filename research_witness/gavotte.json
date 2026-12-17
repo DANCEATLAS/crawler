@@ -1,0 +1,200 @@
+{
+ "slug": "gavotte",
+ "version": 4,
+ "fingerprint": "cf68455d8d2d7702",
+ "asked_at": "2026-12-17T19:31:17Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Gavotte",
+   "kind": "encyclopedia",
+   "chars": 12313
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Gavotte_(danse)",
+   "kind": "encyclopedia",
+   "chars": 6160
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Gavota",
+   "kind": "encyclopedia",
+   "chars": 4284
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Gavotte",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Gavotta",
+   "kind": "encyclopedia",
+   "chars": 1200
+  },
+  {
+   "url": "https://archive.org/details/danceman056",
+   "kind": "book",
+   "chars": 4387
+  },
+  {
+   "url": "https://archive.org/details/danceman085",
+   "kind": "book",
+   "chars": 4391
+  },
+  {
+   "url": "https://archive.org/details/danceindexunse_17",
+   "kind": "book",
+   "chars": 3887
+  },
+  {
+   "url": "https://doi.org/10.26650/CONS2025_1789706",
+   "kind": "study",
+   "chars": 2231,
+   "index": "doaj",
+   "title": "Comparison of Schoenberg’s Suite in the Old Style for String Orchestra with the Baroque Period Structure in Terms of Form"
+  },
+  {
+   "url": "https://media.hal.science/medihal-02052341v1",
+   "kind": "study",
+   "chars": 732,
+   "index": "hal",
+   "title": "Fonds Francine Lancelot - Les sociétés de farandole en Provence et en Languedoc : carte postale représentant la Dansa de la Gavota par une danseuse du groupe folklorique \"Lou Mimosa\" dans les années 1"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ684089",
+   "kind": "study",
+   "chars": 1064,
+   "index": "eric",
+   "title": "The Work of Rural Professionals: Doing the Gemeinshaft-Gesellschaft Gavotte"
+  },
+  {
+   "url": "https://doi.org/10.24821/promusika.v10i2.7955",
+   "kind": "study",
+   "chars": 3000,
+   "index": "doaj",
+   "title": "Penerapan Tangga Nada Pentatonis dalam Penciptaan Musik Gavotte untuk Kuartet Gitar"
+  },
+  {
+   "url": "https://shs.hal.science/halshs-02070374v1",
+   "kind": "study",
+   "chars": 2061,
+   "index": "hal",
+   "title": "Les sociétés de farandoles en Provence et Languedoc (1973), augmenté de deux textes mis en annexe par l’auteur, 1. Résultat d’une enquête de terrain sur la farandole d’Utelle (1973) 2. Conférence (199"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The gavotte takes its name from the Gavot people of the Pays de Gap.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gavotte",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Gavotte",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Michael Praetorius’ Werk Terpsichore (1612) beschreibt den Ursprung der Gavotte als einen Tanz der Bauern (Gavots genannt) aus der Alpenregion nahe Gap im südöstlichen Frankreich."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Baroque gavotte is typically in 2/2 or 4/4 time with a half-bar upbeat.",
+   "stands_on": "https://de.wikipedia.org/wiki/Gavotte",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Breton gavotte is a family of chain and round dances.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Gavotte_(danse)",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Gavotta",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Il termine, nella variante di gavotte (chiamata anche dañs tro in bretone), indica anche una famiglia di danze tradizionali della Bassa Bretagna."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The 16th-century gavotte was a sequence of double branles.",
+   "stands_on": "https://de.wikipedia.org/wiki/Gavotte",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The gavotte became popular at the court of Louis XIV.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gavotte",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Gavota",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Se popularizó en la época de Luis XIV, cuando Jean Baptiste Lully era el principal compositor en la corte de Francia."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Breton gavottes are performed at weddings.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Gavotte_(danse)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 8,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 8,
+  "same": 3,
+  "otherwise": 0,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Gavota",
+   "quote": "La gavota, que en su origen surgió como una danza popular francesa, es una forma musical que toma su nombre del pueblo de Gavot.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Gavota",
+   "quote": "Musicalmente se caracteriza por tener un compás binario en 2/2 con un tiempo moderado y con frases musicales en anacrusa.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://it.wikipedia.org/wiki/Gavotta",
+   "quote": "La gavotta è una danza francese in movimento moderato e in ritmo binario, caratterizzata per lo più da un incipit in levare e da una struttura bipartita.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://it.wikipedia.org/wiki/Gavotta",
+   "quote": "Divenuta danza di corte, ebbe particolare fortuna nel XVII secolo",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 2,
+  "hal": 7,
+  "eric": 1
+ }
+}

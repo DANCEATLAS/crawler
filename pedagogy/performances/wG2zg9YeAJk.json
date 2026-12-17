@@ -1,0 +1,82 @@
+{
+ "youtube_id": "wG2zg9YeAJk",
+ "slug": "polka-mazurka",
+ "dance": "polka-mazurka",
+ "kind": "performance",
+ "analysed_at": "2026-12-17T18:48:03Z",
+ "url": "https://www.youtube.com/watch?v=wG2zg9YeAJk",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "Indoors in a hall with wooden floors, seated audience watching from tables and chairs, and a small elevated stage at the back with a brass band.",
+  "dancers": "Group of 10 dancers consisting of 5 couples (men and women).",
+  "formation_and_space": "Couples arranged in a circle formation facing counterclockwise, traveling around the room, and sometimes breaking into individual couples turning in place.",
+  "posture": "Upright torso, erect posture, knees slightly flexed during steps, weight distributed on balls of the feet.",
+  "footwork": "Stepping and hopping patterns on alternating feet, including quick side steps and rhythmic heel-toe or stamp movements synchronized with the tempo.",
+  "arms_and_hands": "Couples hold hands in various positions including closed ballroom hold, open single-hand holds, or arms raised overhead; when separated, hands placed on hips or swinging naturally.",
+  "hips_and_torso": "Torso remains upright and relatively still; hips sway naturally with the rotational movement of the turns.",
+  "partnering": "Couples dance in closed and semi-open ballroom holds, leading and following partner turns and synchronized traveling steps.",
+  "levels_jumps_turns": "Frequent spinning turns in place with partners, no floor work or high jumps visible.",
+  "costume_and_props": "Women wear traditional full skirts with intricate embroidery, white blouses with puffy sleeves, and dark shoes; men wear white embroidered shirts, dark trousers or breeches, and tall dark boots. No props used.",
+  "cannot_infer": "Exact weight distribution on quick footwork is obscured by video framing and resolution.",
+  "music_heard": {
+   "instruments": [
+    "brass instruments",
+    "accordion",
+    "percussion"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 3,
+    "what": "Couples in closed hold stepping and hopping on alternating feet while traveling in a circle."
+   },
+   {
+    "start_s": 8,
+    "end_s": 15,
+    "what": "Dancers raising arms overhead while women twirl outward under the hold."
+   },
+   {
+    "start_s": 30,
+    "end_s": 38,
+    "what": "Men and women forming an open circle and stepping sideways with brisk hops."
+   },
+   {
+    "start_s": 110,
+    "end_s": 120,
+    "what": "Couples placing hands behind necks or shoulders while stepping in unison."
+   },
+   {
+    "start_s": 215,
+    "end_s": 224,
+    "what": "Rapid synchronized twirling of couples with wide arm extensions."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-17T19:00:48Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A traditional ballroom-style polka-mazurka performed by a folk dance group.",
+    "why": "The description of couples performing the polka-mazurka in a ballroom-style hold with hopping and turning steps aligns with the dance's 19th-century ballroom origins.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

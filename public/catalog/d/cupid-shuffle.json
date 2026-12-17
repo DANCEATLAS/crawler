@@ -705,6 +705,117 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "zAevbmcwdS4",
+   "url": "https://www.youtube.com/watch?v=zAevbmcwdS4",
+   "title": "How to Do the Cupid Shuffle | Sexy Dance Moves",
+   "channel": "Howcast",
+   "analysed_on": "2026-12-17",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "5-6-7-8",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "intro",
+     "note": "The teachers introduce themselves and the dance."
+    },
+    {
+     "t": "0:27",
+     "seconds": 27,
+     "segment": "breakdown",
+     "note": "The teachers break down the steps into four-step sequences."
+    },
+    {
+     "t": "0:43",
+     "seconds": 43,
+     "segment": "breakdown",
+     "note": "The teachers explain the heel touch sequence."
+    },
+    {
+     "t": "0:50",
+     "seconds": 50,
+     "segment": "breakdown",
+     "note": "The teachers explain the walk it out section."
+    },
+    {
+     "t": "1:27",
+     "seconds": 87,
+     "segment": "full_demo",
+     "note": "The teachers perform the full dance four times with variations."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Side-step",
+     "counts": "1-2-3-4",
+     "description": "Four steps to the right or left."
+    },
+    {
+     "name": "Heel touch",
+     "counts": "1-2-3-4",
+     "description": "Four alternating heel touches."
+    },
+    {
+     "name": "Walk it out",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "A sequence involving a 90-degree turn to the left."
+    }
+   ],
+   "cues": [
+    "Four moves to the right",
+    "Four steps to the left",
+    "Four kicks here",
+    "Walk it out"
+   ],
+   "images": [
+    "Four is the magic number"
+   ],
+   "teacher_style": "The teachers provide clear, step-by-step instructions with a focus on both the basic steps and adding personal flair. They maintain an encouraging and energetic tone throughout the tutorial.",
+   "distinctive_method": "The teachers demonstrate the dance four times, starting with the basic steps and adding variations in the subsequent repetitions.",
+   "what_works": [
+    "The breakdown is simple and easy to follow.",
+    "The teachers repeat the steps multiple times."
+   ],
+   "what_hinders": [
+    "The video lacks a slow-motion breakdown for the steps."
+   ],
+   "evidence": [
+    {
+     "start_s": 31,
+     "end_s": 36,
+     "topic": "movement",
+     "observation": "The teachers perform four side-steps to the right and then four to the left.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 43,
+     "end_s": 48,
+     "topic": "movement",
+     "observation": "The teachers perform four alternating heel touches.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 52,
+     "end_s": 57,
+     "topic": "movement",
+     "observation": "The teachers perform the walk it out section, turning 90 degrees to the left.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -762,6 +873,6 @@
   "polished": false,
   "file": "episodes/cupid-shuffle.json"
  },
- "fingerprint": "54c9082bd69f189a",
- "updated": "2026-12-16"
+ "fingerprint": "2fcdfa1057c64885",
+ "updated": "2026-12-17"
 }

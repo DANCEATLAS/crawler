@@ -1,6 +1,6 @@
 # Alarippu — episode pack
 
-*Status: withheld-chapters · built 2026-12-16 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-17 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
 
@@ -111,9 +111,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 67 tutorial(s) of the classical-court family studied · videos studied: 67
+Source: 76 tutorial(s) of the classical-court family studied · videos studied: 76
 Counting: count the Variable (3, 4, 5, 7, or 9 beats depending on the Jathi) bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: shoulders down; sindhet; one two; neutralize your pelvis; shoulders are dropped; squeeze your abs; keep your eyes locked; 1 2 3 4; boure; pas coup; c'est ici qu'on se spare; push over the shoe
+Cues: one two; sindhet; shoulders down; 1; 2; 3; 4; 5; 6; left foot forward; left foot back; bend both of your knees
 
 Sources (2): https://en.wikipedia.org/wiki/Alarippu; https://www.wikidata.org/wiki/Q4708379

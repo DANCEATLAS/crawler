@@ -1,0 +1,63 @@
+{
+ "youtube_id": "ysiwnw_Pu90",
+ "slug": "zaramo",
+ "dance": "Zaramo",
+ "kind": "performance",
+ "analysed_at": "2026-12-17T18:46:08Z",
+ "url": "https://www.youtube.com/watch?v=ysiwnw_Pu90",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor evening stage performance with a large crowd gathered around in circles",
+  "dancers": "large group of mixed men and women in the audience area",
+  "formation_and_space": "multiple concentric circles and lines holding hands, traveling in circular paths",
+  "posture": "upright torso, relaxed knees, weight shifting side-to-side",
+  "footwork": "stepping side to side, crossing feet, cannot see precise weight transfer due to crowd density and low light",
+  "arms_and_hands": "arms extended and joined with neighboring dancers at shoulder or arm height",
+  "hips_and_torso": "minimal torso movement, natural sway with steps",
+  "partnering": "group circle hold with adjacent dancers",
+  "levels_jumps_turns": "upright level, no jumps, rotational movement along the circle path",
+  "costume_and_props": "casual modern everyday clothing worn by dancers",
+  "cannot_infer": "exact footwork details, precise weight transfer, and intricate leg movements are occluded by darkness and crowd density",
+  "music_heard": {
+   "instruments": [
+    "clarinet",
+    "violin",
+    "electric guitar",
+    "drums"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 236,
+    "end_s": 242,
+    "what": "dancers holding hands in a large circle sway and step together to the rhythm"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-17T18:59:33Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A large group performing a traditional circle folk dance.",
+    "why": "The video shows a group circle dance at a festival, which is consistent with the communal nature of the Zaramo folk dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

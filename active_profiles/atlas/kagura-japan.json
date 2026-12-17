@@ -1,0 +1,139 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Used to manipulate ritual props like bells, fans, or swords.",
+      "difficulty": "advanced",
+      "footwork": "Slow, deliberate steps in mai; energetic, spontaneous leaps in odori.",
+      "formation_and_space": "Circular paths on a raised stage (kagura-den).",
+      "hips_and_torso": "Controlled, often used to facilitate rhythmic swaying.",
+      "levels_and_jumps": "Includes leaping and jumping in the odori phase.",
+      "partnering": "not described in sources",
+      "posture": "Upright, grounded, and controlled.",
+      "signature_moves": [
+        {
+          "description": "Slow, circular movement used to summon deities.",
+          "name": "Mai"
+        },
+        {
+          "description": "Quick, leaping movements signifying trance.",
+          "name": "Odori"
+        }
+      ],
+      "tempo_feel": "Shifts from slow/deliberate to fast/energetic.",
+      "what_to_avoid": "Disrespecting the sacred space or ritual objects."
+    },
+    "music_profile": {
+      "instruments": [
+        "yokobue",
+        "hichiriki",
+        "yamatogoto",
+        "shakubyoshi",
+        "taiko",
+        "kane"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "solemn",
+        "ritualistic",
+        "energetic",
+        "trance-like"
+      ],
+      "musical_form": "Sacred vocal repertoire (kagura-uta) and instrumental accompaniment (hayashi).",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "A blend of piercing flute melodies, rhythmic drum beats, and metallic clanging, punctuated by rhythmic vocal chanting.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Syllabic chanting, often by a male choir in mikagura."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Slow circular walking (mai)",
+        "Rhythmic swaying with ritual props",
+        "Controlled leaping (odori)"
+      ],
+      "formation": "Typically performed on a kagura-den (raised stage) or in front of a shrine's honden.",
+      "level_notes": "Technique varies by region and school; requires guidance from local practitioners.",
+      "rhythm": "Variable; often dictated by the hayashi ensemble (flute and drum)."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "928d38dfb29758d12f0564524efed0c4234e2098a091696c3abaaa3160064bd7",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic patterns used in the hayashi ensemble for different regional satokagura styles? Evidence needed: Ethnomusicological studies of regional festival music."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:kagura-japan",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Kagura",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "fae40c2494ccd1f2",
+      "next_evidence": "Ethnomusicological studies of regional festival music.",
+      "question": "What are the specific rhythmic patterns used in the hayashi ensemble for different regional satokagura styles?",
+      "source": "https://en.wikipedia.org/wiki/Kagura",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate musical guidance for practitioners."
+    }
+  ],
+  "research_file": "research_results/kagura-japan.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "kagura-japan",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kagura",
+    "https://www.wikidata.org/wiki/Q1348260",
+    "https://es.wikipedia.org/wiki/Kagura_(danza)",
+    "https://fr.wikipedia.org/wiki/Kagura",
+    "https://pt.wikipedia.org/wiki/Kagura",
+    "https://de.wikipedia.org/wiki/Kagura",
+    "https://ich.unesco.org/en/RL/00272"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

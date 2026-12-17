@@ -29,6 +29,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Affranchi_(dance)",
   "wikidata_qid": "Q16147009",
   "unesco": false,
+  "hero_video_youtube_id": "SsG6c9O4hd4",
+  "video_stack": [
+   {
+    "youtube_id": "SsG6c9O4hd4",
+    "role": "hero",
+    "title": "Danse des Affranchis",
+    "channel": "Jean Jean-Pierre",
+    "hd": false
+   },
+   {
+    "youtube_id": "hjD8X3WzDlo",
+    "role": "rendition",
+    "title": "Affranchi horse  wins twice in S.Africa",
+    "channel": "Blue B",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -42,6 +59,12 @@
   "profile_long": "Affranchi is a traditional folk dance that emerged in Saint-Domingue, now Haiti, during the colonial era. The term 'affranchi' referred to free people of color, often of mixed French and African descent, who formed a distinct social class. Europeans and affranchis performed the dance in line and square formations, sometimes compelling enslaved people to dance for colonial entertainment. The dance features a blend of French formal figures characterized by straight backs and held torsos, followed by African-styled improvisation in the final set. Unlike many African-derived dances, Affranchi is performed to string and woodwind instruments instead of drums. This style and its regal associations spread beyond Haiti to Cuba, Puerto Rico, the United States, and other parts of the diaspora in the late eighteenth century, influencing dances such as the tumba francesa in Cuba. In the 1950s, Haiti's National Troupe revived Affranchi, incorporating movements reminiscent of hip-hop rhythms. Today, the dance is preserved in Haitian country festivals, Vodou services, and as a cultural attraction for visitors. The dance reflects the complex social history of free people of color and their cultural expressions in the Caribbean colonial context.",
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-17T17:48:40Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "tumba-francesa"
   ]
@@ -224,7 +247,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 7,
+  "have": 8,
   "of": 15,
   "missing": [
    {
@@ -248,10 +271,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    },
@@ -265,11 +284,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 11,
+  "gaps": 10,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/affranchi.json"
  },
- "fingerprint": "5d442a8e167ead96",
- "updated": "2026-12-14"
+ "fingerprint": "ce4ef885dada4d3e",
+ "updated": "2026-12-17"
 }

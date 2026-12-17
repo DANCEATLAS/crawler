@@ -31,7 +31,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Anyeint",
   "wikidata_qid": "Q4778246",
   "unesco": false,
-  "hero_video_youtube_id": "SU7xASpT6m4",
+  "hero_video_youtube_id": "tEjNVoODJP0",
+  "video_stack": [
+   {
+    "youtube_id": "tEjNVoODJP0",
+    "role": "hero",
+    "title": "Thin Thin Aung   anyeint V4r",
+    "channel": "Inwa School of Performing Arts / Mintha Theater",
+    "hd": true
+   },
+   {
+    "youtube_id": "VtpMXh-SHJc",
+    "role": "rendition",
+    "title": "Hninsi Anyeint",
+    "channel": "awaytanayyar2009",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": true,
@@ -59,13 +75,11 @@
   "needs_eyes_on": true,
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_small",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-06T18:51:43Z",
-   "soft_fail": [
-    "named"
-   ]
+   "verdict": "pass",
+   "checked_at": "2026-12-17T17:40:27Z",
+   "soft_fail": []
   }
  },
  "profile": {
@@ -224,7 +238,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -244,10 +258,6 @@
     "label": "tempo, meter or the teacher's count"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
@@ -258,11 +268,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 8,
+  "gaps": 7,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/anyeint-myanmar.json"
  },
- "fingerprint": "82a94db7191137bd",
- "updated": "2026-12-16"
+ "fingerprint": "91ceaaeedf5974a8",
+ "updated": "2026-12-17"
 }

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "huteng",
  "name": "Huteng",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "CN"
@@ -12,7 +12,9 @@
   "name": "Huteng",
   "country": "China",
   "country_code": "CN",
+  "flag_emoji": "🇨🇳",
   "region": "East Asia",
+  "family": "classical-court",
   "era": "Northern dynasties–Tang dynasty (5th–9th c.)",
   "tagline": "Acrobatic Sogdian 'leaping' dance of the Silk Road",
   "profile": "Huteng (胡腾, Húténg, 'Nomadic/barbarian leap') was a Central Asian dance, especially of the Sogdians and the region of Tashkent (Shiguo), well known in Tang-dynasty China (English Wikipedia). It was characterized by spinning, leaps and backflips: dancers planted their feet on a small carpet, arched their bodies and jumped backward to flutes and the pipa. It is depicted in Tang tomb murals and figurines.",
@@ -21,7 +23,9 @@
    "胡腾舞",
    "Huteng wu",
    "Barbarian Leap Dance",
-   "Hu Teng Dance"
+   "Hu Teng Dance",
+   "Hutengwu",
+   "Dance of the Barbaric Leap"
   ],
   "related": [
    "Sogdian Whirl (Huxuan)",
@@ -30,7 +34,8 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Huteng",
-   "https://sogdians.si.edu/sogdian-dancer/"
+   "https://sogdians.si.edu/sogdian-dancer/",
+   "https://www.wikidata.org/wiki/Q59343231"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Huteng",
   "wikidata_qid": "Q59343231",
@@ -112,10 +117,344 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.85,
+  "last_researched_at": "2026-12-17T16:10:49Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Huteng, translated literally as the 'Barbaric leap dance', represents a key historical dance form transmitted from Central Asia to China during the Tang dynasty. Originating among the Sogdian people and within the historical region of Tashkent (Shiguo), the performance formed part of the broader category of 'Barbaric dances' (Huwu) that arrived along Silk Road trade corridors from Central Asia, Serindia, and the Persian Empire.\n\nIn the imperial capitals of Chang'an and Luoyang, Huteng became a prominent theatrical spectacle. Performers executed physical feats characterized by rapid spinning, vertical leaps, and acrobatic backflips. Visual records and text descriptions indicate that dancers began by planting their feet firmly on a woven carpet, tilting their head back to arch the spine, raising their arms, and propelling themselves backward into somersaults.\n\nMusic for the Huteng featured woodwind and plucked string instruments, specifically flutes and the pipa. Performers negotiated tight spatial boundaries by completing complex aerial movements while remaining anchored relative to the carpet surface.\n\nCultural attitudes toward foreign performing arts shifted following the 8th-century revolt of An Lushan, a general of Turco-Iranian origin. As depictions of foreign dancers turned increasingly negative after the rebellion, the prominent social role of Huteng declined. Today, knowledge of the form rests primarily on Tang-dynasty tomb murals, stone sarcophagus panels such as those from the Tomb of Yu Hong, and period ceramic figurines.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Xiuding_Temple_-_Dancer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Xiuding_Temple_-_Dancer.jpg/1280px-Xiuding_Temple_-_Dancer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2248,
+    "height": 4000,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "User:Mountain / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AXiuding_Temple_-_Dancer.jpg",
+    "description": "Xiuding Temple — Dancer"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Buner_reliefs_Scythian_bacchanalian_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Buner_reliefs_Scythian_bacchanalian_cropped.jpg/1280px-Buner_reliefs_Scythian_bacchanalian_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4746,
+    "height": 2017,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "Dan Diffendale / Wikimedia Commons / CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABuner_reliefs_Scythian_bacchanalian_cropped.jpg",
+    "description": "Buner reliefs Scythian bacchanalian cropped"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Painted_Panel_of_the_Sarcophagus_of_Y%C3%BC_Hung_%28detail_1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Painted_Panel_of_the_Sarcophagus_of_Y%C3%BC_Hung_%28detail_1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 968,
+    "height": 600,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APainted_Panel_of_the_Sarcophagus_of_Y%C3%BC_Hung_%28detail_1%29.jpg",
+    "description": "Painted tomb panel from the sarcophagus of the Zoroastrian Yü Hung’s tomb."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Huteng_dancer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Huteng_dancer.jpg/1280px-Huteng_dancer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1391,
+    "height": 1721,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "ALFGRN / Wikimedia Commons / CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHuteng_dancer.jpg",
+    "description": "Huteng dancer"
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "historical",
   "related_slugs": [
    "lion-dance"
   ]
  },
- "fingerprint": "bd8481df271b8206",
- "updated": "2026-11-21"
+ "profile": {
+  "sections": {
+   "origins_and_history": "Huteng originated in Central Asia, specifically among the Sogdians and in the region of Tashkent (known in Chinese records as Shiguo). It entered China as part of the foreign dance traditions categorized as Huwu ('Barbaric dances') alongside the Sogdian Whirl and the Dance of the Thorn Branch. During the Tang dynasty, Huteng achieved widespread popularity in major metropolitan centers like Chang'an and Luoyang. Social perception of foreign dancers became noticeably more negative after the 8th century CE following the An Lushan rebellion, led by a rebel commander of Turco-Iranian origin.",
+   "how_it_is_danced": "Performers executed the dance on a carpet. Dancers planted their feet firmly on the carpet surface, tilted their face upward, arched their spine, lifted their arms, and jumped backward to perform backward somersaults, leaps, and spinning sequences.",
+   "music_and_instruments": "Accompaniment was provided by instrumental ensembles that prominently featured transverse or vertical flutes and the pipa, a four-stringed plucked lute.",
+   "costume_and_setting": "Performances took place on carpets laid out in urban settings, private gatherings, or court environments. Visual representations are preserved on stone sarcophagi, including the Painted Panel of the Sarcophagus of Yü Hung, and Tang tomb figurines.",
+   "occasions_and_meaning": "As a foreign entertainment form imported along Silk Road trade networks, Huteng served as popular public and court entertainment in Tang China, displaying physical agility and foreign movement styles.",
+   "notable_figures": "The sources do not name individual historical dancers; historical context includes the Turco-Iranian rebel leader An Lushan, whose 8th-century revolt altered public sentiment toward foreign performers.",
+   "regional_variants": "Regional roots trace to Sogdia and Tashkent (Shiguo), with primary performance centers established in Tang-dynasty Chang'an and Luoyang.",
+   "lineage": "Huteng belongs to the Sogdian and Central Asian dance heritage introduced to China during the Northern and Tang dynasties, grouped with related foreign styles including the Sogdian Whirl (Huxuan) and the Dance of the Thorn Branch (Zhezhi)."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Stance: Feet planted firmly on the carpet.",
+    "Preparation: Tilt face upward and arch the back.",
+    "Arm Lift: Raise both arms upward.",
+    "Backward Leap: Propel the body backward into a somersault or backflip.",
+    "Spinning: Execute rapid rotational turns on the spot."
+   ],
+   "rhythm": "not described in sources",
+   "formation": "Solo performance on a carpet",
+   "level_notes": "Requires advanced acrobatic flexibility, spatial orientation, and back-arching dynamic control."
+  },
+  "claims": [
+   {
+    "text": "Huteng was the Chinese name for a dance that originated in Central Asia among the Sogdians and Tashkent region.",
+    "source": "https://en.wikipedia.org/wiki/Huteng"
+   },
+   {
+    "text": "The dance featured rapid spinning movements, leaps, and backflips.",
+    "source": "https://en.wikipedia.org/wiki/Huteng"
+   },
+   {
+    "text": "Dancers performed somersaults after planting feet on a carpet, arching the body, and lifting their arms.",
+    "source": "https://en.wikipedia.org/wiki/Huteng"
+   },
+   {
+    "text": "Music accompanying the backward jumps included flutes and the pipa.",
+    "source": "https://en.wikipedia.org/wiki/Huteng"
+   },
+   {
+    "text": "The dance achieved high popularity during the Tang dynasty in Chang'an and Luoyang.",
+    "source": "https://en.wikipedia.org/wiki/Huteng"
+   },
+   {
+    "text": "Attitudes toward foreign representations turned more negative following the 8th-century rebellion of An Lushan.",
+    "source": "https://en.wikipedia.org/wiki/Huteng"
+   },
+   {
+    "text": "Huteng was well known in the Tang dynasty and is documented in works of art.",
+    "source": "https://en.wikipedia.org/wiki/Huteng"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Xiuding Temple - Dancer.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Xiuding_Temple_-_Dancer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Xiuding_Temple_-_Dancer.jpg/1280px-Xiuding_Temple_-_Dancer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2248,
+    "height": 4000,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "User:Mountain",
+    "description": "Xiuding Temple — Dancer",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AXiuding_Temple_-_Dancer.jpg",
+    "attribution": "User:Mountain / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Buner reliefs Scythian bacchanalian cropped.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Buner_reliefs_Scythian_bacchanalian_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Buner_reliefs_Scythian_bacchanalian_cropped.jpg/1280px-Buner_reliefs_Scythian_bacchanalian_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4746,
+    "height": 2017,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Dan Diffendale",
+    "description": "Buner reliefs Scythian bacchanalian cropped",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABuner_reliefs_Scythian_bacchanalian_cropped.jpg",
+    "attribution": "Dan Diffendale / Wikimedia Commons / CC BY-SA 2.0"
+   },
+   {
+    "title": "File:Painted Panel of the Sarcophagus of Yü Hung (detail 1).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Painted_Panel_of_the_Sarcophagus_of_Y%C3%BC_Hung_%28detail_1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Painted_Panel_of_the_Sarcophagus_of_Y%C3%BC_Hung_%28detail_1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 968,
+    "height": 600,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Unknown authorUnknown author",
+    "description": "Painted tomb panel from the sarcophagus of the Zoroastrian Yü Hung’s tomb.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APainted_Panel_of_the_Sarcophagus_of_Y%C3%BC_Hung_%28detail_1%29.jpg",
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Huteng dancer.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Huteng_dancer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Huteng_dancer.jpg/1280px-Huteng_dancer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1391,
+    "height": 1721,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "ALFGRN",
+    "description": "Huteng dancer",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHuteng_dancer.jpg",
+    "attribution": "ALFGRN / Wikimedia Commons / CC BY-SA 2.0"
+   }
+  ],
+  "gaps": [
+   "Musical rhythm patterns and exact tempo in BPM are not specified in available historical sources.",
+   "Specific costume details are not detailed in the text beyond depiction in tomb murals and sarcophagus panels."
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [
+    "Flutes",
+    "Pipa"
+   ],
+   "vocal_style": "not described in sources",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "lively",
+    "acrobatic",
+    "energetic"
+   ],
+   "reference_recordings": [],
+   "sound_description": "Instrumental music featuring melodic flute lines accompanied by rhythmic plucking on the pipa."
+  },
+  "movement_profile": {
+   "posture": "Feet planted firmly, face tilted upward, body arched sharply backward.",
+   "footwork": "Firm foot placement on a designated carpet followed by explosive upward and backward leaping launch.",
+   "arms_and_hands": "Arms lifted high during back-arch preparation and leap initiation.",
+   "hips_and_torso": "Torso arched backward deeply before launching aerial rotations.",
+   "formation_and_space": "Solo dancer constrained to the boundaries of a small woven carpet.",
+   "partnering": "not described in sources",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [
+    {
+     "name": "Carpet Backflip",
+     "description": "Planting feet on a carpet, arching the body with face tilted upward, and launching backward into a somersault."
+    }
+   ],
+   "levels_and_jumps": "High aerial leaps, backflips, somersaults, and rapid floor-anchored stance transitions.",
+   "difficulty": "advanced",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "Leap Across the Silk Road: The Acrobats of Sogdia",
+   "logline": "Discover how Sogdian dancers astonished 8th-century Chang'an with carpet-bounded backflips and spinning leaps.",
+   "beats": [
+    "Examine stone relief panels from the Tomb of Yu Hong showing acrobatic dancers in action.",
+    "Explore the historical arrival of Sogdian performing artists in Tang-dynasty Chang'an.",
+    "Demonstrate the foot placement and dramatic back-arch preparation on a small carpet.",
+    "Analyze the musical pairing of Central Asian flutes and the pipa that cued the aerial leaps.",
+    "Detail how political shifts following the An Lushan rebellion reshaped foreign art in China."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master static stance and arch preparation.",
+     "drills": [
+      "Practice firm planted stance on a marked carpet boundary.",
+      "Perform controlled upward chest lift and face tilt."
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Develop upper-body arch and arm raising sync.",
+     "drills": [
+      "Combine foot planting with simultaneous arm lifting and torso extension.",
+      "Practice rapid single-leg pivot spins within tight spatial limits."
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Execute backward leaping transitions.",
+     "drills": [
+      "Drill explosive backward leap initiation from back-arch stance.",
+      "Perform full aerial backward rotation landing cleanly on carpet footmarks."
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Patterned Central Asian carpets",
+    "Tang dynasty stone relief carvings",
+    "Pipa lutes and bamboo flutes",
+    "Arching back silhouette against court backdrop"
+   ],
+   "instructor_persona": "An energetic dance historian and acrobatics expert specializing in Silk Road performance traditions.",
+   "music_cue": "Fast instrumental melody driven by rapid pipa plucking and soaring flute phrases."
+  },
+  "connections": [
+   {
+    "name": "Sogdian Whirl",
+    "relation": "sibling",
+    "note": "A contemporary Central Asian foreign dance popular in Tang China, characterized by rapid spinning within a circle."
+   },
+   {
+    "name": "Dance of the thorn branch",
+    "relation": "sibling",
+    "note": "Another Central Asian dance form imported into China during the Tang dynasty as part of the Huwu category."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "historical",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Seated in a sturdy chair, keep feet flat on floor, gently tilt head upward and arch upper back while floating arms above head.",
+    "standing_version": "Stand holding a ballet barre or chair back, practice gentle upward gaze and subtle chest expansion without back-arching or jumping.",
+    "tempo_and_range": "Slow deliberate tempo with small, comfortable thoracic extension range.",
+    "counts": "Counts 1-2 tilt head up, counts 3-4 lift arms, counts 5-8 lower arms to starting position.",
+    "avoid": [
+     "Jumps",
+     "Backflips",
+     "Deep lumbar hyperextension",
+     "Rapid spinning"
+    ]
+   },
+   "children": {
+    "game_version": "The Carpet Jump Challenge: Children stand on a small play mat, tilt head to sky, raise hands on cue, and take a controlled step-jump backward onto a safety pad.",
+    "duration_minutes": "15",
+    "counts": "1-2 feet freeze, 3-4 eyes up, 5-6 arms up, 7-8 small jump back!",
+    "avoid": [
+     "Unassisted backflips",
+     "Hard landing surfaces without mats",
+     "Uncontrolled spinning"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-17T16:10:49Z",
+  "qc_score": 9.85
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 9,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "rhythm",
+    "label": "tempo, meter or the teacher's count"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
+   }
+  ]
+ },
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 6,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/huteng.json"
+ },
+ "fingerprint": "d2eed23f4278c4f7",
+ "updated": "2026-12-17"
 }

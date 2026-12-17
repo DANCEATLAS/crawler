@@ -124,7 +124,7 @@
  "attempts": 1,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-12-16T22:03:22Z",
+  "asked_at": "2026-12-17T18:39:07Z",
   "window": {
    "start_s": 152,
    "end_s": 632,
@@ -138,95 +138,113 @@
     "counting": "1-2-3-4-5-6-7-8",
     "steps": [
      {
+      "t": "3:22",
+      "name": "Basic step",
+      "counts": "1-8",
+      "feet": "1: right foot crosses in front of left. 2: left foot steps to left. 3: right foot crosses in front of left. 4: left foot steps to left. 5: right foot steps to right. 6: left foot crosses behind right.",
+      "body": "hands behind back"
+     }
+    ],
+    "pattern": "Basic step is repeated facing right and left, and with alternate starting feet.",
+    "cannot_tell": "none",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [
+     {
       "t": "03:21",
       "name": "Basic step",
       "counts": "1-2-3-4-5-6-7-8",
-      "feet": "Step right, cross left over right, step right, step left, step right, step left, step right, step left",
-      "body": "Travels to the left"
+      "feet": "Step right, cross left, step right, step left, step right, step left, step right, step left",
+      "body": "Hands behind back, moving to the right"
      },
      {
       "t": "03:39",
       "name": "Basic step",
       "counts": "1-2-3-4-5-6-7-8",
-      "feet": "Step left, cross right over left, step left, step right, step left, step right, step left, step right",
-      "body": "Travels to the right"
+      "feet": "Step left, cross right, step left, step right, step left, step right, step left, step right",
+      "body": "Hands behind back, moving to the left"
      },
      {
-      "t": "04:17",
+      "t": "04:49",
       "name": "Basic step",
       "counts": "1-2-3-4-5-6-7-8",
-      "feet": "Step right, cross left over right, step right, step left, step right, step left, step right, step left",
-      "body": "Travels to the left"
+      "feet": "Step right, cross left, step right, step left, step right, step left, step right, step left",
+      "body": "Hands behind back, moving to the right"
      },
      {
-      "t": "04:48",
+      "t": "05:10",
       "name": "Basic step",
       "counts": "1-2-3-4-5-6-7-8",
-      "feet": "Step left, cross right over left, step left, step right, step left, step right, step left, step right",
-      "body": "Travels to the right"
-     },
-     {
-      "t": "05:33",
-      "name": "Basic step",
-      "counts": "1-2-3-4-5-6-7-8",
-      "feet": "Step right, cross left over right, step right, step left, step right, step left, step right, step left",
-      "body": "Travels to the left"
+      "feet": "Step left, cross right, step left, step right, step left, step right, step left, step right",
+      "body": "Hands behind back, moving to the left"
      },
      {
       "t": "06:05",
       "name": "Basic step",
       "counts": "1-2-3-4-5-6-7-8",
-      "feet": "Step left, cross right over left, step left, step right, step left, step right, step left, step right",
-      "body": "Travels to the right"
+      "feet": "Step right, cross left, step right, step left, step right, step left, step right, step left",
+      "body": "Hands behind back, moving to the right"
+     },
+     {
+      "t": "06:12",
+      "name": "Basic step",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Step left, cross right, step left, step right, step left, step right, step left, step right",
+      "body": "Hands behind back, moving to the left"
      },
      {
       "t": "06:42",
       "name": "Basic step",
       "counts": "1-2-3-4-5-6-7-8",
-      "feet": "Step right, cross left over right, step right, step left, step right, step left, step right, step left",
-      "body": "Travels to the left"
+      "feet": "Step right, cross left, step right, step left, step right, step left, step right, step left",
+      "body": "Hands behind back, moving to the right"
      },
      {
-      "t": "07:13",
+      "t": "07:14",
       "name": "Basic step",
       "counts": "1-2-3-4-5-6-7-8",
-      "feet": "Step left, cross right over left, step left, step right, step left, step right, step left, step right",
-      "body": "Travels to the right"
+      "feet": "Step left, cross right, step left, step right, step left, step right, step left, step right",
+      "body": "Hands behind back, moving to the left"
      },
      {
       "t": "07:51",
       "name": "Basic step",
       "counts": "1-2-3-4-5-6-7-8",
-      "feet": "Step right, cross left over right, step right, step left, step right, step left, step right, step left",
-      "body": "Travels to the left"
+      "feet": "Step right, cross left, step right, step left, step right, step left, step right, step left",
+      "body": "Hands behind back, moving to the right"
      },
      {
-      "t": "08:31",
+      "t": "08:03",
       "name": "Basic step",
       "counts": "1-2-3-4-5-6-7-8",
-      "feet": "Step left, cross right over left, step left, step right, step left, step right, step left, step right",
-      "body": "Travels to the right"
+      "feet": "Step left, cross right, step left, step right, step left, step right, step left, step right",
+      "body": "Hands behind back, moving to the left"
+     },
+     {
+      "t": "08:53",
+      "name": "Basic step",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Step right, cross left, step right, step left, step right, step left, step right, step left",
+      "body": "Hands behind back, moving to the right"
      },
      {
       "t": "09:11",
       "name": "Basic step",
       "counts": "1-2-3-4-5-6-7-8",
-      "feet": "Step right, cross left over right, step right, step left, step right, step left, step right, step left",
-      "body": "Travels to the left"
-     },
-     {
-      "t": "09:51",
-      "name": "Basic step",
-      "counts": "1-2-3-4-5-6-7-8",
-      "feet": "Step left, cross right over left, step left, step right, step left, step right, step left, step right",
-      "body": "Travels to the right"
+      "feet": "Step left, cross right, step left, step right, step left, step right, step left, step right",
+      "body": "Hands behind back, moving to the left"
      }
     ],
-    "pattern": "The basic step is performed while traveling to the left and then to the right, repeating this sequence throughout the dance.",
-    "cannot_tell": "The video is in Greek, which I cannot follow, but the counting is clear.",
+    "pattern": "The dance consists of a basic step pattern that alternates between moving to the right and left, repeated throughout the sequence.",
+    "cannot_tell": "The video is in Greek, which I cannot follow, but the steps are clearly demonstrated.",
     "model": "gemini-3.1-flash-lite"
    }
   ],
-  "status": "one_reading"
+  "status": "differ",
+  "likeness": 1.0
  }
 }

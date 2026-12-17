@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 2,
-  "one_witness": 15,
-  "missing": 12
+  "one_witness": 14,
+  "missing": 13
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -110,13 +110,13 @@
     },
     {
      "step": "Shim Sham",
-     "counts": "5-6-7-8",
+     "counts": "8-count",
      "teacher": "Laura Glaess",
      "lesson": "BklRTYVvrUk"
     },
     {
      "step": "Cross Over",
-     "counts": "5-6-7-8",
+     "counts": "8-count",
      "teacher": "Laura Glaess",
      "lesson": "BklRTYVvrUk"
     }
@@ -228,7 +228,15 @@
    "state": "one witness",
    "value": [
     {
-     "call": "5-6-7-8-hold",
+     "call": "5-6-7-8",
+     "teachers": 1
+    },
+    {
+     "call": "And stop",
+     "teachers": 1
+    },
+    {
+     "call": "Keep going",
      "teachers": 1
     },
     {
@@ -268,16 +276,7 @@
    "state": "missing"
   },
   "what_goes_wrong_with_the_music": {
-   "state": "one witness",
-   "value": [
-    {
-     "says": "making steps too big instead of using rhythm",
-     "teacher": "Laura Glaess"
-    }
-   ],
-   "witnesses": [
-    "teachers, in filmed lessons"
-   ]
+   "state": "missing"
   }
  },
  "judgement": {
@@ -301,5 +300,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }

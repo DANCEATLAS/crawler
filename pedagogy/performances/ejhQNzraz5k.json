@@ -1,0 +1,71 @@
+{
+ "youtube_id": "ejhQNzraz5k",
+ "slug": "bailarico",
+ "dance": "Bailarico",
+ "kind": "performance",
+ "analysed_at": "2026-12-17T18:46:48Z",
+ "url": "https://www.youtube.com/watch?v=ejhQNzraz5k",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "A large, brightly lit indoor hall with a tiled floor, likely a community center or event space, with an audience seated on chairs along the walls.",
+  "dancers": "Multiple couples, mixed gender and age, including adults and children.",
+  "formation_and_space": "Couples are scattered across the floor, moving in a general counter-clockwise direction around the room.",
+  "posture": "Upright, relaxed torso, with knees slightly bent to accommodate the stepping.",
+  "footwork": "A simple, rhythmic stepping pattern, with weight shifting from one foot to the other in time with the music; precise footwork is difficult to see due to the camera angle and distance.",
+  "arms_and_hands": "Couples hold each other in a standard ballroom-style embrace, with one hand joined and the other placed on the partner's back or shoulder.",
+  "hips_and_torso": "The torso remains relatively stable, with slight swaying or rotation in the hips as the couples move.",
+  "partnering": "Couples maintain a close, continuous hold throughout the dance, with the man leading and the woman following.",
+  "levels_jumps_turns": "The dance is performed at a single level, with no jumps, squats, or floor work; occasional simple turns are performed by some couples.",
+  "costume_and_props": "Casual, everyday clothing; no specific props are used.",
+  "cannot_infer": "The exact footwork and weight transfer are difficult to discern due to the low resolution and distance of the camera.",
+  "music_heard": {
+   "instruments": [
+    "accordion",
+    "electronic keyboard"
+   ],
+   "vocals": "male solo",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 5,
+    "what": "Couples moving in a close, rhythmic embrace, stepping in time with the music."
+   },
+   {
+    "start_s": 110,
+    "end_s": 115,
+    "what": "A dancer lifting a child onto their back while continuing to move in the dance formation."
+   },
+   {
+    "start_s": 210,
+    "end_s": 215,
+    "what": "A couple performing a simple, graceful turn while maintaining their hold."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-17T18:59:38Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A community performance of the Portuguese folk dance Bailarico.",
+    "why": "The video shows couples performing a rhythmic dance in a social setting, consistent with the folk dance Bailarico's waltz-like spinning and social nature.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

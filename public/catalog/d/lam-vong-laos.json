@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "lam-vong-laos",
  "name": "Lam Vong",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "LA"
@@ -348,24 +348,233 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   }
-  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "rhythm": "lesson",
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "20EEFQVrurM",
+   "url": "https://www.youtube.com/watch?v=20EEFQVrurM",
+   "title": "រៀនរាំចង្វាក់ខ្មែរ ចង្វាក់រាំវង់ #1 Learn how to dance Khmer Traditional Dancing Ramvong",
+   "channel": "Cambodia Technology",
+   "analysed_on": "2026-12-17",
+   "level": "beginner",
+   "language": "Khmer",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:15",
+     "seconds": 15,
+     "segment": "intro",
+     "note": "The teacher introduces the dance and the lesson's focus."
+    },
+    {
+     "t": "1:10",
+     "seconds": 70,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the footwork and hand movements."
+    },
+    {
+     "t": "3:24",
+     "seconds": 204,
+     "segment": "full_demo",
+     "note": "A group of dancers performs the dance to music."
+    },
+    {
+     "t": "4:19",
+     "seconds": 259,
+     "segment": "breakdown",
+     "note": "The teacher explains the hand movements in more detail."
+    },
+    {
+     "t": "5:18",
+     "seconds": 318,
+     "segment": "recap",
+     "note": "The teacher reviews the key points of the dance."
+    },
+    {
+     "t": "6:08",
+     "seconds": 368,
+     "segment": "music_practice",
+     "note": "The group performs the dance again with music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Step forward",
+     "counts": "1-2-3",
+     "description": "Step forward with the right foot, then the left, then the right, keeping weight on the balls of the feet; Upright posture, hands on hips",
+     "t": "1:24",
+     "seconds": 84
+    },
+    {
+     "name": "Step forward",
+     "counts": "1-2-3",
+     "description": "Step forward with the right foot, then the left, then the right; Upright posture, hands on hips",
+     "t": "1:49",
+     "seconds": 109
+    },
+    {
+     "name": "Hand wave",
+     "counts": "1-2-3",
+     "description": "Stationary; Wave the hand in a circular motion, starting from the chest and extending outward",
+     "t": "2:18",
+     "seconds": 138
+    },
+    {
+     "name": "Eye focus",
+     "counts": "1-2-3",
+     "description": "Stationary; Follow the hand movement with the eyes, looking towards the hand as it extends",
+     "t": "2:43",
+     "seconds": 163
+    }
+   ],
+   "cues": [
+    "ដាក់កែងជើងទៅមុខ",
+    "រវៀសដៃ",
+    "សម្លឹងមកដៃជីប"
+   ],
+   "images": [
+    "រវៀសដៃជាធម្មតា",
+    "រវៀសដៃជាចង្វាក់រាំវង់"
+   ],
+   "common_mistakes": [
+    "Moving the feet in a way that doesn't attract the audience's attention.",
+    "Not coordinating the hand movements with the steps.",
+    "Not looking at the hand gestures."
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions while demonstrating the movements herself. She emphasizes the importance of specific techniques, such as hand gestures and foot placement, to achieve an authentic and graceful performance.",
+   "distinctive_method": "The teacher uses a combination of verbal instruction and physical demonstration to teach the dance, emphasizing the importance of both footwork and hand movements.",
+   "what_works": [
+    "The teacher's clear explanations and demonstrations make the steps easy to follow.",
+    "The repetition of the steps helps with learning."
+   ],
+   "what_hinders": [
+    "The video is in Khmer, which may be a barrier for non-Khmer speakers."
+   ],
+   "evidence": [
+    {
+     "start_s": 124,
+     "end_s": 130,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the footwork by placing her heel forward.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 203,
+     "end_s": 206,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the hand movements.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 243,
+     "end_s": 248,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the hand movements and eye coordination.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 334,
+     "end_s": 340,
+     "topic": "movement",
+     "observation": "A group of dancers performs the dance.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 441,
+     "end_s": 446,
+     "topic": "movement",
+     "observation": "A dancer demonstrates the footwork.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.86,
+    "from_s": 50,
+    "to_s": 530,
+    "asked_on": "2026-12-17",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "XBuaLG7P-nA",
+   "url": "https://www.youtube.com/watch?v=XBuaLG7P-nA",
+   "analysed_on": "2026-12-17",
+   "observation": {
+    "setting": "A stage with a red curtain backdrop, decorated with hanging beads and artificial flowers, likely a performance or event space.",
+    "dancers": "Four women and one man; the women perform as a group, and the man joins one woman for a partner dance.",
+    "formation_and_space": "The women start in a line, then move in a circle; the man and woman dance in a couple formation.",
+    "posture": "Upright torso, knees slightly bent, weight shifts between feet.",
+    "footwork": "Small, rhythmic steps, moving in a circular path; the steps are synchronized with the music's beat.",
+    "arms_and_hands": "Arms are held at shoulder height with elbows bent, hands move in fluid, graceful gestures, often with fingers extended.",
+    "hips_and_torso": "Subtle swaying of the hips and torso, maintaining a graceful, flowing movement.",
+    "partnering": "The man and woman maintain a light, non-contact hold, leading and following with hand gestures.",
+    "levels_jumps_turns": "No jumps or floor work; the dancers remain at a standing level, with occasional turns.",
+    "costume_and_props": "Women wear traditional blue, strapless tops with matching skirts, adorned with gold belts and headpieces; the man wears a dark, button-down shirt and trousers.",
+    "cannot_infer": "The low-resolution video makes it difficult to see the exact weight transfer or the speed of the footwork.",
+    "music_heard": {
+     "instruments": [
+      "keyboard",
+      "percussion"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "The women perform a synchronized arm movement, with hands held at shoulder height and fingers gracefully extended."
+     },
+     {
+      "start_s": 26,
+      "end_s": 30,
+      "what": "The man and woman perform a traditional greeting gesture, placing their palms together in front of their chests."
+     },
+     {
+      "start_s": 45,
+      "end_s": 50,
+      "what": "The man and woman move in a circular path, maintaining a graceful, flowing movement with their arms and hands."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -375,6 +584,6 @@
   "polished": false,
   "file": "episodes/lam-vong-laos.json"
  },
- "fingerprint": "e5660a73db11c0e2",
- "updated": "2026-12-16"
+ "fingerprint": "b945fd17b261da88",
+ "updated": "2026-12-17"
 }

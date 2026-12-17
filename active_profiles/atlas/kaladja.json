@@ -1,13 +1,117 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex syncopation",
+          "Prolonged static postures"
+        ],
+        "counts": "Counts 1 and 2 in a steady marching rhythm",
+        "duration_minutes": "15",
+        "game_version": "Dancer and Drummer Mirror: one child steps into a chalk circle and makes a two-count move, while a partner taps the table to match the step"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid pivots",
+          "Sudden stops",
+          "Deep lunges"
+        ],
+        "counts": "Count 1 (step left), count 2 (step right)",
+        "seated_version": "Perform the slow two-beat foot taps while seated on a sturdy chair, focusing on responsive rhythmic coordination with hand claps",
+        "standing_version": "Gentle weight shifts from side to side on counts 1 and 2, holding a chair back for support",
+        "tempo_and_range": "Maintain the native slow tempo; limit stepping distance to small natural strides"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Assess whether the dancer clearly enters the lawonn and presents foot movements that offer rhythmic cues for the makè drummer to catch.",
+          "source": "https://fr.wikipedia.org/wiki/Gwoka"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Entering the lawonn: the dancer steps intentionally into the circle center and aligns their gaze with the makè drummer to initiate the rhythmic dialogue.",
+          "source": "https://fr.wikipedia.org/wiki/Gwoka"
+        },
+        {
+          "description": "Two-beat dialogue: stepping on the slow two-beat meter while allowing the makè drummer to mirror the footwork accents.",
+          "source": "https://fr.wikipedia.org/wiki/Gwoka"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Ability to track a slow 2-beat rhythmic pulse and adjust footwork to spontaneous percussive feedback.",
+          "source": "https://fr.wikipedia.org/wiki/Gwoka"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Participatory swaré léwoz circle (lawonn) where dancers enter individually to improvise with the drummers and respond to the lead singer and chorus.",
+          "source": "https://fr.wikipedia.org/wiki/Gwoka"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "Improvised footsteps responding directly to the lead makè drum within a slow two-beat meter",
+      "formation_and_space": "Within the open center of a circular gathering of spectators and musicians (lawonn)",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Solo dancer in interactive dialogue with the makè drummer; can occur as partner interaction",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Stepping ostentatiously into the open circular area to claim the dance space and summon the makè drummer",
+          "name": "Lawonn entry"
+        }
+      ],
+      "tempo_feel": "Slow and deliberate",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Boula (large hand drum)",
+        "Makè (lead hand drum)",
+        "Chacha (shaker)",
+        "Ti-bwa (wooden sticks)"
+      ],
+      "meter": "2/4",
+      "mood_keywords": [
+        "slow",
+        "reflective",
+        "emotional",
+        "somber",
+        "expressive"
+      ],
+      "musical_form": "Repetitive cyclic boula ostinato under solo vocal exposition and makè improvisation",
+      "reference_recordings": [
+        {
+          "artist": "William Flessel",
+          "title": "Message Ka"
+        }
+      ],
+      "rhythm_pattern": "Slow two-beat syncopated pattern with repetitive boula foundation and improvised makè accents",
+      "sound_description": "A slow, deep two-beat rhythmic pulse anchored by low and mid-tone hand strikes on boula keg drums, layered with dry rattling chacha shakers and ti-bwa rim strikes, over which a solo voice chants in Antillean Creole and a higher-pitched makè drum cuts through with sharp, reactive rhythmic commentary.",
+      "tempo_bpm": "slow",
+      "vocal_style": "Guttural, nasal, rough or smooth Creole singing in call-and-response form"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Enter the lawonn circle facing the drummers to establish contact with the makè",
+        "Shift weight between feet on the slow two-beat pulse",
+        "Execute improvised rhythmic steps toward the makè drum",
+        "Conclude the improvisation and bow or turn to yield the lawonn"
+      ],
+      "formation": "Lawonn (open circle with dancers in the center)",
+      "level_notes": "Beginners focus on maintaining the slow two-beat meter while maintaining eye contact and responsive dialogue with the makè drummer.",
+      "rhythm": "Slow 2-beat meter (rythme à 2 temps, lentement)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "b4a3165019798a22afab1c1744f69d10085ce7bea01ba877931a65a5561fe4ec",
+  "fingerprint": "c54ee7d1bd677b960d527109db9b54b6fa83d9af3114b6ba464e5f09d6c60f0c",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +119,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: posture, what_to_avoid",
+      "Investigate: What specific bodily gestures, foot contacts (e.g. heel, toe, flat), or torso shifts differentiate kaladja from the other slow or moderate gwoka rhythms like léwôz? Evidence needed: Consult pedagogical treatises like Léna Blou's 'Techni'ka' to document specific movement markers."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +136,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How do dancers and makè drummers cue the start and conclusion of an improvised solo during a swaré léwoz in kaladja? Evidence needed: Review archival video footage of traditional swaré léwoz in northern Basse-Terre."
     ]
   },
   "id": "atlas:kaladja",
@@ -45,7 +148,26 @@
   ],
   "music_options": [],
   "name": "Kaladja",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "dea4a158fdd93331",
+      "next_evidence": "Consult pedagogical treatises like Léna Blou's 'Techni'ka' to document specific movement markers.",
+      "question": "What specific bodily gestures, foot contacts (e.g. heel, toe, flat), or torso shifts differentiate kaladja from the other slow or moderate gwoka rhythms like léwôz?",
+      "source": "https://fr.wikipedia.org/wiki/Gwoka",
+      "status": "candidate_unreviewed",
+      "why_needed": "Current documentation describes kaladja rhythmically and socially but lacks step-by-step physical movement codification."
+    },
+    {
+      "domain": "video",
+      "id": "4c87ed51a9d9adc2",
+      "next_evidence": "Review archival video footage of traditional swaré léwoz in northern Basse-Terre.",
+      "question": "How do dancers and makè drummers cue the start and conclusion of an improvised solo during a swaré léwoz in kaladja?",
+      "source": "https://fr.wikipedia.org/wiki/Gwoka",
+      "status": "candidate_unreviewed",
+      "why_needed": "Interactive lessons require clear entry, communicative improvisation, and disengagement conventions."
+    }
+  ],
   "research_file": "research_results/kaladja.json",
   "runtime_active": false,
   "scope": {
@@ -57,8 +179,10 @@
   },
   "slug": "kaladja",
   "sources": [
-    "https://zoukjam.com/en/history/gwo-ka/",
-    "https://en.wikipedia.org/wiki/Gwo_ka"
+    "https://en.wikipedia.org/wiki/Gwo_ka",
+    "https://www.wikidata.org/wiki/Q2915789",
+    "https://fr.wikipedia.org/wiki/Gwoka",
+    "https://es.wikipedia.org/wiki/Gwoka"
   ],
   "state": "researching",
   "video_evidence": []

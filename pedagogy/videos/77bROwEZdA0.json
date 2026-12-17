@@ -1,0 +1,162 @@
+{
+ "youtube_id": "77bROwEZdA0",
+ "slug": "coupe-decale",
+ "dance": "Coupe-Decale",
+ "title": "Afrobeat Dance Moves Tutorial -  Coupé Décalé dance",
+ "channel": "OneHowto",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-17T18:11:04Z",
+ "url": "https://www.youtube.com/watch?v=77bROwEZdA0",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor explains steps step-by-step with clear verbal directions and counts. She demonstrates alongside another dancer while facing the camera.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Introduction of instructor and dance style"
+   },
+   {
+    "t": "0:34",
+    "segment": "breakdown",
+    "note": "Breaking down the M'kpaye step"
+   },
+   {
+    "t": "1:47",
+    "segment": "music_practice",
+    "note": "Practicing steps to music"
+   }
+  ],
+  "counting_scheme": "5-6-7-8 / 1-2-3",
+  "cues": [
+   "1, 2, 3",
+   "head, chest, hip",
+   "5, 6, 7 and"
+  ],
+  "metaphors": [
+   "walk in an organic way"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "mirror"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "M'kpaye (Coupé Décalé Step)",
+    "counts": "1-2-3",
+    "description": "Walking organic steps lifting arms and tapping head, chest, and hip"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear breakdown of arm and foot coordination",
+    "Repetition of counts"
+   ],
+   "what_hinders": [
+    "Quick transitions between spoken instruction and music"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:34",
+    "text": "We'll start with one of the most characteristic steps of coupé décalé."
+   },
+   {
+    "t": "0:40",
+    "text": "We'll simply do three steps at a time."
+   },
+   {
+    "t": "1:22",
+    "text": "Let's do it. 5, 6, 7 and."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 15,
+    "topic": "teaching",
+    "observation": "Instructor stands in front of camera introducing the dance style with a backing dancer",
+    "viewpoint": "front, unknown",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 40,
+    "end_s": 60,
+    "topic": "movement",
+    "observation": "Instructor demonstrates arm movements and walking steps slowly",
+    "viewpoint": "front, mirror",
+    "cannot_infer": "exact weight transfer",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 122,
+    "end_s": 142,
+    "topic": "movement",
+    "observation": "Instructor counts out loud and demonstrates head and chest touches",
+    "viewpoint": "front, mirror",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Breaking down a single step into components (head, chest, hip) with progressive counts."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-17T18:35:50Z",
+  "window": {
+   "start_s": 14,
+   "end_s": 494,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3 / 5-6-7-8",
+    "steps": [
+     {
+      "t": "0:54",
+      "name": "Mkpaye",
+      "counts": "1-2-3",
+      "feet": "Step with the right foot, then left, then right, while keeping the knees bent and bouncing",
+      "body": "Lift one arm in front of the other, alternating arms with each step"
+     },
+     {
+      "t": "1:25",
+      "name": "Head and chest movement",
+      "counts": "1-2-3",
+      "feet": "Continue the basic bouncing step",
+      "body": "Nod the head twice, then move the chest forward and back, then repeat the head and chest movements"
+     }
+    ],
+    "pattern": "The steps are performed in a continuous, rhythmic sequence, repeating the basic bouncing step while incorporating upper body movements.",
+    "cannot_tell": "The exact tempo of the music is not specified, and the video is in English.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "one_reading"
+ }
+}

@@ -44,7 +44,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Cotillion",
   "wikidata_qid": "Q2998594",
   "unesco": false,
-  "hero_video_youtube_id": "0IC74uD6o2s",
+  "hero_video_youtube_id": "_LDMfMlMkCE",
+  "video_stack": [
+   {
+    "youtube_id": "_LDMfMlMkCE",
+    "role": "hero",
+    "title": "cotillion dance",
+    "channel": "mattlyn sacamil",
+    "hd": false
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -107,14 +116,11 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-07T17:41:23Z",
-   "soft_fail": [
-    "hd",
-    "named"
-   ]
+   "verdict": "pass",
+   "checked_at": "2026-12-17T17:40:57Z",
+   "soft_fail": []
   },
   "related_slugs": [
    "quadrille",
@@ -345,36 +351,147 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 14,
   "of": 15,
   "missing": [
    {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "-P3BWBy7Wwo",
+   "url": "https://www.youtube.com/watch?v=-P3BWBy7Wwo",
+   "title": "Can i have this dance/COTILLION DANCE TUTORIAL",
+   "channel": "JAHZ for Fun",
+   "analysed_on": "2026-12-17",
+   "level": "beginner",
+   "language": "Filipino / English",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:21",
+     "seconds": 21,
+     "segment": "breakdown",
+     "note": "Explaining entrance order by pair"
+    },
+    {
+     "t": "0:30",
+     "seconds": 30,
+     "segment": "breakdown",
+     "note": "Demonstrating couple entrance and hand raising"
+    },
+    {
+     "t": "1:31",
+     "seconds": 91,
+     "segment": "breakdown",
+     "note": "Teaching 3 steps forward and partner positioning"
+    },
+    {
+     "t": "1:59",
+     "seconds": 119,
+     "segment": "breakdown",
+     "note": "Circle formation and partner swapping"
+    },
+    {
+     "t": "2:31",
+     "seconds": 151,
+     "segment": "breakdown",
+     "note": "Open and close position with turns"
+    },
+    {
+     "t": "3:07",
+     "seconds": 187,
+     "segment": "breakdown",
+     "note": "Small circle motion and side steps"
+    },
+    {
+     "t": "4:15",
+     "seconds": 255,
+     "segment": "full_demo",
+     "note": "Full performance demonstration in costume under tent"
+    },
+    {
+     "t": "7:28",
+     "seconds": 448,
+     "segment": "breakdown",
+     "note": "Outdoor practice session reviewing steps"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Entrance and hand hold",
+     "counts": "1-2-3",
+     "description": "Couples enter holding hands and raise arms high as they reach the front"
+    },
+    {
+     "name": "Side step circle",
+     "counts": "1-8",
+     "description": "Pairs step side by side to form a circle and change partners"
+    },
+    {
+     "name": "Turn and bow",
+     "counts": "1-4",
+     "description": "Partners turn around and bow together"
+    }
+   ],
+   "cues": [
+    "Hawak kamay",
+    "Taas ng kamay",
+    "3 steps forward",
+    "Turn around"
+   ],
+   "teacher_style": "The teacher guides participants step-by-step through group formations, entrances, and partnering cues. She uses on-screen text instructions and verbal prompts to direct the groups.",
+   "distinctive_method": "Integrating entrance logistics, debutant protocol, and full traditional cotillion figures into a single comprehensive tutorial.",
+   "what_works": [
+    "Clear on-screen text captions describing each movement",
+    "Repetitive practice of counts and formations"
+   ],
+   "what_hinders": [
+    "Audio and visual crowding in practice footage"
+   ],
+   "evidence": [
+    {
+     "start_s": 22,
+     "end_s": 33,
+     "topic": "teaching",
+     "observation": "Teacher calls pairs out one by one from backstage while they walk into practice area",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact footwork details due to wide outdoor shot",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 137,
+     "end_s": 150,
+     "topic": "movement",
+     "observation": "Pairs step forward, hold hands, side step, and turn around in 3 steps",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "precise weight transfer",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 5,
+  "gaps": 4,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/cotillion-france.json"
  },
- "fingerprint": "b2a818891fed1ff3",
- "updated": "2026-12-16"
+ "fingerprint": "74ac303abcf8bae0",
+ "updated": "2026-12-17"
 }

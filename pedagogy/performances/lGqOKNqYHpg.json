@@ -1,0 +1,60 @@
+{
+ "youtube_id": "lGqOKNqYHpg",
+ "slug": "plinn",
+ "dance": "Plinn",
+ "kind": "performance",
+ "analysed_at": "2026-12-17T18:52:19Z",
+ "url": "https://www.youtube.com/watch?v=lGqOKNqYHpg",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor covered stage, public performance or competition",
+  "dancers": "large group of mixed men and women",
+  "formation_and_space": "large circle, moving counter-clockwise",
+  "posture": "upright torso, knees slightly bent, weight centered",
+  "footwork": "rhythmic stepping pattern, weight transfer on the beat, small hops",
+  "arms_and_hands": "arms linked with neighbors, held at waist level",
+  "hips_and_torso": "minimal movement, torso remains relatively still",
+  "partnering": "none, group dance in a circle",
+  "levels_jumps_turns": "small, low-level hops",
+  "costume_and_props": "casual clothing, some wearing numbered bibs",
+  "cannot_infer": "exact weight transfer and fast footwork details due to camera angle and distance",
+  "music_heard": {
+   "instruments": [
+    "accordion"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "what": "rhythmic, synchronized hopping and stepping in a circle with linked arms"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-17T19:01:30Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A traditional Breton chain dance performed in a circle.",
+    "why": "The description of linked arms, rhythmic stepping, and small hops in a circle matches the characteristics of the Dañs Plinn.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

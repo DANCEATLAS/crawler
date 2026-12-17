@@ -1,0 +1,77 @@
+{
+ "youtube_id": "VSL1fc8kkBM",
+ "slug": "sadi-moma",
+ "dance": "Sadi Moma",
+ "kind": "performance",
+ "analysed_at": "2026-12-17T18:48:36Z",
+ "url": "https://www.youtube.com/watch?v=VSL1fc8kkBM",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "A dance studio with wooden floors, benches, and plants in the background.",
+  "dancers": "One woman, solo.",
+  "formation_and_space": "The dancer moves in a small, confined space, traveling in a short line and then turning to face the center.",
+  "posture": "Upright torso, knees slightly bent, weight shifts between feet.",
+  "footwork": "The footwork consists of walking steps and a side-cross-step pattern, which is synchronized with the music's rhythm. The specific weight transfer and fast footwork are difficult to see due to the camera angle and resolution.",
+  "arms_and_hands": "The arms are held at shoulder height with elbows bent, hands open and moving up and down in rhythm with the steps.",
+  "hips_and_torso": "The torso remains relatively still, with minimal movement.",
+  "partnering": "None, the dancer is performing solo.",
+  "levels_jumps_turns": "The dancer stays on one level, with no jumps or floor work.",
+  "costume_and_props": "The dancer is wearing a blue t-shirt and jeans. No props are used.",
+  "cannot_infer": "The exact weight transfer and fast footwork are difficult to see due to the camera angle and resolution.",
+  "music_heard": {
+   "instruments": [
+    "accordion",
+    "clarinet",
+    "percussion"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "7/8"
+  },
+  "signature_moments": [
+   {
+    "start_s": 46,
+    "end_s": 50,
+    "what": "Three walking steps followed by two quick steps while turning to face the center."
+   },
+   {
+    "start_s": 54,
+    "end_s": 56,
+    "what": "Two steps backward with arms moving down."
+   },
+   {
+    "start_s": 102,
+    "end_s": 106,
+    "what": "A side-cross-in-front and side-cross-behind step pattern."
+   },
+   {
+    "start_s": 114,
+    "end_s": 117,
+    "what": "A side-step-cross pattern with arms moving up."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-17T19:00:53Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A solo instructional demonstration of the Bulgarian folk dance Sadi Moma.",
+    "why": "The video title, music, and described footwork patterns align with the traditional Bulgarian 7/8 rhythm and W-position arm movements of Sadi Moma.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

@@ -33,6 +33,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Naleyo",
   "wikidata_qid": "Q124339531",
   "unesco": false,
+  "hero_video_youtube_id": "VhswIOq9mBM",
+  "video_stack": [
+   {
+    "youtube_id": "VhswIOq9mBM",
+    "role": "hero",
+    "title": "NALEYO & EKAARO by Ndere Troupe- Traditional dance from KARAMOJA",
+    "channel": "Ndere Cultural Centre",
+    "hd": true
+   },
+   {
+    "youtube_id": "5zg_aA6OuBQ",
+    "role": "rendition",
+    "title": "Pokot Naleyo dance, Uganda",
+    "channel": "Gwokto La'Kitgum",
+    "hd": true
+   },
+   {
+    "youtube_id": "eYAo2AabbTg",
+    "role": "rendition",
+    "title": "Naleyo dance workshop from Karamoja",
+    "channel": "Bernard Sserwanga",
+    "hd": false
+   },
+   {
+    "youtube_id": "Tye0IWzvwKk",
+    "role": "rendition",
+    "title": "Naleyo Dance From Karamoja, Uganda",
+    "channel": "ANGURA EVERLYNE",
+    "hd": false
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -45,7 +76,13 @@
   "pipeline_version": "v3.3",
   "profile_long": "Naleyo, also known as Naleyo Dance, is a traditional courtship dance rooted in the pastoral culture of the Karamajong people in North Eastern Uganda. The Karamajong live an agro-pastoral herding lifestyle and speak NgaKarimojong, an Eastern Nilotic language. Embedded within the agricultural and pastoral cycle, the dance is held as a yearly tradition following the harvest season, providing a communal forum where young people meet, display vitality, and celebrate their shared heritage.\n\nThe spatial structure of Naleyo is defined by two opposing, parallel lines, positioning men on one side and women directly opposite them. As the ensemble begins to play, the two lines dance facing each other. The defining physical hallmark of Naleyo is the high jumping executed by both men and women. Facing their counterparts across the open floor, dancers spring vertically off the ground. In this arena, women exercise courtship agency by actively selecting their dancing partners, transforming the paired lines into an energetic dialogue of romantic interest and physical prowess.\n\nMusic for the dance relies on an ensemble of traditional instruments that lay down an insistent acoustic foundation. The accompaniment features the adungu, an arched harp, the resonant beat of the ngoma drum, and the rattling percussion of the ekitirikiti. The interlocking melodies of the adungu and the driving percussive cadence of the drums fuel the rhythm, matching the momentum required for repeated, airborne elevations.\n\nAttire plays an integral role in the visual presentation of Naleyo. Men dance wearing a headdress crafted from animal skin, paired with an animal hide skirt and a decorative belt assembled from beads. Women wear skirts fashioned from animal hide and complement their garments with beaded necklaces. These hide garments and beaded ornaments reflect the pastoral material culture of the Karamajong, swaying and accentuating the vertical rise and descent of each leap under the open sky of post-harvest celebrations.",
   "movie_ready": true,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-17T17:47:29Z",
+   "soft_fail": []
+  }
  },
  "profile": {
   "sections": {
@@ -243,7 +280,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -251,40 +288,76 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "VhswIOq9mBM",
+   "url": "https://www.youtube.com/watch?v=VhswIOq9mBM",
+   "analysed_on": "2026-12-17",
+   "observation": {
+    "setting": "outdoor stone-paved stage at night, decorated with Ugandan flags and drums",
+    "dancers": "group of mixed men and women in traditional attire",
+    "formation_and_space": "lines and semi-circles, moving in place and traveling across the space",
+    "posture": "upright torso with soft knees, bouncing into the beat",
+    "footwork": "fast, rhythmic stepping and stomping, lifting feet high in jumps and light hops",
+    "arms_and_hands": "arms held out, sometimes bent at elbows or holding sticks and microphones",
+    "hips_and_torso": "bouncing and swaying hips",
+    "partnering": "none",
+    "levels_jumps_turns": "frequent high vertical jumps and low crouching squats",
+    "costume_and_props": "red and yellow plaid skirts, bead necklaces, headbands, and wooden sticks",
+    "cannot_infer": "exact acoustic instrument details beyond drums and vocals; precise footwork details obscured by speed and low light",
+    "music_heard": {
+     "instruments": [
+      "drums"
+     ],
+     "vocals": "call and response",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 36,
+      "end_s": 42,
+      "what": "high vertical jumping with legs tucked"
+     },
+     {
+      "start_s": 149,
+      "end_s": 158,
+      "what": "group marching and stepping energetically with sticks raised"
+     },
+     {
+      "start_s": 226,
+      "end_s": 235,
+      "what": "synchronized side-to-side stomping in a line"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 8,
+  "gaps": 7,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/naleyo.json"
  },
- "fingerprint": "d412d3e2d457565f",
- "updated": "2026-11-21"
+ "fingerprint": "ee3c89c7eaa8c739",
+ "updated": "2026-12-17"
 }

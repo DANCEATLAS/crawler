@@ -61,8 +61,8 @@ The product, as the owner defined it on 13 December: the best teacher, with the 
 
 | part | state | lines it rests on | work | in part | do not |
 |---|---|---|---|---|---|
-| **L0.1** The best teacher | partial | 261 | 8 | 173 | 80 |
-| **L0.2** The widest knowledge | partial | 238 | 21 | 82 | 135 |
+| **L0.1** The best teacher | partial | 261 | 8 | 179 | 74 |
+| **L0.2** The widest knowledge | partial | 238 | 21 | 84 | 133 |
 | **L0.3** Its behaviour fitted to each person | nothing | 104 | 4 | 29 | 71 |
 | **L0.4** People want to keep using it | nothing | 58 | 2 | 8 | 48 |
 
@@ -80,7 +80,16 @@ The weakest links: the lines where nothing exists that the most of the launch re
 
 ## What moved in the last seven days
 
-better: 50, worse: 12, new: 270, gone: 14
+better: 59, worse: 12, new: 270, gone: 14
+- better: **T.topic.when_moving_itself_becomes_a_compulsion** from nothing to partial (2026-12-17)
+- better: **T.topic.a_passion_that_is_good_and_one_that_holds** from nothing to partial (2026-12-17)
+- better: **T.topic.moving_in_place_of_a_screen_that_holds** from nothing to partial (2026-12-17)
+- better: **T.topic.dancing_together_and_pain** from nothing to partial (2026-12-17)
+- better: **T.topic.answering_to_another_person** from nothing to partial (2026-12-17)
+- better: **T.topic.bonds_with_one_side_only** from nothing to partial (2026-12-17)
+- better: **X.chair.deaf_learner** from nothing to partial (2026-12-17)
+- better: **A11.20** from paper to partial (2026-12-17)
+- better: **A11.7** from paper to partial (2026-12-17)
 - better: **A11.7** from unknown to paper (2026-12-17)
 - better: **X1.6** from nothing to paper (2026-12-17)
 - better: **X1.5** from nothing to partial (2026-12-17)
@@ -92,20 +101,11 @@ better: 50, worse: 12, new: 270, gone: 14
 - better: **X15.22** from paper to partial (2026-12-17)
 - better: **P14.6** from paper to partial (2026-12-17)
 - better: **F8.1.4** from paper to partial (2026-12-17)
-- better: **T.topic.dependence_on_a_machine_that_talks** from nothing to partial (2026-12-17)
-- better: **T.topic.machines_that_befriend_and_loneliness** from nothing to partial (2026-12-17)
-- better: **T.topic.reading_a_feeling_from_a_face** from nothing to partial (2026-12-17)
-- better: **T.topic.signs_of_interest_in_a_person** from nothing to partial (2026-12-17)
-- better: **T.topic.finding_what_a_person_likes_by_showing** from nothing to partial (2026-12-17)
-- better: **N1.m1** from unknown to partial (2026-12-17)
-- better: **F.watch.children_and_devices** from nothing to partial (2026-12-17)
-- better: **F8.1.4** from unknown to paper (2026-12-17)
-- better: **X.chair.wheelchair_dancer** from nothing to partial (2026-12-16)
 
 ## What waits for a session
 
 - Lines the machine proposed and a second model confirmed, to be adopted or thrown out by a session: 0.
-- Candidates of the red team waiting for a judgement: 26.
+- Candidates of the red team waiting for a judgement: 29.
 - Lines never gone over by a session: 753.
 - What only the owner can decide, and is not decided:
   - **Q3** How many dances must stand ready at the launch: all that may be taught, or a first set that is whole? (never put to him)
@@ -609,7 +609,7 @@ better: 50, worse: 12, new: 270, gone: 14
     - [ ] **F8.1.5** A reading marked 'about something the list lacks' becomes a line of the list
 - [~] **F9** The technology watch: six capabilities last checked on 11 November; devices and the platforms an agent runs on were read again on 13 December by a session's search
 
-### A. The library (69 lines: 0 work, 31 in part, 38 do not)
+### A. The library (69 lines: 0 work, 33 in part, 36 do not)
   - [~] **A.line.1** On the starting line a dance has: passed every quality gate and the independent judge
   - [~] **A.line.2** On the starting line a dance has: origins, meaning and occasions, dress and setting — written from sources
   - [~] **A.line.3** On the starting line a dance has: known to be living, revived or historical
@@ -635,7 +635,7 @@ better: 50, worse: 12, new: 270, gone: 14
   - [ ] **A11.4** Other platforms, other languages: Chinese, Japanese, Russian, Korean teaching lives elsewhere
   - [ ] **A11.5** Dance descriptions on paper: steps with counts for dances no video teaches
   - [ ] **A11.6** Heritage registers: official descriptions, communities, living status
-  - [ ] **A11.7** Research beyond medicine: ethnochoreology, dance history, theses
+  - [~] **A11.7** Research beyond medicine: ethnochoreology, dance history, theses
   - [ ] **A11.8** Music as data: meter, tempo range, rhythm pattern, instruments
   - [ ] **A11.9** A movement signature: the same 25 questions for every dance (what leads, level, energy, hold, footwork kind, set or improvised), so dances can be compared
   - [ ] **A11.10** Masters and landmark recordings: whom to watch and what to notice
@@ -648,7 +648,7 @@ better: 50, worse: 12, new: 270, gone: 14
   - [ ] **A11.17** Time: first mentions, the name's rise and fall
   - [ ] **A11.18** Motion data: the movement as numbers, for a mentor that sees
   - [ ] **A11.19** The conditions that shaped the movement: why the dance is danced as it is: the room and the crowd, the floor, the shoes and the dress, who was allowed to dance with whom and when
-  - [ ] **A11.20** The dossier is counted: for every published dance, which kinds of source say something about each subject, and whether anything compares them (the first step of the plan of 30 November: 'count what we have ... it shows where every dance is thin')
+  - [~] **A11.20** The dossier is counted: for every published dance, which kinds of source say something about each subject, and whether anything compares them (the first step of the plan of 30 November: 'count what we have ... it shows where every dance is thin')
 - [~] **A12** Packages built to the end by hand: three of five
 - [~] **A13** One dance, one page
 - [~] **A14** The list of what spreads
@@ -683,7 +683,7 @@ better: 50, worse: 12, new: 270, gone: 14
 ## The lines the machine counts (685), by kind
 
 Each is bound to a thing the machine makes or keeps (a stage of the night, a subject of study, a hole, an open item of the ledger) and takes its state from it. `CHECKLIST.md` writes each one out.
-- `topic`: 144 lines: 0 work, 107 in part, 37 do not
+- `topic`: 144 lines: 0 work, 113 in part, 31 do not
 - `board`: 110 lines: 41 work, 35 in part, 34 do not
 - `hole`: 96 lines: 0 work, 0 in part, 96 do not
 - `ledger`: 81 lines: 0 work, 0 in part, 81 do not
@@ -692,7 +692,7 @@ Each is bound to a thing the machine makes or keeps (a stage of the night, a sub
 - `practice`: 43 lines: 0 work, 43 in part, 0 do not
 - `drill`: 40 lines: 2 work, 20 in part, 18 do not
 - `card`: 29 lines: 0 work, 14 in part, 15 do not
-- `chair`: 27 lines: 0 work, 5 in part, 22 do not
+- `chair`: 27 lines: 0 work, 6 in part, 21 do not
 - `watch`: 14 lines: 0 work, 5 in part, 9 do not
 - `workflow`: 13 lines: 0 work, 0 in part, 13 do not
 

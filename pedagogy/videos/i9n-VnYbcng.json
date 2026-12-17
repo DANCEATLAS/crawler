@@ -1,0 +1,183 @@
+{
+ "youtube_id": "i9n-VnYbcng",
+ "slug": "varsovienne",
+ "dance": "Varsovienne",
+ "title": "VARSOVIENNE Tutorial (cutting video) 😂😂",
+ "channel": "Joe",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-17T18:15:08Z",
+ "url": "https://www.youtube.com/watch?v=i9n-VnYbcng",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher introduces the dance and her co-presenters before the group performs the steps. The instruction is primarily delivered through on-screen text overlays while the group demonstrates the movements.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:04",
+    "segment": "intro",
+    "note": "The teacher introduces herself and her group members."
+   },
+   {
+    "t": "0:10",
+    "segment": "context",
+    "note": "The teacher provides a brief history and origin of the Varsovienne."
+   },
+   {
+    "t": "0:51",
+    "segment": "breakdown",
+    "note": "The group demonstrates the first part of the dance with on-screen text instructions."
+   },
+   {
+    "t": "1:34",
+    "segment": "breakdown",
+    "note": "The group demonstrates the second part of the dance with on-screen text instructions."
+   },
+   {
+    "t": "2:09",
+    "segment": "music_practice",
+    "note": "The group performs the full dance to music."
+   }
+  ],
+  "counting_scheme": "1-2-3",
+  "cues": [
+   "1-2-3"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Varsovienne step",
+    "counts": "1-2-3",
+    "description": "A step involving a graceful movement and a pause motif."
+   },
+   {
+    "name": "Mazurka step",
+    "counts": "1-2-3",
+    "description": "A step performed diagonally forward."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "The on-screen text provides clear instructions for each step.",
+    "The group demonstrates the steps in a slow and repetitive manner."
+   ],
+   "what_hinders": [
+    "The lack of verbal explanation for the steps makes it harder to understand the technique.",
+    "The video relies heavily on text overlays rather than direct instruction."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:11",
+    "text": "This video is about an international folk dance, the Varsovienne or the Varsoviana."
+   },
+   {
+    "t": "0:17",
+    "text": "This is a graceful and delightful dance performed by a man and a woman."
+   },
+   {
+    "t": "0:22",
+    "text": "It was originated in Poland on 1850."
+   },
+   {
+    "t": "0:27",
+    "text": "So this dance is 3/4 in time."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "teaching",
+    "observation": "The teacher stands in front of the camera and introduces the dance and her group members.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 51,
+    "end_s": 60,
+    "topic": "movement",
+    "observation": "The group performs the Varsovienne step in a synchronized manner.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 147,
+    "end_s": 156,
+    "topic": "movement",
+    "observation": "The group performs the mazurka step diagonally forward.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher uses on-screen text overlays to guide the students through the steps while the group demonstrates them."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-17T18:40:53Z",
+  "window": {
+   "start_s": 31,
+   "end_s": 511,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3",
+    "steps": [
+     {
+      "t": "0:51",
+      "name": "Varsovienne step",
+      "counts": "1-2-3",
+      "feet": "Step on the right foot, then step on the left foot, then step on the right foot",
+      "body": "The dancers are in a side-by-side position, holding hands with arms raised above their heads"
+     },
+     {
+      "t": "1:47",
+      "name": "Mazurka step",
+      "counts": "1-2-3",
+      "feet": "Step on the right foot, then step on the left foot, then hop on the left foot",
+      "body": "The dancers move diagonally forward to the right"
+     },
+     {
+      "t": "1:57",
+      "name": "Mazurka step",
+      "counts": "1-2-3",
+      "feet": "Step on the left foot, then step on the right foot, then hop on the right foot",
+      "body": "The dancers move diagonally forward to the left"
+     }
+    ],
+    "pattern": "The dance consists of a series of Varsovienne steps followed by a sequence of Mazurka steps and Varsovienne steps, which are then repeated.",
+    "cannot_tell": "The video is a compilation of different clips, and the dancers' feet are sometimes partially out of frame.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "one_reading"
+ }
+}

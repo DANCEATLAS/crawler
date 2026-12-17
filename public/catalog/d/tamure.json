@@ -334,25 +334,98 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "Interviewing Dancers from Heiva i Kaua'i Behind the Scenes! - THW Community Connections 07.18.2025",
+    "url": "https://archive.org/details/hctvhi-Interviewing_Dancers_from_Heiva_i_Kaua_i_Behind_the_Scenes_THW_Community_Connections_07.18",
+    "year": 2025,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "In this week’s Community Connections, we go behind the scenes at Heiva I Kauaʻi—the island’s annual Tahitian dance and drumming festival at Kapa‘a Beach Park! Meet the passionate committee members and talented dancers of Tumuana (formerly Ori Tahiti) as they prepare for a weekend filled with traditi",
+    "source": "archive"
+   },
+   {
+    "title": "Kūlike Kākou: Stand Together",
+    "url": "https://archive.org/details/usftvca-K_like_K_kou_-_Stand_Together",
+    "year": 2024,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Join Hui O Hawai’i’s 50th Anniversary Lūʻau: Kūlike Kākou on April 20th at the McLaren Conference Center! Doors open at 5 pm, and there will be a Hawaiian food buffet, a raffle, live music, hula, and ‘ori Tahiti (Tahitian dance) ❤️🌺 Produced by Hailey Jose",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-16T20:05:43Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "ab_tYof60I4",
+   "url": "https://www.youtube.com/watch?v=ab_tYof60I4",
+   "analysed_on": "2026-12-17",
+   "observation": {
+    "setting": "Dance studio with wooden floor, mirrors on one side, and ballet bars, appearing to be a practice or class session",
+    "dancers": "Group of mostly women of various ethnicities, dancing together",
+    "formation_and_space": "Scattered group formation facing different directions, moving dynamically across the room",
+    "posture": "Torso upright with a slight forward lean in the hips, knees bent and bouncing with body weight centered on the balls of the feet",
+    "footwork": "Rhythmic stepping and shifting weight side-to-side and forward-backward in time with the fast percussive beat",
+    "arms_and_hands": "Arms held out, waving, or crossed over the chest, alternating between extended gestures and hip-level movements",
+    "hips_and_torso": "Rapid hip shaking and side-to-side rotations synchronized with the music",
+    "partnering": "None",
+    "levels_jumps_turns": "Knees bent in a low level stance with continuous bouncing, occasional turns",
+    "costume_and_props": "Casual practice wear including sports bras, tank tops, skirts, and wrap-around skirts or pareos",
+    "cannot_infer": "Low-resolution sampled frames and camera movement do not establish exact weight transfer or fast footwork details.",
+    "music_heard": {
+     "instruments": [
+      "percussion drum",
+      "guitar",
+      "ukulele"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 8,
+      "end_s": 15,
+      "what": "Dancers perform rapid hip shaking while shifting weight and stepping with bent knees."
+     },
+     {
+      "start_s": 35,
+      "end_s": 42,
+      "what": "Dancers cross arms over their chests and shake their hips vigorously while smiling at the camera."
+     },
+     {
+      "start_s": 111,
+      "end_s": 119,
+      "what": "A dancer in the foreground shakes her hips with arms crossed while others move in formation behind her."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -362,6 +435,6 @@
   "polished": false,
   "file": "episodes/tamure.json"
  },
- "fingerprint": "95a7e192d39c7d68",
- "updated": "2026-12-16"
+ "fingerprint": "2d4fd2e11e04af1e",
+ "updated": "2026-12-17"
 }

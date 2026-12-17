@@ -1,0 +1,431 @@
+{
+ "slug": "sankirtana-manipur-india",
+ "name": "Sankirtana",
+ "pack_version": "e2",
+ "built_at": "2026-12-17T19:25:49Z",
+ "researched_at": "2026-12-17T16:29:27Z",
+ "qc_score": 9.55,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A senior guru trained directly through traditional master-disciple lineage in Manipur.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Sankirtana",
+   "Meitei Sankirtan",
+   "Meitei Nat Sankirtan",
+   "Meitei Sankirtana",
+   "Meitei Nat Sankirtana"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Sankirtana",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Living Manifestation: Drums and Tears of Manipur",
+     "This is Sankirtana. 15th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (KLLEkjwRDFU)",
+     "Title card: Sankirtana · India · 15th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The earliest documented kirtana in Manipur dates to the fifteenth century under King Kiyamba (1467–1508) in a small Vishnu shrine at Vishnupur.",
+     "In the eighteenth century, King Garibniwaz (reigned 1709–1748) participated in Ramanandi worship, spreading the performance in the form of Bangdesh or Ariba Pala.",
+     "During the nineteenth century, Rajarshi Bhagyachandra introduced Nata Sankirtana, which culminated during the reign of King Chandrakirti (1850–1886) with the presentation of sixty-four rasas over thirty-two days."
+    ],
+    "on_screen": [
+     "Map: India · South Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Regarded by Meitei Vaishnavas as the visible manifestation of God, Sankirtana serves as an essential social and spiritual bond.",
+     "It sanctifies religious calendar markers as well as key domestic milestones: child ear-piercing for boys and girls, the adolescent sacred thread investiture for males, marriages, and funerary transitions.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Nata Sankirtana: Ritual singing, dancing and drumming of Manipur (Vol. IX) (https://archive.org/details/dni.ncaa.IGNCA-433-UM)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Performances are staged in the round within temple mandapas or residential courtyards.",
+     "Two drummers and roughly ten singer-dancers execute synchronized movements while playing instruments and singing narratives of Krishna's life.",
+     "The performers, termed nata, incorporate formal movement structures rooted in pre-Vaishnavite dance."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (KLLEkjwRDFU)",
+     "Signature moves — MISSING",
+     "Formation: In the round inside a mandapa or domestic courtyard encircled by seated worshippers."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration",
+    "needs": [
+     "signature_moves"
+    ]
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The musical core rests upon two drummers playing alongside approximately ten singer-dancers.",
+     "Singing and drumming are interwoven with narrative verses detailing the deeds of Krishna.",
+     "Listen for the drums.",
+     "Devotional singing delivered by an ensemble of ten singer-dancers accompanied by the percussive resonance of two ritual drums, moving through theological narratives to provoke intense emotional responses."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "costume_and_setting",
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key historical figures include King Kiyamba (1467–1508), King Garibniwaz (reigned 1709–1748), Rajarshi Bhagyachandra, and King Chandrakirti (reigned 1850–1886).",
+     "The dominant repertoire across the Manipur valley is Nata Pala.",
+     "The performance tradition is maintained through oral and direct physical transmission from master to disciple within the Meitei Vaishnava community, passing theological narratives, drumming compositions, and dance movements across generations."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Sankirtana is influence of Lai Haraoba: Contributed formal movement and music elements along with Sankirtana to create classical Manipuri dance.",
+     "Sankirtana is influence of Huiyen Lallong: Combined with Sankirtana, Lai Haraoba, and Raaslila to form classical Manipuri dance.",
+     "Sankirtana is sibling of Raaslila: Shares Vaishnavite theological roots and helped form classical Manipuri dance.",
+     "Sankirtana is child of Manipuri dance: The Indian classical dance recognized by Sangeet Natak Akademi evolved from the fusion of Sankirtana, Huiyen Lallong, Lai Haraoba, and Raaslila."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Sankirtana is considered the visible manifestation of God by the Meitei Vaishnava community; performances are sacred prayers marking life-cycle sacraments and temple rites where spectators frequently prostrate before performers."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Inside Manipur's temple mandapas, two drummers and ten singer-dancers invoke the deeds of Krishna with an intensity that moves entire communities to tears.",
+     "Sources: 5 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [
+   "drums"
+  ],
+  "vocal_style": "Ritual devotional singing narrating the lives and deeds of Krishna.",
+  "musical_form": "Cyclic ritual forms incorporating styles such as Nata Pala, Ariba Pala, Manohar Sai Pala, Khubak Eshei, Holi Pala, and Shayan.",
+  "mood": [
+   "devotional",
+   "ecstatic",
+   "solemn",
+   "dignified",
+   "emotional"
+  ],
+  "sound_description": "Devotional singing delivered by an ensemble of ten singer-dancers accompanied by the percussive resonance of two ritual drums, moving through theological narratives to provoke intense emotional responses.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Sankirtana (India). Instruments: drums. Vocal style: Ritual devotional singing narrating the lives and deeds of Krishna.. Form: Cyclic ritual forms incorporating styles such as Nata Pala, Ariba Pala, Manohar Sai Pala, Khubak Eshei, Holi Pala, and Shayan.. Mood: devotional, ecstatic, solemn, dignified, emotional. It should sound like this: Devotional singing delivered by an ensemble of ten singer-dancers accompanied by the percussive resonance of two ritual drums, moving through theological narratives to provoke intense emotional responses. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "KLLEkjwRDFU",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": null,
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3A%EA%AF%83%EA%AF%A9%EA%AF%87%EA%AF%A9_%EA%AF%85%EA%AF%A0_%EA%AF%84%EA%AF%82%EA%AF%A5_%EA%AF%91%EA%AF%83%EA%AF%81%EA%AF%A8%EA%AF%A1_%EA%AF%86%EA%AF%A3%EA%AF%82%EA%AF%A3%EA%AF%9D.jpg",
+    "https://commons.wikimedia.org/wiki/File%3APung_Cholom_Manipur.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/%EA%AF%83%EA%AF%A9%EA%AF%87%EA%AF%A9_%EA%AF%85%EA%AF%A0_%EA%AF%84%EA%AF%82%EA%AF%A5_%EA%AF%91%EA%AF%83%EA%AF%81%EA%AF%A8%EA%AF%A1_%EA%AF%86%EA%AF%A3%EA%AF%82%EA%AF%A3%EA%AF%9D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/19/%EA%AF%83%EA%AF%A9%EA%AF%87%EA%AF%A9_%EA%AF%85%EA%AF%A0_%EA%AF%84%EA%AF%82%EA%AF%A5_%EA%AF%91%EA%AF%83%EA%AF%81%EA%AF%A8%EA%AF%A1_%EA%AF%86%EA%AF%A3%EA%AF%82%EA%AF%A3%EA%AF%9D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Chaoba Singh, Thangjam / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%EA%AF%83%EA%AF%A9%EA%AF%87%EA%AF%A9_%EA%AF%85%EA%AF%A0_%EA%AF%84%EA%AF%82%EA%AF%A5_%EA%AF%91%EA%AF%83%EA%AF%81%EA%AF%A8%EA%AF%A1_%EA%AF%86%EA%AF%A3%EA%AF%82%EA%AF%A3%EA%AF%9D.jpg",
+    "description": "A picture depicting the Meitei/Meetei/Manipuri Nat Pala and Cholom music artist."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Pung_Cholom_Manipur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Pung_Cholom_Manipur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Ramesh Lalwani / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APung_Cholom_Manipur.jpg",
+    "description": "The Pung cholom is a Manipuri dance. It is the soul of Manipuri Sankirtana music and Classical Manipuri dance. The Pung Cholom is a unique classical dance of Manipur. This dance may be performed by men or women and is usually a prelude to the Ras Lila. In this style, the dancers play the pung (a form of hand beaten drum) while they dance at the same time. Dancers need to be graceful and acrobatic "
+   }
+  ],
+  "footage": [
+   {
+    "title": "Nata Sankirtana: Ritual singing, dancing and drumming of Manipur (Vol. IX)",
+    "url": "https://archive.org/details/dni.ncaa.IGNCA-433-UM",
+    "year": 1992,
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Nata Sankirtana: Ritual singing, dancing and drumming of Manipur (Vol. VIII)",
+    "url": "https://archive.org/details/dni.ncaa.IGNCA-432-UM",
+    "year": 1992,
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Nata Sankirtana: Ritual singing, dancing and drumming of Manipur (Vol. II)",
+    "url": "https://archive.org/details/dni.ncaa.IGNCA-426-UMLB",
+    "year": 1992,
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Nata Sankirtana: Ritual singing, dancing and drumming of Manipur (Vol. VII)",
+    "url": "https://archive.org/details/dni.ncaa.IGNCA-431-UMLB",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Nata Sankirtana: Ritual singing, dancing and drumming of Manipur (Vol. XIII)",
+    "url": "https://archive.org/details/dni.ncaa.IGNCA-437-UM",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Nata Sankirtana: Ritual singing, dancing and drumming of Manipur (Vol. XX)",
+    "url": "https://archive.org/details/dni.ncaa.IGNCA-444-UMHB",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Circular mandapa seating arrangement",
+   "Two drummers leading central movement",
+   "Prostration of devotees on the courtyard floor"
+  ],
+  "costume_notes": null,
+  "setting_notes": "Regarded by Meitei Vaishnavas as the visible manifestation of God, Sankirtana serves as an essential social and spiritual bond. It sanctifies religious calendar markers as well as key domestic milestones: child ear-piercing for boys and girls, the adolescent sacred thread investiture for males, marriages, and funerary transitions.",
+  "map": {
+   "country": "India",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "95 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 95,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "deong-ttakki-deongtta-eolssu",
+   "satu dua tiga empat",
+   "uno dos",
+   "one two three",
+   "1-2-3-4",
+   "call out strongly to your boys",
+   "count four times slap",
+   "show your muscles eyeball your foe",
+   "dhalangu thakadhi thakatha thikithathom",
+   "thakka dhimmi thakka jonnu",
+   "keep those shoulders down"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "signature moves",
+  "the costume & setting section"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Meitei_Sankirtana",
+  "https://www.wikidata.org/wiki/Q28171926",
+  "https://fr.wikipedia.org/wiki/Sankirtana",
+  "https://pt.wikipedia.org/wiki/Sankirtan",
+  "https://ich.unesco.org/en/RL/00843"
+ ],
+ "claims_verified": 12,
+ "claims": 12,
+ "polished": false,
+ "input_fingerprint": "cce3d2e11319b0cd48b929a709b986ade09538317a03d344c6bf5e6e3d8a9732",
+ "hero_checked": "pass"
+}

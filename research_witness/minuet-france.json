@@ -1,0 +1,187 @@
+{
+ "slug": "minuet-france",
+ "version": 4,
+ "fingerprint": "031cd3caa4a45ba6",
+ "asked_at": "2026-12-17T19:36:36Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Minuet",
+   "kind": "encyclopedia",
+   "chars": 4483
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Menuet",
+   "kind": "encyclopedia",
+   "chars": 5604
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Minueto",
+   "kind": "encyclopedia",
+   "chars": 7999
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Minueto",
+   "kind": "encyclopedia",
+   "chars": 979
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Menuett",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://archive.org/details/317a9a27-3bf5-4cef-9091-c355f71b7122",
+   "kind": "book",
+   "chars": 3773
+  },
+  {
+   "url": "https://archive.org/details/ElementsOfMusic",
+   "kind": "book",
+   "chars": 1079
+  },
+  {
+   "url": "https://archive.org/details/danceman056",
+   "kind": "book",
+   "chars": 4383
+  },
+  {
+   "url": "https://doi.org/10.26650/CONS2025_1789706",
+   "kind": "study",
+   "chars": 2231,
+   "index": "doaj",
+   "title": "Comparison of Schoenberg’s Suite in the Old Style for String Orchestra with the Baroque Period Structure in Terms of Form"
+  },
+  {
+   "url": "https://hal.univ-lorraine.fr/tel-01752003v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal",
+   "title": "Les arrangements pour claviers des oeuvres théâtrales de Jean-Baptiste Lully dans leur contexte historique, esthétique et social (1661-1715) / The arrangements for keyboards of the theatrical works by"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED482841",
+   "kind": "study",
+   "chars": 848,
+   "index": "eric",
+   "title": "How To Dance through Time. Volume IV: The Elegance of Baroque Social Dance. [Videotape]."
+  },
+  {
+   "url": "https://doi.org/10.24193/subbmusica.2021.1.20",
+   "kind": "study",
+   "chars": 1630,
+   "index": "doaj",
+   "title": "MINUET - THE REMINISCENCE OF THE INDIVIDUAL DANCE FORM IN MAURICE RAVEL’S PIANO WORKS"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED217307",
+   "kind": "study",
+   "chars": 1050,
+   "index": "eric",
+   "title": "Families with Noncompliant Children: Applications of the Systemic Model."
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The minuet is a social dance of French origin for two people, usually written in 3/4 time.",
+   "stands_on": "https://en.wikipedia.org/wiki/Minuet",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Jean-Baptiste Lully included no fewer than 92 minuets in his theatrical works.",
+   "stands_on": "https://en.wikipedia.org/wiki/Minuet",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The minuet was one of the favorite dances of Louis XIV and his court.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Menuet",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Minueto",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Fue una de las danzas preferidas de Luis XIV y de su corte."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Raoul Feuillet provided the first precise description of the minuet in 1706.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Menuet",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Minueto",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "y Raoul Feuillet publicó Chorégraphie, ou l'art de d'écrire la danse en 1701."
+    }
+   ]
+  },
+  {
+   "text": "The minuet is often associated with the Z-pattern floor path.",
+   "stands_on": "https://es.wikipedia.org/wiki/Minueto",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The minuet was eventually replaced by the scherzo in the classical symphony.",
+   "stands_on": "https://de.wikipedia.org/wiki/Menuett",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 1,
+  "otherwise": 1,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Minueto",
+   "quote": "La obra más temprana de minueto (o al menos la primera con mayor importancia) la encontramos en las obras teatrales de Lully, se trata de 92 minuetos los cuales aparecen nombrados en sus ballets y óperas entre los años 1664 y 1687.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://fr.wikipedia.org/wiki/Menuet",
+   "quote": "la figure principale, appelée « Z » ;",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://fr.wikipedia.org/wiki/Menuet",
+   "quote": "mais il disparaît ensuite, remplacé par le scherzo.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 4,
+  "hal": 1,
+  "eric": 2
+ }
+}

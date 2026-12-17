@@ -137,5 +137,27 @@
   ],
   "distinctive_method": "The teacher uses a visual analysis approach, where she guides the viewer through a video of the dance to highlight specific elements like arm movements and partner coordination, rather than teaching the steps directly."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-17T18:40:09Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "The video is a lecture about the importance of coordination in the Taquirari dance, followed by a performance of the dance by several couples.",
+    "cannot_tell": "The video does not break down the steps, so no step-by-step analysis is possible.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts"
+ }
 }

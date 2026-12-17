@@ -5,69 +5,66 @@
  "title": "How To Do The Robot In Real Life (Fortnite Dance Tutorial #22) | Learn How To Dance",
  "channel": "Learn How To Dance",
  "viewer_ratio": 4.0,
- "analysed_at": "2026-11-08T17:26:50Z",
+ "analysed_at": "2026-12-17T18:31:31Z",
  "url": "https://www.youtube.com/watch?v=ee_-Yhq3eN4",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
  "status": "ok",
  "extraction": {
-  "teacher_style": "The teacher is very methodical, breaking down each movement into small, manageable parts. He uses a repetitive, step-by-step approach to ensure the viewer understands the mechanics of each move.",
+  "teacher_style": "The teacher is energetic and breaks down the dance into small, manageable segments. He uses clear, repetitive verbal cues and counts to guide the student through each movement.",
   "language": "English",
   "level": "beginner",
   "lesson_structure": [
    {
-    "t": "0:05",
-    "segment": "full_demo",
-    "note": "The teacher performs the full dance routine."
-   },
-   {
     "t": "0:15",
     "segment": "intro",
-    "note": "The teacher introduces the tutorial and acknowledges viewer requests."
+    "note": "The teacher introduces the tutorial and mentions the request for the robot dance from Fortnite."
    },
    {
     "t": "0:35",
     "segment": "breakdown",
-    "note": "The teacher breaks down the first part of the dance, focusing on arm movements."
-   },
-   {
-    "t": "1:35",
-    "segment": "breakdown",
-    "note": "The teacher adds upper body movement to the arm movements."
+    "note": "The teacher breaks down the first part of the dance, focusing on arm movements and turns."
    },
    {
     "t": "3:13",
     "segment": "count_in",
-    "note": "The teacher introduces the counting scheme for the routine."
+    "note": "The teacher introduces the counting scheme for the dance."
    },
    {
     "t": "3:26",
     "segment": "slow_practice",
-    "note": "The teacher practices the routine at a slower tempo."
+    "note": "The teacher practices the dance at a slower tempo with counts."
    },
    {
     "t": "4:17",
-    "segment": "breakdown",
-    "note": "The teacher explains the arm release and the importance of locking the elbow."
-   },
-   {
-    "t": "5:03",
-    "segment": "breakdown",
-    "note": "The teacher adds leg movements to the routine."
+    "segment": "layering",
+    "note": "The teacher adds more detail to the arm movements, focusing on locking the elbow."
    },
    {
     "t": "7:41",
     "segment": "recap",
-    "note": "The teacher recaps the full routine with counts."
+    "note": "The teacher recaps the entire dance sequence."
    }
   ],
-  "counting_scheme": "7-and-8-and-1-and-2-e-and-3-and-4-e-and-5-and-6-and-7-and-8-",
+  "counting_scheme": "7-and-8-and-1-and-2-e-and-3-and",
   "cues": [
-   "swing stop",
-   "lean forward",
+   "start",
+   "stop",
+   "turn",
+   "lean",
+   "swing",
    "arm up",
    "elbow up"
   ],
   "metaphors": [
-   "the first swing uses force to create the swing, but then you need to relax"
+   "motor starting and stopping"
   ],
   "demonstration": {
    "angles": [
@@ -83,79 +80,108 @@
   "common_mistakes": [
    "moving everything below the elbow instead of including the elbow"
   ],
-  "safety": [
-   "none"
-  ],
+  "safety": [],
   "steps_taught": [
    {
-    "name": "Robot Arm Swing",
-    "counts": "7-and-8-and-1-and-2",
-    "description": "A rhythmic arm movement involving a swing and a stop."
+    "name": "arm swing",
+    "counts": "1-2",
+    "description": "swinging the arm from the elbow and down"
    },
    {
-    "name": "Robot Body Lean",
-    "counts": "3-and-4-e-and-5-and-6",
-    "description": "A lean forward combined with arm and elbow movements."
+    "name": "turn",
+    "counts": "3-4",
+    "description": "turning the body to the left"
    },
    {
-    "name": "Robot Leg Step",
-    "counts": "7-and-8-and-1-e-and-2-and",
-    "description": "A leg lift and a small step to the front."
+    "name": "lean",
+    "counts": "5-6",
+    "description": "leaning the upper body forward"
+   },
+   {
+    "name": "arm lock",
+    "counts": "7-8",
+    "description": "locking the elbow and swinging the arm"
    }
   ],
   "absorbability": {
    "what_works": [
-    "The teacher breaks down the movements into very small, manageable parts.",
-    "The use of a mirror angle helps the viewer follow along easily."
+    "The teacher breaks down the dance into small, manageable segments.",
+    "The teacher uses clear, repetitive verbal cues and counts."
    ],
    "what_hinders": [
-    "The counting scheme is quite complex and might be difficult for beginners to follow."
+    "The video is mirrored, which can be confusing for some learners."
    ]
   },
   "quotes": [
-   {
-    "t": "0:24",
-    "text": "So, your wish is my command."
-   },
    {
     "t": "0:35",
     "text": "Okay, so let's start."
    },
    {
     "t": "3:13",
-    "text": "Okay, so let's take it from the tip-tap."
+    "text": "Okay, so let's take it from the tip-top."
    },
    {
-    "t": "4:26",
+    "t": "3:26",
+    "text": "So let's try another bit slower."
+   },
+   {
+    "t": "4:27",
     "text": "And the secret here is to lock from your elbow and up."
    },
    {
-    "t": "5:03",
-    "text": "From here, we want to look on seven to our left."
-   },
-   {
     "t": "7:41",
-    "text": "Okay, let's try it from the tip-tap."
-   }
-  ]
- },
- "identity": {
-  "version": 1,
-  "asked_at": "2026-11-30T04:00:10Z",
-  "readings": [
-   {
-    "verdict": "another",
-    "shows": "A tutorial for a specific Fortnite video game character dance move.",
-    "why": "The video teaches a specific Fortnite emote choreography rather than the foundational street dance style of the robot.",
-    "model": "gemini-3.1-flash-lite"
-   },
-   {
-    "verdict": "this_dance",
-    "shows": "A tutorial teaching the mechanical robot street dance.",
-    "why": "The video teaches robotic movements like arm swings, body leans, and stops matching the robot dance style.",
-    "model": "gemini-3.5-flash-lite"
+    "text": "Okay, let's try it from the tip-top."
    }
   ],
-  "verdict": "unsure"
- }
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the robot dance, showing the mechanical, jerky movements.",
+    "viewpoint": "front, mirrored",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 35,
+    "end_s": 45,
+    "topic": "teaching",
+    "observation": "The teacher breaks down the first part of the dance, showing the arm movements.",
+    "viewpoint": "front, mirrored",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 313,
+    "end_s": 323,
+    "topic": "teaching",
+    "observation": "The teacher introduces the counting scheme for the dance.",
+    "viewpoint": "front, mirrored",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 326,
+    "end_s": 336,
+    "topic": "movement",
+    "observation": "The teacher practices the dance at a slower tempo with counts.",
+    "viewpoint": "front, mirrored",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 417,
+    "end_s": 427,
+    "topic": "teaching",
+    "observation": "The teacher adds more detail to the arm movements, focusing on locking the elbow.",
+    "viewpoint": "front, mirrored",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher uses a very specific, step-by-step breakdown method, focusing on small, isolated movements before combining them into the full dance."
+ },
+ "attempts": 2
 }

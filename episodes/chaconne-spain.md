@@ -1,6 +1,6 @@
 # Chaconne — episode pack
 
-*Status: draft · built 2026-12-16 · judge 8.75 · 5/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 8.75 · 5/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): the hero video's vision check; licensed images (3 needed); licensed reference footage
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: In 1615, the chaconne was banned in Spain for its 'lascivious' character, yet it evolved into the most solemn finale of the French Royal Opera and inspired Bach's greatest solo violin masterpiece.
 NARRATION: This is Chaconne. Late 16th century to present.
-ON SCREEN: Hero video, first 10 seconds (iVfITt1GQhY)
+ON SCREEN: Hero video, first 10 seconds (LavXxIEEetU)
 ON SCREEN: Title card: Chaconne · Spain · Late 16th century to present
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ MUSIC: underscore
 NARRATION: In its early Spanish form, it was a 'sexily swirling' dance for any number of couples.
 NARRATION: In the French 'Belle Danse' tradition, it featured specific steps: the 'Contretemps de Chaconne' (a hop-step-step sequence where the leg points in the direction of travel) and the 'Pas de Passacaille,' a virtuoso turning jump involving a half-turn on the first beat, a hop with another half-turn on the second, and a forward jump on the third.
 NARRATION: Watch for Contretemps de Chaconne, Pas de Passacaille.
-ON SCREEN: Hero video full screen, 30–45 s (iVfITt1GQhY)
+ON SCREEN: Hero video full screen, 30–45 s (LavXxIEEetU)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Evolved from informal group/couple dancing to highly structured geometric stage patterns.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -327,7 +327,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Early performances featured popular or 'peasant' attire. In the French court, it was performed in formal theatrical costumes; for example, the 'Ballet des Fées de la Foret de Saint-Germain' featured dancers in Spanish-style costumes with guitars. Harlequin variants included specific comic gestures involving the hat and 'false positions' with feet turned inward.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'iVfITt1GQhY', 'checked_by_vision_model': False, 'title': None}
+Hero video: {'youtube_id': 'LavXxIEEetU', 'checked_by_vision_model': False, 'title': "[4K]230730 'Chaconne' ENHYPEN 엔하이픈 WORLD TOUR FATE in SEOUL DAY 2"}
 Images: 0 licensed
 Footage: MISSING
 Motifs: A descending four-note bass line appearing as a visual graphic, The contrast between dusty street dancing and gold-leafed opera houses, The intricate footwork notation of the Beauchamp-Feuillet system
@@ -337,9 +337,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 67 tutorial(s) of the classical-court family studied · videos studied: 67
+Source: 76 tutorial(s) of the classical-court family studied · videos studied: 76
 Counting: 1-2-3, 2-2-3 (three counts a bar)
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: shoulders down; sindhet; one two; neutralize your pelvis; shoulders are dropped; squeeze your abs; keep your eyes locked; 1 2 3 4; boure; pas coup; c'est ici qu'on se spare; push over the shoe
+Cues: one two; sindhet; shoulders down; 1; 2; 3; 4; 5; 6; left foot forward; left foot back; bend both of your knees
 
 Sources (8): https://en.wikipedia.org/wiki/Chaconne; https://www.wikidata.org/wiki/Q841238; https://es.wikipedia.org/wiki/Chacona; https://fr.wikipedia.org/wiki/Chaconne; https://pt.wikipedia.org/wiki/Chacona; https://de.wikipedia.org/wiki/Chaconne; https://archive.org/details/danceman068; https://archive.org/details/idyllesurlapaixa00lull

@@ -378,25 +378,77 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "Senzala de Santos. Samba de Roda, Capoeira e Makulelé (Brasile): 2 dicembre 1996 - Multisala, via dello Scalo",
+    "url": "https://archive.org/details/19961202.senzala.de.santos",
+    "year": 1996,
+    "license": "https://creativecommons.org/licenses/by-nd/4.0/",
+    "license_url": "https://creativecommons.org/licenses/by-nd/4.0/",
+    "attribution": "Internet Archive",
+    "description": "SUONI DAL MONDO Festival di Musica Etnica - VII Edizione BOLOGNA 19 novembre - 5 dicembre 1996 Lunedì 2 dicembre ore 21.30 Multisala - via dello Scalo 21 SENZALA DE SANTOS Samba de Roda, Capoeira e Makulelé (Brasile) La Capoeira è una sorta di lotta danzata le cui figure hanno risentito, a partire d",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-16T20:43:39Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "w9ucBmUrboI",
+   "url": "https://www.youtube.com/watch?v=w9ucBmUrboI",
+   "analysed_on": "2026-12-17",
+   "observation": {
+    "setting": "a stage with a large screen in the background, likely a public performance or cultural event",
+    "dancers": "a group of 10 women",
+    "formation_and_space": "the dancers start in a line, then move into a circle, and later perform in pairs or small groups while moving across the stage",
+    "posture": "upright torso, knees slightly bent, weight shifts between feet",
+    "footwork": "rhythmic, small steps, often involving a shuffle or a light tap on the beat; the exact footwork is difficult to see due to the long skirts and stage lighting",
+    "arms_and_hands": "arms are often held out to the sides or used to manipulate the large, flowing skirts; hands are sometimes on the hips",
+    "hips_and_torso": "the hips and torso move with the rhythm, with some swaying and subtle isolations",
+    "partnering": "none, the dancers perform as a group, sometimes interacting with each other but without formal partner holds",
+    "levels_jumps_turns": "the dancers stay mostly at one level, with some small turns and occasional dips or lunges",
+    "costume_and_props": "the dancers wear long, colorful, full skirts and blouses; no handheld props are used",
+    "cannot_infer": "the exact footwork and weight transfer are difficult to see due to the long skirts and stage lighting",
+    "music_heard": {
+     "instruments": [
+      "percussion",
+      "stringed instruments"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 46,
+      "end_s": 50,
+      "what": "the dancers spin in a circle, causing their full skirts to flare out"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -406,6 +458,6 @@
   "polished": false,
   "file": "episodes/samba-de-roda-brazil.json"
  },
- "fingerprint": "c1215cda68f7c2c7",
- "updated": "2026-12-16"
+ "fingerprint": "637dc907c42534f3",
+ "updated": "2026-12-17"
 }

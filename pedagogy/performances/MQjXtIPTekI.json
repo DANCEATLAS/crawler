@@ -1,0 +1,71 @@
+{
+ "youtube_id": "MQjXtIPTekI",
+ "slug": "kara-zhorga-kazakhstan",
+ "dance": "Kara Zhorga",
+ "kind": "performance",
+ "analysed_at": "2026-12-17T18:44:08Z",
+ "url": "https://www.youtube.com/watch?v=MQjXtIPTekI",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor paved plaza in front of modern city buildings and harbour waterfront",
+  "dancers": "a large mixed group of young adults, roughly 30-40 dancers",
+  "formation_and_space": "multiple parallel diagonal rows facing forward, spacing out and moving together",
+  "posture": "upright torso, slight bounce in knees with weight shifting side to side",
+  "footwork": "stepping side-to-side, tapping heels or toe touches, marching in place on the beat",
+  "arms_and_hands": "arms moving in rhythmic patterns, bent elbows, hands opening and closing or clapping",
+  "hips_and_torso": "subtle hip sways matching the step weight shifts, shoulders bouncing",
+  "partnering": "none",
+  "levels_jumps_turns": "occasional synchronized dropping to one knee and rising back up",
+  "costume_and_props": "matching white t-shirts with a blue heart and sun logo and dark trousers or jeans",
+  "cannot_infer": "exact foot placement details due to wide camera angles and quick group cuts",
+  "music_heard": {
+   "instruments": [
+    "electronic beat",
+    "dombra"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 47,
+    "end_s": 51,
+    "what": "Dancers step side to side in diagonal rows while pumping their bent arms forward and back."
+   },
+   {
+    "start_s": 124,
+    "end_s": 130,
+    "what": "Dancers drop to one knee in unison while raising both arms and hands upward."
+   },
+   {
+    "start_s": 204,
+    "end_s": 208,
+    "what": "Full group extends arms high overhead, swaying them side to side while stepping in place."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-17T18:56:51Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A group performance of the Kazakh folk dance Kara Zhorga.",
+    "why": "The movements described, specifically the rhythmic shoulder and arm pulses, match the 'buyn bi' style of the traditional Kazakh Kara Zhorga dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

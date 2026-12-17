@@ -1,0 +1,62 @@
+{
+ "youtube_id": "zuennBV916o",
+ "slug": "mussoll",
+ "dance": "Mussoll",
+ "kind": "performance",
+ "analysed_at": "2026-12-17T18:44:55Z",
+ "url": "https://www.youtube.com/watch?v=zuennBV916o",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "on a stage indoors with a backdrop featuring text in an Indian script",
+  "dancers": "a group of women, approximately 10 dancers",
+  "formation_and_space": "a curved line formation across the stage, moving side to side and turning",
+  "posture": "upright torso, slight knee bend, weight shifting between feet",
+  "footwork": "stepping side to side, tapping feet, marching in place on the beat; exact foot placement occluded by long skirts",
+  "arms_and_hands": "one hand holding a long wooden pole (musal) upright on the floor, other hand on hip or gesturing; two dancers carry a wooden palanquin-like prop on their shoulders",
+  "hips_and_torso": "minimal hip movement, occasional slight upper body sway with the step",
+  "partnering": "none",
+  "levels_jumps_turns": "standing level throughout, circular turns in place",
+  "costume_and_props": "traditional saris in green, red, and purple with contrasting borders; hair tied up with flowers; long wooden poles (musalis) held by most dancers; a wooden palanquin prop carried by two dancers",
+  "cannot_infer": "exact footwork details are obscured by the long saris",
+  "music_heard": {
+   "instruments": [
+    "percussion",
+    "harmonium",
+    "flute"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 7,
+    "what": "dancers step side to side in a line while holding upright wooden poles"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-17T18:57:08Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A stage performance of the Goan folk dance Mussoll.",
+    "why": "The video features the characteristic wooden pestles (musal) and the specific name, which aligns with the traditional folk dance of Chandor.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

@@ -1,6 +1,6 @@
 # Coupe-Decale — episode pack
 
-*Status: draft · built 2026-12-16 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; the costume & setting section
 
@@ -78,7 +78,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Coupé-cloué baseline: bounce hips while shifting weight rapidly between feet
 NARRATION: Bien galopper: execute fast galloping side-steps to the percussive pulse
-NARRATION: Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count it: 5-6-7-8 / 1-2-3.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -107,7 +107,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 5-6-7-8 / 1-2-3. The meter is 4/4.
 NARRATION: Rhythm pattern: Minimalist digital pulse driven by repetitive snare-drum accents, kick bass, and percussive African samples.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,7 +122,7 @@ NARRATION: Drill: Practice the Farot-Farot chest-out stance
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Farot-farot stance: puff chest, adjust imaginary designer collar, and flash hands outward
@@ -130,7 +130,7 @@ NARRATION: Step 4: Grippe Aviaire gesture: flap elbows rhythmically while steppi
 NARRATION: Drill: Basic 4/4 weight-shift bounce
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -149,7 +149,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform upper-body gestures while seated, including the farot-farot chest expansion, motorcycle handlebar pantomime, and money-throwing gestures. · For children: Play 'MC Says': Children follow the leader's calls to switch between 'Danse de la Moto', 'Grippe Aviaire', and 'Drogbacité'. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 5-6-7-8 / 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 130 bpm
@@ -180,7 +180,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 5-6-7-8 / 1-2-3. The meter is 4/4.
 NARRATION: Rhythm pattern: Minimalist digital pulse driven by repetitive snare-drum accents, kick bass, and percussive African samples.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -193,7 +193,7 @@ NARRATION: Drill: Bien galopper side-to-side shuffle
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Coupé-cloué: Ndombolo footwork fused with hip-hop smurf and break steps.
@@ -202,7 +202,7 @@ NARRATION: Drill: Danse de la Moto handlebar acceleration step
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -221,7 +221,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform upper-body gestures while seated, including the farot-farot chest expansion, motorcycle handlebar pantomime, and money-throwing gestures. · For children: Play 'MC Says': Children follow the leader's calls to switch between 'Danse de la Moto', 'Grippe Aviaire', and 'Drogbacité'. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 5-6-7-8 / 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Unpartnered group floor plan, dancers occupying a central circle or facing the DJ booth in a crowded club setting.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 130 bpm
@@ -252,7 +252,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 5-6-7-8 / 1-2-3. The meter is 4/4.
 NARRATION: Rhythm pattern: Minimalist digital pulse driven by repetitive snare-drum accents, kick bass, and percussive African samples.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -266,7 +266,7 @@ NARRATION: Drill: Coupé-cloué ndombolo-hiphop fusion pattern
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Grippe Aviaire: Flapping arms and head tilts mimicking an avian flu bird.
@@ -275,7 +275,7 @@ NARRATION: Drill: Speed variation matching dynamic DJ tempo drops
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -294,7 +294,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform upper-body gestures while seated, including the farot-farot chest expansion, motorcycle handlebar pantomime, and money-throwing gestures. · For children: Play 'MC Says': Children follow the leader's calls to switch between 'Danse de la Moto', 'Grippe Aviaire', and 'Drogbacité'. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 5-6-7-8 / 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Unpartnered group floor plan, dancers occupying a central circle or facing the DJ booth in a crowded club setting.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 130 bpm
@@ -333,9 +333,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front; tempo progression: full
-Cues: feel the waist movement; have your hand gestures; give them that look
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 5-6-7-8 / 1-2-3
+Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full
+Cues: feel the waist movement; have your hand gestures; give them that look; 1 2 3; head chest hip; 5 6 7 and
 
 Sources (5): https://en.wikipedia.org/wiki/Coup%C3%A9-d%C3%A9cal%C3%A9; https://www.wikidata.org/wiki/Q513357; https://fr.wikipedia.org/wiki/Coupé-décalé; https://es.wikipedia.org/wiki/Coupé-décalé; https://de.wikipedia.org/wiki/Coupé_Décalé

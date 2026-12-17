@@ -149,6 +149,19 @@
     "named"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "n5woxIBKIrw",
+    "title": "cours de danse traditionnelle :ASSIKO",
+    "channel": "Nacha kimby officiel",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.25,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "maringa"
   ]
@@ -465,20 +478,63 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "aOJhnosI22k",
+   "url": "https://www.youtube.com/watch?v=aOJhnosI22k",
+   "analysed_on": "2026-12-17",
+   "observation": {
+    "setting": "outdoor dirt courtyard performance space with stage, bamboo structures, tiered stone seating filled with an audience, and benches",
+    "dancers": "group of 5 dancers initially (3 men, 2 women), later joined by another man for solo acrobatics; mixed group",
+    "formation_and_space": "horizontal line or shallow arc facing the audience/stage, occasionally shifting and turning while stepping in place",
+    "posture": "upright torso with soft, bent knees, weight shifting actively between feet with a low center of gravity",
+    "footwork": "fast rhythmic stepping, shuffles, alternating toe taps and heel drops keeping time with the drumming; exact weight transfer details cannot be fully verified due to video resolution",
+    "arms_and_hands": "arms held out to the sides or slightly bent at the elbows with hands moving loosely to the rhythm",
+    "hips_and_torso": "active hip movement and waist rolls, synchronized with footwork and drum beats",
+    "partnering": "none",
+    "levels_jumps_turns": "low to medium levels featuring knee bends, deep squatting postures, sudden drops to the ground, floor rolls, and acrobatic splits on the sand",
+    "costume_and_props": "white sleeveless tank tops, white headbands, patterned wrapped skirts or loincloths with textured waist belts, necklaces and arm bracelets",
+    "cannot_infer": "exact subtle footwork details and precise weight distribution are obscured by low video resolution and camera cuts",
+    "music_heard": {
+     "instruments": [
+      "drums",
+      "bass guitar",
+      "electric guitar",
+      "keyboard",
+      "cymbals"
+     ],
+     "vocals": "call and response",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 226,
+      "end_s": 236,
+      "what": "dancers sink into a deep synchronized squat while keeping upper body upright and arms extended"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -488,6 +544,6 @@
   "polished": false,
   "file": "episodes/assiko-cameroon.json"
  },
- "fingerprint": "2348397f3705a78e",
- "updated": "2026-12-16"
+ "fingerprint": "74329cbfa5f06d27",
+ "updated": "2026-12-17"
 }

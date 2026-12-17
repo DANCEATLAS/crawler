@@ -29,11 +29,6 @@
   "tempo": "60-80",
   "counted_steps_from_lessons": [
    {
-    "name": "Simple step and double step",
-    "counts": "left up down, right up down, left, right, left, right up dow",
-    "from_lesson": "HWMubox5iO0"
-   },
-   {
     "name": "sideways step",
     "counts": "1-2",
     "from_lesson": "XnoaUNBycMA"
@@ -47,6 +42,11 @@
     "name": "backward double step",
     "counts": "1-2-3-close",
     "from_lesson": "XnoaUNBycMA"
+   },
+   {
+    "name": "pavan bow",
+    "counts": "various",
+    "from_lesson": "XnoaUNBycMA"
    }
   ],
   "avoid": "Avoid high steps or bouncy movements; do not rush the tempo; avoid looking at the feet."
@@ -56,10 +56,10 @@
    "putting your weight on the right foot too early"
   ],
   "what_teachers_say": [
-   "left up down",
-   "right up down",
    "left",
-   "right"
+   "right",
+   "close",
+   "forward"
   ],
   "pictures_teachers_use": [
    "pretend there is a man that goes down on one knee",
@@ -71,12 +71,12 @@
  "show": [
   {
    "what": "breakdown",
-   "youtube_id": "HWMubox5iO0",
-   "start": 35,
-   "end": 75,
-   "note": "Breaking down the steps starting on the left foot",
+   "youtube_id": "XnoaUNBycMA",
+   "start": 30,
+   "end": 70,
+   "note": "Demonstrating the basic sideways steps and forward progression steps",
    "from": "the lesson study",
-   "part_ends": 301
+   "part_ends": 81
   },
   {
    "what": "practice",
@@ -91,6 +91,21 @@
   "film": "B10z9b_PRXw",
   "film_published": "2009-05-31",
   "lessons": [
+   {
+    "youtube_id": "XnoaUNBycMA",
+    "title": "Elizabeth Dodd - How to Dance a Tudor Pavan",
+    "level": "beginner",
+    "published": "2020-05-25",
+    "minutes": 3,
+    "counting": "1-2-3-close / quick-quick-slow",
+    "works": "clear verbal counting",
+    "hinders": "no musical accompaniment during instruction",
+    "learners": {
+     "comments_read": 1,
+     "say_they_are_stuck": 0,
+     "say_it_fell_into_place": 0
+    }
+   },
    {
     "youtube_id": "HWMubox5iO0",
     "title": "Step by Step Tutorial on How to Dance the Carolingian Pavane | SCA Renaissance Dance",
@@ -107,12 +122,12 @@
     }
    },
    {
-    "youtube_id": "XnoaUNBycMA",
-    "title": "Elizabeth Dodd - How to Dance a Tudor Pavan",
+    "youtube_id": "XI6ucYD97aE",
+    "title": "Historischer Tanz   Pavane La Battaglia   with Tutorial   Arbon eV",
     "level": "beginner",
-    "counting": "1-2-3-close / quick-quick-slow",
-    "works": "clear verbal counting",
-    "hinders": "no musical accompaniment during instruction"
+    "counting": "sample links / sample rechts / double links",
+    "works": "Clear spoken counts and consistent repetition of patterns",
+    "hinders": "No close-ups of footwork or mirrored demonstration"
    }
   ]
  },
@@ -159,6 +174,16 @@
   },
   "near": [
    {
+    "slug": "galliard",
+    "name": "Galliard",
+    "ready": false,
+    "why": [
+     "siblings: they grew from one root",
+     "same country",
+     "same family of dances"
+    ]
+   },
+   {
     "slug": "minuet-france",
     "name": "Minuet",
     "ready": true,
@@ -196,16 +221,6 @@
      "same country",
      "same family of dances"
     ]
-   },
-   {
-    "slug": "tourdion",
-    "name": "Tourdion",
-    "ready": false,
-    "why": [
-     "listed as related on its page",
-     "same region",
-     "same family of dances"
-    ]
    }
   ]
  },
@@ -221,7 +236,7 @@
    "oldest_since": "2026-12-02"
   },
   "lesson": {
-   "held": 1,
+   "held": 2,
    "oldest_since": "2026-12-15"
   },
   "picture": {
@@ -235,5 +250,5 @@
   "clock_started": "2026-12-02"
  },
  "more": "d/pavane.json",
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }

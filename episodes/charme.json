@@ -2,7 +2,7 @@
  "slug": "charme",
  "name": "Charme",
  "pack_version": "e2",
- "built_at": "2026-12-16T22:32:05Z",
+ "built_at": "2026-12-17T19:25:48Z",
  "researched_at": "2026-12-16T05:43:57Z",
  "qc_score": 9.55,
  "status": "draft",
@@ -275,7 +275,7 @@
       "Footwork from the sources: Synchronized hybrid steps called passinhos"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -417,7 +417,7 @@
       "Step 1: Synchronized group passinhos"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -559,7 +559,7 @@
       "Step 1: Synchronized group passinhos"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -742,24 +742,30 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3-4",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
    "views used by most teachers: front, mirror",
-   "tempo progression: slow → full"
+   "tempo progression: slow → full",
+   "repetitions per step: about 4"
   ],
   "cues": [
    "chuta chuta joga pra trs",
    "anda pra frente joga o p",
-   "1 2 3 e 4"
+   "1 2 3 e 4",
+   "1-2-3-4",
+   "direita esquerda esquerda direita",
+   "perna na frente voltou girou"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
+   "full_demo",
    "breakdown",
    "music_practice",
+   "slow_practice",
    "follow_along"
   ],
   "steps_as_taught": [
@@ -782,6 +788,16 @@
     "name": "4º passo",
     "counts": "1-2-3-4",
     "description": "Walking cross steps forward."
+   },
+   {
+    "name": "Passo básico",
+    "counts": "1-2-3-4",
+    "description": "A rhythmic step involving weight transfer and a turn."
+   },
+   {
+    "name": "Passo com firulas",
+    "counts": "1-2-3-4",
+    "description": "The basic step with added stylistic flourishes."
    }
   ]
  },
@@ -809,6 +825,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "ac7390579be7f401a366f5b293e0ae8651e89838767f00a5ec9d72620e07708c",
+ "input_fingerprint": "1f0a0f078614c36df2712b9d2cdc38f0ea9b56db98527adf608ce9acf35f5f36",
  "hero_checked": "pass"
 }

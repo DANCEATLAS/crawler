@@ -1,6 +1,6 @@
 # Lion Dance — episode pack
 
-*Status: draft · built 2026-12-16 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check
 
@@ -80,7 +80,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Head manipulator adopts low kung fu stance while supporting lion head structure
 NARRATION: Tail dancer hinges forward at waist, gripping lead dancer's belt or hips
-NARRATION: Count it: 1-2-3-4-5-6-7-8.
+NARRATION: Count it: 1-2-3-4-5 / dun-da-da-dun.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -109,7 +109,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is unpitched percussive meter.
+NARRATION: Count: 1-2-3-4-5 / dun-da-da-dun. The meter is unpitched percussive meter.
 NARRATION: Rhythm pattern: dynamic percussive cues driving martial stances and cat-like expressions.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -125,7 +125,7 @@ NARRATION: Drill: Practice static low horse stances holding weight overhead
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4-5 / dun-da-da-dun · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Lead dancer pulls interior strings to blink eyes and operate jaw mechanisms in sync with drumbeat
@@ -133,7 +133,7 @@ NARRATION: Step 4: Pair steps in coordinated low stances to simulate stepping an
 NARRATION: Drill: Synchronize stepping in tandem with a partner behind you
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4-5 / dun-da-da-dun · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -145,14 +145,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid unsynchronized stepping between head and tail performers to maintain continuous lion body structure.
-NARRATION: Teachers of this dance warn against: 鼓棒握法錯誤導致手很難整個舉起來
 NARRATION: Teachers of this dance warn against: being out of sync and falling
 NARRATION: Teachers of this dance warn against: pushing from the back or arms instead of legs
+NARRATION: Teachers of this dance warn against: keeping legs back and risking kicking the partner
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 1-2-3-4-5 / dun-da-da-dun.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -183,7 +183,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is unpitched percussive meter.
+NARRATION: Count: 1-2-3-4-5 / dun-da-da-dun. The meter is unpitched percussive meter.
 NARRATION: Rhythm pattern: dynamic percussive cues driving martial stances and cat-like expressions.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -197,7 +197,7 @@ NARRATION: Step 2: Tail dancer hinges forward at waist, gripping lead dancer's b
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4-5 / dun-da-da-dun · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Lead dancer pulls interior strings to blink eyes and operate jaw mechanisms in sync with drumbeat
@@ -207,7 +207,7 @@ NARRATION: Head and Ear Twitches: Pulling internal strings to blink eyes and twi
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4-5 / dun-da-da-dun · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -219,14 +219,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid unsynchronized stepping between head and tail performers to maintain continuous lion body structure.
-NARRATION: Teachers of this dance warn against: 鼓棒握法錯誤導致手很難整個舉起來
 NARRATION: Teachers of this dance warn against: being out of sync and falling
 NARRATION: Teachers of this dance warn against: pushing from the back or arms instead of legs
+NARRATION: Teachers of this dance warn against: keeping legs back and risking kicking the partner
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 1-2-3-4-5 / dun-da-da-dun.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Two-person single-entity alignment moving through streets, business entrances, or elevated platforms.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -257,7 +257,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is unpitched percussive meter.
+NARRATION: Count: 1-2-3-4-5 / dun-da-da-dun. The meter is unpitched percussive meter.
 NARRATION: Rhythm pattern: dynamic percussive cues driving martial stances and cat-like expressions.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -271,7 +271,7 @@ NARRATION: Step 2: Pair steps in coordinated low stances to simulate stepping an
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4-5 / dun-da-da-dun · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Choy Chang: Approaching, evaluating, eating, and scattering lettuce greens to secure a red envelope.
@@ -279,7 +279,7 @@ NARRATION: Head and Ear Twitches: Pulling internal strings to blink eyes and twi
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4-5 / dun-da-da-dun · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -291,14 +291,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid unsynchronized stepping between head and tail performers to maintain continuous lion body structure.
-NARRATION: Teachers of this dance warn against: 鼓棒握法錯誤導致手很難整個舉起來
 NARRATION: Teachers of this dance warn against: being out of sync and falling
 NARRATION: Teachers of this dance warn against: pushing from the back or arms instead of legs
+NARRATION: Teachers of this dance warn against: keeping legs back and risking kicking the partner
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 1-2-3-4-5 / dun-da-da-dun.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Two-person single-entity alignment moving through streets, business entrances, or elevated platforms.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -336,9 +336,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front, mirror, overhead; tempo progression: slow → full
-Cues: 1 2 3 4; r l r l r r l r l; prep jump is just a little jump; straight up like a rocket; make sure your legs are in sync; three bowls; hec; sam sing; five star; triplets
-Common mistakes the studied teachers name: 鼓棒握法錯誤導致手很難整個舉起來; being out of sync and falling; pushing from the back or arms instead of legs; keeping legs back and risking kicking the partner
+Counting: 1-2-3-4-5 / dun-da-da-dun
+Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full
+Cues: prep jump is just a little jump; straight up like a rocket; make sure your legs are in sync; three bowls; hec; sam sing; five star; triplets; 1 2 3 4; r l r l r r l r l
+Common mistakes the studied teachers name: being out of sync and falling; pushing from the back or arms instead of legs; keeping legs back and risking kicking the partner; 鼓棒握法錯誤導致手很難整個舉起來
 
 Sources (7): https://en.wikipedia.org/wiki/Lion_dance; https://www.wikidata.org/wiki/Q713866; https://es.wikipedia.org/wiki/Danza_del_león; https://fr.wikipedia.org/wiki/Danse_du_lion; https://pt.wikipedia.org/wiki/Dança_do_leão; https://de.wikipedia.org/wiki/Löwentanz; https://archive.org/details/chinesepapercutscatalogue

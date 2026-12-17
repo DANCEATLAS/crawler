@@ -96,6 +96,19 @@
     "named"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "k03cUsU2HwQ",
+    "title": "🎤 APPRENDRE LE KAN HA DISKAN : Technique & Rythme (Gavotte, Plin, Fisel) #2",
+    "channel": "Hervé Cudennec",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "branle",
    "bourree",
@@ -316,19 +329,137 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "T4Ju8H9jGP8",
+   "url": "https://www.youtube.com/watch?v=T4Ju8H9jGP8",
+   "title": "Classic Gavotte - Teach Yourself Old Time and Sequence Dancing",
+   "channel": "Savoy Dance Tutorials – Sequence & Old Time",
+   "analysed_on": "2026-12-17",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "the teacher does not use a formal counting scheme, but descr",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "intro",
+     "note": "The teacher introduces the dance."
+    },
+    {
+     "t": "0:17",
+     "seconds": 17,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the Pardi Gavotte step."
+    },
+    {
+     "t": "0:54",
+     "seconds": 54,
+     "segment": "full_demo",
+     "note": "The teacher demonstrates the full sequence."
+    },
+    {
+     "t": "2:00",
+     "seconds": 120,
+     "segment": "music_practice",
+     "note": "The teacher puts the steps together with music."
+    },
+    {
+     "t": "3:30",
+     "seconds": 210,
+     "segment": "recap",
+     "note": "The teacher reviews the full 16-bar sequence."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Pardi Gavotte",
+     "counts": "4",
+     "description": "A step, close, step, point sequence performed in open hold."
+    }
+   ],
+   "cues": [
+    "step, close, step, point",
+    "step forward, to the side, back, close"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions while demonstrating the movements with a partner. He maintains a formal and instructional tone throughout the video.",
+   "distinctive_method": "The teacher uses a small inset video in the corner of the screen to provide a close-up view of the footwork while demonstrating the full sequence.",
+   "what_works": [
+    "The teacher breaks down the steps into small, manageable parts.",
+    "The teacher demonstrates the steps from multiple angles, including a small inset video for footwork."
+   ],
+   "what_hinders": [
+    "The lack of a clear, consistent counting scheme might make it difficult for some learners to follow the rhythm."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher stands with his partner and introduces the dance.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 20,
+     "end_s": 30,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the Pardi Gavotte step.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 40,
+     "end_s": 50,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the Pardi Gavotte step on the other leg.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 100,
+     "end_s": 110,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the full sequence.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 200,
+     "end_s": 210,
+     "topic": "movement",
+     "observation": "The teacher and his partner perform the sequence together.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 330,
+     "end_s": 340,
+     "topic": "teaching",
+     "observation": "The teacher reviews the full 16-bar sequence.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -338,6 +469,6 @@
   "polished": false,
   "file": "episodes/gavotte-france.json"
  },
- "fingerprint": "09ccff1feeba3195",
- "updated": "2026-12-16"
+ "fingerprint": "55ca6f4f2b399d76",
+ "updated": "2026-12-17"
 }

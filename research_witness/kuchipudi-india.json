@@ -1,0 +1,143 @@
+{
+ "slug": "kuchipudi-india",
+ "version": 4,
+ "fingerprint": "a58009b7a4592bdd",
+ "asked_at": "2026-12-17T19:33:02Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Kuchipudi",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Kuchipudi",
+   "kind": "encyclopedia",
+   "chars": 6035
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Kuchipudi",
+   "kind": "encyclopedia",
+   "chars": 4846
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Kuchipudi",
+   "kind": "encyclopedia",
+   "chars": 870
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kuchipudi",
+   "kind": "encyclopedia",
+   "chars": 1423
+  },
+  {
+   "url": "https://archive.org/details/kuchipudidance00cent",
+   "kind": "book",
+   "chars": 3851
+  },
+  {
+   "url": "https://doi.org/10.55056/jec.1031",
+   "kind": "study",
+   "chars": 1191,
+   "index": "doaj",
+   "title": "Framework for real-time bounding box detection of Indian dance movements for multiple persons on a 5G multi-access edge computing server"
+  },
+  {
+   "url": "https://doi.org/10.1371/journal.pone.0310795",
+   "kind": "study",
+   "chars": 1783,
+   "index": "doaj",
+   "title": "Registered report: The effectiveness of a Bhagavad Gita intervention to reduce psychological distress in homeless people-A randomised controlled trial."
+  },
+  {
+   "url": "https://doi.org/10.6092/issn.2036-1599/6625",
+   "kind": "study",
+   "chars": 1122,
+   "index": "doaj",
+   "title": "Annotated Bibliography on Kuchipudi Dance Sources"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Kuchipudi is one of the eight major Indian classical dance forms.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kuchipudi",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Tirtha Narayanayati authored Sri Krishna Leela Tarangini and introduced sequences of rhythmic dance syllables at the end of the cantos",
+   "stands_on": "https://en.wikipedia.org/wiki/Kuchipudi",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Tarangam of Kuchipudi is unique in that the dancer must dance on a bronze plate, placing their feet on the raised edges.",
+   "stands_on": "https://es.wikipedia.org/wiki/Kuchipudi",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Learning Kuchipudi takes approximately 7 years.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Kuchipudi",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Kuchipudi emerged in the village of Kuchelapuram in the state of Andhra Pradesh, in southern India.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Kuchipudi",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Siddhendra Yogi is considered the first teacher who imparted the present form of this dance-drama.",
+   "stands_on": "https://de.wikipedia.org/wiki/Kuchipudi",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Abdul Hasan Tanishah issued a copper plate in 1675 granting the village Kuchipudi to the families of Brahmins who pursued this art.",
+   "stands_on": "https://archive.org/details/kuchipudidance00cent",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Kuchipudi",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "Kuchipudi declined and was a dying art in 17th-century Andhra, but in 1678, the last Shia Muslim Sultan of Golkonda, Abul Hasan Tana Shah, saw a Kuchipudi performance and was so pleased that he granted the dancers lands around the Kuchipudi village, with the stipulation that they continue the dance-drama."
+    }
+   ]
+  }
+ ],
+ "tally": {
+  "offered": 2,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 0,
+  "otherwise": 1,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 3,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -1,13 +1,87 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Unassisted backflips",
+          "Hard landing surfaces without mats",
+          "Uncontrolled spinning"
+        ],
+        "counts": "1-2 feet freeze, 3-4 eyes up, 5-6 arms up, 7-8 small jump back!",
+        "duration_minutes": "15",
+        "game_version": "The Carpet Jump Challenge: Children stand on a small play mat, tilt head to sky, raise hands on cue, and take a controlled step-jump backward onto a safety pad."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "Backflips",
+          "Deep lumbar hyperextension",
+          "Rapid spinning"
+        ],
+        "counts": "Counts 1-2 tilt head up, counts 3-4 lift arms, counts 5-8 lower arms to starting position.",
+        "seated_version": "Seated in a sturdy chair, keep feet flat on floor, gently tilt head upward and arch upper back while floating arms above head.",
+        "standing_version": "Stand holding a ballet barre or chair back, practice gentle upward gaze and subtle chest expansion without back-arching or jumping.",
+        "tempo_and_range": "Slow deliberate tempo with small, comfortable thoracic extension range."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Arms lifted high during back-arch preparation and leap initiation.",
+      "difficulty": "advanced",
+      "footwork": "Firm foot placement on a designated carpet followed by explosive upward and backward leaping launch.",
+      "formation_and_space": "Solo dancer constrained to the boundaries of a small woven carpet.",
+      "hips_and_torso": "Torso arched backward deeply before launching aerial rotations.",
+      "levels_and_jumps": "High aerial leaps, backflips, somersaults, and rapid floor-anchored stance transitions.",
+      "partnering": "not described in sources",
+      "posture": "Feet planted firmly, face tilted upward, body arched sharply backward.",
+      "signature_moves": [
+        {
+          "description": "Planting feet on a carpet, arching the body with face tilted upward, and launching backward into a somersault.",
+          "name": "Carpet Backflip"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Flutes",
+        "Pipa"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "lively",
+        "acrobatic",
+        "energetic"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Instrumental music featuring melodic flute lines accompanied by rhythmic plucking on the pipa.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Stance: Feet planted firmly on the carpet.",
+        "Preparation: Tilt face upward and arch the back.",
+        "Arm Lift: Raise both arms upward.",
+        "Backward Leap: Propel the body backward into a somersault or backflip.",
+        "Spinning: Execute rapid rotational turns on the spot."
+      ],
+      "formation": "Solo performance on a carpet",
+      "level_notes": "Requires advanced acrobatic flexibility, spatial orientation, and back-arching dynamic control.",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "e8556f0ad01e4030a3f31ae66503d3322b5d4e80fdb5a60e2130c9ac2d06dbed",
+  "fingerprint": "7710eeaa2ab91feffb0f408d98eb0c8717f3d97aeb1ebc2ec7c522e4ee7a9962",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +89,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +107,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there high-resolution archaeological images or video analyses of the Painted Panel of the Sarcophagus of Yü Hung showing exact foot and arm positions? Evidence needed: Museum archives or visual studies of the Tomb of Yu Hong reliefs."
     ]
   },
   "id": "atlas:huteng",
@@ -45,8 +119,18 @@
   ],
   "music_options": [],
   "name": "Huteng",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "45fb1707ebc0b74b",
+      "next_evidence": "Museum archives or visual studies of the Tomb of Yu Hong reliefs.",
+      "question": "Are there high-resolution archaeological images or video analyses of the Painted Panel of the Sarcophagus of Yü Hung showing exact foot and arm positions?",
+      "source": "https://en.wikipedia.org/wiki/Huteng",
+      "status": "candidate_unreviewed",
+      "why_needed": "Required to confirm visual details of hand gestures and leg positioning during the preparation stance."
+    }
+  ],
+  "research_file": "research_results/huteng.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +142,7 @@
   "slug": "huteng",
   "sources": [
     "https://en.wikipedia.org/wiki/Huteng",
-    "https://sogdians.si.edu/sogdian-dancer/"
+    "https://www.wikidata.org/wiki/Q59343231"
   ],
   "state": "researching",
   "video_evidence": []

@@ -292,24 +292,61 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "WbOg3Hdd_fM",
+   "url": "https://www.youtube.com/watch?v=WbOg3Hdd_fM",
+   "analysed_on": "2026-12-17",
+   "observation": {
+    "setting": "outdoor evening gathering, likely a village celebration, with spectators seated on cots",
+    "dancers": "group of men, dancing solo in turns and then together",
+    "formation_and_space": "circular movement around the space, with dancers entering and exiting the center",
+    "posture": "upright torso, knees bent, weight shifted from side to side",
+    "footwork": "rhythmic stepping, hopping, and jumping, with feet landing on the beat; precise footwork is difficult to see due to low resolution",
+    "arms_and_hands": "arms held out to the sides or raised above the head, often moving in circular or waving motions",
+    "hips_and_torso": "torso remains relatively upright, with some swaying and turning",
+    "partnering": "none",
+    "levels_jumps_turns": "jumps, squats, and turns are frequent",
+    "costume_and_props": "traditional shalwar kameez, some wearing vests; one dancer uses a charpai (cot) as a prop",
+    "cannot_infer": "precise footwork and weight transfer are difficult to see due to low resolution and camera movement",
+    "music_heard": {
+     "instruments": [
+      "dhol",
+      "flute"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "a dancer hopping on one foot while the other leg is bent at the knee"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -319,6 +356,6 @@
   "polished": false,
   "file": "episodes/khattak-dance-pashtun.json"
  },
- "fingerprint": "867ead1a401fa7f5",
- "updated": "2026-12-16"
+ "fingerprint": "d486e3256fa9b149",
+ "updated": "2026-12-17"
 }

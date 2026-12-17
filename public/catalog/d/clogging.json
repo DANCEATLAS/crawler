@@ -407,7 +407,7 @@
    "url": "https://www.youtube.com/watch?v=vzsUEVHQbsU",
    "title": "LESSON ONE: Clogging Dance from Scratch - The Basics",
    "channel": "Andy Howard and the American Racket Cloggers",
-   "analysed_on": "2026-11-06",
+   "analysed_on": "2026-12-17",
    "level": "beginner",
    "language": "English",
    "counting_scheme": "5-6-7-8",
@@ -416,77 +416,114 @@
      "t": "0:00",
      "seconds": 0,
      "segment": "intro",
-     "note": "Introduction to the clogging lesson from scratch"
+     "note": "The teacher introduces himself and the lesson."
     },
     {
-     "t": "1:01",
-     "seconds": 61,
-     "segment": "context",
-     "note": "Explanation of shoes and floors"
+     "t": "1:02",
+     "seconds": 62,
+     "segment": "other",
+     "note": "The teacher explains the importance of choosing the right footwear for clogging."
     },
     {
-     "t": "2:36",
-     "seconds": 156,
+     "t": "2:35",
+     "seconds": 155,
      "segment": "breakdown",
-     "note": "Breakdown of the double step"
+     "note": "The teacher breaks down the double step."
     },
     {
-     "t": "5:27",
-     "seconds": 327,
+     "t": "3:22",
+     "seconds": 202,
+     "segment": "other",
+     "note": "The teacher explains the importance of keeping the upper body still and the feet in front of the body."
+    },
+    {
+     "t": "5:04",
+     "seconds": 304,
      "segment": "music_practice",
-     "note": "Practicing double steps with music"
+     "note": "The teacher practices the double step with music."
     },
     {
      "t": "6:37",
      "seconds": 397,
      "segment": "breakdown",
-     "note": "Breakdown of the rock step"
+     "note": "The teacher breaks down the rock step."
     },
     {
-     "t": "7:44",
-     "seconds": 464,
-     "segment": "recap",
-     "note": "Combining double step and rock step into a basic"
+     "t": "7:43",
+     "seconds": 463,
+     "segment": "music_practice",
+     "note": "The teacher practices the rock step with music."
     }
    ],
    "steps": [
     {
      "name": "double step",
-     "counts": "3 sounds",
-     "description": "brush forward, brush backward, and step"
+     "counts": "1-2-3",
+     "description": "A three-sound step made by brushing the foot forward, backward, and stepping."
     },
     {
      "name": "rock step",
-     "counts": "slow and-1",
-     "description": "slow step right then left"
+     "counts": "1-2",
+     "description": "A two-sound step made by stepping on the right foot and then the left foot."
     }
    ],
    "cues": [
-    "left foot go",
-    "brush brush step",
-    "double step rock step"
+    "brush, brush, step",
+    "double step, rock step"
    ],
    "images": [
-    "imagine there's a wall behind you"
+    "Imagine there's a wall behind you.",
+    "The clogging shoe sounds like a tambourine."
    ],
    "common_mistakes": [
-    "doing steps too big to speed up later",
-    "making sounds behind your body like a wall"
+    "Moving the feet behind the body instead of keeping them in front."
    ],
    "safety": [
-    "talk to your parents about what shoes and floor are allowed",
-    "avoid scratching tile or wood floors"
+    "Talk to your parents about what shoes you're allowed to wear.",
+    "Be careful not to scuff the floor."
    ],
-   "teacher_style": "The teacher is informative, methodical, and patient, breaking down each clogging step meticulously. He combines detailed physical demonstrations with helpful analogies to guide absolute beginners.",
+   "teacher_style": "The teacher is friendly and encouraging, using clear, step-by-step instructions. He breaks down complex movements into simple, manageable parts, making the learning process accessible for beginners.",
+   "distinctive_method": "The teacher uses a 'wall' metaphor to teach the student to keep their feet in front of their body.",
    "what_works": [
-    "clear angle changes showing front and back views",
-    "repeating counts and exercises multiple times",
-    "adding clapping to practice tempo"
+    "The teacher breaks down the steps into simple, manageable parts.",
+    "The teacher uses clear, step-by-step instructions.",
+    "The teacher uses music to help the student practice the steps."
    ],
    "what_hinders": [
-    "long explanations before getting to movement"
+    "The teacher does not provide a mirror view, which can make it difficult for the student to follow along."
+   ],
+   "evidence": [
+    {
+     "start_s": 235,
+     "end_s": 245,
+     "topic": "teaching",
+     "observation": "The teacher stands in front of the camera and explains the first step.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 255,
+     "end_s": 265,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the double step from the back.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 322,
+     "end_s": 332,
+     "topic": "teaching",
+     "observation": "The teacher explains the importance of keeping the upper body still.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
    ],
    "seen": {
+    "from_s": 0,
+    "to_s": 480,
     "checked_by_a_person": false
    }
   }
@@ -552,6 +589,6 @@
   "polished": false,
   "file": "episodes/clogging.json"
  },
- "fingerprint": "43f94df170e03861",
- "updated": "2026-12-14"
+ "fingerprint": "a4fd93f4ccb40ed7",
+ "updated": "2026-12-17"
 }

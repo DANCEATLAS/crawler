@@ -5,9 +5,9 @@
  "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 13,
-  "missing": 16
+  "held": 2,
+  "one_witness": 12,
+  "missing": 15
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -59,9 +59,10 @@
    ]
   },
   "counted": {
-   "state": "one witness",
+   "state": "held",
    "value": "teachers count it aloud to two, four or eight",
    "witnesses": [
+    "the teacher The Dance Hype, in a filmed lesson",
     "the teacher Vinatha Sreeramkumar, in a filmed lesson"
    ],
    "count": 8,
@@ -78,8 +79,14 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
+    {
+     "step": "Kuthu step",
+     "counts": "1-2",
+     "teacher": "The Dance Hype",
+     "lesson": "4fRgfh58mKc"
+    },
     {
      "step": "Step 1",
      "counts": "1-2-3-4",
@@ -109,15 +116,10 @@
      "counts": "1-2-3-4",
      "teacher": "Vinatha Sreeramkumar",
      "lesson": "UHvQNPsCgoU"
-    },
-    {
-     "step": "fourth move",
-     "counts": "1-2-3-4",
-     "teacher": "Vinatha Sreeramkumar",
-     "lesson": "UHvQNPsCgoU"
     }
    ],
    "witnesses": [
+    "the teacher The Dance Hype, in a filmed lesson",
     "the teacher Vinatha Sreeramkumar, in a filmed lesson"
    ]
   },
@@ -211,7 +213,19 @@
    "state": "one witness",
    "value": [
     {
+     "call": "1-2-and",
+     "teachers": 1
+    },
+    {
+     "call": "5-6-7-go",
+     "teachers": 1
+    },
+    {
      "call": "bounce up",
+     "teachers": 1
+    },
+    {
+     "call": "clap",
      "teachers": 1
     },
     {
@@ -236,7 +250,13 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
   },
   "by_those_who_know": {
    "state": "missing"
@@ -249,5 +269,5 @@
   "the_tradition_is_named": "India, South Asia",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }

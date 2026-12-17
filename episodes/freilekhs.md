@@ -1,6 +1,6 @@
 # Freilekhs — episode pack
 
-*Status: draft · built 2026-12-16 · judge 8.9 · 5/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 8.9 · 5/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check; licensed images (3 needed); licensed reference footage; what to avoid / common mistakes
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Dancing the Freilekhs: The Heart of Yiddish Joy
 NARRATION: This is Freilekhs. 15th century onwards.
-ON SCREEN: Hero video, first 10 seconds (bNc35cxGKFk)
+ON SCREEN: Hero video, first 10 seconds (0VdoHnidz70)
 ON SCREEN: Title card: Freilekhs · France · 15th century onwards
 MUSIC: theme (30 s)
 
@@ -32,7 +32,7 @@ MUSIC: underscore
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Danced primarily in a circle formation where participants join hands or shoulders, moving collectively to an 8/8 rhythm with a lively and adaptable tempo.
 NARRATION: Watch for Circle step.
-ON SCREEN: Hero video full screen, 30–45 s (bNc35cxGKFk)
+ON SCREEN: Hero video full screen, 30–45 s (0VdoHnidz70)
 ON SCREEN: Captions name each signature move as it appears
 MUSIC: diegetic (the video's own sound), underscore under narration
 
@@ -311,7 +311,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'bNc35cxGKFk', 'checked_by_vision_model': False, 'title': 'FREYLEKHS! 🎻 Traditional Klezmer Music | Joyful Jewish Folk Dance'}
+Hero video: {'youtube_id': '0VdoHnidz70', 'checked_by_vision_model': False, 'title': 'Budapest Klezmer Band'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Circle of dancers holding hands, Traditional klezmer musicians with clarinet and violin, Joyful wedding celebrations
@@ -321,9 +321,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 364 tutorial(s) of the folk-circle family studied · videos studied: 364
+Source: 383 tutorial(s) of the folk-circle family studied · videos studied: 383
 Counting: count the 8/8 bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; 1 2 3 4 5 6; step kick step kick; hop back; un dos tres; let's go; putar; adentro
+Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; remate; step kick step kick; hop back; golpe; 1 2 3 4 5 6; let's go; putar
 
 Sources (5): https://www.wikidata.org/wiki/Q212944; https://fr.wikipedia.org/wiki/Klezmer; https://es.wikipedia.org/wiki/Klezmer; https://pt.wikipedia.org/wiki/Klezmer; https://de.wikipedia.org/wiki/Klezmer

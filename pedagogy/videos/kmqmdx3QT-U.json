@@ -83,9 +83,16 @@
   ],
   "steps_taught": [
    {
-    "name": "Dead Arm Bone Break",
-    "counts": "5-6-7-8",
-    "description": "Place left hand on right elbow and slowly bend arm down"
+    "name": "Dead arm",
+    "counts": "1-2-3-4",
+    "description": "standing still, feet apart; left hand on right elbow, right arm bent and pulled down, then arm is pulled back and around",
+    "t": "1:28"
+   },
+   {
+    "name": "Single-jointed bone break",
+    "counts": "1-2-3-4",
+    "description": "standing still, feet apart; hands interlocked, middle fingers touching, arms pulled up and then slowly pulled back",
+    "t": "2:19"
    }
   ],
   "absorbability": {
@@ -135,12 +142,19 @@
     "verification": "model_candidate"
    }
   ],
-  "distinctive_method": "Emphasizing physical safety and warm-up prerequisites before teaching contortion movements."
+  "distinctive_method": "Emphasizing physical safety and warm-up prerequisites before teaching contortion movements.",
+  "steps_first_study": [
+   {
+    "name": "Dead Arm Bone Break",
+    "counts": "5-6-7-8",
+    "description": "Place left hand on right elbow and slowly bend arm down"
+   }
+  ]
  },
  "attempts": 1,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-12-16T22:04:30Z",
+  "asked_at": "2026-12-17T18:38:19Z",
   "window": {
    "start_s": 19,
    "end_s": 499,
@@ -151,28 +165,68 @@
    {
     "teaches_steps": true,
     "counts_aloud": true,
+    "counting": "5-6-7-8-1-2-3-4",
+    "steps": [
+     {
+      "t": "1:31",
+      "name": "Dead arm",
+      "counts": "1-2-3-4",
+      "feet": "Feet apart in place, weight on both feet",
+      "body": "Left hand on right elbow, right arm bent and lowered across body on counts 1 to 4"
+     },
+     {
+      "t": "1:44",
+      "name": "Dead arm",
+      "counts": "1-2-3-4",
+      "feet": "Feet apart in place, weight on both feet",
+      "body": "Left hand on right elbow, right arm bent and lowered across body on counts 1 to 4"
+     },
+     {
+      "t": "1:58",
+      "name": "Double bone break around",
+      "counts": "",
+      "feet": "Feet apart in place, weight on both feet",
+      "body": "Arms raised and interlocked overhead, wrapping around behind the back"
+     },
+     {
+      "t": "2:34",
+      "name": "Interlocked single bone break",
+      "counts": "",
+      "feet": "Feet apart in place, weight on both feet",
+      "body": "Hands interlocked at middle fingers, wrapping right over left and pulling overhead"
+     }
+    ],
+    "pattern": "Bone breaks are standalone upper body contortion figures and do not follow a fixed repeating locomotor pattern.",
+    "cannot_tell": "Speed of music, lower body movement variations outside of stationary stance",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
     "counting": "5-6-7-8 / 1-2-3-4",
     "steps": [
      {
       "t": "1:28",
       "name": "Dead arm",
       "counts": "1-2-3-4",
-      "feet": "standing still, feet shoulder-width apart",
-      "body": "left hand on right elbow, right arm bent and pulled down and across the body"
+      "feet": "standing still, feet apart",
+      "body": "left hand on right elbow, right arm bent and pulled down, then arm is pulled back and around"
      },
      {
-      "t": "2:20",
-      "name": "Interlocked fingers",
+      "t": "2:19",
+      "name": "Single-jointed bone break",
       "counts": "1-2-3-4",
-      "feet": "standing still, feet shoulder-width apart",
-      "body": "hands interlocked, right hand on top of left, arms pulled up and then bent down to the side"
+      "feet": "standing still, feet apart",
+      "body": "hands interlocked, middle fingers touching, arms pulled up and then slowly pulled back"
      }
     ],
-    "pattern": "The teacher demonstrates two variations of the bone-breaking move, each performed in a 4-count sequence, and repeats them for practice.",
-    "cannot_tell": "The video does not show the feet clearly throughout the entire demonstration, and the speed of the movement is dependent on the dancer's flexibility.",
+    "pattern": "The steps are performed as a 4-count sequence, repeating as needed.",
+    "cannot_tell": "The video is a close-up of the upper body, so the feet are mostly out of frame.",
     "model": "gemini-3.1-flash-lite"
    }
   ],
-  "status": "one_reading"
+  "status": "ok",
+  "likeness": 1.0,
+  "agree": "same_counts"
  }
 }

@@ -305,32 +305,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 6,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "lesson_plan",
@@ -339,14 +319,68 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "HtHEFIABRBo",
+   "url": "https://www.youtube.com/watch?v=HtHEFIABRBo",
+   "analysed_on": "2026-12-17",
+   "observation": {
+    "setting": "outdoor stage at night, decorated with palm leaves and a small shrine, likely a cultural performance",
+    "dancers": "one masked male dancer, three male drummers",
+    "formation_and_space": "the dancer moves in the center, drummers stand in a line behind him",
+    "posture": "knees bent, torso upright or slightly leaning forward, weight shifts between legs",
+    "footwork": "rhythmic stepping, stomping, and hopping, synchronized with the drum beats",
+    "arms_and_hands": "arms held out to the sides, hands often holding a staff or the drum, expressive gestures",
+    "hips_and_torso": "slight torso swaying and hip movements, mostly controlled",
+    "partnering": "none",
+    "levels_jumps_turns": "the dancer performs jumps, squats, and turns, maintaining a low center of gravity",
+    "costume_and_props": "the dancer wears a traditional mask with a long beard, a red and white skirt, and holds a staff; drummers wear white sarongs and headbands",
+    "cannot_infer": "the video contains cuts and camera movements that make it difficult to see the full sequence of steps or the exact weight transfer",
+    "music_heard": {
+     "instruments": [
+      "drums"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 122,
+      "end_s": 130,
+      "what": "the masked dancer performs a series of rhythmic hops and stomps while holding a staff"
+     },
+     {
+      "start_s": 153,
+      "end_s": 158,
+      "what": "the dancer performs a low squat while maintaining a rhythmic movement with his feet"
+     },
+     {
+      "start_s": 211,
+      "end_s": 217,
+      "what": "the dancer performs a series of turns and jumps, emphasizing the mask's movement"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -356,6 +390,6 @@
   "polished": false,
   "file": "episodes/kolam-sri-lanka.json"
  },
- "fingerprint": "e626eb42a8b1018b",
- "updated": "2026-12-15"
+ "fingerprint": "f42a0ac83c68927a",
+ "updated": "2026-12-17"
 }

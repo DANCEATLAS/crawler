@@ -1,6 +1,6 @@
 # Sarabande — episode pack
 
-*Status: draft · built 2026-12-16 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): the hero video's vision check; licensed images (3 needed)
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Forbidden Beats: The Scandalous Past of the Stately Sarabande
 NARRATION: This is Sarabande. 16th to 18th century (revived 19th–20th century).
-ON SCREEN: Hero video, first 10 seconds (7uQVRwOKPRY)
+ON SCREEN: Hero video, first 10 seconds (nPJ64_BnE3w)
 ON SCREEN: Title card: Sarabande · Spain · 16th to 18th century (revived 19th–20th century)
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: In its original 16th-century Spanish and colonial form, the zarabanda
 NARRATION: Dancers played castanets while executing quick, energetic steps.
 NARRATION: As it transformed into a French baroque court dance during the 17th century, the choreography became slow, grave, and measured.
 NARRATION: Watch for Pas glissé.
-ON SCREEN: Hero video full screen, 30–45 s (7uQVRwOKPRY)
+ON SCREEN: Hero video full screen, 30–45 s (nPJ64_BnE3w)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Double line of couples, circular group path, or formal linear spatial progression.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -323,7 +323,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': '7uQVRwOKPRY', 'checked_by_vision_model': False, 'title': None}
+Hero video: {'youtube_id': 'nPJ64_BnE3w', 'checked_by_vision_model': False, 'title': 'Understanding Form: The Sarabande'}
 Images: 1 licensed — AnaG / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: La Naissance de Vénus — https://archive.org/details/Naissance_de_Venus
 Motifs: Baroque court ballrooms with chandeliers, Historical manuscript notation and Beauchamp-Feuillet step maps, Close-ups of harpsichord keys and cello bow strokes
@@ -333,9 +333,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 44 tutorial(s) of the ballroom-partner family studied · videos studied: 44
+Source: 48 tutorial(s) of the ballroom-partner family studied · videos studied: 48
 Counting: 1-2-3, 2-2-3 (three counts a bar)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: side close side; slow slow quick quick; 1 2 3; side; triple step; side step; side together side; 1-2-3; man starts with right foot forward; lady starts with left foot back; one beat per step; five six seven and
+Cues: side close side; slow slow quick quick; 1 2 3; side step; side; 1-2-3; side together side; triple step; heel heel ball ball flat; side together; gentlemen left lady right; step point step point
 
 Sources (9): https://en.wikipedia.org/wiki/Sarabande; https://www.wikidata.org/wiki/Q208593; https://es.wikipedia.org/wiki/Zarabanda; https://fr.wikipedia.org/wiki/Sarabande; https://pt.wikipedia.org/wiki/Sarabanda; https://de.wikipedia.org/wiki/Sarabande; https://archive.org/details/danceman068; https://archive.org/details/histoireanecdot00unkngoog

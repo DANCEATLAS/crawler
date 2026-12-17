@@ -5,9 +5,9 @@
  "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 8,
-  "missing": 21
+  "held": 2,
+  "one_witness": 7,
+  "missing": 20
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -45,12 +45,13 @@
    "state": "missing"
   },
   "counted": {
-   "state": "one witness",
+   "state": "held",
    "value": "teachers count it aloud to two, four or eight",
    "witnesses": [
-    "the teacher Taptopia, in a filmed lesson"
+    "the teacher Taptopia, in a filmed lesson",
+    "the teacher WatchMojo.com, in a filmed lesson"
    ],
-   "count": 4,
+   "count": 8,
    "say_otherwise": 0
   },
   "rhythm_cell": {
@@ -64,7 +65,7 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
      "step": "Heel Drop",
@@ -95,10 +96,17 @@
      "counts": "4 beats",
      "teacher": "Taptopia",
      "lesson": "LH_EyxsupRE"
+    },
+    {
+     "step": "Toes",
+     "counts": "1-8",
+     "teacher": "WatchMojo.com",
+     "lesson": "y60nqyhwYoM"
     }
    ],
    "witnesses": [
-    "the teacher Taptopia, in a filmed lesson"
+    "the teacher Taptopia, in a filmed lesson",
+    "the teacher WatchMojo.com, in a filmed lesson"
    ]
   },
   "beat_grids": {
@@ -162,11 +170,27 @@
    "state": "one witness",
    "value": [
     {
+     "call": "Brush and drag",
+     "teachers": 1
+    },
+    {
+     "call": "Give me heel",
+     "teachers": 1
+    },
+    {
+     "call": "Give me toe",
+     "teachers": 1
+    },
+    {
      "call": "No straight legs",
      "teachers": 1
     },
     {
      "call": "Relax the ankle",
+     "teachers": 1
+    },
+    {
+     "call": "Right and left",
      "teachers": 1
     },
     {
@@ -187,7 +211,13 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
   },
   "by_those_who_know": {
    "state": "missing"
@@ -200,5 +230,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-17"
 }

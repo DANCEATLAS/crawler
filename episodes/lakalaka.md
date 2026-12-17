@@ -1,6 +1,6 @@
 # Lakalaka — episode pack
 
-*Status: draft · built 2026-12-16 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed reference footage
 
@@ -327,9 +327,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 67 tutorial(s) of the classical-court family studied · videos studied: 67
+Source: 76 tutorial(s) of the classical-court family studied · videos studied: 76
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: shoulders down; sindhet; one two; neutralize your pelvis; shoulders are dropped; squeeze your abs; keep your eyes locked; 1 2 3 4; boure; pas coup; c'est ici qu'on se spare; push over the shoe
+Cues: one two; sindhet; shoulders down; 1; 2; 3; 4; 5; 6; left foot forward; left foot back; bend both of your knees
 
 Sources (7): https://en.wikipedia.org/wiki/Lakalaka; https://www.wikidata.org/wiki/Q794338; https://es.wikipedia.org/wiki/Lakalaka; https://fr.wikipedia.org/wiki/Lakalaka; https://pt.wikipedia.org/wiki/Lakalaka; https://de.wikipedia.org/wiki/Lakalaka; https://ich.unesco.org/en/RL/00072

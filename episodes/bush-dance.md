@@ -1,51 +1,53 @@
 # Bush dance — episode pack
 
-*Status: draft · built 2026-12-16 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** An energetic community dance caller who guides the room with clear spatial prompts, warm humour, and an emphasis on inclusion.
+**Instructor:** An encouraging, down-to-earth rural dance caller
 **Say it:** Bush dance
 
 ## Episode 1 · Meet Bush dance · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: Inside the Australian Woolshed Bush Dance
+NARRATION: Woolshed Rhythms: The Australian Bush Dance
 NARRATION: This is Bush dance. 18th–20th century.
 ON SCREEN: Hero video, first 10 seconds (ONlN-1WBsVQ)
 ON SCREEN: Title card: Bush dance · Australia · 18th–20th century
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
-NARRATION: Bush dance developed across key historical eras in Australia.
-NARRATION: Early European settlers between 1770 and 1850 brought local dance traditions from the United Kingdom, Ireland, and central Europe.
-NARRATION: During the gold rush between 1850 and 1860, miners introduced further European dances, including some arriving via the American gold rush.
+NARRATION: European settlers arriving in Australia between 1770 and 1850 brought local dance traditions from their homelands.
+NARRATION: During the gold rush era from 1850 to 1860, miners introduced additional European dances, some traveling through the American goldfields.
+NARRATION: The pastoral period from 1860 to 1950 saw bush dancing established at woolshed balls and regional community halls.
 ON SCREEN: Map: Australia · Oceania
 ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
-NARRATION: Traditionally danced at woolshed balls, rural gatherings, and social club Bushy Balls, bush dances function as accessible community socials where all dancers execute known figures together.
-NARRATION: Certain dances incorporate social play, such as The Ninepins Quadrille (The Drongo), where an unpartnered individual is playfully mocked, and the Heel-Toe Polka, frequently used with children.
+NARRATION: Bush dance functions primarily as a social community gathering.
+NARRATION: Routines like the Heel-Toe Polka are often used to teach simple progressive group movement to children.
 NARRATION: Today it is a living tradition.
-ON SCREEN: Footage: Bush Dance Against Terorism (https://archive.org/details/Bush_Dance_Against_Terorism_3)
+ON SCREEN: Footage: Hi-5: Hi-Energy (https://archive.org/details/hi-5-hi-energy)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-NARRATION: Bush dance places minimal emphasis on complex footwork, prioritising communal floor geometry and ensuring dancers reach the right place in sequence.
-NARRATION: Watch for Heel-Toe Polka Slap Sequence, The Drongo Partner Exclusion.
+NARRATION: Bush dance places less emphasis on complex footwork and focuses on dancers arriving at the correct position within a formation.
+NARRATION: Routines use big circles with alternating men and women, closed couples in ballroom holds, longways sets of 3 to 8 facing couples, Sicilian circles with progressive pairs moving clockwise and anti-clockwise, trios of three facing another trio, and four-couple square quadrilles.
+NARRATION: Partners are frequently swapped during performance.
+NARRATION: Watch for Heel-Toe Polka Slap, Drongo Exclusion.
 ON SCREEN: Hero video full screen, 30–45 s (ONlN-1WBsVQ)
 ON SCREEN: Captions name each signature move as it appears
-ON SCREEN: Formation: Big circles, Sicilian progressive circles, longways sets of 3 to 8 couples, trios, and quadrille squares
+ON SCREEN: Formation: Big circles, closed-couple arrangements, 3–8 couple longways sets, Sicilian progressive circles, trios, and square quadrilles
 MUSIC: diegetic (the video's own sound), underscore under narration
 
 ### 5. Listen (70 s) · `music`
-NARRATION: Music is primarily provided by a bush band playing tunes rooted in traditional United Kingdom and Irish repertoires, recognisable to UK, Irish, and US session players.
-NARRATION: Rhythms include reels, jigs, marches, waltzes, and hornpipes.
-NARRATION: Listen for the Fiddle, Piano, Piano accordion, Melodeon.
-NARRATION: The pulse is Reel, jig, march, waltz, and hornpipe meters.
-NARRATION: Bush dance music is driven by the melodic interplay of fiddle, accordion, concertina, or tin whistle over the rhythmic strumming of guitar or banjo, grounded by bush bass and percussive rattle from the lagerphone. The tunes comprise traditional Irish and British dance melodies played in reel, jig, march, waltz, or hornpipe meters.
+NARRATION: Bush dance music relies on traditional tunes from the United Kingdom and Ireland, using reel, jig, march, waltz, and hornpipe rhythms.
+NARRATION: Instrumentation includes fiddle, piano, piano accordion, melodeon, English concertina, Anglo concertina, tin whistle, bush bass, guitar, banjo, and various percussion instruments such as the lagerphone.
+NARRATION: Listen for the Fiddle, Piano, Piano accordion, Melodeon accordion.
+NARRATION: The pulse is Reel, Jig, March, Waltz, Hornpipe.
+NARRATION: A lively folk sound driven by fiddles, accordions, acoustic string instruments, and bush percussion like the lagerphone, playing traditional British and Irish dance tunes with optional electric bass amplification.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: 
@@ -53,33 +55,31 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
-NARRATION: Bush dance takes place in relaxed social environments, traditionally woolsheds, rural halls, and social club venues for Bushy Balls.
-NARRATION: Unlike colonial dance, which typically calls for period costume, bush dance adheres to relaxed dress codes.
+NARRATION: General bush dance events feature relaxed dress codes, held in woolsheds, rural community halls, and social club venues for Bushy Balls.
+NARRATION: This contrasts with colonial dance, which typically mandates period costume and stricter attention to footwork.
 ON SCREEN: Image gallery: 2 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: images
 
 ### 7. The people (60 s) · `people`
-NARRATION: Shirley Andrews and Max Klubal documented dance figures and instructions in publications such as 'Take Your Partners' (1979) and 'Music for Australian Folk Dancing with Instructions' (1979).
-NARRATION: The musical group The Bushwackers popularised The Ninepins Quadrille under the name 'The Drongo'.
-NARRATION: The tradition distinguishes general bush dance—characterised by relaxed dress and focus on spatial movement over intricate steps—from colonial dance, which features a greater concern for correct footwork, period dress codes, and dances unique to Australia.
-NARRATION: Derived from British, Irish, and central European folk dances transported during European settlement and the gold rush, bush dance evolved through Australian pastoral woolshed culture and post-war folk revivals into contemporary social dance forms.
+NARRATION: The Bushwackers are noted for nicknaming The Ninepins Quadrille as 'The Drongo'.
+NARRATION: Collectors in the 1950s and 1960s documented and preserved traditional Australian dances.
+NARRATION: Colonial dance operates as a formal Australian variant that emphasizes exact footwork and historical period costume, whereas general bush dance maintains a relaxed atmosphere and casual attire.
+NARRATION: Bush dance descends from the traditional folk dances of the United Kingdom, Ireland, and central Europe, while sharing structural similarities in collective group execution and partner-swapping with American line and square dances.
 ON SCREEN: Names on screen as they are spoken
 ON SCREEN: Variant names as a small list
 MUSIC: underscore
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Bush dance is parent of English country dance: Early British settlers brought country dance traditions that shaped Australian longways sets and circle formations.
-NARRATION: Bush dance is parent of Irish dance: Provided core musical repertoire and rhythms such as jigs and reels to bush band music.
-NARRATION: Bush dance is sibling of Ceilidh: Shares similar social community dance structures, caller formats, and Gaelic folk tunes.
-NARRATION: Bush dance is influence of Square dance: Bush dance shares similarities with American square dances where all dancers execute shared steps and change partners.
+NARRATION: Bush dance is parent of English country dance: Bush dance routines are largely based on traditional UK folk dances.
+NARRATION: Bush dance is parent of Irish dance: Irish music and dance traditions directly informed Australian bush dance.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Slap knees with hands
-NARRATION: Clap own hands together
+NARRATION: Before we go, one step. Positioning within designated floor formation (circle, line, or square)
+NARRATION: Knee slap sequence (slapping own knees)
 NARRATION: Count it: 1-2-3, 2-2-3 (three counts a bar).
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
@@ -87,28 +87,28 @@ ON SCREEN: Count on screen
 MUSIC: lesson_slow
 
 ### 10. Until next time (25 s) · `close`
-NARRATION: Discover how European reels and jigs transformed in Australian shearing sheds and rural halls into high-spirited, unpretentious bush dances.
+NARRATION: Step into the woolsheds and halls of rural Australia where folk tunes, percussion, and community sets keep everyone moving together.
 NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master floor orientation across circle and longways sets · 13 min
+## Chapter 1 · First steps — Master spatial positioning in a longways set or big circle · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master floor orientation across circle and longways sets.
-NARRATION: Level: Level 1: The Circle and Set. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An energetic community dance caller who guides the room with clear spatial prompts, warm humour, and an emphasis on inclusion.
+NARRATION: Chapter 1 — First steps. Today: Master spatial positioning in a longways set or big circle.
+NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Your instructor: An encouraging, down-to-earth rural dance caller
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Relaxed social posture suitable for folk hall movement
-NARRATION: Ballroom hold in closed-couples formations; partner hand slaps and knee slapping in polka sequences
+NARRATION: Relaxed stance suitable for social execution
+NARRATION: Hand-slapping, knee-slapping, and partner holds depending on the specific set routine
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is Reel, jig, march, waltz, and hornpipe meters.
+NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is Reel, Jig, March, Waltz, Hornpipe.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -116,19 +116,17 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Slap knees with hands
-NARRATION: Step 2: Clap own hands together
-NARRATION: Footwork from the sources: Less emphasis on complex foot work and more about people being in the right place
-NARRATION: Drill: Form alternating circle with partners
+NARRATION: Step 1: Positioning within designated floor formation (circle, line, or square)
+NARRATION: Step 2: Knee slap sequence (slapping own knees)
+NARRATION: Drill: Practice moving to assigned spots on cue
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Slap partner's hands
-NARRATION: Step 4: Progress to next partner around the set
-NARRATION: Drill: Line up in longways sets facing band and partner
+NARRATION: Step 3: Hand clap sequence (slapping own hands then partner's hands)
+NARRATION: Drill: Learn basic hand-clapping and knee-slapping patterns
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -137,17 +135,14 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Walk progressive tracks clockwise and anticlockwise
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Over-focusing on intricate footwork instead of maintaining line-of-dance progression and group spatial position
+NARRATION: Fretting over intricate footwork rather than staying in the correct spot within the set
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform Heel-Toe Polka rhythms while seated by tapping knees, clapping hands, and clapping hands with a seated partner. · For children: Play the Heel-Toe Polka focusing on the rhythm game of slapping knees, clapping own hands, and clapping partners' hands before stepping to a new friend.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform Heel-Toe Polka rhythms while seated by tapping knees, clapping hands, and clapping hands with a seated partner. · For children: Play the Heel-Toe Polka focusing on the rhythm game of slapping knees, clapping own hands, and clapping partners' hands before stepping to a new friend. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
@@ -157,30 +152,30 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master floor orientation across circle and longways sets.
-NARRATION: Traditionally danced at woolshed balls, rural gatherings, and social club Bushy Balls, bush dances function as accessible community socials where all dancers execute known figures together.
+NARRATION: You can now: Master spatial positioning in a longways set or big circle.
+NARRATION: Bush dance functions primarily as a social community gathering.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the Heel-Toe Polka percussive pattern · 13 min
+## Chapter 2 · Building the dance — the building the dance of Bush dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the Heel-Toe Polka percussive pattern.
-NARRATION: Level: Level 2: Social Partner Figures. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An energetic community dance caller who guides the room with clear spatial prompts, warm humour, and an emphasis on inclusion.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Bush dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
+NARRATION: Your instructor: An encouraging, down-to-earth rural dance caller
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Relaxed social posture suitable for folk hall movement
-NARRATION: Ballroom hold in closed-couples formations; partner hand slaps and knee slapping in polka sequences
+NARRATION: Relaxed stance suitable for social execution
+NARRATION: Hand-slapping, knee-slapping, and partner holds depending on the specific set routine
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is Reel, jig, march, waltz, and hornpipe meters.
+NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is Reel, Jig, March, Waltz, Hornpipe.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -188,20 +183,17 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Slap knees with hands
-NARRATION: Step 2: Clap own hands together
-NARRATION: Drill: Rhythmic knee slapping drill
+NARRATION: Step 1: Positioning within designated floor formation (circle, line, or square)
+NARRATION: Step 2: Knee slap sequence (slapping own knees)
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Slap partner's hands
-NARRATION: Step 4: Progress to next partner around the set
-NARRATION: Heel-Toe Polka Slap Sequence: Dancers slap their own knees, clap their own hands, and slap both hands against their partner's hands.
-NARRATION: The Drongo Partner Exclusion: In The Ninepins Quadrille, four couples dance while a spare person is left unpartnered and playfully mocked by the set.
-NARRATION: Drill: Hand clapping and partner slap drill
+NARRATION: Step 3: Hand clap sequence (slapping own hands then partner's hands)
+NARRATION: Heel-Toe Polka Slap: Dancers slap their own knees, hands, and their partner's hands in rhythm.
+NARRATION: Drongo Exclusion: An extra unpartnered dancer is left out of the set and playfully mocked by the group.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,50 +203,47 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Partner rotation and progression walk
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Over-focusing on intricate footwork instead of maintaining line-of-dance progression and group spatial position
+NARRATION: Fretting over intricate footwork rather than staying in the correct spot within the set
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform Heel-Toe Polka rhythms while seated by tapping knees, clapping hands, and clapping hands with a seated partner. · For children: Play the Heel-Toe Polka focusing on the rhythm game of slapping knees, clapping own hands, and clapping partners' hands before stepping to a new friend.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform Heel-Toe Polka rhythms while seated by tapping knees, clapping hands, and clapping hands with a seated partner. · For children: Play the Heel-Toe Polka focusing on the rhythm game of slapping knees, clapping own hands, and clapping partners' hands before stepping to a new friend. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
-NARRATION: Full tempo, the whole sequence, twice. Formation: Big circles, Sicilian progressive circles, longways sets of 3 to 8 couples, trios, and quadrille squares
+NARRATION: Full tempo, the whole sequence, twice. Formation: Big circles, closed-couple arrangements, 3–8 couple longways sets, Sicilian progressive circles, trios, and square quadrilles
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the Heel-Toe Polka percussive pattern.
-NARRATION: Shirley Andrews and Max Klubal documented dance figures and instructions in publications such as 'Take Your Partners' (1979) and 'Music for Australian Folk Dancing with Instructions' (1979).
+NARRATION: You can now: the building the dance of Bush dance.
+NARRATION: The Bushwackers are noted for nicknaming The Ninepins Quadrille as 'The Drongo'.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Navigate four-couple square spatial paths · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Bush dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Navigate four-couple square spatial paths.
-NARRATION: Level: Level 3: The Quadrille Dynamic. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: An energetic community dance caller who guides the room with clear spatial prompts, warm humour, and an emphasis on inclusion.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Bush dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
+NARRATION: Your instructor: An encouraging, down-to-earth rural dance caller
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Relaxed social posture suitable for folk hall movement
-NARRATION: Ballroom hold in closed-couples formations; partner hand slaps and knee slapping in polka sequences
+NARRATION: Relaxed stance suitable for social execution
+NARRATION: Hand-slapping, knee-slapping, and partner holds depending on the specific set routine
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is Reel, jig, march, waltz, and hornpipe meters.
+NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is Reel, Jig, March, Waltz, Hornpipe.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -262,18 +251,16 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Slap partner's hands
-NARRATION: Step 2: Progress to next partner around the set
-NARRATION: Drill: Square quadrille position navigation
+NARRATION: Step 1: Knee slap sequence (slapping own knees)
+NARRATION: Step 2: Hand clap sequence (slapping own hands then partner's hands)
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Heel-Toe Polka Slap Sequence: Dancers slap their own knees, clap their own hands, and slap both hands against their partner's hands.
-NARRATION: The Drongo Partner Exclusion: In The Ninepins Quadrille, four couples dance while a spare person is left unpartnered and playfully mocked by the set.
-NARRATION: Drill: Centre figure navigation with extra dancer
+NARRATION: Heel-Toe Polka Slap: Dancers slap their own knees, hands, and their partner's hands in rhythm.
+NARRATION: Drongo Exclusion: An extra unpartnered dancer is left out of the set and playfully mocked by the group.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -283,28 +270,25 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Set transitions on musical phrase changes
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Over-focusing on intricate footwork instead of maintaining line-of-dance progression and group spatial position
+NARRATION: Fretting over intricate footwork rather than staying in the correct spot within the set
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform Heel-Toe Polka rhythms while seated by tapping knees, clapping hands, and clapping hands with a seated partner. · For children: Play the Heel-Toe Polka focusing on the rhythm game of slapping knees, clapping own hands, and clapping partners' hands before stepping to a new friend.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform Heel-Toe Polka rhythms while seated by tapping knees, clapping hands, and clapping hands with a seated partner. · For children: Play the Heel-Toe Polka focusing on the rhythm game of slapping knees, clapping own hands, and clapping partners' hands before stepping to a new friend. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
-NARRATION: Full tempo, the whole sequence, twice. Formation: Big circles, Sicilian progressive circles, longways sets of 3 to 8 couples, trios, and quadrille squares
+NARRATION: Full tempo, the whole sequence, twice. Formation: Big circles, closed-couple arrangements, 3–8 couple longways sets, Sicilian progressive circles, trios, and square quadrilles
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Navigate four-couple square spatial paths.
-NARRATION: Derived from British, Irish, and central European folk dances transported during European settlement and the gold rush, bush dance evolved through Australian pastoral woolshed culture and post-war folk revivals into contemporary social dance forms.
+NARRATION: You can now: the dancing it fully of Bush dance.
+NARRATION: Bush dance descends from the traditional folk dances of the United Kingdom, Ireland, and central Europe, while sharing structural similarities in collective group execution and partner-swapping with American line and square dances.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -312,7 +296,7 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Bush dance (Australia). Meter Reel, jig, march, waltz, and hornpipe meters. Instruments: Fiddle, Piano, Piano accordion, Melodeon, Concertina (English and Anglo), Tin whistle, Bush bass, Guitar. Form: Traditional UK and Irish folk dance tunes arranged for bush band. Mood: lively, communal, social, upbeat. It should sound like this: Bush dance music is driven by the melodic interplay of fiddle, accordion, concertina, or tin whistle over the rhythmic strumming of guitar or banjo, grounded by bush bass and percussive rattle from the lagerphone. The tunes comprise traditional Irish and British dance melodies played in reel, jig, march, waltz, or hornpipe meters. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Bush dance (Australia). Meter Reel, Jig, March, Waltz, Hornpipe. Instruments: Fiddle, Piano, Piano accordion, Melodeon accordion, English concertina, Anglo concertina, Tin whistle, Bush bass. Mood: social, lively, communal. It should sound like this: A lively folk sound driven by fiddles, accordions, acoustic string instruments, and bush percussion like the lagerphone, playing traditional British and Irish dance tunes with optional electric bass amplification. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
 Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
@@ -320,22 +304,22 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 
 ## Visual brief
 
-Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Bush dance takes place in relaxed social environments, traditionally woolsheds, rural halls, and social club venues for Bushy Balls. Unlike colonial dance, which typically calls for period costume, bush dance adheres to relaxed dress codes.
+Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: General bush dance events feature relaxed dress codes, held in woolsheds, rural community halls, and social club venues for Bushy Balls. This contrasts with colonial dance, which typically mandates period costume and stricter attention to footwork.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'ONlN-1WBsVQ', 'checked_by_vision_model': True, 'title': 'Australian Bush Dance | Living Stone International School (Angeles City)'}
 Images: 2 licensed — Wikimedia Commons / Public domain (Public domain); Wikimedia Commons / Public domain (Public domain)
-Footage: Bush Dance Against Terorism — https://archive.org/details/Bush_Dance_Against_Terorism_3
-Motifs: The lagerphone shaker covered in bottle caps, Opposing longways lines moving along wooden hall floorboards, Dancers clapping hands together in Heel-Toe Polka, A lone dancer standing in the middle of a square quadrille
-Costume notes: Bush dance takes place in relaxed social environments, traditionally woolsheds, rural halls, and social club venues for Bushy Balls. Unlike colonial dance, which typically calls for period costume, bush dance adheres to relaxed dress codes.
+Footage: Hi-5: Hi-Energy — https://archive.org/details/hi-5-hi-energy
+Motifs: Rustic wooden woolshed interiors, A bush band playing lagerphone, accordion, and fiddle, Dancers laughing during partner swaps in a Sicilian circle
+Costume notes: General bush dance events feature relaxed dress codes, held in woolsheds, rural community halls, and social club venues for Bushy Balls. This contrasts with colonial dance, which typically mandates period costume and stricter attention to footwork.
 
 Rules: Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen. No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe. Licensed images and footage are shown with their attribution and licence text.
 
 ## Teaching formula
 
-Source: 364 tutorial(s) of the folk-circle family studied · videos studied: 364
+Source: 383 tutorial(s) of the folk-circle family studied · videos studied: 383
 Counting: 1-2-3, 2-2-3 (three counts a bar)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; 1 2 3 4 5 6; step kick step kick; hop back; un dos tres; let's go; putar; adentro
+Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; remate; step kick step kick; hop back; golpe; 1 2 3 4 5 6; let's go; putar
 
 Sources (2): https://en.wikipedia.org/wiki/Bush_dance; https://www.wikidata.org/wiki/Q5001436

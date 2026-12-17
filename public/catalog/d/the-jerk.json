@@ -345,9 +345,17 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 12,
   "of": 15,
   "missing": [
+   {
+    "key": "story",
+    "label": "origins, meaning and occasions, dress and setting — written from sources"
+   },
+   {
+    "key": "sound",
+    "label": "the instruments and what the music sounds like"
+   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
@@ -356,7 +364,6 @@
   "via": {
    "footwork_counts": "lesson",
    "signature_moves": "lesson",
-   "sound": "performance",
    "mistakes": "lesson",
    "study_video": "lesson"
   }
@@ -496,42 +503,6 @@
    }
   }
  ],
- "performances": [
-  {
-   "youtube_id": "TZdvihA7Y1A",
-   "url": "https://www.youtube.com/watch?v=TZdvihA7Y1A",
-   "analysed_on": "2026-11-17",
-   "observation": {
-    "setting": "Stage set designed to look like a club or television studio performance space, black and white footage with overlaid text.",
-    "dancers": "Group of men in matching suits and ties performing synchronized choreography on stage.",
-    "formation_and_space": "Line formation across the stage, facing forward towards the audience.",
-    "posture": "Torso upright, knees slightly bent with a bouncing action matching the beat.",
-    "footwork": "Stepping side to side and shifting weight on the beat, though exact foot placement is partially obscured by clothing and camera angles.",
-    "arms_and_hands": "Arms bent at the elbows, hands held up near chest level, making sharp pushing and pulling motions outward and upward.",
-    "hips_and_torso": "Subtle hip and shoulder movements accompanying the arm thrusts and foot steps.",
-    "partnering": "None, solo dancing in a group formation.",
-    "levels_jumps_turns": "Staying at a constant standing level with bouncy knee bends, no major jumps or floor work visible.",
-    "costume_and_props": "Matching dark suits with white shirts and dark ties.",
-    "cannot_infer": "Exact foot placement and weight transfer are difficult to see clearly due to low contrast and baggy suit trousers.",
-    "music_heard": {
-     "instruments": [
-      "drums",
-      "bass",
-      "guitar",
-      "horns"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "fast",
-     "meter_feel": "duple"
-    }
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -541,6 +512,6 @@
   "polished": false,
   "file": "episodes/the-jerk.json"
  },
- "fingerprint": "2c60ce0ca11fd9f6",
- "updated": "2026-12-15"
+ "fingerprint": "96967e7c08548951",
+ "updated": "2026-12-17"
 }

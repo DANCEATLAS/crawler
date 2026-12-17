@@ -1,0 +1,91 @@
+{
+ "youtube_id": "fkGo5XYUVJQ",
+ "slug": "strathspey-scotland",
+ "dance": "Strathspey",
+ "kind": "performance",
+ "analysed_at": "2026-12-17T18:43:34Z",
+ "url": "https://www.youtube.com/watch?v=fkGo5XYUVJQ",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor Highland games, on a wooden stage, with a grassy field and spectators in the background",
+  "dancers": "four women, group",
+  "formation_and_space": "a line, facing the audience, moving in place",
+  "posture": "upright, torso held straight, knees bent during jumps",
+  "footwork": "precise, intricate steps involving hops, kicks, and toe-heel movements, performed on the balls of the feet",
+  "arms_and_hands": "arms held high above the head, hands in a specific position with fingers curled, sometimes moving to the hips",
+  "hips_and_torso": "torso remains relatively still and upright, hips are stable",
+  "partnering": "none",
+  "levels_jumps_turns": "frequent jumps, hops, and kicks, no floor work or turns",
+  "costume_and_props": "traditional Scottish Highland dance attire: tartan kilts, matching socks, and fitted jackets",
+  "cannot_infer": "the exact weight transfer and speed of footwork due to the video's resolution and camera angle",
+  "music_heard": {
+   "instruments": [
+    "bagpipes"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 2,
+    "what": "dancers stand in a line with hands on hips, then bow"
+   },
+   {
+    "start_s": 12,
+    "end_s": 15,
+    "what": "dancers perform a series of hops and kicks with arms raised high"
+   },
+   {
+    "start_s": 27,
+    "end_s": 30,
+    "what": "dancers execute a jump with one leg extended to the side"
+   },
+   {
+    "start_s": 46,
+    "end_s": 49,
+    "what": "dancers perform a sequence of intricate footwork while hopping on one leg"
+   },
+   {
+    "start_s": 100,
+    "end_s": 103,
+    "what": "dancers perform a jump with legs tucked"
+   },
+   {
+    "start_s": 200,
+    "end_s": 203,
+    "what": "dancers finish with a bow"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-17T18:56:15Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "Highland solo step dance performed in a group",
+    "why": "The video shows Highland solo step dancing (reels), which is distinct from the social, set-based Scottish country dance style of the Strathspey.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "this_dance",
+    "shows": "Scottish Highland dancing competition at the Oldmeldrum Sports & Highland Games",
+    "why": "The video features traditional Scottish Highland dance with dancers in kilts doing intricate footwork to bagpipes, closely related to strathspey and reel styles.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "unsure"
+ }
+}

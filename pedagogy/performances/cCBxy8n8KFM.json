@@ -1,0 +1,70 @@
+{
+ "youtube_id": "cCBxy8n8KFM",
+ "slug": "taranto-flamenco-spain",
+ "dance": "Taranto",
+ "kind": "performance",
+ "analysed_at": "2026-12-17T18:52:46Z",
+ "url": "https://www.youtube.com/watch?v=cCBxy8n8KFM",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "indoor stage with arched back wall, potted plants, and brick-faced apron, lit performance space",
+  "dancers": "one female solo dancer, accompanied by three male performers on stage",
+  "formation_and_space": "solo dancer moving across the front of the stage while musicians and singers remain seated or standing at the back",
+  "posture": "upright torso, erect carriage with chest lifted, knees slightly bent during footwork",
+  "footwork": "fast percussive footwork with heel drops and toe taps striking the wooden stage, travelling steps, turns on heels",
+  "arms_and_hands": "expressive arm movements with rounded elbows, wrists circling, hands fluttering or holding the edges of the skirt",
+  "hips_and_torso": "torso turns and slight bends, subtle hip shifts as weight transfers during turns and footwork",
+  "partnering": "none",
+  "levels_jumps_turns": "frequent rapid spins and turns on the spot, staying at one vertical level without jumps",
+  "costume_and_props": "female dancer wears a black patterned top, a long red ruffled skirt with black underskirt ruffles, and a decorative shawl; hair tied back with red flower; accompanying men in dark suits",
+  "cannot_infer": "exact tempo meter feel and fine details of footwork articulation due to video compression and distance",
+  "music_heard": {
+   "instruments": [
+    "guitar"
+   ],
+   "vocals": "solo",
+   "tempo_feel": "moderate",
+   "meter_feel": "free"
+  },
+  "signature_moments": [
+   {
+    "start_s": 57,
+    "end_s": 64,
+    "what": "rapid footwork section with heel-toe drumming while holding the skirt out wide"
+   },
+   {
+    "start_s": 138,
+    "end_s": 147,
+    "what": "continuous rapid turns with one arm raised high and skirt flaring"
+   },
+   {
+    "start_s": 248,
+    "end_s": 257,
+    "what": "percussive footwork sequence combined with upper body twists and sharp arm gestures"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-17T19:01:39Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A professional flamenco solo performance of a Taranto.",
+    "why": "The video features a solo dancer performing a flamenco palo identified as Taranto, consistent with the genre's established performance style and musical accompaniment.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

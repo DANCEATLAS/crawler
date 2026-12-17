@@ -1,0 +1,158 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Pulling arms forcibly in the circle"
+        ],
+        "counts": "1 (left step), 2, 3, 4.",
+        "duration_minutes": "10",
+        "game_version": "Play ring-around-the-rosy style where children open the ring for new friends whenever the drum hits beat one."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "Fast direction changes"
+        ],
+        "counts": "Step left on 1, hold/step 2-3-4.",
+        "seated_version": "Sit in a circle, stomp left foot on count 1, sway arms side to side on counts 2, 3, 4.",
+        "standing_version": "Hold hands in a slow circle, taking small steps without sudden turns.",
+        "tempo_and_range": "Keep tempo slow and steps small."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Joined hands with neighboring dancers; optional individual hand gestures during improvised variations.",
+      "difficulty": "beginner",
+      "footwork": "Firm left foot step forward on count 1, followed by two steps backward and two steps forward while moving rightward along the circle.",
+      "formation_and_space": "Large circle (roda) moving right, creating inner concentric circles when filled.",
+      "hips_and_torso": "Natural torso swaying aligned with step progression and drum beats.",
+      "levels_and_jumps": "Grounded steps; no high jumps.",
+      "partnering": "Group hand-holding; no exclusive couple partnering required.",
+      "posture": "Upright, relaxed body posture while holding hands in a circle.",
+      "signature_moves": [
+        {
+          "description": "Strong forward step with the left foot on the zabumba downbeat.",
+          "name": "Pisa forte com o pé esquerdo"
+        },
+        {
+          "description": "Two steps back and two steps forward moving rightward along the circle.",
+          "name": "Passo para a direita"
+        }
+      ],
+      "tempo_feel": "Slow, relaxed, grounded pulse.",
+      "what_to_avoid": "Avoid stepping off-beat from the zabumba downbeat or breaking the circle continuity."
+    },
+    "music_profile": {
+      "instruments": [
+        "Zabumba",
+        "Bumbo",
+        "Tarol",
+        "Ganzá",
+        "Maracás",
+        "Cuíca",
+        "Pandeiro",
+        "Accordion",
+        "Flute",
+        "Clarinet"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "welcoming",
+        "steady",
+        "communal",
+        "festive"
+      ],
+      "musical_form": "Strophic call-and-response with simple recurring refrain.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Heavy bass downbeat on count 1 followed by muted strokes on counts 2, 3, and 4.",
+      "sound_description": "A grounded percussion pulse led by the resonant downbeat of the zabumba, layered with the continuous rustle of ganzá shakers and snare drum snaps, accompanied by clear vocal call-and-response melodies.",
+      "tempo_bpm": "slow",
+      "vocal_style": "Solo call by mestre cirandeiro with simple chorus response."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Hold hands to form an open circle facing inward.",
+        "Step left foot forward firmly on beat 1 (zabumba downbeat).",
+        "Progress to the right taking two steps backward and two steps forward.",
+        "Optionally add individual body and hand movements while keeping the left foot downbeat marker."
+      ],
+      "formation": "Large open circle (roda), forming inner concentric circles when expanded.",
+      "level_notes": "Beginner accessible; emphasizes rhythmic pulse and group synchrony over complex footwork.",
+      "rhythm": "Slow simple quaternary meter with a heavy downbeat bass stroke."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "992641758fbf45c7c135cf443e9b44e0ef5160e55e33a5315523cc9e9a7eb82b",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What is the exact footwork mechanic for the two-step backward and two-step forward sequence while progressing right? Evidence needed: Video documentation of Mestre Anderson Miguel or Lia de Itamaracá ciranda rings."
+    ]
+  },
+  "id": "atlas:ciranda-brazil",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Ciranda",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "b8abf0506fce3ba3",
+      "next_evidence": "Video documentation of Mestre Anderson Miguel or Lia de Itamaracá ciranda rings.",
+      "question": "What is the exact footwork mechanic for the two-step backward and two-step forward sequence while progressing right?",
+      "source": "https://pt.wikipedia.org/wiki/Ciranda",
+      "status": "candidate_unreviewed",
+      "why_needed": "To correctly demonstrate and teach the spatial foot pattern in instructional modules."
+    }
+  ],
+  "research_file": "research_results/ciranda-brazil.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "ciranda-brazil",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Group_dance",
+    "https://www.wikidata.org/wiki/Q504476",
+    "https://pt.wikipedia.org/wiki/Ciranda",
+    "https://es.wikipedia.org/wiki/Ciranda",
+    "https://de.wikipedia.org/wiki/Ciranda"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

@@ -2,7 +2,7 @@
  "slug": "bailarico",
  "name": "Bailarico",
  "pack_version": "e2",
- "built_at": "2026-12-16T22:32:05Z",
+ "built_at": "2026-12-17T19:25:48Z",
  "researched_at": "2026-11-15T17:10:36Z",
  "qc_score": 9.75,
  "status": "draft",
@@ -65,7 +65,7 @@
      "This is Bailarico."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (ejhQNzraz5k)",
      "Title card: Bailarico · Portugal · not described in sources"
     ],
     "music": "theme (30 s)"
@@ -110,7 +110,7 @@
      "Watch for Bouncing Circle Advance, Embraced Waltz Spin."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (ejhQNzraz5k)",
      "Captions name each signature move as it appears",
      "Formation: Circle of pairs facing each other with backs turned to neighboring couples, rotating spatially before anchoring in place for spinning."
     ],
@@ -712,7 +712,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "ejhQNzraz5k",
+   "checked_by_vision_model": true,
+   "title": "Descasca de Marmelete 2011 - O Bailarico"
+  },
   "wardrobe": {
    "policy": "neutral dress: the sources do not describe the costume yet",
    "dress_the_narrator": false,
@@ -748,8 +752,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "364 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 364,
+  "source": "383 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 383,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -763,13 +767,13 @@
    "1-2-3-4-5-6-7-8",
    "1 2 3 4",
    "5-6-7-8",
-   "1 2 3 4 5 6",
+   "remate",
    "step kick step kick",
    "hop back",
-   "un dos tres",
+   "golpe",
+   "1 2 3 4 5 6",
    "let's go",
-   "putar",
-   "adentro"
+   "putar"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -789,7 +793,6 @@
   "meter",
   "instruments",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "the origins & history section",
@@ -806,6 +809,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "dd58629745fd76270e716f9d6bc8cfde4f24679cc04503852fc3f0bd5ecb29b9",
- "hero_checked": null
+ "input_fingerprint": "c4ecdb131d3287c6bd83818c97cf5dc0e00eda19c140d13f59852be81a40b146",
+ "hero_checked": "pass"
 }

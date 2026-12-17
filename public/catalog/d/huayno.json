@@ -351,6 +351,144 @@
  },
  "lessons": [
   {
+   "youtube_id": "VoK47l1UUzM",
+   "url": "https://www.youtube.com/watch?v=VoK47l1UUzM",
+   "title": "Tutorial de Pasos Básicos y Secuencias _ Huayno Peruano",
+   "channel": "Yuliana Torres Mendieta",
+   "analysed_on": "2026-12-17",
+   "level": "beginner",
+   "language": "es",
+   "counting_scheme": "1-2-3-4-5-hey",
+   "parts": [
+    {
+     "t": "0:02",
+     "seconds": 2,
+     "segment": "intro",
+     "note": "The teacher introduces himself and the tutorial context."
+    },
+    {
+     "t": "0:42",
+     "seconds": 42,
+     "segment": "breakdown",
+     "note": "The teacher introduces the five basic steps."
+    },
+    {
+     "t": "0:59",
+     "seconds": 59,
+     "segment": "breakdown",
+     "note": "Breaking down step one: cojo step."
+    },
+    {
+     "t": "1:48",
+     "seconds": 108,
+     "segment": "breakdown",
+     "note": "Breaking down step two: chancado step."
+    },
+    {
+     "t": "2:53",
+     "seconds": 173,
+     "segment": "breakdown",
+     "note": "Breaking down step three: elevation step."
+    },
+    {
+     "t": "4:36",
+     "seconds": 276,
+     "segment": "breakdown",
+     "note": "Breaking down step four: basic zapateo (Peru-lindo)."
+    },
+    {
+     "t": "7:34",
+     "seconds": 454,
+     "segment": "breakdown",
+     "note": "Breaking down step five: triple zapateo."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Paso de cojo",
+     "counts": "1-2",
+     "description": "Step and elevate alternately."
+    },
+    {
+     "name": "Paso de chancado",
+     "counts": "1-2",
+     "description": "Stamp forward and back in a cross shape."
+    },
+    {
+     "name": "Paso de elevación",
+     "counts": "1-2",
+     "description": "Lifting step performed with joy and turns."
+    },
+    {
+     "name": "Zapateo básico",
+     "counts": "1-2",
+     "description": "Basic stamping named Peru-lindo."
+    },
+    {
+     "name": "Zapateo triple",
+     "counts": "1-2-3-4-5-hey",
+     "description": "Triple stamping sequence with turns."
+    }
+   ],
+   "cues": [
+    "Piso me elevo",
+    "Adelante atrás",
+    "Derecho izquierdo"
+   ],
+   "teacher_style": "The instructor explains foundational steps and sequences for high school level Huayno through verbal description and demonstration. He teaches step-by-step with regular encouragement to dance with joy and attitude.",
+   "distinctive_method": "Naming directional variations of basic zapateo steps with regional/expressive identifiers like 'Peru' and 'lindo'.",
+   "what_works": [
+    "Clear verbal naming of each step",
+    "Demonstration from the front with turns to show directional movement"
+   ],
+   "what_hinders": [
+    "Fixed camera angle restricts visibility of foot placement at times"
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 15,
+     "topic": "teaching",
+     "observation": "Teacher stands in a room speaking directly to the camera while introducing himself.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact teaching credentials mentioned verbally",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 58,
+     "end_s": 70,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the cojo step with alternating foot lifts on the spot.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact weight distribution on the floor",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 116,
+     "end_s": 122,
+     "topic": "movement",
+     "observation": "Teacher turns to the left and right while continuing the step to show rotation.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "spatial orientation relative to a partner",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 254,
+     "end_s": 265,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the elevation step with energetic knee lifts.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "precise muscular tension",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "wf_u2LSZBoY",
    "url": "https://www.youtube.com/watch?v=wf_u2LSZBoY",
    "title": "Huayno Pasos Básicos",
@@ -572,6 +710,6 @@
   "polished": false,
   "file": "episodes/huayno.json"
  },
- "fingerprint": "14eb1f6de7619465",
- "updated": "2026-12-14"
+ "fingerprint": "810f7ae5f137dd1e",
+ "updated": "2026-12-17"
 }

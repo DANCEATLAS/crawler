@@ -1,8 +1,8 @@
 # Gainjeonmokdan — episode pack
 
-*Status: draft · built 2026-12-16 · judge 8.8 · 4/4 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 8.8 · 4/4 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the music & instruments section; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the music & instruments section; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A precise court dance researcher with a focus on historical jeongjae records like the Mujajinjak uiqwe.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Plucking Peonies for a King
 NARRATION: This is Gainjeonmokdan. 19th century.
-ON SCREEN: Hero video, first 10 seconds (Hd8yZNrTAkY)
+ON SCREEN: Hero video, first 10 seconds (lX8vPY4pNv0)
 ON SCREEN: Title card: Gainjeonmokdan · Korea · 19th century
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ MUSIC: underscore
 NARRATION: Peonies in a large vase are placed in the center of the stage.
 NARRATION: Female dancers from two divided groups move around the vase, pick a peony one by one, and dance in a calm movement.
 NARRATION: Watch for Peony Plucking.
-ON SCREEN: Hero video full screen, 30–45 s (Hd8yZNrTAkY)
+ON SCREEN: Hero video full screen, 30–45 s (lX8vPY4pNv0)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Two divided groups moving around a large vase of peonies placed in the center of the stage.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -289,7 +289,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The setting features a large vase of peonies placed in the center of the stage. Detailed costume descriptions are not provided in the sources.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'Hd8yZNrTAkY', 'checked_by_vision_model': False, 'title': 'VIRTUAL KOREA K-Performance Series(3) Korean Court Dance (Taepyeongseongdae)'}
+Hero video: {'youtube_id': 'lX8vPY4pNv0', 'checked_by_vision_model': True, 'title': '[본편/Full_Ep 2-5] 시간여행 그날, 효명 - 가인전목단(佳人剪牧丹)'}
 Images: 1 licensed — by m-louis / Wikimedia Commons / CC BY 2.0 (CC BY 2.0)
 Footage: MISSING
 Motifs: A large vase of peonies, Two groups of dancers in court formation, Calm, circular spatial pathways
@@ -299,9 +299,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 67 tutorial(s) of the classical-court family studied · videos studied: 67
+Source: 76 tutorial(s) of the classical-court family studied · videos studied: 76
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: shoulders down; sindhet; one two; neutralize your pelvis; shoulders are dropped; squeeze your abs; keep your eyes locked; 1 2 3 4; boure; pas coup; c'est ici qu'on se spare; push over the shoe
+Cues: one two; sindhet; shoulders down; 1; 2; 3; 4; 5; 6; left foot forward; left foot back; bend both of your knees
 
 Sources (2): https://en.wikipedia.org/wiki/Gainjeonmokdan; https://www.wikidata.org/wiki/Q645548

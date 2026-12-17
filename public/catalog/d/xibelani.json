@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "xibelani",
  "name": "Xibelani",
- "state": "active_ready",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ZA"
@@ -177,13 +177,18 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 15,
+  "have": 14,
   "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   }
+  ],
   "via": {
-   "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
-   "signature_moves": "lesson",
+   "signature_moves": "performance",
    "rhythm": "lesson",
    "sound": "performance",
    "mistakes": "lesson",
@@ -196,79 +201,100 @@
    "url": "https://www.youtube.com/watch?v=362T3sE2-qk",
    "title": "Tsonga dance tutorial | Xibelani | SA YouTuber",
    "channel": "Phindile Mathebula",
-   "analysed_on": "2026-11-07",
+   "analysed_on": "2026-12-17",
    "level": "beginner",
    "language": "English",
    "counting_scheme": "1-2-3-4",
    "parts": [
     {
-     "t": "0:00",
-     "seconds": 0,
+     "t": "0:20",
+     "seconds": 20,
      "segment": "intro",
-     "note": "Welcome and intro to the Xibelani tutorial"
+     "note": "Welcome and overview of the Xibelani tutorial"
     },
     {
      "t": "2:29",
      "seconds": 149,
-     "segment": "context",
-     "note": "Discussion on comfortable shoes and posture"
+     "segment": "breakdown",
+     "note": "Explanation of footwear, standing balance, and upper body control"
     },
     {
      "t": "5:47",
      "seconds": 347,
      "segment": "breakdown",
-     "note": "Demonstrating the hip movement with different angles"
+     "note": "Demonstration with the Xibelani skirt from front, side, and back angles"
+    },
+    {
+     "t": "6:42",
+     "seconds": 402,
+     "segment": "breakdown",
+     "note": "Adding hand movements combined with waist shaking"
     }
    ],
    "steps": [
     {
-     "name": "Hand action",
+     "name": "Basic Waist Shaking",
      "counts": "1-2-3-4",
-     "description": "feet planted; one arm moves in a circular motion, then the other",
-     "t": "06:56",
-     "seconds": 416
-    },
-    {
-     "name": "Combined basic and hand action",
-     "counts": "1-2-3-4",
-     "description": "feet planted, knees slightly bent; arms move in a circular motion while hips shake",
-     "t": "07:18",
-     "seconds": 438
+     "description": "Rapid rhythmic shaking of the lower body/waist while keeping the upper body still."
     }
    ],
    "cues": [
-    "make sure that you are wearing comfortable shoes",
-    "stand properly",
-    "don't do that"
+    "make sure that you are standing properly",
+    "don't do that",
+    "one two three four"
+   ],
+   "images": [
+    "like you're boxing or trying to fight someone"
    ],
    "common_mistakes": [
-    "moving shoulders or upper body instead of keeping it still",
-    "boxing or trying to fight someone with arms"
+    "moving shoulders or upper body like boxing or trying to fight someone"
    ],
    "safety": [
-    "make sure that you have comfortable shoes before you start this stuff, especially if you're still trying to learn, because you don't want to incur some injuries"
+    "make sure that you are wearing comfortable shoes",
+    "you don't want to incur some injuries on your feet"
    ],
-   "teacher_style": "The teacher is encouraging and conversational, blending theoretical explanation with practical demonstration. She breaks down movements step by step and checks for common posture mistakes.",
+   "teacher_style": "The instructor guides viewers step-by-step through breaking down the Tsonga Xibelani dance, first demonstrating movement mechanics without the traditional skirt before putting it on to practice. She combines verbal explanation with repetition and multiple viewing angles to ensure beginners can follow along easily.",
+   "distinctive_method": "Practicing the movement first without the traditional voluminous skirt to isolate lower body isolation before adding the skirt for visual feedback.",
    "what_works": [
-    "breaking down the upper and lower body separation clearly",
-    "showing multiple angles (front, side, back)"
+    "breaking down the movement without the skirt first",
+    "demonstrating from multiple angles",
+    "clear focus on isolating the lower body from the upper body"
    ],
    "what_hinders": [
-    "long conversational intros before getting into the movement"
+    "long conversational intro before dancing starts"
    ],
-   "steps_read": {
-    "readings": 2,
-    "by": [
-     "gemini-3.5-flash-lite",
-     "gemini-3.1-flash-lite"
-    ],
-    "counts_alike": 0.4,
-    "from_s": 327,
-    "to_s": 807,
-    "asked_on": "2026-11-30",
-    "checked_by_a_person": false
-   },
+   "evidence": [
+    {
+     "start_s": 2,
+     "end_s": 6,
+     "topic": "teaching",
+     "observation": "Instructor stands in front of a pink curtain, speaking to the camera and gesturing with hands.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact foot positioning",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 302,
+     "end_s": 313,
+     "topic": "movement",
+     "observation": "Instructor stands with feet shoulder-width apart, knees slightly bent, demonstrating stance.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 427,
+     "end_s": 435,
+     "topic": "movement",
+     "observation": "Instructor crosses arms over her chest to restrict upper body movement while practicing waist isolation.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact muscle tension",
+     "verification": "model_candidate"
+    }
+   ],
    "seen": {
+    "from_s": 0,
+    "to_s": 480,
     "checked_by_a_person": false
    }
   }
@@ -333,6 +359,6 @@
   "polished": false,
   "file": "episodes/xibelani.json"
  },
- "fingerprint": "b204de350396e8c0",
- "updated": "2026-12-01"
+ "fingerprint": "83a4bc6a3f2ff0ac",
+ "updated": "2026-12-17"
 }

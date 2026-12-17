@@ -238,32 +238,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 6,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "lesson_plan",
@@ -272,13 +252,64 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "l2OvrR5myFQ",
+   "url": "https://www.youtube.com/watch?v=l2OvrR5myFQ",
+   "analysed_on": "2026-12-17",
+   "observation": {
+    "setting": "A museum room with vintage decor, a grand staircase in a building, and an outdoor plaza in front of a tall building.",
+    "dancers": "One couple: a man and a woman.",
+    "formation_and_space": "Couples dancing in a small, confined space and a large open space.",
+    "posture": "Upright torso, knees slightly bent, weight shifted between feet.",
+    "footwork": "Walking steps, pivots, and leg extensions (ganchos).",
+    "arms_and_hands": "Close embrace, with the man's right hand on the woman's back and left hand holding her right hand.",
+    "hips_and_torso": "Torso rotation and hip movement during pivots.",
+    "partnering": "Close embrace, lead and follow.",
+    "levels_jumps_turns": "Turns and leg extensions.",
+    "costume_and_props": "Man in a suit, woman in a red dress.",
+    "cannot_infer": "The video is edited with multiple cuts, making it difficult to see the full sequence of steps.",
+    "music_heard": {
+     "instruments": [
+      "bandoneon",
+      "piano",
+      "violin"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 22,
+      "end_s": 25,
+      "what": "The woman performs a leg extension (gancho) around the man's leg."
+     },
+     {
+      "start_s": 42,
+      "end_s": 45,
+      "what": "The woman performs a high leg extension (gancho) while the man supports her."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -288,6 +319,6 @@
   "polished": false,
   "file": "episodes/uruguayan-tango.json"
  },
- "fingerprint": "f81f3c10a2615df8",
- "updated": "2026-12-15"
+ "fingerprint": "11a81f1b635d6965",
+ "updated": "2026-12-17"
 }

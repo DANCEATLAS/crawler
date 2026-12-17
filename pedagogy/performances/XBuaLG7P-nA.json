@@ -1,0 +1,71 @@
+{
+ "youtube_id": "XBuaLG7P-nA",
+ "slug": "lam-vong-laos",
+ "dance": "Lam Vong",
+ "kind": "performance",
+ "analysed_at": "2026-12-17T18:43:21Z",
+ "url": "https://www.youtube.com/watch?v=XBuaLG7P-nA",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "A stage with a red curtain backdrop, decorated with hanging beads and artificial flowers, likely a performance or event space.",
+  "dancers": "Four women and one man; the women perform as a group, and the man joins one woman for a partner dance.",
+  "formation_and_space": "The women start in a line, then move in a circle; the man and woman dance in a couple formation.",
+  "posture": "Upright torso, knees slightly bent, weight shifts between feet.",
+  "footwork": "Small, rhythmic steps, moving in a circular path; the steps are synchronized with the music's beat.",
+  "arms_and_hands": "Arms are held at shoulder height with elbows bent, hands move in fluid, graceful gestures, often with fingers extended.",
+  "hips_and_torso": "Subtle swaying of the hips and torso, maintaining a graceful, flowing movement.",
+  "partnering": "The man and woman maintain a light, non-contact hold, leading and following with hand gestures.",
+  "levels_jumps_turns": "No jumps or floor work; the dancers remain at a standing level, with occasional turns.",
+  "costume_and_props": "Women wear traditional blue, strapless tops with matching skirts, adorned with gold belts and headpieces; the man wears a dark, button-down shirt and trousers.",
+  "cannot_infer": "The low-resolution video makes it difficult to see the exact weight transfer or the speed of the footwork.",
+  "music_heard": {
+   "instruments": [
+    "keyboard",
+    "percussion"
+   ],
+   "vocals": "solo",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 5,
+    "what": "The women perform a synchronized arm movement, with hands held at shoulder height and fingers gracefully extended."
+   },
+   {
+    "start_s": 26,
+    "end_s": 30,
+    "what": "The man and woman perform a traditional greeting gesture, placing their palms together in front of their chests."
+   },
+   {
+    "start_s": 45,
+    "end_s": 50,
+    "what": "The man and woman move in a circular path, maintaining a graceful, flowing movement with their arms and hands."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-17T18:56:07Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A performance of the traditional Lao circular dance Lam Vong.",
+    "why": "The video depicts the characteristic circular movement, rhythmic steps, and specific hand gestures associated with the traditional Lao Lam Vong dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "youtube_id": "EmC_qs_edOk",
+ "slug": "dhaanto",
+ "dance": "Dhaanto",
+ "kind": "performance",
+ "analysed_at": "2026-12-17T18:53:34Z",
+ "url": "https://www.youtube.com/watch?v=EmC_qs_edOk",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "A stage in a large auditorium with a live audience, during a cultural celebration.",
+  "dancers": "A group of 10 dancers, mixed gender (men and women).",
+  "formation_and_space": "The dancers move in a circle, sometimes breaking into smaller groups or pairs, and travel across the stage.",
+  "posture": "Upright torso, knees are slightly bent, and weight is shifted from side to side.",
+  "footwork": "Rhythmic stepping, with feet moving in time to the beat; the specific footwork is difficult to see due to the long garments and camera angles.",
+  "arms_and_hands": "Arms are held in various positions, often raised or extended, and hands are used for expressive gestures.",
+  "hips_and_torso": "The torso and hips show rhythmic movement, including gentle swaying and isolations.",
+  "partnering": "There is some interaction between dancers, including holding hands and moving in pairs, but no formal lead-and-follow.",
+  "levels_jumps_turns": "The dancers maintain a relatively consistent level, with some bending of the knees and occasional turns.",
+  "costume_and_props": "The women wear long, white and red patterned dresses with headscarves. The men wear white shirts and trousers with green sashes, and some wear traditional patterned wraps (macawiis).",
+  "cannot_infer": "The specific footwork is obscured by the long garments and the camera angles, making it difficult to determine the exact weight transfer or the complexity of the steps.",
+  "music_heard": {
+   "instruments": [
+    "drums",
+    "keyboard"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 124,
+    "end_s": 134,
+    "what": "The group forms a circle, holding hands and moving in a rhythmic, swaying motion."
+   },
+   {
+    "start_s": 241,
+    "end_s": 250,
+    "what": "Two women perform a rhythmic, expressive dance with arm and hand movements while the men move around them."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 2,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-17T19:03:51Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A Somali folk dance performance by a cultural dance troupe.",
+    "why": "The video features a Somali cultural troupe performing a traditional dance, which aligns with the described Somali folk dance and chant tradition.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

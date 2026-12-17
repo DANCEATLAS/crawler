@@ -1,0 +1,167 @@
+{
+ "youtube_id": "y60nqyhwYoM",
+ "slug": "tap-dance",
+ "dance": "Tap dance",
+ "title": "How To Tap Dance: Basic Steps",
+ "channel": "WatchMojo.com",
+ "viewer_ratio": 2.0,
+ "analysed_at": "2026-12-17T18:27:58Z",
+ "url": "https://www.youtube.com/watch?v=y60nqyhwYoM",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor breaks down fundamental tap movements clearly, demonstrating each step at close range with verbal counting. He builds the routine incrementally from basic toe and heel taps to more complex brush and drag combinations.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:03",
+    "segment": "intro",
+    "note": "Host introduces Justin Jackson at Studio Biz for tap dancing tips."
+   },
+   {
+    "t": "0:10",
+    "segment": "full_demo",
+    "note": "Instructor demonstrates a short tap dance routine."
+   },
+   {
+    "t": "0:22",
+    "segment": "breakdown",
+    "note": "Instructor introduces the first basic element called toes."
+   },
+   {
+    "t": "0:51",
+    "segment": "breakdown",
+    "note": "Instructor introduces the second basic element called heels."
+   },
+   {
+    "t": "1:20",
+    "segment": "breakdown",
+    "note": "Instructor introduces toe taps side-to-side."
+   },
+   {
+    "t": "1:51",
+    "segment": "breakdown",
+    "note": "Instructor introduces brush and drags footwork."
+   },
+   {
+    "t": "2:23",
+    "segment": "full_demo",
+    "note": "Instructor puts all the taught elements together in a combination."
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5-6-7-8",
+  "cues": [
+   "Right and left",
+   "Give me toe",
+   "Give me heel",
+   "Brush and drag"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "side"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": 8
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Toes",
+    "counts": "1-8",
+    "description": "Using only the front part of the shoe to tap right and left."
+   },
+   {
+    "name": "Heels",
+    "counts": "1-8",
+    "description": "Moving the movement from the front to the back of the foot using heels."
+   },
+   {
+    "name": "Toe Taps",
+    "counts": "1-8",
+    "description": "Bending the knee and tapping the toe out to the side."
+   },
+   {
+    "name": "Brush and Drag",
+    "counts": "1-8",
+    "description": "Fast footwork combining brushing and dragging motions."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Close-up camera shots on the feet make it easy to see foot placement.",
+    "Step-by-step progression from simple toe taps to complex combinations."
+   ],
+   "what_hinders": [
+    "Lack of mirror angles or verbal count-ins for practice."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:28",
+    "text": "So this is called toes. You're using only the front part of your shoe."
+   },
+   {
+    "t": "0:53",
+    "text": "Let's move on to heels. It's the same thing, but now you're moving everything that was in the front to the back."
+   },
+   {
+    "t": "1:59",
+    "text": "This is called brush and drags."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 29,
+    "end_s": 37,
+    "topic": "movement",
+    "observation": "Instructor demonstrates toe taps alternating right and left feet.",
+    "viewpoint": "front view, unknown mirror status",
+    "cannot_infer": "exact weight distribution nuances",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 103,
+    "end_s": 110,
+    "topic": "movement",
+    "observation": "Instructor demonstrates heel taps alternating right and left feet.",
+    "viewpoint": "front view, unknown mirror status",
+    "cannot_infer": "exact weight distribution nuances",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 135,
+    "end_s": 146,
+    "topic": "movement",
+    "observation": "Instructor performs side toe taps counting up to eight.",
+    "viewpoint": "front view, unknown mirror status",
+    "cannot_infer": "exact balance control",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 204,
+    "end_s": 222,
+    "topic": "movement",
+    "observation": "Instructor executes brush and drag footwork with close-up on shoes.",
+    "viewpoint": "front and side view, unknown mirror status",
+    "cannot_infer": "heel-toe exact timing dynamics",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Isolating the shoe mechanics by showing front taps versus heel taps in separate, dedicated drills before combining them."
+ },
+ "attempts": 1
+}

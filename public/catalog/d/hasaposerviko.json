@@ -72,6 +72,19 @@
     "hd"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "77Q1P7ujRjU",
+    "title": "Hasapiko / Hasaposerviko Dance Tutorial 🇬🇷 | Greek Dance for Beginners #1",
+    "channel": "How to Dance Greek | Zeibekiko & Hasapiko Lessons",
+    "level": "beginner",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "hasapiko",
    "sirtaki",
@@ -419,6 +432,87 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "ILz-_U_yovA",
+   "url": "https://www.youtube.com/watch?v=ILz-_U_yovA",
+   "title": "Hasapiko / Hasaposerviko Dance Tutorial 🇬🇷 | Greek Dance for Beginners #2",
+   "channel": "How to Dance Greek | Zeibekiko & Hasapiko Lessons",
+   "analysed_on": "2026-12-17",
+   "level": "beginner",
+   "language": "Greek",
+   "counting_scheme": "1-2-3-4-5-6",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher introduces the lesson on hasaposerviko dance"
+    },
+    {
+     "t": "1:05",
+     "seconds": 65,
+     "segment": "breakdown",
+     "note": "Teacher breaks down the first basic step counting to 6"
+    },
+    {
+     "t": "3:02",
+     "seconds": 182,
+     "segment": "music_practice",
+     "note": "Practicing the basic step with slow music"
+    },
+    {
+     "t": "5:07",
+     "seconds": 307,
+     "segment": "music_practice",
+     "note": "Practicing the basic step with quick music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Πρώτο βασικό βήμα",
+     "counts": "1-6",
+     "description": "Six-step basic pattern starting to the right side with weight shifts and cross behinds"
+    }
+   ],
+   "cues": [
+    "Δεξί πόδι πλάι",
+    "Αλλαγή βάρους"
+   ],
+   "teacher_style": "The instructor calmly introduces the dance history and basic concepts before demonstrating the footwork step by step. He breaks down the 6 counts clearly, practicing them slowly before matching them to different musical tempos.",
+   "distinctive_method": "Explaining historical and social context of the dance before breaking down the footwork counts.",
+   "what_works": [
+    "Clear counting along with the movements",
+    "Demonstrating from both front and back angles"
+   ],
+   "what_hinders": [
+    "Spoken explanation continues over background music during practice"
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 5,
+     "topic": "teaching",
+     "observation": "Teacher stands with hands behind his back speaking to the camera",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 108,
+     "end_s": 125,
+     "topic": "movement",
+     "observation": "Teacher demonstrates step-by-step footwork counting from 1 to 6",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact weight distribution between feet",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -482,6 +576,6 @@
   "polished": false,
   "file": "episodes/hasaposerviko.json"
  },
- "fingerprint": "236ff386ac970aab",
- "updated": "2026-12-16"
+ "fingerprint": "32007b24ada5ee76",
+ "updated": "2026-12-17"
 }

@@ -1,6 +1,6 @@
 # Tsamiko — episode pack
 
-*Status: draft · built 2026-12-16 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -77,7 +77,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Measure 1: Side step to the right on the right foot (counts 1-2), cross left foot in front of right (count 3).
 NARRATION: Measures 2-3: Repeat Measure 1 sequence twice more while moving right.
-NARRATION: Count it: 1-2-3, 2-2-3 (three counts a bar).
+NARRATION: Count it: 1-2-3-4-5-6-7.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -106,7 +106,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4.
+NARRATION: Count: 1-2-3-4-5-6-7. The meter is 3/4.
 NARRATION: Rhythm pattern: Ternary 3/4 meter with deliberate accentuation on the primary beats.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -118,10 +118,10 @@ NARRATION: Step 1: Measure 1: Side step to the right on the right foot (counts 1
 NARRATION: Step 2: Measures 2-3: Repeat Measure 1 sequence twice more while moving right.
 NARRATION: Footwork from the sources: Precise lateral steps crossing in front, interspersed with low hops on the supporting leg.
 NARRATION: Drill: Practice holding elbows bent at 90 degrees in line.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Measure 4: Side step to the right on the right foot (counts 1-2), slight hop on right foot while bending left leg behind right (count 3).
@@ -129,7 +129,7 @@ NARRATION: Step 4: Measure 5: Side step to the left on the left foot (counts 1-2
 NARRATION: Drill: Execute side-step and cross-step timing to a slow 3/4 count.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -148,7 +148,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform arm holds at chest height and tap side-cross steps with feet while seated. · For children: Follow-the-leader game where children take turns leading the line with simple creative poses. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
+NARRATION: Count-in: 1-2-3-4-5-6-7.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 85 bpm
@@ -179,7 +179,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4.
+NARRATION: Count: 1-2-3-4-5-6-7. The meter is 3/4.
 NARRATION: Rhythm pattern: Ternary 3/4 meter with deliberate accentuation on the primary beats.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -188,17 +188,17 @@ MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Measure 6: Side step to the left on the left foot (counts 1-2), slight hop on left foot while bending right leg in front of left (count 3).
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Scissor Leap: The lead dancer takes off kicking the right leg up followed by the left in a scissor motion, striking the foot with the back of the hand before landing.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -216,7 +216,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform arm holds at chest height and tap side-cross steps with feet while seated. · For children: Follow-the-leader game where children take turns leading the line with simple creative poses. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
+NARRATION: Count-in: 1-2-3-4-5-6-7.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Open circle or curved line progressing counterclockwise.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 85 bpm
@@ -247,7 +247,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4.
+NARRATION: Count: 1-2-3-4-5-6-7. The meter is 3/4.
 NARRATION: Rhythm pattern: Ternary 3/4 meter with deliberate accentuation on the primary beats.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -257,17 +257,17 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Measure 5: Side step to the left on the left foot (counts 1-2), cross right foot in front of left (count 3).
 NARRATION: Step 2: Measure 6: Side step to the left on the left foot (counts 1-2), slight hop on left foot while bending right leg in front of left (count 3).
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Scissor Leap: The lead dancer takes off kicking the right leg up followed by the left in a scissor motion, striking the foot with the back of the hand before landing.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -285,7 +285,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform arm holds at chest height and tap side-cross steps with feet while seated. · For children: Follow-the-leader game where children take turns leading the line with simple creative poses. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
+NARRATION: Count-in: 1-2-3-4-5-6-7.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Open circle or curved line progressing counterclockwise.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 85 bpm
@@ -322,9 +322,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 364 tutorial(s) of the folk-circle family studied · videos studied: 364
-Counting: 1-2-3, 2-2-3 (three counts a bar)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; 1 2 3 4 5 6; step kick step kick; hop back; un dos tres; let's go; putar; adentro
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4-5-6-7
+Demonstration: views used by most teachers: back; tempo progression: slow; repetitions per step: about 3
+Cues: step over; lift
 
 Sources (4): https://en.wikipedia.org/wiki/Tsamiko; https://www.wikidata.org/wiki/Q3541446; https://fr.wikipedia.org/wiki/Tsamikos; https://de.wikipedia.org/wiki/Tsamikos

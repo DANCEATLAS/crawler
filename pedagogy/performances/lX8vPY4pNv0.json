@@ -1,0 +1,66 @@
+{
+ "youtube_id": "lX8vPY4pNv0",
+ "slug": "gainjeonmokdan",
+ "dance": "Gainjeonmokdan",
+ "kind": "performance",
+ "analysed_at": "2026-12-17T18:51:25Z",
+ "url": "https://www.youtube.com/watch?v=lX8vPY4pNv0",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoors on grass in a courtyard with traditional Korean buildings and trees",
+  "dancers": "four women, group",
+  "formation_and_space": "circular formation surrounding a central stand holding a large arrangement of pink flowers",
+  "posture": "upright torso, erect posture with straight knees and sustained weight distribution",
+  "footwork": "smooth gliding or slow stepping steps difficult to distinguish beneath long skirts",
+  "arms_and_hands": "arms extended horizontally or raised overhead holding long multi-colored sleeves (hansong)",
+  "hips_and_torso": "torso remains upright and largely still with minimal body isolations",
+  "partnering": "none",
+  "levels_jumps_turns": "standing level throughout, circular walking turns around the central flower display",
+  "costume_and_props": "traditional Korean hanbok featuring bright yellow jackets over red and blue skirts, ornate black traditional headwear with red floral ornaments, holding long multi-colored sleeve extensions and flower branches",
+  "cannot_infer": "exact footwork details are occluded by long hanbok skirts",
+  "music_heard": {
+   "instruments": [
+    "flute",
+    "percussion"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": ""
+  },
+  "signature_moments": [
+   {
+    "start_s": 105,
+    "end_s": 110,
+    "what": "dancers extend arms horizontally to the sides while holding colorful sleeve extensions"
+   },
+   {
+    "start_s": 240,
+    "end_s": 248,
+    "what": "dancers walk in a slow circle around the central flower arrangement holding arms outstretched"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-17T19:01:11Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Traditional Korean court dance Gainjeonmokdan performed by women around a flower vase.",
+    "why": "The video features the specific choreography, traditional hanbok, and central flower arrangement characteristic of the 19th-century Korean court dance Gainjeonmokdan.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

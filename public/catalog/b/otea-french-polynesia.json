@@ -43,13 +43,21 @@
     "name": "Varu",
     "counts": "1-2-3-4-5",
     "from_lesson": "Kn540JcIYo0"
+   },
+   {
+    "name": "'a'iri tamo",
+    "counts": "5-6-7-8",
+    "from_lesson": "5lJMem05rSI"
    }
   ],
   "avoid": "not described in sources"
  },
  "teach": {
   "what_goes_wrong": [
-   "Moving upper body while doing hip movements"
+   "Moving upper body while doing hip movements",
+   "letting one knee turn in or out during varu",
+   "not keeping knees bent",
+   "failing to control the upper body"
   ],
   "what_teachers_say": [
    "Keep your upper body still",
@@ -59,10 +67,12 @@
   ],
   "pictures_teachers_use": [
    "Make a big circle with your hips",
-   "Figure eight with your hips"
+   "Figure eight with your hips",
+   "upper house"
   ],
   "care": [
-   "Keep your knees slightly bent and upper body still"
+   "Keep your knees slightly bent and upper body still",
+   "keep knees bent"
   ],
   "from": "the lessons studied for this dance, as a machine read them"
  },
@@ -75,6 +85,15 @@
    "note": "Teaching hip sway basics",
    "from": "the lesson study",
    "part_ends": 187
+  },
+  {
+   "what": "practice",
+   "youtube_id": "5lJMem05rSI",
+   "start": 75,
+   "end": 115,
+   "note": "Practicing 'a'iri tamo with arms raised overhead.",
+   "from": "the lesson study",
+   "part_ends": 132
   }
  ],
  "watch": {
@@ -111,9 +130,12 @@
    {
     "youtube_id": "5lJMem05rSI",
     "title": "How to Tahitian Dance with Matatini Mou - Fa'arapu Workshop",
-    "level": "general",
+    "level": "beginner",
     "published": "2020-12-26",
     "minutes": 40,
+    "counting": "5-6-7-8 and 1-2-3-4-5-6-7-8",
+    "works": "Clear counts and verbal explanations of body alignment",
+    "hinders": "Rapid transitions between steps without long pauses for practice",
     "learners": {
      "comments_read": 77,
      "say_they_are_stuck": 2,
@@ -155,6 +177,16 @@
     ]
    },
    {
+    "slug": "hivinau-french-polynesia",
+    "name": "Hivinau",
+    "ready": false,
+    "why": [
+     "they share music",
+     "same country",
+     "same meter"
+    ]
+   },
+   {
     "slug": "aparima",
     "name": "Aparima",
     "ready": false,
@@ -177,16 +209,6 @@
    {
     "slug": "laride",
     "name": "Laridé",
-    "ready": false,
-    "why": [
-     "same country",
-     "same family of dances",
-     "same meter"
-    ]
-   },
-   {
-    "slug": "plinn",
-    "name": "Plinn",
     "ready": false,
     "why": [
      "same country",
@@ -222,5 +244,5 @@
   "clock_started": "2026-12-02"
  },
  "more": "d/otea-french-polynesia.json",
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }

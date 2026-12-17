@@ -1,0 +1,140 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Right hand holds the silver bowl; left hand often performs stylized gestures or balances the movement",
+      "difficulty": "beginner",
+      "footwork": "Basic Balinese steps; specific patterns not described in sources",
+      "formation_and_space": "Dancers move between shrines in a temple or across a stage in a line; can be performed as a mass dance",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "None described; focus is on grounded, graceful movement",
+      "partnering": "None; dancers perform in unison",
+      "posture": "Basic Balinese dance posture with a slight arch in the back and bent knees",
+      "signature_moves": [
+        {
+          "description": "Throwing and sprinkling flower petals from a silver bowl toward guests or spirits",
+          "name": "Floral Casting"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "Avoid dropping the bokor or incense; maintain the respectful demeanor required for a temple-derived ritual"
+    },
+    "music_profile": {
+      "instruments": [
+        "Gamelan",
+        "Incense (as a sensory accompaniment)"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "joyful",
+        "respectful",
+        "welcoming",
+        "ceremonial"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "The dance is accompanied by the percussive, metallic sounds of a Balinese gamelan ensemble, providing the rhythmic structure for the dancers' steps and the specific moments for floral offerings.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "none"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Hold the bokor (silver bowl) in the right hand at waist or chest level",
+        "Follow the lead dancer's posture, maintaining a low center of gravity",
+        "Walk in a stylized manner from one designated 'shrine' point to another",
+        "Grasp a handful of flower petals from the bowl",
+        "Cast the petals into the air or toward the audience at the conclusion"
+      ],
+      "formation": "Originally 4 dancers, now commonly 5 in a line or staggered formation",
+      "level_notes": "Accessible to beginners as it is traditionally learned by imitation without prior training.",
+      "rhythm": "Synchronized with gamelan cues, typically in a cyclical meter"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "0bd9185cfd2801e87f406e4179f5b7ba5118fae33596d90b7790af206849323d",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What is the specific gamelan rhythm or composition name used for the secular welcome version? Evidence needed: https://en.wikipedia.org/wiki/Pendet_dance"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific named footwork positions used in the 1950s codified version? Evidence needed: https://en.wikipedia.org/wiki/Pendet_dance"
+    ]
+  },
+  "id": "atlas:pendet",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Pendet",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "7a995be6b9edeac0",
+      "next_evidence": "https://en.wikipedia.org/wiki/Pendet_dance",
+      "question": "What are the specific named footwork positions used in the 1950s codified version?",
+      "source": "https://en.wikipedia.org/wiki/Pendet_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide a technical movement_profile for choreographers beyond 'basic steps'."
+    },
+    {
+      "domain": "research",
+      "id": "6729fcaffb6203b3",
+      "next_evidence": "https://en.wikipedia.org/wiki/Pendet_dance",
+      "question": "What is the specific gamelan rhythm or composition name used for the secular welcome version?",
+      "source": "https://en.wikipedia.org/wiki/Pendet_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "To complete the music_profile for composers."
+    }
+  ],
+  "research_file": "research_results/pendet.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "pendet",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Pendet_dance",
+    "https://www.wikidata.org/wiki/Q3034630",
+    "https://pt.wikipedia.org/wiki/Pendet"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

@@ -35,6 +35,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Apanomeritis",
   "wikidata_qid": "Q113103557",
   "unesco": false,
+  "hero_video_youtube_id": "lAwXPohi2c8",
+  "video_stack": [
+   {
+    "youtube_id": "lAwXPohi2c8",
+    "role": "hero",
+    "title": "Απανωμερίτης - Λαογραφικός Όμιλος Τζανιδάκη γιορτή χορού 7/6/2023",
+    "channel": "Βαρβάρα Σιαφάκα (Barbara Siafaka)",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -47,7 +57,13 @@
   "pipeline_version": "v3.3",
   "profile_long": "Apanomeritis is a traditional folk dance native to the Greek island of Crete, deeply rooted in the agricultural and pastoral communities of the central region. Historically, it was widely danced throughout the regional units of Rethymno and Heraklion, flourishing notably until shortly after the war. While historical practice engaged both men and women in mixed community celebrations, in modern times it is danced predominantly by women who preserve its distinct stepping sequences and communal spirit across folklore ensembles and cultural gatherings.\n\nThe dance carries the striking alternative name provatinistikos, meaning the 'sheep dance.' This designation derives from a characteristic kinetic element: dancers firmly stamp their feet into the earth, mirroring the restless, skittering stamping of sheep when they grow nervous or alert. Dancers assemble in a circle, linked together by an interlocking palm grip with their hands crossed downward. Moving through a repeating phrase of ten discrete steps, the circular procession establishes a steady, grounded cadence that remains closely tethered to the terrain of the Cretan landscape.\n\nMusically, Apanomeritis proceeds in a straightforward two-quarter (2/4) musical meter. A defining acoustic component of the tradition is the inclusion of mantinades—the traditional Cretan rhyming couplets composed of fifteen-syllable verses—which form a major portion of the sung lyrics guiding the dancers. As the dancers circle with crossed hands low, the sung couplets weave narrative, wit, and local sentiment directly into the rhythmic footsteps of the assembly.\n\nDespite shifts in village life across Crete following the mid-twentieth century, Apanomeritis endures as an evocative piece of regional heritage. Its unique sheep-stamping motif, ten-count framework, and connection to sung poetic traditions make it a distinctive branch of the broader Cretan dance family, celebrated for its grounded simplicity and pastoral symbolism.",
   "movie_ready": false,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-17T17:46:56Z",
+   "soft_fail": []
+  }
  },
  "profile": {
   "sections": {
@@ -228,13 +244,9 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 12,
   "of": 15,
   "missing": [
-   {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
@@ -244,32 +256,65 @@
     "label": "two or more signature moves"
    },
    {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "lAwXPohi2c8",
+   "url": "https://www.youtube.com/watch?v=lAwXPohi2c8",
+   "analysed_on": "2026-12-17",
+   "observation": {
+    "setting": "outdoor stage in front of a stone wall, public performance",
+    "dancers": "large group of mixed gender, mostly young adults and teenagers",
+    "formation_and_space": "a long line that curves into a circle, moving counter-clockwise",
+    "posture": "upright, torso held straight",
+    "footwork": "rhythmic stepping, including hops and small jumps, with a consistent beat; precise footwork is difficult to see due to camera distance",
+    "arms_and_hands": "dancers hold hands at shoulder height, with the leader holding a handkerchief in their raised right hand",
+    "hips_and_torso": "minimal movement, torso remains relatively still",
+    "partnering": "none, group is connected in a line",
+    "levels_jumps_turns": "small hops and jumps on the beat",
+    "costume_and_props": "dancers wear matching black outfits; the leader holds a white handkerchief",
+    "cannot_infer": "exact footwork details are obscured by the camera distance and the number of dancers",
+    "music_heard": {
+     "instruments": [
+      "lyra",
+      "laouto"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "the group moves in a line with a rhythmic, hopping step, led by a dancer with a raised handkerchief"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 10,
+  "gaps": 9,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/apanomeritis.json"
  },
- "fingerprint": "68e406ed48264b9f",
- "updated": "2026-11-24"
+ "fingerprint": "2a33ae49798d5b0d",
+ "updated": "2026-12-17"
 }

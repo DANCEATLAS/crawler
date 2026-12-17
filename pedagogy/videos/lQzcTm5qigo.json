@@ -1,0 +1,102 @@
+{
+ "youtube_id": "lQzcTm5qigo",
+ "slug": "trata",
+ "dance": "Trata",
+ "title": "Athens dance class  Trata from Megara",
+ "channel": "Jim Gold International",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-17T18:16:34Z",
+ "url": "https://www.youtube.com/watch?v=lQzcTm5qigo",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher leads the class by demonstrating steps directly in front of the group and counting aloud. She provides vocal prompts and encourages participants as they form a circle and dance together.",
+  "language": "en",
+  "level": "mixed",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "breakdown",
+    "note": "Demonstrating footwork and kicks"
+   },
+   {
+    "t": "0:23",
+    "segment": "follow_along",
+    "note": "Class joins hands in a circle and dances"
+   },
+   {
+    "t": "1:23",
+    "segment": "breakdown",
+    "note": "Instructor demonstrates footwork facing the group"
+   },
+   {
+    "t": "1:48",
+    "segment": "music_practice",
+    "note": "Dancing in a circle with music playing"
+   }
+  ],
+  "counting_scheme": "1-2-3-4",
+  "cues": [
+   "kick 1 2 3",
+   "and 1 2 3"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Trata step",
+    "counts": "1-2-3-4",
+    "description": "Step, kick, and step sequence characteristic of the Trata dance."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear demonstration by the instructor facing the students."
+   ],
+   "what_hinders": [
+    "Partial view due to camera movement and other participants passing in front."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:00",
+    "text": "kick 1 2 3"
+   },
+   {
+    "t": "4:11",
+    "text": "Thank you, thank you so much."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 6,
+    "topic": "movement",
+    "observation": "Instructor demonstrates footwork steps with kicks in front of the class",
+    "viewpoint": "front, mirrored",
+    "cannot_infer": "exact weight transfer details",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Teaching directly within the group setting, transitioning smoothly from isolated footwork breakdown to circle dancing with hand holds."
+ },
+ "attempts": 1
+}

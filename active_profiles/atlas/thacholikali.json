@@ -3,89 +3,83 @@
     "adaptations": {
       "children": {
         "avoid": [
-          "Heavy wooden sticks (use light bamboo or plastic)",
-          "Complex Kalari footwork that requires high flexibility"
+          "not derivable yet"
         ],
-        "counts": "Basic 4-count or 8-count rhythms.",
-        "duration_minutes": "3",
-        "game_version": "A 'follow the leader' game where the circle must mimic the leader's expansion and contraction."
+        "counts": "not derivable yet",
+        "duration_minutes": "5",
+        "game_version": "not derivable yet"
       },
       "derived": true,
       "seniors": {
         "avoid": [
-          "Rapid changes in direction",
-          "Deep martial stances that strain the knees",
-          "High-speed stick striking"
+          "not derivable yet"
         ],
-        "counts": "Simple 1-2-3-4 count for strikes.",
-        "seated_version": "Perform the stick-striking patterns while seated in a circle, focusing on upper body coordination.",
-        "standing_version": "Perform the circular walk at a constant, slow tempo without the contraction/expansion movements.",
-        "tempo_and_range": "Maintain a steady, moderate pace; avoid the final high-speed climax."
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
       }
     },
     "interaction_profile": {
       "feedback_rules": [],
       "learning_units": [],
       "prerequisites": [],
-      "social_formats": []
+      "social_formats": [
+        {
+          "description": "Performers arrange themselves in a circular spatial formation that expands and contracts in group sync while striking small sticks.",
+          "source": "https://en.wikipedia.org/wiki/Kolkali"
+        }
+      ]
     },
     "movement_profile": {
-      "arms_and_hands": "Active striking of small sticks; precise coordination with partners",
-      "difficulty": "advanced",
-      "footwork": "Special steps that keep rhythm with stick strikes; taken from martial arts",
-      "formation_and_space": "A circle that expands and contracts",
-      "hips_and_torso": "not described in sources",
+      "arms_and_hands": "Hands hold small sticks, striking them rhythmically during step sequences.",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Circular formation that expands and contracts as the group moves.",
+      "hips_and_torso": "Martial body postures adapted from Kalarippayattu training.",
       "levels_and_jumps": "not described in sources",
-      "partnering": "Group coordination; striking sticks with others in the circle",
-      "posture": "Derived from Kalarippayattu; likely low-slung and grounded",
+      "partnering": "Group interaction via rhythmic stick-striking within the circle.",
+      "posture": "Body postures taken directly from the martial art Kalarippayattu.",
       "signature_moves": [
         {
-          "description": "Rhythmic hitting of small wooden sticks held in the hands",
-          "name": "Stick striking"
-        },
-        {
-          "description": "The entire group moves toward the center while maintaining the dance rhythm",
-          "name": "Circle contraction"
+          "description": "The group moves inward and outward in a ring while maintaining continuous stick striking.",
+          "name": "Circle expansion and contraction"
         }
       ],
-      "tempo_feel": "Gradual buildup to a very fast climax",
-      "what_to_avoid": "Lack of synchronization in stick strikes which can lead to hand injuries"
+      "tempo_feel": "Gradual acceleration leading to a fast, climaxing speed.",
+      "what_to_avoid": "not described in sources"
     },
     "music_profile": {
       "instruments": [
-        "Small wooden sticks"
+        "Small sticks"
       ],
       "meter": "not described in sources",
       "mood_keywords": [
-        "energetic",
         "rhythmic",
-        "martial",
-        "intense"
+        "accelerating",
+        "climactic",
+        "energetic"
       ],
-      "musical_form": "Progressive acceleration toward a climax",
+      "musical_form": "Continuous acceleration and pitch escalation ending in a high-intensity climax.",
       "reference_recordings": [],
-      "rhythm_pattern": "Rhythmic striking of sticks in synchronization with steps",
-      "sound_description": "The sound is dominated by the sharp, percussive clacking of wooden sticks struck in unison. This is layered over vocal chanting or singing that starts at a lower register and steadily climbs in volume and pitch as the dance intensifies.",
+      "rhythm_pattern": "Rhythmic striking of small sticks in dynamic circle formation, steadily accelerating.",
+      "sound_description": "The soundscape is driven by the rhythmic clatter of wooden sticks struck in sync by dancers, accompanied by music that progressively elevates in pitch and intensity until reaching a fast climax.",
       "tempo_bpm": "not described in sources",
-      "vocal_style": "Gradually rising in pitch"
+      "vocal_style": "not described in sources"
     },
     "teaching": {
       "basic_steps": [
-        "Assume a basic Kalarippayattu-derived posture with a low center of gravity",
-        "Hold a small wooden stick in each hand",
-        "Move in a circular path while maintaining equal distance from the center",
-        "Strike sticks together in synchronization with the footwork",
-        "Contract the circle inward while continuing the rhythmic striking",
-        "Expand the circle outward to the original diameter",
-        "Increase the speed of steps and strikes as the vocal pitch rises"
+        "Form a group circle while holding small sticks in hand.",
+        "Execute steps keeping rhythm by striking sticks with adjacent dancers.",
+        "Expand and contract the circle formation dynamically as tempo accelerates."
       ],
-      "formation": "Circular (expanding and contracting)",
-      "level_notes": "Requires high physical stamina and coordination due to martial arts influence.",
-      "rhythm": "Accelerando; starts moderate and reaches a fast climax"
+      "formation": "Circular formation that dynamically expands and contracts.",
+      "level_notes": "Requires physical conditioning and body preparation derived from martial arts footwork.",
+      "rhythm": "Accelerating tempo with music rising gradually in pitch toward a climax."
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "2a2b6c746f7e9943908898c313b30d3c6ca1e33e1e8b01dddf2553d4f8b4a58a",
+  "fingerprint": "3a12d44d10cb42b2284f30b9ed09f026dc4d9896342df9ecd6668f8c06e0a437",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -93,9 +87,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
+      "movement: footwork, what_to_avoid",
       "music_structure: meter",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
-      "Investigate: What are the specific song lyrics or oral traditions unique to Thacholikali that distinguish it from Rajasooyam? Evidence needed: https://en.wikipedia.org/wiki/Kolkali"
+      "interaction: learning_units, feedback_rules, prerequisites",
+      "Investigate: What specific song lyrics, meters, or musical compositions accompany Thacholikali performances? Evidence needed: Ethnomusicological archives or field recordings of Malabar folk music."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -112,7 +107,7 @@
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
       "Compare independent teachers/variants; preserve unique methods",
-      "Investigate: Are there archival recordings of 'actual' Kolkali (Thacholikali) to verify the specific footwork differences from Thekkan Koladi? Evidence needed: https://en.wikipedia.org/wiki/Kolkali"
+      "Investigate: What are the specific step sequences, counts, and footwork patterns that distinguish Thacholikali from other forms of Kolkali? Evidence needed: Video documentation or direct field recording of a remaining Thacholikali master practitioner."
     ]
   },
   "id": "atlas:thacholikali",
@@ -125,22 +120,22 @@
   "name": "Thacholikali",
   "open_questions": [
     {
-      "domain": "research",
-      "id": "ee68396af4108f46",
-      "next_evidence": "https://en.wikipedia.org/wiki/Kolkali",
-      "question": "What are the specific song lyrics or oral traditions unique to Thacholikali that distinguish it from Rajasooyam?",
+      "domain": "video",
+      "id": "1abc6e7682e87f72",
+      "next_evidence": "Video documentation or direct field recording of a remaining Thacholikali master practitioner.",
+      "question": "What are the specific step sequences, counts, and footwork patterns that distinguish Thacholikali from other forms of Kolkali?",
       "source": "https://en.wikipedia.org/wiki/Kolkali",
       "status": "candidate_unreviewed",
-      "why_needed": "To provide a complete music profile and cultural context beyond the general 'Kolkali' category."
+      "why_needed": "Required to build precise step-by-step interactive instructional modules and choreographic representations."
     },
     {
-      "domain": "video",
-      "id": "8ea7c268e5854de2",
-      "next_evidence": "https://en.wikipedia.org/wiki/Kolkali",
-      "question": "Are there archival recordings of 'actual' Kolkali (Thacholikali) to verify the specific footwork differences from Thekkan Koladi?",
+      "domain": "research",
+      "id": "4e4dfcaa733c3f57",
+      "next_evidence": "Ethnomusicological archives or field recordings of Malabar folk music.",
+      "question": "What specific song lyrics, meters, or musical compositions accompany Thacholikali performances?",
       "source": "https://en.wikipedia.org/wiki/Kolkali",
       "status": "candidate_unreviewed",
-      "why_needed": "The source mentions Thacholikali is near extinction; visual evidence is needed to document the 'actual' style before it disappears."
+      "why_needed": "Necessary to detail the music_profile fields such as meter, BPM, and sound design."
     }
   ],
   "research_file": "research_results/thacholikali.json",

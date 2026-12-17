@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "razha",
  "name": "Razha",
- "state": "not_published",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "OM"
@@ -11,12 +11,17 @@
   "slug": "razha",
   "name": "Razha",
   "country": "Oman",
+  "country_code": "OM",
+  "flag_emoji": "🇴🇲",
   "region": "Dhofar",
+  "family": "folk-circle",
   "era": "traditional",
   "tagline": "Omani sword & cane war dance",
   "profile": "Omani sword & cane war dance — Razha (Oman, Dhofar). Full sourced 9-field profile in research artifact; concise schema stub pending text expansion.",
   "aliases": [
-   "Razha"
+   "Razha",
+   "Al-Razha",
+   "Ar-Razha"
   ],
   "related": [
    "raqs-sharqi",
@@ -24,15 +29,50 @@
    "dabke",
    "sufi-whirling"
   ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Music_of_Oman",
+   "https://www.wikidata.org/wiki/Q3328734",
+   "https://fr.wikipedia.org/wiki/Musique_omanie",
+   "https://ich.unesco.org/en/RL/01965"
+  ],
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Music_of_Oman",
+  "wikidata_qid": "Q3328734",
   "unesco": false,
   "hero_video_youtube_id": "9XXByLk0-LQ",
   "image_significance": "Omani sword & cane war dance. A representative image shows a line or row formation, often with canes, swords or flowing veils — Dhofar, Oman.",
   "tier": "content_ready",
   "_is_sacred": false,
-  "research_gate": "review",
-  "qc_score": 6.45,
-  "last_researched_at": "2026-11-01T17:34:06Z",
+  "research_gate": "publish",
+  "qc_score": 9.85,
+  "last_researched_at": "2026-12-17T16:45:10Z",
   "pipeline_version": "v3.3",
+  "profile_long": "Al-Razha stands as one of Oman’s most significant traditional performing arts, serving as a living archive of the nation’s martial and poetic history. Historically, the dance was far more than a celebration; it was a functional tool of tribal diplomacy and military readiness. Tribes used the Razha to announce war, celebrate victory, or even mediate between factions. The performance takes place in an open outdoor space known as Al-Maqam, often situated near significant cultural landmarks or forts, grounding the dance in the physical geography of the community.\n\nThe structure of the dance is defined by two facing rows of men who engage in an exchange of Nabati poetry. This poetic dialogue is led by a main singer and a dual chorus, creating an antiphonal effect where verses are passed back and forth. The themes of these verses are deeply rooted in Omani values, focusing on courage, honor, and dignity. While the men perform, women participate as an active audience, providing essential communal support for the practitioners. The atmosphere is one of disciplined strength, where the weight of the sword and the precision of the rhythm reflect the dancer's character.\n\nMovement in Razha is characterized by sudden, powerful displays of athleticism. Men leap high into the air while carrying heavy swords, a feat that requires significant core strength and balance. A critical requirement of the tradition is that the dancer must not falter or stumble upon landing; a steady recovery is the mark of a skilled practitioner. Beyond leaping, dancers also throw their swords into the air, catching them as they descend to showcase their prowess. These martial movements are synchronized with the rhythmic pulse of traditional Omani drums, specifically the Kasir and the Rahmani.\n\nThe musical accompaniment is as vital as the movement. The percussionists provide a rhythmic foundation that can be surprisingly complex, sometimes involving polyrhythms created by crossing different drum patterns and handclaps. The Al-Burgham horn adds a distinct melodic call to the performance, signaling the start of the event or punctuating the poetic exchanges. This combination of sound and movement creates a sensory experience that reinforces tribal identity and historical continuity. Despite the introduction of modern influences in Omani music, Razha remains a strictly oral tradition, passed down through generations of poets, musicians, and weapon-makers who maintain the integrity of the form.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/01.13.SFLF.WDC.23jun05_%2823320043%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/01.13.SFLF.WDC.23jun05_%2823320043%29.jpg/1280px-01.13.SFLF.WDC.23jun05_%2823320043%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1514,
+    "height": 1004,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Elvert Barnes / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A01.13.SFLF.WDC.23jun05_%2823320043%29.jpg",
+    "description": "Smithsonian Folklife Festival . Grand Opening . National Mall . NW WDC . Thursday, 23 June 2005\nAl Majd Ensemble\n\nOman . Magna Stage"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Guards_at_Nizwa_Fort_%285%29_%2840419966130%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Guards_at_Nizwa_Fort_%285%29_%2840419966130%29.jpg/1280px-Guards_at_Nizwa_Fort_%285%29_%2840419966130%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3740,
+    "height": 2805,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "Hans Birger Nilsen / Wikimedia Commons / CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGuards_at_Nizwa_Fort_%285%29_%2840419966130%29.jpg",
+    "description": "Nizwa, Oman."
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:qc_failed_pending_recrawl",
   "hero_qc": {
    "verdict": "fail",
@@ -46,58 +86,243 @@
    "sufi-whirling"
   ]
  },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Razha originated as a martial tradition among the tribes of the Omani interior and coastal regions. It served as a formal method for announcing war, gathering troops, and celebrating victories. Beyond its military function, it was used as a medium for tribal mediation and expressing the needs of the people. The tradition is sustained through oral transmission, ensuring that the specific poetic and rhythmic nuances of each region are preserved.",
+   "how_it_is_danced": "The dance is performed by men standing in two facing rows. The primary movement involves leaping into the air while holding a heavy sword. Upon landing, the dancer must remain perfectly stable and upright. Dancers also engage in sword-throwing, tossing the weapon upward and catching it to demonstrate strength. The rows of men move in coordination with the rhythm provided by the drummers, while the exchange of poetry dictates the pace and structure of the performance.",
+   "music_and_instruments": "The music is driven by the Kasir (a smaller drum) and the Rahmani (a larger drum), which provide the rhythmic backbone. The Al-Burgham, a traditional horn, is also used. The vocal component is antiphonal, featuring a lead singer and two rows of men acting as a dual chorus. The music often utilizes Arabic maqamat (scales) and can feature complex polyrhythms created by the interaction of drums and handclaps.",
+   "costume_and_setting": "Performers typically carry traditional Omani swords and shields. In modern social contexts, wooden replicas or sticks (assa) may be used, though the heavy sword remains the standard for the traditional Razha leap. The dance is performed outdoors in a designated space called Al-Maqam, frequently located near cultural or historical landmarks.",
+   "occasions_and_meaning": "Razha is performed during weddings, religious festivals, and national celebrations. It is a vehicle for expressing tribal pride, honor, and affection through poetry. Historically, it was a tool for military communication and conflict resolution. It represents a show of strength and a means of reinforcing communal bonds.",
+   "notable_figures": "While specific historical dancers are rarely named in general texts, the tradition is maintained by a community of 'bearers' including poets, musicians, and weapon-makers. Salim Rashid Suri, though known for the Sawt al-Khaleej genre, is a key figure in the broader Omani musical landscape that supports these traditions.",
+   "regional_variants": "Each region of Oman has its own unique forms of traditional music and dance, though the core elements of the sword and poetry exchange remain central to the Razha across the country.",
+   "lineage": "Razha is part of a broader family of Omani martial dances, including the Al-Razfa (or Yowlah) and the Aiyalah. It shares rhythmic characteristics with other Khaleeji traditions but is distinguished by its specific focus on the heavy sword and the leap."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Stand in one of two facing rows, maintaining a firm posture.",
+    "Engage in the antiphonal chanting of Nabati poetry verses.",
+    "Grip the heavy sword firmly in one hand.",
+    "Leap vertically into the air while maintaining control of the weapon.",
+    "Land with both feet, ensuring total stability without faltering."
+   ],
+   "rhythm": "Driven by the Kasir and Rahmani drums, often featuring polyrhythmic handclaps.",
+   "formation": "Two facing rows of men.",
+   "level_notes": "Requires significant physical strength for the sword leap and landing."
+  },
+  "claims": [
+   {
+    "text": "Razha is a traditional war dance involving swords and the exchange of poetry.",
+    "source": "https://en.wikipedia.org/wiki/Music_of_Oman"
+   },
+   {
+    "text": "Dancers perform high leaps with heavy swords and must land without stumbling.",
+    "source": "https://en.wikipedia.org/wiki/Music_of_Oman"
+   },
+   {
+    "text": "The dance was historically used to announce war or mediate between tribes.",
+    "source": "https://en.wikipedia.org/wiki/Music_of_Oman"
+   },
+   {
+    "text": "The performance takes place in an outdoor space called Al-Maqam.",
+    "source": "https://ich.unesco.org/en/RL/01965"
+   },
+   {
+    "text": "Music is provided by Kasir and Rahmani drums and the Al-Burgham horn.",
+    "source": "https://ich.unesco.org/en/RL/01965"
+   },
+   {
+    "text": "The dance features two facing rows of men exchanging poetry.",
+    "source": "https://ich.unesco.org/en/RL/01965"
+   },
+   {
+    "text": "Omani music can feature complex polyrhythms and handclaps.",
+    "source": "https://fr.wikipedia.org/wiki/Musique_omanie"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:01.13.SFLF.WDC.23jun05 (23320043).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/01.13.SFLF.WDC.23jun05_%2823320043%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/01.13.SFLF.WDC.23jun05_%2823320043%29.jpg/1280px-01.13.SFLF.WDC.23jun05_%2823320043%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1514,
+    "height": 1004,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Elvert Barnes",
+    "description": "Smithsonian Folklife Festival . Grand Opening . National Mall . NW WDC . Thursday, 23 June 2005\nAl Majd Ensemble\n\nOman . Magna Stage",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A01.13.SFLF.WDC.23jun05_%2823320043%29.jpg",
+    "attribution": "Elvert Barnes / Wikimedia Commons / CC BY 2.0"
+   },
+   {
+    "title": "File:Guards at Nizwa Fort (5) (40419966130).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Guards_at_Nizwa_Fort_%285%29_%2840419966130%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Guards_at_Nizwa_Fort_%285%29_%2840419966130%29.jpg/1280px-Guards_at_Nizwa_Fort_%285%29_%2840419966130%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3740,
+    "height": 2805,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Hans Birger Nilsen",
+    "description": "Nizwa, Oman.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGuards_at_Nizwa_Fort_%285%29_%2840419966130%29.jpg",
+    "attribution": "Hans Birger Nilsen / Wikimedia Commons / CC BY-SA 2.0"
+   }
+  ],
+  "gaps": [
+   "Specific BPM ranges for different regional styles of Razha are not provided.",
+   "Detailed footwork counts beyond the leap and landing are not described in sources.",
+   "Specific Nabati poetic meters used in Razha are not detailed."
+  ],
+  "confidence": 0.9,
+  "music_profile": {
+   "tempo_bpm": "",
+   "meter": "not described in sources",
+   "rhythm_pattern": "Polyrhythmic structures created by crossing drum beats and handclaps.",
+   "instruments": [
+    "Kasir",
+    "Rahmani",
+    "Al-Burgham"
+   ],
+   "vocal_style": "Antiphonal chanting with a lead singer and dual chorus.",
+   "musical_form": "Exchange of Nabati poetry verses.",
+   "mood_keywords": [
+    "martial",
+    "proud",
+    "rhythmic",
+    "communal"
+   ],
+   "reference_recordings": [],
+   "sound_description": "A rhythmic dialogue between deep Rahmani drums and sharper Kasir beats, punctuated by the resonant call of the Al-Burgham horn and the synchronized chanting of male voices."
+  },
+  "movement_profile": {
+   "posture": "Upright and martial; dancers must show no weakness upon landing from a leap.",
+   "footwork": "Vertical leaps followed by a stable, non-faltering landing.",
+   "arms_and_hands": "Carrying and brandishing heavy swords and shields; throwing and catching the sword.",
+   "hips_and_torso": "Engaged for stability during the leap and weapon handling.",
+   "formation_and_space": "Two facing rows in an outdoor space called Al-Maqam.",
+   "partnering": "None; individual displays within a group formation.",
+   "tempo_feel": "Stately but punctuated by explosive athletic movements.",
+   "signature_moves": [
+    {
+     "name": "The Razha Leap",
+     "description": "A high vertical jump while carrying a heavy sword, requiring a perfectly steady landing."
+    },
+    {
+     "name": "Sword Toss",
+     "description": "Throwing the sword into the air and catching it to demonstrate prowess."
+    }
+   ],
+   "levels_and_jumps": "High vertical leaps.",
+   "difficulty": "advanced",
+   "what_to_avoid": "Faltering or stumbling upon landing from the leap, which is seen as a sign of weakness."
+  },
+  "episode_brief": {
+   "title_hook": "The Sword and the Verse",
+   "logline": "In the deserts of Oman, men prove their honor through a high-stakes display of poetic wit and gravity-defying sword leaps.",
+   "beats": [
+    "The call of the Al-Burgham horn echoes across the Al-Maqam.",
+    "Two rows of men face each other, beginning the rhythmic exchange of Nabati poetry.",
+    "The Kasir and Rahmani drums enter, establishing a polyrhythmic pulse.",
+    "A dancer steps forward, brandishing a heavy steel sword.",
+    "The climax: the dancer leaps high, the sword catching the sun, and lands with absolute stillness.",
+    "The community celebrates the successful display of strength and tribal unity."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "beginner",
+     "goal": "Master the antiphonal rhythm",
+     "drills": [
+      "Practice the call-and-response chanting pattern",
+      "Basic rhythmic stepping in a row formation",
+      "Coordinated handclapping to the Kasir beat"
+     ]
+    },
+    {
+     "level": "intermediate",
+     "goal": "Weapon handling and posture",
+     "drills": [
+      "Holding the sword with the correct martial grip",
+      "Synchronized row movements while brandishing the weapon",
+      "Controlled low jumps to build landing stability"
+     ]
+    },
+    {
+     "level": "advanced",
+     "goal": "The full Razha leap",
+     "drills": [
+      "High vertical leaps with the weight of the sword",
+      "Landing drills focusing on immediate stillness",
+      "Sword tossing and catching while maintaining rhythmic timing"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "The glint of sunlight on a descending sword",
+    "Dust rising from a firm, two-footed landing",
+    "The symmetrical lines of men in traditional Omani dress",
+    "The weathered surface of the Rahmani drum"
+   ],
+   "instructor_persona": "A respected tribal elder who emphasizes that the strength of the leap reflects the strength of one's word.",
+   "music_cue": "The sudden transition from solo vocal poetry to the full thunder of the Rahmani drums."
+  },
+  "connections": [
+   {
+    "name": "Al-Razfa",
+    "relation": "sibling",
+    "note": "Also known as Yowlah, it uses sticks or replica rifles instead of heavy swords."
+   },
+   {
+    "name": "Aiyalah",
+    "relation": "sibling",
+    "note": "Another Omani martial dance involving rows of men and rhythmic sticks."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Focus on the antiphonal chanting and rhythmic handclapping while seated in facing rows.",
+    "standing_version": "Gentle rhythmic swaying in place while holding a lightweight stick instead of a sword.",
+    "tempo_and_range": "Reduced tempo; eliminate all jumping and weapon tossing.",
+    "counts": "Simple 4/4 pulse for handclaps.",
+    "avoid": [
+     "Leaping",
+     "Heavy weights",
+     "Sudden landings"
+    ]
+   },
+   "children": {
+    "game_version": "A 'follow the leader' poetry game where children mimic the rhythmic chants and simple hops.",
+    "duration_minutes": "10",
+    "counts": "Basic call-and-response counts.",
+    "avoid": [
+     "Real swords",
+     "Heavy weapons",
+     "High-impact landings"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-17T16:45:10Z",
+  "qc_score": 9.85
+ },
  "readiness": {
   "standard": "AR-1",
-  "have": 0,
+  "have": 11,
   "of": 15,
   "missing": [
-   {
-    "key": "published",
-    "label": "passed every quality gate and the independent judge"
-   },
-   {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "status",
-    "label": "known to be living, revived or historical"
-   },
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
     "key": "rhythm",
     "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
    },
    {
     "key": "hero_video",
@@ -106,13 +331,18 @@
    {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
-    "key": "picture",
-    "label": "a licensed picture or licensed footage"
    }
   ]
  },
- "fingerprint": "dcbae2615040a85d",
- "updated": "2026-11-21"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 6,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/razha.json"
+ },
+ "fingerprint": "e12a3d5cb5a70bc9",
+ "updated": "2026-12-17"
 }

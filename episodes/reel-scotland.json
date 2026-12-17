@@ -1,0 +1,834 @@
+{
+ "slug": "reel-scotland",
+ "name": "Reel",
+ "pack_version": "e2",
+ "built_at": "2026-12-17T19:25:49Z",
+ "researched_at": "2026-12-17T16:47:04Z",
+ "qc_score": 9.25,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An energetic Scottish Highland and Country dance master who emphasizes precise musicality, clear spatial geometry, and joyful communal drive.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Reel",
+   "Scottish reel",
+   "Irish reel",
+   "foursome reel",
+   "threesome reel"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Reel",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Dance That Shook the Witch Trials: Scotland's Flying Reel",
+     "This is Reel. 16th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (HHNZuj6U8jo)",
+     "Title card: Reel · Scotland · 16th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [],
+    "on_screen": [
+     "Map: Scotland · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore",
+    "needs": [
+     "origins_and_history"
+    ]
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore",
+    "needs": [
+     "occasions_and_meaning"
+    ]
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Watch for Reel of Three / Reel of Four, Setting."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (HHNZuj6U8jo)",
+     "Captions name each signature move as it appears",
+     "Formation: Two facing lines (men facing women) or sets of three or four dancers weaving in a figure of eight."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration",
+    "needs": [
+     "how_it_is_danced"
+    ]
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Listen for the Fiddle, Great Highland bagpipe, Concertina, Bouzouki.",
+     "The pulse is 2/2 or 4/4 simple metre at about 110 beats a minute.",
+     "A driving, fast-paced stream of even eighth notes played on fiddle or bagpipes in simple 2/2 time, punctuated by accents on beats one and three and structured in repeating eight-bar question-and-answer phrases."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Cooley's Reel — Traditional; Drowsy Maggie — Traditional; Rakish Paddy — Traditional",
+     "Waveform or rhythm-pattern graphic: Continuous even eighth notes (quavers) with primary accents on beats 1 and 3"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "music_and_instruments"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "costume_and_setting",
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Names on screen as they are spoken"
+    ],
+    "music": "underscore",
+    "needs": [
+     "notable_figures",
+     "lineage"
+    ]
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Reel is variant of Strathspey: Developed in the 18th century as a localized slow variant of the reel featuring dotted rhythms.",
+     "Reel is sibling of Hornpipe: Shares British Isles roots but differs by using a slower, dotted swing rhythm compared to the reel's straight, fast quavers.",
+     "Reel is sibling of Jig: One of the traditional quartet of Scottish country dances alongside reel, strathspey, and waltz."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Travelling: Walk or skip along a figure-of-eight spatial path weaving between partners (8 bars).",
+     "Setting: Face partner in place and execute rhythmic setting steps on the spot (8 bars).",
+     "Count it: count the 2/2 or 4/4 simple metre bar out loud, then in pairs of bars.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Step into the centuries-old Scottish reel, tracing its journey from 1590 witchcraft trials to high-octane modern céilidhs and Irish step dance.",
+     "Sources: 8 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the figure-of-eight spatial weave in a group of three",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the figure-of-eight spatial weave in a group of three.",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic Scottish Highland and Country dance master who emphasizes precise musicality, clear spatial geometry, and joyful communal drive."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright spine with elevated torso, ready for swift lateral travelling and agile setting steps.",
+      "Torso remains stable and upright while lower legs execute rapid setting steps and spatial shifts."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the 2/2 or 4/4 simple metre bar out loud, then in pairs of bars. The meter is 2/2 or 4/4 simple metre.",
+      "Rhythm pattern: Continuous even eighth notes (quavers) with primary accents on beats 1 and 3.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 77 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Travelling: Walk or skip along a figure-of-eight spatial path weaving between partners (8 bars).",
+      "Step 2: Setting: Face partner in place and execute rhythmic setting steps on the spot (8 bars).",
+      "Footwork from the sources: Travelling steps weaving along a figure-of-eight loop, alternating with precise setting steps danced on the spot.",
+      "Drill: Walk the figure-of-eight pathway solo at a slow tempo"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 2/2 or 4/4 simple metre bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Drill: Weave continuously in a group of three (Reel of Three) across 8 bars"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 2/2 or 4/4 simple metre bar out loud, then in pairs of bars",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Maintain clear spatial distance without colliding during turns"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Swinging or dotting the rhythm (converting the smooth quavers into a hornpipe feel)."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the figure-of-eight weaving pathway using arm gestures and tap setting rhythms on the floor with alternate feet while seated. · For children: The Weaving Maze: children form groups of three and hold ribbons to trace a figure of eight around two cones, shouting 'Hooch!' on the transition."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the figure-of-eight weaving pathway using arm gestures and tap setting rhythms on the floor with alternate feet while seated.",
+      "For children: The Weaving Maze: children form groups of three and hold ribbons to trace a figure of eight around two cones, shouting 'Hooch!' on the transition."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the 2/2 or 4/4 simple metre bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 110 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the figure-of-eight spatial weave in a group of three.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Combine 8 bars of travelling with 8 bars of setting",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Combine 8 bars of travelling with 8 bars of setting.",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic Scottish Highland and Country dance master who emphasizes precise musicality, clear spatial geometry, and joyful communal drive."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright spine with elevated torso, ready for swift lateral travelling and agile setting steps.",
+      "Torso remains stable and upright while lower legs execute rapid setting steps and spatial shifts."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the 2/2 or 4/4 simple metre bar out loud, then in pairs of bars. The meter is 2/2 or 4/4 simple metre.",
+      "Rhythm pattern: Continuous even eighth notes (quavers) with primary accents on beats 1 and 3.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 77 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Travelling: Walk or skip along a figure-of-eight spatial path weaving between partners (8 bars).",
+      "Step 2: Setting: Face partner in place and execute rhythmic setting steps on the spot (8 bars).",
+      "Drill: Execute basic setting steps on the spot for 8 bars"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 2/2 or 4/4 simple metre bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Reel of Three / Reel of Four: Continuous figure-of-eight weaving path danced simultaneously by three or four dancers over eight bars.",
+      "Setting: Dynamic footwork executed on the spot for eight bars allowing dancers to demonstrate individual agility.",
+      "Drill: Transition smoothly from 8 bars of figure-of-eight travelling to 8 bars of setting"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 2/2 or 4/4 simple metre bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Count and match foot movements strictly to beat 1 and beat 3 musical accents"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Swinging or dotting the rhythm (converting the smooth quavers into a hornpipe feel)."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the figure-of-eight weaving pathway using arm gestures and tap setting rhythms on the floor with alternate feet while seated. · For children: The Weaving Maze: children form groups of three and hold ribbons to trace a figure of eight around two cones, shouting 'Hooch!' on the transition."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the figure-of-eight weaving pathway using arm gestures and tap setting rhythms on the floor with alternate feet while seated.",
+      "For children: The Weaving Maze: children form groups of three and hold ribbons to trace a figure of eight around two cones, shouting 'Hooch!' on the transition."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the 2/2 or 4/4 simple metre bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Two facing lines (men facing women) or sets of three or four dancers weaving in a figure of eight."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 110 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Combine 8 bars of travelling with 8 bars of setting.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Perform fast-tempo treble reel footwork or high-speed Highland reel combinations",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Perform fast-tempo treble reel footwork or high-speed Highland reel combinations.",
+      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic Scottish Highland and Country dance master who emphasizes precise musicality, clear spatial geometry, and joyful communal drive."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright spine with elevated torso, ready for swift lateral travelling and agile setting steps.",
+      "Torso remains stable and upright while lower legs execute rapid setting steps and spatial shifts."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the 2/2 or 4/4 simple metre bar out loud, then in pairs of bars. The meter is 2/2 or 4/4 simple metre.",
+      "Rhythm pattern: Continuous even eighth notes (quavers) with primary accents on beats 1 and 3.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 77 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Travelling: Walk or skip along a figure-of-eight spatial path weaving between partners (8 bars).",
+      "Step 2: Setting: Face partner in place and execute rhythmic setting steps on the spot (8 bars).",
+      "Drill: Increase tempo up to 110-120 bpm while maintaining clear setting articulation"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 2/2 or 4/4 simple metre bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Reel of Three / Reel of Four: Continuous figure-of-eight weaving path danced simultaneously by three or four dancers over eight bars.",
+      "Setting: Dynamic footwork executed on the spot for eight bars allowing dancers to demonstrate individual agility.",
+      "Drill: Incorporate traditional vocal shouts ('Hooch!') cleanly at figure transitions"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 2/2 or 4/4 simple metre bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Swinging or dotting the rhythm (converting the smooth quavers into a hornpipe feel)."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the figure-of-eight weaving pathway using arm gestures and tap setting rhythms on the floor with alternate feet while seated. · For children: The Weaving Maze: children form groups of three and hold ribbons to trace a figure of eight around two cones, shouting 'Hooch!' on the transition."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the figure-of-eight weaving pathway using arm gestures and tap setting rhythms on the floor with alternate feet while seated.",
+      "For children: The Weaving Maze: children form groups of three and hold ribbons to trace a figure of eight around two cones, shouting 'Hooch!' on the transition."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the 2/2 or 4/4 simple metre bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Two facing lines (men facing women) or sets of three or four dancers weaving in a figure of eight."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 110 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Perform fast-tempo treble reel footwork or high-speed Highland reel combinations.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 110,
+  "meter": "2/2 or 4/4 simple metre",
+  "rhythm_pattern": "Continuous even eighth notes (quavers) with primary accents on beats 1 and 3",
+  "instruments": [
+   "Fiddle",
+   "Great Highland bagpipe",
+   "Concertina",
+   "Bouzouki",
+   "Bodhrán",
+   "Accordion",
+   "Flute"
+  ],
+  "vocal_style": "Vocal exclamations such as 'Hooch!' inserted during high-energy turns",
+  "musical_form": "Binary structure (AABB or ABAB) with eight-bar parts, grouped into 32-bar, 40-bar, or 64-bar tunes",
+  "mood": [
+   "Lively",
+   "Driving",
+   "Fast",
+   "Energetic",
+   "Rhythmic"
+  ],
+  "sound_description": "A driving, fast-paced stream of even eighth notes played on fiddle or bagpipes in simple 2/2 time, punctuated by accents on beats one and three and structured in repeating eight-bar question-and-answer phrases.",
+  "listen_before_composing": [
+   "Cooley's Reel — Traditional",
+   "Drowsy Maggie — Traditional",
+   "Rakish Paddy — Traditional"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Reel (Scotland). Meter 2/2 or 4/4 simple metre. Tempo about 110 bpm. Rhythm pattern: Continuous even eighth notes (quavers) with primary accents on beats 1 and 3. Instruments: Fiddle, Great Highland bagpipe, Concertina, Bouzouki, Bodhrán, Accordion, Flute. Vocal style: Vocal exclamations such as 'Hooch!' inserted during high-energy turns. Form: Binary structure (AABB or ABAB) with eight-bar parts, grouped into 32-bar, 40-bar, or 64-bar tunes. Mood: Lively, Driving, Fast, Energetic, Rhythmic. It should sound like this: A driving, fast-paced stream of even eighth notes played on fiddle or bagpipes in simple 2/2 time, punctuated by accents on beats one and three and structured in repeating eight-bar question-and-answer phrases. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 77
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 110
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "HHNZuj6U8jo",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress: the sources do not describe the costume yet",
+   "dress_the_narrator": false,
+   "restricted_attire": false,
+   "from_sources": null,
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AJig_shoe_3.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Jig_shoe_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Jig_shoe_3.jpg/1280px-Jig_shoe_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Skubik at English Wikipedia / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJig_shoe_3.jpg",
+    "description": "Irische Hard Shoes, auch Hornpipe Shoes oder Jig Shoes genannt. Jig Shoes."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Overhead camera shots tracing the interlocking figure-of-eight floor pattern",
+   "Extreme close-ups of fast footwork switching between travelling and setting",
+   "Traditional fiddlers and bagpipers providing live rhythmic cues"
+  ],
+  "costume_notes": null,
+  "setting_notes": null,
+  "map": {
+   "country": "Scotland",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "383 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 383,
+  "counting": "count the 2/2 or 4/4 simple metre bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3",
+   "1-2-3-4-5-6-7-8",
+   "1 2 3 4",
+   "5-6-7-8",
+   "remate",
+   "step kick step kick",
+   "hop back",
+   "golpe",
+   "1 2 3 4 5 6",
+   "let's go",
+   "putar"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "the origins & history section",
+  "the occasions & meaning section",
+  "the how-it-is-danced section",
+  "the music & instruments section",
+  "the costume & setting section",
+  "notable figures",
+  "lineage",
+  "teaching steps written out"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Reel_(dance)",
+  "https://www.wikidata.org/wiki/Q118120",
+  "https://es.wikipedia.org/wiki/Reel",
+  "https://fr.wikipedia.org/wiki/Reel",
+  "https://de.wikipedia.org/wiki/Reel",
+  "https://it.wikipedia.org/wiki/Reel",
+  "https://archive.org/details/autossacramenta01candgoog",
+  "https://archive.org/details/evolutionlitera00mackgoog"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "e74e80fffd58d61bbdb6ee09d43001b0be8e4e469724fa1c9979acdcbdc63bbd",
+ "hero_checked": "pass"
+}

@@ -1,0 +1,149 @@
+{
+ "slug": "la-bamba",
+ "version": 4,
+ "fingerprint": "ea5a1ac2b03d77e5",
+ "asked_at": "2026-12-17T19:33:15Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/La_Bamba_(song)",
+   "kind": "encyclopedia",
+   "chars": 8330
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/La_bamba",
+   "kind": "encyclopedia",
+   "chars": 5086
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/La_bamba",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/La_Bamba_(canção_de_1958)",
+   "kind": "encyclopedia",
+   "chars": 2583
+  },
+  {
+   "url": "https://archive.org/details/ERIC_ED342705",
+   "kind": "book",
+   "chars": 4376
+  },
+  {
+   "url": "https://periodicosonline.uems.br/index.php/REV/article/view/1787",
+   "kind": "study",
+   "chars": 1143,
+   "index": "doaj",
+   "title": "Para bailar con barba se necesita una poca de gracia y otra cosita…"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED342705",
+   "kind": "study",
+   "chars": 2178,
+   "index": "eric",
+   "title": "Latin American Art and Music: A Handbook for Teaching."
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "\"La Bamba\" is a Mexican folk song, originally from the state of Veracruz.",
+   "stands_on": "https://en.wikipedia.org/wiki/La_Bamba_(song)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The oldest recorded version known is that of Álvaro Hernández Ortiz, who recorded the song in 1938 under the name El Jarocho.",
+   "stands_on": "https://en.wikipedia.org/wiki/La_Bamba_(song)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "La Bamba is an example of the son jarocho musical style, which combines Spanish, indigenous, Afro-Mexican and Afro-Caribbean elements.",
+   "stands_on": "https://en.wikipedia.org/wiki/La_Bamba_(song)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In one traditional version of this dance performed at weddings, couples use intricate footwork to create a bow signifying their union by tying a ribbon into a knot with their feet.",
+   "stands_on": "https://en.wikipedia.org/wiki/La_Bamba_(song)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Lyrics are frequently improvised, personalized to occasions like weddings, sometimes leading to fights if insulting.",
+   "stands_on": "https://en.wikipedia.org/wiki/La_Bamba_(song)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance features intricate zapateado footwork with a straight and erect posture similar to Irish jigs.",
+   "stands_on": "https://archive.org/details/ERIC_ED342705",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The music uses harp, jarana, and requinto guitars with a fast binary rhythm and chord progression I-IV-V.",
+   "stands_on": "https://es.wikipedia.org/wiki/La_bamba",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Ritchie Valens's 1958 rock and roll version slowed the tempo to a quaternary rhythm but kept the chord progression and riff.",
+   "stands_on": "https://es.wikipedia.org/wiki/La_bamba",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 3,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 0,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/La_bamba",
+   "quote": "La plus ancienne version enregistrée connue est celle d'Alvaro Hernández Ortiz, qui a enregistré la chanson sous le nom de El Jarocho. Son enregistrement est sorti au Mexique par Victor Records en 1938 ou 1939",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://archive.org/details/ERIC_ED342705",
+   "quote": "One of the most famous is \"La Bamba,\" where a couple ties a large ribbon into a lover's knot with their feet.",
+   "why": "part"
+  },
+  {
+   "statement": 6,
+   "source": "https://en.wikipedia.org/wiki/La_Bamba_(song)",
+   "quote": "\"La Bamba\" is typically played on one or two arpa jarochas (harps) along with the string instruments jarana jarocha and requinto jarocho.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 1
+ }
+}

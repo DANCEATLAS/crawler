@@ -1,0 +1,66 @@
+{
+ "youtube_id": "gmJ19lu4Ma4",
+ "slug": "podaraki",
+ "dance": "Podaraki",
+ "kind": "performance",
+ "analysed_at": "2026-12-17T18:47:45Z",
+ "url": "https://www.youtube.com/watch?v=gmJ19lu4Ma4",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "Indoor stage with blue backdrop and wooden flooring, performance event",
+  "dancers": "Group of 14 mature women and one man, mixed group",
+  "formation_and_space": "Semicircular line formation, facing inward/forward, staying stationary on the stage",
+  "posture": "Upright torso, relaxed knees, weight shifting from foot to foot",
+  "footwork": "Stepping side to side with small steps, rhythmic weight transfers synchronized with the music",
+  "arms_and_hands": "Dancers hold hands in a continuous line at waist height; arms slightly bent",
+  "hips_and_torso": "Minimal torso movement, gentle swaying corresponding to the stepping rhythm",
+  "partnering": "None, group hand-hold in a line",
+  "levels_jumps_turns": "No jumps, turns, or floor work; standing level throughout",
+  "costume_and_props": "Matching red embroidered vests over white shirts, dark trousers, red sashes; no props",
+  "cannot_infer": "Exact foot placement details and precise weight distribution are obscured by camera distance and stage lighting",
+  "music_heard": {
+   "instruments": [
+    "accordion",
+    "percussion"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 9,
+    "end_s": 25,
+    "what": "The group starts stepping in unison to the side while holding hands in a semicircular line"
+   },
+   {
+    "start_s": 25,
+    "end_s": 50,
+    "what": "Continuous rhythmic stepping to the left and right along the line formation"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-17T19:00:44Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A group of seniors performing a traditional Greek circle dance.",
+    "why": "The video shows a group performing a traditional Greek line dance with rhythmic footwork, which is consistent with the described style of Podaraki.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

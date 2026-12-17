@@ -1,8 +1,8 @@
 # polka-mazurka — episode pack
 
-*Status: draft · built 2026-12-16 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A dance historian with a focus on 19th-century social etiquette.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Waltz's Forgotten Cousin
 NARRATION: This is polka-mazurka. 19th century.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (wG2zg9YeAJk)
 ON SCREEN: Title card: polka-mazurka · Austria · 19th century
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: The dance is performed in 3/4 time, with a step sequence spanning two
 NARRATION: It involves a glide to the second position, a draw to the first, and a hop, with the lady mirroring the cavalier's movements in reverse.
 NARRATION: It is typically danced in a waltz-like rotation or in a straight line.
 NARRATION: Watch for Polka-Mazurka Step.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (wG2zg9YeAJk)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Couples dance in rotation or straight lines.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -306,7 +306,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The dance was performed in 19th-century European salons, requiring the formal attire typical of the era's 'gens du monde' (people of the world).
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'wG2zg9YeAJk', 'checked_by_vision_model': True, 'title': 'Transylvania Dance Group Kitchener | Polka-Mazurka, Fliege mit mir in die Heimat'}
 Images: 1 licensed — Print made by: Alfred Ashley
 
 Published by: William Strange / Wikimedia Commons / Public domain (Public domain)
@@ -318,9 +318,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 44 tutorial(s) of the ballroom-partner family studied · videos studied: 44
+Source: 48 tutorial(s) of the ballroom-partner family studied · videos studied: 48
 Counting: 1-2-3, 2-2-3 (three counts a bar)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: side close side; slow slow quick quick; 1 2 3; side; triple step; side step; side together side; 1-2-3; man starts with right foot forward; lady starts with left foot back; one beat per step; five six seven and
+Cues: side close side; slow slow quick quick; 1 2 3; side step; side; 1-2-3; side together side; triple step; heel heel ball ball flat; side together; gentlemen left lady right; step point step point
 
 Sources (6): https://en.wikipedia.org/wiki/Polka-mazurka; https://www.wikidata.org/wiki/Q2745989; https://fr.wikipedia.org/wiki/Polka-mazurka; https://archive.org/details/danceman235; https://archive.org/details/danceman084; https://archive.org/details/dancesocietyacr00garmgoog

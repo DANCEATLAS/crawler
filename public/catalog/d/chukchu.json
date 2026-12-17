@@ -26,13 +26,27 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Chukchu",
   "wikidata_qid": "Q17042142",
   "unesco": false,
-  "hero_video_youtube_id": "rKlvRzbXMFM",
+  "hero_video_youtube_id": "oOaE_OAOYyU",
   "video_stack": [
    {
-    "youtube_id": "rKlvRzbXMFM",
+    "youtube_id": "oOaE_OAOYyU",
     "role": "hero",
-    "title": "Chukchu awlsam taka tih rem dan tha ber || Ui leh zawhte an zun leh rim awlsam taka tih reh dan🤗",
-    "channel": "Omomi vlogs ",
+    "title": "HUAROCONDO VIRGEN DEL CARMEN 2009 CHUKCHU",
+    "channel": "luchinn099",
+    "hd": false
+   },
+   {
+    "youtube_id": "cpztA6ySImM",
+    "role": "rendition",
+    "title": "CHUKCHUS DE PAUCARTAMBO FINAL 2020",
+    "channel": "Martin Eduardo Arias Huapaya",
+    "hd": true
+   },
+   {
+    "youtube_id": "IsxcYx-1G-8",
+    "role": "rendition",
+    "title": "Chukchu de Paucartambo - Cusco - CURSO CAPACITACION DANZANDO EN MALA 2023 - TIKARY PRODUCCIONES",
+    "channel": "Tikary Producciones JC",
     "hd": true
    }
   ],
@@ -49,13 +63,11 @@
   "profile_long": "Chukchu takes its name from the Quechua word for malaria, transforming the history of tropical disease into a vivid satirical performance within the Andes region of Peru. The dance forms a central part of annual celebrations on August 25 in the Santo Tomás District of Chumbivilcas Province, located in the Cusco Region. It is also enacted across multiple communities within the provinces of Anta, Canchis, Chumbivilcas, La Convención, and Paucartambo during major patron saint festivals (fiestas patronales).\n\nThe theatrical performance features a structured cast of characters portraying the human ecosystem of an outbreak: sick patients, doctors, nurses, medical assistants, and mosquitoes. Dancers wear sickly masks designed to depict plantation house slaves who contracted malaria while working in the jungle environment. Movement and interaction focus on the dramatic interplay between the infirm, medical staff, and the vectors of infection.\n\nA signature physical element of the choreography involves members of the Chukchu troupe actively hurling flour into the surrounding crowd. This theatrical gesture serves as a direct representation of the airborne or contagious spread of disease among the community. Through this combination of grotesque masking, health roleplay, and audience interaction, Chukchu preserves historical memories of labor exploitation, disease transmission, and medical intervention in regional Andean festivals.",
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-30T23:54:06Z",
-   "soft_fail": [
-    "camera_ok"
-   ]
+   "verdict": "pass",
+   "checked_at": "2026-12-17T17:43:29Z",
+   "soft_fail": []
   }
  },
  "profile": {
@@ -200,7 +212,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -208,40 +220,73 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "oOaE_OAOYyU",
+   "url": "https://www.youtube.com/watch?v=oOaE_OAOYyU",
+   "analysed_on": "2026-12-17",
+   "observation": {
+    "setting": "outdoor public square, likely a festival or religious procession",
+    "dancers": "large group of men, some dressed as clowns, others in varied costumes",
+    "formation_and_space": "lines and circles, moving across the open square",
+    "posture": "upright, with some bending and crouching",
+    "footwork": "rhythmic stepping, jumping, and hopping, often in sync with the music; precise footwork is difficult to see due to camera distance",
+    "arms_and_hands": "arms are active, often holding props like sticks, banners, or musical instruments",
+    "hips_and_torso": "some torso movement and swaying, but generally upright",
+    "partnering": "some interaction between dancers, including one instance of a dancer being carried on another's back",
+    "levels_jumps_turns": "jumps, crouching, and some floor-level movements",
+    "costume_and_props": "colorful, elaborate costumes including masks, hats, and capes; props include sticks, banners, and musical instruments",
+    "cannot_infer": "precise footwork and weight transfer are difficult to determine due to camera distance and low resolution",
+    "music_heard": {
+     "instruments": [
+      "brass instruments",
+      "drums",
+      "cymbals"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 136,
+      "end_s": 145,
+      "what": "a dancer is carried on the back of another dancer while they both move"
+     },
+     {
+      "start_s": 235,
+      "end_s": 245,
+      "what": "dancers in a circle formation, holding onto each other or props, moving in a coordinated fashion"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 10,
+  "gaps": 9,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/chukchu.json"
  },
- "fingerprint": "de7ecba7f6f969c8",
- "updated": "2026-12-01"
+ "fingerprint": "acb0b0b8f4399d66",
+ "updated": "2026-12-17"
 }

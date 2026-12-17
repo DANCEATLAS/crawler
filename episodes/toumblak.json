@@ -1,0 +1,836 @@
+{
+ "slug": "toumblak",
+ "name": "Toumblak",
+ "pack_version": "e2",
+ "built_at": "2026-12-17T19:25:50Z",
+ "researched_at": "2026-12-17T17:14:00Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A seasoned 'maître-ka' who emphasizes that the dance is 'instinct' and 'resistance.'",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Toumblak",
+   "Toumblack",
+   "Tumblak",
+   "Toumblak chire"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Toumblak",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Pulse of Fertility",
+     "This is Toumblak. 17th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (L-M5sguFcTc)",
+     "Title card: Toumblak · Guadeloupe · 17th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Toumblak originated in the 17th century during the transatlantic slave trade in Guadeloupe.",
+     "It developed as a creolized form of West African traditions, specifically from the Guinea Gulf and Congo regions.",
+     "When drums were banned by the Code Noir, enslaved people used vocal techniques like bouladjèl to maintain these rhythms."
+    ],
+    "on_screen": [
+     "Map: Guadeloupe · Caribbean",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Toumblak is performed for joy, love, and fertility.",
+     "It is a staple of léwôz events, carnival, and cultural manifestations throughout the year.",
+     "It represents resilience and the 'Dance of Life,' serving as a counterpoint to the hardships of plantation labor.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is an improvisation of the moment performed inside a circle called a lawonn.",
+     "A dancer enters the center to engage in a duel or dialogue with the makè drummer.",
+     "The movement is characterized by undulating hip and belly movements, reflecting its status as a fertility dance.",
+     "Watch for Belly undulation."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (L-M5sguFcTc)",
+     "Captions name each signature move as it appears",
+     "Formation: Soloist in the center of a community circle (lawonn)."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The music relies on the ka (drum) family.",
+     "At least two boula drums play the basic 2-beat rhythm at a fast tempo, while one makè (markeur) soloist improvises.",
+     "Listen for the Boula (large drum), Makè (lead drum), Chacha (calabash shaker), Ti-bwa (wooden sticks).",
+     "The pulse is 2/4.",
+     "A driving, fast-paced 2-beat drum rhythm characterized by the deep, steady pulse of the boula and the sharp, conversational snapping of the makè, accompanied by gritty call-and-response vocals."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Message Ka — William Flessel",
+     "Waveform or rhythm-pattern graphic: Repetitive 2-beat foundation with syncopated improvisations on the weak times."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Traditionally performed outdoors in rural settings during léwôz or kout’tanbou gatherings.",
+     "The setting is defined by the lawonn (the circle of spectators and participants).",
+     "While historical costumes were the everyday clothes of agricultural workers, modern performances may feature traditional Creole dress or contemporary attire, depending on whether it is a participatory léwôz or a presentational stage performance."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key figures in the preservation and modernization of the rhythm include Marcel Lollia (known as Vélo), Gérard Lockel (who formalized 'gwoka modèn'), and William Flessel.",
+     "Traditional masters associated with the léwôz tradition include Antoine Sopta and François Mauléon (Carnot).",
+     "A faster, more intense version is known as Toumblak chire.",
+     "Toumblak is a primary rhythm of the Gwoka family."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Toumblak is sibling of Kaladja: Both deal with love themes, but Kaladja is slower (2-beat).",
+     "Toumblak is sibling of Lewoz: A 2-beat rhythm of war, contrasting with Toumblak's focus on fertility.",
+     "Toumblak is variant of Bèlè: Martinican cousin of the Gwoka tradition."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Enter the lawonn (circle) and establish eye contact with the makè drummer.",
+     "Initiate a 2-beat rhythmic step to match the boula drums.",
+     "Count it: 1-2, 1-2 (two beats a bar; practice pulse only).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover Toumblak, the vibrant heart of Guadeloupean Gwoka, where the drum must follow the dancer's every move in a celebration of love.",
+     "Sources: 4 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Find the 2-beat pulse",
+   "level": "Basics",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Find the 2-beat pulse.",
+      "Level: Basics. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A seasoned 'maître-ka' who emphasizes that the dance is 'instinct' and 'resistance.'"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Flexible torso with a focus on the center of gravity in the hips.",
+      "Used for balance and expressive gestures during the 'belly dance' undulations.",
+      "Undulating, sensual movements; frequently described as a belly dance."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Rhythm pattern: Repetitive 2-beat foundation with syncopated improvisations on the weak times..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Enter the lawonn (circle) and establish eye contact with the makè drummer.",
+      "Step 2: Initiate a 2-beat rhythmic step to match the boula drums.",
+      "Footwork from the sources: Improvisational steps that dictate the rhythm for the lead drummer.",
+      "Drill: Step-touch on the 1 and 2"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Execute undulating movements of the hips and torso (belly dance style).",
+      "Step 4: Perform improvisational gestures or footwork 'phrases' for the makè to mimic.",
+      "Drill: Isolating the hips in a circular motion"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Coordinating the chacha shake with the step"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid rigid posture; the dance requires 'instinct' and 'resilience' in movement."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on upper body undulations and arm gestures while seated. · For children: A 'follow the leader' game where the 'drummer' must clap whenever the 'dancer' jumps."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on upper body undulations and arm gestures while seated.",
+      "For children: A 'follow the leader' game where the 'drummer' must clap whenever the 'dancer' jumps."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Find the 2-beat pulse.",
+      "Toumblak is performed for joy, love, and fertility.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "The Undulation",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: The Undulation.",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A seasoned 'maître-ka' who emphasizes that the dance is 'instinct' and 'resistance.'"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Flexible torso with a focus on the center of gravity in the hips.",
+      "Used for balance and expressive gestures during the 'belly dance' undulations.",
+      "Undulating, sensual movements; frequently described as a belly dance."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Rhythm pattern: Repetitive 2-beat foundation with syncopated improvisations on the weak times..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Exit the circle to allow the next dancer to enter.",
+      "Drill: Vertical torso waves"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Belly undulation: Fluid, wave-like movements of the abdominal muscles and hips.",
+      "Drill: Combining hip circles with the 2-beat step"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Varying the speed of the undulation"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid rigid posture; the dance requires 'instinct' and 'resilience' in movement."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on upper body undulations and arm gestures while seated. · For children: A 'follow the leader' game where the 'drummer' must clap whenever the 'dancer' jumps."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on upper body undulations and arm gestures while seated.",
+      "For children: A 'follow the leader' game where the 'drummer' must clap whenever the 'dancer' jumps."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Soloist in the center of a community circle (lawonn)."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: The Undulation.",
+      "Key figures in the preservation and modernization of the rhythm include Marcel Lollia (known as Vélo), Gérard Lockel (who formalized 'gwoka modèn'), and William Flessel.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "The Drummer Dialogue",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: The Drummer Dialogue.",
+      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A seasoned 'maître-ka' who emphasizes that the dance is 'instinct' and 'resistance.'"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Flexible torso with a focus on the center of gravity in the hips.",
+      "Used for balance and expressive gestures during the 'belly dance' undulations.",
+      "Undulating, sensual movements; frequently described as a belly dance."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Rhythm pattern: Repetitive 2-beat foundation with syncopated improvisations on the weak times..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Perform improvisational gestures or footwork 'phrases' for the makè to mimic.",
+      "Step 2: Exit the circle to allow the next dancer to enter.",
+      "Drill: Improvising a 4-count 'phrase' for a partner to clap back"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Belly undulation: Fluid, wave-like movements of the abdominal muscles and hips.",
+      "Drill: Executing a 'break' or stop that the drummer must catch"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Sustaining energy in a high-tempo Toumblak chire"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid rigid posture; the dance requires 'instinct' and 'resilience' in movement."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on upper body undulations and arm gestures while seated. · For children: A 'follow the leader' game where the 'drummer' must clap whenever the 'dancer' jumps."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on upper body undulations and arm gestures while seated.",
+      "For children: A 'follow the leader' game where the 'drummer' must clap whenever the 'dancer' jumps."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Soloist in the center of a community circle (lawonn)."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: The Drummer Dialogue.",
+      "Toumblak is a primary rhythm of the Gwoka family.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "2/4",
+  "rhythm_pattern": "Repetitive 2-beat foundation with syncopated improvisations on the weak times.",
+  "instruments": [
+   "Boula (large drum)",
+   "Makè (lead drum)",
+   "Chacha (calabash shaker)",
+   "Ti-bwa (wooden sticks)"
+  ],
+  "vocal_style": "Responsorial (call and response), guttural, nasal, and rough.",
+  "musical_form": "Repetitive base with soloist improvisation.",
+  "mood": [
+   "joyful",
+   "festive",
+   "sensual",
+   "energetic"
+  ],
+  "sound_description": "A driving, fast-paced 2-beat drum rhythm characterized by the deep, steady pulse of the boula and the sharp, conversational snapping of the makè, accompanied by gritty call-and-response vocals.",
+  "listen_before_composing": [
+   "Message Ka — William Flessel"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Toumblak (Guadeloupe). Meter 2/4. Rhythm pattern: Repetitive 2-beat foundation with syncopated improvisations on the weak times.. Instruments: Boula (large drum), Makè (lead drum), Chacha (calabash shaker), Ti-bwa (wooden sticks). Vocal style: Responsorial (call and response), guttural, nasal, and rough.. Form: Repetitive base with soloist improvisation.. Mood: joyful, festive, sensual, energetic. It should sound like this: A driving, fast-paced 2-beat drum rhythm characterized by the deep, steady pulse of the boula and the sharp, conversational snapping of the makè, accompanied by gritty call-and-response vocals. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "L-M5sguFcTc",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Traditionally performed outdoors in rural settings during léwôz or kout’tanbou gatherings. The setting is defined by the lawonn (the circle of spectators and participants). While historical costumes were the everyday clothes of agricultural workers, modern performances may feature traditional Creole dress or contemporary attire, depending on whether it is a participatory léwôz or a presentational stage performance.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ABalafon_Jamie.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Balafon_Jamie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/80/Balafon_Jamie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Jamie Price / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABalafon_Jamie.jpg",
+    "description": "And more love."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "The lawonn circle",
+   "Goat skin tensioned with ropes",
+   "Undulating silhouettes against firelight or stage lights"
+  ],
+  "costume_notes": "Traditionally performed outdoors in rural settings during léwôz or kout’tanbou gatherings. The setting is defined by the lawonn (the circle of spectators and participants). While historical costumes were the everyday clothes of agricultural workers, modern performances may feature traditional Creole dress or contemporary attire, depending on whether it is a participatory léwôz or a presentational stage performance.",
+  "setting_notes": "Toumblak is performed for joy, love, and fertility. It is a staple of léwôz events, carnival, and cultural manifestations throughout the year. It represents resilience and the 'Dance of Life,' serving as a counterpoint to the hardships of plantation labor. It is also occasionally present in funeral rites, such as the 'véyé' (wake).",
+  "map": {
+   "country": "Guadeloupe",
+   "region": "Caribbean",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "383 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 383,
+  "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3",
+   "1-2-3-4-5-6-7-8",
+   "1 2 3 4",
+   "5-6-7-8",
+   "remate",
+   "step kick step kick",
+   "hop back",
+   "golpe",
+   "1 2 3 4 5 6",
+   "let's go",
+   "putar"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Gwo_ka",
+  "https://www.wikidata.org/wiki/Q2915789",
+  "https://fr.wikipedia.org/wiki/Gwoka",
+  "https://es.wikipedia.org/wiki/Gwoka"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "5d343a1e8d4bfca25152cc5cacfc1ff1a5b3909931a3518901586a24bad75a69",
+ "hero_checked": "pass"
+}

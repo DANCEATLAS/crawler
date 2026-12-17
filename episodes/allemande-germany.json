@@ -1,0 +1,830 @@
+{
+ "slug": "allemande-germany",
+ "name": "Allemande",
+ "pack_version": "e2",
+ "built_at": "2026-12-17T19:25:48Z",
+ "researched_at": "2026-12-17T17:03:20Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An authoritative historical dance reconstruction expert with a crisp, clear instructional voice.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Allemande",
+   "Almain",
+   "Alman",
+   "Allemanda",
+   "Alemanda"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Allemande",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Dance That Wandered Europe",
+     "This is Allemande. 16th to 18th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (iuWq7S6pFvQ)",
+     "Title card: Allemande · Germany · 16th to 18th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [],
+    "on_screen": [
+     "Map: Germany · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore",
+    "needs": [
+     "origins_and_history"
+    ]
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Today it is a revived tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore",
+    "needs": [
+     "occasions_and_meaning"
+    ]
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Watch for Grève, Tour d'Allemande."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (iuWq7S6pFvQ)",
+     "Captions name each signature move as it appears",
+     "Formation: Column of couples moving down the hall; linear processional path with 18th-century partner turns."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration",
+    "needs": [
+     "how_it_is_danced"
+    ]
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Listen for the Harpsichord, Lute, Viola da gamba, Baroque guitar.",
+     "The pulse is 4/4 at about 90 beats a minute.",
+     "A serious, smooth duple-meter instrumental sound beginning on an upbeat, characterized by intricate counterpoint, arpeggiated broken chords, and steady, flowing pulse without syncopation."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Allemande from the fourth French Suite — Jean Rondeau; The Queens Almaine — William Byrd",
+     "Waveform or rhythm-pattern graphic: One to three sixteenth-note upbeat leading into steady eighth-note walking motion"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "music_and_instruments"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "costume_and_setting",
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Names on screen as they are spoken"
+    ],
+    "music": "underscore",
+    "needs": [
+     "notable_figures",
+     "lineage"
+    ]
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Allemande is parent of Basse danse: Early 16th-century allemande steps developed out of courtly duple basse danse forms like the quadernaria.",
+     "Allemande is sibling of Courante: The allemande was traditionally paired with the faster, triple-meter courante in Baroque dance suites.",
+     "Allemande is child of Waltz: The late 18th-century triple-meter German dance called allemande contributed directly to the development of the waltz.",
+     "Allemande is influence of Contra dance: Forearm arm-turn mechanics from 18th-century allemande figures were absorbed into modern contra and square dance."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Step forward on the left foot (count 1)",
+     "Step forward on the right foot (count 2)",
+     "Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Trace how a quiet German procession became the cornerstone of Baroque court suites and American square dance turns.",
+     "Sources: 9 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the 4-count forward march with grève",
+   "level": "Basic Processional Step",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the 4-count forward march with grève.",
+      "Level: Basic Processional Step. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An authoritative historical dance reconstruction expert with a crisp, clear instructional voice."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, stately, and dignified court posture with unbending trunk.",
+      "Partners remain joined by hand throughout; 18th-century versions feature intricate arm interlaces and under-arm passes.",
+      "Stable torso with zero hip swaying or dramatic torso twisting."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: One to three sixteenth-note upbeat leading into steady eighth-note walking motion.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 62 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step forward on the left foot (count 1)",
+      "Step 2: Step forward on the right foot (count 2)",
+      "Footwork from the sources: Three smooth walking steps forward followed by a grève (lifting the free foot forward into the air).",
+      "Drill: Counted walking steps 1-2-3"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Step forward on the left foot (count 3)",
+      "Step 4: Lift the right leg forward into the air without hopping (grève) (count 4)",
+      "Drill: Single-leg balanced grève on count 4"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Continuous 8-count forward procession in pairs"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid heavy bouncing, aggressive jumping, loose frame, or dropping held hands during transitions."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated dancers tap feet forward on counts 1, 2, and 3, then gently raise the lower leg on count 4. · For children: 'Partner Tag March': Dancers form pairs down a line; on a bell signal, the trailing couple marches to the front using step-step-step-kick."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated dancers tap feet forward on counts 1, 2, and 3, then gently raise the lower leg on count 4.",
+      "For children: 'Partner Tag March': Dancers form pairs down a line; on a bell signal, the trailing couple marches to the front using step-step-step-kick."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 90 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the 4-count forward march with grève.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute held-hand partner turns",
+   "level": "Arm Interlaces",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute held-hand partner turns.",
+      "Level: Arm Interlaces. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An authoritative historical dance reconstruction expert with a crisp, clear instructional voice."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, stately, and dignified court posture with unbending trunk.",
+      "Partners remain joined by hand throughout; 18th-century versions feature intricate arm interlaces and under-arm passes.",
+      "Stable torso with zero hip swaying or dramatic torso twisting."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: One to three sixteenth-note upbeat leading into steady eighth-note walking motion.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 62 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Repeat beginning on the right foot (counts 5-8)",
+      "Drill: Forearm-to-forearm pivot turn"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Grève: Lifting the free leg forward into the air cleanly on the fourth count without a hop.",
+      "Tour d'Allemande: Partner turn executed while maintaining intertwined arms or forearms.",
+      "Drill: Under-arm pass while keeping hands joined"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid heavy bouncing, aggressive jumping, loose frame, or dropping held hands during transitions."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated dancers tap feet forward on counts 1, 2, and 3, then gently raise the lower leg on count 4. · For children: 'Partner Tag March': Dancers form pairs down a line; on a bell signal, the trailing couple marches to the front using step-step-step-kick."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated dancers tap feet forward on counts 1, 2, and 3, then gently raise the lower leg on count 4.",
+      "For children: 'Partner Tag March': Dancers form pairs down a line; on a bell signal, the trailing couple marches to the front using step-step-step-kick."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Column of couples moving down the hall; linear processional path with 18th-century partner turns."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 90 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute held-hand partner turns.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Add light hops to the processional steps",
+   "level": "Allemande Courante Variant",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Add light hops to the processional steps.",
+      "Level: Allemande Courante Variant. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An authoritative historical dance reconstruction expert with a crisp, clear instructional voice."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, stately, and dignified court posture with unbending trunk.",
+      "Partners remain joined by hand throughout; 18th-century versions feature intricate arm interlaces and under-arm passes.",
+      "Stable torso with zero hip swaying or dramatic torso twisting."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: One to three sixteenth-note upbeat leading into steady eighth-note walking motion.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 62 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Lift the right leg forward into the air without hopping (grève) (count 4)",
+      "Step 2: Repeat beginning on the right foot (counts 5-8)",
+      "Drill: Springing steps on counts 1-2-3"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Grève: Lifting the free leg forward into the air cleanly on the fourth count without a hop.",
+      "Tour d'Allemande: Partner turn executed while maintaining intertwined arms or forearms.",
+      "Drill: Hop with raised leg lift on count 4"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid heavy bouncing, aggressive jumping, loose frame, or dropping held hands during transitions."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated dancers tap feet forward on counts 1, 2, and 3, then gently raise the lower leg on count 4. · For children: 'Partner Tag March': Dancers form pairs down a line; on a bell signal, the trailing couple marches to the front using step-step-step-kick."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated dancers tap feet forward on counts 1, 2, and 3, then gently raise the lower leg on count 4.",
+      "For children: 'Partner Tag March': Dancers form pairs down a line; on a bell signal, the trailing couple marches to the front using step-step-step-kick."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Column of couples moving down the hall; linear processional path with 18th-century partner turns."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 90 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Add light hops to the processional steps.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 90,
+  "meter": "4/4",
+  "rhythm_pattern": "One to three sixteenth-note upbeat leading into steady eighth-note walking motion",
+  "instruments": [
+   "Harpsichord",
+   "Lute",
+   "Viola da gamba",
+   "Baroque guitar"
+  ],
+  "vocal_style": "Instrumental dance form; vocal variants exist as short German songs",
+  "musical_form": "Binary form (A-B) with repeated sections",
+  "mood": [
+   "Grave",
+   "Stately",
+   "Harmonious",
+   "Serene",
+   "Orderly"
+  ],
+  "sound_description": "A serious, smooth duple-meter instrumental sound beginning on an upbeat, characterized by intricate counterpoint, arpeggiated broken chords, and steady, flowing pulse without syncopation.",
+  "listen_before_composing": [
+   "Allemande from the fourth French Suite — Jean Rondeau",
+   "The Queens Almaine — William Byrd"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Allemande (Germany). Meter 4/4. Tempo about 90 bpm. Rhythm pattern: One to three sixteenth-note upbeat leading into steady eighth-note walking motion. Instruments: Harpsichord, Lute, Viola da gamba, Baroque guitar. Vocal style: Instrumental dance form; vocal variants exist as short German songs. Form: Binary form (A-B) with repeated sections. Mood: Grave, Stately, Harmonious, Serene, Orderly. It should sound like this: A serious, smooth duple-meter instrumental sound beginning on an upbeat, characterized by intricate counterpoint, arpeggiated broken chords, and steady, flowing pulse without syncopation. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 62
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 90
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "iuWq7S6pFvQ",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress: the sources do not describe the costume yet",
+   "dress_the_narrator": false,
+   "restricted_attire": false,
+   "from_sources": null,
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AGuillaume_Almanach.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Guillaume_Almanach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Guillaume_Almanach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "unbekannt, aber steht vielleicht im Buch / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGuillaume_Almanach.jpg",
+    "description": "Allemande."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Ornate 16th-century woodcut illustrations of dancers",
+   "Close-up of harpsichord keys striking an anacrusis",
+   "Overhead camera tracing linear column formations down a long gallery",
+   "Intertwined hands performing an arm turn"
+  ],
+  "costume_notes": null,
+  "setting_notes": null,
+  "map": {
+   "country": "Germany",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "48 tutorial(s) of the ballroom-partner family studied",
+  "videos_studied": 48,
+  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → full",
+   "repetitions per step: about 3"
+  ],
+  "cues": [
+   "side close side",
+   "slow slow quick quick",
+   "1 2 3",
+   "side step",
+   "side",
+   "1-2-3",
+   "side together side",
+   "triple step",
+   "heel heel ball ball flat",
+   "side together",
+   "gentlemen left lady right",
+   "step point step point"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "recap",
+   "music_practice"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "the origins & history section",
+  "the occasions & meaning section",
+  "the how-it-is-danced section",
+  "the music & instruments section",
+  "the costume & setting section",
+  "notable figures",
+  "lineage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Allemande",
+  "https://www.wikidata.org/wiki/Q214305",
+  "https://de.wikipedia.org/wiki/Allemande",
+  "https://es.wikipedia.org/wiki/Alemanda",
+  "https://fr.wikipedia.org/wiki/Allemande_(danse)",
+  "https://it.wikipedia.org/wiki/Allemanda",
+  "https://archive.org/details/choixdelivresan00olscgoog",
+  "https://archive.org/details/danceman219",
+  "https://archive.org/details/pianofortealbumc02bohm"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "7d3f75e448b907594f05385430f235cc8780a28ff0fff7152ef2ed60d33c9916",
+ "hero_checked": "pass"
+}

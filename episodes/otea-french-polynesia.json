@@ -2,7 +2,7 @@
  "slug": "otea-french-polynesia",
  "name": "Otea",
  "pack_version": "e2",
- "built_at": "2026-12-02T09:33:43Z",
+ "built_at": "2026-12-17T19:25:49Z",
  "researched_at": "2026-11-30T23:36:08Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -325,7 +325,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: moving upper body while doing hip movements"
+      "Teachers of this dance warn against: moving upper body while doing hip movements",
+      "Teachers of this dance warn against: letting one knee turn in or out during varu",
+      "Teachers of this dance warn against: not keeping knees bent"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -477,7 +479,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: moving upper body while doing hip movements"
+      "Teachers of this dance warn against: moving upper body while doing hip movements",
+      "Teachers of this dance warn against: letting one knee turn in or out during varu",
+      "Teachers of this dance warn against: not keeping knees bent"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -627,7 +631,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: moving upper body while doing hip movements"
+      "Teachers of this dance warn against: moving upper body while doing hip movements",
+      "Teachers of this dance warn against: letting one knee turn in or out during varu",
+      "Teachers of this dance warn against: not keeping knees bent"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -785,8 +791,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3-4-5",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -797,14 +803,24 @@
    "keep your upper body still",
    "move those hips",
    "there you go",
-   "you're doing great"
+   "you're doing great",
+   "bent knees",
+   "push push push",
+   "keep going",
+   "control your upper house",
+   "breathe",
+   "turn"
   ],
   "common_mistakes": [
-   "moving upper body while doing hip movements"
+   "moving upper body while doing hip movements",
+   "letting one knee turn in or out during varu",
+   "not keeping knees bent",
+   "failing to control the upper body"
   ],
   "segment_order": [
    "intro",
    "warmup",
+   "follow_along",
    "breakdown",
    "recap"
   ],
@@ -824,6 +840,21 @@
     "name": "Varu",
     "counts": "1-2-3-4-5",
     "description": "Figure eight hip motion"
+   },
+   {
+    "name": "'a'iri tamo",
+    "counts": "5-6-7-8",
+    "description": "Knee bending and hip movements with arms at hips or overhead."
+   },
+   {
+    "name": "pa'ucha",
+    "counts": "5-6-7-8",
+    "description": "Stepping out to the side with bent knees and hip movement."
+   },
+   {
+    "name": "varu",
+    "counts": "5-6-7-8",
+    "description": "Feet moving inward with hip figure-eight rotations."
    }
   ]
  },
@@ -841,6 +872,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "3a4647cb0e3ca0f639e915bc566dc8b587aaaed57ff596411022efb0cc0800fc",
+ "input_fingerprint": "8289676e1e6712408b213798af69c63753826bc9270d0f9d366f8288fd1315b5",
  "hero_checked": "pass"
 }

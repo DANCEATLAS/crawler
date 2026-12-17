@@ -1,0 +1,67 @@
+{
+ "youtube_id": "R3cV1KE_gAA",
+ "slug": "loulouvikos",
+ "dance": "Loulouvikos",
+ "kind": "performance",
+ "analysed_at": "2026-12-17T18:45:23Z",
+ "url": "https://www.youtube.com/watch?v=R3cV1KE_gAA",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "stage performance in a theater with painted set pieces",
+  "dancers": "group of children; boys in white trousers and vests dancing, girls in traditional dresses standing in a line watching",
+  "formation_and_space": "a line of boys holding shoulders/arms who form a circle and squat together",
+  "posture": "upright torso when standing, bending knees into deep squats",
+  "footwork": "stepping side to side, grapevines, and springing motions while in circular movement; precise footwork occluded by distance and camera angle",
+  "arms_and_hands": "arms extended and held across neighbors' shoulders in a line or circle",
+  "hips_and_torso": "torso upright, bending at knees for deep squatting drops",
+  "partnering": "group hold by shoulders/arms",
+  "levels_jumps_turns": "standing and deep squatting levels, circular turning",
+  "costume_and_props": "boys wear white trousers, white shirts with wide sleeves, dark vests, and headwear; girls wear traditional long skirts, aprons, blouses, and head coverings",
+  "cannot_infer": "exact weight transfers and intricate footwork details due to wide camera angle and resolution",
+  "music_heard": {
+   "instruments": [
+    "accordion",
+    "clarinet",
+    "percussion"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 27,
+    "end_s": 32,
+    "what": "the line of boys closes into a circle and all drop down into deep squats while maintaining their shoulder hold"
+   },
+   {
+    "start_s": 39,
+    "end_s": 44,
+    "what": "dancers in deep squat position shuffle or step in a circle before rising back up"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-17T18:57:21Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Children performing the Loulouvikos dance with traditional squats and shoulder holds.",
+    "why": "The video features the characteristic circular formation, shoulder holds, and deep squats associated with the traditional Megara carnival dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

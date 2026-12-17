@@ -289,40 +289,83 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 14,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "cioN5BKF5gQ",
+   "url": "https://www.youtube.com/watch?v=cioN5BKF5gQ",
+   "analysed_on": "2026-12-17",
+   "observation": {
+    "setting": "indoor studio with wooden floor and black curtain backdrop",
+    "dancers": "five women",
+    "formation_and_space": "a line that shifts into a circle and back to a line",
+    "posture": "upright torso, knees slightly bent, weight shifts between feet",
+    "footwork": "rhythmic stepping, side-to-side, and turning; precise footwork is obscured by the long skirts",
+    "arms_and_hands": "arms are held at chest or shoulder height, hands move in rhythmic gestures, sometimes clapping",
+    "hips_and_torso": "gentle swaying and rhythmic movement of the torso",
+    "partnering": "none",
+    "levels_jumps_turns": "mostly at one level, with some turning and slight bending of the knees",
+    "costume_and_props": "traditional Mising attire: colorful blouses, patterned skirts, and beaded necklaces; some dancers wear wrist ornaments",
+    "cannot_infer": "the long skirts obscure the precise footwork and weight transfer; the fast tempo and camera movements make it difficult to see every detail of the hand gestures",
+    "music_heard": {
+     "instruments": [
+      "percussion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 6,
+      "end_s": 12,
+      "what": "dancers in a line clapping in unison while swaying"
+     },
+     {
+      "start_s": 22,
+      "end_s": 26,
+      "what": "dancers bend forward while moving arms in a rhythmic, sweeping motion"
+     },
+     {
+      "start_s": 121,
+      "end_s": 128,
+      "what": "dancers form a circle, holding hands up and moving in a rhythmic, circular pattern"
+     },
+     {
+      "start_s": 152,
+      "end_s": 157,
+      "what": "dancers in a circle, raising and lowering arms in a synchronized, wave-like motion"
+     },
+     {
+      "start_s": 206,
+      "end_s": 212,
+      "what": "dancers in a circle, moving arms in a rhythmic, inward-outward motion"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -332,6 +375,6 @@
   "polished": false,
   "file": "episodes/gumrag.json"
  },
- "fingerprint": "9dd1756f005ea321",
- "updated": "2026-12-15"
+ "fingerprint": "4a7b2b9ab0b4f2ff",
+ "updated": "2026-12-17"
 }

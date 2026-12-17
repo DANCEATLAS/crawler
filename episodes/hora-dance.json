@@ -2,7 +2,7 @@
  "slug": "hora-dance",
  "name": "Hora (dance)",
  "pack_version": "e2",
- "built_at": "2026-12-08T23:40:51Z",
+ "built_at": "2026-12-17T19:25:48Z",
  "researched_at": "2026-12-02T03:16:55Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -321,7 +321,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid breaking grip in fast lines or pulling down on neighbors' shoulders.",
-      "Teachers of this dance warn against: mixing up the irregular beats and directional changes"
+      "Teachers of this dance warn against: mixing up the irregular beats and directional changes",
+      "Teachers of this dance warn against: nu încrucișați picioarele",
+      "Teachers of this dance warn against: nu încrucișați brațele"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -468,7 +470,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid breaking grip in fast lines or pulling down on neighbors' shoulders.",
-      "Teachers of this dance warn against: mixing up the irregular beats and directional changes"
+      "Teachers of this dance warn against: mixing up the irregular beats and directional changes",
+      "Teachers of this dance warn against: nu încrucișați picioarele",
+      "Teachers of this dance warn against: nu încrucișați brațele"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -616,7 +620,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid breaking grip in fast lines or pulling down on neighbors' shoulders.",
-      "Teachers of this dance warn against: mixing up the irregular beats and directional changes"
+      "Teachers of this dance warn against: mixing up the irregular beats and directional changes",
+      "Teachers of this dance warn against: nu încrucișați picioarele",
+      "Teachers of this dance warn against: nu încrucișați brațele"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -831,24 +837,31 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3-4 and-5-6-7-8-9-10-11-12",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, back",
+   "views used by most teachers: back, front",
    "tempo progression: slow → full"
   ],
   "cues": [
    "one two three four and",
    "five six seven eight",
-   "nine ten eleven twelve"
+   "nine ten eleven twelve",
+   "stngul dreptul stngul apropii",
+   "dm drumul la brae",
+   "ridicai genunchii",
+   "alergm"
   ],
   "common_mistakes": [
-   "mixing up the irregular beats and directional changes"
+   "mixing up the irregular beats and directional changes",
+   "nu încrucișați picioarele",
+   "nu încrucișați brațele"
   ],
   "segment_order": [
    "intro",
+   "warmup",
    "breakdown",
    "slow_practice",
    "music_practice",
@@ -869,6 +882,11 @@
     "name": "Gankino Horo / Biala Roza third set",
     "counts": "9-10-11-12",
     "description": "Mirror image of the previous four steps in the opposite direction"
+   },
+   {
+    "name": "Pasul de bază",
+    "counts": "1-2-3-4",
+    "description": "Stângul, dreptul, stângul, apropii"
    }
   ]
  },
@@ -885,6 +903,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "635f7de264eeb0cfe20939013f3f8a3d9dbb837b6665de36d8ad3fdb4bbb124d",
+ "input_fingerprint": "9250ae250bf909924f09b802035104325a9b03361e3cadf0d952e4bfc53b033e",
  "hero_checked": "pass"
 }

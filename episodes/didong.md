@@ -1,6 +1,6 @@
 # Didong — episode pack
 
-*Status: draft · built 2026-12-16 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; the origins & history section; signature moves; the costume & setting section; lineage; two or more connections; what to avoid / common mistakes
 
@@ -72,7 +72,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Sitting cross-legged while maintaining rhythmic upper body movement.
 NARRATION: Standing while stomping feet to a rhythmic count.
-NARRATION: Count it: 1-2-3-4.
+NARRATION: Count it: the teacher does not use a formal counting scheme, instead r.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -100,7 +100,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4.
+NARRATION: Count: the teacher does not use a formal counting scheme, instead r.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -113,14 +113,14 @@ NARRATION: Step 2: Standing while stomping feet to a rhythmic count.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, instead r · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Clapping hands in various patterns to accompany vocal poetry.
 NARRATION: Step 4: Striking percussion objects such as drums, pillows, or pots.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, instead r · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -136,7 +136,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: the teacher does not use a formal counting scheme, instead r.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -166,7 +166,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4.
+NARRATION: Count: the teacher does not use a formal counting scheme, instead r.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -179,14 +179,14 @@ NARRATION: Step 2: Standing while stomping feet to a rhythmic count.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, instead r · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Clapping hands in various patterns to accompany vocal poetry.
 NARRATION: Step 4: Striking percussion objects such as drums, pillows, or pots.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, instead r · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -202,7 +202,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: the teacher does not use a formal counting scheme, instead r.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Group performance, usually fifteen men.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -232,7 +232,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4.
+NARRATION: Count: the teacher does not use a formal counting scheme, instead r.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -245,12 +245,12 @@ NARRATION: Step 2: Striking percussion objects such as drums, pillows, or pots.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, instead r · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, instead r · repetitions: 3
 NEEDS: signature moves
 
 ### 6. Put it together (120 s) · `combine`
@@ -267,7 +267,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: the teacher does not use a formal counting scheme, instead r.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Group performance, usually fifteen men.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -304,8 +304,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3-4
+Counting: the teacher does not use a formal counting scheme, instead r
 Demonstration: views used by most teachers: front; tempo progression: full
-Cues: satu; dua; tiga; empat; kamu juga ikuti seperti ini; duduknya kaki seperti ini; seperti ini caranya tepukan tangannya; kamu tetap seperti itu tepukannya
+Cues: kamu juga ikuti seperti ini; duduknya kaki seperti ini; seperti ini caranya tepukan tangannya; kamu tetap seperti itu tepukannya; satu; dua; tiga; empat
 
 Sources (2): https://en.wikipedia.org/wiki/Didong; https://www.wikidata.org/wiki/Q761112

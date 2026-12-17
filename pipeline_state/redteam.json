@@ -389,9 +389,54 @@
      "on": "2026-12-16"
     }
    ]
+  },
+  {
+   "id": "R27",
+   "what": "A tactile-to-kinetic translation library for non-auditory beat perception.",
+   "why": "A deaf learner cannot hear the music; without haptic patterns or visual pulses, they cannot synchronize movement to the rhythm, rendering the dance lesson impossible.",
+   "fill": "A mapping of musical BPM to haptic vibration patterns or high-contrast screen-edge strobe rhythms.",
+   "count": "1729 rhythm-visual mappings.",
+   "named_by": [
+    {
+     "chair": "deaf_learner",
+     "part": "ground",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "R28",
+   "what": "Visual-spatial syntax for 'rhythm' in sign language.",
+   "why": "Dance concepts like 'syncopation' or 'swing' lack standardized sign representations, causing a disconnect between the mentor's instructional language and the physical execution of the dance.",
+   "fill": "A lexicon of movement-specific signs for musical time and dynamic quality.",
+   "count": "500 standardized movement signs.",
+   "named_by": [
+    {
+     "chair": "deaf_learner",
+     "part": "ground",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "R29",
+   "what": "Standardized non-auditory alert protocols for session state changes.",
+   "why": "The mentor fails if it relies on audio 'beeps' or vocal commands to signal a pause, start, or error, which are invisible and inaudible to a deaf learner.",
+   "fill": "A protocol defining standardized peripheral visual flashes or screen-overlay icons for system status.",
+   "count": "12 universal visual status icons.",
+   "named_by": [
+    {
+     "chair": "deaf_learner",
+     "part": "ground",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-17"
+    }
+   ]
   }
  ],
- "last_id": 26,
+ "last_id": 29,
  "chairs_named_as_missing": [
   {
    "by": "parent_of_a_small_child",
@@ -446,6 +491,12 @@
    "model": "gemini-3.1-flash-lite",
    "on": "2026-12-16",
    "who": "A physical therapist specialized in wheelchair mobility and adaptive sports."
+  },
+  {
+   "by": "deaf_learner",
+   "model": "gemini-3.1-flash-lite",
+   "on": "2026-12-17",
+   "who": "A teacher of the deaf who specializes in kinesthetic learning through vibration and visual stimulus."
   }
  ],
  "said_to_be_wrong": [
@@ -456,12 +507,13 @@
    "says": "The existing list fails to distinguish between 'beginner' and 'geriatric beginner'; a seventy-year-old's 'beginner' is not the same as a thirty-year-old's."
   }
  ],
- "turn": 5,
+ "turn": 6,
  "sat": {
   "parent_of_a_small_child": 1,
   "kindergarten_teacher": 1,
   "physiotherapist": 1,
   "older_beginner": 1,
-  "wheelchair_dancer": 1
+  "wheelchair_dancer": 1,
+  "deaf_learner": 1
  }
 }

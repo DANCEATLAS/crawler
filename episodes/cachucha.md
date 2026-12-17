@@ -1,6 +1,6 @@
 # Cachucha — episode pack
 
-*Status: draft · built 2026-12-16 · judge 9.7 · 15/15 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 9.7 · 15/15 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); the costume & setting section; what to avoid / common mistakes
 
@@ -326,9 +326,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 67 tutorial(s) of the classical-court family studied · videos studied: 67
+Source: 76 tutorial(s) of the classical-court family studied · videos studied: 76
 Counting: 1-2-3, 2-2-3 (three counts a bar)
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: shoulders down; sindhet; one two; neutralize your pelvis; shoulders are dropped; squeeze your abs; keep your eyes locked; 1 2 3 4; boure; pas coup; c'est ici qu'on se spare; push over the shoe
+Cues: one two; sindhet; shoulders down; 1; 2; 3; 4; 5; 6; left foot forward; left foot back; bend both of your knees
 
 Sources (9): https://en.wikipedia.org/wiki/Cachucha; https://www.wikidata.org/wiki/Q612561; https://es.wikipedia.org/wiki/Cachucha_(danza); https://fr.wikipedia.org/wiki/Cachucha; https://pt.wikipedia.org/wiki/Cachucha; https://de.wikipedia.org/wiki/Cachucha; https://archive.org/details/danceman123; https://archive.org/details/hartley00590996

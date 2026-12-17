@@ -1,6 +1,6 @@
 # Winterguard — episode pack
 
-*Status: draft · built 2026-12-14 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
 
@@ -81,7 +81,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Standard spin posture set in parallel or turned-out position
 NARRATION: Right-handed drop-spin using the equipment neck or pole axis
-NARRATION: Count it: 1-2-3-4.
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -110,7 +110,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4. The meter is Flexible (4/4, 3/4, or mixed meters depending on soundtrack).
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is Flexible (4/4, 3/4, or mixed meters depending on soundtrack).
 NARRATION: Rhythm pattern: Determined by competitive soundtrack selection; transitions seamlessly between rhythmic accentuation for tosses and fluid phrasing for dance movement..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -126,7 +126,7 @@ NARRATION: Drill: Stand in parallel position and practise flag grip at tape mark
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Prep dip and release toss into single or multiple aerial rotations
@@ -134,7 +134,7 @@ NARRATION: Step 4: Catch in drop-spin or split-hand position catching equipment 
 NARRATION: Drill: Execute 16 consecutive right-handed drop-spins on steady 4/4 counts.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -153,7 +153,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Performers execute seated flag flourishes, hand drop-spins, and rhythmic arm sweeps using lightweight short-pole flags while remaining comfortably seated in a sturdy chair. · For children: Spin & Catch Freeze Game: Children form a safe circle with soft lightweight mini-flags, performing synchronized drop-spins to music and freezing in a dance pose when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -184,7 +184,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4. The meter is Flexible (4/4, 3/4, or mixed meters depending on soundtrack).
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is Flexible (4/4, 3/4, or mixed meters depending on soundtrack).
 NARRATION: Rhythm pattern: Determined by competitive soundtrack selection; transitions seamlessly between rhythmic accentuation for tosses and fluid phrasing for dance movement..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -198,7 +198,7 @@ NARRATION: Drill: Hold rifle at neck and swivel in solid prep stance.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Drop-spin: Continuous vertical equipment rotation initiated by hand toggling at the axis of the flag pole or rifle neck.
@@ -207,7 +207,7 @@ NARRATION: Drill: Execute a dip-and-release single toss, catching cleanly at nec
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -226,7 +226,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Performers execute seated flag flourishes, hand drop-spins, and rhythmic arm sweeps using lightweight short-pole flags while remaining comfortably seated in a sturdy chair. · For children: Spin & Catch Freeze Game: Children form a safe circle with soft lightweight mini-flags, performing synchronized drop-spins to music and freezing in a dance pose when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Indoor gym floor staging delimited by boundary lines; dynamic drill patterns move performers fluidly across vinyl floor tarps.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -257,7 +257,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4. The meter is Flexible (4/4, 3/4, or mixed meters depending on soundtrack).
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is Flexible (4/4, 3/4, or mixed meters depending on soundtrack).
 NARRATION: Rhythm pattern: Determined by competitive soundtrack selection; transitions seamlessly between rhythmic accentuation for tosses and fluid phrasing for dance movement..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -272,7 +272,7 @@ NARRATION: Drill: Spin sabre by the hilt into a double loft toss.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Sabre Blade Catch: Snatching a rotating metal or plastic sabre from mid-air directly by its taped blade.
@@ -280,7 +280,7 @@ NARRATION: Drill: Execute a floor roll during the apex of the sabre flight.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -299,7 +299,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Performers execute seated flag flourishes, hand drop-spins, and rhythmic arm sweeps using lightweight short-pole flags while remaining comfortably seated in a sturdy chair. · For children: Spin & Catch Freeze Game: Children form a safe circle with soft lightweight mini-flags, performing synchronized drop-spins to music and freezing in a dance pose when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Indoor gym floor staging delimited by boundary lines; dynamic drill patterns move performers fluidly across vinyl floor tarps.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -336,8 +336,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 1-2-3-4
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, back, side; tempo progression: full
 Cues: pencil turn on my right foot; hold the coup; starfish jump; throw down
 

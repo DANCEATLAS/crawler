@@ -1,0 +1,72 @@
+{
+ "youtube_id": "UKVEUWL6rWA",
+ "slug": "trata",
+ "dance": "Trata",
+ "kind": "performance",
+ "analysed_at": "2026-12-17T18:45:38Z",
+ "url": "https://www.youtube.com/watch?v=UKVEUWL6rWA",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor stone-paved square under trees at a daytime festival or gathering with a large crowd",
+  "dancers": "large mixed group of men and women, adults and youth, forming a line and a circle",
+  "formation_and_space": "open circle or curved line of dancers holding hands, moving counter-clockwise",
+  "posture": "upright torso for group dancers; leader bends deeply, kneels, and leans backward",
+  "footwork": "side-step and cross-step travelling along the circle; leader performs low kneeling, lunges, and floor drops",
+  "arms_and_hands": "held in shoulder-height or side-extended hand-hold with neighbors; leader uses free arm or holds hand of neighbor while dropping low",
+  "hips_and_torso": "minimal hip movement; dramatic torso bends, leaning, and kneeling by the dance leader",
+  "partnering": "hand-in-hand hold in a circle, no closed couple contact",
+  "levels_jumps_turns": "frequent level changes from upright standing to deep kneeling, dropping to knees, leaning back on knees, and rising back up",
+  "costume_and_props": "casual modern summer clothing: t-shirts, shirts, jeans, shorts, skirts",
+  "cannot_infer": "exact foot placement details obscured by low camera angles and shadows on stone pavement",
+  "music_heard": {
+   "instruments": [
+    "clarinet",
+    "percussion",
+    "accordion or synthesizer"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 42,
+    "end_s": 60,
+    "what": "leader drops to both knees and leans backward close to the ground while holding hands with the line"
+   },
+   {
+    "start_s": 111,
+    "end_s": 121,
+    "what": "leader slides and drops to one knee with leg extended, sweeping low to the ground"
+   },
+   {
+    "start_s": 249,
+    "end_s": 257,
+    "what": "leader drops onto knees and performs a backward lean close to the stone floor supported by the line"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-17T18:57:25Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Traditional Trata dance performed in a circle at a festival in Ikaria.",
+    "why": "The video shows the Trata dance as performed in the Aegean Islands, which the library description explicitly identifies as a regional variant of the dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

@@ -1,6 +1,6 @@
 # Polka — episode pack
 
-*Status: complete · built 2026-12-16 · judge 9.65 · 6/7 claims verified · narration assembled from the profile*
+*Status: complete · built 2026-12-17 · judge 9.65 · 6/7 claims verified · narration assembled from the profile*
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic cultural historian who isn't afraid to break a sweat demonstrating the 'Schnellpolka'.
@@ -143,6 +143,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid large, sweeping steps; the polka requires compact, precise footwork to maintain speed and avoid colliding with other couples.
+NARRATION: Teachers of this dance warn against: zigzagging instead of staying in a straight line
+NARRATION: Teachers of this dance warn against: blurring the lines of which triple has the turn
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the 'step-close-step' using only the feet while seated, tapping toes to the 2/4 rhythm. · For children: The 'White Horse' game: children dance the polka step in a circle, and when the music stops, they must 'freeze' like a statue of a horse.
 MUSIC: silence
@@ -218,6 +220,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid large, sweeping steps; the polka requires compact, precise footwork to maintain speed and avoid colliding with other couples.
+NARRATION: Teachers of this dance warn against: zigzagging instead of staying in a straight line
+NARRATION: Teachers of this dance warn against: blurring the lines of which triple has the turn
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the 'step-close-step' using only the feet while seated, tapping toes to the 2/4 rhythm. · For children: The 'White Horse' game: children dance the polka step in a circle, and when the music stops, they must 'freeze' like a statue of a horse.
 MUSIC: silence
@@ -291,6 +295,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid large, sweeping steps; the polka requires compact, precise footwork to maintain speed and avoid colliding with other couples.
+NARRATION: Teachers of this dance warn against: zigzagging instead of staying in a straight line
+NARRATION: Teachers of this dance warn against: blurring the lines of which triple has the turn
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the 'step-close-step' using only the feet while seated, tapping toes to the 2/4 rhythm. · For children: The 'White Horse' game: children dance the polka step in a circle, and when the music stops, they must 'freeze' like a statue of a horse.
 MUSIC: silence
@@ -336,9 +342,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3
-Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: right foot left foot right foot; 1 2 3
+Demonstration: views used by most teachers: front, side; tempo progression: slow → full
+Cues: right foot left foot right foot; 1 2 3; triple step; start and finish; yes and no
+Common mistakes the studied teachers name: zigzagging instead of staying in a straight line; blurring the lines of which triple has the turn
 
 Sources (8): https://en.wikipedia.org/wiki/Polka; https://www.wikidata.org/wiki/Q153071; https://es.wikipedia.org/wiki/Polca; https://fr.wikipedia.org/wiki/Polka_(danse); https://pt.wikipedia.org/wiki/Polca; https://de.wikipedia.org/wiki/Polka; https://archive.org/details/danceman235; https://archive.org/details/concertinahowtop00devi

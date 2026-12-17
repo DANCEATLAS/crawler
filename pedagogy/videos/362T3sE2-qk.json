@@ -5,37 +5,53 @@
  "title": "Tsonga dance tutorial | Xibelani | SA YouTuber",
  "channel": "Phindile Mathebula",
  "viewer_ratio": 3.0,
- "analysed_at": "2026-11-07T17:42:48Z",
+ "analysed_at": "2026-12-17T18:31:46Z",
  "url": "https://www.youtube.com/watch?v=362T3sE2-qk",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
  "status": "ok",
  "extraction": {
-  "teacher_style": "The teacher is encouraging and conversational, blending theoretical explanation with practical demonstration. She breaks down movements step by step and checks for common posture mistakes.",
+  "teacher_style": "The instructor guides viewers step-by-step through breaking down the Tsonga Xibelani dance, first demonstrating movement mechanics without the traditional skirt before putting it on to practice. She combines verbal explanation with repetition and multiple viewing angles to ensure beginners can follow along easily.",
   "language": "English",
   "level": "beginner",
   "lesson_structure": [
    {
-    "t": "0:00",
+    "t": "0:20",
     "segment": "intro",
-    "note": "Welcome and intro to the Xibelani tutorial"
+    "note": "Welcome and overview of the Xibelani tutorial"
    },
    {
     "t": "2:29",
-    "segment": "context",
-    "note": "Discussion on comfortable shoes and posture"
+    "segment": "breakdown",
+    "note": "Explanation of footwear, standing balance, and upper body control"
    },
    {
     "t": "5:47",
     "segment": "breakdown",
-    "note": "Demonstrating the hip movement with different angles"
+    "note": "Demonstration with the Xibelani skirt from front, side, and back angles"
+   },
+   {
+    "t": "6:42",
+    "segment": "breakdown",
+    "note": "Adding hand movements combined with waist shaking"
    }
   ],
   "counting_scheme": "1-2-3-4",
   "cues": [
-   "make sure that you are wearing comfortable shoes",
-   "stand properly",
-   "don't do that"
+   "make sure that you are standing properly",
+   "don't do that",
+   "one two three four"
   ],
-  "metaphors": [],
+  "metaphors": [
+   "like you're boxing or trying to fight someone"
+  ],
   "demonstration": {
    "angles": [
     "front",
@@ -49,181 +65,73 @@
    "repetitions_per_step": 4
   },
   "common_mistakes": [
-   "moving shoulders or upper body instead of keeping it still",
-   "boxing or trying to fight someone with arms"
+   "moving shoulders or upper body like boxing or trying to fight someone"
   ],
   "safety": [
-   "make sure that you have comfortable shoes before you start this stuff, especially if you're still trying to learn, because you don't want to incur some injuries"
+   "make sure that you are wearing comfortable shoes",
+   "you don't want to incur some injuries on your feet"
   ],
   "steps_taught": [
    {
-    "name": "Hand action",
+    "name": "Basic Waist Shaking",
     "counts": "1-2-3-4",
-    "description": "feet planted; one arm moves in a circular motion, then the other",
-    "t": "06:56"
-   },
-   {
-    "name": "Combined basic and hand action",
-    "counts": "1-2-3-4",
-    "description": "feet planted, knees slightly bent; arms move in a circular motion while hips shake",
-    "t": "07:18"
+    "description": "Rapid rhythmic shaking of the lower body/waist while keeping the upper body still."
    }
   ],
   "absorbability": {
    "what_works": [
-    "breaking down the upper and lower body separation clearly",
-    "showing multiple angles (front, side, back)"
+    "breaking down the movement without the skirt first",
+    "demonstrating from multiple angles",
+    "clear focus on isolating the lower body from the upper body"
    ],
    "what_hinders": [
-    "long conversational intros before getting into the movement"
+    "long conversational intro before dancing starts"
    ]
   },
   "quotes": [
    {
-    "t": "2:30",
-    "text": "You need to make sure that you are wearing comfortable shoes."
+    "t": "0:26",
+    "text": "What I'm going to do is to first demonstrate to you guys how to do it."
    },
    {
-    "t": "3:30",
-    "text": "With Xibelani you dance with your waist, you dance with your lower body."
+    "t": "3:32",
+    "text": "With Xibelani you dance with your waist. You dance with your lower body."
    },
    {
-    "t": "3:53",
-    "text": "You need to make sure that your upper body is not moving."
-   },
-   {
-    "t": "4:28",
-    "text": "You can start off with this position."
-   },
-   {
-    "t": "5:47",
-    "text": "So now that we have the Xibelani on, let us try and see what I'm saying makes sense."
+    "t": "5:49",
+    "text": "Let us try and see what I'm saying makes sense."
    }
   ],
-  "steps_first_study": [
+  "evidence_segments": [
    {
-    "name": "Xibelani waist shaking",
-    "counts": "1-2-3-4",
-    "description": "Isolating movement in the lower body/waist while keeping the upper body still."
+    "start_s": 2,
+    "end_s": 6,
+    "topic": "teaching",
+    "observation": "Instructor stands in front of a pink curtain, speaking to the camera and gesturing with hands.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "exact foot positioning",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 302,
+    "end_s": 313,
+    "topic": "movement",
+    "observation": "Instructor stands with feet shoulder-width apart, knees slightly bent, demonstrating stance.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "exact weight distribution",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 427,
+    "end_s": 435,
+    "topic": "movement",
+    "observation": "Instructor crosses arms over her chest to restrict upper body movement while practicing waist isolation.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "exact muscle tension",
+    "verification": "model_candidate"
    }
-  ]
+  ],
+  "distinctive_method": "Practicing the movement first without the traditional voluminous skirt to isolate lower body isolation before adding the skirt for visual feedback."
  },
- "steps_study": {
-  "version": 3,
-  "asked_at": "2026-11-30T03:43:04Z",
-  "window": {
-   "start_s": 327,
-   "end_s": 807,
-   "resolution": "low"
-  },
-  "human_verified": false,
-  "readings": [
-   {
-    "teaches_steps": true,
-    "counts_aloud": true,
-    "counting": "1-2-3-4",
-    "steps": [
-     {
-      "t": "5:58",
-      "name": "Basic Xibelani",
-      "counts": "1-2-3-4",
-      "feet": "weight on both feet in place",
-      "body": "arms crossed over chest, waist is shaking side-to-side"
-     },
-     {
-      "t": "6:56",
-      "name": "Hand action",
-      "counts": "1-2-3-4",
-      "feet": "weight on both feet in place",
-      "body": "one arm in front moving across face and shoulder, then back down"
-     },
-     {
-      "t": "7:18",
-      "name": "Xibelani with hand action",
-      "counts": "1-2-3-4",
-      "feet": "weight on both feet in place",
-      "body": "waist shaking combined with arm moving across face"
-     },
-     {
-      "t": "9:02",
-      "name": "Gutheguta",
-      "counts": "1-2-3-4-5",
-      "feet": "stepping and lifting one foot alternately",
-      "body": "arms open wide, chest popping up with each step"
-     },
-     {
-      "t": "9:39",
-      "name": "Gutheguta with hip pop",
-      "counts": "1-2-3-4",
-      "feet": "stepping and lifting one foot alternately",
-      "body": "arms open wide, chest popping and hips accentuating each step sideways"
-     }
-    ],
-    "pattern": "The basic Xibelani shake is combined with arm movements and then integrated into Gutheguta steps, repeating counts of 1-4.",
-    "cannot_tell": "none",
-    "model": "gemini-3.5-flash-lite"
-   },
-   {
-    "teaches_steps": true,
-    "counts_aloud": true,
-    "counting": "1-2-3-4",
-    "steps": [
-     {
-      "t": "05:31",
-      "name": "Xibelani basic",
-      "counts": "1-2-3-4",
-      "feet": "feet planted, knees slightly bent",
-      "body": "arms crossed, hips shaking side to side"
-     },
-     {
-      "t": "06:56",
-      "name": "Hand action",
-      "counts": "1-2-3-4",
-      "feet": "feet planted",
-      "body": "one arm moves in a circular motion, then the other"
-     },
-     {
-      "t": "07:18",
-      "name": "Combined basic and hand action",
-      "counts": "1-2-3-4",
-      "feet": "feet planted, knees slightly bent",
-      "body": "arms move in a circular motion while hips shake"
-     },
-     {
-      "t": "09:01",
-      "name": "Gugle-guguta",
-      "counts": "1-2-3-4-5",
-      "feet": "step and lift knee",
-      "body": "chest pops forward with each step"
-     },
-     {
-      "t": "10:31",
-      "name": "Beyonce booty hop",
-      "counts": "1-2-3-4",
-      "feet": "feet planted, knees bent",
-      "body": "hips move in a circular motion"
-     }
-    ],
-    "pattern": "The steps are performed in a 4-count rhythm and repeated.",
-    "cannot_tell": "The exact speed of the music is not clear.",
-    "model": "gemini-3.1-flash-lite"
-   }
-  ],
-  "status": "ok",
-  "likeness": 0.4,
-  "agree": "same_moments"
- },
- "identity": {
-  "version": 2,
-  "asked_at": "2026-12-01T00:41:06Z",
-  "readings": [
-   {
-    "verdict": "this_dance",
-    "shows": "A tutorial teaching the traditional Xibelani hip-shaking technique.",
-    "why": "The video provides step-by-step instruction on the specific waist-shaking movements and posture required for the traditional Tsonga Xibelani dance.",
-    "model": "gemini-3.1-flash-lite"
-   }
-  ],
-  "verdict": "this_dance"
- }
+ "attempts": 2
 }

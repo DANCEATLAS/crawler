@@ -101,6 +101,19 @@
    "checked_at": "2026-11-04T19:08:38Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "de68emTAdgI",
+    "title": "Danza de la pluma, (reseña, vestuario y pasos básicos) Danza folcklorica de Oaxaca, México.",
+    "channel": "Gis y Borrador",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "salsa",
    "charleston",
@@ -324,6 +337,110 @@
  },
  "lessons": [
   {
+   "youtube_id": "CI4Fu5Fr2ZY",
+   "url": "https://www.youtube.com/watch?v=CI4Fu5Fr2ZY",
+   "title": "¡Danza de la pluma! Pasos básicos \"Espacio\"",
+   "channel": "Bray-Brau",
+   "analysed_on": "2026-12-17",
+   "level": "beginner",
+   "language": "none",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "full_demo",
+     "note": "The teacher performs the basic steps of the dance repeatedly."
+    },
+    {
+     "t": "0:24",
+     "seconds": 24,
+     "segment": "breakdown",
+     "note": "The teacher isolates and repeats specific footwork patterns."
+    },
+    {
+     "t": "3:07",
+     "seconds": 187,
+     "segment": "other",
+     "note": "The teacher performs a final, slightly different variation of the step."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Pasos básicos",
+     "description": "A series of rhythmic, percussive footwork patterns involving hops and steps."
+    }
+   ],
+   "teacher_style": "The teacher demonstrates the steps in a repetitive, non-verbal manner, focusing on physical execution. He does not provide verbal explanations or guidance, relying entirely on visual modeling.",
+   "distinctive_method": "The teacher uses a purely observational, non-verbal teaching method, relying entirely on the student's ability to mimic the movements shown.",
+   "what_works": [
+    "The repetitive nature of the demonstration allows for clear observation of the footwork."
+   ],
+   "what_hinders": [
+    "The lack of verbal explanation, counting, or slow-motion breakdown makes it difficult to understand the rhythm and timing."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The dancer performs a series of rhythmic hops and steps, moving across the floor.",
+     "viewpoint": "front",
+     "cannot_infer": "rhythm and timing",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 24,
+     "end_s": 35,
+     "topic": "movement",
+     "observation": "The dancer repeats a specific sequence of footwork, focusing on the placement of the feet.",
+     "viewpoint": "front",
+     "cannot_infer": "rhythm and timing",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 40,
+     "end_s": 50,
+     "topic": "movement",
+     "observation": "The dancer performs a variation of the basic step, emphasizing the percussive nature of the movement.",
+     "viewpoint": "front",
+     "cannot_infer": "rhythm and timing",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 125,
+     "end_s": 135,
+     "topic": "movement",
+     "observation": "The dancer continues to practice the basic steps, maintaining a consistent pace.",
+     "viewpoint": "front",
+     "cannot_infer": "rhythm and timing",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 215,
+     "end_s": 225,
+     "topic": "movement",
+     "observation": "The dancer demonstrates another variation of the footwork, incorporating more complex movements.",
+     "viewpoint": "front",
+     "cannot_infer": "rhythm and timing",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 305,
+     "end_s": 313,
+     "topic": "movement",
+     "observation": "The dancer performs a final, distinct sequence of steps before ending the demonstration.",
+     "viewpoint": "front",
+     "cannot_infer": "rhythm and timing",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "de68emTAdgI",
    "url": "https://www.youtube.com/watch?v=de68emTAdgI",
    "title": "Danza de la pluma, (reseña, vestuario y pasos básicos) Danza folcklorica de Oaxaca, México.",
@@ -488,6 +605,6 @@
   "polished": false,
   "file": "episodes/danza-de-la-pluma.json"
  },
- "fingerprint": "7673c7c0f97e6246",
- "updated": "2026-12-16"
+ "fingerprint": "daab77ab5845a197",
+ "updated": "2026-12-17"
 }

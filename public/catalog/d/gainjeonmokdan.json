@@ -30,13 +30,34 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Gainjeonmokdan",
   "wikidata_qid": "Q645548",
   "unesco": false,
-  "hero_video_youtube_id": "Hd8yZNrTAkY",
+  "hero_video_youtube_id": "lX8vPY4pNv0",
   "video_stack": [
    {
-    "youtube_id": "Hd8yZNrTAkY",
+    "youtube_id": "lX8vPY4pNv0",
     "role": "hero",
-    "title": "VIRTUAL KOREA K-Performance Series(3) Korean Court Dance (Taepyeongseongdae)",
-    "channel": "YouTube KCCLA",
+    "title": "[본편/Full_Ep 2-5] 시간여행 그날, 효명 - 가인전목단(佳人剪牧丹)",
+    "channel": "궁능TV",
+    "hd": true
+   },
+   {
+    "youtube_id": "Wq8SSq_bPjs",
+    "role": "rendition",
+    "title": "[국악콘서트 판] 가인전목단(Gainjeonmokdan) - 화동정재예술단",
+    "channel": "국악방송 TV (Gugak Broadcasting System: TV)",
+    "hd": true
+   },
+   {
+    "youtube_id": "oC1j8K6Ibgs",
+    "role": "rendition",
+    "title": "아름답게 핀 꽃을 연상시키는 궁중무용 '가인전목단'",
+    "channel": "KTV 국민방송",
+    "hd": true
+   },
+   {
+    "youtube_id": "24oC6Ua1zW4",
+    "role": "rendition",
+    "title": "2018 정동극장 상설공연 궁:장녹수전 '우리 춤 알아보기!'_가인전목단(佳人剪牧丹)",
+    "channel": "국립정동극장 Jeongdong Theater",
     "hd": true
    }
   ],
@@ -66,10 +87,10 @@
   ],
   "movie_ready": false,
   "tradition_status": "historical",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_small",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-16T21:56:50Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-17T17:42:43Z",
    "soft_fail": []
   },
   "related_slugs": [
@@ -259,7 +280,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 7,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -267,44 +288,76 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
     "key": "rhythm",
     "label": "tempo, meter or the teacher's count"
    },
    {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "signature_moves": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "lX8vPY4pNv0",
+   "url": "https://www.youtube.com/watch?v=lX8vPY4pNv0",
+   "analysed_on": "2026-12-17",
+   "observation": {
+    "setting": "outdoors on grass in a courtyard with traditional Korean buildings and trees",
+    "dancers": "four women, group",
+    "formation_and_space": "circular formation surrounding a central stand holding a large arrangement of pink flowers",
+    "posture": "upright torso, erect posture with straight knees and sustained weight distribution",
+    "footwork": "smooth gliding or slow stepping steps difficult to distinguish beneath long skirts",
+    "arms_and_hands": "arms extended horizontally or raised overhead holding long multi-colored sleeves (hansong)",
+    "hips_and_torso": "torso remains upright and largely still with minimal body isolations",
+    "partnering": "none",
+    "levels_jumps_turns": "standing level throughout, circular walking turns around the central flower display",
+    "costume_and_props": "traditional Korean hanbok featuring bright yellow jackets over red and blue skirts, ornate black traditional headwear with red floral ornaments, holding long multi-colored sleeve extensions and flower branches",
+    "cannot_infer": "exact footwork details are occluded by long hanbok skirts",
+    "music_heard": {
+     "instruments": [
+      "flute",
+      "percussion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": ""
+    },
+    "signature_moments": [
+     {
+      "start_s": 105,
+      "end_s": 110,
+      "what": "dancers extend arms horizontally to the sides while holding colorful sleeve extensions"
+     },
+     {
+      "start_s": 240,
+      "end_s": 248,
+      "what": "dancers walk in a slow circle around the central flower arrangement holding arms outstretched"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 9,
+  "gaps": 8,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/gainjeonmokdan.json"
  },
- "fingerprint": "2f1eeda749aeb745",
- "updated": "2026-11-21"
+ "fingerprint": "90cb9ec80cbe3782",
+ "updated": "2026-12-17"
 }

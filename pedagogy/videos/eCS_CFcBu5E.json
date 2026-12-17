@@ -1,37 +1,46 @@
 {
  "youtube_id": "eCS_CFcBu5E",
  "slug": "nae-nae",
- "dance": "Nae Nae",
+ "dance": "nae nae",
  "title": "HOW TO NAE NAE | Dance TUTORIAL ft The Iconic Boyz (Hip Hop Moves) | DANCE TUTORIALS LIVE",
  "channel": "DNCR Dance Tutorials",
  "viewer_ratio": 2.0,
- "analysed_at": "2026-11-07T17:42:55Z",
+ "analysed_at": "2026-12-17T18:31:58Z",
  "url": "https://www.youtube.com/watch?v=eCS_CFcBu5E",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
  "status": "ok",
  "extraction": {
-  "teacher_style": "The instructors break down steps clearly in sections with counts and verbal guidance. They demonstrate at a steady pace and encourage practice with music.",
+  "teacher_style": "The instructors break down the Nae Nae into three distinct steps, demonstrating each one clearly with the backup crew before practicing with counts and music. They use enthusiastic encouragement and verbal cues to guide viewers through each transition.",
   "language": "English",
   "level": "beginner",
   "lesson_structure": [
    {
     "t": "0:04",
     "segment": "intro",
-    "note": "Crew introduction and welcome"
+    "note": "Introduction with the dance crew"
    },
    {
     "t": "0:24",
     "segment": "breakdown",
-    "note": "Step 1 breakdown and practice"
+    "note": "Teaching step 1: bending knees and stepping back"
    },
    {
     "t": "0:41",
     "segment": "breakdown",
-    "note": "Step 2 breakdown and practice"
+    "note": "Teaching step 2: adding body sway and chest turning"
    },
    {
-    "t": "1:04",
+    "t": "1:05",
     "segment": "breakdown",
-    "note": "Step 3 breakdown and practice"
+    "note": "Teaching step 3: adding arms up high and open/across motion"
    },
    {
     "t": "1:36",
@@ -39,9 +48,9 @@
     "note": "4-count freestyle section"
    },
    {
-    "t": "1:54",
+    "t": "1:52",
     "segment": "music_practice",
-    "note": "Full dance practice with music"
+    "note": "Practicing the full routine with music"
    }
   ],
   "counting_scheme": "5-6-7-8",
@@ -55,9 +64,10 @@
     "front"
    ],
    "tempo_progression": [
+    "slow",
     "full"
    ],
-   "repetitions_per_step": 2
+   "repetitions_per_step": null
   },
   "common_mistakes": [],
   "safety": [],
@@ -65,54 +75,61 @@
    {
     "name": "Step 1",
     "counts": "5-6-7-8",
-    "description": "Bend knees, feet parallel, step back right, left, right, left"
+    "description": "Bend knees, keep feet parallel, and step back right, left, right, left."
    },
    {
     "name": "Step 2",
     "counts": "5-6-7-8",
-    "description": "Step with right foot, lean body into it and turn chest"
+    "description": "Step with right foot, lean body into it, and turn your chest, then repeat for left foot."
    },
    {
     "name": "Step 3",
     "counts": "5-6-7-8",
-    "description": "Arm up high with spread fingers, bending legs and moving arm across"
+    "description": "Put arm way up high with fingers spread, bend legs, and move arm across and open as you step."
    }
   ],
   "absorbability": {
    "what_works": [
-    "Clear breakdown of steps by different crew members",
-    "Repetition with counts and music"
+    "Breaking the dance down into three sequential steps",
+    "Having a backup crew demonstrate alongside the instructor"
    ],
-   "what_hinders": [
-    "Multiple instructors switching in and out can feel slightly disjointed"
-   ]
+   "what_hinders": []
   },
   "quotes": [
    {
     "t": "0:24",
-    "text": "The first step to Nae Naeing is bending your knees"
+    "text": "The first step to nae naeing is bending your knees"
    },
    {
     "t": "0:42",
-    "text": "The next step to do the Nae Nae is to add your swag into it"
+    "text": "Next step to do the nae nae is to add your swag into it"
    },
    {
     "t": "1:05",
-    "text": "The third and final step to doing the Nae Nae is putting your arm way up high"
-   }
-  ]
- },
- "identity": {
-  "version": 2,
-  "asked_at": "2026-12-08T01:26:19Z",
-  "readings": [
-   {
-    "verdict": "this_dance",
-    "shows": "A tutorial teaching the Nae Nae hip-hop dance move.",
-    "why": "The tutorial breaks down the specific arm-raising and swaying movements characteristic of the Nae Nae as described in the library entry.",
-    "model": "gemini-3.1-flash-lite"
+    "text": "The third and final step to doing the nae nae is putting your arm way up high"
    }
   ],
-  "verdict": "this_dance"
- }
+  "evidence_segments": [
+   {
+    "start_s": 24,
+    "end_s": 40,
+    "topic": "teaching",
+    "observation": "Instructor stands in front of group and demonstrates leg bending and stepping while counting out loud",
+    "viewpoint": "front",
+    "cannot_infer": "exact weight distribution",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 41,
+    "end_s": 60,
+    "topic": "teaching",
+    "observation": "Instructor explains upper body lean and chest turns while facing the camera with crew behind",
+    "viewpoint": "front",
+    "cannot_infer": "full spatial range of movement",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Breaking down a single-move viral dance into three progressive layers (footwork, body swag, arms) taught by different members of the crew."
+ },
+ "attempts": 2
 }

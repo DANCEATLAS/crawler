@@ -1,0 +1,158 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Expansive arm gestures adapted from martial arts blocks and sash handling",
+      "difficulty": "intermediate",
+      "footwork": "technique not described in sources",
+      "formation_and_space": "Solo performance space, paired interaction, or open group floor coverage",
+      "hips_and_torso": "Pronounced hip swings, fluid spinal ripples, and fast shoulder isolations",
+      "levels_and_jumps": "Ground-level martial stances transitioning to upright steps; jumps not described in sources",
+      "partnering": "Sensual partner interaction and suggestive non-contact spatial plays between dancers",
+      "posture": "Low, flexible martial-arts-influenced base with open chest and mobile spine",
+      "signature_moves": [
+        {
+          "description": "Low grounded martial stance serving as a foundation for sudden sharp shifts.",
+          "name": "Pencak Silat Stance"
+        },
+        {
+          "description": "Rhythmic, sensual hip movement derived from village festival dances.",
+          "name": "Ketuk Tilu Hip Sway"
+        }
+      ],
+      "tempo_feel": "Dynamic, highly energetic, shifting between subtle syncopation and rapid bursts",
+      "what_to_avoid": "Avoid stiff, static torsos or overly rigid classical court postures lacking hip fluidity."
+    },
+    "music_profile": {
+      "instruments": [
+        "Kendang barrel drums",
+        "Ketuk pot-gongs",
+        "Rebab spike fiddle",
+        "Hanging gong",
+        "Iron plates",
+        "Gambang xylophone",
+        "Saron",
+        "Gegung",
+        "Electric guitar",
+        "Keyboards"
+      ],
+      "meter": "Cyclic time cycles (gamelan structure)",
+      "mood_keywords": [
+        "energetic",
+        "sensual",
+        "vibrant",
+        "syncopated",
+        "expressive"
+      ],
+      "musical_form": "Stratified polyphony with monotonic cyclic time structures and drum improvisation",
+      "reference_recordings": [
+        {
+          "artist": "Idjah Hadidjah & Jugala Orchestra",
+          "title": "Tonggeret"
+        }
+      ],
+      "rhythm_pattern": "Syncopated polyphonic drum accents over cyclic gong intervals",
+      "sound_description": "A high-energy Sundanese ensemble sound anchored by interlocking barrel drums, melismatic female vocals, melodic bowed spike fiddle, and resonant bronze gong-chime cycles.",
+      "tempo_bpm": "",
+      "vocal_style": "Female sinden lead singing with high-pitched melismatic lines"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Dynamic pencak silat martial stance with broad low base",
+        "Rhythmic hip isolation swaying matching drum tempo",
+        "Sharp shoulder and head isolations on accent beats",
+        "Improvised call-and-response footwork keyed to kendang cues"
+      ],
+      "formation": "Solo, paired couples, or loose group line and circle configurations",
+      "level_notes": "Requires strong core stability, knee flexibility for low stances, and rapid isolation capabilities matching live drum cues.",
+      "rhythm": "Stratified polyphonic cycle in slendro or pelog modal scales driven by kendang drum syncopations"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "bab952e72b347b95a2a2d750e4bb476f9bac2f7ec9099c1f5d045f94f21700e6",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact step-by-step footwork counts and weight transfers used in core Jaipongan dance phrases? Evidence needed: Video analysis of instructional tutorials or field footage of Jugala dance troupe performances."
+    ]
+  },
+  "id": "atlas:jaipongan-west-java",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Jaipongan",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "19c63a2148bdac8d",
+      "next_evidence": "Video analysis of instructional tutorials or field footage of Jugala dance troupe performances.",
+      "question": "What are the exact step-by-step footwork counts and weight transfers used in core Jaipongan dance phrases?",
+      "source": "https://en.wikipedia.org/wiki/Jaipongan",
+      "status": "candidate_unreviewed",
+      "why_needed": "Footwork mechanics are marked as 'technique not described in sources', preventing detailed motion modeling and step-by-step lesson ladder generation."
+    }
+  ],
+  "research_file": "research_results/jaipongan-west-java.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "jaipongan-west-java",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Jaipongan",
+    "https://www.wikidata.org/wiki/Q3160589",
+    "https://fr.wikipedia.org/wiki/Jaipongan"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

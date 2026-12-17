@@ -1,6 +1,6 @@
 # Yangko — episode pack
 
-*Status: draft · built 2026-12-16 · judge 9.15 · 5/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 9.15 · 5/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
@@ -81,7 +81,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Step forward with the right foot
 NARRATION: Step forward with the left foot
-NARRATION: Count it: 5-6-7-8.
+NARRATION: Count it: 5-6-7-8 / 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -110,7 +110,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8. The meter is 4/4.
+NARRATION: Count: 5-6-7-8 / 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Strong downbeats on drums and gongs.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -125,7 +125,7 @@ NARRATION: Drill: Clap on beats 1, 2, 3 and pause on 4
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step forward with the right foot
@@ -133,7 +133,7 @@ NARRATION: Step 4: Step backward with the left foot
 NARRATION: Drill: March in place to the drum beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -145,6 +145,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Excessive makeup or erotic movements (in the 'Reform' style); ensure balance when using props.
+NARRATION: Teachers of this dance warn against: 注意我们的胳膊肘不是伸直的，要有和一个圆弧形
 NARRATION: Teachers of this dance warn against: the hands should not swing back and forth
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the torso swing and arm movements with fans while seated; tap feet in the 3-1 rhythm. · For children: Follow-the-leader 'Dragon' line where the leader chooses the direction.
@@ -152,7 +153,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the torso swing and arm movements with fans while seated; tap feet in the 3-1 rhythm. · For children: Follow-the-leader 'Dragon' line where the leader chooses the direction. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8.
+NARRATION: Count-in: 5-6-7-8 / 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 110 bpm
@@ -183,7 +184,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8. The meter is 4/4.
+NARRATION: Count: 5-6-7-8 / 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Strong downbeats on drums and gongs.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -196,7 +197,7 @@ NARRATION: Drill: Three steps forward, one step back (slow)
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Double Cabbage Heart: A spiraling group movement pattern.
@@ -205,7 +206,7 @@ NARRATION: Drill: Add the torso swing on the backstep
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -218,6 +219,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Excessive makeup or erotic movements (in the 'Reform' style); ensure balance when using props.
+NARRATION: Teachers of this dance warn against: 注意我们的胳膊肘不是伸直的，要有和一个圆弧形
 NARRATION: Teachers of this dance warn against: the hands should not swing back and forth
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the torso swing and arm movements with fans while seated; tap feet in the 3-1 rhythm. · For children: Follow-the-leader 'Dragon' line where the leader chooses the direction.
@@ -225,7 +227,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the torso swing and arm movements with fans while seated; tap feet in the 3-1 rhythm. · For children: Follow-the-leader 'Dragon' line where the leader chooses the direction. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8.
+NARRATION: Count-in: 5-6-7-8 / 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Processional line or a large circle; can involve complex patterns like 'Dragon Waves Its Tail'.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 110 bpm
@@ -256,7 +258,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8. The meter is 4/4.
+NARRATION: Count: 5-6-7-8 / 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Strong downbeats on drums and gongs.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -270,7 +272,7 @@ NARRATION: Drill: Wrist snaps to open the fan on the first step
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Double Cabbage Heart: A spiraling group movement pattern.
@@ -279,7 +281,7 @@ NARRATION: Drill: Figure-eight arm movements while walking
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -291,6 +293,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Excessive makeup or erotic movements (in the 'Reform' style); ensure balance when using props.
+NARRATION: Teachers of this dance warn against: 注意我们的胳膊肘不是伸直的，要有和一个圆弧形
 NARRATION: Teachers of this dance warn against: the hands should not swing back and forth
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the torso swing and arm movements with fans while seated; tap feet in the 3-1 rhythm. · For children: Follow-the-leader 'Dragon' line where the leader chooses the direction.
@@ -298,7 +301,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the torso swing and arm movements with fans while seated; tap feet in the 3-1 rhythm. · For children: Follow-the-leader 'Dragon' line where the leader chooses the direction. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8.
+NARRATION: Count-in: 5-6-7-8 / 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Processional line or a large circle; can involve complex patterns like 'Dragon Waves Its Tail'.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 110 bpm
@@ -337,10 +340,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 5-6-7-8
-Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
+Counting: 5-6-7-8 / 1-2-3-4-5-6-7-8
+Demonstration: views used by most teachers: front, mirror, back; tempo progression: slow → full
 Cues: 5-6-7-8; 1-2-3-4-5-6-7-8
-Common mistakes the studied teachers name: the hands should not swing back and forth
+Common mistakes the studied teachers name: 注意我们的胳膊肘不是伸直的，要有和一个圆弧形; the hands should not swing back and forth
 
 Sources (4): https://en.wikipedia.org/wiki/Yangge; https://www.wikidata.org/wiki/Q3268872; https://fr.wikipedia.org/wiki/Yangge; https://archive.org/details/NPCM19500104

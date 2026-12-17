@@ -589,6 +589,101 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "mJibj8L9RuY",
+   "url": "https://www.youtube.com/watch?v=mJibj8L9RuY",
+   "title": "Cotton Eye Joe **LINE DANCE TUTORIAL**",
+   "channel": "Grant & Shalee - King & Queen of Country Swing",
+   "analysed_on": "2026-12-17",
+   "level": "intermediate",
+   "language": "English",
+   "counting_scheme": "6-7-8 and 1-2-3-4",
+   "parts": [
+    {
+     "t": "0:15",
+     "seconds": 15,
+     "segment": "intro",
+     "note": "Introduction of the teachers and the line dance."
+    },
+    {
+     "t": "0:34",
+     "seconds": 34,
+     "segment": "context",
+     "note": "Explanation of the line dance structure and style."
+    },
+    {
+     "t": "1:07",
+     "seconds": 67,
+     "segment": "breakdown",
+     "note": "Breakdown of the first part (jumps and claps)."
+    },
+    {
+     "t": "1:43",
+     "seconds": 103,
+     "segment": "breakdown",
+     "note": "Breakdown of the second part (hops and kicks)."
+    },
+    {
+     "t": "2:38",
+     "seconds": 158,
+     "segment": "breakdown",
+     "note": "Breakdown of the third part (shimmies/footwork)."
+    },
+    {
+     "t": "3:02",
+     "seconds": 182,
+     "segment": "recap",
+     "note": "Full practice of the sequence so far from the back."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Jump and clap",
+     "counts": "1-2-3-4",
+     "description": "Jump forward, right, left, and back with claps"
+    },
+    {
+     "name": "Hop and kick",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Hop on the right foot and kick across with claps"
+    },
+    {
+     "name": "Heels and spin",
+     "counts": "1-2-3-4",
+     "description": "Heel digs and quarter turns"
+    }
+   ],
+   "cues": [
+    "Jump right, jump left, jump back",
+    "Hop two three and four",
+    "Heels two three four"
+   ],
+   "teacher_style": "The instructor explains the choreography step-by-step facing the camera, then turns around to demonstrate from the back. She provides multiple variations ranging from simpler to advanced options.",
+   "distinctive_method": "Offering clear tiered options for difficulty within the same line dance step so dancers can scale up or down.",
+   "what_works": [
+    "Demonstrating from the back helps mirror learning",
+    "Offering alternative easier and harder versions of the steps"
+   ],
+   "what_hinders": [
+    "Fast transitions between breakdown and counting"
+   ],
+   "evidence": [
+    {
+     "start_s": 107,
+     "end_s": 124,
+     "topic": "teaching",
+     "observation": "Teacher stands facing away from the camera to demonstrate footwork matching the student's perspective.",
+     "viewpoint": "back",
+     "cannot_infer": "exact weight distribution on the floor",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -661,17 +756,10 @@
   "runtime_min": 50,
   "polished": false,
   "languages": [
-   "es",
-   "fr",
-   "de",
-   "pt",
-   "it",
-   "ja",
-   "zh",
-   "ko"
+   "es"
   ],
   "file": "episodes/cotton-eyed-joe.json"
  },
- "fingerprint": "dcce2504e1c32aff",
- "updated": "2026-12-04"
+ "fingerprint": "4d93a2dc54a99cc9",
+ "updated": "2026-12-17"
 }

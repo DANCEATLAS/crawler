@@ -1,0 +1,87 @@
+{
+ "youtube_id": "77NnDv8pemM",
+ "slug": "kara-jorgo-kyrgyzstan",
+ "dance": "Kara Jorgo",
+ "kind": "performance",
+ "analysed_at": "2026-12-17T18:42:42Z",
+ "url": "https://www.youtube.com/watch?v=77NnDv8pemM",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor settings including grassy areas by a lake or sea, sandy beaches, and open steppe or grassland with mountains in the background",
+  "dancers": "mixed group of men and women, appearing in duos and small groups of four to five dancers",
+  "formation_and_space": "dancers face forward or toward each other in loose groupings, transitioning between grassy lakeside areas and open steppe landscapes",
+  "posture": "upright torso with flexible, upright posture and slightly bent knees during stepping movements",
+  "footwork": "lively stepping patterns including side-to-side steps, rapid foot crosses, light hopping, and steps shifting weight on the beat; detailed footwork speed and heel-toe articulation are partially obscured by camera distance and framing",
+  "arms_and_hands": "arms move fluidly with elbows bent, hands gesturing outward, waving, or resting on hips; some dancers hold decorative props or wear fur-trimmed pelts",
+  "hips_and_torso": "gentle hip sways and torso rotations mirroring the rhythm of the steps",
+  "partnering": "none; dancers perform alongside each other or face one another without physical contact",
+  "levels_jumps_turns": "upright level with light hops, occasional deep knee bends or lunges, and small spinning turns",
+  "costume_and_props": "traditional attire including embroidered vests, long-sleeved tunics, patterned headbands, conical fur hats (kalpaks), boots, and fox pelt accessories worn over shoulders or belts",
+  "cannot_infer": "exact foot placement and heel-toe articulation due to wide camera angles and occasional soft focus frames",
+  "music_heard": {
+   "instruments": [
+    "accordion",
+    "folk strings",
+    "percussion"
+   ],
+   "vocals": "solo",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 12,
+    "end_s": 15,
+    "what": "dancers hop lightly while sweeping both arms outward in coordination with a partner"
+   },
+   {
+    "start_s": 16,
+    "end_s": 21,
+    "what": "male dancer performs fast side-to-side cross steps with hands on hips on the grassy lawn"
+   },
+   {
+    "start_s": 27,
+    "end_s": 30,
+    "what": "duo in steppe landscape spins with arms extended wide, coordinating turns with upward arm lifts"
+   },
+   {
+    "start_s": 42,
+    "end_s": 45,
+    "what": "male dancer in white shirt performs sharp shoulder dips and torso isolations facing forward"
+   },
+   {
+    "start_s": 54,
+    "end_s": 59,
+    "what": "female dancer pivots with one arm raised while others step in circular patterns around her"
+   },
+   {
+    "start_s": 109,
+    "end_s": 114,
+    "what": "pair in grassland executes synchronized side lunges pointing outwards with both arms"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-17T18:53:54Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Traditional Kyrgyz Kara Jorgo folk dance performance",
+    "why": "The video features characteristic shoulder isolations, horse-mimicking movements, and traditional Kyrgyz attire, consistent with the Kara Jorgo dance of the Kyrgyz people.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

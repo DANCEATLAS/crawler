@@ -1,8 +1,8 @@
 # Cotillion — episode pack
 
-*Status: draft · built 2026-12-16 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed reference footage; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** Historical dance specialist
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Petticoat's Dance
 NARRATION: This is Cotillion. 18th-19th century.
-ON SCREEN: Hero video, first 10 seconds (0IC74uD6o2s)
+ON SCREEN: Hero video, first 10 seconds (_LDMfMlMkCE)
 ON SCREEN: Title card: Cotillion · France · 18th-19th century
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: The dance is performed by four couples in a square formation.
 NARRATION: It alternates between a recurring main figure and various 'changes' such as the Great Ring, moulinet, and allemande.
 NARRATION: Participants exchange partners throughout the set, following the lead of a conductor or the head couple.
 NARRATION: Watch for Great Ring, Moulinet.
-ON SCREEN: Hero video full screen, 30–45 s (0IC74uD6o2s)
+ON SCREEN: Hero video full screen, 30–45 s (_LDMfMlMkCE)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Square formation with four couples; movement involves shifting between the square and smaller circular or star formations.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -77,7 +77,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Great Ring: A simple circle formation involving all participants.
 NARRATION: Moulinet: A star-like formation where dancers hold hands in the center.
-NARRATION: Count it: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count it: 1-2-3.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -106,7 +106,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 6/8.
+NARRATION: Count: 1-2-3. The meter is 2/4 or 6/8.
 NARRATION: Rhythm pattern: Two repeating sections of eight or sixteen measures.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -119,10 +119,10 @@ NARRATION: Step 1: Great Ring: A simple circle formation involving all participa
 NARRATION: Step 2: Moulinet: A star-like formation where dancers hold hands in the center.
 NARRATION: Footwork from the sources: Walking steps, with some dancers incorporating gavotte or minuet steps.
 NARRATION: Drill: Walking in a circle
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Allemande: A turn or promenade involving arm holds.
@@ -130,7 +130,7 @@ NARRATION: Step 4: Ladies' and Gentlemen's rings: Smaller circular movements wit
 NARRATION: Drill: Joining hands
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -149,7 +149,7 @@ OPTIONS: Seated or supported option: Focus on arm gestures and upper body moveme
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -180,7 +180,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 6/8.
+NARRATION: Count: 1-2-3. The meter is 2/4 or 6/8.
 NARRATION: Rhythm pattern: Two repeating sections of eight or sixteen measures.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -192,10 +192,10 @@ NEEDS: tempo
 NARRATION: Step 1: Great Ring: A simple circle formation involving all participants.
 NARRATION: Step 2: Moulinet: A star-like formation where dancers hold hands in the center.
 NARRATION: Drill: Forming a star
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Allemande: A turn or promenade involving arm holds.
@@ -206,7 +206,7 @@ NARRATION: Drill: Rotating as a group
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -225,7 +225,7 @@ OPTIONS: Seated or supported option: Focus on arm gestures and upper body moveme
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Square formation with four couples; movement involves shifting between the square and smaller circular or star formations.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -256,7 +256,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 6/8.
+NARRATION: Count: 1-2-3. The meter is 2/4 or 6/8.
 NARRATION: Rhythm pattern: Two repeating sections of eight or sixteen measures.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -267,10 +267,10 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Allemande: A turn or promenade involving arm holds.
 NARRATION: Step 2: Ladies' and Gentlemen's rings: Smaller circular movements within the square.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Great Ring: A large circle involving all participants.
@@ -278,7 +278,7 @@ NARRATION: Moulinet: A star formation where dancers join hands in the center.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -296,7 +296,7 @@ OPTIONS: Seated or supported option: Focus on arm gestures and upper body moveme
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Square formation with four couples; movement involves shifting between the square and smaller circular or star formations.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -325,7 +325,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Historically performed in formal courtly attire, the cotillion was a centerpiece of 18th-century ballrooms. In later American contexts, it became associated with formal debutante balls and costume parties.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': '0IC74uD6o2s', 'checked_by_vision_model': False, 'title': None}
+Hero video: {'youtube_id': '_LDMfMlMkCE', 'checked_by_vision_model': True, 'title': 'cotillion dance'}
 Images: 3 licensed — Gryffindor / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Jacob Duck / Wikimedia Commons / Public domain (Public domain); James Caldwall / Wikimedia Commons / CC0 (CC0)
 Footage: MISSING
 Motifs: 18th-century ballroom diagrams, Square floor markings, Historical dance manuals
@@ -335,9 +335,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 364 tutorial(s) of the folk-circle family studied · videos studied: 364
-Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; 1 2 3 4 5 6; step kick step kick; hop back; un dos tres; let's go; putar; adentro
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3
+Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 2
+Cues: hawak kamay; taas ng kamay; 3 steps forward; turn around
 
 Sources (9): https://en.wikipedia.org/wiki/Cotillion; https://www.wikidata.org/wiki/Q2998594; https://fr.wikipedia.org/wiki/Cotillon_(danse); https://es.wikipedia.org/wiki/Cotillón; https://de.wikipedia.org/wiki/Cotillon_(Tanz); https://it.wikipedia.org/wiki/Cotillon; https://archive.org/details/EasterCelebrations; https://archive.org/details/danceman167

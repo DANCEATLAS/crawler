@@ -5,7 +5,8 @@
   "reason_to_return",
   "autonomy"
  ],
- "written_at": "2026-12-16T21:10:31Z",
+ "written_at": "2026-12-17T17:52:32Z",
+ "question": 2,
  "sources": [
   {
    "url": "https://en.wikipedia.org/wiki/Problematic_smartphone_use",
@@ -15,12 +16,63 @@
    "year": "",
    "journal": "Wikipedia",
    "cited_by": 0
+  },
+  {
+   "url": "https://europepmc.org/article/MED/36118286",
+   "kind": "paper",
+   "title": "Estimation of Behavioral Addiction Prevalence During COVID-19 Pandemic: A Systematic Review and Meta-analysis",
+   "authors": "Alimoradi Z, Lotfi A, Lin CY, Griffiths MD, Pakpour AH.",
+   "year": "2022",
+   "journal": "Current addiction reports",
+   "cited_by": 110
+  },
+  {
+   "url": "https://europepmc.org/article/MED/31618879",
+   "kind": "paper",
+   "title": "Exercise as an Alternative Approach for Treating Smartphone Addiction: A Systematic Review and Meta-Analysis of Random Controlled Trials",
+   "authors": "Liu S, Xiao T, Yang L, Loprinzi PD.",
+   "year": "2019",
+   "journal": "International journal of environmental research and public health",
+   "cited_by": 85
+  },
+  {
+   "url": "https://europepmc.org/article/MED/34899207",
+   "kind": "paper",
+   "title": "Delay Discounting in Established and Proposed Behavioral Addictions: A Systematic Review and Meta-Analysis",
+   "authors": "Weinsztok S, Brassard S, Balodis I, Martin LE, Amlung M.",
+   "year": "2021",
+   "journal": "Frontiers in behavioral neuroscience",
+   "cited_by": 59
+  },
+  {
+   "url": "https://europepmc.org/article/MED/36515994",
+   "kind": "paper",
+   "title": "The Relationship Between Physical Activity and Mobile Phone Addiction Among Adolescents and Young Adults: Systematic Review and Meta-analysis of Observational Studies",
+   "authors": "Xiao W, Wu J, Yip J, Shi Q, Peng L, Lei QE, Ren Z.",
+   "year": "2022",
+   "journal": "JMIR public health and surveillance",
+   "cited_by": 45
   }
  ],
- "quotes_offered": 0,
- "findings": [],
- "principle": "The provided sources discuss problematic smartphone use, technology addiction, and screen time habits rather than the learning or teaching of movement, music, or dance.",
- "for_the_teacher": [],
- "when_it_does_not_apply": "",
- "status": "thin"
+ "quotes_offered": 2,
+ "findings": [
+  {
+   "finding": "Exercise interventions, including dance, significantly reduce smartphone addiction levels, with greater benefits observed for those with severe addiction and those who exercise for 12 weeks or longer.",
+   "quote": "We found significant positive effects of exercise interventions (Taichi, basketball, badminton, dance, run, and bicycle) on reducing the total score (SMD = -1.30, 95% CI -1.53 to -1.07, p I 2 = 62%) of smartphone addiction level",
+   "source": "https://europepmc.org/article/MED/31618879"
+  },
+  {
+   "finding": "There is a moderate negative correlation between physical activity and mobile phone addiction among adolescents and young adults.",
+   "quote": "Results of random effects modeling revealed a moderate correlation between PA and MPA among adolescents and young adults (summary r=-0.243, P < .001).",
+   "source": "https://europepmc.org/article/MED/36515994"
+  }
+ ],
+ "principle": "Engaging in regular physical activity, including dance, is associated with a reduction in problematic smartphone use and can serve as an effective rehabilitative intervention.",
+ "for_the_teacher": [
+  "Encourage the user to commit to a consistent dance practice routine of at least 12 weeks to maximize the rehabilitative effects on their digital habits.",
+  "Frame the dance sessions as a positive, active alternative to screen-based activities to help the user manage their 'check habit' and reduce anxiety.",
+  "Celebrate the user's progress in their dance practice to reinforce the positive feelings associated with movement rather than digital notifications."
+ ],
+ "when_it_does_not_apply": "The findings regarding the effectiveness of exercise as a treatment are based on randomized controlled trials, while the correlation between physical activity and phone addiction is based on observational studies; causality in the latter is not definitively established.",
+ "status": "ok"
 }

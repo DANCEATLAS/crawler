@@ -1,0 +1,880 @@
+{
+ "slug": "candombe-uruguay",
+ "name": "Candombe",
+ "pack_version": "e2",
+ "built_at": "2026-12-17T19:25:48Z",
+ "researched_at": "2026-12-17T16:21:43Z",
+ "qc_score": 10.0,
+ "status": "complete",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A veteran comparsa directress from Montevideo with decades of experience marching Isla de Flores, teaching with warmth, rhythmic rigor, and deep cultural grounding.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Candombe",
+   "Candombe uruguayo",
+   "Llamadas",
+   "Toque de tamboriles"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Candombe",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Fire, Wood, and the Drums of Barrio Sur",
+     "This is Candombe. 18th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (8NURzPZRNs8)",
+     "Title card: Candombe · Uruguay · 18th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Candombe originated during the late eighteenth century in the Spanish colonial Viceroyalty of the Río de la Plata.",
+     "Enslaved people from Angola and kingdoms such as Kongo, Anziqua, and Nyong carried their drumming and dance traditions to Montevideo and Buenos Aires.",
+     "Originally conceived as pantomimes of the coronation of Congo kings incorporating Bantu and Catholic elements, these gatherings occurred on Sundays and festive days including Saint Baltasar and New Year's Eve."
+    ],
+    "on_screen": [
+     "Map: Uruguay · South America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "While informal llamadas occur every weekend throughout the year across Barrio Sur and Palermo, the primary occasion is Montevideo's annual carnival in February, marked by the official Desfile de Llamadas competition.",
+     "Historically tied to holidays such as Saint Baltasar and New Year's Eve, the tradition represents Afro-Uruguayan resistance, freedom, ancestral homage, and neighborhood solidarity.",
+     "Distinct rhythmic variations, such as the Ansina and Cuareim styles, serve as sonic badges of neighborhood belonging.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: ' NEGRO' ( Documental Dir Pablo Di Leva, 2016) (https://archive.org/details/negro-documental-dir-pablo-di-leva-2016)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is performed as a traveling street procession advancing alongside the drum section.",
+     "Dancers move with energetic, improvised steps grounded in the rhythm, matching the momentum of the marching cuerda.",
+     "Watch for Broom juggling (Malabarismo de Escoba), Gramillero trembling step, Mama Vieja fan sway."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (8NURzPZRNs8)",
+     "Captions name each signature move as it appears",
+     "Formation: Advancing street parade through city avenues, arrayed in rows flanked by onlookers and dancers."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Music is provided by a drum corps known as a cuerda, comprising three sizes of tamboriles: the high-pitched chico, which maintains an unwavering ostinato rhythmic pendulum; the medium repique, which delivers syncopated improvisations; and the deep piano, which establishes the foundational bass line.",
+     "Drummers suspend the drums with a shoulder strap (talí) and strike the animal-skin heads with one bare hand and one wooden stick.",
+     "Listen for the Tambor chico, Tambor repique, Tambor piano, Wood sticks (palitos).",
+     "The pulse is 2/2 or 4/4 at about 110 beats a minute.",
+     "A dense, thundering wall of wooden drum resonance marked by the dry ticking of sticks hitting drum flanks, the sharp, relentless slap-strike of chico drums, rapid syncopated improvisations from the repique, and heavy, deep melodic bass pulsations from the piano tamboriles."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Ansina and Cuareim field recordings — Lauro Ayestarán; Candombe compositions — Eduardo Mateo; Candombe beat arrangements — Jaime Roos",
+     "Waveform or rhythm-pattern graphic: A 3-2 clave rhythm tapped on the drum wood (hacer madera) overlaying an unrelenting chico ostinato (eighth rest followed by three eighth notes)."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Performances occur directly in the streets of Montevideo, notably on Isla de Flores during carnival, as well as in stage venues like the Teatro de Verano.",
+     "Prior to marching, drummers light curbside fires to heat and tune the skins of their tamboriles."
+    ],
+    "on_screen": [
+     "Image gallery: 7 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Master candombe drummers of the Ansina school include Pedro 'Perico' Gularte, Wáshington Ocampo, Héctor Suárez, Eduardo 'Cacho' Giménez, Julio Giménez, and Raúl 'Pocho' Magariños.",
+     "Prominent dancer and choreographer Martha Gularte pioneered the role of the carnival vedette in comparsas.",
+     "In Montevideo, candombe is differentiated by neighborhood beats, primarily Cuareim (Barrio Sur) and Ansina (Palermo).",
+     "Candombe is an Afro-diasporic tradition rooted in Bantu musical and sacred forms from West-Central Africa."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Candombe is parent of Milonga: Candombe rhythms and Afro-Argentine dance spaces directly contributed to the genesis of the nineteenth-century milonga.",
+     "Candombe is influence of Tango: Tango evolved in part from Afro-Rioplatense dance venues and rhythm structures derived from candombe.",
+     "Candombe is sibling of Candomblé: Shares linguistic Kimbundu etymology and African diaspora roots, though Candomblé developed primarily as an Afro-Brazilian religion."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Marching stride: step forward in continuous progression on downbeats, keeping knees bent and center of gravity low.",
+     "Candombe hip sway: shift weight between feet while generating rhythmic lateral and circular undulations through the pelvis.",
+     "Count it: count the 2/2 or 4/4 bar out loud, then in pairs of bars.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "On the cobblestones of Isla de Flores, an Afro-Uruguayan neighborhood gathers around curbside fires to tune tamboriles and march in a centuries-old parade of resilience.",
+     "Sources: 7 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the processional walking step aligned with the chico drum cadence.",
+   "level": "Foundations",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the processional walking step aligned with the chico drum cadence..",
+      "Level: Foundations. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A veteran comparsa directress from Montevideo with decades of experience marching Isla de Flores, teaching with warmth, rhythmic rigor, and deep cultural grounding."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Grounded and upright for general comparsa dancers, bent and hunched for the Gramillero, regal and erect for the Mama Vieja.",
+      "Open and expressive, holding props according to character: fanning hands for Mama Vieja, cane support for Gramillero, and dynamic broom-juggling for Escobero.",
+      "Supple, fluid torso with prominent lateral pelvic sway synchronized with the drum pulse."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the 2/2 or 4/4 bar out loud, then in pairs of bars. The meter is 2/2 or 4/4.",
+      "Rhythm pattern: A 3-2 clave rhythm tapped on the drum wood (hacer madera) overlaying an unrelenting chico ostinato (eighth rest followed by three eighth notes)..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 77 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Marching stride: step forward in continuous progression on downbeats, keeping knees bent and center of gravity low.",
+      "Step 2: Candombe hip sway: shift weight between feet while generating rhythmic lateral and circular undulations through the pelvis.",
+      "Footwork from the sources: Traveling rhythmic strides coordinated with drum beats, incorporating light forward steps, pivots, and knee flexions on counts 1 and 2.",
+      "Drill: Practice a low-center-of-gravity march to a steady 2/2 pulse."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 2/2 or 4/4 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Gramillero tremble: hunch the upper torso over an imaginary or held cane, taking short, shaking steps with trembling knees.",
+      "Step 4: Mama Vieja parade step: take dignified, rhythmic rocking strides while holding out full skirts and fanning the face.",
+      "Drill: Coordinate the 3-2 wood clave clapping while walking forward."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 2/2 or 4/4 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Integrate natural hip release on alternating foot strikes."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Do not treat the stock character pantomimes as generic farce; their representations encode specific historic memory and community roles."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the rhythmic upper-body sway, wood-clave tapping on the knees, and Mama Vieja fanning gestures while securely seated in a sturdy chair. · For children: Play 'Llamadas Parade': children take turns leading as the Escobero balancing a light foam wand while others march in lines keeping the chico drum step."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the rhythmic upper-body sway, wood-clave tapping on the knees, and Mama Vieja fanning gestures while securely seated in a sturdy chair.",
+      "For children: Play 'Llamadas Parade': children take turns leading as the Escobero balancing a light foam wand while others march in lines keeping the chico drum step."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the 2/2 or 4/4 bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 110 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the processional walking step aligned with the chico drum cadence..",
+      "While informal llamadas occur every weekend throughout the year across Barrio Sur and Palermo, the primary occasion is Montevideo's annual carnival in February, marked by the official Desfile de Llamadas competition.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Embody the specific physicalities of the traditional comparsa figures.",
+   "level": "Character Movement",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Embody the specific physicalities of the traditional comparsa figures..",
+      "Level: Character Movement. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A veteran comparsa directress from Montevideo with decades of experience marching Isla de Flores, teaching with warmth, rhythmic rigor, and deep cultural grounding."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Grounded and upright for general comparsa dancers, bent and hunched for the Gramillero, regal and erect for the Mama Vieja.",
+      "Open and expressive, holding props according to character: fanning hands for Mama Vieja, cane support for Gramillero, and dynamic broom-juggling for Escobero.",
+      "Supple, fluid torso with prominent lateral pelvic sway synchronized with the drum pulse."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the 2/2 or 4/4 bar out loud, then in pairs of bars. The meter is 2/2 or 4/4.",
+      "Rhythm pattern: A 3-2 clave rhythm tapped on the drum wood (hacer madera) overlaying an unrelenting chico ostinato (eighth rest followed by three eighth notes)..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 77 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Escobero broom sweep: balance on one foot while twirling or sweeping a small broom around the torso and legs in sync with the repique drum.",
+      "Drill: Execute the Mama Vieja skirt-holding posture and fan coordinate drill."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 2/2 or 4/4 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Broom juggling (Malabarismo de Escoba): Acrobatic tossing, spinning, and balancing of a small decorative broom performed by the Escobero while stepping in rhythm.",
+      "Gramillero trembling step: A rhythmic pantomime of extreme age featuring shaking legs, hunched shoulders, and cane-assisted hopping.",
+      "Drill: Perform the Gramillero trembling knee and cane progression across 16 counts."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 2/2 or 4/4 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Practice rhythmic weight transfers while mimicking the Escobero broom shift."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Do not treat the stock character pantomimes as generic farce; their representations encode specific historic memory and community roles."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the rhythmic upper-body sway, wood-clave tapping on the knees, and Mama Vieja fanning gestures while securely seated in a sturdy chair. · For children: Play 'Llamadas Parade': children take turns leading as the Escobero balancing a light foam wand while others march in lines keeping the chico drum step."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the rhythmic upper-body sway, wood-clave tapping on the knees, and Mama Vieja fanning gestures while securely seated in a sturdy chair.",
+      "For children: Play 'Llamadas Parade': children take turns leading as the Escobero balancing a light foam wand while others march in lines keeping the chico drum step."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the 2/2 or 4/4 bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Advancing street parade through city avenues, arrayed in rows flanked by onlookers and dancers."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 110 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Embody the specific physicalities of the traditional comparsa figures..",
+      "Master candombe drummers of the Ansina school include Pedro 'Perico' Gularte, Wáshington Ocampo, Héctor Suárez, Eduardo 'Cacho' Giménez, Julio Giménez, and Raúl 'Pocho' Magariños.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Navigate continuous traveling movement within a dense marching comparsa.",
+   "level": "Ensemble Flow",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Navigate continuous traveling movement within a dense marching comparsa..",
+      "Level: Ensemble Flow. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A veteran comparsa directress from Montevideo with decades of experience marching Isla de Flores, teaching with warmth, rhythmic rigor, and deep cultural grounding."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Grounded and upright for general comparsa dancers, bent and hunched for the Gramillero, regal and erect for the Mama Vieja.",
+      "Open and expressive, holding props according to character: fanning hands for Mama Vieja, cane support for Gramillero, and dynamic broom-juggling for Escobero.",
+      "Supple, fluid torso with prominent lateral pelvic sway synchronized with the drum pulse."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the 2/2 or 4/4 bar out loud, then in pairs of bars. The meter is 2/2 or 4/4.",
+      "Rhythm pattern: A 3-2 clave rhythm tapped on the drum wood (hacer madera) overlaying an unrelenting chico ostinato (eighth rest followed by three eighth notes)..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 77 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Mama Vieja parade step: take dignified, rhythmic rocking strides while holding out full skirts and fanning the face.",
+      "Step 2: Escobero broom sweep: balance on one foot while twirling or sweeping a small broom around the torso and legs in sync with the repique drum.",
+      "Drill: March in rank and file maintaining spacing during sudden tempo shifts."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 2/2 or 4/4 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Mama Vieja fan sway: Continuous rhythmic billowing of the skirts accompanied by wide, circular fanning gestures around the upper body.",
+      "Drill: Execute rapid turns and responsive gestures to repique improvisational signals."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 2/2 or 4/4 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Maintain rhythmic stepping continuously for an extended multi-minute corridor drill."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Do not treat the stock character pantomimes as generic farce; their representations encode specific historic memory and community roles."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the rhythmic upper-body sway, wood-clave tapping on the knees, and Mama Vieja fanning gestures while securely seated in a sturdy chair. · For children: Play 'Llamadas Parade': children take turns leading as the Escobero balancing a light foam wand while others march in lines keeping the chico drum step."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the rhythmic upper-body sway, wood-clave tapping on the knees, and Mama Vieja fanning gestures while securely seated in a sturdy chair.",
+      "For children: Play 'Llamadas Parade': children take turns leading as the Escobero balancing a light foam wand while others march in lines keeping the chico drum step."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the 2/2 or 4/4 bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Advancing street parade through city avenues, arrayed in rows flanked by onlookers and dancers."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 110 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Navigate continuous traveling movement within a dense marching comparsa..",
+      "Candombe is an Afro-diasporic tradition rooted in Bantu musical and sacred forms from West-Central Africa.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 110,
+  "meter": "2/2 or 4/4",
+  "rhythm_pattern": "A 3-2 clave rhythm tapped on the drum wood (hacer madera) overlaying an unrelenting chico ostinato (eighth rest followed by three eighth notes).",
+  "instruments": [
+   "Tambor chico",
+   "Tambor repique",
+   "Tambor piano",
+   "Wood sticks (palitos)"
+  ],
+  "vocal_style": "Processional singing, choral chants, or unison responsorial refrains in Spanish or Afro-descendant choruses.",
+  "musical_form": "Continuous polyrhythmic drum ostinato layered with improvised repique flourishes and traveling responsorial calls.",
+  "mood": [
+   "resonant",
+   "driving",
+   "celebratory",
+   "ancestral",
+   "percussive"
+  ],
+  "sound_description": "A dense, thundering wall of wooden drum resonance marked by the dry ticking of sticks hitting drum flanks, the sharp, relentless slap-strike of chico drums, rapid syncopated improvisations from the repique, and heavy, deep melodic bass pulsations from the piano tamboriles.",
+  "listen_before_composing": [
+   "Ansina and Cuareim field recordings — Lauro Ayestarán",
+   "Candombe compositions — Eduardo Mateo",
+   "Candombe beat arrangements — Jaime Roos",
+   "Mateo solo bien se lame — Eduardo Mateo (1972)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Candombe (Uruguay). Meter 2/2 or 4/4. Tempo about 110 bpm. Rhythm pattern: A 3-2 clave rhythm tapped on the drum wood (hacer madera) overlaying an unrelenting chico ostinato (eighth rest followed by three eighth notes).. Instruments: Tambor chico, Tambor repique, Tambor piano, Wood sticks (palitos). Vocal style: Processional singing, choral chants, or unison responsorial refrains in Spanish or Afro-descendant choruses.. Form: Continuous polyrhythmic drum ostinato layered with improvised repique flourishes and traveling responsorial calls.. Mood: resonant, driving, celebratory, ancestral, percussive. It should sound like this: A dense, thundering wall of wooden drum resonance marked by the dry ticking of sticks hitting drum flanks, the sharp, relentless slap-strike of chico drums, rapid syncopated improvisations from the repique, and heavy, deep melodic bass pulsations from the piano tamboriles. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 77
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 110
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "8NURzPZRNs8",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Performances occur directly in the streets of Montevideo, notably on Isla de Flores during carnival, as well as in stage venues like the Teatro de Verano. Prior to marching, drummers light curbside fires to heat and tune the skins of their tamboriles. Stock characters wear emblematic costumes: the Gramillero wears a top hat, frock coat, and spectacles, carrying a small bag of medicinal herbs and a cane; the Mama Vieja dresses in colorful traditional colonial dresses with headwraps and carries an ornate fan; the Escobero wears a decorated apron-like garment and carries a small baton broom. Modern comparsas also feature elaborate carnival attire, feathers, and a vedette dancer.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ADia_del_candombe.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ABalafon_Jamie.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ATamboreros_de_candombe_porte%C3%B1o_en_Asociaci%C3%B3n_Misibamba.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Dia_del_candombe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Dia_del_candombe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "No machine-readable author provided. Nmoli~commonswiki assumed (based on copyright claims). / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADia_del_candombe.jpg",
+    "description": "Descripción: Circunvalación del Palacio Legislativo de Montevideo, Uruguay. Primera celebración del Día Nacional del Candombe.\nFuente: trabajo propio.\nFecha: 03/12/2006\nAutor: NeMo\n\nPermiso: Dominio Público"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Balafon_Jamie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/80/Balafon_Jamie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Jamie Price / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABalafon_Jamie.jpg",
+    "description": "And more love."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Tamboreros_de_candombe_porte%C3%B1o_en_Asociaci%C3%B3n_Misibamba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Tamboreros_de_candombe_porte%C3%B1o_en_Asociaci%C3%B3n_Misibamba.jpg/1280px-Tamboreros_de_candombe_porte%C3%B1o_en_Asociaci%C3%B3n_Misibamba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Cirio Pablo / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATamboreros_de_candombe_porte%C3%B1o_en_Asociaci%C3%B3n_Misibamba.jpg",
+    "description": "Buenos Aires tamboreros of candombe in a celebration of the Misibamba Association. Afroargentina community of Buenos Aires."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Candombe-Figari-1921.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Candombe-Figari-1921.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Pedro Figari / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACandombe-Figari-1921.jpg",
+    "description": "Representation of a Candombe dance in Montevideo"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Candombe_Montevideo_Uruguay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Candombe_Montevideo_Uruguay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Larrycox54 / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACandombe_Montevideo_Uruguay.jpg",
+    "description": "Candombe being played on the streets of its origins, Montevideo Uruguay."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Colonia_del_Sacramento_art_in_Uruguay.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Colonia_del_Sacramento_art_in_Uruguay.JPG/1280px-Colonia_del_Sacramento_art_in_Uruguay.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Roxyuru / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AColonia_del_Sacramento_art_in_Uruguay.JPG",
+    "description": "Candombe characters"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Afrolitoral.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Afrolitoral.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Edipo yocasta (talk) / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAfrolitoral.jpeg",
+    "description": "Tambores del Litoral -a group of  afro-litoraleño argentine Candombe-"
+   }
+  ],
+  "footage": [
+   {
+    "title": "' NEGRO' ( Documental Dir Pablo Di Leva, 2016)",
+    "url": "https://archive.org/details/negro-documental-dir-pablo-di-leva-2016",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Drifting bonfire smoke around drum shells in nighttime streets",
+   "Hands striking wooden tamboril flanks in synchronized clave patterns",
+   "Whirling broom straw glinting under carnival street lights"
+  ],
+  "costume_notes": "Performances occur directly in the streets of Montevideo, notably on Isla de Flores during carnival, as well as in stage venues like the Teatro de Verano. Prior to marching, drummers light curbside fires to heat and tune the skins of their tamboriles. Stock characters wear emblematic costumes: the Gramillero wears a top hat, frock coat, and spectacles, carrying a small bag of medicinal herbs and a cane; the Mama Vieja dresses in colorful traditional colonial dresses with headwraps and carries an ornate fan; the Escobero wears a decorated apron-like garment and carries a small baton broom. Modern comparsas also feature elaborate carnival attire, feathers, and a vedette dancer.",
+  "setting_notes": "While informal llamadas occur every weekend throughout the year across Barrio Sur and Palermo, the primary occasion is Montevideo's annual carnival in February, marked by the official Desfile de Llamadas competition. Historically tied to holidays such as Saint Baltasar and New Year's Eve, the tradition represents Afro-Uruguayan resistance, freedom, ancestral homage, and neighborhood solidarity. Distinct rhythmic variations, such as the Ansina and Cuareim styles, serve as sonic badges of neighborhood belonging.",
+  "map": {
+   "country": "Uruguay",
+   "region": "South America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "71 tutorial(s) of the african-diaspora family studied",
+  "videos_studied": 71,
+  "counting": "count the 2/2 or 4/4 bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "rock step",
+   "1-2-3",
+   "have fun",
+   "bend your knees",
+   "1-2-3-4",
+   "triple step",
+   "y cierra",
+   "y uno dos tres cuatro cinco seis siete ocho",
+   "side step",
+   "breathe when you need to",
+   "make it bigger with more hands",
+   "corrida"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "music_practice",
+   "follow_along",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Candombe",
+  "https://www.wikidata.org/wiki/Q1033073",
+  "https://es.wikipedia.org/wiki/Candombe",
+  "https://fr.wikipedia.org/wiki/Candombe",
+  "https://pt.wikipedia.org/wiki/Candombe",
+  "https://de.wikipedia.org/wiki/Candombe",
+  "https://ich.unesco.org/en/RL/00182"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "928dc7d7dc8cca8856c8eb4ec7ae181049ef2ad2911a2eaabbfa8fd1a8e051ae",
+ "hero_checked": "pass"
+}

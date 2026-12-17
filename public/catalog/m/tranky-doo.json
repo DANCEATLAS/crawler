@@ -5,9 +5,9 @@
  "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 1,
-  "one_witness": 12,
-  "missing": 16
+  "held": 3,
+  "one_witness": 11,
+  "missing": 15
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -59,10 +59,11 @@
    ]
   },
   "counted": {
-   "state": "one witness",
+   "state": "held",
    "value": "teachers count it aloud to two, four or eight",
    "witnesses": [
-    "the teacher Laura Glaess, in a filmed lesson"
+    "the teacher Laura Glaess, in a filmed lesson",
+    "the teacher Lindy Hop Swing Dance, in a filmed lesson"
    ],
    "count": 8,
    "say_otherwise": 0
@@ -78,47 +79,48 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
+     "step": "Fall-off-the-Log",
+     "counts": "8 counts",
+     "teacher": "Lindy Hop Swing Dance",
+     "lesson": "JhPMSzEuebM"
+    },
+    {
+     "step": "Shuffle Forward Low Downs",
+     "counts": "8 counts",
+     "teacher": "Lindy Hop Swing Dance",
+     "lesson": "JhPMSzEuebM"
+    },
+    {
+     "step": "Shoe Shine",
+     "counts": "8 counts",
+     "teacher": "Lindy Hop Swing Dance",
+     "lesson": "JhPMSzEuebM"
+    },
+    {
+     "step": "Boogie Forward",
+     "counts": "8 counts",
+     "teacher": "Lindy Hop Swing Dance",
+     "lesson": "JhPMSzEuebM"
+    },
+    {
      "step": "Apple Jacks",
-     "counts": "8-count",
-     "teacher": "Laura Glaess",
-     "lesson": "ynpK9Jf1dMU"
+     "counts": "x2-8 counts",
+     "teacher": "Lindy Hop Swing Dance",
+     "lesson": "JhPMSzEuebM"
     },
     {
-     "step": "Rocks",
-     "counts": "8-count",
-     "teacher": "Laura Glaess",
-     "lesson": "ynpK9Jf1dMU"
-    },
-    {
-     "step": "Shorty George",
-     "counts": "8-count",
-     "teacher": "Laura Glaess",
-     "lesson": "ynpK9Jf1dMU"
-    },
-    {
-     "step": "Suzie Q",
-     "counts": "8-count",
-     "teacher": "Laura Glaess",
-     "lesson": "ynpK9Jf1dMU"
-    },
-    {
-     "step": "Lock Turn",
-     "counts": "8-count",
-     "teacher": "Laura Glaess",
-     "lesson": "ynpK9Jf1dMU"
-    },
-    {
-     "step": "Eagle Slide",
-     "counts": "8-count",
-     "teacher": "Laura Glaess",
-     "lesson": "ynpK9Jf1dMU"
+     "step": "Rocks/Hallelujahs",
+     "counts": "8 counts",
+     "teacher": "Lindy Hop Swing Dance",
+     "lesson": "JhPMSzEuebM"
     }
    ],
    "witnesses": [
-    "the teacher Laura Glaess, in a filmed lesson"
+    "the teacher Laura Glaess, in a filmed lesson",
+    "the teacher Lindy Hop Swing Dance, in a filmed lesson"
    ]
   },
   "beat_grids": {
@@ -212,6 +214,10 @@
    "state": "one witness",
    "value": [
     {
+     "call": "8 and 1",
+     "teachers": 1
+    },
+    {
      "call": "apple jacks",
      "teachers": 1
     },
@@ -237,7 +243,13 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
   },
   "by_those_who_know": {
    "state": "missing"
@@ -250,5 +262,5 @@
   "the_tradition_is_named": "USA, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-10"
+ "updated": "2026-12-17"
 }

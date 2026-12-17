@@ -1,0 +1,420 @@
+{
+ "slug": "ronggeng-indonesia",
+ "name": "Ronggeng",
+ "pack_version": "e2",
+ "built_at": "2026-12-17T19:25:49Z",
+ "researched_at": "2026-12-17T17:27:17Z",
+ "qc_score": 8.95,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A cultural historian or traditional dance practitioner with expertise in Javanese performing arts.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Ronggeng",
+   "Ronggeng Melayu",
+   "Tari ronggeng",
+   "Tayub",
+   "Ketuk tilu"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Ronggeng",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Dance of the Divine",
+     "This is Ronggeng. 8th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (uOwrmoHpKLE)",
+     "Title card: Ronggeng · Indonesia · 8th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Ronggeng has existed in Java since ancient times, with the Karmawibhanga section of the 8th-century Borobudur reliefs displaying scenes of travelling entertainment troupes.",
+     "The 15th-century Tantu Panggelaran legend attributes a divine origin to these musicians and dancers, framing them as manifestations of Hindu deities.",
+     "During the 20th century, the dance spread across Indonesia and into Thailand, experiencing a resurgence in the 2000s."
+    ],
+    "on_screen": [
+     "Map: Indonesia · Southeast Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Ronggeng is associated with fertility rites, weddings, and village entertainment.",
+     "It is also used in some healing rituals.",
+     "The dance is deeply linked to themes of sexuality and courtship, which historically contributed to its complex reputation.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance depicts stages of courtship with an increasingly fast-paced rhythm.",
+     "In accordance with Malay customs, there is no physical contact between the dancers.",
+     "Professional female dancers invite male audience members to partner them, often exchanging poetic verses during the performance."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (uOwrmoHpKLE)",
+     "Signature moves — MISSING",
+     "Formation: couples, no physical contact"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration",
+    "needs": [
+     "signature_moves"
+    ]
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The ensemble typically includes a rebab (or violin) and a gong.",
+     "In West Java, the 'ketuk tilu' ensemble uses a kendang, three small gongs, and a rebab.",
+     "Listen for the rebab, violin, gong, kendang.",
+     "The music is characterized by the melodic, bowed strings of the rebab or violin, punctuated by the deep resonance of gongs and the rhythmic drive of drums, creating an inviting atmosphere for courtship."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: increasingly fast-paced"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Dancers traditionally wear a kebaya (blouse), a sarong, and a kemben (breast cloth), often adorned with jewelry such as armlets, necklaces, and earrings.",
+     "Performances occur at public squares, village festivals, and family celebrations."
+    ],
+    "on_screen": [
+     "Image gallery: 6 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Ahmad Tohari, author of the novel 'Ronggeng Dukuh Paruk', which depicts the life of a dancer in a remote Central Javanese village.",
+     "Variants include Tayuban (courtly Javanese), Ketuk tilu (West Javanese), Ronggeng pasaman (West Sumatra), Joged (Bali), and Cokek (Chinese-Indonesian community in Jakarta).",
+     "Ronggeng is considered the root of the Malay asli-inang-joget repertoire and is closely related to the Sundanese Jaipongan dance."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Ronggeng is influence of Jaipongan: A popular dance style that emerged from Ronggeng in the 1970s.",
+     "Ronggeng is variant of Joged: The Balinese version of the dance."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Historically associated with fertility rites and healing rituals; some traditions are considered sacred or ritually significant."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Explore the ancient, flirtatious world of Ronggeng, a dance that has survived from the reliefs of Borobudur to the modern stage.",
+     "Sources: 4 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "increasingly fast-paced",
+  "instruments": [
+   "rebab",
+   "violin",
+   "gong",
+   "kendang",
+   "rebana",
+   "accordion"
+  ],
+  "vocal_style": "singing of poetic pantun verses",
+  "musical_form": "ensemble accompaniment",
+  "mood": [
+   "flirtatious",
+   "inviting",
+   "courtship"
+  ],
+  "sound_description": "The music is characterized by the melodic, bowed strings of the rebab or violin, punctuated by the deep resonance of gongs and the rhythmic drive of drums, creating an inviting atmosphere for courtship.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Ronggeng (Indonesia). Rhythm pattern: increasingly fast-paced. Instruments: rebab, violin, gong, kendang, rebana, accordion. Vocal style: singing of poetic pantun verses. Form: ensemble accompaniment. Mood: flirtatious, inviting, courtship. It should sound like this: The music is characterized by the melodic, bowed strings of the rebab or violin, punctuated by the deep resonance of gongs and the rhythmic drive of drums, creating an inviting atmosphere for courtship. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "uOwrmoHpKLE",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Dancers traditionally wear a kebaya (blouse), a sarong, and a kemben (breast cloth), often adorned with jewelry such as armlets, necklaces, and earrings. Performances occur at public squares, village festivals, and family celebrations.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0710a.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ACOLLECTIE_TROPENMUSEUM_Een_ronggeng_met_orkest._TMnr_60003353.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ATari_Lengger.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bali-Danse_0710a.jpg/1280px-Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0710a.jpg",
+    "description": "bali ubud danseur"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/COLLECTIE_TROPENMUSEUM_Een_ronggeng_met_orkest._TMnr_60003353.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f8/COLLECTIE_TROPENMUSEUM_Een_ronggeng_met_orkest._TMnr_60003353.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Woodbury &amp; Page (Fotostudio). niet bekend / unknown (Fotograaf/photographer). / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACOLLECTIE_TROPENMUSEUM_Een_ronggeng_met_orkest._TMnr_60003353.jpg",
+    "description": "Foto. Een ronggeng met orkest."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Tari_Lengger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Tari_Lengger.jpg/1280px-Tari_Lengger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Haridi123 / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATari_Lengger.jpg",
+    "description": "kesenian khas kabupaten wonosobo salah satunya adalah Tari lengger. kesenian ini hampir dimainkan di dalam berbagai acara budaya di setiap daerah di Wonosobo"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Seni_Tari_Piring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Seni_Tari_Piring.jpg/1280px-Seni_Tari_Piring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Goverment of Jakarta Special Capital Region / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASeni_Tari_Piring.jpg",
+    "description": "Seni Tari Piring"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Sendratari_gandrung_sewu_banyuwangi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Sendratari_gandrung_sewu_banyuwangi.jpg/1280px-Sendratari_gandrung_sewu_banyuwangi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Ferry pepenk / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASendratari_gandrung_sewu_banyuwangi.jpg",
+    "description": "Tari Gandrung sendiri merupakan tarian khas Banyuwangi yang telah ditetapkan sebagai Warisan Budaya Tak Benda Indonesia. Disebut Gandrung Sewu karena dibawakan oleh seribu lebih penari Gandrung. \nEvent ini masuk dalam \"10 Best Calendar of Event Wonderful Indonesia\" Kemenpar. Artinya, Gandrung Sewu dinilai layak menjadi satu dari 10 terbaik atraksi wisata Indonesia.\nPada saat ini Gandrung Sewu suda"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Tari_Saman_di_TMII.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Tari_Saman_di_TMII.jpg/1280px-Tari_Saman_di_TMII.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Herusutimbul / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATari_Saman_di_TMII.jpg",
+    "description": "Tari Saman yg merupakan Tari dari daerah Aceh diperagakan pelajar Jakarta dalam peringatan Ulang tahun TMII"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "8th-century stone reliefs",
+   "Traditional kebaya and sarong",
+   "The silhouette of a rebab player"
+  ],
+  "costume_notes": "Dancers traditionally wear a kebaya (blouse), a sarong, and a kemben (breast cloth), often adorned with jewelry such as armlets, necklaces, and earrings. Performances occur at public squares, village festivals, and family celebrations.",
+  "setting_notes": "Ronggeng is associated with fertility rites, weddings, and village entertainment. It is also used in some healing rituals. The dance is deeply linked to themes of sexuality and courtship, which historically contributed to its complex reputation.",
+  "map": {
+   "country": "Indonesia",
+   "region": "Southeast Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "95 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 95,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "deong-ttakki-deongtta-eolssu",
+   "satu dua tiga empat",
+   "uno dos",
+   "one two three",
+   "1-2-3-4",
+   "call out strongly to your boys",
+   "count four times slap",
+   "show your muscles eyeball your foe",
+   "dhalangu thakadhi thakatha thikithathom",
+   "thakka dhimmi thakka jonnu",
+   "keep those shoulders down"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "licensed reference footage",
+  "signature moves"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ronggeng",
+  "https://www.wikidata.org/wiki/Q4023093",
+  "https://es.wikipedia.org/wiki/Ronggeng",
+  "https://de.wikipedia.org/wiki/Ronggeng"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "39ef2d394c53371cb2ae19a4ca3e689a2677c0fdef91af4dd03ca5703f571fcf",
+ "hero_checked": "pass"
+}

@@ -1,6 +1,6 @@
 # Beguine (dance) — episode pack
 
-*Status: draft · built 2026-12-16 · judge 8.95 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 8.95 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); instruments; licensed images (3 needed); posture, arms and hands; what to avoid / common mistakes
 
@@ -307,9 +307,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 44 tutorial(s) of the ballroom-partner family studied · videos studied: 44
+Source: 48 tutorial(s) of the ballroom-partner family studied · videos studied: 48
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: side close side; slow slow quick quick; 1 2 3; side; triple step; side step; side together side; 1-2-3; man starts with right foot forward; lady starts with left foot back; one beat per step; five six seven and
+Cues: side close side; slow slow quick quick; 1 2 3; side step; side; 1-2-3; side together side; triple step; heel heel ball ball flat; side together; gentlemen left lady right; step point step point
 
 Sources (5): https://en.wikipedia.org/wiki/Beguine_(dance); https://www.wikidata.org/wiki/Q17080629; https://es.wikipedia.org/wiki/Beguine; https://de.wikipedia.org/wiki/Beguine; https://it.wikipedia.org/wiki/Beguine

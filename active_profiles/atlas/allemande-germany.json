@@ -1,0 +1,169 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex under-arm wrist twists",
+          "High-velocity spinning"
+        ],
+        "counts": "Step 1, Step 2, Step 3, Kick 4!",
+        "duration_minutes": "15",
+        "game_version": "'Partner Tag March': Dancers form pairs down a line; on a bell signal, the trailing couple marches to the front using step-step-step-kick."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Unsupported hops",
+          "Rapid arm turns",
+          "Sudden direction changes"
+        ],
+        "counts": "Counts 1-2-3 march, count 4 low leg lift.",
+        "seated_version": "Seated dancers tap feet forward on counts 1, 2, and 3, then gently raise the lower leg on count 4.",
+        "standing_version": "Perform the processional march along a ballet barre or chair back for balance support.",
+        "tempo_and_range": "Reduce tempo to 60-70 BPM and keep foot lifts low."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Partners remain joined by hand throughout; 18th-century versions feature intricate arm interlaces and under-arm passes.",
+      "difficulty": "intermediate",
+      "footwork": "Three smooth walking steps forward followed by a grève (lifting the free foot forward into the air).",
+      "formation_and_space": "Column of couples moving down the hall; linear processional path with 18th-century partner turns.",
+      "hips_and_torso": "Stable torso with zero hip swaying or dramatic torso twisting.",
+      "levels_and_jumps": "Ground-level processional walking; small hops introduced only in the livelier third section (allemande courante).",
+      "partnering": "Hand-in-hand hold; forearm-to-forearm or crossed-arm holds during turns.",
+      "posture": "Upright, stately, and dignified court posture with unbending trunk.",
+      "signature_moves": [
+        {
+          "description": "Lifting the free leg forward into the air cleanly on the fourth count without a hop.",
+          "name": "Grève"
+        },
+        {
+          "description": "Partner turn executed while maintaining intertwined arms or forearms.",
+          "name": "Tour d'Allemande"
+        }
+      ],
+      "tempo_feel": "Moderate, grave, and calm walking pulse.",
+      "what_to_avoid": "Avoid heavy bouncing, aggressive jumping, loose frame, or dropping held hands during transitions."
+    },
+    "music_profile": {
+      "instruments": [
+        "Harpsichord",
+        "Lute",
+        "Viola da gamba",
+        "Baroque guitar"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "Grave",
+        "Stately",
+        "Harmonious",
+        "Serene",
+        "Orderly"
+      ],
+      "musical_form": "Binary form (A-B) with repeated sections",
+      "reference_recordings": [
+        {
+          "artist": "Jean Rondeau",
+          "title": "Allemande from the fourth French Suite"
+        },
+        {
+          "artist": "William Byrd",
+          "title": "The Queens Almaine"
+        }
+      ],
+      "rhythm_pattern": "One to three sixteenth-note upbeat leading into steady eighth-note walking motion",
+      "sound_description": "A serious, smooth duple-meter instrumental sound beginning on an upbeat, characterized by intricate counterpoint, arpeggiated broken chords, and steady, flowing pulse without syncopation.",
+      "tempo_bpm": "80-100",
+      "vocal_style": "Instrumental dance form; vocal variants exist as short German songs"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step forward on the left foot (count 1)",
+        "Step forward on the right foot (count 2)",
+        "Step forward on the left foot (count 3)",
+        "Lift the right leg forward into the air without hopping (grève) (count 4)",
+        "Repeat beginning on the right foot (counts 5-8)"
+      ],
+      "formation": "Column of couples holding hands, facing down the length of the hall.",
+      "level_notes": "Beginners focus on smooth, stately processional walking steps paired with balanced, un-hopped leg lifts (grève) on the fourth beat.",
+      "rhythm": "Moderate duple metre (4/4 or 2/4) with a short 1-to-3 sixteenth-note upbeat."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "a3e63cc0b2184e1d3657bdb179b6baf73522d622bf46058c00998a5fd9a421da",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there high-resolution video recordings demonstrating the complete set of Dubois' 1770 reconstructed 12 Allemande arm figures? Evidence needed: Reconstruction videos by historical dance group Révérences (Lyon, 1991)."
+    ]
+  },
+  "id": "atlas:allemande-germany",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Allemande",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "275a84898720f817",
+      "next_evidence": "Reconstruction videos by historical dance group Révérences (Lyon, 1991).",
+      "question": "Are there high-resolution video recordings demonstrating the complete set of Dubois' 1770 reconstructed 12 Allemande arm figures?",
+      "source": "https://fr.wikipedia.org/wiki/Allemande_(danse)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To accurately model 18th-century partner arm interlaces for interactive motion capture teaching."
+    }
+  ],
+  "research_file": "research_results/allemande-germany.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "allemande-germany",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Allemande",
+    "https://www.wikidata.org/wiki/Q214305",
+    "https://de.wikipedia.org/wiki/Allemande",
+    "https://es.wikipedia.org/wiki/Alemanda",
+    "https://fr.wikipedia.org/wiki/Allemande_(danse)",
+    "https://it.wikipedia.org/wiki/Allemanda",
+    "https://archive.org/details/choixdelivresan00olscgoog",
+    "https://archive.org/details/danceman219",
+    "https://archive.org/details/pianofortealbumc02bohm"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

@@ -1,0 +1,173 @@
+{
+ "slug": "milonga",
+ "version": 4,
+ "fingerprint": "9313f5ff6b2b36cf",
+ "asked_at": "2026-12-17T19:36:08Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Milonga_(music)",
+   "kind": "encyclopedia",
+   "chars": 2951
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Milonga_(música)",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Milonga",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Milonga_pampeana",
+   "kind": "encyclopedia",
+   "chars": 5338
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Milonga",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://archive.org/details/modernmusicmusic05newy",
+   "kind": "book",
+   "chars": 3183
+  },
+  {
+   "url": "https://archive.org/details/tangolessons00unse",
+   "kind": "book",
+   "chars": 4383
+  },
+  {
+   "url": "https://archive.org/details/nationalpatrioti06unse",
+   "kind": "book",
+   "chars": 4272
+  },
+  {
+   "url": "https://doi.org/10.25145/j.pasos.2018.16.054",
+   "kind": "study",
+   "chars": 1378,
+   "index": "doaj",
+   "title": "Tensiones en el proceso de mercantilización en la actividad turística: construcciones y deconstrucciones en el abrazo del tango."
+  },
+  {
+   "url": "https://hal.science/hal-04853389v1",
+   "kind": "study",
+   "chars": 1055,
+   "index": "hal",
+   "title": "Du bal rioplatense à la milonga mondialisée / Tango Dance : From The Rio de La Plata to a Globalized Milonga"
+  },
+  {
+   "url": "https://doi.org/10.33871/19805071.2020.23.2.3646",
+   "kind": "study",
+   "chars": 1669,
+   "index": "doaj",
+   "title": "Milonga e Forró: dois bailes populares"
+  },
+  {
+   "url": "https://hal.science/hal-04803310v1",
+   "kind": "study",
+   "chars": 2703,
+   "index": "hal",
+   "title": "L’addiction au tango vue de Buenos Aires. Les reconversions d’amateurs expatriés"
+  },
+  {
+   "url": "https://doi.org/10.33871/nupem.2023.15.35.52-71",
+   "kind": "study",
+   "chars": 929,
+   "index": "doaj",
+   "title": "Tango, tensões e resistências: o caso do Milonga na Praça"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Milonga is a musical genre originating in the Río de la Plata region and acts as a precursor to tango.",
+   "stands_on": "https://en.wikipedia.org/wiki/Milonga_(music)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The term milonga derives from the Kimbundu word meaning word or gossip.",
+   "stands_on": "https://es.wikipedia.org/wiki/Milonga_(música)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Milonga is characterized as a happier, more picaresque sister of tango.",
+   "stands_on": "https://de.wikipedia.org/wiki/Milonga",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Technically danced like tango but with a faster, livelier rhythm.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Milonga_pampeana",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Robert Farris Thompson calls milonga the conscience of tango.",
+   "stands_on": "https://archive.org/details/tangolessons00unse",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Sebastián Piana composed Milonga sentimental as the first widely diffused urban milonga.",
+   "stands_on": "https://es.wikipedia.org/wiki/Milonga_(música)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 3,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 0,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://pt.wikipedia.org/wiki/Milonga",
+   "quote": "Milonga é um género musical folclórico rioplatense, típico de Argentina, Uruguai e estado do Rio Grande do Sul.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://pt.wikipedia.org/wiki/Milonga",
+   "quote": "\"Milonga\" é o plural de mulonga, que significa na linguagem quimbunda, estabelecida em Brasil, \"palavra\".",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://pt.wikipedia.org/wiki/Milonga",
+   "quote": "e a milonga cidadã, forma tardia criada em 1931 por Sebastián Piana com \"Milonga sentimental\".",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 8,
+  "hal": 8,
+  "eric": 0
+ }
+}

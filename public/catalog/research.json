@@ -3,31 +3,31 @@
  "what_this_is": "The reading list of the mentor's study. A finding is shown only when the words quoted for it were found in the source. Most studies are about learning movement in general, not dance. Read by a machine, not yet checked by a person.",
  "counts": {
   "topics": 144,
-  "read": 103,
+  "read": 109,
   "next": 6,
-  "waiting": 16,
+  "waiting": 10,
   "thin": 19,
   "no_sources": 0,
   "unanswered": 0,
   "owner_topics": 78,
-  "owner_read": 44,
-  "papers": 64,
-  "papers_shown": 64,
-  "findings_checked": 482,
+  "owner_read": 50,
+  "papers": 68,
+  "papers_shown": 68,
+  "findings_checked": 510,
   "searches": 58,
-  "searches_asked": 36
+  "searches_asked": 37
  },
  "a_night": {
   "topics": 6,
   "papers": 4
  },
  "next": [
-  "moving_in_place_of_a_screen_that_holds",
-  "a_passion_that_is_good_and_one_that_holds",
-  "when_moving_itself_becomes_a_compulsion",
-  "bonds_with_one_side_only",
-  "answering_to_another_person",
-  "dancing_together_and_pain"
+  "dance_and_troubles_of_the_mind",
+  "dance_and_sleep",
+  "dance_and_how_a_person_sees_themselves",
+  "dance_and_the_muscles",
+  "dance_and_the_brain",
+  "dance_and_good_mood"
  ],
  "groups": [
   {
@@ -2200,49 +2200,268 @@
     {
      "key": "moving_in_place_of_a_screen_that_holds",
      "name": "moving in place of a screen that holds",
-     "state": "next",
+     "state": "read",
      "tags": [
       "reason_to_return",
       "autonomy"
      ],
-     "on": "2026-12-16"
+     "on": "2026-12-17",
+     "principle": "Engaging in regular physical activity, including dance, is associated with a reduction in problematic smartphone use and can serve as an effective rehabilitative intervention.",
+     "when_it_does_not_apply": "The findings regarding the effectiveness of exercise as a treatment are based on randomized controlled trials, while the correlation between physical activity and phone addiction is based on observational studies; causality in the latter is not definitively established.",
+     "findings": [
+      {
+       "finding": "Exercise interventions, including dance, significantly reduce smartphone addiction levels, with greater benefits observed for those with severe addiction and those who exercise for 12 weeks or longer.",
+       "quote": "We found significant positive effects of exercise interventions (Taichi, basketball, badminton, dance, run, and bicycle) on reducing the total score (SMD = -1.30, 95% CI -1.53 to -1.07, p I 2 = 62%) of smartphone addiction level",
+       "source": "https://europepmc.org/article/MED/31618879"
+      },
+      {
+       "finding": "There is a moderate negative correlation between physical activity and mobile phone addiction among adolescents and young adults.",
+       "quote": "Results of random effects modeling revealed a moderate correlation between PA and MPA among adolescents and young adults (summary r=-0.243, P < .001).",
+       "source": "https://europepmc.org/article/MED/36515994"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://europepmc.org/article/MED/31618879",
+       "title": "Exercise as an Alternative Approach for Treating Smartphone Addiction: A Systematic Review and Meta-Analysis of Random Controlled Trials",
+       "authors": "Liu S, Xiao T, Yang L, Loprinzi PD.",
+       "year": "2019",
+       "journal": "International journal of environmental research and public health"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/36515994",
+       "title": "The Relationship Between Physical Activity and Mobile Phone Addiction Among Adolescents and Young Adults: Systematic Review and Meta-analysis of Observational Studies",
+       "authors": "Xiao W, Wu J, Yip J, Shi Q, Peng L, Lei QE, Ren Z.",
+       "year": "2022",
+       "journal": "JMIR public health and surveillance"
+      }
+     ]
     },
     {
      "key": "a_passion_that_is_good_and_one_that_holds",
      "name": "a passion that is good and one that holds",
-     "state": "next",
+     "state": "read",
      "tags": [
       "reason_to_return",
       "rest_and_kindness"
      ],
-     "on": "2026-12-16"
+     "on": "2026-12-17",
+     "principle": "Harmonious passion supports well-being and positive affect, whereas obsessive passion is linked to negative outcomes, problematic behaviors, and decreased well-being.",
+     "findings": [
+      {
+       "finding": "Harmonious passion is linked to positive psychological well-being, while obsessive passion is associated with negative physical symptoms and problematic behaviors.",
+       "quote": "Conversely, harmonious passion was positively associated with both types of psychological well-being. This general pattern of results suggests that obsessive passion for gaming is an important predictor of the negative outcomes of gaming",
+       "source": "https://europepmc.org/article/MED/19366320"
+      },
+      {
+       "finding": "In older adults, harmonious passion increases subjective well-being through positive affect, while obsessive passion is associated with decreases in well-being.",
+       "quote": "Results showed that harmonious passion, through its influence on positive affect experienced during activity engagement, is associated with increases in SWB, whereas obsessive passion is associated with decreases in SWB.",
+       "source": "https://europepmc.org/article/MED/18459601"
+      },
+      {
+       "finding": "Harmonious passion predicts positive spontaneous thoughts about an activity, which in turn mediates the relationship between that passion and mental well-being.",
+       "quote": "Harmonious and obsessive passion both predicted more frequent spontaneous thoughts, but only harmonious passion predicted thought positivity.",
+       "source": "https://europepmc.org/article/MED/35655861"
+      },
+      {
+       "finding": "Obsessive passion is a strong predictor of exercise addiction, which may be interpreted differently by athletes compared to non-athletes.",
+       "quote": "Obsessive passion and dedication to sports emerged as strong predictors of exercise addiction.",
+       "source": "https://europepmc.org/article/MED/27363466"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://europepmc.org/article/MED/19366320",
+       "title": "On the costs and benefits of gaming: the role of passion",
+       "authors": "Lafrenière MA, Vallerand RJ, Donahue EG, Lavigne GL.",
+       "year": "2009",
+       "journal": "Cyberpsychology & behavior : the impact of the Internet, multimedia and virtual reality on behavior and society"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/18459601",
+       "title": "An examination of the relationship between passion and subjective well-being in older adults",
+       "authors": "Rousseau FL, Vallerand RJ.",
+       "year": "2008",
+       "journal": "International journal of aging & human development"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/35655861",
+       "title": "Of passions and positive spontaneous thoughts",
+       "authors": "Rice EL, Fredrickson BL.",
+       "year": "2017",
+       "journal": "Cognitive therapy and research"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/27363466",
+       "title": "Exercise Addiction in Athletes and Leisure Exercisers: The Moderating Role of Passion",
+       "authors": "de la Vega R, Parastatidou IS, Ruíz-Barquín R, Szabo A.",
+       "year": "2016",
+       "journal": "Journal of behavioral addictions"
+      }
+     ]
     },
     {
      "key": "when_moving_itself_becomes_a_compulsion",
      "name": "when moving itself becomes a compulsion",
-     "state": "next",
+     "state": "read",
      "tags": [
       "rest_and_kindness",
       "checks_in"
      ],
-     "on": "2026-12-16"
+     "on": "2026-12-17",
+     "principle": "Exercise addiction is a compulsive behavior characterized by excessive physical activity despite negative health consequences, often linked to eating disorders or body image issues.",
+     "when_it_does_not_apply": "There is no widely accepted diagnostic model or concrete criteria for exercise addiction, making it difficult to definitively identify in a casual setting.",
+     "findings": [
+      {
+       "finding": "Exercise addiction is not a formal disorder in the DSM-5, but it is recognized as a behavioral addiction where exercise becomes compulsive and causes life dysfunction.",
+       "quote": "Exercise addiction is not listed as a disorder in the DSM-5. This type of addiction can be classified under a behavioral addiction in which a person's behavior becomes obsessive, compulsive, and/or causes dysfunction in a person's life.",
+       "source": "https://en.wikipedia.org/wiki/Exercise_addiction"
+      },
+      {
+       "finding": "While exercise is generally beneficial for mental health, exercise addiction is estimated to affect only a very small percentage of the population.",
+       "quote": "Conversely, there is little evidence to suggest that exercise addiction is identifiable in no more than a very small percentage of exercisers.",
+       "source": "https://europepmc.org/article/MED/10610081"
+      },
+      {
+       "finding": "Individuals with eating disorders or body image dissatisfaction are at higher risk for developing compulsive exercise behaviors.",
+       "quote": "Exercise addiction shows a high comorbidity with eating disorders. ... A body image disorder can likely cause exercise addiction as well.",
+       "source": "https://en.wikipedia.org/wiki/Exercise_addiction"
+      },
+      {
+       "finding": "Signs of exercise addiction include exercising despite injury, experiencing withdrawal symptoms when unable to exercise, and prioritizing exercise over personal or professional responsibilities.",
+       "quote": "Five indicators of exercise addiction are: An increase in exercise that may be labeled as detrimental, or becomes harmful. ... Exercising through trauma and despite physical injuries.",
+       "source": "https://en.wikipedia.org/wiki/Exercise_addiction"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Exercise_addiction",
+       "title": "Exercise addiction",
+       "authors": "Wikipedia contributors",
+       "journal": "Wikipedia"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/10610081",
+       "title": "The influence of physical activity on mental well-being",
+       "authors": "Fox KR.",
+       "year": "1999",
+       "journal": "Public health nutrition"
+      }
+     ]
     },
     {
      "key": "bonds_with_one_side_only",
      "name": "bonds with one side only",
-     "state": "next",
+     "state": "read",
      "tags": [
       "social_connection"
      ],
-     "on": "2026-12-16"
+     "on": "2026-12-17",
+     "principle": "One-sided bonds with media figures can both alleviate loneliness and contribute to it, depending on the user's social context and the nature of the relationship.",
+     "when_it_does_not_apply": "The findings regarding the mitigation of loneliness are particularly noted in the context of marginalized groups or during periods of social crisis like the COVID-19 pandemic.",
+     "findings": [
+      {
+       "finding": "Dependency on parasocial relationships is positively associated with increased feelings of loneliness.",
+       "quote": "We found that dependency on parasocial relationships is positively related with loneliness but negatively correlated with interpersonal distrust",
+       "source": "https://europepmc.org/article/MED/23697533"
+      },
+      {
+       "finding": "Strong parasocial relationships can weaken the link between loneliness and depression symptoms for marginalized individuals during crises.",
+       "quote": "The associations between family support and loneliness, and between loneliness and depression symptoms, were weakened by high parasocial relationship strength.",
+       "source": "https://europepmc.org/article/MED/38283392"
+      },
+      {
+       "finding": "Individuals experiencing higher levels of loneliness may turn to parasocial interactions to fulfill their social needs.",
+       "quote": "Crucially, a greater negative impact of COVID-19 (e.g., loneliness) predicted feelings of connectedness with the artist, possibly because participants fulfilled their social needs with this parasocial interaction.",
+       "source": "https://europepmc.org/article/MED/34108911"
+      },
+      {
+       "finding": "Parasocial relationships can have both positive and negative impacts on well-being, including promoting healthy behaviors or causing negative self-comparisons.",
+       "quote": "PSRs on social media can promote healthy attitudes and behaviors and lower health-related stigma, but may adversely impact mental health through negative self-comparisons.",
+       "source": "https://europepmc.org/article/MED/35219157"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://europepmc.org/article/MED/23697533",
+       "title": "Social and parasocial relationships on social network sites and their differential relationships with users' psychological well-being",
+       "authors": "Baek YM, Bae Y, Jang H.",
+       "year": "2013",
+       "journal": "Cyberpsychology, behavior and social networking"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/38283392",
+       "title": "Parasocial Relationships and Depression Among LGBQ Emerging Adults Living With Their Parents During COVID-19: The Potential for Online Support",
+       "authors": "Woznicki N, Arriaga AS, Caporale-Berkowitz NA, Parent MC.",
+       "year": "2021",
+       "journal": "Psychology of sexual orientation and gender diversity"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/34108911",
+       "title": "Livestream Experiments: The Role of COVID-19, Agency, Presence, and Social Context in Facilitating Social Connectedness",
+       "authors": "Onderdijk KE, Swarbrick D, Van Kerrebroeck B, Mantei M, Vuoskoski JK, Maes PJ, Leman M.",
+       "year": "2021",
+       "journal": "Frontiers in psychology"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/35219157",
+       "title": "Parasocial relationships, social media, & well-being",
+       "authors": "Hoffner CA, Bond BJ.",
+       "year": "2022",
+       "journal": "Current opinion in psychology"
+      }
+     ]
     },
     {
      "key": "answering_to_another_person",
      "name": "answering to another person",
-     "state": "next",
+     "state": "read",
      "tags": [
       "social_connection",
       "reason_to_return"
+     ],
+     "on": "2026-12-17",
+     "principle": "Social support and connection to others are key factors that help people maintain regular exercise and treatment adherence.",
+     "when_it_does_not_apply": "The findings primarily focus on chronic patients, older adults, and those in physiotherapy or cardiac recovery; the impact of social support may vary for healthy individuals or different age groups.",
+     "findings": [
+      {
+       "finding": "Strong evidence links poor social support to low adherence to exercise programs.",
+       "quote": "There was strong evidence that poor treatment adherence was associated with low levels of physical activity at baseline or in previous weeks, low in-treatment adherence with exercise, low self-efficacy, depression, anxiety, helplessness, poor social support/activity",
+       "source": "https://europepmc.org/article/MED/20163979"
+      },
+      {
+       "finding": "Social support and relatedness are among the most frequently identified factors for increasing exercise adherence in chronic patients and older adults.",
+       "quote": "Fourteen key factors were identified as relevant to increase adherence to physical exercise by at least ten reviews: (a) characteristics of the exercise program, (b) involvement of professionals from different disciplines, (c) supervision, (d) technology, (e) initial exploration of participant's characteristics, barrie",
+       "source": "https://europepmc.org/article/MED/33669679"
+      },
+      {
+       "finding": "Social support is recognized as a strategy to help patients improve adherence to lifestyle changes and therapies.",
+       "quote": "These include reducing the complexity of therapy by fixed-dose combination pills and less frequent dosing regimens, using medications that are associated with fewer adverse events (hypoglycemia or weight gain), educational initiatives with improved patient-healthcare provider communication, reminder systems and social ",
+       "source": "https://europepmc.org/article/MED/23990497"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://europepmc.org/article/MED/20163979",
+       "title": "Barriers to treatment adherence in physiotherapy outpatient clinics: a systematic review",
+       "authors": "Jack K, McLean SM, Moffett JK, Gardiner E.",
+       "year": "2010",
+       "journal": "Manual therapy"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/33669679",
+       "title": "Key Factors Associated with Adherence to Physical Exercise in Patients with Chronic Diseases and Older Adults: An Umbrella Review",
+       "authors": "Collado-Mateo D, Lavín-Pérez AM, Peñacoba C, Del Coso J, Leyton-Román M, Luque-Casado A, Gasque P, Fernández-Del-Olmo MÁ, Amado-Alonso D.",
+       "year": "2021",
+       "journal": "International journal of environmental research and public health"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/23990497",
+       "title": "Adherence to therapies in patients with type 2 diabetes",
+       "authors": "García-Pérez LE, Alvarez M, Dilla T, Gil-Guillén V, Orozco-Beltrán D.",
+       "year": "2013",
+       "journal": "Diabetes therapy : research, treatment and education of diabetes and related disorders"
+      }
      ]
     },
     {
@@ -2467,16 +2686,59 @@
     {
      "key": "dancing_together_and_pain",
      "name": "dancing together and pain",
-     "state": "next",
+     "state": "read",
      "tags": [
       "social_connection",
       "fun_and_energy"
+     ],
+     "on": "2026-12-17",
+     "principle": "Dance movement therapy can temporarily increase the body's threshold for pain, though professional dancers often develop high pain tolerance and continue dancing despite injury.",
+     "when_it_does_not_apply": "The findings regarding pain threshold increases are based on healthy adults in a therapeutic setting, which may differ from the experience of professional dancers who have chronic pain or specific cultural conditioning.",
+     "findings": [
+      {
+       "finding": "Acute dance intervention in healthy adults increases the pressure pain threshold across the entire body.",
+       "quote": "After 30 min of acute dance intervention, an increase in the PPT values of 10 test points occurred in the entire body of the participants in the experimental group",
+       "source": "https://europepmc.org/article/MED/39362506"
+      },
+      {
+       "finding": "Professional dancers often accept pain as a necessity and continue to dance despite it.",
+       "quote": "Pain seems to be accepted as a necessity, often ignored and dancing is continued despite pain.",
+       "source": "https://europepmc.org/article/MED/30098291"
+      },
+      {
+       "finding": "One study found no significant difference in pain sensitivity between recreational dancers and non-dancers.",
+       "quote": "Pain sensitivity was not significantly different between dancers and non-dancers (p = 0.159).",
+       "source": "https://europepmc.org/article/MED/29843883"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://europepmc.org/article/MED/39362506",
+       "title": "Analgesic effect of dance movement therapy: An fNIRS study",
+       "authors": "Wu CC, Yang J, Wang XQ.",
+       "year": "2024",
+       "journal": "NeuroImage"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/30098291",
+       "title": "Prevalence, localization, perception and management of pain in dance: an overview",
+       "authors": "Lampe J, Borgetto B, Groneberg DA, Wanke EM.",
+       "year": "2018",
+       "journal": "Scandinavian journal of pain"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/29843883",
+       "title": "Survey of Musculoskeletal Disorders Among Indian Dancers in Mumbai and Mangalore",
+       "authors": "Nair SP, Kotian S, Hiller C, Mullerpatan R.",
+       "year": "2018",
+       "journal": "Journal of dance medicine & science : official publication of the International Association for Dance Medicine & Science"
+      }
      ]
     },
     {
      "key": "dance_and_troubles_of_the_mind",
      "name": "dance and troubles of the mind",
-     "state": "waiting",
+     "state": "next",
      "tags": [
       "rest_and_kindness"
      ]
@@ -2484,7 +2746,7 @@
     {
      "key": "dance_and_sleep",
      "name": "dance and sleep",
-     "state": "waiting",
+     "state": "next",
      "tags": [
       "rest_and_kindness"
      ]
@@ -2492,7 +2754,7 @@
     {
      "key": "dance_and_how_a_person_sees_themselves",
      "name": "dance and how a person sees themselves",
-     "state": "waiting",
+     "state": "next",
      "tags": [
       "learner_as_dancer"
      ]
@@ -2500,7 +2762,7 @@
     {
      "key": "dance_and_the_muscles",
      "name": "dance and the muscles",
-     "state": "waiting",
+     "state": "next",
      "tags": [
       "body_adaptation",
       "progression"
@@ -2509,7 +2771,7 @@
     {
      "key": "dance_and_the_brain",
      "name": "dance and the brain",
-     "state": "waiting",
+     "state": "next",
      "tags": [
       "chunking",
       "long_road"
@@ -2518,7 +2780,7 @@
     {
      "key": "dance_and_good_mood",
      "name": "dance and good mood",
-     "state": "waiting",
+     "state": "next",
      "tags": [
       "fun_and_energy",
       "names_the_feeling"
@@ -5894,6 +6156,169 @@
  ],
  "papers": [
   {
+   "key": "paper-med-31152188",
+   "title": "Neural entrainment is associated with subjective groove and complexity for performed but not mechanical musical rhythms",
+   "on": "2026-12-17",
+   "tags": [
+    "feel_and_groove",
+    "music_early"
+   ],
+   "authors": "Cameron DJ, Zioga I, Lindsen JP, Pearce MT, Wiggins GA, Potter K, Bhattacharya J.",
+   "year": "2019",
+   "journal": "Experimental brain research",
+   "url": "https://europepmc.org/article/MED/31152188",
+   "cited_by": 25,
+   "principle": "Human-performed rhythms with natural timing variations are more effective at triggering the subjective desire to move than perfectly mechanical rhythms.",
+   "for_the_teacher": [
+    "Use music with natural, human-performed timing variations rather than perfectly quantized or mechanical tracks to encourage students to feel the groove.",
+    "Encourage students to focus on the 'feel' and musicality of the rhythm rather than striving for robotic, metronomic precision."
+   ],
+   "findings": [
+    {
+     "finding": "Human-performed rhythms are more effective at eliciting the subjective desire to move than mechanical rhythms.",
+     "quote": "Neural entrainment to performed rhythms, but not to mechanical ones, correlated with subjective desire to move and subjective complexity.",
+     "source": "https://europepmc.org/article/MED/31152188"
+    },
+    {
+     "finding": "Mechanical rhythms provide higher temporal precision but do not necessarily increase the subjective feeling of groove.",
+     "quote": "We found that mechanical rhythms elicited a greater degree of neural entrainment than performed rhythms, likely due to the greater temporal precision in the stimulus",
+     "source": "https://europepmc.org/article/MED/31152188"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/31152188",
+     "title": "Neural entrainment is associated with subjective groove and complexity for performed but not mechanical musical rhythms",
+     "authors": "Cameron DJ, Zioga I, Lindsen JP, Pearce MT, Wiggins GA, Potter K, Bhattacharya J.",
+     "year": "2019",
+     "journal": "Experimental brain research"
+    }
+   ]
+  },
+  {
+   "key": "paper-med-35588097",
+   "title": "A brief and efficient stimulus set to create the inverted U-shaped relationship between rhythmic complexity and the sensation of groove",
+   "on": "2026-12-17",
+   "tags": [
+    "feel_and_groove",
+    "music_early"
+   ],
+   "authors": "Stupacher J, Wrede M, Vuust P.",
+   "year": "2022",
+   "journal": "PloS one",
+   "url": "https://europepmc.org/article/MED/35588097",
+   "cited_by": 28,
+   "principle": "The sensation of groove, or the desire to move to music, is strongest when rhythmic complexity is at a moderate level.",
+   "for_the_teacher": [
+    "Select music with moderate rhythmic complexity to maximize the student's natural desire to move.",
+    "Avoid overly simplistic or overly chaotic rhythms if you want to encourage a strong sense of groove in your students."
+   ],
+   "findings": [
+    {
+     "finding": "The relationship between how complex a rhythm is and the feeling of groove follows an inverted U-shape.",
+     "quote": "the relationship between rhythmic complexity and the sensation of groove can be described by an inverted U-shape",
+     "source": "https://europepmc.org/article/MED/35588097"
+    },
+    {
+     "finding": "Rhythms that are either too simple or too complex are less effective at inducing the sensation of groove.",
+     "quote": "the sensation of groove is strongest when a rhythm is moderately complex, i.e., when the rhythm hits the sweet spot between being too simple to be engaging and too complex",
+     "source": "https://europepmc.org/article/MED/35588097"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/35588097",
+     "title": "A brief and efficient stimulus set to create the inverted U-shaped relationship between rhythmic complexity and the sensation of groove",
+     "authors": "Stupacher J, Wrede M, Vuust P.",
+     "year": "2022",
+     "journal": "PloS one"
+    }
+   ]
+  },
+  {
+   "key": "paper-med-30671000",
+   "title": "Creative Arts Interventions to Address Depression in Older Adults: A Systematic Review of Outcomes, Processes, and Mechanisms",
+   "on": "2026-12-17",
+   "tags": [
+    "social_connection",
+    "feel_and_groove",
+    "play_and_variation"
+   ],
+   "authors": "Dunphy K, Baker FA, Dumaresq E, Carroll-Haskins K, Eickholt J, Ercole M, Kaimal G, Meyer K, Sajnani N, Shamir OY, Wosch T.",
+   "year": "2018",
+   "journal": "Frontiers in psychology",
+   "url": "https://europepmc.org/article/MED/30671000",
+   "cited_by": 66,
+   "principle": "Creative arts interventions, including dance, improve mental health in older adults by fostering physical, social, and emotional mechanisms of change.",
+   "for_the_teacher": [
+    "Focus on movements that build physical strength to leverage the neurochemical benefits of dance.",
+    "Incorporate opportunities for creative expression and aesthetic pleasure to support emotional processing.",
+    "Design activities that encourage social interaction and connection between participants."
+   ],
+   "findings": [
+    {
+     "finding": "Dance movement interventions contribute to positive outcomes for older adults experiencing depression.",
+     "quote": "Our analysis of 75 articles (17 art, 13 dance, 4 drama, and 41 music) indicates mostly significant quantitative or positive qualitative findings",
+     "source": "https://europepmc.org/article/MED/30671000"
+    },
+    {
+     "finding": "Physical and social mechanisms, such as increased strength and social connection, are key to the effectiveness of these interventions.",
+     "quote": "Mechanisms of change gleaned from the studies that were common across modalities include physical (e.g., increased muscle strength; neurochemical effects, such as endorphin release), intra-personal (e.g., enhanced self-concept, strengthened agency and mastery; processing and communication of emotions), cultural (e.g., ",
+     "source": "https://europepmc.org/article/MED/30671000"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/30671000",
+     "title": "Creative Arts Interventions to Address Depression in Older Adults: A Systematic Review of Outcomes, Processes, and Mechanisms",
+     "authors": "Dunphy K, Baker FA, Dumaresq E, Carroll-Haskins K, Eickholt J, Ercole M, Kaimal G, Meyer K, Sajnani N, Shamir OY, Wosch T.",
+     "year": "2018",
+     "journal": "Frontiers in psychology"
+    }
+   ]
+  },
+  {
+   "key": "paper-med-24740381",
+   "title": "Syncopation, body-movement and pleasure in groove music",
+   "on": "2026-12-17",
+   "tags": [
+    "feel_and_groove",
+    "music_early"
+   ],
+   "authors": "Witek MA, Clarke EF, Wallentin M, Kringelbach ML, Vuust P.",
+   "year": "2014",
+   "journal": "PloS one",
+   "url": "https://europepmc.org/article/MED/24740381",
+   "cited_by": 181,
+   "principle": "Moderate levels of rhythmic syncopation in music are most effective at stimulating the desire to move and creating a sense of pleasure.",
+   "for_the_teacher": [
+    "Select music tracks with a moderate level of syncopation to naturally encourage students to move.",
+    "Explain to students how the rhythmic complexity of the music is designed to invite physical movement."
+   ],
+   "when_it_does_not_apply": "The study specifically notes that the relationship between syncopation and the desire to move is most pronounced for participants who already enjoy dancing to music.",
+   "findings": [
+    {
+     "finding": "There is an inverted U-shaped relationship between the amount of syncopation in music and a listener's desire to move.",
+     "quote": "the results showed that medium degrees of syncopation elicited the most desire to move and the most pleasure, particularly for participants who enjoy dancing to music.",
+     "source": "https://europepmc.org/article/MED/24740381"
+    },
+    {
+     "finding": "Syncopation serves as a key structural element that influences how people physically respond to and enjoy groove-based music.",
+     "quote": "syncopation seems to be an important structural factor in embodied and affective responses to groove.",
+     "source": "https://europepmc.org/article/MED/24740381"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/24740381",
+     "title": "Syncopation, body-movement and pleasure in groove music",
+     "authors": "Witek MA, Clarke EF, Wallentin M, Kringelbach ML, Vuust P.",
+     "year": "2014",
+     "journal": "PloS one"
+    }
+   ]
+  },
+  {
    "key": "paper-med-28446864",
    "title": "Neural Entrainment to Polyrhythms: A Comparison of Musicians and Non-musicians",
    "on": "2026-12-16",
@@ -8608,6 +9033,6 @@
    ]
   }
  ],
- "fingerprint": "a64aede261ff3019",
+ "fingerprint": "c6ea32a1788150bf",
  "updated": "2026-12-17"
 }

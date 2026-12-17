@@ -1,13 +1,93 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Overly suggestive movements",
+          "Complex syncopation"
+        ],
+        "counts": "1-2, 1-2",
+        "duration_minutes": "15",
+        "game_version": "A 'follow the leader' game where the 'drummer' must clap whenever the 'dancer' jumps."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid hip snapping",
+          "Deep knee bends",
+          "Fast pivots"
+        ],
+        "counts": "Simple 1-2 march.",
+        "seated_version": "Focus on upper body undulations and arm gestures while seated.",
+        "standing_version": "Gentle hip swaying with hand support on a chair.",
+        "tempo_and_range": "Reduce tempo significantly; focus on fluid rather than percussive movement."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Used for balance and expressive gestures during the 'belly dance' undulations.",
+      "difficulty": "intermediate",
+      "footwork": "Improvisational steps that dictate the rhythm for the lead drummer.",
+      "formation_and_space": "Soloist in the center of a community circle (lawonn).",
+      "hips_and_torso": "Undulating, sensual movements; frequently described as a belly dance.",
+      "levels_and_jumps": "Primarily grounded with occasional level changes to emphasize the hip work.",
+      "partnering": "Dialogue between the dancer and the makè drummer.",
+      "posture": "Flexible torso with a focus on the center of gravity in the hips.",
+      "signature_moves": [
+        {
+          "description": "Fluid, wave-like movements of the abdominal muscles and hips.",
+          "name": "Belly undulation"
+        }
+      ],
+      "tempo_feel": "Fast and energetic.",
+      "what_to_avoid": "Avoid rigid posture; the dance requires 'instinct' and 'resilience' in movement."
+    },
+    "music_profile": {
+      "instruments": [
+        "Boula (large drum)",
+        "Makè (lead drum)",
+        "Chacha (calabash shaker)",
+        "Ti-bwa (wooden sticks)"
+      ],
+      "meter": "2/4",
+      "mood_keywords": [
+        "joyful",
+        "festive",
+        "sensual",
+        "energetic"
+      ],
+      "musical_form": "Repetitive base with soloist improvisation.",
+      "reference_recordings": [
+        {
+          "artist": "William Flessel",
+          "title": "Message Ka"
+        }
+      ],
+      "rhythm_pattern": "Repetitive 2-beat foundation with syncopated improvisations on the weak times.",
+      "sound_description": "A driving, fast-paced 2-beat drum rhythm characterized by the deep, steady pulse of the boula and the sharp, conversational snapping of the makè, accompanied by gritty call-and-response vocals.",
+      "tempo_bpm": "Fast",
+      "vocal_style": "Responsorial (call and response), guttural, nasal, and rough."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Enter the lawonn (circle) and establish eye contact with the makè drummer.",
+        "Initiate a 2-beat rhythmic step to match the boula drums.",
+        "Execute undulating movements of the hips and torso (belly dance style).",
+        "Perform improvisational gestures or footwork 'phrases' for the makè to mimic.",
+        "Exit the circle to allow the next dancer to enter."
+      ],
+      "formation": "Lawonn (circle) with a central soloist",
+      "level_notes": "Requires high physical coordination between the torso and feet, and the ability to improvise in response to live drumming.",
+      "rhythm": "2-beat, fast tempo"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "627d5e2d35ae620e93c8e9a97ec93b40f82095030753112953d1ed493e65d530",
+  "fingerprint": "bb7a015c7751b6cc2405e76a355d215382a283e70c1907f9e5f0afd27cd0d901",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +95,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific 'phrases types' (standard phrases) used by the makè to respond to Toumblak dancers? Evidence needed: https://fr.wikipedia.org/wiki/Gwoka"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +112,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How do the specific 'undulating' movements of Toumblak differ mechanically from the 'belly dance' of North Africa? Evidence needed: https://fr.wikipedia.org/wiki/Gwoka"
     ]
   },
   "id": "atlas:toumblak",
@@ -45,8 +124,27 @@
   ],
   "music_options": [],
   "name": "Toumblak",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "f5bd880e4bc2e226",
+      "next_evidence": "https://fr.wikipedia.org/wiki/Gwoka",
+      "question": "How do the specific 'undulating' movements of Toumblak differ mechanically from the 'belly dance' of North Africa?",
+      "source": "https://fr.wikipedia.org/wiki/Gwoka",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure the movement profile is culturally accurate and not just using 'belly dance' as a generic descriptor."
+    },
+    {
+      "domain": "research",
+      "id": "6324e7c338a1af86",
+      "next_evidence": "https://fr.wikipedia.org/wiki/Gwoka",
+      "question": "What are the specific 'phrases types' (standard phrases) used by the makè to respond to Toumblak dancers?",
+      "source": "https://fr.wikipedia.org/wiki/Gwoka",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide concrete teaching material for the interaction between drummer and dancer."
+    }
+  ],
+  "research_file": "research_results/toumblak.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +156,9 @@
   "slug": "toumblak",
   "sources": [
     "https://en.wikipedia.org/wiki/Gwo_ka",
-    "https://www.guadeloupe-islands.com/7-rhythms-of-gwo-ka/"
+    "https://www.wikidata.org/wiki/Q2915789",
+    "https://fr.wikipedia.org/wiki/Gwoka",
+    "https://es.wikipedia.org/wiki/Gwoka"
   ],
   "state": "researching",
   "video_evidence": []

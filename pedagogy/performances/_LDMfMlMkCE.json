@@ -1,0 +1,83 @@
+{
+ "youtube_id": "_LDMfMlMkCE",
+ "slug": "cotillion-france",
+ "dance": "Cotillion",
+ "kind": "performance",
+ "analysed_at": "2026-12-17T18:43:51Z",
+ "url": "https://www.youtube.com/watch?v=_LDMfMlMkCE",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "not_the_dance",
+ "observation": {
+  "setting": "outdoor evening event, likely a formal celebration or party",
+  "dancers": "large group of mixed men and women, dancing in couples",
+  "formation_and_space": "couples in a large circle, moving in and out, and rotating",
+  "posture": "upright, formal, and elegant",
+  "footwork": "rhythmic stepping, including walking, turning, and small jumps; exact footwork is obscured by long dresses",
+  "arms_and_hands": "arms held in various positions, often extended or holding hands with partners; some hand gestures and waving",
+  "hips_and_torso": "minimal movement, maintaining a formal and upright posture",
+  "partnering": "couples hold hands, spin, and move in coordination with each other",
+  "levels_jumps_turns": "some small jumps and frequent turns, with occasional kneeling",
+  "costume_and_props": "women in matching yellow ball gowns, men in black suits with white gloves",
+  "cannot_infer": "exact footwork is obscured by the long, voluminous skirts of the women's dresses; camera angles and distance make some details difficult to discern",
+  "music_heard": {
+   "instruments": [
+    "synthesizer",
+    "percussion"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 5,
+    "what": "couples in a circle, women holding their skirts and moving in unison"
+   },
+   {
+    "start_s": 12,
+    "end_s": 16,
+    "what": "all dancers simultaneously kneel on one knee"
+   },
+   {
+    "start_s": 23,
+    "end_s": 28,
+    "what": "couples perform a synchronized turn while holding hands"
+   },
+   {
+    "start_s": 112,
+    "end_s": 117,
+    "what": "women form a line and perform a synchronized movement with their arms"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-17T18:56:30Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a modern choreographed group performance or party routine",
+    "why": "The use of synthesizer music, matching yellow gowns, and synchronized kneeling/waving indicates a modern choreographed routine rather than a traditional 18th-century social cotillion.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "a formal ball dance or promenade in a circle",
+    "why": "The video shows couples in a large circle doing synchronized modern ball routines, not the four-couple square formation characteristic of the traditional cotillion.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
+}

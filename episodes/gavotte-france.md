@@ -1,6 +1,6 @@
 # Gavotte — episode pack
 
-*Status: draft · built 2026-12-16 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -79,7 +79,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Contretemps: Hop on the supporting leg while extending the free leg forward.
 NARRATION: Step forward on the toes (pointe).
-NARRATION: Count it: count the 2/2 or 4/4 bar out loud, then in pairs of bars.
+NARRATION: Count it: the teacher does not use a formal counting scheme, but descr.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +108,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 2/2 or 4/4 bar out loud, then in pairs of bars. The meter is 2/2 or 4/4.
+NARRATION: Count: the teacher does not use a formal counting scheme, but descr. The meter is 2/2 or 4/4.
 NARRATION: Rhythm pattern: Two quarter-note upbeat leading to a strong downbeat..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -120,10 +120,10 @@ NARRATION: Step 1: Contretemps: Hop on the supporting leg while extending the fr
 NARRATION: Step 2: Step forward on the toes (pointe).
 NARRATION: Footwork from the sources: Small springs and steps on the toes (pointe).
 NARRATION: Drill: Clapping the 3-4-1-2 rhythm
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 2/2 or 4/4 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, but descr · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step forward again on the toes.
@@ -131,7 +131,7 @@ NARRATION: Step 4: Assemblé: Jump and land with both feet together in a closed 
 NARRATION: Drill: Walking the basic four-step double à gauche
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: count the 2/2 or 4/4 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, but descr · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -150,7 +150,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 1-2-3-4 foot taps while seated, focusing on the rhythmic upbeat with hand claps. · For children: The 'Kissing Circle' (replaced by a high-five or flower pass) where one couple dances in the middle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 2/2 or 4/4 bar out loud, then in pairs of bars.
+NARRATION: Count-in: the teacher does not use a formal counting scheme, but descr.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 72 bpm
@@ -181,7 +181,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 2/2 or 4/4 bar out loud, then in pairs of bars. The meter is 2/2 or 4/4.
+NARRATION: Count: the teacher does not use a formal counting scheme, but descr. The meter is 2/2 or 4/4.
 NARRATION: Rhythm pattern: Two quarter-note upbeat leading to a strong downbeat..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -192,10 +192,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Contretemps: Hop on the supporting leg while extending the free leg forward.
 NARRATION: Step 2: Step forward on the toes (pointe).
 NARRATION: Drill: Practicing the hop-step-step sequence on toes
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 2/2 or 4/4 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, but descr · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step forward again on the toes.
@@ -206,7 +206,7 @@ NARRATION: Drill: Executing the Assemblé landing with knees slightly bent
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the 2/2 or 4/4 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, but descr · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -225,7 +225,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 1-2-3-4 foot taps while seated, focusing on the rhythmic upbeat with hand claps. · For children: The 'Kissing Circle' (replaced by a high-five or flower pass) where one couple dances in the middle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 2/2 or 4/4 bar out loud, then in pairs of bars.
+NARRATION: Count-in: the teacher does not use a formal counting scheme, but descr.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Can be a long chain (open chain), a closed circle, or a formal ballroom square for four couples.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 72 bpm
@@ -256,7 +256,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 2/2 or 4/4 bar out loud, then in pairs of bars. The meter is 2/2 or 4/4.
+NARRATION: Count: the teacher does not use a formal counting scheme, but descr. The meter is 2/2 or 4/4.
 NARRATION: Rhythm pattern: Two quarter-note upbeat leading to a strong downbeat..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -266,10 +266,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step forward again on the toes.
 NARRATION: Step 2: Assemblé: Jump and land with both feet together in a closed position.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 2/2 or 4/4 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, but descr · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Contretemps de gavotte: A hop on one foot while the other extends, followed by two steps on the toes.
@@ -277,7 +277,7 @@ NARRATION: Assemblé: A jumping movement ending with feet together in a closed p
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the 2/2 or 4/4 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, but descr · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -295,7 +295,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 1-2-3-4 foot taps while seated, focusing on the rhythmic upbeat with hand claps. · For children: The 'Kissing Circle' (replaced by a high-five or flower pass) where one couple dances in the middle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 2/2 or 4/4 bar out loud, then in pairs of bars.
+NARRATION: Count-in: the teacher does not use a formal counting scheme, but descr.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Can be a long chain (open chain), a closed circle, or a formal ballroom square for four couples.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 72 bpm
@@ -334,9 +334,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 67 tutorial(s) of the classical-court family studied · videos studied: 67
-Counting: count the 2/2 or 4/4 bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: shoulders down; sindhet; one two; neutralize your pelvis; shoulders are dropped; squeeze your abs; keep your eyes locked; 1 2 3 4; boure; pas coup; c'est ici qu'on se spare; push over the shoe
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: the teacher does not use a formal counting scheme, but descr
+Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 2
+Cues: step close step point; step forward to the side back close
 
 Sources (9): https://en.wikipedia.org/wiki/Gavotte; https://www.wikidata.org/wiki/Q215742; https://fr.wikipedia.org/wiki/Gavotte_(danse); https://es.wikipedia.org/wiki/Gavota; https://de.wikipedia.org/wiki/Gavotte; https://it.wikipedia.org/wiki/Gavotta; https://archive.org/details/danceman056; https://archive.org/details/danceman085

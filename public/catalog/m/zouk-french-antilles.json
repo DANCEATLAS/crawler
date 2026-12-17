@@ -1,0 +1,239 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "zouk-french-antilles",
+ "name": "Zouk",
+ "on_the_starting_line": false,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 6,
+  "one_witness": 8,
+  "missing": 15
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "missing",
+   "the_catalogues_were_asked": false
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "Guadeloupe, Caribbean",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "A punchy, high-energy mix of electronic synthesis and traditional Guadeloupean drumming, characterized by bright brass fanfares, steady bass synthesizer grooves, and Creole vocal leads.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "held",
+   "value": "its music runs at 120–145 BPM",
+   "witnesses": [
+    "the dance's research",
+    "a measure of Zouk la sé sèl médikaman nou ni, Kassav’",
+    "a measure of Maldòn, Zouk Machine"
+   ],
+   "beats_a_minute": [
+    120,
+    145
+   ],
+   "measured": [
+    132.7,
+    138.7
+   ],
+   "say_otherwise": 0
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "4/4",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "missing"
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "Driving percussive polyrhythms based on gwo ka tambours paired with MIDI synth basslines.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "missing"
+  },
+  "beat_grids": {
+   "state": "held",
+   "value": 2,
+   "witnesses": [
+    "a measure of the sound of 2 recordings by 2 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "b45cdbc9-af5a-4533-bc7a-0e49ae358f1e",
+    "0b8fd8a9-f7b6-49e4-b58e-46b23ad739d2"
+   ]
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "Ka drums",
+    "Percussion",
+    "Synthesizers",
+    "MIDI instrumentation",
+    "Electric bass",
+    "Brass section",
+    "Guitar"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "Antillean Creole vocal delivery, ranging from energetic group call-and-response to smooth solo melodic lines.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "held",
+   "value": {
+    "major": 2,
+    "minor": 0,
+    "keys": {
+     "C major": 1,
+     "F major": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 2 recordings (AcousticBrainz)"
+   ]
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "Verse-chorus structure with extended percussive breaks and brass stabs.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "held",
+   "value": {
+    "shortest": 247,
+    "middle": 301,
+    "longest": 355
+   },
+   "witnesses": [
+    "the length of 2 real recordings"
+   ]
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "held",
+   "value": [
+    {
+     "title": "Zouk la sé sèl médikaman nou ni",
+     "performer": "Kassav’",
+     "musicbrainz": "b45cdbc9-af5a-4533-bc7a-0e49ae358f1e",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": true
+    },
+    {
+     "title": "Maldòn",
+     "performer": "Zouk Machine",
+     "musicbrainz": "0b8fd8a9-f7b6-49e4-b58e-46b23ad739d2",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": true
+    },
+    {
+     "title": "Love and Ka Dance",
+     "performer": "Kassav’",
+     "musicbrainz": "880ee737-e13c-46d2-b69f-649cb32c492d",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": true
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 0
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "missing"
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "held",
+   "value": [
+    "its tempo lies in the span the style holds",
+    "major or minor as the style's recordings are",
+    "its length is that of real pieces"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "Guadeloupe, Caribbean",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-17"
+}

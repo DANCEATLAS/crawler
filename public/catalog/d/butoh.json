@@ -174,6 +174,19 @@
   "tradition_status": "living",
   "tutorials": [
    {
+    "youtube_id": "OAXoDIIH4no",
+    "title": "Learn Butoh | Episode 1 | Butoh Manual | Demo #12: Ash Walk | butohmanual.com",
+    "channel": "shadowbody",
+    "level": "general",
+    "pos": 2,
+    "neg": 0,
+    "ratio": 2.0,
+    "evidence": [
+     "Thank you so much. You are a great teacher!😊"
+    ],
+    "lesson_status": "in_review"
+   },
+   {
     "youtube_id": "64sjo_jYuSE",
     "title": "Learn Butoh | Episode 0: Introduction | Lessons in Dark Dance",
     "channel": "shadowbody",
@@ -189,6 +202,17 @@
    {
     "youtube_id": "oeqsI-QFqAU",
     "title": "Learn Butoh | Episode 7: Face & Eyes | Lessons in Dark Dance",
+    "channel": "shadowbody",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "-UIEO0rVrHc",
+    "title": "Learn Butoh | Episode 5: Subtle Movement | Lessons in Dark Dance",
     "channel": "shadowbody",
     "level": "general",
     "pos": 0,
@@ -490,13 +514,9 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 9,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "arms",
     "label": "arms and hands"
@@ -523,6 +543,7 @@
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "signature_moves": "lesson",
    "lesson_plan": "lesson",
    "study_video": "lesson"
@@ -686,6 +707,117 @@
      "observation": "The teacher lies on the ground and demonstrates the 'Joint Spring' movement with his legs.",
      "viewpoint": "front, unknown",
      "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "1ZV_eXjDHtE",
+   "url": "https://www.youtube.com/watch?v=1ZV_eXjDHtE",
+   "title": "Learn Butoh | Episode 4: Density | Lessons in Dark Dance",
+   "channel": "shadowbody",
+   "analysed_on": "2026-12-17",
+   "level": "beginner",
+   "language": "English",
+   "parts": [
+    {
+     "t": "0:11",
+     "seconds": 11,
+     "segment": "intro",
+     "note": "Teacher introduces the topic of density and the term qualia."
+    },
+    {
+     "t": "2:16",
+     "seconds": 136,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates and explains the qualia of air."
+    },
+    {
+     "t": "3:18",
+     "seconds": 198,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates and explains the qualia of water."
+    },
+    {
+     "t": "4:50",
+     "seconds": 290,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates and explains the qualia of fire."
+    },
+    {
+     "t": "5:25",
+     "seconds": 325,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates and explains the qualia of earth."
+    },
+    {
+     "t": "6:49",
+     "seconds": 409,
+     "segment": "recap",
+     "note": "Teacher combines all four elements together."
+    }
+   ],
+   "steps": [
+    {
+     "name": "qualities of air",
+     "counts": "improvisational",
+     "description": "Light, airy movements inspired by wind and breath"
+    },
+    {
+     "name": "qualities of water",
+     "counts": "improvisational",
+     "description": "Fluid, continuous movements inspired by being inside a pool of water"
+    },
+    {
+     "name": "qualities of fire",
+     "counts": "improvisational",
+     "description": "Energetic, dynamic movements inspired by fire"
+    },
+    {
+     "name": "qualities of earth",
+     "counts": "improvisational",
+     "description": "Grounded, hard movements with stillness inspired by earth"
+    }
+   ],
+   "cues": [
+    "become that water",
+    "what does it feel like"
+   ],
+   "images": [
+    "like a feather",
+    "pool of water"
+   ],
+   "teacher_style": "The teacher guides the student through imaginative internalization of elemental qualities. They explain concepts philosophically before demonstrating corresponding movements.",
+   "distinctive_method": "Using philosophical concepts like qualia and elemental visualization to drive improvisational movement quality.",
+   "what_works": [
+    "Clear thematic structure based on elements",
+    "Visual overlay of elements during demonstrations"
+   ],
+   "what_hinders": [
+    "Philosophical explanations can be abstract for beginners"
+   ],
+   "evidence": [
+    {
+     "start_s": 216,
+     "end_s": 235,
+     "topic": "movement",
+     "observation": "Dancer moves arms loosely and lightly, walking and lowering to the floor with slow control",
+     "viewpoint": "front view, unknown mirror",
+     "cannot_infer": "exact muscle engagement",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 320,
+     "end_s": 340,
+     "topic": "movement",
+     "observation": "Dancer turns and articulates arms and hands with fluid, wave-like motions",
+     "viewpoint": "back view, unknown mirror",
+     "cannot_infer": "weight transfer specifics",
      "verification": "model_candidate"
     }
    ],
@@ -919,6 +1051,6 @@
   "polished": false,
   "file": "episodes/butoh.json"
  },
- "fingerprint": "2dc1408a29207290",
- "updated": "2026-12-16"
+ "fingerprint": "1793ab92d5f10dcc",
+ "updated": "2026-12-17"
 }

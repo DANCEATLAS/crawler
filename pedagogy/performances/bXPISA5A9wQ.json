@@ -1,0 +1,77 @@
+{
+ "youtube_id": "bXPISA5A9wQ",
+ "slug": "pasillo",
+ "dance": "Pasillo",
+ "kind": "performance",
+ "analysed_at": "2026-12-17T18:43:28Z",
+ "url": "https://www.youtube.com/watch?v=bXPISA5A9wQ",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "A public plaza in front of a church and a large decorative coffee cup sculpture, daytime.",
+  "dancers": "10 dancers, 5 men and 5 women, in couples.",
+  "formation_and_space": "Couples move in a circle and change positions, sometimes forming a line or grouping together.",
+  "posture": "Upright torso, knees slightly bent, weight shifts between feet.",
+  "footwork": "Small, rhythmic steps, often involving a side-to-side or forward-and-back motion, keeping time with the music.",
+  "arms_and_hands": "Arms are often extended or held at the waist, sometimes used to manipulate the skirts; partners hold hands or arms.",
+  "hips_and_torso": "Slight swaying of the torso, with some hip movement as part of the natural flow of the steps.",
+  "partnering": "Couples hold hands or arms, leading and following in turns and coordinated movements.",
+  "levels_jumps_turns": "Turns are frequent, with some small jumps and occasional kneeling poses.",
+  "costume_and_props": "Women wear colorful, multi-layered skirts and floral headpieces; men wear light-colored trousers, shirts, scarves, and hats.",
+  "cannot_infer": "The exact footwork is difficult to see due to the wide camera angles and the speed of the movement.",
+  "music_heard": {
+   "instruments": [
+    "guitar",
+    "accordion",
+    "percussion"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "triple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 11,
+    "end_s": 13,
+    "what": "Women spin while holding their skirts out, while men circle them."
+   },
+   {
+    "start_s": 22,
+    "end_s": 24,
+    "what": "Couples perform a close-hold turn, with the man guiding the woman."
+   },
+   {
+    "start_s": 104,
+    "end_s": 106,
+    "what": "A synchronized turn where partners hold hands high and rotate together."
+   },
+   {
+    "start_s": 230,
+    "end_s": 232,
+    "what": "The group ends in a final pose with some dancers kneeling and others standing with arms raised."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-17T18:56:11Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A group performance of the Pasillo Fiestero in a public plaza.",
+    "why": "The description matches the Pasillo's characteristic short, rhythmic steps, partner turns, and the regional 'fiestero' variant common in Colombian cultural presentations.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

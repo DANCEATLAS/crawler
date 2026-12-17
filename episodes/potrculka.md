@@ -1,8 +1,8 @@
 # Potrčulka — episode pack
 
-*Status: draft · built 2026-12-16 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A focused local ethnographer who emphasizes the precision of the footwork and the communal strength of the belt-hold.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Hurrying Women of Kočani
 NARRATION: This is Potrčulka. 20th century (documented 1977).
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (djBBiORZ4QQ)
 ON SCREEN: Title card: Potrčulka · North Macedonia · 20th century (documented 1977)
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: The dance is performed in a half-circle formation.
 NARRATION: Dancers use a specific grip where they hold their belts, placing the left hand over the right hand.
 NARRATION: The movement consists of small steps and small jumps performed on the half-feet (balls of the feet).
 NARRATION: Watch for Hurrying Jumps.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (djBBiORZ4QQ)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Half-circle formation.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -311,7 +311,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Dancers traditionally hold their belts, implying the use of traditional Macedonian folk dress which includes a belt (pojas) as a central component. The dance is performed in a half-circle, a formation typically used in village squares or communal gathering spaces during festivals.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'djBBiORZ4QQ', 'checked_by_vision_model': False, 'title': 'КУД Илинден Битола - Овчеполска потрчулка'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: The line of hands on belts, Dust kicking up from small jumps on the balls of feet, The curve of the half-circle formation
@@ -321,9 +321,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 364 tutorial(s) of the folk-circle family studied · videos studied: 364
+Source: 383 tutorial(s) of the folk-circle family studied · videos studied: 383
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; 1 2 3 4 5 6; step kick step kick; hop back; un dos tres; let's go; putar; adentro
+Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; remate; step kick step kick; hop back; golpe; 1 2 3 4 5 6; let's go; putar
 
 Sources (2): https://en.wikipedia.org/wiki/Potr%C4%8Dulka; https://www.wikidata.org/wiki/Q16947075

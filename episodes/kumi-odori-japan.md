@@ -1,8 +1,8 @@
 # Kumi Odori — episode pack
 
-*Status: draft · built 2026-12-16 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An experienced master performer from the Dento Kumi Odori Hozonkai, speaking with calm authority, measured cadence, and profound respect for ancestral technique.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Diplomat's Stage: Okinawa's Secret Court Drama
 NARRATION: This is Kumi Odori. 18th century (1719).
-ON SCREEN: Hero video, first 10 seconds (FAyYAv3fAQU)
+ON SCREEN: Hero video, first 10 seconds (qcbesojdlBQ)
 ON SCREEN: Title card: Kumi Odori · Japan · 18th century (1719)
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: The dance language is marked by deliberate slowness, deep physical co
 NARRATION: Movement is built around a smooth, continuous gliding walk across an eighteen-foot stage platform.
 NARRATION: Choreography operates across three structural tiers: realistic narrative actions, expressive emotional movements, and internal divertissements like travel dances (michiyuki).
 NARRATION: Watch for Gliding walk, Michiyuki, Eye-led head turn.
-ON SCREEN: Hero video full screen, 30–45 s (FAyYAv3fAQU)
+ON SCREEN: Hero video full screen, 30–45 s (qcbesojdlBQ)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Strictly limited to a maximum of six performers simultaneously on an eighteen-foot platform, using sparse stage arrangements.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -323,7 +323,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'FAyYAv3fAQU', 'checked_by_vision_model': False, 'title': 'The Path of Kumiodori - A Monkey Lured Him To Stage, It Taught Him To Love Dance // Viddsee.com'}
+Hero video: {'youtube_id': 'qcbesojdlBQ', 'checked_by_vision_model': True, 'title': '組踊が世界文化遺産Kumiodori  Intangible\u3000Cultural Heritage'}
 Images: 2 licensed — Jamie Price / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); Bunkakaikan / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: MISSING
 Motifs: Bare polished cypress or wooden platform stage., Snake-skin sanshin lute being plucked with precision., Close-up of gliding feet moving in seamless contact with the stage., Subtle shifting of painted eyes across an immobile, powdered face.
@@ -333,9 +333,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 67 tutorial(s) of the classical-court family studied · videos studied: 67
+Source: 76 tutorial(s) of the classical-court family studied · videos studied: 76
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: shoulders down; sindhet; one two; neutralize your pelvis; shoulders are dropped; squeeze your abs; keep your eyes locked; 1 2 3 4; boure; pas coup; c'est ici qu'on se spare; push over the shoe
+Cues: one two; sindhet; shoulders down; 1; 2; 3; 4; 5; 6; left foot forward; left foot back; bend both of your knees
 
 Sources (3): https://en.wikipedia.org/wiki/Kumi_Odori; https://www.wikidata.org/wiki/Q2656133; https://fr.wikipedia.org/wiki/Kumi_odori

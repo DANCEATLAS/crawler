@@ -29,24 +29,24 @@
   "tempo": "not described in sources",
   "counted_steps_from_lessons": [
    {
-    "name": "Robot Arm Swing",
-    "counts": "7-and-8-and-1-and-2",
-    "from_lesson": "ee_-Yhq3eN4"
-   },
-   {
-    "name": "Robot Body Lean",
-    "counts": "3-and-4-e-and-5-and-6",
-    "from_lesson": "ee_-Yhq3eN4"
-   },
-   {
-    "name": "Robot Leg Step",
-    "counts": "7-and-8-and-1-e-and-2-and",
-    "from_lesson": "ee_-Yhq3eN4"
-   },
-   {
-    "name": "Wrist Twist",
+    "name": "arm swing",
     "counts": "1-2",
-    "from_lesson": "A5W6d-ocn1I"
+    "from_lesson": "ee_-Yhq3eN4"
+   },
+   {
+    "name": "turn",
+    "counts": "3-4",
+    "from_lesson": "ee_-Yhq3eN4"
+   },
+   {
+    "name": "lean",
+    "counts": "5-6",
+    "from_lesson": "ee_-Yhq3eN4"
+   },
+   {
+    "name": "arm lock",
+    "counts": "7-8",
+    "from_lesson": "ee_-Yhq3eN4"
    }
   ],
   "avoid": "Loose or fluid movements that break the mechanical illusion."
@@ -58,45 +58,35 @@
    "Not coordinating the head and body movements"
   ],
   "what_teachers_say": [
-   "swing stop",
-   "lean forward",
-   "arm up",
-   "elbow up"
+   "start",
+   "stop",
+   "turn",
+   "lean"
   ],
   "pictures_teachers_use": [
-   "the first swing uses force to create the swing, but then you need to relax",
+   "motor starting and stopping",
    "Holding a teacup",
    "A knob bringing your hand up"
   ],
-  "care": [
-   "none"
-  ],
+  "care": [],
   "from": "the lessons studied for this dance, as a machine read them"
  },
  "show": [
-  {
-   "what": "demo",
-   "youtube_id": "ee_-Yhq3eN4",
-   "start": 5,
-   "end": 15,
-   "note": "The teacher performs the full dance routine.",
-   "from": "the lesson study"
-  },
   {
    "what": "breakdown",
    "youtube_id": "ee_-Yhq3eN4",
    "start": 35,
    "end": 75,
-   "note": "The teacher breaks down the first part of the dance, focusing on arm movements.",
+   "note": "The teacher breaks down the first part of the dance, focusing on arm movements and turns.",
    "from": "the lesson study",
-   "part_ends": 95
+   "part_ends": 193
   },
   {
    "what": "count",
    "youtube_id": "ee_-Yhq3eN4",
    "start": 193,
    "end": 206,
-   "note": "The teacher introduces the counting scheme for the routine.",
+   "note": "The teacher introduces the counting scheme for the dance.",
    "from": "the lesson study"
   },
   {
@@ -104,7 +94,7 @@
    "youtube_id": "ee_-Yhq3eN4",
    "start": 206,
    "end": 246,
-   "note": "The teacher practices the routine at a slower tempo.",
+   "note": "The teacher practices the dance at a slower tempo with counts.",
    "from": "the lesson study",
    "part_ends": 257
   },
@@ -127,9 +117,9 @@
     "level": "beginner",
     "published": "2018-11-07",
     "minutes": 17,
-    "counting": "7-and-8-and-1-and-2-e-and-3-and-4-e-and-5-and-6-and-7-and-8-",
-    "works": "The teacher breaks down the movements into very small, manageable parts.",
-    "hinders": "The counting scheme is quite complex and might be difficult for beginners to follow.",
+    "counting": "7-and-8-and-1-and-2-e-and-3-and",
+    "works": "The teacher breaks down the dance into small, manageable segments.",
+    "hinders": "The video is mirrored, which can be confusing for some learners.",
     "learners": {
      "comments_read": 100,
      "say_they_are_stuck": 0,
@@ -235,18 +225,18 @@
     ]
    },
    {
-    "slug": "electric-boogaloo",
-    "name": "electric boogaloo",
+    "slug": "jerkin",
+    "name": "Jerkin'",
     "ready": false,
     "why": [
-     "listed as related on its page",
      "same country",
-     "same family of dances"
+     "same family of dances",
+     "same meter"
     ]
    },
    {
-    "slug": "jerkin",
-    "name": "Jerkin'",
+    "slug": "watch-me-whip-nae-nae",
+    "name": "Watch Me (Whip/Nae Nae)",
     "ready": false,
     "why": [
      "same country",
@@ -282,5 +272,5 @@
   "clock_started": "2026-12-02"
  },
  "more": "d/robot.json",
- "updated": "2026-12-13"
+ "updated": "2026-12-17"
 }

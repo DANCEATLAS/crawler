@@ -1,0 +1,67 @@
+{
+ "youtube_id": "oOaE_OAOYyU",
+ "slug": "chukchu",
+ "dance": "Chukchu",
+ "kind": "performance",
+ "analysed_at": "2026-12-17T18:47:06Z",
+ "url": "https://www.youtube.com/watch?v=oOaE_OAOYyU",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor public square, likely a festival or religious procession",
+  "dancers": "large group of men, some dressed as clowns, others in varied costumes",
+  "formation_and_space": "lines and circles, moving across the open square",
+  "posture": "upright, with some bending and crouching",
+  "footwork": "rhythmic stepping, jumping, and hopping, often in sync with the music; precise footwork is difficult to see due to camera distance",
+  "arms_and_hands": "arms are active, often holding props like sticks, banners, or musical instruments",
+  "hips_and_torso": "some torso movement and swaying, but generally upright",
+  "partnering": "some interaction between dancers, including one instance of a dancer being carried on another's back",
+  "levels_jumps_turns": "jumps, crouching, and some floor-level movements",
+  "costume_and_props": "colorful, elaborate costumes including masks, hats, and capes; props include sticks, banners, and musical instruments",
+  "cannot_infer": "precise footwork and weight transfer are difficult to determine due to camera distance and low resolution",
+  "music_heard": {
+   "instruments": [
+    "brass instruments",
+    "drums",
+    "cymbals"
+   ],
+   "vocals": "none",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 136,
+    "end_s": 145,
+    "what": "a dancer is carried on the back of another dancer while they both move"
+   },
+   {
+    "start_s": 235,
+    "end_s": 245,
+    "what": "dancers in a circle formation, holding onto each other or props, moving in a coordinated fashion"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-17T18:59:42Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A traditional Peruvian festival dance performance in a public square.",
+    "why": "The video captures a festival performance of the Chukchu dance, featuring the characteristic masks, costumes, and theatrical character interactions typical of the Cusco region.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

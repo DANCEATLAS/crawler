@@ -164,6 +164,17 @@
      "Thank you so much! So helpful! I just came across this listening to lezginka songs and now I can do a basic dance too!"
     ],
     "lesson_status": "in_review"
+   },
+   {
+    "youtube_id": "QqBmBoKoyGk",
+    "title": "УРОК ЛЕЗГИНКИ ДЛЯ ДЕВУШЕК / ЖЕНСКАЯ ЛЕЗГИНКА / СВАДЕБНАЯ ЛЕЗГИНКА / ЛЕЗГИНКА ЗА 10 МИНУТ",
+    "channel": "Мурад Шихрагимов",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
    }
   ],
   "related_slugs": [
@@ -590,6 +601,148 @@
    }
   },
   {
+   "youtube_id": "N0DZaZp9dcE",
+   "url": "https://www.youtube.com/watch?v=N0DZaZp9dcE",
+   "title": "ЗАЖИГАТЕЛЬНАЯ ЛЕЗГИНКА / УРОК ЛЕЗГИНКИ / КАК ТАНЦЕВАТЬ ЛЕЗГИНКУ",
+   "channel": "Мурад Шихрагимов",
+   "analysed_on": "2026-12-17",
+   "level": "beginner",
+   "language": "Russian",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:14",
+     "seconds": 14,
+     "segment": "intro",
+     "note": "Teacher introduces the sequence and thanks viewers for their support."
+    },
+    {
+     "t": "1:00",
+     "seconds": 60,
+     "segment": "breakdown",
+     "note": "Teacher breaks down the sequence into parts, starting with the Chechen step."
+    },
+    {
+     "t": "1:35",
+     "seconds": 95,
+     "segment": "breakdown",
+     "note": "Teacher explains the side step technique."
+    },
+    {
+     "t": "3:06",
+     "seconds": 186,
+     "segment": "breakdown",
+     "note": "Teacher introduces a short, complex combination."
+    },
+    {
+     "t": "3:23",
+     "seconds": 203,
+     "segment": "slow_practice",
+     "note": "Teacher practices the footwork slowly, focusing on the right leg."
+    },
+    {
+     "t": "5:40",
+     "seconds": 340,
+     "segment": "layering",
+     "note": "Teacher adds arm movements to the previously learned footwork."
+    },
+    {
+     "t": "7:08",
+     "seconds": 428,
+     "segment": "other",
+     "note": "Teacher explains the transition with a clap and a leg lift."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Chechen step",
+     "counts": "1-8",
+     "description": "A foundational step involving rhythmic footwork."
+    },
+    {
+     "name": "Side step",
+     "counts": "1-2",
+     "description": "A step moving to the side with knees bent and toes pointed."
+    },
+    {
+     "name": "Combination",
+     "counts": "1-8",
+     "description": "A sequence involving footwork, leg lifts, and arm movements."
+    }
+   ],
+   "cues": [
+    "1-2-3-4-5-6-7-8",
+    "Knees slightly bent",
+    "Toes on the floor",
+    "Arms at shoulder level"
+   ],
+   "images": [
+    "The legs should not look wooden or stiff."
+   ],
+   "common_mistakes": [
+    "Knees pointing in the same direction instead of different directions.",
+    "Putting the heel on the floor instead of staying on the toes.",
+    "Closing the body posture.",
+    "Stiff legs making the dance look wooden."
+   ],
+   "safety": [
+    "Keep knees slightly bent to avoid a stiff, wooden appearance."
+   ],
+   "teacher_style": "The teacher is direct and methodical, breaking down complex sequences into smaller, manageable parts. He emphasizes precision in footwork and arm positioning, frequently repeating movements to ensure clarity.",
+   "distinctive_method": "The teacher uses a 'part-whole' method, where he teaches the footwork and arm movements separately before combining them into a full sequence.",
+   "what_works": [
+    "Clear, step-by-step breakdown",
+    "Repetition of movements",
+    "Multiple camera angles"
+   ],
+   "what_hinders": [
+    "Fast-paced demonstration without slow-motion playback"
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the full sequence with fluid, sharp movements.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 140,
+     "end_s": 150,
+     "topic": "movement",
+     "observation": "Close-up of footwork showing the weight on the toes and the cross-step.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 200,
+     "end_s": 210,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the side step, emphasizing the knee direction.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 330,
+     "end_s": 340,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the footwork for the combination from the back.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "QqBmBoKoyGk",
    "url": "https://www.youtube.com/watch?v=QqBmBoKoyGk",
    "title": "УРОК ЛЕЗГИНКИ ДЛЯ ДЕВУШЕК / ЖЕНСКАЯ ЛЕЗГИНКА / СВАДЕБНАЯ ЛЕЗГИНКА / ЛЕЗГИНКА ЗА 10 МИНУТ",
@@ -801,6 +954,6 @@
   "polished": false,
   "file": "episodes/lezginka.json"
  },
- "fingerprint": "3cf55eddb418b40c",
- "updated": "2026-12-16"
+ "fingerprint": "bbe2d199cc09eb4b",
+ "updated": "2026-12-17"
 }

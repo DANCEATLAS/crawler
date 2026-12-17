@@ -1,6 +1,6 @@
 # Mandilatos — episode pack
 
-*Status: draft · built 2026-12-16 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the origins & history section; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; lineage
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Handkerchiefs and mirrors: The wedding dance of Thrace
 NARRATION: This is Mandilatos. 19th century.
-ON SCREEN: Hero video, first 10 seconds (WFXUknXQjuY)
+ON SCREEN: Hero video, first 10 seconds (KHKaSWj4cTg)
 ON SCREEN: Title card: Mandilatos · Greece · 19th century
 MUSIC: theme (30 s)
 
@@ -31,7 +31,7 @@ NEEDS: occasions_and_meaning
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Mandili Wave.
-ON SCREEN: Hero video full screen, 30–45 s (WFXUknXQjuY)
+ON SCREEN: Hero video full screen, 30–45 s (KHKaSWj4cTg)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: couples moving in a wedding procession line or open space
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -305,7 +305,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'WFXUknXQjuY', 'checked_by_vision_model': False, 'title': 'Mαντηλάτος  - Mandilatos- Apodimi Compania - Αποδημη Κομπανια'}
+Hero video: {'youtube_id': 'KHKaSWj4cTg', 'checked_by_vision_model': False, 'title': 'Mandilatos'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Waving white mandilia handkerchiefs against village backdrops, Guests carrying ceremonial mirrors reflecting light along the path, Thracian gaida bagpipe player leading the musical procession
@@ -315,9 +315,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 364 tutorial(s) of the folk-circle family studied · videos studied: 364
+Source: 383 tutorial(s) of the folk-circle family studied · videos studied: 383
 Counting: count the 9/8 or regional Thracian meter bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; 1 2 3 4 5 6; step kick step kick; hop back; un dos tres; let's go; putar; adentro
+Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; remate; step kick step kick; hop back; golpe; 1 2 3 4 5 6; let's go; putar
 
 Sources (2): https://en.wikipedia.org/wiki/Music_of_Thrace; https://www.wikidata.org/wiki/Q2132478

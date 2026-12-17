@@ -442,6 +442,94 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "77bROwEZdA0",
+   "url": "https://www.youtube.com/watch?v=77bROwEZdA0",
+   "title": "Afrobeat Dance Moves Tutorial -  Coupé Décalé dance",
+   "channel": "OneHowto",
+   "analysed_on": "2026-12-17",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "5-6-7-8 / 1-2-3",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction of instructor and dance style"
+    },
+    {
+     "t": "0:34",
+     "seconds": 34,
+     "segment": "breakdown",
+     "note": "Breaking down the M'kpaye step"
+    },
+    {
+     "t": "1:47",
+     "seconds": 107,
+     "segment": "music_practice",
+     "note": "Practicing steps to music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "M'kpaye (Coupé Décalé Step)",
+     "counts": "1-2-3",
+     "description": "Walking organic steps lifting arms and tapping head, chest, and hip"
+    }
+   ],
+   "cues": [
+    "1, 2, 3",
+    "head, chest, hip",
+    "5, 6, 7 and"
+   ],
+   "images": [
+    "walk in an organic way"
+   ],
+   "teacher_style": "The instructor explains steps step-by-step with clear verbal directions and counts. She demonstrates alongside another dancer while facing the camera.",
+   "distinctive_method": "Breaking down a single step into components (head, chest, hip) with progressive counts.",
+   "what_works": [
+    "Clear breakdown of arm and foot coordination",
+    "Repetition of counts"
+   ],
+   "what_hinders": [
+    "Quick transitions between spoken instruction and music"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 15,
+     "topic": "teaching",
+     "observation": "Instructor stands in front of camera introducing the dance style with a backing dancer",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 40,
+     "end_s": 60,
+     "topic": "movement",
+     "observation": "Instructor demonstrates arm movements and walking steps slowly",
+     "viewpoint": "front, mirror",
+     "cannot_infer": "exact weight transfer",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 122,
+     "end_s": 142,
+     "topic": "movement",
+     "observation": "Instructor counts out loud and demonstrates head and chest touches",
+     "viewpoint": "front, mirror",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -509,6 +597,6 @@
   "polished": false,
   "file": "episodes/coupe-decale.json"
  },
- "fingerprint": "e910330bd9f65f91",
- "updated": "2026-12-16"
+ "fingerprint": "7c8ca0db9a33ed85",
+ "updated": "2026-12-17"
 }

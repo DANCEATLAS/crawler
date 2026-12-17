@@ -317,16 +317,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 11,
   "of": 15,
   "missing": [
    {
     "key": "story",
     "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
    },
    {
     "key": "posture",
@@ -337,19 +333,169 @@
     "label": "arms and hands"
    },
    {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "z0i7gLECbhw",
+   "url": "https://www.youtube.com/watch?v=z0i7gLECbhw",
+   "title": "LAS ORIHUELA - TUTORIAL CONTRADANZA",
+   "channel": "Las Orihuela",
+   "analysed_on": "2026-12-17",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3 / up-up",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "full_demo",
+     "note": "Demonstration of the routine to music."
+    },
+    {
+     "t": "1:03",
+     "seconds": 63,
+     "segment": "intro",
+     "note": "Introduction and welcome to the tutorial."
+    },
+    {
+     "t": "1:13",
+     "seconds": 73,
+     "segment": "breakdown",
+     "note": "Breakdown and teaching of Paso 1."
+    },
+    {
+     "t": "2:46",
+     "seconds": 166,
+     "segment": "breakdown",
+     "note": "Breakdown and teaching of Paso 2."
+    },
+    {
+     "t": "3:27",
+     "seconds": 207,
+     "segment": "breakdown",
+     "note": "Breakdown and teaching of Paso 3."
+    },
+    {
+     "t": "5:35",
+     "seconds": 335,
+     "segment": "music_practice",
+     "note": "Practice of all three steps with music."
+    },
+    {
+     "t": "6:39",
+     "seconds": 399,
+     "segment": "recap",
+     "note": "Closing remarks and goodbye."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Paso 1",
+     "counts": "1-2-3",
+     "description": "Alternating knee lifts and heel drops, stepping in place and tapping behind with feet crossed; Right hand on hip (imaginary sword), left hand behind back, torso turns slightly following the lifted kne",
+     "t": "1:13",
+     "seconds": 73
+    },
+    {
+     "name": "Paso 2",
+     "counts": "1-2-3",
+     "description": "Knee lifts with subtle side-to-side weight transfer; Right hand down when moving right, left hand up, moving side to side",
+     "t": "2:47",
+     "seconds": 167
+    },
+    {
+     "name": "Paso 3",
+     "counts": "1-2-3",
+     "description": "Foot touches behind, to the side, and heel forward, alternating weight shift; Arms open wide, matching the foot movement direction",
+     "t": "3:27",
+     "seconds": 207
+    }
+   ],
+   "cues": [
+    "Vamos a iniciar con las rodillas arriba",
+    "Punta atrás, punta al costado y talón adelante",
+    "Derecha, izquierda"
+   ],
+   "images": [
+    "Imaginar que tenemos una espadaíta en nuestra mano derecha",
+    "Mi espada imaginaria va a ir sobre mi hombro"
+   ],
+   "teacher_style": "The teacher uses an energetic and encouraging tone, breaking down steps clearly with imagery and demonstration from different angles. She provides counts and explains posture and body alignment for each step.",
+   "distinctive_method": "Using an imaginary sword to guide and anchor arm and torso movements during footwork.",
+   "what_works": [
+    "Clear step-by-step breakdown",
+    "Demonstrations from front and back angles",
+    "Visual metaphors for arm and body positioning"
+   ],
+   "what_hinders": [
+    "No slow-motion practice without music during breakdowns"
+   ],
+   "evidence": [
+    {
+     "start_s": 113,
+     "end_s": 130,
+     "topic": "teaching",
+     "observation": "Teacher introduces Step 1 using imagery with hands and explains knee lifts.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 203,
+     "end_s": 211,
+     "topic": "movement",
+     "observation": "Teacher demonstrates Step 1 from the back angle.",
+     "viewpoint": "back, unmirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 246,
+     "end_s": 257,
+     "topic": "teaching",
+     "observation": "Teacher introduces Step 2, demonstrating knee lifts and weight shifts.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 327,
+     "end_s": 341,
+     "topic": "teaching",
+     "observation": "Teacher introduces Step 3, detailing foot positions: toe back, side, and heel forward.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.1-flash-lite",
+     "gemini-3.5-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 53,
+    "to_s": 533,
+    "asked_on": "2026-12-17",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -359,6 +505,6 @@
   "polished": false,
   "file": "episodes/contradanza.json"
  },
- "fingerprint": "6015fe68bf26b673",
- "updated": "2026-12-16"
+ "fingerprint": "9e74db594c794883",
+ "updated": "2026-12-17"
 }

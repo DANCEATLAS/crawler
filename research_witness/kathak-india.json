@@ -1,0 +1,169 @@
+{
+ "slug": "kathak-india",
+ "version": 4,
+ "fingerprint": "b132c940ea9bfd62",
+ "asked_at": "2026-12-17T19:32:40Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Kathak",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Kathak",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Kathak",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Kathak",
+   "kind": "encyclopedia",
+   "chars": 1660
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kathak",
+   "kind": "encyclopedia",
+   "chars": 3633
+  },
+  {
+   "url": "https://archive.org/details/kathakdance00cent",
+   "kind": "book",
+   "chars": 3535
+  },
+  {
+   "url": "https://doi.org/10.5334/ijc.1073",
+   "kind": "study",
+   "chars": 1756,
+   "index": "doaj",
+   "title": "The Courtesan Project and the Tawa’ifs’ Cultural Commons"
+  },
+  {
+   "url": "https://univ-fcomte.hal.science/hal-04051787v1",
+   "kind": "study",
+   "chars": 780,
+   "index": "hal",
+   "title": "Voyages des cultures et des mémoires dans les arts de la scène\", revue Skén&graphie"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ1473958",
+   "kind": "study",
+   "chars": 1844,
+   "index": "eric",
+   "title": "Health-Related Components of Physical Fitness and Adiposity Indicators: A Comparative Study among Kathak Dancers and Non-Dancers of North India"
+  },
+  {
+   "url": "https://doi.org/10.4103/mjdrdypu.mjdrdypu_629_24",
+   "kind": "study",
+   "chars": 1416,
+   "index": "doaj",
+   "title": "Comparison of Pulmonary Functions, Aerobic Capacity, and Maximal Respiratory Pressures between Female Bharatanatyam Dancers, Kathak Dancers, and Age-Matched Controls"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ1279626",
+   "kind": "study",
+   "chars": 1062,
+   "index": "eric",
+   "title": "&apos;You Are Not Invisible&apos;: A Qualitative Study Examining Ritual, Pedagogical Relationships, and Student Visibility in Kathak Dance"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Kathak originates from traveling bards known as Kathakaar who told stories through dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kathak",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "It is the only Indian classical dance to incorporate Persian and Central Asian elements.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kathak",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance features rapid footwork called tatkar and spins called chakkars.",
+   "stands_on": "https://es.wikipedia.org/wiki/Kathak",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Lucknow gharana was established under the patronage of Wajid Ali Shah.",
+   "stands_on": "https://archive.org/details/kathakdance00cent",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers wear 100 to 150 bells on each ankle to emphasize the rhythm.",
+   "stands_on": "https://de.wikipedia.org/wiki/Kathak",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 0,
+  "otherwise": 0,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Kathak",
+   "quote": "Encuentra sus orígenes en los bardos nómadas de la India antigua del Norte conocidos como kathakas o cuentacuentos/narradores.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Kathak",
+   "quote": "En la actualidad esta danza contiene rasgos de danzas rituales y de templos, así como influencia del movimiento bhakti y características de la danza persa y de Asia central adquiridas durante el siglo XVI, importadas por las cortes reales d",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://fr.wikipedia.org/wiki/Kathak",
+   "quote": "Le Kathak est caractérisé par des frappes de pieds rapides et rythmées, les taatkar.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://es.wikipedia.org/wiki/Kathak",
+   "quote": "las gharanas de Jaipur, Lucknow, y Varanasi, nacidas respectivamente en las cortes de los reyes Kachwaha Rajput, los Nawab de Oudh y Varanasi.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://es.wikipedia.org/wiki/Kathak",
+   "quote": "Para enfatizar el trabajo de pies rítmico, extravagante y elaborado, se comenzó a utilizar hasta 150 cascabeles en cada pierna.",
+   "why": "the two readers differed"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 9,
+  "hal": 1,
+  "eric": 6
+ }
+}

@@ -142,6 +142,17 @@
      "Thank you so much for this lesson! Amazing teacher!"
     ],
     "lesson_status": "in_review"
+   },
+   {
+    "youtube_id": "uzg42APfN0M",
+    "title": "5分で学ぶ日本舞踊の基本「かぞえうた①」お辞儀と立ち座り｜The Basics of NIHON BUYO Kazo e Uta①Bowing, Sitting & Standing",
+    "channel": "nippon labo / 日本文化チャンネル",
+    "level": "beginner",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
    }
   ],
   "related_slugs": [
@@ -720,6 +731,113 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "vU0F11llwso",
+   "url": "https://www.youtube.com/watch?v=vU0F11llwso",
+   "title": "【日本舞踊のお稽古】第17回 おすべり わかりやすく6段階で解説します！/ Osuberi. six step! Easy to understand explanation",
+   "channel": "上條世乃絵  日本舞踊",
+   "analysed_on": "2026-12-17",
+   "level": "beginner",
+   "language": "Japanese",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces the lesson on 'Osuberi' (sliding step)."
+    },
+    {
+     "t": "0:45",
+     "seconds": 45,
+     "segment": "context",
+     "note": "The teacher references previous lessons on basic movements."
+    },
+    {
+     "t": "2:03",
+     "seconds": 123,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the 'Osuberi' step into six stages, starting with the first point."
+    },
+    {
+     "t": "4:46",
+     "seconds": 286,
+     "segment": "breakdown",
+     "note": "The teacher explains the second point, focusing on the direction of the heel."
+    },
+    {
+     "t": "7:03",
+     "seconds": 423,
+     "segment": "breakdown",
+     "note": "The teacher explains the third point, focusing on keeping the heel low."
+    }
+   ],
+   "steps": [
+    {
+     "name": "おすべり (Osuberi)",
+     "description": "A sliding step where the dancer steps and slides, keeping the heel low and moving it straight back."
+    }
+   ],
+   "cues": [
+    "踏んで滑る",
+    "かかとをまっすぐ後ろに引く",
+    "かかとをハイヒールにしない"
+   ],
+   "images": [
+    "かかとをハイヒールにしない (Don't make your heel like a high heel)"
+   ],
+   "common_mistakes": [
+    "足がばらつく (feet are scattered)",
+    "内股になる (becoming pigeon-toed)",
+    "ハイヒールになる (becoming like a high heel)"
+   ],
+   "safety": [
+    "お膝を曲げていきます (bend your knees)"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions for each movement. She emphasizes the importance of proper technique and posture, using both verbal explanations and visual demonstrations.",
+   "distinctive_method": "The teacher uses a 'six-stage' breakdown method to teach a single, fundamental movement, focusing heavily on the 'why' behind each technical detail.",
+   "what_works": [
+    "The teacher breaks down the movement into small, manageable steps.",
+    "She provides clear, repetitive demonstrations from different angles.",
+    "She explicitly points out common mistakes and how to correct them."
+   ],
+   "what_hinders": [
+    "The lesson is entirely in Japanese, which may be a barrier for non-Japanese speakers."
+   ],
+   "evidence": [
+    {
+     "start_s": 2,
+     "end_s": 5,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the Osuberi step, showing the sliding motion.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 224,
+     "end_s": 230,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the first point: stepping and sliding.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 239,
+     "end_s": 244,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the first point from the side.",
+     "viewpoint": "side, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "episodes": {
@@ -731,6 +849,6 @@
   "polished": false,
   "file": "episodes/nihon-buyo-japan.json"
  },
- "fingerprint": "6e7720f951e662e5",
- "updated": "2026-12-16"
+ "fingerprint": "634fbcea2ee454ef",
+ "updated": "2026-12-17"
 }

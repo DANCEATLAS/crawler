@@ -1,13 +1,75 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "5",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Solo dancer performing in the center of a circular gathering called a lawonn facing the drumming ensemble",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Solo improviser engaged in a caller-responder dialogue with the lead makè drummer",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "Swaying triple-time waltz rhythm",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Boula drum",
+        "Makè drum",
+        "Chacha",
+        "Ti-bwa"
+      ],
+      "meter": "3/4",
+      "mood_keywords": [
+        "swaying",
+        "charming",
+        "satirical",
+        "resilient",
+        "polyrhythmic"
+      ],
+      "musical_form": "Repetitive cyclic drum pattern with lead singer call-and-response and makè drumming improvisations",
+      "reference_recordings": [],
+      "rhythm_pattern": "Triple-meter woule pulse (rythme à 3 temps / 3/4 time)",
+      "sound_description": "A rolling 3/4 hand-drum rhythm anchored by deep boula drum strokes, accented by the dry crack of ti-bwa sticks and chacha shakers, topped by soloist lead singing and high-pitched makè drum punctuations.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Call-and-response (guttural, nasal, rough, or smooth soloist with vocal chorus)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Enter the lawonn circle responding to the lead soloist voice and boula triple pulse",
+        "Improvise foot movements in 3/4 rhythm while establishing eye and rhythmic contact with the makè drummer",
+        "Execute bodily shifts that prompt the makè drummer to respond with phrase-type accents"
+      ],
+      "formation": "Lawonn (open circle with soloist dancer in center)",
+      "level_notes": "Gwoka is an improvisational dance requiring active dialogic connection between dancer and makè drummer.",
+      "rhythm": "3/4 time (triple meter / 3 temps)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "b6f1cb4b3e36d10206b93d38642eb822565f3573ef99ad543ca583230f6720ad",
+  "fingerprint": "8c6a73b31871f9a20ca4074fd6c1c9ee6549f715b4413abd0803c7d496a1f500",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +77,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: footwork, posture, what_to_avoid",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +94,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific body mechanics and foot movements characterize the dancer's improvisation in woule? Evidence needed: Analysis of video field recordings from swaré léwoz gatherings in Guadeloupe."
     ]
   },
   "id": "atlas:woule",
@@ -45,7 +106,17 @@
   ],
   "music_options": [],
   "name": "Woule",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "58663ef6f68aea43",
+      "next_evidence": "Analysis of video field recordings from swaré léwoz gatherings in Guadeloupe.",
+      "question": "What specific body mechanics and foot movements characterize the dancer's improvisation in woule?",
+      "source": "https://en.wikipedia.org/wiki/Gwo_ka",
+      "status": "candidate_unreviewed",
+      "why_needed": "The available text sources establish that woule is in 3/4 time and improvisational, but do not describe specific steps or movement mechanics."
+    }
+  ],
   "research_file": "research_results/woule.json",
   "runtime_active": false,
   "scope": {
@@ -58,8 +129,10 @@
   "slug": "woule",
   "sources": [
     "https://en.wikipedia.org/wiki/Gwo_ka",
-    "https://ziloka.wordpress.com/2009/09/06/roots-of-guadeloupe-culture-gwoka/"
+    "https://www.wikidata.org/wiki/Q2915789",
+    "https://fr.wikipedia.org/wiki/Gwoka",
+    "https://es.wikipedia.org/wiki/Gwoka"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

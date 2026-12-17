@@ -746,92 +746,127 @@
    "url": "https://www.youtube.com/watch?v=x1tDen1HScw",
    "title": "Rumba dance steps for beginners - Rumba basic steps (American Style)",
    "channel": "Passion4dancing",
-   "analysed_on": "2026-11-04",
+   "analysed_on": "2026-12-17",
    "level": "beginner",
    "language": "English",
-   "counting_scheme": "slow / quick-quick",
+   "counting_scheme": "slow-quick-quick-slow-quick-quick",
    "parts": [
     {
      "t": "0:05",
      "seconds": 5,
      "segment": "full_demo",
-     "note": "Demonstration of the side basic step to music"
-    },
-    {
-     "t": "0:40",
-     "seconds": 40,
-     "segment": "intro",
-     "note": "Introduction of instructors and dance style"
+     "note": "The teachers demonstrate the side basic step to music."
     },
     {
      "t": "1:08",
      "seconds": 68,
-     "segment": "full_demo",
-     "note": "Demonstration with counting"
-    },
-    {
-     "t": "1:18",
-     "seconds": 78,
-     "segment": "other",
-     "note": "Demo from another angle"
+     "segment": "count_in",
+     "note": "The teacher counts the steps out loud."
     },
     {
      "t": "1:28",
      "seconds": 88,
      "segment": "breakdown",
-     "note": "Breaking down the steps from the back view"
+     "note": "The teacher breaks down the steps for both partners."
     },
     {
-     "t": "2:16",
-     "seconds": 136,
+     "t": "2:18",
+     "seconds": 138,
      "segment": "breakdown",
-     "note": "Demonstrating partner connection and men's steps"
+     "note": "The teacher explains the man's steps."
     },
     {
      "t": "2:39",
      "seconds": 159,
      "segment": "breakdown",
-     "note": "Demonstrating lady's steps"
+     "note": "The teacher explains the lady's steps."
     },
     {
-     "t": "3:03",
-     "seconds": 183,
+     "t": "3:04",
+     "seconds": 184,
      "segment": "other",
-     "note": "Explanation of leading and following technique"
+     "note": "The teacher explains lead and follow techniques."
     },
     {
      "t": "5:10",
      "seconds": 310,
      "segment": "other",
-     "note": "Tips on upper body stillness and hip action"
+     "note": "The teacher provides tips for adding more hip and body action."
     }
    ],
    "steps": [
     {
-     "name": "Side Basic Step",
-     "counts": "slow, quick, quick",
-     "description": "Step side and change weight from foot to foot"
+     "name": "side basic step",
+     "counts": "slow-quick-quick",
+     "description": "a side step followed by bringing the other foot in and switching weight"
     }
    ],
    "cues": [
-    "side with the left",
-    "bring it in",
-    "switch weight",
-    "change weight onto the left"
+    "side, bring it in, switch, switch"
+   ],
+   "images": [
+    "press my hip into the floor"
    ],
    "common_mistakes": [
-    "Moving the upper body and shoulders at the same time as the steps"
+    "moving the upper body while dancing"
    ],
-   "teacher_style": "The instructor explains steps clearly with a calm and encouraging demeanor, demonstrating from multiple angles. He breaks down movements for both partners separately and together while emphasizing weight changes.",
+   "teacher_style": "The teacher explains the steps clearly and breaks them down into manageable parts for both partners. He emphasizes the importance of maintaining a stable upper body while focusing on hip movement.",
+   "distinctive_method": "The teacher explicitly demonstrates the wrong way to perform the move to highlight the importance of keeping the upper body still.",
    "what_works": [
-    "Clear step-by-step breakdown",
-    "Separate demonstrations for men and women",
-    "Multiple camera angles"
+    "clear breakdown of steps for each partner",
+    "repetition of the steps from different angles",
+    "focus on specific body parts like hips and upper body"
    ],
-   "what_hinders": [
-    "None noted"
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The couple performs the side basic step to music.",
+     "viewpoint": "back, unknown",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 128,
+     "end_s": 135,
+     "topic": "teaching",
+     "observation": "The teacher explains that the steps are the same for both partners.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 138,
+     "end_s": 150,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the side basic step from the back.",
+     "viewpoint": "back, unknown",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 305,
+     "end_s": 320,
+     "topic": "teaching",
+     "observation": "The teacher explains the importance of a nice frame and weight transfer.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 440,
+     "end_s": 445,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the wrong way to dance by moving the upper body.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
    ],
    "seen": {
+    "from_s": 0,
+    "to_s": 480,
     "checked_by_a_person": false
    }
   }
@@ -902,6 +937,6 @@
   "polished": false,
   "file": "episodes/rhumba.json"
  },
- "fingerprint": "f3c47019462df9cf",
- "updated": "2026-12-16"
+ "fingerprint": "99869e9705f6572c",
+ "updated": "2026-12-17"
 }

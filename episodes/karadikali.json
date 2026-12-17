@@ -2,7 +2,7 @@
  "slug": "karadikali",
  "name": "Karadikali",
  "pack_version": "e2",
- "built_at": "2026-12-16T22:32:05Z",
+ "built_at": "2026-12-17T19:25:49Z",
  "researched_at": "2026-11-14T15:59:24Z",
  "qc_score": 9.55,
  "status": "draft",
@@ -66,7 +66,7 @@
      "This is Karadikali."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (a1HnbJAgiTc)",
      "Title card: Karadikali · India · not described in sources"
     ],
     "music": "theme (30 s)"
@@ -110,7 +110,7 @@
      "Watch for Bear Rhythm Step, The Hunter's Shot."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (a1HnbJAgiTc)",
      "Captions name each signature move as it appears",
      "Formation: Performer moves through the courtyards of houses, visiting all houses in the locality."
     ],
@@ -712,7 +712,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "a1HnbJAgiTc",
+   "checked_by_vision_model": false,
+   "title": "Karadi Kali | Album Song | Sujesh Subhagan | Kishor Kollam"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -767,8 +771,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "364 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 364,
+  "source": "383 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 383,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -782,13 +786,13 @@
    "1-2-3-4-5-6-7-8",
    "1 2 3 4",
    "5-6-7-8",
-   "1 2 3 4 5 6",
+   "remate",
    "step kick step kick",
    "hop back",
-   "un dos tres",
+   "golpe",
+   "1 2 3 4 5 6",
    "let's go",
-   "putar",
-   "adentro"
+   "putar"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -807,7 +811,7 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
+  "the hero video's vision check",
   "licensed images (3 needed)",
   "posture, arms and hands",
   "notable figures",
@@ -822,6 +826,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "f466e8a4a687f682a3610ab9b9375b8cace5186fd80c513d73d5638a38089ea3",
- "hero_checked": null
+ "input_fingerprint": "5b80b12e153e3df7304eb2e40b064f32bd474d0eaa348294cd902f8fcf0d91f7",
+ "hero_checked": "fail"
 }

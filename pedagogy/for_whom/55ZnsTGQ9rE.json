@@ -1,6 +1,6 @@
 {
  "youtube_id": "55ZnsTGQ9rE",
- "version": 2,
+ "version": 3,
  "title": "1 simple tip to make your dancing look less awkward",
  "channel": "Beyond The Moves",
  "seconds": 888,
@@ -14,41 +14,41 @@
   {
    "start": 0,
    "end": 600,
-   "status": "the checker failed the control: said elsewhere",
+   "status": "read",
    "without_the_learner_named": 0,
    "reader": "gemini-3.5-flash-lite",
    "proposed": 1,
    "outside_the_stretch": 0,
-   "limits": "The stretch does not include physical demonstrations of beginner footwork drills.",
+   "limits": "This stretch contains spoken mindset advice and dance demonstration without showing structured follower practice steps.",
    "made_for": "any dancers at any levels",
    "checker": "gemini-3.1-flash-lite",
    "controls": [
+    "said to anyone",
     "said elsewhere",
     "invented"
    ],
-   "on": "2026-12-16"
-  },
-  {
-   "start": 0,
-   "end": 600,
-   "status": "the checker failed the control: said elsewhere",
-   "without_the_learner_named": 0,
-   "reader": "gemini-3.5-flash-lite",
-   "proposed": 1,
-   "outside_the_stretch": 0,
-   "limits": "The video does not show interactive feedback, individual student check-ins, or physical hands-on corrections.",
-   "made_for": "any dancers at any levels",
-   "checker": "gemini-3.1-flash-lite",
-   "controls": [
-    "invented",
-    "said elsewhere"
-   ],
-   "on": "2026-12-16"
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-17"
   }
  ],
- "moves": [],
- "tries": {
-  "0": 2
- },
+ "moves": [
+  {
+   "t": "0:47",
+   "who": "",
+   "kind": "about_them",
+   "says": "The teacher advises these learners to embrace awkwardness when dancing to avoid being stuck in a constantly judging mode.",
+   "cue": "embrace awkwardness",
+   "case": "These learners feel awkward when they dance.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  }
+ ],
+ "tries": {},
+ "read_to": 600,
+ "speakers": [],
+ "people_of_the_craft": [],
  "made_for": "any dancers at any levels"
 }

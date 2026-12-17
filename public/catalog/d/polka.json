@@ -255,6 +255,19 @@
    "checked_at": "2026-11-11T18:45:50Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "fYm-N2qiV_Q",
+    "title": "POLKA Dancing Lesson - American Style Part 1",
+    "channel": "Simply Polish",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "charleston",
    "lindy-hop",
@@ -676,6 +689,121 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "fzh4oZiO_sg",
+   "url": "https://www.youtube.com/watch?v=fzh4oZiO_sg",
+   "title": "Polka Dance Basic Steps - COUNTRY POLKA DANCING BEGINNER",
+   "channel": "Country Dance X",
+   "analysed_on": "2026-12-17",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-and-2 / 3-and-4 / triple-1 / triple-2",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction of instructors and lesson topic"
+    },
+    {
+     "t": "0:14",
+     "seconds": 14,
+     "segment": "full_demo",
+     "note": "Demonstration of country polka dancing"
+    },
+    {
+     "t": "0:31",
+     "seconds": 31,
+     "segment": "context",
+     "note": "Explanation of learning how the dance works beyond just steps"
+    },
+    {
+     "t": "1:28",
+     "seconds": 88,
+     "segment": "breakdown",
+     "note": "Breaking down basic triple steps"
+    },
+    {
+     "t": "2:13",
+     "seconds": 133,
+     "segment": "breakdown",
+     "note": "Warning against zigzagging and explaining the straight line concept"
+    },
+    {
+     "t": "3:18",
+     "seconds": 198,
+     "segment": "layering",
+     "note": "Discussing turn theory for A and B triples"
+    },
+    {
+     "t": "5:50",
+     "seconds": 350,
+     "segment": "slow_practice",
+     "note": "Close-up footwork breakdown for turns and triples"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Triple Step",
+     "counts": "1-and-2",
+     "description": "Three quick steps moving side to side in a straight line"
+    }
+   ],
+   "cues": [
+    "Triple step",
+    "Start and finish",
+    "Yes and no"
+   ],
+   "images": [
+    "Walking a tightrope with polka"
+   ],
+   "common_mistakes": [
+    "Zigzagging instead of staying in a straight line",
+    "Blurring the lines of which triple has the turn"
+   ],
+   "teacher_style": "The male lead gives detailed technical explanations while the female co-instructor chimes in with practical partner perspectives and tips. They demonstrate together facing the camera and practice side-by-side or in hold.",
+   "distinctive_method": "Breaking down turns into clear rule-based components where the lead turns the follower on the first triple and uses the second triple strictly for recovery.",
+   "what_works": [
+    "Breaking down turns into specific triples (turns on the first, recovers on the second)"
+   ],
+   "what_hinders": [
+    "Frequent conversational tangents can dilute the technical focus"
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 14,
+     "topic": "teaching",
+     "observation": "Instructors speaking to the camera introducing the lesson topic.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "footwork mechanics",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 15,
+     "end_s": 29,
+     "topic": "movement",
+     "observation": "Demonstration of partner polka dancing with turns.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 129,
+     "end_s": 133,
+     "topic": "movement",
+     "observation": "Demonstrating basic triple steps in dance hold.",
+     "viewpoint": "side, unmirrored",
+     "cannot_infer": "subtle foot pressure",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -736,11 +864,8 @@
   "gaps": 0,
   "runtime_min": 50,
   "polished": false,
-  "languages": [
-   "es"
-  ],
   "file": "episodes/polka.json"
  },
- "fingerprint": "a8ded8b292094d37",
- "updated": "2026-12-16"
+ "fingerprint": "f094b7a8d74fd3a3",
+ "updated": "2026-12-17"
 }

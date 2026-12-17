@@ -1,0 +1,66 @@
+{
+ "youtube_id": "mUM8GyFdYRs",
+ "slug": "joget",
+ "dance": "Joget",
+ "kind": "performance",
+ "analysed_at": "2026-12-17T18:43:59Z",
+ "url": "https://www.youtube.com/watch?v=mUM8GyFdYRs",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor stage at a public festival",
+  "dancers": "group of 10, mixed gender",
+  "formation_and_space": "couples in a line, moving in a circle",
+  "posture": "upright torso, knees slightly bent, weight shifts between feet",
+  "footwork": "small, rhythmic steps, shifting weight on the beat; exact footwork is obscured by the camera angle and distance",
+  "arms_and_hands": "arms held at shoulder height, hands making gentle, fluid gestures",
+  "hips_and_torso": "subtle swaying of the hips and torso",
+  "partnering": "couples dance, maintaining a distance, no physical contact",
+  "levels_jumps_turns": "dancers occasionally squat and rise, no jumps or complex turns",
+  "costume_and_props": "traditional Malay attire: women in kebaya and sarong, men in baju melayu and songkok",
+  "cannot_infer": "exact footwork and weight transfer are difficult to see due to camera distance and low resolution",
+  "music_heard": {
+   "instruments": [
+    "drums",
+    "keyboard"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 1,
+    "end_s": 10,
+    "what": "couples moving in a line with rhythmic, small steps"
+   },
+   {
+    "start_s": 208,
+    "end_s": 214,
+    "what": "dancers squatting in unison while maintaining arm gestures"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-17T18:56:51Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "a group performance of the Malay social dance Joget",
+    "why": "The performance features traditional Malay attire, non-contact couple dancing, and rhythmic footwork consistent with the Joget Lambak style performed at public festivals.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

@@ -29,6 +29,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Pirgousikos",
   "wikidata_qid": "Q16934494",
   "unesco": false,
+  "hero_video_youtube_id": "01q-904dmSM",
+  "video_stack": [
+   {
+    "youtube_id": "01q-904dmSM",
+    "role": "hero",
+    "title": "Πυργούσικος χορός - Dance of Pyrgi Chios (Pyrgousikos)",
+    "channel": "mastixi",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -42,6 +52,12 @@
   "profile_long": "The Pirgousikos takes its name from Pyrgi, a distinctive village on the southern part of the Greek island of Chios known for its geometric scratch-pattern architecture. Performed as part of regional celebrations, the dance is deeply rooted in the seasonal festivities of Apokries—the traditional Greek Carnival period leading up to Lent—as well as community wedding feasts.\n\nUnlike many large-circle island dances of the Aegean, the Pirgousikos is characterized by its small, intimate structural unit: groups of three dancers. These trios, typically composed of two men flanking a woman, move through space while maintaining a characteristic V formation. Dancers execute rhythmic steps synchronized with the vibrant instrumental cadence of the village musical tradition.\n\nMusically, the dance relies on a crisp 2/4 meter. In older times, dancers would sing along to the melody, which was carried by the traditional local bagpipe known as the tsampouna. Over time, musical practice shifted, and today the violin serves as the primary lead instrument playing the fast-paced melodic lines during the dance festivities.\n\nThe dance remains a distinct local tradition of Chios, preserving a specialized spatial arrangement and instrumental heritage within the broader landscape of Greek folk dance.",
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-17T17:49:43Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "greek-dance"
   ]
@@ -215,52 +231,80 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 7,
+  "have": 13,
   "of": 15,
   "missing": [
-   {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "01q-904dmSM",
+   "url": "https://www.youtube.com/watch?v=01q-904dmSM",
+   "analysed_on": "2026-12-17",
+   "observation": {
+    "setting": "television studio, during a talk show",
+    "dancers": "one man and one woman, a couple",
+    "formation_and_space": "the couple dances in a small, open space in the studio, moving in a circular path",
+    "posture": "upright torso, relaxed knees, weight shifts between feet",
+    "footwork": "a rhythmic, repetitive stepping pattern, with small steps and occasional pivots, keeping time with the music",
+    "arms_and_hands": "the dancers hold hands, with arms extended and sometimes raised, creating a frame",
+    "hips_and_torso": "the torso remains relatively still, with subtle movements following the steps",
+    "partnering": "the couple holds hands throughout the dance, maintaining a connection and coordinating their movements",
+    "levels_jumps_turns": "the dance involves small, controlled turns and pivots, with no significant jumps or floor work",
+    "costume_and_props": "the dancers wear traditional Greek costumes, including embroidered vests, skirts, and headpieces",
+    "cannot_infer": "the low-resolution video makes it difficult to see the precise footwork and weight transfer",
+    "music_heard": {
+     "instruments": [
+      "violin",
+      "laouto"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 155,
+      "end_s": 160,
+      "what": "the couple performs a synchronized turn while holding hands, maintaining their connection"
+     },
+     {
+      "start_s": 219,
+      "end_s": 224,
+      "what": "the woman turns under the man's raised arm, a characteristic move in this dance"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 10,
+  "gaps": 9,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/pirgousikos.json"
  },
- "fingerprint": "1bd40b3a4eb33224",
- "updated": "2026-11-21"
+ "fingerprint": "f3361a9f70833b2b",
+ "updated": "2026-12-17"
 }

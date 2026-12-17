@@ -1,0 +1,149 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "High-impact jumps",
+          "Complex costume requirements"
+        ],
+        "counts": "Simplified 4-count or 8-count sequences.",
+        "duration_minutes": "15-20 minutes.",
+        "game_version": "Rhythm-based footwork games focusing on timing."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "High-impact percussive strikes",
+          "Complex balance requirements"
+        ],
+        "counts": "Simplified 4-count patterns.",
+        "seated_version": "Focus on foot tapping and arm positioning while seated.",
+        "standing_version": "Supportive standing with reduced tempo and range of motion.",
+        "tempo_and_range": "Reduced tempo; avoid jumps and high elevation."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Arms held at sides; hands in fists.",
+      "difficulty": "advanced",
+      "footwork": "Performed on the balls of the feet with legs crossed and knees close together.",
+      "formation_and_space": "Solo or group (céilí) formations.",
+      "hips_and_torso": "Rigid torso.",
+      "levels_and_jumps": "High elevation on toes is a feature of the Ulster-influenced style.",
+      "partnering": "not described in sources",
+      "posture": "Rigid torso with arms held firmly down at the sides.",
+      "signature_moves": [
+        {
+          "description": "Striking the heels of the shoes against each other.",
+          "name": "Clicking"
+        },
+        {
+          "description": "The toe of the shoe striking the floor.",
+          "name": "Trebles"
+        },
+        {
+          "description": "The entire foot striking the floor.",
+          "name": "Stamps"
+        }
+      ],
+      "tempo_feel": "Fast and precise.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "2/4, 4/4, 6/8, 9/8",
+      "mood_keywords": [
+        "vibrant",
+        "precise"
+      ],
+      "musical_form": "8-bar formula, though traditional sets may be 'crooked'.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Varies by dance; hard shoe involves percussive taps, trebles, and stamps.",
+      "sound_description": "Music is characterized by distinct rhythmic structures for reels, jigs, and hornpipes, often featuring percussive accompaniment from the dancers' hard shoes.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Maintain rigid torso with arms at sides",
+        "Rise onto the balls of the feet",
+        "Cross legs and keep knees close together",
+        "Execute rapid footwork sequences"
+      ],
+      "formation": "Solo or group (céilí) formations.",
+      "level_notes": "Beginners start with basic steps; advanced dancers perform traditional sets and complex percussive combinations.",
+      "rhythm": "Varies by dance type: 2/4, 4/4, 6/8, or 9/8 time."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "a6e3565161d6422a02e11459ea87519d074dee9333bea487434d782c925aa682",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific BPM ranges for reels, jigs, and hornpipes in competitive Irish stepdance? Evidence needed: Official CLRG competition rulebooks."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:irish-step-dance",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Irish Stepdance",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "aa5cc3ae32353194",
+      "next_evidence": "Official CLRG competition rulebooks.",
+      "question": "What are the specific BPM ranges for reels, jigs, and hornpipes in competitive Irish stepdance?",
+      "source": "https://en.wikipedia.org/wiki/Irish_stepdance",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate musical guidance for practitioners."
+    }
+  ],
+  "research_file": "research_results/irish-step-dance.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "irish-step-dance",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Irish_stepdance",
+    "https://www.wikidata.org/wiki/Q1865501"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

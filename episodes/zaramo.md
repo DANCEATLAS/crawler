@@ -1,8 +1,8 @@
 # Zaramo — episode pack
 
-*Status: draft · built 2026-12-11 · judge 9.45 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 9.45 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the music & instruments section; the costume & setting section; notable figures; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the music & instruments section; the costume & setting section; notable figures; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A local folk dance practitioner from the Florina region.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Bridge of Florina: Zaramo
 NARRATION: This is Zaramo. Contemporary.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (ysiwnw_Pu90)
 ON SCREEN: Title card: Zaramo · North Macedonia, Greece · Contemporary
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ NARRATION: Dancers hold each other by the shoulders.
 NARRATION: The sequence begins with a step toward the center on the left foot, dragging the right foot forward.
 NARRATION: Men perform a high knee lift with the right leg, while women perform a slight lift.
 NARRATION: Watch for Shoulder-hold line, Forward drag.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (ysiwnw_Pu90)
 ON SCREEN: Captions name each signature move as it appears
 MUSIC: diegetic (the video's own sound), underscore under narration
 
@@ -300,7 +300,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'ysiwnw_Pu90', 'checked_by_vision_model': True, 'title': 'Λάσκα - Ζάραμο | Laska - Zaramo | ΡΙΖΕΣ ΦΕΣΤ 2025'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Shoulder-to-shoulder line of dancers, Close-up of feet dragging on the ground

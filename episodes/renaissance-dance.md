@@ -1,6 +1,6 @@
 # Renaissance dance — episode pack
 
-*Status: draft · built 2026-12-16 · judge 9.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 9.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; posture, arms and hands; the music & instruments section; the costume & setting section; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -97,7 +97,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: kick-kick-kick-kick-step.
+NARRATION: Count: spezzato-spezzato-step-step-destice.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -108,13 +108,13 @@ NEEDS: tempo, meter
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: kick-kick-kick-kick-step · repetitions: 3
+COUNTS: spezzato-spezzato-step-step-destice · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: kick-kick-kick-kick-step · repetitions: 3
+COUNTS: spezzato-spezzato-step-step-destice · repetitions: 3
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
@@ -131,7 +131,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: kick-kick-kick-kick-step.
+NARRATION: Count-in: spezzato-spezzato-step-step-destice.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -160,7 +160,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: kick-kick-kick-kick-step.
+NARRATION: Count: spezzato-spezzato-step-step-destice.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -171,7 +171,7 @@ NEEDS: tempo, meter
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: kick-kick-kick-kick-step · repetitions: 3
+COUNTS: spezzato-spezzato-step-step-destice · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
@@ -179,7 +179,7 @@ NARRATION: Volta lift: The woman is lifted into the air by her partner while the
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: kick-kick-kick-kick-step · repetitions: 3
+COUNTS: spezzato-spezzato-step-step-destice · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -195,7 +195,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: kick-kick-kick-kick-step.
+NARRATION: Count-in: spezzato-spezzato-step-step-destice.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Dances are performed in couples, lines, or circles.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -224,7 +224,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: kick-kick-kick-kick-step.
+NARRATION: Count: spezzato-spezzato-step-step-destice.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -235,7 +235,7 @@ NEEDS: tempo, meter
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: kick-kick-kick-kick-step · repetitions: 3
+COUNTS: spezzato-spezzato-step-step-destice · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
@@ -243,7 +243,7 @@ NARRATION: Volta lift: The woman is lifted into the air by her partner while the
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: kick-kick-kick-kick-step · repetitions: 3
+COUNTS: spezzato-spezzato-step-step-destice · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -259,7 +259,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: kick-kick-kick-kick-step.
+NARRATION: Count-in: spezzato-spezzato-step-step-destice.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Dances are performed in couples, lines, or circles.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -297,8 +297,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: kick-kick-kick-kick-step
+Counting: spezzato-spezzato-step-step-destice
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: kick kick kick kick step; curtsy and bow; turn side by side; left foot forward; left foot back; bend both of your knees; straightening putting both feet together
+Cues: left foot forward; left foot back; bend both of your knees; straightening putting both feet together; kick kick kick kick step; curtsy and bow; turn side by side
 
 Sources (4): https://en.wikipedia.org/wiki/Renaissance_dance; https://www.wikidata.org/wiki/Q978825; https://es.wikipedia.org/wiki/Danza_renacentista; https://fr.wikipedia.org/wiki/Danse_de_la_Renaissance

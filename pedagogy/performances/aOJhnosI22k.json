@@ -1,0 +1,64 @@
+{
+ "youtube_id": "aOJhnosI22k",
+ "slug": "assiko-cameroon",
+ "dance": "Assiko",
+ "kind": "performance",
+ "analysed_at": "2026-12-17T18:42:11Z",
+ "url": "https://www.youtube.com/watch?v=aOJhnosI22k",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor dirt courtyard performance space with stage, bamboo structures, tiered stone seating filled with an audience, and benches",
+  "dancers": "group of 5 dancers initially (3 men, 2 women), later joined by another man for solo acrobatics; mixed group",
+  "formation_and_space": "horizontal line or shallow arc facing the audience/stage, occasionally shifting and turning while stepping in place",
+  "posture": "upright torso with soft, bent knees, weight shifting actively between feet with a low center of gravity",
+  "footwork": "fast rhythmic stepping, shuffles, alternating toe taps and heel drops keeping time with the drumming; exact weight transfer details cannot be fully verified due to video resolution",
+  "arms_and_hands": "arms held out to the sides or slightly bent at the elbows with hands moving loosely to the rhythm",
+  "hips_and_torso": "active hip movement and waist rolls, synchronized with footwork and drum beats",
+  "partnering": "none",
+  "levels_jumps_turns": "low to medium levels featuring knee bends, deep squatting postures, sudden drops to the ground, floor rolls, and acrobatic splits on the sand",
+  "costume_and_props": "white sleeveless tank tops, white headbands, patterned wrapped skirts or loincloths with textured waist belts, necklaces and arm bracelets",
+  "cannot_infer": "exact subtle footwork details and precise weight distribution are obscured by low video resolution and camera cuts",
+  "music_heard": {
+   "instruments": [
+    "drums",
+    "bass guitar",
+    "electric guitar",
+    "keyboard",
+    "cymbals"
+   ],
+   "vocals": "call and response",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 226,
+    "end_s": 236,
+    "what": "dancers sink into a deep synchronized squat while keeping upper body upright and arms extended"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-17T18:53:34Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A group performance of Assiko dance featuring traditional rhythmic footwork and squats.",
+    "why": "The performance features the characteristic rapid rhythmic stepping, synchronized deep squats, and traditional attire associated with the Cameroonian Assiko dance style.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

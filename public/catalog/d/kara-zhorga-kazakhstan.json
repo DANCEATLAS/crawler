@@ -286,28 +286,72 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "MQjXtIPTekI",
+   "url": "https://www.youtube.com/watch?v=MQjXtIPTekI",
+   "analysed_on": "2026-12-17",
+   "observation": {
+    "setting": "outdoor paved plaza in front of modern city buildings and harbour waterfront",
+    "dancers": "a large mixed group of young adults, roughly 30-40 dancers",
+    "formation_and_space": "multiple parallel diagonal rows facing forward, spacing out and moving together",
+    "posture": "upright torso, slight bounce in knees with weight shifting side to side",
+    "footwork": "stepping side-to-side, tapping heels or toe touches, marching in place on the beat",
+    "arms_and_hands": "arms moving in rhythmic patterns, bent elbows, hands opening and closing or clapping",
+    "hips_and_torso": "subtle hip sways matching the step weight shifts, shoulders bouncing",
+    "partnering": "none",
+    "levels_jumps_turns": "occasional synchronized dropping to one knee and rising back up",
+    "costume_and_props": "matching white t-shirts with a blue heart and sun logo and dark trousers or jeans",
+    "cannot_infer": "exact foot placement details due to wide camera angles and quick group cuts",
+    "music_heard": {
+     "instruments": [
+      "electronic beat",
+      "dombra"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 47,
+      "end_s": 51,
+      "what": "Dancers step side to side in diagonal rows while pumping their bent arms forward and back."
+     },
+     {
+      "start_s": 124,
+      "end_s": 130,
+      "what": "Dancers drop to one knee in unison while raising both arms and hands upward."
+     },
+     {
+      "start_s": 204,
+      "end_s": 208,
+      "what": "Full group extends arms high overhead, swaying them side to side while stepping in place."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -317,6 +361,6 @@
   "polished": false,
   "file": "episodes/kara-zhorga-kazakhstan.json"
  },
- "fingerprint": "6dbaa22ff9fffec0",
- "updated": "2026-12-16"
+ "fingerprint": "0f337eb10673f549",
+ "updated": "2026-12-17"
 }

@@ -1,0 +1,154 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Suggestive movements",
+          "High-intensity jumps"
+        ],
+        "counts": "Simplified 4-count rhythm.",
+        "duration_minutes": "5",
+        "game_version": "A storytelling game where children mimic the 'story' through movement."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Deep squats",
+          "Rapid jumps",
+          "Excessive spinal flexion"
+        ],
+        "counts": "Simplified 4-count rhythm.",
+        "seated_version": "Perform the waist twists and arm gestures while seated, focusing on torso mobility.",
+        "standing_version": "Perform with a slight knee bend, using a chair for balance support.",
+        "tempo_and_range": "Reduced tempo to accommodate comfort."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Sweeping arm gestures.",
+      "difficulty": "intermediate",
+      "footwork": "Quick footwork synchronized with the bell pattern.",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "Rhythmic waist twisting.",
+      "levels_and_jumps": "Low level (grounded).",
+      "partnering": "not described in sources",
+      "posture": "Low to the ground, knees bent, back bowed.",
+      "signature_moves": [],
+      "tempo_feel": "Energetic and responsive to the narrative.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Nono (metal bell)",
+        "Fao (gourd rattle)",
+        "Kpanlogo drums (three types: male voice, female voice, master drum)"
+      ],
+      "meter": "",
+      "mood_keywords": [
+        "recreational",
+        "assertive",
+        "narrative",
+        "energetic"
+      ],
+      "musical_form": "Percussion-led ensemble with a master drummer improvising over a fixed bell timeline.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Son clave pattern (identical to the Cuban son clave and similar to the Bo Diddley beat).",
+      "sound_description": "The music is defined by the steady, metallic pulse of the nono bell, which acts as the anchor for the ensemble. The kpanlogo drums provide a layered, polyrhythmic texture, with the master drum adding improvisational depth while the fao rattle fills the frequency spectrum.",
+      "tempo_bpm": "",
+      "vocal_style": "Choral singing that interprets stories."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Adopt a low stance with knees bent and back bowed.",
+        "Engage in rhythmic waist twisting.",
+        "Incorporate sweeping arm gestures in response to the music.",
+        "Execute quick footwork patterns synchronized with the nono bell."
+      ],
+      "formation": "not described in sources",
+      "level_notes": "The dance requires a low center of gravity and high physical engagement; beginners should focus on maintaining the bent-knee posture before attempting complex waist and arm movements.",
+      "rhythm": "The rhythm is based on the son clave pattern, which serves as the timeline for the ensemble."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "d429890812a397c9fa86d39491e4ffa709e0937772c4bcfbda66bd33334679cc",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: formation_and_space, what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the traditional costume requirements for Kpanlogo performances? Evidence needed: Ethnographic studies or performance manuals of Ga dance traditions.",
+      "Investigate: Are there specific spatial formations used when performing Kpanlogo in a group? Evidence needed: Video documentation or performance analysis of Kpanlogo ensembles."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:kpanlogo-ghana",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Kpanlogo",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "7a08861bcaa87092",
+      "next_evidence": "Ethnographic studies or performance manuals of Ga dance traditions.",
+      "question": "What are the traditional costume requirements for Kpanlogo performances?",
+      "source": "https://en.wikipedia.org/wiki/Kpanlogo",
+      "status": "candidate_unreviewed",
+      "why_needed": "Costume is a vital part of cultural identity and performance aesthetics, but is currently missing from the documentation."
+    },
+    {
+      "domain": "research",
+      "id": "8e4a10290eb8bcff",
+      "next_evidence": "Video documentation or performance analysis of Kpanlogo ensembles.",
+      "question": "Are there specific spatial formations used when performing Kpanlogo in a group?",
+      "source": "https://en.wikipedia.org/wiki/Kpanlogo",
+      "status": "candidate_unreviewed",
+      "why_needed": "Understanding the spatial path is necessary for choreography and teaching."
+    }
+  ],
+  "research_file": "research_results/kpanlogo-ghana.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "kpanlogo-ghana",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kpanlogo",
+    "https://www.wikidata.org/wiki/Q16733731",
+    "https://fr.wikipedia.org/wiki/Kpanlogo_(danse)"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

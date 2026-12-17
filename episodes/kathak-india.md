@@ -1,6 +1,6 @@
 # Kathak — episode pack
 
-*Status: draft · built 2026-12-02 · judge 10.0 · 5/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 10.0 · 5/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to
 
@@ -77,7 +77,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Uttaptti: Standing straight with feet in a 'V' shape, heels together, arms horizontal and bent at the elbow.
 NARRATION: Tatkar: Basic rhythmic footwork striking the floor with the flat of the foot.
-NARRATION: Count it: 5-6-7-8 / 1-2-3-4-5-6-7-8.
+NARRATION: Count it: ta-thei-thei-tat / aa-thei-thei-tat.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -106,7 +106,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8 / 1-2-3-4-5-6-7-8. The meter is Various talas (e.g., Teental of 16 beats).
+NARRATION: Count: ta-thei-thei-tat / aa-thei-thei-tat. The meter is Various talas (e.g., Teental of 16 beats).
 NARRATION: Rhythm pattern: Complex subdivisions including triplets and quintuplets against a steady cycle..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -121,7 +121,7 @@ NARRATION: Drill: Standing in Uttaptti posture
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: ta-thei-thei-tat / aa-thei-thei-tat · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Thàth: Slow, graceful movements of the wrists, neck, and eyebrows to begin the pure dance.
@@ -129,7 +129,7 @@ NARRATION: Step 4: Chakkar: Rapid spins performed on the heel of the foot.
 NARRATION: Drill: Striking the flat foot to the 4-beat cycle (Ta-Thei-Thei-Tat)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: ta-thei-thei-tat / aa-thei-thei-tat · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -149,7 +149,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Focus on 'Abhinaya' (facial expressions) and 'Mudras' (hand gestures) while seated, performing the storytelling aspect of the dance. · For children: A 'Statue' game where children perform spins and must freeze perfectly on the 'Sam' beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8 / 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: ta-thei-thei-tat / aa-thei-thei-tat.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 150 bpm
@@ -180,7 +180,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8 / 1-2-3-4-5-6-7-8. The meter is Various talas (e.g., Teental of 16 beats).
+NARRATION: Count: ta-thei-thei-tat / aa-thei-thei-tat. The meter is Various talas (e.g., Teental of 16 beats).
 NARRATION: Rhythm pattern: Complex subdivisions including triplets and quintuplets against a steady cycle..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -193,7 +193,7 @@ NARRATION: Drill: Heel-based pivot drills
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: ta-thei-thei-tat / aa-thei-thei-tat · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Chakkar: A rapid spin on the heel, often performed in sets of 5, 9, or 15.
@@ -202,7 +202,7 @@ NARRATION: Drill: Single spin ending on the 'sam'
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: ta-thei-thei-tat / aa-thei-thei-tat · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -222,7 +222,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Focus on 'Abhinaya' (facial expressions) and 'Mudras' (hand gestures) while seated, performing the storytelling aspect of the dance. · For children: A 'Statue' game where children perform spins and must freeze perfectly on the 'Sam' beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8 / 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: ta-thei-thei-tat / aa-thei-thei-tat.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Soloist occupies the center stage; uses diagonals and corners for 'tukras' (short compositions).
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 150 bpm
@@ -253,7 +253,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8 / 1-2-3-4-5-6-7-8. The meter is Various talas (e.g., Teental of 16 beats).
+NARRATION: Count: ta-thei-thei-tat / aa-thei-thei-tat. The meter is Various talas (e.g., Teental of 16 beats).
 NARRATION: Rhythm pattern: Complex subdivisions including triplets and quintuplets against a steady cycle..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -267,7 +267,7 @@ NARRATION: Drill: Expressing a Thumri through facial gestures only
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: ta-thei-thei-tat / aa-thei-thei-tat · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Chakkar: A rapid spin on the heel, often performed in sets of 5, 9, or 15.
@@ -276,7 +276,7 @@ NARRATION: Drill: Executing a 'chakkarwala tukra' (multiple spins)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: ta-thei-thei-tat / aa-thei-thei-tat · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -296,7 +296,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Focus on 'Abhinaya' (facial expressions) and 'Mudras' (hand gestures) while seated, performing the storytelling aspect of the dance. · For children: A 'Statue' game where children perform spins and must freeze perfectly on the 'Sam' beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8 / 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: ta-thei-thei-tat / aa-thei-thei-tat.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Soloist occupies the center stage; uses diagonals and corners for 'tukras' (short compositions).
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 150 bpm
@@ -335,10 +335,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 5-6-7-8 / 1-2-3-4-5-6-7-8
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: ta-thei-thei-tat / aa-thei-thei-tat
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full
-Cues: 5 6 7 go; step cross step together; 1 2 3 4 5 6 7 8
+Cues: heels together toes apart; body straight; shoulders down and back; look at your right; open your hands; chin up; 5 6 7 go; step cross step together; 1 2 3 4 5 6 7 8
 Common mistakes the studied teachers name: incorrect energy and pull during turns
 
 Sources (7): https://en.wikipedia.org/wiki/Kathak; https://www.wikidata.org/wiki/Q949256; https://es.wikipedia.org/wiki/Kathak; https://fr.wikipedia.org/wiki/Kathak; https://pt.wikipedia.org/wiki/Kathak; https://de.wikipedia.org/wiki/Kathak; https://archive.org/details/kathakdance00cent

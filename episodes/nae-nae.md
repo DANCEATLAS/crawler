@@ -1,6 +1,6 @@
 # Nae Nae — episode pack
 
-*Status: draft · built 2026-12-04 · judge 9.6 · 4/4 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 9.6 · 4/4 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; signature moves; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -102,7 +102,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Place one arm in the air
 NARRATION: Step 2: Sway from side to side
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -166,7 +166,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Place one arm in the air
 NARRATION: Step 2: Sway from side to side
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -230,7 +230,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Place one arm in the air
 NARRATION: Step 2: Sway from side to side
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -296,7 +296,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 5-6-7-8
-Demonstration: views used by most teachers: front; tempo progression: full; repetitions per step: about 2
+Demonstration: views used by most teachers: front; tempo progression: slow → full
 Cues: make sure you really bend those knees; make sure your fingers are really spread out
 
 Sources (3): https://en.wikipedia.org/wiki/Nae_Nae; https://www.wikidata.org/wiki/Q28018321; https://es.wikipedia.org/wiki/Nae_Nae_(baile)

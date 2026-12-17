@@ -2,7 +2,7 @@
  "slug": "ta-xila",
  "name": "Ta Xila",
  "pack_version": "e2",
- "built_at": "2026-12-16T22:32:06Z",
+ "built_at": "2026-12-17T19:25:49Z",
  "researched_at": "2026-11-25T19:44:23Z",
  "qc_score": 8.7,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Ta Xila."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (pvG88mS5iFk)",
      "Title card: Ta Xila · Greece · not described in sources"
     ],
     "music": "theme (30 s)"
@@ -104,7 +104,7 @@
     "duration_s": 75,
     "narration": [],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (pvG88mS5iFk)",
      "Signature moves — MISSING",
      "Formation: Couple or groups of four"
     ],
@@ -711,7 +711,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "pvG88mS5iFk",
+   "checked_by_vision_model": false,
+   "title": "Ta xila"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -746,8 +750,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "364 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 364,
+  "source": "383 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 383,
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -761,13 +765,13 @@
    "1-2-3-4-5-6-7-8",
    "1 2 3 4",
    "5-6-7-8",
-   "1 2 3 4 5 6",
+   "remate",
    "step kick step kick",
    "hop back",
-   "un dos tres",
+   "golpe",
+   "1 2 3 4 5 6",
    "let's go",
-   "putar",
-   "adentro"
+   "putar"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -785,7 +789,7 @@
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
-  "a hero video",
+  "the hero video's vision check",
   "licensed images (3 needed)",
   "licensed reference footage",
   "posture, arms and hands",
@@ -802,6 +806,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "b447c0d294de7eabe18f6e682be91c49b22fa7b962aa49d845ddfa2447af490f",
- "hero_checked": null
+ "input_fingerprint": "f31daad63f779ecdc8c0a2cd8c3a6333c4a44765ed484b60f70a505a3e16c3e3",
+ "hero_checked": "fail"
 }

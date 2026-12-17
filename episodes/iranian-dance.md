@@ -1,6 +1,6 @@
 # Iranian dance — episode pack
 
-*Status: withheld-chapters · built 2026-12-16 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-17 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
@@ -113,9 +113,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 928 tutorials across the atlas studied · videos studied: 928
+Source: 986 tutorials across the atlas studied · videos studied: 986
 Counting: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 5-6-7-8; 1 2 3 4; 1-2-3-4-5-6-7-8; bend your knees; one two three four; let's go; one two; cross; one two three; right left right
+Cues: 1-2-3; 1-2-3-4; 5-6-7-8; one two three four; 1 2 3 4; 1-2-3-4-5-6-7-8; let's go; bend your knees; one two three; one two; 1 2 3; rock step
 
 Sources (5): https://en.wikipedia.org/wiki/Iranian_dance; https://www.wikidata.org/wiki/Q2351372; https://es.wikipedia.org/wiki/Danza_persa; https://fr.wikipedia.org/wiki/Danses_d'Iran; https://pt.wikipedia.org/wiki/Dança_persa

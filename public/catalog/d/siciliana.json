@@ -243,16 +243,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 9,
   "of": 15,
   "missing": [
    {
     "key": "story",
     "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
    },
    {
     "key": "posture",
@@ -267,40 +263,126 @@
     "label": "formation and use of space"
    },
    {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
+   "lesson_plan": "lesson",
+   "mistakes": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "_ca2i1zeLFw",
+   "url": "https://www.youtube.com/watch?v=_ca2i1zeLFw",
+   "title": "Come ballare la tarantella siciliana , imparare i  balli di gruppo . Scuola danza con Raffaella",
+   "channel": "Marco",
+   "analysed_on": "2026-12-17",
+   "level": "beginner",
+   "language": "Italian",
+   "counting_scheme": "destra-sinistra / 1-2-3 / 4 volte",
+   "parts": [
+    {
+     "t": "0:09",
+     "seconds": 9,
+     "segment": "breakdown",
+     "note": "Teacher breaks down the first step, 'destra e sinistra'."
+    },
+    {
+     "t": "0:21",
+     "seconds": 21,
+     "segment": "breakdown",
+     "note": "Teacher repeats the step breakdown and explains direction."
+    },
+    {
+     "t": "0:34",
+     "seconds": 34,
+     "segment": "breakdown",
+     "note": "Teacher introduces the 'sciuri sciuri' step variant."
+    },
+    {
+     "t": "1:02",
+     "seconds": 62,
+     "segment": "breakdown",
+     "note": "Teacher explains the next part with walking steps and turns."
+    },
+    {
+     "t": "1:34",
+     "seconds": 94,
+     "segment": "music_practice",
+     "note": "Students practice the steps with music playing."
+    },
+    {
+     "t": "2:40",
+     "seconds": 160,
+     "segment": "mistakes",
+     "note": "Teacher discusses common mistakes regarding turning directions."
+    }
+   ],
+   "steps": [
+    {
+     "name": "destra sinistra",
+     "counts": "1-2",
+     "description": "Stepping right and left with arm movements."
+    },
+    {
+     "name": "sciuri sciuri",
+     "counts": "1-2-3",
+     "description": "Folk step sequence with turns and arm gestures."
+    }
+   ],
+   "cues": [
+    "destra",
+    "sinistra",
+    "sciuri sciuri"
+   ],
+   "common_mistakes": [
+    "turning the wrong way on the right and left turns"
+   ],
+   "teacher_style": "The teacher demonstrates steps clearly in a studio with students, breaking down movements step-by-step and speaking directly to the camera and class. She uses verbal prompts and repetitions to ensure students understand the choreography.",
+   "distinctive_method": "Breaking down folk steps into verbalized directional components ('destra', 'sinistra') combined with vocalizing song lyrics ('sciuri sciuri') while teaching.",
+   "what_works": [
+    "repetitive breakdown of steps",
+    "demonstrating slowly before adding music"
+   ],
+   "what_hinders": [
+    "some side angles or blocked views from other students"
+   ],
+   "evidence": [
+    {
+     "start_s": 9,
+     "end_s": 20,
+     "topic": "teaching",
+     "observation": "Teacher demonstrates footwork and arm placement facing the camera in a studio setting.",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 12,
+  "gaps": 11,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/siciliana.json"
  },
- "fingerprint": "3ebb8a67e228610b",
- "updated": "2026-11-28"
+ "fingerprint": "5ad40d6bc1250fbb",
+ "updated": "2026-12-17"
 }

@@ -294,36 +294,173 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 14,
   "of": 15,
   "missing": [
    {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "footwork_counts": "lesson",
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "lesson",
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "i9n-VnYbcng",
+   "url": "https://www.youtube.com/watch?v=i9n-VnYbcng",
+   "title": "VARSOVIENNE Tutorial (cutting video) 😂😂",
+   "channel": "Joe",
+   "analysed_on": "2026-12-17",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:04",
+     "seconds": 4,
+     "segment": "intro",
+     "note": "The teacher introduces herself and her group members."
+    },
+    {
+     "t": "0:10",
+     "seconds": 10,
+     "segment": "context",
+     "note": "The teacher provides a brief history and origin of the Varsovienne."
+    },
+    {
+     "t": "0:51",
+     "seconds": 51,
+     "segment": "breakdown",
+     "note": "The group demonstrates the first part of the dance with on-screen text instructions."
+    },
+    {
+     "t": "1:34",
+     "seconds": 94,
+     "segment": "breakdown",
+     "note": "The group demonstrates the second part of the dance with on-screen text instructions."
+    },
+    {
+     "t": "2:09",
+     "seconds": 129,
+     "segment": "music_practice",
+     "note": "The group performs the full dance to music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Varsovienne step",
+     "counts": "1-2-3",
+     "description": "A step involving a graceful movement and a pause motif."
+    },
+    {
+     "name": "Mazurka step",
+     "counts": "1-2-3",
+     "description": "A step performed diagonally forward."
+    }
+   ],
+   "cues": [
+    "1-2-3"
+   ],
+   "teacher_style": "The teacher introduces the dance and her co-presenters before the group performs the steps. The instruction is primarily delivered through on-screen text overlays while the group demonstrates the movements.",
+   "distinctive_method": "The teacher uses on-screen text overlays to guide the students through the steps while the group demonstrates them.",
+   "what_works": [
+    "The on-screen text provides clear instructions for each step.",
+    "The group demonstrates the steps in a slow and repetitive manner."
+   ],
+   "what_hinders": [
+    "The lack of verbal explanation for the steps makes it harder to understand the technique.",
+    "The video relies heavily on text overlays rather than direct instruction."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher stands in front of the camera and introduces the dance and her group members.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 51,
+     "end_s": 60,
+     "topic": "movement",
+     "observation": "The group performs the Varsovienne step in a synchronized manner.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 147,
+     "end_s": 156,
+     "topic": "movement",
+     "observation": "The group performs the mazurka step diagonally forward.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "Mti0_1_ywVo",
+   "url": "https://www.youtube.com/watch?v=Mti0_1_ywVo",
+   "analysed_on": "2026-12-17",
+   "observation": {
+    "setting": "outdoor stage performance with lighting rigs and an audience in front",
+    "dancers": "group of 10 dancers, 5 men and 5 women, dancing in couples",
+    "formation_and_space": "starts with women solo, transitions to couples in circle or line formations, pairs moving around the stage",
+    "posture": "upright torso, upright posture with slight knees bending on steps",
+    "footwork": "springy steps, heel-toe touches, gliding steps and quick turns on beats, exact foot transfer obscured by skirts and camera angle",
+    "arms_and_hands": "hands on hips, arms extended out to sides, holding hands in couples, or men with hands behind back",
+    "hips_and_torso": "upright torso, no isolated hip movements",
+    "partnering": "couples hold hands, shoulder-waist hold in turns, and lead and follow in couple rotations",
+    "levels_jumps_turns": "spins, fast turns in place and traveling, kneeling on one knee at 3:52",
+    "costume_and_props": "women wear white blouses, black vests, white aprons and green tiered skirts with white/purple/green stripes; men wear white shirts, dark blue vests, dark trousers and black shoes",
+    "cannot_infer": "exact foot placement and weight shift under long heavy skirts cannot be seen in detail",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "brass",
+      "percussion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 17,
+      "end_s": 25,
+      "what": "women dancing solo in a line with hands on hips, stepping and pivoting while turning their skirts"
+     },
+     {
+      "start_s": 102,
+      "end_s": 115,
+      "what": "couples spinning in closed dance hold with high arm extensions and energetic footwork"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -333,6 +470,6 @@
   "polished": false,
   "file": "episodes/varsovienne.json"
  },
- "fingerprint": "6a4515068dec06e3",
- "updated": "2026-12-16"
+ "fingerprint": "50ae5fc42ccc7148",
+ "updated": "2026-12-17"
 }

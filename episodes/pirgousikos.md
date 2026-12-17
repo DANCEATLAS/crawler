@@ -1,8 +1,8 @@
 # Pirgousikos — episode pack
 
-*Status: draft · built 2026-12-16 · judge 9.3 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 9.3 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; the costume & setting section; notable figures; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; the costume & setting section; notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic Aegean folk dance ethnographer who emphasizes spatial coordination and local island context.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Trio Dance of Chios
 NARRATION: This is Pirgousikos. Traditional / Pre-industrial origin.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (01q-904dmSM)
 ON SCREEN: Title card: Pirgousikos · Greece · Traditional / Pre-industrial origin
 MUSIC: theme (30 s)
 
@@ -33,7 +33,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for V-Formation Trio Shift.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (01q-904dmSM)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Groups of three dancers moving together in a V formation
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -297,7 +297,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': '01q-904dmSM', 'checked_by_vision_model': True, 'title': 'Πυργούσικος χορός - Dance of Pyrgi Chios (Pyrgousikos)'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Geometric V shape formed by three dancers, Close-up of violin playing the 2/4 Aegean cadence, Background imagery of Pyrgi's distinctive geometric black-and-white wall patterns (xysta)
@@ -307,9 +307,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 364 tutorial(s) of the folk-circle family studied · videos studied: 364
+Source: 383 tutorial(s) of the folk-circle family studied · videos studied: 383
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; 1 2 3 4 5 6; step kick step kick; hop back; un dos tres; let's go; putar; adentro
+Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; remate; step kick step kick; hop back; golpe; 1 2 3 4 5 6; let's go; putar
 
 Sources (2): https://en.wikipedia.org/wiki/Pirgousikos; https://www.wikidata.org/wiki/Q16934494

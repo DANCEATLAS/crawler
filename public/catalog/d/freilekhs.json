@@ -52,13 +52,20 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Klezmer",
   "wikidata_qid": "Q212944",
   "unesco": false,
-  "hero_video_youtube_id": "bNc35cxGKFk",
+  "hero_video_youtube_id": "0VdoHnidz70",
   "video_stack": [
    {
-    "youtube_id": "bNc35cxGKFk",
+    "youtube_id": "0VdoHnidz70",
     "role": "hero",
-    "title": "FREYLEKHS! 🎻 Traditional Klezmer Music | Joyful Jewish Folk Dance",
-    "channel": "KLEZMER HERITAGE",
+    "title": "Budapest Klezmer Band",
+    "channel": "Tamás Molnár",
+    "hd": true
+   },
+   {
+    "youtube_id": "vao6TXvAWjI",
+    "role": "rendition",
+    "title": "KLEZMER EXPLAINED Using Classical Music Theory | Chords of the Phrygian Dominant (Freygish) Scale",
+    "channel": "Alek Wasserman",
     "hd": true
    }
   ],
@@ -166,9 +173,25 @@
   "hero_source": "crawler:qc_failed_pending_recrawl",
   "hero_qc": {
    "verdict": "fail",
-   "checked_at": "2026-11-24T00:25:08Z",
+   "checked_at": "2026-12-17T17:43:43Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "YB2a0l96uZo",
+    "title": "Learn The Traditional Klezmer Ending",
+    "channel": "Robin Seletsky",
+    "level": "general",
+    "pos": 2,
+    "neg": 0,
+    "ratio": 2.0,
+    "evidence": [
+     "Thank you so much Robin for you very helpful videos. I'm 82 (in Israel) and have been playing the clarinet for over 60 years and 20 years ago began trying to pl",
+     "Thank you so much for making these tutorials. I've recently started to learn how to play the clarinet and your videos are really informative and helpful. :)"
+    ],
+    "lesson_status": "in_review"
+   }
+  ],
   "related_slugs": [
    "hornpipe",
    "chapelloise",
@@ -405,6 +428,6 @@
   "polished": false,
   "file": "episodes/freilekhs.json"
  },
- "fingerprint": "851e57be32b503dc",
- "updated": "2026-12-14"
+ "fingerprint": "84213a933bf37c61",
+ "updated": "2026-12-17"
 }

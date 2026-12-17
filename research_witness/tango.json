@@ -1,0 +1,115 @@
+{
+ "slug": "tango",
+ "version": 4,
+ "fingerprint": "ee71b86cb56da138",
+ "asked_at": "2026-12-17T19:40:51Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Tango",
+   "kind": "encyclopedia",
+   "chars": 15999
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Tango_(baile)",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Tango_(danse)",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Tango",
+   "kind": "encyclopedia",
+   "chars": 4923
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Tango",
+   "kind": "encyclopedia",
+   "chars": 7999
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/00258",
+   "kind": "register",
+   "chars": 1193
+  },
+  {
+   "url": "https://archive.org/details/danceman051",
+   "kind": "book",
+   "chars": 4324
+  },
+  {
+   "url": "https://archive.org/details/danceman161",
+   "kind": "book",
+   "chars": 3765
+  },
+  {
+   "url": "https://doi.org/10.29014/ns.2020.38",
+   "kind": "study",
+   "chars": 1557,
+   "index": "doaj",
+   "title": "Dance therapy in neurology"
+  },
+  {
+   "url": "https://dumas.ccsd.cnrs.fr/dumas-05003001v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal",
+   "title": "Le tango queer à Buenos Aires. Défendre ses droits par l’art de visibiliser les corps invisibilisés / Queer tango in Buenos Aires. Defending rights through the art of making invisible bodies, visible"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ915867",
+   "kind": "study",
+   "chars": 1373,
+   "index": "eric",
+   "title": "The Essentials of Working Together: It Takes More than Two to Tango"
+  },
+  {
+   "url": "https://doi.org/10.3389/fnagi.2015.00239",
+   "kind": "study",
+   "chars": 1645,
+   "index": "doaj",
+   "title": "Differential effects of tango versus Dance for PD in Parkinson disease"
+  },
+  {
+   "url": "https://hal.science/hal-04919598v1",
+   "kind": "study",
+   "chars": 2141,
+   "index": "hal",
+   "title": "Lo \"popular\" en la danza"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not asked about"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite"
+ ],
+ "statements": [],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 1
+ },
+ "refused": [
+  {
+   "statement": 5,
+   "source": "https://en.wikipedia.org/wiki/Tango",
+   "quote": "Se caracteriza por el abrazo estrecho de la pareja, la caminata tanguera, el corte, la quebrada, y la cabalgata.",
+   "why": "not in the source word for word"
+  }
+ ],
+ "verdict": "one_reading",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 10,
+  "hal": 10,
+  "eric": 10
+ }
+}

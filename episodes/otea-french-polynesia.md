@@ -1,6 +1,6 @@
 # Otea — episode pack
 
-*Status: draft · built 2026-12-02 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-17 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed)
 
@@ -143,6 +143,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: moving upper body while doing hip movements
+NARRATION: Teachers of this dance warn against: letting one knee turn in or out during varu
+NARRATION: Teachers of this dance warn against: not keeping knees bent
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper-body gesture and arm movement drill maintaining rhythm alignment. · For children: A rhythm-following game mimicking simple hand gestures of nature such as a butterfly.
 MUSIC: silence
@@ -217,6 +219,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: moving upper body while doing hip movements
+NARRATION: Teachers of this dance warn against: letting one knee turn in or out during varu
+NARRATION: Teachers of this dance warn against: not keeping knees bent
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper-body gesture and arm movement drill maintaining rhythm alignment. · For children: A rhythm-following game mimicking simple hand gestures of nature such as a butterfly.
 MUSIC: silence
@@ -289,6 +293,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: moving upper body while doing hip movements
+NARRATION: Teachers of this dance warn against: letting one knee turn in or out during varu
+NARRATION: Teachers of this dance warn against: not keeping knees bent
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper-body gesture and arm movement drill maintaining rhythm alignment. · For children: A rhythm-following game mimicking simple hand gestures of nature such as a butterfly.
 MUSIC: silence
@@ -332,10 +338,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4-5
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: keep your upper body still; move those hips; there you go; you're doing great
-Common mistakes the studied teachers name: moving upper body while doing hip movements
+Cues: keep your upper body still; move those hips; there you go; you're doing great; bent knees; push push push; keep going; control your upper house; breathe; turn
+Common mistakes the studied teachers name: moving upper body while doing hip movements; letting one knee turn in or out during varu; not keeping knees bent; failing to control the upper body
 
 Sources (3): https://en.wikipedia.org/wiki/%27ote%27a; https://www.wikidata.org/wiki/Q3357584; https://fr.wikipedia.org/wiki/Otea
