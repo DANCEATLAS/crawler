@@ -44,6 +44,19 @@ and a novel. Changed that day:
     scholarship is asked for works that speak of the dance, and their titles and abstracts are read as sources of a
     kind of their own. A dance researched from one text is no longer left out: the index is asked for it too.
 
+The second run, read by eye (atlas_daily 132, the same twelve dances). The index of scholarship refused the night's
+machines at the first question (HTTP 429): without a key its free allowance is counted by address, and the machines
+share their addresses with strangers. Nothing of scholarship was read; whether a free key is made is the owner's.
+One statement was held rightly: it stands on a book, and the encyclopedia says it in its own words. One was still
+held wrongly: the encyclopedia's sentence opens with nine of the register's words and goes on in its own. And two
+real witnesses were refused for a letter: a dance manual of about 1914 that walks through the Castle Walk "one count
+of the music to each step", and a newspaper of November 1937 on where the Big Apple got its name. A book read by a
+machine is not the page letter for letter, and a reader that copies it mends it. Changed (version 3):
+  - a sentence is in the same words when most of its runs of five words stand in the statement's own source, or one
+    run of eight words or more does;
+  - a sentence copied from a digitised book stands when most of its runs of five words stand in the book's text and
+    every number in it does; every other kind of source is still matched word for word.
+
 What this is not. Apart from the index of scholarship it finds no new source. The two readers are small models of one
 family (X6). A source that says the same in its own words may still have drawn on the other: only shared wording is
 caught. No person confirmed anything.
@@ -60,7 +73,8 @@ from .common import LLM, Report, get_json, http, jload, jsave, load_state, log, 
 from .research import RESULTS_DIR, _quote_in, _trim, _vnorm
 
 OUT_DIR = "research_witness"
-VERSION = 2          # 2: shared wording holds nothing; "otherwise" means cannot both be true; works of scholarship are read
+VERSION = 3          # 2: shared wording holds nothing; "otherwise" means cannot both be true; works of scholarship are read. 3: a run of eight shared words; books matched loosely
+SHARED_RUN = 8
 AGAIN_HOURS, CONTROL_AGAIN_DAYS, REFRESH_DAYS, NOTHING_AGAIN_DAYS, NO_STUDIES_AGAIN_DAYS = 6, 7, 180, 60, 30
 STUDIES_API, STUDIES_A_DANCE, STUDY_CHARS = "https://api.openalex.org/works", 4, 3000
 DANCE_WORDS = ("dance", "dances", "dancing", "danced", "dancer", "dancers", "danza", "danzas", "baile", "bailes", "danse", "danses", "tanz", "tänze", "dança", "danças",
@@ -303,14 +317,33 @@ def others_for(slug, rec, pool):
 
 
 # ----------------------------------------------------------------- the reading
-def stands_in(quote, text_n):
+def stands_in(quote, text_n, loose=False):
     """Is the copied sentence in the source, word for word? Letter case, accents and punctuation aside; nothing looser:
-    a sentence copied with one year changed is not in the source. text_n: the source's text through research._vnorm."""
+    a sentence copied with one year changed is not in the source. text_n: the source's text through research._vnorm.
+    loose: for a book read by a machine, whose letters are not always the page's and which a reader mends as it copies:
+    most of the sentence's runs of five words stand in the text, and every number in the sentence does."""
     q = _vnorm(quote)
+    if loose:
+        return _quote_in(q, text_n) and set(re.findall(r"\d+", q)) <= set(text_n.split())
     if len(q.split()) >= 4:
         return q in text_n
     qq = q.replace(" ", "")                     # a script written without spaces between words
     return len(qq) >= 12 and not qq.isascii() and qq in text_n.replace(" ", "")
+
+
+def same_words(quote, own_n):
+    """Is a sentence in the words of the statement's own source? Most of its runs of five words stand there, or one
+    run of SHARED_RUN words or more does: a sentence that opens with another's words and goes on in its own was still
+    written from it. own_n: the own source's text, or the sentence the statement was written from, through _vnorm."""
+    q = _vnorm(quote)
+    if not own_n or _quote_in(q, own_n):
+        return bool(own_n)
+    w, t, best = q.split(), " " + own_n + " ", 0
+    for i in range(len(w)):
+        j = i + best + 1                                       # only a run longer than the longest so far matters
+        while j <= len(w) and (" " + " ".join(w[i:j]) + " ") in t:
+            best, j = j - i, j + 1
+    return best >= SHARED_RUN
 
 
 def question(name, given, sources):
@@ -353,7 +386,7 @@ def offers(jd, given, sources):
             continue
         if s not in norm_text:
             norm_text[s] = _vnorm(sources[s]["text"])
-        if not stands_in(quote, norm_text[s]):
+        if not stands_in(quote, norm_text[s], loose=sources[s]["kind"] == "book"):
             tally["not_in_the_source"] += 1
             refused.append({"statement": given[i]["of"] if not given[i]["false"] else "the false one", "source": sources[s]["url"], "quote": quote[:240], "why": "not in the source word for word"})
             continue
@@ -434,7 +467,7 @@ def read(slug, rec, cl, sources, lost, ctrl, llm):
         witness = {"source": src["url"], "kind": src["kind"], "the_same_encyclopedia": family(src["url"]) == family(given[i]["stands_on"]), "quote": quote}
         # A sentence of another kind of source that stands, nearly word for word, in the statement's own source: one was copied from
         # the other, or both from a third. Two texts and one witness (atlas_daily 131: the encyclopedia's sentences were the register's).
-        if v == "same" and not witness["the_same_encyclopedia"] and _quote_in(_vnorm(quote), own_text(i)):
+        if v == "same" and not witness["the_same_encyclopedia"] and same_words(quote, own_text(i)):
             witness["in_the_same_words"] = True
             tally["in_the_same_words"] += 1
         out[given[i]["of"]]["said_too" if v == "same" else "said_otherwise"].append(witness)
