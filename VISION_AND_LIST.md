@@ -1,6 +1,6 @@
 # Dance Atlas: what it is for, and the whole list
 
-_The machine wrote this page on 2026-12-16 from `pipeline/purpose.py` and `pipeline_state/checklist.json`. It is made to be read in full at the start of every session (`LEDGER.md`, rule 19): first what the product is for, then every line of the list kept by hand, with its state. Having read it, the session says, unasked, what brings the product closer to the vision. Nothing here is written by hand. The longer copies: `LEDGER.md`, "What this is for"; `CHECKLIST.md`, every line with what is not understood about it._
+_The machine wrote this page on 2026-12-17 from `pipeline/purpose.py` and `pipeline_state/checklist.json`. It is made to be read in full at the start of every session (`LEDGER.md`, rule 19): first what the product is for, then every line of the list kept by hand, with its state. Having read it, the session says, unasked, what brings the product closer to the vision. Nothing here is written by hand. The longer copies: `LEDGER.md`, "What this is for"; `CHECKLIST.md`, every line with what is not understood about it._
 
 ## What it is for
 
@@ -51,26 +51,34 @@ The product, as the owner defined it on 13 December: the best teacher, with the 
 
 | part | state | lines it rests on | work | in part | do not |
 |---|---|---|---|---|---|
-| **L0.1** The best teacher | partial | 252 | 8 | 163 | 81 |
+| **L0.1** The best teacher | partial | 256 | 8 | 168 | 80 |
 | **L0.2** The widest knowledge | partial | 223 | 20 | 79 | 124 |
-| **L0.3** Its behaviour fitted to each person | nothing | 106 | 4 | 28 | 74 |
-| **L0.4** People want to keep using it | nothing | 59 | 2 | 8 | 49 |
+| **L0.3** Its behaviour fitted to each person | nothing | 104 | 4 | 28 | 72 |
+| **L0.4** People want to keep using it | nothing | 58 | 2 | 8 | 48 |
 
 The weakest links: the lines where nothing exists that the most of the launch rests on.
 - **C1** Children and machines that befriend: the law of each place, a parent's tools, the age assured (7 parts of the launch rest on it)
 - **B1** A figure that can dance any dance (6 parts of the launch rest on it)
 - **E3** From the sensors to 'you were late on three': the reader of movement, and where it runs (6 parts of the launch rest on it)
-- **C5** The rights in a choreography (6 parts of the launch rest on it)
 - **K5** Safety between people: adults and minors, harassment, who watches over it (6 parts of the launch rest on it)
+- **C5** The rights in a choreography (6 parts of the launch rest on it)
 - **V3** The universal map: each step written as part of the body, action, direction, timing, effort (5 parts of the launch rest on it)
+- **C3** Privacy of a body, a voice, a home: what leaves the device (5 parts of the launch rest on it)
+- **M12** Sound and figure in time on the device: the delay of wireless sound, of the picture (5 parts of the launch rest on it)
 - **T6** Speaking: when to speak, the open microphone, silence, not repeating itself, being interrupted (5 parts of the launch rest on it)
 - **W2** The place as a scene a maker of worlds can build: setting, light, buildings, ground (5 parts of the launch rest on it)
-- **M12** Sound and figure in time on the device: the delay of wireless sound, of the picture (5 parts of the launch rest on it)
-- **R1** The feed: BDF shows and offers without being asked; moving between styles costs no effort (4 parts of the launch rest on it)
 
 ## What moved in the last seven days
 
-better: 31, worse: 12, new: 240, gone: 7
+better: 39, worse: 12, new: 246, gone: 14
+- better: **T.topic.dependence_on_a_machine_that_talks** from nothing to partial (2026-12-17)
+- better: **T.topic.machines_that_befriend_and_loneliness** from nothing to partial (2026-12-17)
+- better: **T.topic.reading_a_feeling_from_a_face** from nothing to partial (2026-12-17)
+- better: **T.topic.signs_of_interest_in_a_person** from nothing to partial (2026-12-17)
+- better: **T.topic.finding_what_a_person_likes_by_showing** from nothing to partial (2026-12-17)
+- better: **N1.m1** from unknown to partial (2026-12-17)
+- better: **F.watch.children_and_devices** from nothing to partial (2026-12-17)
+- better: **F8.1.4** from unknown to paper (2026-12-17)
 - better: **X.chair.wheelchair_dancer** from nothing to partial (2026-12-16)
 - worse: **N.stage.teaching** from nightly to partial (2026-12-16)
 - better: **N.stage.health** from partial to nightly (2026-12-16)
@@ -83,50 +91,23 @@ better: 31, worse: 12, new: 240, gone: 7
 - better: **X.chair.physiotherapist** from nothing to partial (2026-12-15)
 - better: **T.topic.music_taught_through_movement** from nothing to partial (2026-12-15)
 - better: **T.topic.call_and_response** from nothing to partial (2026-12-15)
-- better: **T.topic.songs_that_time_the_work** from nothing to partial (2026-12-15)
-- better: **T.topic.mouth_music_for_dancing** from nothing to partial (2026-12-15)
-- better: **P.need.a_workout** from nothing to partial (2026-12-15)
-- better: **F.watch.teaching_with_devices** from nothing to partial (2026-12-15)
-- better: **X14** from paper to partial (2026-12-14)
-- worse: **N.stage.crossref** from nightly to partial (2026-12-14)
-- worse: **N.stage.moves** from nightly to partial (2026-12-14)
-- worse: **N.stage.episodes** from nightly to partial (2026-12-14)
 
 ## What waits for a session
 
-- Lines the machine proposed and a second model confirmed, to be adopted or thrown out by a session: 18.
-  - **C1.m1** A reliable way to verify the user's age before access is granted.
-  - **C1.m2** Tools for parents to grant, monitor, and revoke permission for the child.
-  - **C1.m3** Clear guidelines on what data concerning a child may leave the device.
-  - **O14.m1** A strict policy blocking spending unless explicit credentials and model allowances are granted.
-  - **N1.m1** Failure visibility rules ensuring daily stage exceptions return nonzero and are not falsely reported as success.
-  - **N10.m1** Database growth suppression ensuring unchanged producer updates are measured and suppressed.
-  - **R1.m1** An automated queue that selects the next dance offer based on recent movement.
-  - **R1.m2** A standard transition format that bridges disparate dance styles seamlessly.
-  - **P2.m1** Visual demonstration triggers that present immediate options without asking the learner for verbal input.
-  - **P2.m2** Implicit preference indicators gathered continuously from tiny physical adjustments.
-  - **N16.m1** A weekly pass playbook and log recording weekly editorial decisions, health, and next steps must run.
-  - **T6.m1** The trigger that decides the exact millisecond to start speaking over the ongoing music.
-  - **T6.m2** The rule for recognizing an interruption and cutting off the current voice output.
-  - **C3.m1** A defined boundary separating raw sensor streams from transmitted telemetry data.
-  - **L1.2.m1** The system includes vestibular adaptation profiles to ensure user comfort and safety during immersive augmented reality dance experiences.
-  - **C10.m1** Precise behavioral boundaries defining what therapeutic advice BDF never gives.
-  - **C10.m2** Immediate protocol to transition the user safely to professional human support systems.
-  - **C10.m3** Safeguards ensuring the AI never forms a dependent emotional bond during distress.
+- Lines the machine proposed and a second model confirmed, to be adopted or thrown out by a session: 0.
 - Candidates of the red team waiting for a judgement: 26.
-- Lines never gone over by a session: 747.
+- Lines never gone over by a session: 749.
 - What only the owner can decide, and is not decided:
-  - **Q1** May a check of the platforms run by itself once a month? (put to him on 2026-12-13, no answer)
   - **Q3** How many dances must stand ready at the launch: all that may be taught, or a first set that is whole? (never put to him)
   - **Q4** In which countries first? (never put to him)
   - **Q5** Is anything done in public before the gate opens? (never put to him)
   - **Q6** When the learner is a child of five, who wears the device: is the learner then the adult who leads the children? (never put to him)
 
-## Every line kept by hand (498), by domain
+## Every line kept by hand (512), by domain
 
 `[x]` works (made every night, shown, or a rule kept), `[~]` works in part, `[ ]` does not work, is on paper only, or is not known.
 
-### L. The launch: the stage at which we go to market (82 lines: 1 work, 13 in part, 68 do not)
+### L. The launch: the stage at which we go to market (83 lines: 1 work, 13 in part, 69 do not)
 - [ ] **L0** The product, as the owner defined it on 13 December: the best teacher, with the widest knowledge, able to fit its behaviour to each person, in a product people want to keep using
   - [~] **L0.1** The best teacher
   - [~] **L0.2** The widest knowledge
@@ -146,6 +127,7 @@ better: 31, worse: 12, new: 240, gone: 7
     - [ ] **L1.1.10** Two people in two places in one visit
     - [~] **L1.1.11** From what age it may be worn. Read 13 December 2026: headsets from 10 with a parent's account, most devices from 13; no display glasses were found that allow a child
   - [ ] **L1.2** The picture is good enough that a person wants to stay in it: a figure standing in the room, seen with both eyes, wide and bright
+    - [ ] **L1.2.m1** Balance and the eyes while dancing with a picture before them: dizziness when the person turns and the scene does not stay with the room
   - [ ] **L1.3** A bored person turns to BDF where today they turn to short videos
   - [ ] **L1.4** Around each dance there are other people: to share it with, to learn it with
   - [ ] **L1.5** BDF's body dances any dance well enough that a person enjoys watching it
@@ -243,7 +225,7 @@ better: 31, worse: 12, new: 240, gone: 7
 - [ ] **P8** Remembering the person: what is kept, with consent, and carried to another platform
 - [~] **P9** The person's language and manners: the mother tongue; praise and correction differ between cultures
 
-### T. The mentor: how dancing is taught (29 lines: 0 work, 12 in part, 17 do not)
+### T. The mentor: how dancing is taught (33 lines: 0 work, 12 in part, 21 do not)
 - [~] **T1** The crowd wisdom of the best teachers: lessons studied, practices drawn, the mavericks found
 - [ ] **T10** The culture taught beside the steps without slowing the lesson
 - [ ] **T11** Teaching a group; teaching a child with a parent
@@ -256,6 +238,8 @@ better: 31, worse: 12, new: 240, gone: 7
 - [ ] **T18** A learner becomes someone who can teach: the foundations of mentoring carried into life (21 November)
 - [~] **T19** The research is embedded: what it finds changes what the mentor does
 - [~] **T2** The science of learning movement: topics read of topics listed
+  - [ ] **T2.1** Every subject of study is asked a question it can answer, of an index that holds its field: the subjects about the person had neither until 17 December
+  - [ ] **T2.2** A subject on which nothing stood is looked at, not asked again in the same words a month later
 - [ ] **T20** Dancing taught as a universal language (17 November)
 - [ ] **T21** Ease and openness to learning: what puts a person at ease before the first step; learning joined with movement; a side of study and a side of company (the owner, 21 November)
 - [~] **T3** The way of movement directors: why a body moves, not which step
@@ -270,6 +254,8 @@ better: 31, worse: 12, new: 240, gone: 7
 - [ ] **T4** The person BDF is: friend, mentor, 'even spiritual'; warm without making a person depend on it
 - [~] **T5** The shape of a lesson: the first five minutes, a win at once, small pieces, a recap, the next visit
 - [ ] **T6** Speaking: when to speak, the open microphone, silence, not repeating itself, being interrupted
+  - [ ] **T6.m1** The moment BDF begins to speak while music plays: on which beat, over which part of the music
+  - [ ] **T6.m2** Being interrupted: BDF hears that the person has begun to speak, and stops
 - [ ] **T7** Showing: a move, 'do you want to try this move?', from which side, how slowly
 - [~] **T8** Correcting: what goes wrong and how to say it so that the person goes on
 - [ ] **T9** The voice over the music: the count, the call, the sung instruction, in the learner's language
@@ -394,8 +380,9 @@ better: 31, worse: 12, new: 240, gone: 7
 - [ ] **K8** Belonging that helps, without comparison that hurts
 - [ ] **K9** Human BDFs: the first BDF leads a person to other people who agree to it, matched by what they love in music and in company (11 November)
 
-### R. Returning: boredom, the feed, staying (22 lines: 0 work, 1 in part, 21 do not)
+### R. Returning: boredom, the feed, staying (23 lines: 0 work, 1 in part, 22 do not)
 - [ ] **R1** The feed: BDF shows and offers without being asked; moving between styles costs no effort
+  - [ ] **R1.m1** What is offered next: chosen from what the person has just done, without their asking
 - [ ] **R10** Why people stop: what is known of why learners leave a dance class or an app
   - [ ] **R10.m1** At which points of a lesson learners stop
 - [ ] **R11** Thirty seconds: something worth having for a person with half a minute
@@ -418,7 +405,7 @@ better: 31, worse: 12, new: 240, gone: 7
 - [ ] **R8** Progress that means something to the person
 - [ ] **R9** Being reminded, without being nagged
 
-### X. Truth (56 lines: 4 work, 25 in part, 27 do not)
+### X. Truth (57 lines: 4 work, 25 in part, 28 do not)
 - [~] **X1** Nothing is put before a person on one witness (rule 12)
 - [ ] **X10** This list itself: that it grows, that every line is gone over, that it does not flatter
   - [~] **X10.1** The list's own first run was read by eye (13 December, atlas_daily 106): what it calls 'works' is 73 lines the machine makes every night and 27 rules kept on trust; no line is 'proven'
@@ -460,6 +447,7 @@ better: 31, worse: 12, new: 240, gone: 7
   - [ ] **X15.19** What the owner is sure of is written as if it were shown
   - [ ] **X15.20** A counter is named for what it was meant to catch, and nobody reads what it catches
   - [ ] **X15.21** A rule that cannot be kept is left standing: 'the list is read first, all of it' stood while the page was longer than any session read
+  - [ ] **X15.22** A record is taken for a reading: a subject that had been asked was said to be 'being read', and twelve subjects about the person had a record and not one finding
 - [~] **X2** A witness must be able to say no (H5)
 - [ ] **X3** Proof by people: no person who dances has confirmed anything, and no learner has learned from it
 - [ ] **X4** Feedback from the people who use it, once there are any: how it is taken in and what it changes
@@ -476,13 +464,19 @@ better: 31, worse: 12, new: 240, gone: 7
   - [ ] **X8.7** The candidates are judged
   - [ ] **X8.8** Two wordings of one thing are known to be one
 
-### C. Care and law (12 lines: 0 work, 4 in part, 8 do not)
+### C. Care and law (18 lines: 0 work, 4 in part, 14 do not)
 - [ ] **C1** Children and machines that befriend: the law of each place, a parent's tools, the age assured
+  - [ ] **C1.m1** The age of the person is known before BDF speaks with them: by what means, and how surely
+  - [ ] **C1.m2** A parent's tools: to allow, to see, to stop
+  - [ ] **C1.m3** What of a child's voice, picture and movement may leave the device
 - [ ] **C10** A person in distress: what BDF does, and what it never does
+  - [ ] **C10.m2** A person in distress is led to people who can help: when, to whom, in which country
+  - [ ] **C10.m3** In distress BDF does not become the person's only support: the hour of greatest need is the hour a bond with a machine holds most
 - [~] **C11** The rules of every service the library touches: the video service, the catalogues, the listening services
 - [ ] **C12** What the library owes its sources: the encyclopedia's licence asks for credit and for sharing alike
 - [ ] **C2** Health: BDF never prescribes; it asks before moving; how hard each dance is
 - [ ] **C3** Privacy of a body, a voice, a home: what leaves the device
+  - [ ] **C3.m1** What the sensors take in stays on the device; what leaves it is written down, item by item
 - [~] **C4** The rights in music: recordings, compositions, what a maker's terms allow
 - [ ] **C5** The rights in a choreography
 - [~] **C6** The rights in films and pictures: a film only through its platform's player
@@ -513,7 +507,7 @@ better: 31, worse: 12, new: 240, gone: 7
   - [x] **O14.14** Nothing is asked of a maker of music and nothing is spent without his written go
   - [x] **O14.15** No click-to-learn features on the site
   - [x] **O14.16** He is told in the chat of any run that failed
-  - [x] **O14.17** Nothing further is scheduled
+  - [x] **O14.17** Nothing is scheduled without his yes: one check of the web a month, by his yes of 17 December, and nothing else
   - [x] **O14.18** Truth over volume: what a search brings is read before it is shown or counted
   - [x] **O14.19** What is sacred or restricted is never taught
   - [x] **O14.20** Teaching rules are never written by hand
@@ -535,11 +529,12 @@ better: 31, worse: 12, new: 240, gone: 7
 - [ ] **O8** The body that receives grants: its legal form
 - [ ] **O9** The names: Dance Atlas, BDF: whether they are free to use
 
-### N. The machine (17 lines: 0 work, 12 in part, 5 do not)
+### N. The machine (18 lines: 0 work, 13 in part, 5 do not)
 - [~] **N1** The night runs by itself; a failure is seen and said
   - [~] **N1.1** The record of runs holds real runs and nothing else
   - [~] **N1.2** GitHub switches a public repository's schedules off after 60 days with no activity: the night's own commits, and a keeper in the watchdog that asks GitHub to keep every schedule on
   - [ ] **N1.3** Two runs can wait at once: a run that waits is not cancelled when another comes to wait
+  - [~] **N1.m1** A stage's error is seen without opening the record: a stage that raises makes the run fail; an error a stage writes in its own record leaves the run green
 - [ ] **N10** The records stay short enough to be read
   - [~] **N10.1** One page made to be read in full at the start of every session: what the product is for, and every line of this list kept by hand with its state (the owner, 16 December: 'every time we talk you go back there, read it in full')
 - [~] **N11** This list is seen on every platform: the repository, the project's notes, the site
@@ -658,20 +653,20 @@ better: 31, worse: 12, new: 240, gone: 7
 - [ ] **A8** Teaching for the dances nobody filmed a lesson of: from written descriptions
 - [~] **A9** The films each dance rests on: still there, how old, the moments to show
 
-## The lines the machine counts (675), by kind
+## The lines the machine counts (678), by kind
 
 Each is bound to a thing the machine makes or keeps (a stage of the night, a subject of study, a hole, an open item of the ledger) and takes its state from it. `CHECKLIST.md` writes each one out.
-- `topic`: 144 lines: 0 work, 99 in part, 45 do not
+- `topic`: 144 lines: 0 work, 104 in part, 40 do not
 - `board`: 110 lines: 41 work, 35 in part, 34 do not
-- `hole`: 91 lines: 0 work, 0 in part, 91 do not
-- `ledger`: 78 lines: 0 work, 0 in part, 78 do not
+- `hole`: 93 lines: 0 work, 0 in part, 93 do not
+- `ledger`: 79 lines: 0 work, 0 in part, 79 do not
 - `need`: 44 lines: 0 work, 17 in part, 27 do not
 - `practice`: 43 lines: 0 work, 43 in part, 0 do not
 - `stage`: 42 lines: 25 work, 13 in part, 4 do not
 - `drill`: 40 lines: 2 work, 20 in part, 18 do not
 - `card`: 29 lines: 0 work, 14 in part, 15 do not
 - `chair`: 27 lines: 0 work, 5 in part, 22 do not
-- `watch`: 14 lines: 0 work, 4 in part, 10 do not
+- `watch`: 14 lines: 0 work, 5 in part, 9 do not
 - `workflow`: 13 lines: 0 work, 0 in part, 13 do not
 
-_This page is 64668 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._
+_This page is 64561 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._

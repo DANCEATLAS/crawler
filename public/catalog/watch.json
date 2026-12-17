@@ -40,7 +40,7 @@
    "reading": null,
    "found_at": [],
    "studies": {
-    "index": "Europe PMC",
+    "index": "Europe PMC and arXiv (preprints)",
     "last_read": "2026-12-13",
     "current": true,
     "read": 5,
@@ -55,7 +55,7 @@
    "reading": null,
    "found_at": [],
    "studies": {
-    "index": "Europe PMC",
+    "index": "Europe PMC and arXiv (preprints)",
     "last_read": "2026-12-16",
     "current": true,
     "read": 5,
@@ -145,7 +145,7 @@
    "reading": null,
    "found_at": [],
    "studies": {
-    "index": "Europe PMC",
+    "index": "Europe PMC and arXiv (preprints)",
     "last_read": "2026-12-15",
     "current": true,
     "read": 5,
@@ -160,11 +160,11 @@
    "reading": null,
    "found_at": [],
    "studies": {
-    "index": "Europe PMC",
-    "last_read": null,
-    "current": false,
-    "read": 0,
-    "kept": 0
+    "index": "Europe PMC and arXiv (preprints)",
+    "last_read": "2026-12-17",
+    "current": true,
+    "read": 5,
+    "kept": 2
    }
   },
   "natural_behaviour_with_a_person": {
@@ -175,7 +175,7 @@
    "reading": null,
    "found_at": [],
    "studies": {
-    "index": "Europe PMC",
+    "index": "Europe PMC and arXiv (preprints)",
     "last_read": null,
     "current": false,
     "read": 0,
@@ -190,7 +190,7 @@
    "reading": null,
    "found_at": [],
    "studies": {
-    "index": "Europe PMC",
+    "index": "Europe PMC and arXiv (preprints)",
     "last_read": null,
     "current": false,
     "read": 0,
@@ -214,6 +214,38 @@
   }
  },
  "read_outside": [
+  {
+   "on": "2026-12-17",
+   "subject": "children_and_devices",
+   "title": "Safety Systems Watch What the Model Says, Not What the Child Says",
+   "published": "2026-10-06",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "address": "https://arxiv.org/abs/2611.28029",
+   "says": "Published safety taxonomies lack dedicated categories for externally inflicted harms like disclosed child abuse, treating them only as prohibited content.",
+   "touches": "C1",
+   "how": "against",
+   "why": "Shows current taxonomies miss disclosures of abuse, indicating safety frameworks need broader external harm definitions.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
+  {
+   "on": "2026-12-17",
+   "subject": "children_and_devices",
+   "title": "SAFE-Teen: Evaluating Chatbot Safety Across Adolescent Mental Health Conversations",
+   "published": "2026-11-04",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "address": "https://arxiv.org/abs/2611.07218",
+   "says": "Simulated teen-chatbot conversations show a 24.9% to 43.3% criterion failure rate, with boundary failures rising 10-12 percentage points when teens push back.",
+   "touches": "C1",
+   "how": "supports",
+   "why": "Highlights safety risks when teens interact with chatbots, supporting strict rules for children.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
   {
    "on": "2026-12-16",
    "subject": "makers_of_music",
@@ -407,8 +439,8 @@
    }
   }
  ],
- "studies_read": 20,
- "readings_kept": 12,
+ "studies_read": 25,
+ "readings_kept": 14,
  "subjects_no_open_index_answers": [
   "glasses",
   "assistants",
@@ -437,5 +469,5 @@
  },
  "answered": 0,
  "current": 0,
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }

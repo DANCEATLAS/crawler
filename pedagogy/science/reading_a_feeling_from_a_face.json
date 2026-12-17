@@ -4,7 +4,8 @@
  "tags": [
   "names_the_feeling"
  ],
- "written_at": "2026-12-16T06:09:17Z",
+ "written_at": "2026-12-17T03:29:24Z",
+ "question": 2,
  "sources": [
   {
    "url": "https://en.wikipedia.org/wiki/Emotion_recognition",
@@ -16,46 +17,66 @@
    "cited_by": 0
   },
   {
-   "url": "https://europepmc.org/article/MED/29218587",
-   "kind": "paper",
-   "title": "Facial expression analysis with AFFDEX and FACET: A validation study",
-   "authors": "Stöckli S, Schulte-Mecklenbeck M, Borer S, Samson AC.",
-   "year": "2018",
-   "journal": "Behavior research methods",
-   "cited_by": 88
+   "url": "https://arxiv.org/abs/2408.00780",
+   "kind": "preprint",
+   "title": "In-Depth Analysis of Emotion Recognition through Knowledge-Based Large Language Models",
+   "authors": "Bin Han, Cleo Yau, Su Lei, Jonathan Gratch",
+   "year": "2024",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "cited_by": 0
   },
   {
-   "url": "https://europepmc.org/article/MED/24079297",
-   "kind": "paper",
-   "title": "Reading people's minds from emotion expressions in interdependent decision making",
-   "authors": "de Melo CM, Carnevale PJ, Read SJ, Gratch J.",
-   "year": "2014",
-   "journal": "Journal of personality and social psychology",
-   "cited_by": 56
+   "url": "https://arxiv.org/abs/2408.04123",
+   "kind": "preprint",
+   "title": "Knowledge-based Emotion Recognition using Large Language Models",
+   "authors": "Bin Han, Cleo Yau, Su Lei, Jonathan Gratch",
+   "year": "2024",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "cited_by": 0
   },
   {
-   "url": "https://europepmc.org/article/MED/23122740",
-   "kind": "paper",
-   "title": "Emotion recognition in psychosis: no evidence for an association with real world social functioning",
-   "authors": "Janssens M, Lataster T, Simons CJ, Oorschot M, Lardinois M, van Os J, Myin-Germeys I, GROUP.",
-   "year": "2012",
-   "journal": "Schizophrenia research",
-   "cited_by": 46
-  },
-  {
-   "url": "https://europepmc.org/article/MED/12647885",
-   "kind": "paper",
-   "title": "Inferring emotional reactions in social situations: differences in children with language impairment",
-   "authors": "Ford JA, Milosky LM.",
-   "year": "2003",
-   "journal": "Journal of speech, language, and hearing research : JSLHR",
-   "cited_by": 46
+   "url": "https://arxiv.org/abs/2210.10130",
+   "kind": "preprint",
+   "title": "PERI: Part Aware Emotion Recognition In The Wild",
+   "authors": "Akshita Mittel, Shashank Tripathi",
+   "year": "2022",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "cited_by": 0
   }
  ],
- "quotes_offered": 0,
- "findings": [],
- "principle": "",
- "for_the_teacher": [],
- "when_it_does_not_apply": "",
- "status": "thin"
+ "indexes_that_did_not_answer": [
+  "Europe PMC"
+ ],
+ "quotes_offered": 4,
+ "findings": [
+  {
+   "finding": "Facial expressions do not always reflect a person's true internal state, as people can mask their feelings.",
+   "quote": "Alex may actually feel sad, but he puts on a big smile and then most people say he looks happy.",
+   "source": "https://en.wikipedia.org/wiki/Emotion_recognition"
+  },
+  {
+   "finding": "Automated emotion recognition is more accurate when it integrates multiple sources of information rather than relying solely on facial features.",
+   "quote": "The accuracy of emotion recognition is usually improved when it combines the analysis of human expressions from multimodal forms such as texts, physiology, audio, or video.",
+   "source": "https://en.wikipedia.org/wiki/Emotion_recognition"
+  },
+  {
+   "finding": "Context is essential for interpreting facial expressions correctly in social situations.",
+   "quote": "Emotion recognition in social situations is a complex task that requires integrating information from both facial expressions and the situational context.",
+   "source": "https://arxiv.org/abs/2408.00780"
+  },
+  {
+   "finding": "Facial features are often unreliable in natural settings due to issues like blur, occlusion, or low resolution.",
+   "quote": "facial features are often unreliable in natural unconstrained scenarios, such as in crowded scenes, as the face lacks pixel resolution and contains artifacts due to occlusion and blur.",
+   "source": "https://arxiv.org/abs/2210.10130"
+  }
+ ],
+ "principle": "Recognizing emotion from a face is unreliable on its own because facial expressions can be misleading, so accuracy improves significantly when combining facial data with body language, speech, and situational context.",
+ "for_the_teacher": [
+  "Do not rely solely on the user's facial expression to determine their mood or frustration level.",
+  "Observe the user's body language and listen to their tone of voice alongside their facial expressions to better understand their state.",
+  "Maintain a level of uncertainty about the user's internal feelings, as they may be masking their true emotions.",
+  "Ask the user how they are feeling if you are unsure, rather than assuming their internal state based on their face."
+ ],
+ "when_it_does_not_apply": "The findings regarding Bayesian Cue Integration and the PERI method are based on preprints that have not yet been peer-reviewed.",
+ "status": "ok"
 }

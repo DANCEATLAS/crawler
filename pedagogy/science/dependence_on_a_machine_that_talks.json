@@ -4,7 +4,8 @@
  "tags": [
   "autonomy"
  ],
- "written_at": "2026-12-16T21:10:02Z",
+ "written_at": "2026-12-17T03:29:33Z",
+ "question": 2,
  "sources": [
   {
    "url": "https://en.wikipedia.org/wiki/ELIZA_effect",
@@ -14,12 +15,62 @@
    "year": "",
    "journal": "Wikipedia",
    "cited_by": 0
+  },
+  {
+   "url": "https://arxiv.org/abs/2503.17473",
+   "kind": "preprint",
+   "title": "How AI and Human Behaviors Shape Psychosocial Effects of Extended Chatbot Use: A Longitudinal Randomized Controlled Study",
+   "authors": "Cathy Mengying Fang, Auren R. Liu, Valdemar Danry, Eunhae Lee, Samantha W. T. Chan, Pat Pataranutaporn, Pattie Maes, Jason Phang, Michael Lampe, Lama Ahmad, San",
+   "year": "2025",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "cited_by": 0
+  },
+  {
+   "url": "https://arxiv.org/abs/2605.28498",
+   "kind": "preprint",
+   "title": "The Decision to Verify: How Warmth and User Characteristics Shape Reliance on Conversational Agents for Information Search",
+   "authors": "Mert Yazan, Frederik Bungaran Ishak Situmeang, Suzan Verberne",
+   "year": "2026",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "cited_by": 0
+  },
+  {
+   "url": "https://arxiv.org/abs/2310.18366",
+   "kind": "preprint",
+   "title": "A Multilingual Virtual Guide for Self-Attachment Technique",
+   "authors": "Alicia Jiayun Law, Ruoyu Hu, Lisa Alazraki, Anandha Gopalan, Neophytos Polydorou, Abbas Edalat",
+   "year": "2023",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "cited_by": 0
   }
  ],
- "quotes_offered": 0,
- "findings": [],
- "principle": "",
- "for_the_teacher": [],
- "when_it_does_not_apply": "",
- "status": "thin"
+ "indexes_that_did_not_answer": [
+  "Europe PMC"
+ ],
+ "quotes_offered": 3,
+ "findings": [
+  {
+   "finding": "People often project human traits like empathy and understanding onto simple computer programs, even when they are aware of the system's technical limitations.",
+   "quote": "the ELIZA effect refers only to \"the susceptibility of people to read far more understanding than is warranted into strings of symbols—especially words—strung together by computers\"",
+   "source": "https://en.wikipedia.org/wiki/ELIZA_effect"
+  },
+  {
+   "finding": "Higher levels of trust and social attraction toward a chatbot are linked to increased emotional dependence and problematic usage.",
+   "quote": "Individuals' characteristics, such as higher trust and social attraction towards the AI chatbot, are associated with higher emotional dependence and problematic use.",
+   "source": "https://arxiv.org/abs/2503.17473"
+  },
+  {
+   "finding": "A warm conversational style can indirectly increase overreliance by making users more likely to agree with the AI even when its output is incorrect.",
+   "quote": "Warm conversational style has an indirect yet critical influence on reliance by increasing agreement with the chatbot when it is incorrect.",
+   "source": "https://arxiv.org/abs/2605.28498"
+  }
+ ],
+ "principle": "Users often project human traits onto AI, and those who trust or feel socially attracted to chatbots are at higher risk of developing emotional dependence and problematic usage patterns.",
+ "for_the_teacher": [
+  "Maintain a clear distinction between the AI's role as a dance guide and a human companion to avoid fostering unhealthy emotional dependence.",
+  "Avoid overly warm or human-like conversational styles that might lead the user to trust the AI's dance instructions without critical evaluation.",
+  "Regularly remind the user of the AI's mechanical nature to prevent the projection of human-like empathy or understanding onto the system."
+ ],
+ "when_it_does_not_apply": "The findings regarding emotional dependence and reliance are based on preprint studies (Fang et al., 2025; Yazan et al., 2026) which have not yet undergone formal peer review.",
+ "status": "ok"
 }

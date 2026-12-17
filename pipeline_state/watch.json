@@ -45,25 +45,35 @@
     "https://europepmc.org/article/MED/42824285",
     "https://europepmc.org/article/MED/42719705",
     "https://europepmc.org/article/MED/42718450"
+   ],
+   "children_and_devices": [
+    "https://arxiv.org/abs/2611.07218",
+    "https://arxiv.org/abs/2610.39782",
+    "https://arxiv.org/abs/2610.35725",
+    "https://arxiv.org/abs/2611.28029",
+    "https://arxiv.org/abs/2606.30942"
    ]
   },
   "last_read": {
    "makers_of_motion": "2026-12-13",
    "why_people_stay": "2026-12-14",
    "teaching_with_devices": "2026-12-15",
-   "makers_of_music": "2026-12-16"
+   "makers_of_music": "2026-12-16",
+   "children_and_devices": "2026-12-17"
   },
   "read": {
    "makers_of_motion": 5,
    "why_people_stay": 5,
    "teaching_with_devices": 5,
-   "makers_of_music": 5
+   "makers_of_music": 5,
+   "children_and_devices": 5
   },
   "kept": {
    "makers_of_motion": 2,
    "why_people_stay": 4,
    "teaching_with_devices": 3,
-   "makers_of_music": 3
+   "makers_of_music": 3,
+   "children_and_devices": 2
   },
   "found": [
    {
@@ -257,6 +267,38 @@
      "read": "gemini-3.1-flash-lite",
      "confirmed": "gemini-3.5-flash-lite"
     }
+   },
+   {
+    "on": "2026-12-17",
+    "subject": "children_and_devices",
+    "title": "SAFE-Teen: Evaluating Chatbot Safety Across Adolescent Mental Health Conversations",
+    "published": "2026-11-04",
+    "journal": "arXiv (a preprint: not reviewed)",
+    "address": "https://arxiv.org/abs/2611.07218",
+    "says": "Simulated teen-chatbot conversations show a 24.9% to 43.3% criterion failure rate, with boundary failures rising 10-12 percentage points when teens push back.",
+    "touches": "C1",
+    "how": "supports",
+    "why": "Highlights safety risks when teens interact with chatbots, supporting strict rules for children.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
+   },
+   {
+    "on": "2026-12-17",
+    "subject": "children_and_devices",
+    "title": "Safety Systems Watch What the Model Says, Not What the Child Says",
+    "published": "2026-10-06",
+    "journal": "arXiv (a preprint: not reviewed)",
+    "address": "https://arxiv.org/abs/2611.28029",
+    "says": "Published safety taxonomies lack dedicated categories for externally inflicted harms like disclosed child abuse, treating them only as prohibited content.",
+    "touches": "C1",
+    "how": "against",
+    "why": "Shows current taxonomies miss disclosures of abuse, indicating safety frameworks need broader external harm definitions.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
    }
   ],
   "nights": [
@@ -315,8 +357,24 @@
     ],
     "how": "read",
     "kept": 3
+   },
+   {
+    "day": "2026-12-17",
+    "subject": "children_and_devices",
+    "from_the_second_index": 23,
+    "index_away": "Europe PMC",
+    "in_the_index": 23,
+    "given_newest_first": false,
+    "new": 5,
+    "readings": 2,
+    "models": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "how": "read",
+    "kept": 2
    }
   ],
-  "turn": 4
+  "turn": 5
  }
 }

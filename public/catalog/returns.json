@@ -1,7 +1,7 @@
 {
  "contract": "da_returns_v1",
  "what_this_is": "What each automation gave back for what it spent, read by rule from the machine's own records every night. A stage marked weak ran without error and gave little for what it spent; the mark says where to look and is not a measure of quality. The checklist shows the sentence beside the stage.",
- "updated": "2026-12-16T22:34:16Z",
+ "updated": "2026-12-17T03:35:50Z",
  "stages": {
   "research": {
    "says": "of 216 new candidates the writer researched in 7 days, 54 were published; 83 were not dances and 74 were second pages of listed dances; 0 candidates are queued; 139 listed dances were never researched",
@@ -27,6 +27,20 @@
     "steps_counted": 3,
     "teachers_do_not_count": 15,
     "readers_differed": 5
+   }
+  },
+  "teaching": {
+   "says": "of 144 subjects of study, 100 stand on findings found in their sources; of the 32 about the person, 5; 24 have a record on which nothing stood; last night 5 were read and stood and 0 did not stand; 1 were left unread because an index of papers did not answer",
+   "weak": true,
+   "figures": {
+    "subjects": 144,
+    "stand_on_findings": 100,
+    "about_the_person": 32,
+    "about_the_person_that_stand": 5,
+    "a_record_and_nothing_stood": 24,
+    "stood_last_night": 5,
+    "did_not_stand_last_night": 0,
+    "left_for_the_index": 1
    }
   },
   "hero_qc": {
@@ -188,10 +202,10 @@
    }
   },
   "health": {
-   "says": "the night asked 563 questions of all kinds; about 1000 cheap ones are free each day; 221 lessons found wait to be watched",
+   "says": "the night asked 608 questions of all kinds; about 1000 cheap ones are free each day; 221 lessons found wait to be watched",
    "weak": false,
    "figures": {
-    "questions_asked_last_night": 563,
+    "questions_asked_last_night": 608,
     "cheap_questions_free_a_day": 1000,
     "lessons_waiting": 221
    }
@@ -230,7 +244,7 @@
   }
  },
  "the_free_day": {
-  "questions_asked_last_night": 563,
+  "questions_asked_last_night": 608,
   "cheap_questions_free_a_day": 1000,
   "lessons_waiting": 221
  },
@@ -294,6 +308,28 @@
    "ready": 202,
    "lessons_waiting": 221,
    "questions": 563,
+   "without_a_film": 276
+  },
+  {
+   "night": "2026-12-17",
+   "weak": [
+    "canon",
+    "choices",
+    "craft",
+    "crossref",
+    "episodes",
+    "for_whom",
+    "free_music",
+    "hero_qc",
+    "moves",
+    "pedagogy",
+    "research",
+    "teaching",
+    "tempo"
+   ],
+   "ready": 202,
+   "lessons_waiting": 221,
+   "questions": 608,
    "without_a_film": 276
   }
  ]

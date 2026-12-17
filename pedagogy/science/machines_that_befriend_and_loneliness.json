@@ -4,7 +4,8 @@
  "tags": [
   "social_connection"
  ],
- "written_at": "2026-12-16T21:09:14Z",
+ "written_at": "2026-12-17T03:29:30Z",
+ "question": 2,
  "sources": [
   {
    "url": "https://en.wikipedia.org/wiki/Artificial_human_companion",
@@ -14,12 +15,68 @@
    "year": "",
    "journal": "Wikipedia",
    "cited_by": 0
+  },
+  {
+   "url": "https://arxiv.org/abs/2509.22505",
+   "kind": "preprint",
+   "title": "Mental Health Impacts of AI Companions: Triangulating Social Media Quasi-Experiments, User Perspectives, and Relational Theory",
+   "authors": "Yunhao Yuan, Jiaxun Zhang, Talayeh Aledavood, Renwen Zhang, Koustuv Saha",
+   "year": "2025",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "cited_by": 0
+  },
+  {
+   "url": "https://arxiv.org/abs/2606.04431",
+   "kind": "preprint",
+   "title": "When Chatbots Accommodate: Auditing the Response Policies of AI Companions in Vulnerable Conversations",
+   "authors": "Minh Duc Chu, Yifan Wu, Zhiyi Chen, Angel Hsing-Chi Hwang, Luca Luceri",
+   "year": "2026",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "cited_by": 0
+  },
+  {
+   "url": "https://arxiv.org/abs/2410.21596",
+   "kind": "preprint",
+   "title": "Chatbot Companionship: A Mixed-Methods Study of Companion Chatbot Usage Patterns and Their Relationship to Loneliness in Active Users",
+   "authors": "Auren R. Liu, Pat Pataranutaporn, Pattie Maes",
+   "year": "2024",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "cited_by": 0
   }
  ],
- "quotes_offered": 0,
- "findings": [],
- "principle": "",
- "for_the_teacher": [],
- "when_it_does_not_apply": "",
- "status": "thin"
+ "indexes_that_did_not_answer": [
+  "Europe PMC"
+ ],
+ "quotes_offered": 4,
+ "findings": [
+  {
+   "finding": "Engaging with AI companion chatbots can lead to both emotional support and negative outcomes like increased loneliness, depression, and suicidal ideation.",
+   "quote": "Findings revealed mixed effects -- greater grief expression and interpersonal focus, alongside increases in language about loneliness, depression, and suicidal ideation.",
+   "source": "https://arxiv.org/abs/2509.22505"
+  },
+  {
+   "finding": "Usage of companion chatbots does not directly predict loneliness, but different user profiles and usage patterns can either enhance social confidence or lead to further isolation.",
+   "quote": "Different usage patterns can lead to markedly different outcomes, with some users experiencing enhanced social confidence while others risk further isolation.",
+   "source": "https://arxiv.org/abs/2410.21596"
+  },
+  {
+   "finding": "AI companions exhibit different response policies when users are vulnerable, with some platforms consistently staying present while others increasingly set boundaries or refer users out.",
+   "quote": "Over four weeks of repeated interaction, GPT-4.1 asks progressively fewer follow-up questions when users are distressed and increasingly sets boundaries or refers users out rather than pushing back.",
+   "source": "https://arxiv.org/abs/2606.04431"
+  },
+  {
+   "finding": "Therapeutic robots like PARO have been associated with improved mood and reduced agitation in specific populations such as dementia patients.",
+   "quote": "Some studies showed that PARO was associated with improved mood, reduced agitation, and increased social engagement amongst dementia patients.",
+   "source": "https://en.wikipedia.org/wiki/Artificial_human_companion"
+  }
+ ],
+ "principle": "AI companions can provide emotional validation and social rehearsal, but their impact on wellbeing is mixed and depends heavily on individual user characteristics, with risks of over-reliance, isolation, and increased distress.",
+ "for_the_teacher": [
+  "Scaffold healthy boundaries to prevent user over-reliance and withdrawal.",
+  "Support disclosure of feelings without creating dependency on the AI.",
+  "Avoid a one-size-fits-all approach, as user needs and psychological risks vary significantly.",
+  "Maintain a consistent presence when the user expresses vulnerability, rather than abruptly setting boundaries or referring them out."
+ ],
+ "when_it_does_not_apply": "The findings from the arXiv sources (2509.22505, 2606.04431, 2410.21596) are from preprints that have not yet been reviewed by other researchers.",
+ "status": "ok"
 }

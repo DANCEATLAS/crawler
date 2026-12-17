@@ -47,6 +47,18 @@
    "do_not_fit": 37,
    "the_owner_said": 137,
    "day": "2026-12-16"
+  },
+  {
+   "lines": 1190,
+   "by_hand": 512,
+   "by_the_machine": 0,
+   "questions": 461,
+   "questions_by_the_machine": 47,
+   "ties": 935,
+   "hold": 12,
+   "do_not_fit": 37,
+   "the_owner_said": 138,
+   "day": "2026-12-17"
   }
  ],
  "states": {
@@ -64,6 +76,7 @@
   "L1.1.10": "unknown",
   "L1.1.11": "partial",
   "L1.2": "nothing",
+  "L1.2.m1": "unknown",
   "L1.3": "nothing",
   "L1.4": "nothing",
   "L1.5": "nothing",
@@ -234,6 +247,7 @@
   "C1": "nothing",
   "C2": "nothing",
   "C3": "nothing",
+  "C3.m1": "nothing",
   "C4": "partial",
   "C5": "nothing",
   "C6": "partial",
@@ -241,6 +255,8 @@
   "C8": "nothing",
   "C9": "paper",
   "C10": "nothing",
+  "C10.m2": "nothing",
+  "C10.m3": "nothing",
   "C11": "partial",
   "C12": "unknown",
   "O1": "nothing",
@@ -283,7 +299,7 @@
   "F8.1.1": "partial",
   "F8.1.2": "nothing",
   "F8.1.3": "nothing",
-  "F8.1.4": "unknown",
+  "F8.1.4": "paper",
   "F8.1.5": "nothing",
   "N.hole.J9": "gap",
   "F.board.watch_by_search": "paper",
@@ -297,7 +313,7 @@
   "F.watch.the_market": "nothing",
   "F.watch.why_people_stay": "partial",
   "F.watch.teaching_with_devices": "partial",
-  "F.watch.children_and_devices": "nothing",
+  "F.watch.children_and_devices": "partial",
   "F.watch.natural_behaviour_with_a_person": "nothing",
   "F.watch.machines_that_befriend": "nothing",
   "F.watch.what_dancing_does": "nothing",
@@ -476,6 +492,9 @@
   "X.hole.I2": "gap",
   "C.hole.I3": "gap",
   "C.hole.I4": "gap",
+  "C1.m1": "nothing",
+  "C1.m2": "nothing",
+  "C1.m3": "nothing",
   "C.hole.I5": "gap",
   "E.hole.I6": "gap",
   "B.hole.I7": "gap",
@@ -530,7 +549,10 @@
   "P.drill.a_seated_version": "nothing",
   "R.drill.a_next_dance": "partial",
   "R.drill.ten_things_to_offer": "partial",
+  "R1.m1": "nothing",
   "T.drill.knows_when_to_speak": "nothing",
+  "T6.m1": "nothing",
+  "T6.m2": "nothing",
   "K.drill.where_to_dance_nearby": "nothing",
   "P.drill.remembers_the_learner": "nothing",
   "M.card.danced_to": "partial",
@@ -1166,9 +1188,13 @@
   "N.open.44": "gap",
   "N1.3": "nothing",
   "N.hole.J28": "gap",
+  "N.hole.J29": "gap",
+  "N.hole.J30": "gap",
+  "N1.m1": "partial",
   "N.open.45": "gap",
   "N.open.46": "gap",
   "N.open.47": "gap",
+  "N.open.48": "gap",
   "L12": "nothing",
   "L12.1": "nothing",
   "L12.2": "nothing",
@@ -1191,16 +1217,17 @@
   "X15.19": "paper",
   "X15.20": "paper",
   "X15.21": "paper",
-  "T.topic.finding_what_a_person_likes_by_showing": "nothing",
-  "T.topic.signs_of_interest_in_a_person": "nothing",
-  "T.topic.reading_a_feeling_from_a_face": "nothing",
+  "X15.22": "paper",
+  "T.topic.finding_what_a_person_likes_by_showing": "partial",
+  "T.topic.signs_of_interest_in_a_person": "partial",
+  "T.topic.reading_a_feeling_from_a_face": "partial",
   "T.topic.the_smallest_reactions": "nothing",
   "T.topic.reading_a_feeling_from_a_voice": "nothing",
   "T.topic.rapport_with_a_figure_on_a_screen": "nothing",
   "T.topic.how_a_figure_moves_when_it_talks": "nothing",
   "T.topic.a_figure_almost_human": "nothing",
-  "T.topic.machines_that_befriend_and_loneliness": "nothing",
-  "T.topic.dependence_on_a_machine_that_talks": "nothing",
+  "T.topic.machines_that_befriend_and_loneliness": "partial",
+  "T.topic.dependence_on_a_machine_that_talks": "partial",
   "T.topic.bonds_with_one_side_only": "nothing",
   "T.topic.answering_to_another_person": "nothing",
   "T.topic.dancing_together_and_pain": "nothing",
@@ -1223,24 +1250,8 @@
   "T.topic.a_machine_that_speaks_first": "nothing",
   "T.topic.taking_turns_with_a_machine": "nothing",
   "T.topic.a_figure_that_stays_with_a_person_for_months": "nothing",
-  "C1.m1": "unknown",
-  "C1.m2": "unknown",
-  "C1.m3": "unknown",
-  "O14.m1": "unknown",
-  "N1.m1": "unknown",
-  "N10.m1": "unknown",
-  "R1.m1": "unknown",
-  "R1.m2": "unknown",
-  "P2.m1": "unknown",
-  "P2.m2": "unknown",
-  "N16.m1": "unknown",
-  "T6.m1": "unknown",
-  "T6.m2": "unknown",
-  "C3.m1": "unknown",
-  "L1.2.m1": "unknown",
-  "C10.m1": "unknown",
-  "C10.m2": "unknown",
-  "C10.m3": "unknown"
+  "T2.1": "paper",
+  "T2.2": "nothing"
  },
  "moved": [
   {
@@ -3349,6 +3360,209 @@
    "how": "new",
    "to": "unknown",
    "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "C3.m1",
+   "how": "changed",
+   "from": "unknown",
+   "to": "nothing"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "C10.m2",
+   "how": "changed",
+   "from": "unknown",
+   "to": "nothing"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "C10.m3",
+   "how": "changed",
+   "from": "unknown",
+   "to": "nothing"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "F8.1.4",
+   "how": "better",
+   "from": "unknown",
+   "to": "paper"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "F.watch.children_and_devices",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "C1.m1",
+   "how": "changed",
+   "from": "unknown",
+   "to": "nothing"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "C1.m2",
+   "how": "changed",
+   "from": "unknown",
+   "to": "nothing"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "C1.m3",
+   "how": "changed",
+   "from": "unknown",
+   "to": "nothing"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "R1.m1",
+   "how": "changed",
+   "from": "unknown",
+   "to": "nothing"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "T6.m1",
+   "how": "changed",
+   "from": "unknown",
+   "to": "nothing"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "T6.m2",
+   "how": "changed",
+   "from": "unknown",
+   "to": "nothing"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "N.hole.J29",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "N.hole.J30",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "N1.m1",
+   "how": "better",
+   "from": "unknown",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "N.open.48",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "X15.22",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "T.topic.finding_what_a_person_likes_by_showing",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "T.topic.signs_of_interest_in_a_person",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "T.topic.reading_a_feeling_from_a_face",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "T.topic.machines_that_befriend_and_loneliness",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "T.topic.dependence_on_a_machine_that_talks",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "T2.1",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "T2.2",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "O14.m1",
+   "how": "gone",
+   "from": "unknown"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "N10.m1",
+   "how": "gone",
+   "from": "unknown"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "R1.m2",
+   "how": "gone",
+   "from": "unknown"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "P2.m1",
+   "how": "gone",
+   "from": "unknown"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "P2.m2",
+   "how": "gone",
+   "from": "unknown"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "N16.m1",
+   "how": "gone",
+   "from": "unknown"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "C10.m1",
+   "how": "gone",
+   "from": "unknown"
   }
  ]
 }

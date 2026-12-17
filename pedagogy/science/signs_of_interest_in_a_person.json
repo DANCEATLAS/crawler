@@ -4,7 +4,8 @@
  "tags": [
   "checks_in"
  ],
- "written_at": "2026-12-16T06:08:13Z",
+ "written_at": "2026-12-17T03:29:16Z",
+ "question": 2,
  "sources": [
   {
    "url": "https://en.wikipedia.org/wiki/Nonverbal_communication",
@@ -16,46 +17,66 @@
    "cited_by": 0
   },
   {
-   "url": "https://europepmc.org/article/MED/18061637",
-   "kind": "paper",
-   "title": "Development of a composite orthopaedic pain scale in horses",
-   "authors": "Bussières G, Jacques C, Lainay O, Beauchamp G, Leblond A, Cadoré JL, Desmaizières LM, Cuvelliez SG, Troncy E.",
-   "year": "2008",
-   "journal": "Research in veterinary science",
-   "cited_by": 134
-  },
-  {
-   "url": "https://europepmc.org/article/MED/28636220",
-   "kind": "paper",
-   "title": "Six-week postpartum maternal depressive symptoms and 4-month mother-infant self- and interactive contingency",
-   "authors": "Beebe B, Jaffe J, Buck K, Chen H, Cohen P, Feldstein S, Andrews H.",
-   "year": "2008",
-   "journal": "Infant mental health journal",
-   "cited_by": 79
-  },
-  {
-   "url": "https://europepmc.org/article/MED/27575013",
-   "kind": "paper",
-   "title": "The effect of normalizing the sagittal cervical configuration on dizziness, neck pain, and cervicocephalic kinesthetic sensibility: a 1-year randomized controlled study",
-   "authors": "Moustafa IM, Diab AA, Harrison DE.",
+   "url": "https://arxiv.org/abs/1709.10257",
+   "kind": "preprint",
+   "title": "Detection of social signals for recognizing engagement in human-robot interaction",
+   "authors": "Divesh Lala, Koji Inoue, Pierrick Milhorat, Tatsuya Kawahara",
    "year": "2017",
-   "journal": "European journal of physical and rehabilitation medicine",
-   "cited_by": 70
+   "journal": "arXiv (a preprint: not reviewed)",
+   "cited_by": 0
   },
   {
-   "url": "https://europepmc.org/article/MED/30419868",
-   "kind": "paper",
-   "title": "Does improvement towards a normal cervical sagittal configuration aid in the management of cervical myofascial pain syndrome: a 1- year randomized controlled trial",
-   "authors": "Moustafa IM, Diab AA, Hegazy F, Harrison DE.",
+   "url": "https://arxiv.org/abs/1804.00858",
+   "kind": "preprint",
+   "title": "Prediction and Localization of Student Engagement in the Wild",
+   "authors": "Amanjot Kaur, Aamir Mustafa, Love Mehta, Abhinav Dhall",
    "year": "2018",
-   "journal": "BMC musculoskeletal disorders",
-   "cited_by": 34
+   "journal": "arXiv (a preprint: not reviewed)",
+   "cited_by": 0
+  },
+  {
+   "url": "https://arxiv.org/abs/2411.10464",
+   "kind": "preprint",
+   "title": "Detecting Student Disengagement in Online Classes Using Deep Learning: A Review",
+   "authors": "Ahmed Mohamed, Mostafa Ali, Shahd Ahmed, Nouran Hani, Mohammed Hisham, Meram Mahmoud",
+   "year": "2024",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "cited_by": 0
   }
  ],
- "quotes_offered": 0,
- "findings": [],
- "principle": "The sources do not discuss learning or teaching movement, music, or the wish to keep practising.",
- "for_the_teacher": [],
- "when_it_does_not_apply": "",
- "status": "thin"
+ "indexes_that_did_not_answer": [
+  "Europe PMC"
+ ],
+ "quotes_offered": 4,
+ "findings": [
+  {
+   "finding": "Engagement in human-robot interaction can be detected by tracking specific social signals like nodding, laughter, verbal backchannels, and eye gaze.",
+   "quote": "Our motivation in this work is to detect several behaviors which will be used as social signal inputs for a real-time engagement recognition model. These behaviors are nodding, laughter, verbal backchannels and eye gaze.",
+   "source": "https://arxiv.org/abs/1709.10257"
+  },
+  {
+   "finding": "Student engagement levels can be estimated by analyzing facial expressions, body movements, and gaze patterns.",
+   "quote": "Well known social cues of engagement/disengagement can be inferred from facial expressions, body movements and gaze pattern.",
+   "source": "https://arxiv.org/abs/1804.00858"
+  },
+  {
+   "finding": "Nonverbal cues like tone, inflection, and facial expressions are critical for interpreting attitudes, especially when they contradict verbal content.",
+   "quote": "This rule only applies in very specific situations, such as when someone is expressing feelings or attitudes, especially when words contradict tone and facial expression.",
+   "source": "https://en.wikipedia.org/wiki/Nonverbal_communication"
+  },
+  {
+   "finding": "Interpreting nonverbal signals accurately is complex because they are influenced by cultural norms and can be involuntary.",
+   "quote": "Interpreting such cues accurately can depend on cultural context, since norms around touch, tone, and pitch vary between cultures and can lead to misunderstanding if misread.",
+   "source": "https://en.wikipedia.org/wiki/Nonverbal_communication"
+  }
+ ],
+ "principle": "Engagement and interest are inferred by monitoring nonverbal cues such as facial expressions, eye gaze, posture, and vocal characteristics, though these signals are highly dependent on context and culture.",
+ "for_the_teacher": [
+  "Monitor the user's eye gaze, nodding, and laughter as primary indicators of their engagement during the dance lesson.",
+  "Observe the user's posture and facial expressions to detect potential disengagement or frustration.",
+  "Do not rely solely on verbal feedback, as nonverbal cues often provide more accurate insight into the user's true attitude.",
+  "Consider the user's cultural background when interpreting their nonverbal signals to avoid misreading their level of interest."
+ ],
+ "when_it_does_not_apply": "The findings from the arXiv sources are based on preprints that have not been peer-reviewed. Additionally, the interpretation of nonverbal cues is highly context-dependent and may vary significantly across different cultures.",
+ "status": "ok"
 }
