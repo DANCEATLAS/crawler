@@ -121,6 +121,11 @@ jobs:
           # profiles written before the writer was asked whether the dance is living, revived or historical (99 on 30 Nov 2026):
           # the word is read from the profile as it stands, by two models that must quote it (pipeline/tradition.py)
           TRADITION_BUDGET: "30"
+          # the second witness of a statement made in words (17 December 2026, pipeline/witness.py): dances a night whose statements are read against the
+          # other sources gathered for them. Two short text questions a dance, of the two cheap models; 666 of about 1,000 free cheap questions
+          # were asked on the night of 16 December. 793 published dances have a source to be read against: about sixteen nights for the first pass.
+          WITNESS_BUDGET: "50"
+          WITNESS_MAX_MINUTES: "30"
           # teaching research for the Best Dance Friend (BDF_TEACHING_SYSTEM.md): lessons watched a day for HOW the teacher teaches
           # (one free video call each, read together with the public comments; BASICS_SHARE of them teach what every dance shares),
           # free searches a day for such basics lessons (yt-dlp, no API search quota), research topics written a day from open sources,
