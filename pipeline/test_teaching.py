@@ -650,8 +650,8 @@ class TeachingResearchTests(Project):
         self.assertEqual([i[0] for i in teaching.pick_science(old, 3, today)], [teaching.FIRST_TOPICS[5], keys[0], keys[1]])
         # a topic for which no source was found is searched again after a week (no question was spent); a thin note waits its month
         waiting = dict(read, **{k: {"status": "ok", "written_at": "2026-11-21T20:00:00Z"} for k in keys})
-        waiting[keys[3]] = {"status": "no_sources", "written_at": "2026-11-12T20:00:00Z"}
-        waiting[keys[4]] = {"status": "thin", "written_at": "2026-11-12T20:00:00Z"}
+        waiting[keys[3]] = {"status": "no_sources", "written_at": "2026-11-12T20:00:00Z", "question": teaching.QUESTION}
+        waiting[keys[4]] = {"status": "thin", "written_at": "2026-11-12T20:00:00Z", "question": teaching.QUESTION}
         self.assertEqual([i[0] for i in teaching.pick_science(waiting, 5, today)], [keys[3]])
         # a topic whose own search finds fewer than two papers gets one wider search; a topic that finds enough is not searched twice
         self.assertTrue(all(k in keys for k in teaching.WIDER))
@@ -807,8 +807,136 @@ class TeachingResearchTests(Project):
         key = teaching.SCIENCE[0][0]
         waits = dict(read, **{key: {"status": "failed", "written_at": "2026-11-22T19:00:00Z"}})
         again = dict(read, **{key: {"status": "failed", "written_at": "2026-11-21T19:00:00Z"}})
-        thin = dict(read, **{key: {"status": "thin", "written_at": "2026-11-21T19:00:00Z"}})
+        thin = dict(read, **{key: {"status": "thin", "written_at": "2026-11-21T19:00:00Z", "question": teaching.QUESTION}})
         self.assertEqual(([i[0] for i in teaching.pick_science(waits, 3, today)], [i[0] for i in teaching.pick_science(again, 3, today)], [i[0] for i in teaching.pick_science(thin, 3, today)]), ([], [key], []))
+
+    def test_a_subject_is_judged_against_itself_and_one_about_the_person_is_asked_its_own_question(self):
+        # 17 December 2026: twelve subjects about the person had a record and not one finding. Their sources had been asked whether
+        # they were about teaching movement.
+        asked = []
+        class Listens(Model):
+            def json(self, system, user, **kw):
+                asked.append((system, user))
+                return Model.json(self, system, user, **kw)
+        self.assertEqual((set(teaching.ASKS), all(len(q.split()) >= 6 for q in teaching.ASKS.values())), (set(teaching.PERSON_TOPICS), True))
+        by_key = {i[0]: i for i in teaching.SCIENCE}
+        person, older, paper = by_key["machines_that_befriend_and_loneliness"], by_key["external_focus"], ("paper-med-1", "", "", [])
+        notes = [teaching.science_note(item, Listens(note=dict(NOTE, tags=["imagery"])), sources=[PAPER]) for item in (person, older, paper)]
+        self.assertEqual([system for system, _ in asked], [teaching.PERSON_SYSTEM, teaching.TOPIC_SYSTEM, teaching.SCIENCE_SYSTEM])
+        self.assertEqual(["QUESTION: " + teaching.ASKS[person[0]] in asked[0][1], "QUESTION:" in asked[1][1], "QUESTION:" in asked[2][1]], [True, False, False])
+        self.assertEqual([(n["status"], n["question"]) for n in notes], [("ok", teaching.QUESTION)] * 3)
+        self.assertEqual(len({teaching.PERSON_SYSTEM, teaching.TOPIC_SYSTEM, teaching.SCIENCE_SYSTEM}), 3)
+        self.assertIn("about learning or teaching movement", teaching.SCIENCE_SYSTEM)                   # the open search is asked what it was always asked
+        self.assertTrue(all("about learning or teaching movement" not in q and "says anything about the TOPIC" in q + teaching.TOPIC_SYSTEM for q in (teaching.TOPIC_SYSTEM, teaching.PERSON_SYSTEM)))
+        self.assertTrue(all(word in teaching.PERSON_SYSTEM for word in ("any part of the QUESTION", "preprint", "against what the designers hope for")))
+        # a reader that says the sources are not about the subject is recorded as having said so
+        said_no = teaching.science_note(person, Model(note=dict(NOTE, relevant=False)), sources=[PAPER])
+        self.assertEqual((said_no["status"], said_no.get("said_not_about_it"), notes[0].get("said_not_about_it")), ("thin", True, None))
+        # what stood as "thin" or "no sources" under the older question was never really read: it is asked again now, the subjects
+        # about the person first and in the order they are read in; a note that stood stays as it is
+        today = dt.date(2026, 12, 17)
+        stood = {k: {"status": "ok", "written_at": "2026-12-01T20:00:00Z"} for k in by_key if k not in teaching.PERSON_TOPICS}
+        stood["virtual_coaches"] = {"status": "thin", "written_at": "2026-11-28T20:00:00Z"}
+        for k in teaching.PERSON_READ_IN[:3]:
+            stood[k] = {"status": "thin", "written_at": "2026-12-16T06:07:00Z"}
+        stood[teaching.PERSON_READ_IN[6]] = {"status": "no_sources", "written_at": "2026-12-16T21:11:00Z"}
+        self.assertEqual([i[0] for i in teaching.pick_science(stood, 8, today)], list(teaching.PERSON_READ_IN[:8]))
+        after = dict(stood, **{k: {"status": "ok", "written_at": "2026-12-17T20:00:00Z", "question": teaching.QUESTION} for k in teaching.PERSON_TOPICS})
+        self.assertEqual([i[0] for i in teaching.pick_science(after, 8, today)], ["virtual_coaches"])
+        again = dict(after, virtual_coaches={"status": "thin", "written_at": "2026-12-17T20:00:00Z", "question": teaching.QUESTION})
+        self.assertEqual(teaching.pick_science(again, 8, today), [])
+        # a note that stands on one index while the other was away is read again after a week, with both; not after half a year
+        one_index = dict(again, a_machine_that_speaks_first={"status": "ok", "written_at": "2026-12-17T20:00:00Z", "question": teaching.QUESTION, "indexes_that_did_not_answer": ["Europe PMC"]})
+        self.assertEqual(([i[0] for i in teaching.pick_science(one_index, 8, dt.date(2026, 12, 23))], [i[0] for i in teaching.pick_science(one_index, 8, dt.date(2026, 12, 25))]),
+                         ([], ["a_machine_that_speaks_first"]))
+
+    def test_the_second_index_gives_the_papers_of_the_field_of_machines_and_says_they_are_preprints(self):
+        long = "Participants who talked with the companion every day reported less loneliness after one week. " * 6
+        feed = """<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/">
+  <title>arXiv Query</title><opensearch:totalResults>3</opensearch:totalResults>
+  <entry><id>http://arxiv.org/abs/2501.00001v2</id><published>2025-01-02T10:00:00Z</published><title>Companions   and
+     loneliness.</title><summary>  %s </summary><author><name>A. One</name></author><author><name>B. Two</name></author></entry>
+  <entry><id>http://arxiv.org/abs/2502.00002v1</id><published>2025-02-03T10:00:00Z</published><title>Too short to read</title><summary>short</summary><author><name>C</name></author></entry>
+  <entry><id>http://arxiv.org/abs/cs/0501003v1</id><published>2005-01-03T10:00:00Z</published><title>An old one</title><summary>%s</summary><author><name>D</name></author></entry>
+</feed>""" % (long, long)
+        urls = []
+        with patch.object(teaching, "ARXIV_EVERY", 0), patch.object(teaching, "http", side_effect=lambda u, **kw: urls.append((u, kw)) or (200, feed, {})):
+            got = teaching.arxiv('abs:"AI companion" AND abs:loneliness')
+            teaching.arxiv('abs:"AI companion"', n=5, newest=True)
+            self.assertEqual(teaching.arxiv(""), [])
+        self.assertEqual([(p["url"], p["kind"], p["year"], p["published"], p["title"], p["authors"]) for p in got],
+                         [("https://arxiv.org/abs/2501.00001", "preprint", "2025", "2025-01-02", "Companions and loneliness", "A. One, B. Two"),
+                          ("https://arxiv.org/abs/cs/0501003", "preprint", "2005", "2005-01-03", "An old one", "D")])
+        self.assertTrue(all("preprint" in p["journal"] and len(p["text"]) >= 400 and "  " not in p["text"] for p in got))
+        self.assertEqual((len(urls), urls[0][0].startswith("https://export.arxiv.org/api/query?"), "sortBy=relevance" in urls[0][0], "sortBy=submittedDate" in urls[1][0], "max_results=10" in urls[1][0]),
+                         (2, True, True, True, True))
+        self.assertIn("abs%3A%22AI+companion%22+AND+abs%3Aloneliness", urls[0][0])
+        # a question the index cannot read is answered with an entry that is an error: it is not taken for a paper
+        wrong = feed.replace("http://arxiv.org/abs/2501.00001v2", "http://arxiv.org/api/errors#incorrect_id_format")
+        with patch.object(teaching, "ARXIV_EVERY", 0), patch.object(teaching, "http", return_value=(200, wrong, {})):
+            with self.assertRaises(ValueError):
+                teaching.arxiv('abs:"AI companion"')
+        # its terms: no more than one request every three seconds
+        naps, clock = [], [100.0]
+        with patch.object(teaching.time, "sleep", side_effect=lambda t: naps.append(round(t, 1)) or clock.__setitem__(0, clock[0] + t)), \
+                patch.object(teaching.time, "time", side_effect=lambda: clock[0]), patch.object(teaching, "http", return_value=(200, feed, {})):
+            teaching._arxiv_asked[0] = 0.0
+            teaching.arxiv("abs:a"); teaching.arxiv("abs:b")
+            clock[0] += 60
+            teaching.arxiv("abs:c")
+        self.assertEqual(naps, [teaching.ARXIV_EVERY])
+        # every subject it is asked about is a subject of the list, asked of abstracts only, and the first index is still asked about it
+        by_key = {i[0]: i for i in teaching.SCIENCE}
+        self.assertTrue(all(k in by_key and by_key[k][2] and "abs:" in q and "ABSTRACT:" not in q for k, q in teaching.ARXIV.items()))
+        subject, calls = by_key["taking_turns_with_a_machine"], []
+        with patch.object(teaching, "arxiv", side_effect=lambda q, **kw: calls.append(("second", q)) or got), \
+                patch.object(teaching, "europe_pmc", side_effect=lambda q, n=4: calls.append(("first", q)) or [PAPER]), patch("pipeline.sources.wiki_page", return_value=None):
+            found = teaching.science_sources(subject)
+            calls_plain = len(calls)
+            teaching.science_sources(by_key["dance_and_sleep"])
+        self.assertEqual(([s["kind"] for s in found], found.unanswered, calls[:2], [c[0] for c in calls[calls_plain:]]),
+                         (["preprint", "preprint", "paper"], [], [("second", teaching.ARXIV[subject[0]]), ("first", subject[2])], ["first"]))
+
+    def test_an_index_that_does_not_answer_writes_nothing_against_a_subject(self):
+        # The night of 16 December 2026: the index of papers answered 503 for hours. Five subjects were written "thin" from an encyclopedia
+        # page alone and one "no sources", each to wait a month or a week; and the stage was marked with an error that was not ours.
+        down = common.HttpError(503, '{"errMsg": "Search service is temporarily unavailable"}', "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=x")
+        page = {"url": "https://en.wikipedia.org/wiki/Loneliness", "title": "Loneliness", "text": "Loneliness is an unpleasant emotional response to perceived isolation. " * 20}
+        by_key = {i[0]: i for i in teaching.SCIENCE}
+        only_first, both = by_key["dancing_and_feeling_less_alone"], by_key["machines_that_befriend_and_loneliness"]
+        preprints = [dict(PAPER, url="https://arxiv.org/abs/2501.0000%d" % i, kind="preprint", journal="arXiv (a preprint: not reviewed)") for i in (1, 2, 3)]
+        self.assertEqual((teaching.index_away(down), teaching.index_away(TimeoutError()), teaching.index_away(ValueError("bad json")), teaching.index_away(common.HttpError(400, "", "https://example.org"))),
+                         (True, True, False, False))
+        with patch.object(teaching, "europe_pmc", side_effect=down), patch.object(teaching, "arxiv", return_value=preprints), patch("pipeline.sources.wiki_page", return_value=page), patch.object(common, "warn"), \
+                patch.object(teaching, "warn"):
+            found = teaching.science_sources(only_first)
+            self.assertEqual(([s["kind"] for s in found], found.unanswered), (["encyclopedia"], ["Europe PMC"]))
+            model = Model(note=dict(NOTE, tags=["imagery"]))
+            note = teaching.science_note(only_first, model)
+            self.assertEqual((note["status"], note["indexes_that_did_not_answer"], model.asked), ("index_away", ["Europe PMC"], []))      # no question is spent
+            # a subject whose papers are in the second index is read from it: a note that stands is kept and says which index was away
+            stands = teaching.science_note(both, Model(note=dict(NOTE, tags=["imagery"], findings=[dict(f, source=preprints[0]["url"]) for f in NOTE["findings"]])))
+            self.assertEqual((stands["status"], stands["indexes_that_did_not_answer"], [s["kind"] for s in stands["sources"]]), ("ok", ["Europe PMC"], ["encyclopedia", "preprint", "preprint", "preprint"]))
+            # and one that does not stand is not written "thin": the papers it lacked may be the ones that did not come
+            weak = teaching.science_note(both, Model(note=dict(NOTE, tags=["imagery"], findings=[])))
+            self.assertEqual(weak["status"], "index_away")
+        # a whole night with the index away: nothing is written, nothing is an error, the open search keeps its turn
+        jsave("tutorial_results.json", LESSONS)
+        jsave("pedagogy/research_state.json", {"paper_first": len(teaching.FIRST_QUERIES), "paper_search": 5})
+        model, asked_of_the_index = Model(note=dict(NOTE, tags=["imagery"])), []
+        def away(q, n=4):
+            asked_of_the_index.append(q)
+            raise down
+        with patch.object(teaching, "LLM", return_value=model), patch.object(teaching, "ytdlp_search", return_value=[]), patch.object(teaching, "europe_pmc", side_effect=away), \
+                patch.object(teaching, "arxiv", side_effect=TimeoutError()), patch("pipeline.sources.wiki_page", return_value=page), patch.object(common, "log"), patch.object(common, "warn"), patch.object(teaching, "warn"):
+            rec = teaching.run(budget=0, science=None)
+        c = rec["counters"]
+        self.assertEqual(len(asked_of_the_index), 1)           # found away once, by the open search: it is not asked again for every subject of the night
+        self.assertEqual((rec["errors"], c.get("science_left_for_a_night_the_index_answers"), c.get("open_paper_search_not_answered"), c.get("science_thin"), c.get("science_no_sources"), model.asked),
+                         ([], 3, 1, None, None, []))
+        self.assertEqual(([f for f in os.listdir("pedagogy/science")] if os.path.isdir("pedagogy/science") else [], jload("pedagogy/research_state.json")["paper_search"]), ([], 5))
+        self.assertTrue(any("did not answer tonight (Europe PMC" in n and "3 subjects left unread" in n for n in rec["notes"]))
 
     def test_with_the_engine_off_nothing_is_asked_and_the_tables_are_still_rebuilt(self):
         jsave("tutorial_results.json", LESSONS)

@@ -903,3 +903,32 @@ The owner's third talk of the day (`PRODUCT_VISION.md`, 12:52; `LEDGER.md`, "Wha
 **The list.** Message 148 and what he said (W133 to W137); L12.5 (one process), L12.6 (a layer between a person and the AI that harms), R5.2 (a longing to come back told from being held), F1.7 (how an AI behaves with a person), N10.1 (the page), the lean X15.21 (a rule that cannot be kept is left standing); lines for rule 19, open item 47, the eleven subjects and the three subjects of the watch.
 
 **Not done.** None of the new subjects is read. Nothing in the product tells a good pull from one that holds. The page was read in full by the session that made it and by nobody else. Products and releases are read only when a session searches: nothing is scheduled without the owner's yes (Q1). 434 tests.
+
+## 17 December 2026: the subjects about the person were not being read; a second index; the monthly watch (pull request 94)
+
+**He said** (message 149): "yes" and "open". Yes to the one question put to him the day before, whether a check of the web may run by itself once a month; and his browser was open.
+
+**Scheduled, by that yes, and nothing else.** One task on the assistant's platform, "Dance Atlas: monthly watch of the web": the 13th of each month at 07:43 his time, first on 13 January 2027. A session opens by itself, reads `VISION_AND_LIST.md` and the last reading, searches the web against the lines L1.1.1 to L1.1.11 and the forecasts, and tells him in Hebrew whether a platform is worth trying. It changes nothing in the repository (rule 16, f; the list, Q1 answered, O14.17, L1.12.8.1).
+
+**Read first.** `VISION_AND_LIST.md` in full (rule 19), as the night of 16 December wrote it: 64,668 characters, 498 lines kept by hand. Then the records of the two nights of 16 December (atlas_daily 126 and 127).
+
+**Found by reading the notes themselves** (`pedagogy/science/`): of the 32 subjects of study about the person, twelve had a record and not one finding; twenty had never been asked. On 16 December the owner had been told that the machine would begin reading these subjects that night.
+- Night 126 tried six, each with four papers and most with an encyclopedia page: the reader offered no quote for any. The question (`SCIENCE_SYSTEM`) called a subject relevant only when its sources were "about learning or teaching movement, music, or the wish to keep practising". Four papers on recognising a feeling from a voice were the sources of "reading a feeling from a voice".
+- The index of papers is an index of the life sciences, asked for the most cited first. For "preference elicitation" it gave four papers on the valuing of states of health; for the signs of a person's interest, a pain scale for horses.
+- Night 127: the index answered 503 for hours (it still did at 02:45 UTC on 17 December, asked through the owner's browser). Five subjects were written "thin" from an encyclopedia page alone and one "no sources", each to wait a month or a week; the teaching stage was marked with an error; the run was green.
+- Seventeen subjects of the older strands stand thin, most since November; for eleven the reader had offered no quote.
+- Nothing in `returns.json` counted the reading of studies: the night's own note said "95 topic notes" on both nights.
+
+**Built.**
+- `pipeline/teaching.py`: three questions where there was one. The open search keeps its question word for word. A subject of the list is judged against itself (`TOPIC_SYSTEM`). A subject about the person is asked a question of its own, written in a sentence for each of the 32 (`ASKS`), for a figure that is to do a person good; it asks for findings against what is hoped as much as for it, and to say when a finding rests on a preprint (`PERSON_SYSTEM`). A record carries the number of the question it was asked under (`QUESTION` = 2) and says when the reader found the sources not about the subject.
+- A second open index, arXiv (`arxiv()`, `ARXIV`): 17 subjects of the field of machines, three papers each, the closest first; one request every three seconds, as its terms ask; each paper marked a preprint. The first index is still asked. Each question was put to it by hand that morning through the owner's browser (the workspace cannot reach it) and its first four papers read by title; five were rewritten after that reading.
+- An index that does not answer: nothing is written against the subject (`index_away`, `Found`); an index found away once in a night is not asked again for every subject; the open search keeps its turn; it is a note and a counter, not an error of the stage. A note that stood on one index while the other was away is read again after a week.
+- What stood "thin" or "no sources" under the old question is asked again: the subjects about the person first, in the order they are read in, then the seventeen of the older strands. Six a night.
+- `pipeline/watch.py`: the second index for the six subjects of the nightly watch whose field posts its newest work as preprints (`ALSO_ASKED`, `newest_preprints`): the makers of motion and of music, teaching with devices, children and devices, how an AI behaves naturally with a person, machines that befriend. One index away, the subject is read from the other.
+- `pipeline/returns.py`: the stage `teaching` in the nightly account: how many subjects stand on findings found in their sources, how many of those about the person, how many have a record on which nothing stood. From the records of that morning: 95 of 144; 0 of 32; 29.
+
+**The machine's lines** (rule 15): the eighteen that waited were judged. Eleven taken in the list's own words (C1.m1 to C1.m3, C3.m1, C10.m2, C10.m3, T6.m1, T6.m2, R1.m1, L1.2.m1, N1.m1); seven thrown out as already said by a line of the list or as no element of the product (O14.m1, N10.m1, R1.m2, P2.m1, P2.m2, N16.m1, C10.m1). The machine's score: 14 thrown out of 37.
+
+**The list.** Message 149 and W138; Q1 answered; X15.22 (a record is taken for a reading), T2.1, T2.2; F8.1.4 from "unknown" to "paper"; the holes J29 and J30; open item 48.
+
+**Not shown at the time of this entry.** No note has been written under the new question, and nothing has been read from the second index on the service. What the first index gives for the subjects about the person was never looked at by eye. 439 tests.

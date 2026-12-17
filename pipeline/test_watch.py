@@ -201,7 +201,7 @@ class Studies(Base):
         self.assertIn(W.false_claim(C.read_lines(source(), C.World(root))[0], subject, kept["on"])[0], [c for _, c in shown])
         out = self.read(root, "public", "catalog", "watch.json")
         self.assertEqual((out["subjects"][subject]["studies"], out["readings_kept"], out["read_outside"][0]["says"], len(out["subjects_no_open_index_answers"])),
-                         ({"index": "Europe PMC", "last_read": kept["on"], "current": True, "read": 4, "kept": 1}, 1, kept["says"], len(W.SUBJECTS) - len(W.STUDIES)))
+                         ({"index": W.indexes_of(subject), "last_read": kept["on"], "current": True, "read": 4, "kept": 1}, 1, kept["says"], len(W.SUBJECTS) - len(W.STUDIES)))
         world = C.World(root)
         self.assertEqual((world.resolve("watch", subject)[1], world.resolve("watch", "glasses")[1]), ("partial", "nothing"))
         self.assertIn("no open index of studies answers what it asks", world.resolve("watch", "glasses")[2])
@@ -228,6 +228,50 @@ class Studies(Base):
         self.assertEqual((rec["errors"], rec["counters"]["the_index_of_studies_did_not_answer"], llm.asked), ([], 1, []))
         self.assertNotIn("ebi.ac.uk", json.dumps(rec))
         self.assertEqual(self.read(root, "pipeline_state", "watch.json")["studies"].get("turn"), None)
+
+    def test_the_second_index_is_read_with_the_first_and_one_of_them_away_does_not_stop_the_night(self):
+        # 17 December 2026: the first index is one of the life sciences, and it had been away for hours. The makers of motion and of music
+        # and the builders of talking machines post their newest work as preprints in another (the list's line F8.1.4).
+        subject = list(W.STUDIES)[0]
+        self.assertIn(subject, W.ALSO_ASKED)
+        self.assertTrue(all(k in W.STUDIES and "abs:" in q and "ABSTRACT:" not in q for k, q in W.ALSO_ASKED.items()))
+        self.assertEqual((W.indexes_of(subject), W.indexes_of("why_people_stay"), W.indexes_of("glasses")), ("Europe PMC and arXiv (preprints)", "Europe PMC", None))
+        preprint = lambda n, published: {"address": "https://arxiv.org/abs/2612.0000%d" % n, "title": "A preprint, number %d" % n, "published": published,
+                                         "journal": "arXiv (a preprint: not reviewed)", "text": ABSTRACT % n}
+
+        def second(query, day):
+            second.asked.append(query)
+            return [preprint(7, "2026-12-10"), preprint(8, "2026-11-01")]
+        second.asked = []
+        nothing = {"studies": [{"n": k, "nothing": True} for k in range(1, 6)]}
+        # both answer: the newest of the two together are read, newest first, and the reader is told which is a preprint
+        llm, root = Models(nothing), self.root()
+        rec = W.run(root, llm, index_of(study(1), study(2)), second)
+        st = self.read(root, "pipeline_state", "watch.json")["studies"]
+        self.assertEqual((second.asked, st["nights"][-1]["from_the_second_index"], st["nights"][-1]["in_the_index"], st["seen"][subject][0], rec["counters"]["studies_new"]),
+                         ([W.ALSO_ASKED[subject]], 2, 4, "https://arxiv.org/abs/2612.00007", 4))
+        self.assertIn("arXiv (a preprint: not reviewed)", llm.asked[0][1])
+
+        # the first index away: the subject is read from the second, and the night is no error
+        def down(query, day):
+            raise HttpError(503, '{"errMsg": "Search service is temporarily unavailable"}', "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=x")
+        llm, root = Models(nothing), self.root()
+        rec = W.run(root, llm, down, second)
+        st = self.read(root, "pipeline_state", "watch.json")["studies"]
+        self.assertEqual((rec["errors"], rec["counters"].get("one_index_of_studies_did_not_answer"), rec["counters"].get("the_index_of_studies_did_not_answer"), st["turn"], st["nights"][-1]["index_away"], len(st["seen"][subject])),
+                         ([], 1, None, 1, "Europe PMC", 2))
+
+        # both away: nothing is read, no model is asked, and the same subject waits for tomorrow
+        def also_down(query, day):
+            raise TimeoutError()
+        llm, root = Models(nothing), self.root()
+        rec = W.run(root, llm, down, also_down)
+        self.assertEqual((rec["errors"], rec["counters"]["the_index_of_studies_did_not_answer"], llm.asked, self.read(root, "pipeline_state", "watch.json")["studies"].get("turn")), ([], 1, [], None))
+        self.assertNotIn("ebi.ac.uk", json.dumps(rec))
+        # a subject whose field is not in the second index never asks it
+        llm, root, second.asked = Models(nothing), self.root(**{"pipeline_state/watch.json": {"studies": {"turn": 1}}}), []
+        W.run(root, llm, index_of(study(1)), second)
+        self.assertEqual((second.asked, list(W.STUDIES)[1] in W.ALSO_ASKED), ([], False))
 
     def test_a_study_is_read_once_and_the_round_goes_to_the_next_subject(self):
         index, root = index_of(study(1), study(2)), self.root()
