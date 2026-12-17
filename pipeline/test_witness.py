@@ -58,6 +58,8 @@ class Rules(unittest.TestCase):
         self.assertEqual((W.family(EN), W.family(ES), W.family("https://www.wikidata.org/wiki/Q1")), ("encyclopedia",) * 3)
         self.assertNotEqual(W.family(BOOK), W.family("https://archive.org/details/another"))
         self.assertEqual((W.family(REG), W.family("https://www.folkdance.example/kolo")), ("ich.unesco.org", "folkdance.example"))
+        # a work of scholarship is a kind of its own, and each work is its own witness
+        self.assertEqual((W.kind("https://doi.org/10.1000/a"), W.kind("https://openalex.org/W1"), W.family("https://doi.org/10.1000/a") != W.family("https://doi.org/10.1000/b")), ("study", "study", True))
         self.assertEqual(W.canon("https://en.wikipedia.org/wiki/Abaku%C3%A1/"), "https://en.wikipedia.org/wiki/Abakuá")
 
     def test_only_statements_found_in_their_source_are_read_and_the_table_of_facts_is_not_a_text(self):
@@ -185,6 +187,67 @@ class Reading(unittest.TestCase):
         self.assertEqual(entry["control"]["how"], "a statement of another dance")
 
 
+class Scholarship(unittest.TestCase):
+    """The open index of scholarship, asked one question a dance (17 December 2026: "find every bit, cross ref")."""
+    def answer(self, *works):
+        inverted = lambda text: {w: [n for n, x in enumerate(text.split()) if x == w] for w in set(text.split())}
+        return {"meta": {"count": len(works)}, "results": [dict(w, abstract_inverted_index=inverted(w["abstract"]) if w.get("abstract") else None) for w in works]}
+
+    def test_a_work_is_kept_when_its_title_and_abstract_name_the_dance_and_speak_of_dancing(self):
+        long = lambda start: (start + " " + "and the study goes on with more words about method and findings " * 6).strip()
+        j = self.answer({"id": "https://openalex.org/W1", "doi": "https://doi.org/10.1000/abakua", "title": "Masked dancers of the Abakuá", "abstract": long("The Abakuá society was founded in Regla in 1836 and its masked dancers, the íremes, dance at its ceremonies.")},
+                        {"id": "https://openalex.org/W2", "doi": None, "title": "Abakuá lodges and the port of Havana", "abstract": long("The Abakuá lodges controlled the hiring of dock workers in Havana.")},          # names it, no word of dancing
+                        {"id": "https://openalex.org/W3", "doi": None, "title": "Ritual dance in Cuba", "abstract": long("Dances of the Lucumí are described and the dance of each orisha is set out.")},             # speaks of dancing, another subject
+                        {"id": "https://openalex.org/W4", "doi": None, "title": "The dance of the Abakuá", "abstract": "The Abakuá dance."},                                                               # no abstract to speak of
+                        {"id": "https://openalex.org/W5", "doi": None, "title": "Abakua dance and the body", "abstract": long("Abakua dancing is read here as a record of the body in the dance of the ireme.")})
+        asked = []
+        def index(url, timeout=0, retries=0):
+            asked.append(url)
+            return j
+        with patch.object(W, "get_json", side_effect=index), patch.dict("os.environ", {"OPENALEX_API_KEY": "a-secret-key"}), patch.object(W, "warn") as said:
+            found, answered = W.studies_of(record(), set())
+        self.assertEqual((answered, [(s["url"], s["kind"]) for s in found]), (True, [("https://doi.org/10.1000/abakua", "study"), ("https://openalex.org/W5", "study")]))
+        self.assertTrue(found[0]["text"].startswith("Masked dancers of the Abakuá. The Abakuá society was founded in Regla in 1836"))       # the abstract is put back in its order
+        # one question, the name as a phrase with a word for dancing; the key goes with the question and reaches no record and no word of the log
+        self.assertEqual((len(asked), "%22Abaku%C3%A1%22+AND+%28dance+OR" in asked[0], "api_key=a-secret-key" in asked[0], "a-secret-key" in repr(found) + repr(said.call_args_list)), (1, True, True, False))
+        # by rule: the dance named with a word for dancing, in any of its names; a text about what shares the name is not kept
+        self.assertEqual([W.speaks_of(t, ["Bolero"]) for t in ("Ravel wrote his Bolero in 1928 for orchestra", "Le boléro est une danse espagnole à trois temps", "The bolero jacket and the dance of fashion")], [False, True, True])
+
+    def test_an_index_that_refuses_is_not_asked_again_that_night_and_no_key_is_needed(self):
+        away, calls = set(), []
+        def spent(url, timeout=0, retries=0):
+            calls.append(url)
+            raise common.HttpError(429, '{"reason": "daily_budget"}', url)
+        with patch.object(W, "get_json", side_effect=spent), patch.dict("os.environ", {"OPENALEX_API_KEY": ""}), patch.object(W, "warn") as said:
+            first, second = W.studies_of(record(), away), W.studies_of(record("kolo"), away)
+        self.assertEqual((first, second, len(calls), away, "api_key" in calls[0], said.call_args_list[0].args[-1]), (([], False), ([], False), 1, {"scholarship"}, False, "HTTP 429"))
+
+    def test_the_works_found_are_read_as_sources_and_a_sentence_in_the_words_of_its_own_source_holds_nothing(self):
+        rec = record(unesco="Abakuá is an initiatory fraternity of men in Cuba. It was there, in 1836, that Abakuá was formed in Regla. " * 3)
+        study = {"url": "https://doi.org/10.1000/abakua", "kind": "study", "text": "Masked dancers of the Abakuá. The first Abakuá lodge was founded at Regla in 1836, and its masked dancers are the íremes. " * 3}
+        with patch.object(W, "wiki_text", side_effect=lambda url, limit: {EN: EN_TEXT, ES: ES_TEXT}[url]), patch.object(W, "book_text", return_value=BOOK_TEXT), patch.object(W, "studies_of", return_value=([study], True)):
+            sources, lost, answered = W.fetch(rec, set())
+        self.assertEqual(([s["kind"] for s in sources], lost, answered), (["encyclopedia", "encyclopedia", "register", "book", "study"], [], True))
+        cl, n1 = W.claims(rec), number("abakua", 2, 0)
+        found = {"found": [{"statement": n1, "source": "S3", "says": "same", "quote": "It was there, in 1836, that Abakuá was formed in Regla."},                       # the register, in the encyclopedia's own words
+                           {"statement": n1, "source": "S5", "says": "same", "quote": "The first Abakuá lodge was founded at Regla in 1836, and its masked dancers are the íremes."},
+                           {"statement": number("abakua", 2, 1), "source": "S4", "says": "same", "quote": "The dancers, called iremes, wear a hood and a checked costume."}]}
+        probe = TwoModels([found, {"pairs": []}])
+        W.read("abakua", rec, cl, sources, [], W.control(cl), probe)
+        blocks = [b for b in probe.asked[1]["user"].split("\n") if "STATEMENT:" in b]
+        llm = TwoModels([found, {"pairs": [{"pair": n, "says": "otherwise" if "1873" in b else ("part" if "called íremes" in b else "same")} for n, b in enumerate(blocks, 1)]}])
+        entry = W.read("abakua", rec, cl, sources, [], W.control(cl), llm)
+        first = entry["statements"][0]["said_too"]
+        self.assertEqual([(w["kind"], bool(w.get("in_the_same_words"))) for w in first], [("register", True), ("study", False)])
+        self.assertEqual((entry["tally"]["in_the_same_words"], entry["tally"]["part"], [(r["statement"], r["why"]) for r in entry["refused"]], "a work of scholarship (its title and abstract)" in llm.asked[0]["user"]), (1, 1, [(1, "part")], True))
+        # the comparison by rule: held by the work of scholarship, which says it in its own words; the register's sentence is counted as copied
+        s = crossref.said(cl, W.listed(rec), dict(entry, asked_at="2026-12-17T09:00:00Z"), W.fingerprint(rec))
+        self.assertEqual((s["held"], [len(f["witnesses"]) for f in s["found"]], [len(f["in_the_same_words"]) for f in s["found"]]), (1, [1], [1]))
+        # what the reader copied that is not in the source is written down too, for the eye
+        entry, _ = Reading().ask({"found": [{"statement": n1, "source": "S3", "says": "same", "quote": "The first lodge of the Abakua was founded at Regla in the year 1873 by men of the Carabali nation."}]})
+        self.assertEqual([(r["statement"], r["why"]) for r in entry["refused"]], [(0, "not in the source word for word")])
+
+
 class Stage(TemporaryProject):
     def lay(self):
         recs = {"abakua": record(), "one-text": record("one-text", books=False, other=False), "same-enc": record("same-enc", books=False), "review": record("review"), "second-page": record("second-page"), "retired": record("retired"),
@@ -199,11 +262,12 @@ class Stage(TemporaryProject):
                                                                     "second-page": {"state": "not_published", "missing": ["published"]}}})
         return recs
 
-    def test_the_dances_a_reading_could_make_held_go_first_and_a_dance_of_one_text_is_not_asked(self):
+    def test_the_dances_a_reading_could_make_held_go_first_and_a_dance_of_one_text_goes_last(self):
         recs = self.lay()
         todo, pool, waiting = W.targets(10)
-        # published only; a dance researched from one text has nothing to be read against; a source of another kind goes before a place on the line
-        self.assertEqual(([s for s, _ in todo], waiting, sorted(s for s, _, _ in pool)), (["abakua", "same-enc", "kolo"], 3, ["abakua", "kolo", "one-text", "same-enc"]))
+        # published only; a source of another kind goes before a place on the line; a dance researched from one text goes last: only the index of
+        # scholarship can bring something for it, and it does not count among those that wait to be read against what was gathered
+        self.assertEqual(([s for s, _ in todo], waiting, sorted(s for s, _, _ in pool)), (["abakua", "same-enc", "kolo", "one-text"], 3, ["abakua", "kolo", "one-text", "same-enc"]))
         self.assertEqual(([s for s, _ in W.targets(1)[0]], [s for s, _ in W.targets(10, only=["kolo"])[0]]), (["abakua"], ["kolo"]))
         stamp = lambda hours: time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(time.time() - hours * 3600))
         fp = W.fingerprint(recs["abakua"])
@@ -211,6 +275,10 @@ class Stage(TemporaryProject):
         self.assertEqual([due(verdict="read", asked_at=stamp(24)), due(verdict="read", asked_at=stamp(24 * 181)), due(verdict="read", asked_at=stamp(1), fingerprint="older statements"),
                           due(verdict="control_failed", asked_at=stamp(24)), due(verdict="control_failed", asked_at=stamp(24 * 8)), due(verdict="one_reading", asked_at=stamp(1)), due(verdict="failed", asked_at=stamp(7)),
                           due(verdict="read", asked_at=stamp(1), version=0)], [False, True, True, False, True, False, True, True])
+        # read on a day the index of scholarship was away: again after a month; nothing to be read against: asked again after two months
+        self.assertEqual([due(verdict="read", asked_at=stamp(24 * 29), scholarship_asked=False), due(verdict="read", asked_at=stamp(24 * 31), scholarship_asked=False),
+                          due(verdict="nothing_to_read_against", asked_at=stamp(24 * 59)), due(verdict="nothing_to_read_against", asked_at=stamp(24 * 61)), due(verdict="read", asked_at=stamp(1), version=1)],
+                         [False, True, False, True, True])
         # a dance asked an hour ago with no second reader is not taken again yet, and is still unread
         self.save("research_witness/abakua.json", {"version": W.VERSION, "fingerprint": fp, "verdict": "one_reading", "asked_at": stamp(1)})
         self.assertEqual((["abakua" in [s for s, _ in W.targets(10)[0]]], W.targets(10)[2]), ([False], 3))
@@ -231,17 +299,20 @@ class Stage(TemporaryProject):
                 raise common.HttpError(503, "", url)             # tonight this dance's articles do not come
             return texts[url]
         page.now = ""
-        def fetch(rec):
+        def fetch(rec, away=None):
             page.now = rec["slug"]
-            return real_fetch(rec)
+            return real_fetch(rec, away)
         real_fetch = W.fetch
         with patch.object(W, "LLM", return_value=llm), patch.object(W, "wiki_text", side_effect=page), patch.object(W, "book_text", return_value=BOOK_TEXT), patch.object(W, "fetch", side_effect=fetch), \
-                patch.object(common, "log"), patch.object(common, "warn"), patch.object(W, "warn"), patch.object(W, "log"):
+                patch.object(W, "studies_of", return_value=([], True)) as index, patch.object(common, "log"), patch.object(common, "warn"), patch.object(W, "warn"), patch.object(W, "log"):
             rec = W.run(budget=10)
         c = rec["counters"]
         self.assertEqual((rec["errors"], c["dances_waiting_to_be_read"], c["verdict_read"], c["left_for_a_day_its_sources_answer"], c["sources_that_did_not_come"]), ([], 1, 2, 1, 2))      # counted after the night: one still waits
         self.assertEqual((c["dances_read_so_far"], c["statements_read_so_far"], c["stated_too_by_a_source_of_another_kind_so_far"], c["false_statement_made_by_changing_a_year"], c["false_statement_taken_from_another_dance"]), (2, 3, 1, 1, 1))
-        self.assertEqual((sorted(__import__("os").listdir("research_witness")), jload("research_witness/abakua.json")["statements"][0]["said_too"][0]["kind"]), (["abakua.json", "kolo.json"], "book"))
+        # the dance of one text: the index of scholarship was asked and had nothing that speaks of it. That is written, so that it is not asked every night; no model was asked about it
+        self.assertEqual((index.call_count, c["verdict_nothing_to_read_against"], c["dances_the_index_of_scholarship_was_asked_about"], len(llm.asked)), (4, 1, 4, 3))
+        self.assertEqual((sorted(__import__("os").listdir("research_witness")), jload("research_witness/abakua.json")["statements"][0]["said_too"][0]["kind"], jload("research_witness/one-text.json")["verdict"],
+                          jload("research_witness/abakua.json")["scholarship_asked"]), (["abakua.json", "kolo.json", "one-text.json"], "book", "nothing_to_read_against", True))
         # the comparison by rule: held by a source of another kind; the rest on one source; the dance of one text is counted as such
         self.save("public/catalog/d/abakua.json", {"slug": "abakua", "name": "Abakuá", "state": "building"})
         self.save("public/catalog/d/one-text.json", {"slug": "one-text", "name": "One", "state": "story_ready_teaching_withheld"})
@@ -257,14 +328,15 @@ class Stage(TemporaryProject):
         # and the machine's own account says it, marked weak while most statements stand on one source
         self.save("pipeline_state/runs.json", [cr, rec])
         m = returns.measure(".")["stages"]
-        self.assertTrue(m["crossref"]["weak"] and "of 6 statements the profiles make in words, 1 are held by a second source of another kind" in m["crossref"]["says"])
+        self.assertTrue(m["crossref"]["weak"])
         self.assertTrue(m["witness"]["weak"] is False and m["witness"]["says"].startswith("2 dances are read against the other sources gathered for them and 1 wait"))
+        self.assertIn("of 6 statements the profiles make in words, 1 are held by a second source of another kind in its own words, 0 more are said by another kind of source in the same words", m["crossref"]["says"])
 
     def test_with_the_engine_off_nothing_is_fetched_or_asked(self):
         self.lay()
         llm = TwoModels([])
         llm.enabled = False
-        with patch.object(W, "LLM", return_value=llm), patch.object(W, "fetch", side_effect=AssertionError("no network when off")), patch.object(common, "log"):
+        with patch.object(W, "LLM", return_value=llm), patch.object(W, "fetch", side_effect=AssertionError("no network when off")), patch.object(W, "studies_of", side_effect=AssertionError("no index when off")), patch.object(common, "log"):
             rec = W.run(budget=5)
         self.assertEqual((rec["counters"], llm.asked), ({"engine_off": 1}, []))
 
@@ -278,6 +350,12 @@ class TheRule(unittest.TestCase):
                                 "statements": [dict({"text": cl[0]["text"], "stands_on": EN, "said_too": [], "said_otherwise": []}, **a), dict({"text": cl[1]["text"], "stands_on": EN, "said_too": [], "said_otherwise": []}, **b)]}
         s = crossref.said(cl, src, reading({"said_too": [w("book", False)]}, {"said_too": [w("encyclopedia", True)]}), fp)
         self.assertEqual((s["statements"], s["held"], s["the_same_encyclopedia_says_it_too"], s["on_one_source"], s["read_on"], [f["held"] for f in s["found"]], len(s["found"][0]["witnesses"][0]["quote"])), (2, 1, 1, 0, "2026-12-17", [True, False], 240))
+        # another kind of source that says it in the words of the statement's own source: one was copied from the other. Counted on its own; it holds nothing
+        # (atlas_daily 131: the two statements that came out as held by the heritage register were the register's own sentences in the encyclopedia)
+        s = crossref.said(cl, src, reading({"said_too": [dict(w("book", False), in_the_same_words=True)]}, {"said_too": [dict(w("book", False), in_the_same_words=True), w("encyclopedia", True)]}), fp)
+        self.assertEqual((s["held"], s["another_kind_says_it_in_the_same_words"], s["the_same_encyclopedia_says_it_too"], s["on_one_source"], [f["held"] for f in s["found"]], len(s["found"][0]["in_the_same_words"])), (0, 2, 0, 0, [False, False], 1))
+        s = crossref.said(cl, src, reading({"said_too": [dict(w("book", False), in_the_same_words=True), w("book", False)]}, {}), fp)
+        self.assertEqual((s["held"], s["another_kind_says_it_in_the_same_words"]), (1, 0))                # a second source in its own words holds it, whatever else copies
         # one source of another kind against one that says otherwise: two agree (its own and the book) and one dissents, it is held and the dissent is named
         s = crossref.said(cl, src, reading({"said_too": [w("book", False)], "said_otherwise": [w("encyclopedia", True)]}, {"said_otherwise": [w("book", False)]}), fp)
         self.assertEqual((s["held"], s["a_source_says_otherwise"], s["on_one_source"], [bool(f["say_otherwise"]) for f in s["found"]]), (1, 2, 1, [True, True]))

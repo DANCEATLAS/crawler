@@ -13,8 +13,10 @@ them. This stage compares them and writes, for each statement, who holds it and 
             Each statement stands on one source. `pipeline/witness.py` reads it against the other sources gathered for
             the dance and writes down which of them state the same and which state it otherwise, each with its
             sentence. The rule is applied here. A witness is a source of another kind than the statement's own: the
-            heritage register, a book, a site, against the encyclopedia. The encyclopedia in another language is the
-            same encyclopedia; that it says the same is counted on its own and holds nothing.
+            heritage register, a book, a work of scholarship, a site, against the encyclopedia. The encyclopedia in
+            another language is the same encyclopedia; that it says the same is counted on its own and holds nothing.
+            So is a source of another kind that says it in the words of the statement's own source: one was copied
+            from the other (seen in the first run: the encyclopedia's sentences were the register's).
 
 A statement is held when at least two witnesses agree and they outnumber those who say otherwise. The dissent stays in
 the record, by name. A dance with one witness is counted as waiting for a second; nothing is concluded about it.
@@ -115,7 +117,7 @@ def said(cl, sources, reading, fp):
     witness.listed(record); reading: the dance's entry written by pipeline/witness.py, or None; fp: the fingerprint of
     the record as it stands (a reading of older statements is not used)."""
     from . import witness as W
-    out = {"statements": len(cl), "held": 0, "the_same_encyclopedia_says_it_too": 0, "a_source_says_otherwise": 0, "on_one_source": len(cl)}
+    out = {"statements": len(cl), "held": 0, "another_kind_says_it_in_the_same_words": 0, "the_same_encyclopedia_says_it_too": 0, "a_source_says_otherwise": 0, "on_one_source": len(cl)}
     if not (isinstance(reading, dict) and reading.get("version") == W.VERSION and reading.get("verdict") == "read" and reading.get("fingerprint") == fp):
         out["waits"] = "to be read against the other sources gathered for it" if W.readable(cl, sources) else "nothing was gathered to read it against: it was researched from one text"
         return out
@@ -123,16 +125,19 @@ def said(cl, sources, reading, fp):
     found = []
     for s in reading.get("statements") or []:
         too = [w for w in s.get("said_too") or [] if isinstance(w, dict)]
-        other, same = [w for w in too if not w.get("the_same_encyclopedia")], [w for w in too if w.get("the_same_encyclopedia")]
+        same = [w for w in too if w.get("the_same_encyclopedia")]
+        copied = [w for w in too if not w.get("the_same_encyclopedia") and w.get("in_the_same_words")]
+        other = [w for w in too if not w.get("the_same_encyclopedia") and not w.get("in_the_same_words")]
         against = [w for w in s.get("said_otherwise") or [] if isinstance(w, dict)]
-        held = bool(other) and 1 + len(other) > len(against)         # its own source and those of another kind, against all who say otherwise
+        held = bool(other) and 1 + len(other) > len(against)         # its own source and those of another kind in their own words, against all who say otherwise
         out["held"] += 1 if held else 0
-        out["the_same_encyclopedia_says_it_too"] += 1 if (same and not held) else 0
+        out["another_kind_says_it_in_the_same_words"] += 1 if (copied and not held) else 0
+        out["the_same_encyclopedia_says_it_too"] += 1 if (same and not held and not copied) else 0
         out["a_source_says_otherwise"] += 1 if against else 0
         if too or against:
-            found.append({"says": s.get("text"), "stands_on": W.kind(s.get("stands_on")), "held": held, "witnesses": cut(other),
+            found.append({"says": s.get("text"), "stands_on": W.kind(s.get("stands_on")), "held": held, "witnesses": cut(other), "in_the_same_words": cut(copied),
                           "the_same_encyclopedia_says_it_too": cut(same), "say_otherwise": cut(against)})
-    out["on_one_source"] = len(cl) - out["held"] - out["the_same_encyclopedia_says_it_too"]
+    out["on_one_source"] = len(cl) - out["held"] - out["another_kind_says_it_in_the_same_words"] - out["the_same_encyclopedia_says_it_too"]
     out.update(read_on=str(reading.get("asked_at") or "")[:10], found=found)
     return out
 
@@ -179,6 +184,7 @@ def compute(studies, names, profiles, music, tempos, stated=None):
     words = [d["said"] for d in dances.values() if "said" in d]
     counts.update({"statements_the_profiles_make_in_words": sum(w["statements"] for w in words),
                    "statements_held_by_a_second_source_of_another_kind": sum(w["held"] for w in words),
+                   "statements_another_kind_of_source_says_in_the_same_words": sum(w["another_kind_says_it_in_the_same_words"] for w in words),
                    "statements_the_same_encyclopedia_says_too_in_another_language": sum(w["the_same_encyclopedia_says_it_too"] for w in words),
                    "statements_a_source_says_otherwise": sum(w["a_source_says_otherwise"] for w in words),
                    "statements_on_one_source": sum(w["on_one_source"] for w in words),
