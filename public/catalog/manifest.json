@@ -1,6 +1,6 @@
 {
  "contract": "da_manifest_v1",
- "generated_at": "2026-12-17T08:42:08Z",
+ "generated_at": "2026-12-17T08:52:56Z",
  "library": "Dance Atlas",
  "what_this_is": "The whole Dance Atlas library, readable by a website or by any agent. Start here, read the rules, then index.json, then one file per dance.",
  "what_it_is_for": {
@@ -136,7 +136,7 @@
    "file": "crossref.json",
    "contract": "da_crossref_v1",
    "holds": "statements compared across witnesses that do not depend on each other, by rule: how teachers of different channels count a dance aloud, how fast its music is by its research and by measured recordings, and what its profile states in words with the sources of another kind that state the same; each with who holds it and who says otherwise",
-   "bytes": 707656
+   "bytes": 705222
   },
   {
    "file": "music_cards.json",
@@ -166,7 +166,7 @@
    "file": "checklist.json",
    "contract": "da_checklist_v1",
    "holds": "the checklist: every element BDF and Dance Atlas depend on, as one tree of lines with their state; the product as the owner defined it and what each of its four parts rests on; the conditions of the launch gate; the ties between lines (those that hold with what made them hold, those that do not fit, the open ones); the questions nobody has answered; the forecasts; what exists and has no line; an AI asked for a status reads this first, all of it",
-   "bytes": 697257
+   "bytes": 698436
   },
   {
    "file": "watch.json",
@@ -178,7 +178,7 @@
    "file": "returns.json",
    "contract": "da_returns_v1",
    "holds": "what each automation gave back for what it spent, by rule from the machine's own records every night: one sentence a stage and a mark on the stages that ran without error and gave little (the writer's new candidates that were not dances, lessons found and not watched, dances asked for a film with the same search, recordings gathered and read by nothing); the mark says where to look and is not a measure of quality",
-   "bytes": 11677
+   "bytes": 11673
   },
   {
    "file": "fit.json",
@@ -268,7 +268,7 @@
   ]
  },
  "whole_library": {
-  "bytes_behind_this_door": 64066965,
+  "bytes_behind_this_door": 64065706,
   "copy": "A dated copy of the whole repository is published every month: https://github.com/DANCEATLAS/crawler/releases",
   "note": "Small enough to keep on a phone or to load into an agent that works without a connection."
  },

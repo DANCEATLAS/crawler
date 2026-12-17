@@ -38,7 +38,7 @@ The checklist: every element that BDF and Dance Atlas depend on, as one tree. Ke
 | Part of the product | Rests on | Do not work | In part | Work | Questions | Lines by hand under it that nobody examined or where nothing exists |
 | --- | --- | --- | --- | --- | --- | --- |
 | **L0.1** The best teacher | 261 lines | 80 | 173 | 8 | 62 | T2.3, T2.2, T3.8, T3.7, T3.6, T3.4, T6, T6.m2, T6.m1, T12, T11, T14, T15, T16 |
-| **L0.2** The widest knowledge | 232 lines | 130 | 81 | 21 | 103 | V3, X1.3, X1.1, A8, A11.19, A11.18, A11.17, A11.16, A11.15, A11.14, A11.13, A11.12, A11.11, A11.10 |
+| **L0.2** The widest knowledge | 232 lines | 130 | 81 | 21 | 107 | V3, X1.3, X1.1, A8, A11.19, A11.18, A11.17, A11.16, A11.15, A11.14, A11.13, A11.12, A11.11, A11.10 |
 | **L0.3** Its behaviour fitted to each person | 104 lines | 71 | 29 | 4 | 54 | P2, P2.6, P2.5, P2.4, P2.3, P2.1, P4, P4.5, P4.3, P4.2, P4.1, P8, E5, E5.1 |
 | **L0.4** People want to keep using it | 58 lines | 48 | 8 | 2 | 28 | R1, R1.m1, R5, R5.2, R5.1, R6, K1, R4, R7.1, R8, R9, R10, R10.m1, R11 |
 
@@ -54,7 +54,7 @@ The checklist: every element that BDF and Dance Atlas depend on, as one tree. Ke
 | **L1.8** A person's first five minutes succeed with no help | 3 lines | 2 | 1 | 0 | 0 | R4, R13 |
 | **L1.9** The cost of one hour of BDF for one person is known and can be paid from grants | 7 lines | 5 | 0 | 2 | 2 | O3, O1, O2, B9 |
 | **L1.10** The law of the first countries allows it: children, machines that befriend, privacy, music | 27 lines | 20 | 5 | 2 | 10 | C1, C1.m3, C1.m2, C1.m1, C3, C3.m1, C5, C8, C10, C10.m3, C10.m2, C12, D6 |
-| **L1.11** The library is locked in: enough dances stand ready on every line | 36 lines | 7 | 24 | 5 | 25 | X1.3, X1.1, X14.2 |
+| **L1.11** The library is locked in: enough dances stand ready on every line | 36 lines | 7 | 24 | 5 | 28 | X1.3, X1.1, X14.2 |
 | **L1.12** A written test says when the gate is open, and who decides | 16 lines | 16 | 0 | 0 | 3 | T12 |
 | **L1.13** Reachable by as many people as possible around the world (the owner, 7 December) | 8 lines | 4 | 2 | 2 | 1 | D7, O1 |
 | **L1.14** The body that launches exists: a legal form, names free to use, the few people a launch cannot do without | 5 lines | 5 | 0 | 0 | 3 | O8, O9, O10, K5 |
@@ -199,7 +199,7 @@ Both ends exist at least in part and nobody wrote what makes the tie hold or why
 
 - **1206 lines**: 524 written by hand, 682 counted by the machine, 0 proposed by the machine and confirmed by a second model. The list grew by 15 since 2026-12-16.
 - **704 do not work, 402 work in part, 100 work.** By state: nightly 68, kept 32, partial 402, unknown 96, nothing 361, paper 91, gap 156.
-- **520 questions nobody has answered** are written on the lines by sessions; 47 more were asked by the machine.
+- **524 questions nobody has answered** are written on the lines by sessions; 47 more were asked by the machine.
 - **The list works on itself:** 9 nights so far, the last on 2026-12-16; 28 lines gone over, 6 documents read, 15 of the red team's candidates judged; its checker failed the control 1 times. In the last seven days 50 lines moved up, 12 fell back, 262 are new, 14 are gone.
 - **Ties: 985 declared. 12 hold, with what made them hold. 37 do not fit. 936 are open.** In 316 of the open ones a line is ahead of the line it needs. 90 lines written by hand are tied to nothing.
 - **Every line is reached from a line of the launch.** That says which part of the product or which condition of the gate a line serves. It does not say that the tie holds.
@@ -226,9 +226,9 @@ Both ends exist at least in part and nobody wrote what makes the tie hold or why
 | **P** The person | 90 | 31 | 60 (67%) | 27 | 3 | 42 | 0 |
 | **D** Devices and platforms | 17 | 12 | 11 (65%) | 4 | 2 | 9 | 0 |
 | **N** The machine | 166 | 18 | 106 (64%) | 30 | 30 | 28 | 0 |
-| **X** Truth | 117 | 63 | 73 (62%) | 39 | 5 | 101 | 0 |
+| **X** Truth | 117 | 63 | 73 (62%) | 39 | 5 | 104 | 0 |
 | **M** The music school | 90 | 25 | 51 (57%) | 37 | 2 | 6 | 0 |
-| **A** The library | 91 | 68 | 43 (47%) | 34 | 14 | 66 | 0 |
+| **A** The library | 91 | 68 | 43 (47%) | 34 | 14 | 67 | 0 |
 | **T** The mentor: how dancing is taught | 256 | 37 | 76 (30%) | 172 | 8 | 60 | 0 |
 | **O** Money and organisation | 47 | 43 | 13 (28%) | 7 | 27 | 14 | 0 |
 
@@ -1959,7 +1959,7 @@ Why a bored person turns to BDF and not to short videos, and comes back. *31 lin
 
 ### X. Truth
 
-How anything said to a person is made true: witnesses, identity, sources, and the hunt for what is missing. *117 lines: 73 do not work, 39 in part, 5 work; 101 questions.*
+How anything said to a person is made true: witnesses, identity, sources, and the hunt for what is missing. *117 lines: 73 do not work, 39 in part, 5 work; 104 questions.*
 
 - [~] **X1** Nothing is put before a person on one witness (rule 12) — *partial*
   - ? Held by two witnesses on 17 December: how 114 dances are counted, the tempo of 23, and the songs and performers two catalogues name. Not held: any of the 8,371 statements the profiles make in words (X1.1).
@@ -1974,6 +1974,7 @@ How anything said to a person is made true: witnesses, identity, sources, and th
     - ? The reader has to find a sentence in Spanish, Greek or Japanese that states what an English statement states, and a small model judges it. How often the two are wrong together is not known: the false statement in every reading catches a reader that says yes to anything, not one that misreads a language.
     - ? A book's passages are the stretches around the dance's name. A sentence about another thing of the same name can stand in them.
     - ? The first run kept 15 statements as said too by the encyclopedia in another language; the sentences were visibly translations of one another. What is refused (a part, not in the source, the two readers differed) is written down from the second run on, so that a reading can be read by eye.
+    - ? atlas_daily 132: of the same 75 statements one is held rightly, by a book and the encyclopedia each in its own words. Two real witnesses were refused for a letter: a book read by a machine is not the page letter for letter. From version 3 a sentence from a digitised book stands when most of its runs of five words and every number in it stand in the book's text.
     - with: X2, X6, A2
   - [ ] **X1.3** A second source is found for the dances researched from one text: 465 published dances have nothing to be read against — *nothing*
     - ? The search for digitised books asks English words with the dance's name and found a book for 176 of the published dances. Nothing asks an index of scholarship (the study of dance, its history, theses: A11.7), a country's own register of heritage (A11.6), or books in the dance's own language.
@@ -1985,6 +1986,7 @@ How anything said to a person is made true: witnesses, identity, sources, and th
   - [~] **X1.5** Whether two sources depend on each other is known: a book the encyclopedia drew on, or one that drew on it, is one witness — *partial*
     - ? A digitised book and the encyclopedia are counted as two kinds. An article often rests on such a book, and newer books copy the encyclopedia. Nothing reads an article's own references.
     - ? A source that says the same in its own words may still have drawn on the other; nothing reads an article's own references. Translation hides copying from this rule: it sees wording only within one language.
+    - ? atlas_daily 132: a sentence of the encyclopedia that opens with nine of the register's words and goes on in its own was not caught; from version 3 one run of eight shared words is enough.
     - with: X6, X5
   - [ ] **X1.6** Every bit that speaks of a dance is gathered from every open place, however small, and kept as a witness to be cross-referenced: a big picture built from crumbs (the owner, 17 December, 15:10) — *paper*
     - ? Gathered for a dance today: its encyclopedia article in up to five languages, the encyclopedia's table of facts, an entry in the heritage register for 77 published dances, passages of one to three digitised books for 176. Nothing else is asked.
@@ -1992,6 +1994,7 @@ How anything said to a person is made true: witnesses, identity, sources, and th
     - ? A crumb is a weak witness: a caption, a line in a festival programme. What a count of crumbs is worth against one careful source is not known, and many crumbs copy one another (X1.5).
     - ? 17 December: the open index of scholarship is asked one question a dance, the dance's name with a word for dancing, and the titles and abstracts of works that name the dance are read as sources of a kind of their own. Tried by hand that day: 157 works answer for a Greek dance, among them a study of how it is counted; 46 for a Mongolian dance, among them field notes on its variants. Only the abstract is read, never the work.
     - ? Since February 2026 that index gives a key only to a registered user, free: about 1,000 questions a day with a key; without one about 100, counted by address, and the night's machines share their addresses with strangers. Whether to open an account was put to the owner on 17 December (Q7).
+    - ? 17 December, atlas_daily 132: without a key the index refused the night's machines at the first question (HTTP 429). Nothing of scholarship is read until a key is made, and that is the owner's to decide (Q7).
     - with: X1.3, X1.5, A11, A18, A11.6, A11.7
   - [~] **X.board.by_rule** Cross-reference by rule: how teachers count, and how fast the music is — *partial*; the board: level 2; built 7 December (rule 12): 70 dances counted the same by two teachers; 16 tempos held by the research and a measure; the dissent is named
   - [ ] **T.drill.cross_checked** The mentor says only what sources that do not depend on each other agree on — *nothing*; 0 of 202 dances on the starting line; 0 of 951 that may be taught; waits for the cross-reference machine (the package)
@@ -2521,7 +2524,7 @@ Where the technology, the market, the science and the law are going; forecasts t
 
 ### A. The library
 
-Every dance of the world: listed, researched, published, ready. *91 lines: 43 do not work, 34 in part, 14 work; 66 questions.*
+Every dance of the world: listed, researched, published, ready. *91 lines: 43 do not work, 34 in part, 14 work; 67 questions.*
 
 - [ ] **A0** What developing a dance means: the road it travels and the seven fronts that never close — *paper*
   - [~] **F.board.never_ends** What never ends: seven fronts, each with a meter — *partial*; the board: level 2; written 7 December at the head of the register; five of the seven meters run every night, two are not built
@@ -2700,6 +2703,7 @@ Every dance of the world: listed, researched, published, ready. *91 lines: 43 do
 - [ ] **A8** Teaching for the dances nobody filmed a lesson of: from written descriptions — *nothing*
   - ? Searched on 17 December: open archives of written descriptions exist. A folk dance camp opens every past year's syllabus, with the description and notation of each dance taught and indices by dance, teacher and country; a federation's research committee published volumes of descriptions. Their own preface says that many descriptions are copyrighted and are not to be reproduced without permission, and the owner ruled that nobody is approached about permissions (2 December).
   - ? So they can be read as a second witness of how a dance is counted, and named as the place where a dance is described. Whether steps may be taken from such a description is his to decide once a reading exists. Nothing reads them.
+  - ? 17 December, atlas_daily 132: among the books already gathered for the dances, a manual of about 1914 walks through the Castle Walk step by step, 'one count of the music to each step', and a newspaper of November 1937 tells where the Big Apple got its name. Written descriptions old enough to be free of rights are in hand for some historical dances, and nothing reads the steps out of them.
   - with: A7, A11.5
 - [~] **A9** The films each dance rests on: still there, how old, the moments to show — *partial*
   - [x] **F.board.survival** How long each film, lesson, picture and recording has held — *nightly*; the board: level 3; 5,551 things on record; in five nights 112 films and 60 lessons left the door, most by the machine's own re-checks

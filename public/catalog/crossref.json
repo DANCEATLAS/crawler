@@ -13,11 +13,11 @@
   "tempo_where_the_measure_says_otherwise": 20,
   "tempo_where_the_research_span_is_too_wide_to_test": 28,
   "statements_the_profiles_make_in_words": 8371,
-  "statements_held_by_a_second_source_of_another_kind": 2,
-  "statements_another_kind_of_source_says_in_the_same_words": 0,
-  "statements_the_same_encyclopedia_says_too_in_another_language": 11,
-  "statements_a_source_says_otherwise": 1,
-  "statements_on_one_source": 8358,
+  "statements_held_by_a_second_source_of_another_kind": 1,
+  "statements_another_kind_of_source_says_in_the_same_words": 1,
+  "statements_the_same_encyclopedia_says_too_in_another_language": 8,
+  "statements_a_source_says_otherwise": 2,
+  "statements_on_one_source": 8361,
   "dances_read_for_a_second_witness": 12,
   "dances_waiting_to_be_read_for_one": 781,
   "dances_researched_from_one_text": 465
@@ -2634,10 +2634,26 @@
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
     "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
+    "a_source_says_otherwise": 1,
     "on_one_source": 7,
     "read_on": "2026-12-17",
-    "found": []
+    "found": [
+     {
+      "says": "Bhangra is associated with the vernal Vaisakhi festival during harvest season.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": [
+       {
+        "source": "https://archive.org/details/celebrationoflif0000pani",
+        "kind": "book",
+        "quote": "After the wheat seeds are sown the Bhangra is performed in the full moon night."
+       }
+      ]
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -2928,8 +2944,8 @@
   "biyelgee": {
    "said": {
     "statements": 5,
-    "held": 1,
-    "another_kind_says_it_in_the_same_words": 0,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 1,
     "the_same_encyclopedia_says_it_too": 2,
     "a_source_says_otherwise": 0,
     "on_one_source": 2,
@@ -2943,11 +2959,6 @@
       "in_the_same_words": [],
       "the_same_encyclopedia_says_it_too": [
        {
-        "source": "https://fr.wikipedia.org/wiki/Biyelgee",
-        "kind": "encyclopedia",
-        "quote": "La danse est souvent exécutée demi-assis ou jambes croisées dans l’espace restreint de l’intérieur des ger (ou yourte), les habitations nomades."
-       },
-       {
         "source": "https://de.wikipedia.org/wiki/Bijelgee",
         "kind": "encyclopedia",
         "quote": "Biyelgee wird im Halbsitz oder im Schneidersitz aufgeführt."
@@ -2958,22 +2969,16 @@
      {
       "says": "Hand, shoulder and leg movements express aspects of Mongol herders' everyday lifestyle.",
       "stands_on": "encyclopedia",
-      "held": true,
-      "witnesses": [
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [
        {
         "source": "https://ich.unesco.org/en/USL/00311",
         "kind": "register",
         "quote": "Hand, shoulder and leg movements express aspects of Mongol lifestyle including household labour, customs and traditions, as well as spiritual characteristics tied to different ethnic groups."
        }
       ],
-      "in_the_same_words": [],
-      "the_same_encyclopedia_says_it_too": [
-       {
-        "source": "https://de.wikipedia.org/wiki/Bijelgee",
-        "kind": "encyclopedia",
-        "quote": "Hand-, Schulter- und Beinbewegungen drücken Aspekte des Alltags mongolischer Hirten aus, wie das Melken von Kühen, Kochen, Jagen, Hausarbeit, Bräuche und Traditionen usw., sowie spirituelle Merkmale, die mit verschiedenen ethnischen Gruppen"
-       }
-      ],
+      "the_same_encyclopedia_says_it_too": [],
       "say_otherwise": []
      },
      {
@@ -4522,9 +4527,9 @@
     "statements": 8,
     "held": 1,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 1,
+    "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 1,
-    "on_one_source": 6,
+    "on_one_source": 7,
     "read_on": "2026-12-17",
     "found": [
      {
@@ -4543,34 +4548,19 @@
       ]
      },
      {
-      "says": "The first commercial recording of Cajun music was made in April 1928 by Joe Falcon and Cléoma Breaux.",
-      "stands_on": "encyclopedia",
-      "held": false,
-      "witnesses": [],
-      "in_the_same_words": [],
-      "the_same_encyclopedia_says_it_too": [
-       {
-        "source": "https://es.wikipedia.org/wiki/Música_cajún",
-        "kind": "encyclopedia",
-        "quote": "La primera grabación comercial de música cajún, «Lafayette», hoy conocida como «Allons à Lafayette», la realizaron en Nueva Orleans el acordeonista Joe Falcon y su futura esposa, la guitarrista Cléoma Breaux, para Columbia Records el 27 de "
-       }
-      ],
-      "say_otherwise": []
-     },
-     {
-      "says": "The traditional instruments of the music include the accordion, fiddle, and triangle.",
+      "says": "Cajun dance halls where Saturday night balls were held are known as fais do-dos.",
       "stands_on": "book",
       "held": true,
       "witnesses": [
        {
         "source": "https://en.wikipedia.org/wiki/Cajun_music",
         "kind": "encyclopedia",
-        "quote": "This style comprises the roots of Cajun dance music, involving only a few instruments such as the Cajun accordion, fiddle, and triangle."
+        "quote": "In Cajun Louisiana, public dancehalls are known as fais do-dos."
        },
        {
         "source": "https://es.wikipedia.org/wiki/Música_cajún",
         "kind": "encyclopedia",
-        "quote": "Además de la voz, solo hay dos instrumentos melódicos, el acordeón y el violín, a los que suele acompañar de fondo el sonido agudo y nítido de un triángulo metálico."
+        "quote": "En la Luisiana cajún, los bailes públicos de los salones se conocen como fais do-dos."
        }
       ],
       "in_the_same_words": [],
@@ -5108,9 +5098,9 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 3,
+    "the_same_encyclopedia_says_it_too": 1,
     "a_source_says_otherwise": 0,
-    "on_one_source": 3,
+    "on_one_source": 5,
     "read_on": "2026-12-17",
     "found": [
      {
@@ -5124,36 +5114,6 @@
         "source": "https://it.wikipedia.org/wiki/Salsa_cubana",
         "kind": "encyclopedia",
         "quote": "Il nome Casino deriva dal termine spagnolo per le sale da ballo, \"Casinos Deportivos\" dove si facevano molti balli di società tra i cubani bianchi più agiati durante la metà del 20º secolo in poi."
-       }
-      ],
-      "say_otherwise": []
-     },
-     {
-      "says": "Casino is closely intertwined with Afro-Cuban dance traditions, and dancers frequently integrate movements, gestures, and extended passages from Orisha and Rumba",
-      "stands_on": "encyclopedia",
-      "held": false,
-      "witnesses": [],
-      "in_the_same_words": [],
-      "the_same_encyclopedia_says_it_too": [
-       {
-        "source": "https://it.wikipedia.org/wiki/Salsa_cubana",
-        "kind": "encyclopedia",
-        "quote": "essere addizionata di elementi danziari quali passi e movimenti di rumba cubana o, addirittura, relativi a riti religiosi afrocubani, come le pratiche di adorazione delle divinità Orisha."
-       }
-      ],
-      "say_otherwise": []
-     },
-     {
-      "says": "Rueda de Casino is a lively dance in the round featuring called dance moves and frequent changes of partner.",
-      "stands_on": "encyclopedia",
-      "held": false,
-      "witnesses": [],
-      "in_the_same_words": [],
-      "the_same_encyclopedia_says_it_too": [
-       {
-        "source": "https://it.wikipedia.org/wiki/Salsa_cubana",
-        "kind": "encyclopedia",
-        "quote": "Negli anni '50 Salsa Rueda o più precisamente Rueda de Casino è stata sviluppata a Cuba, presso L'Avana. Coppie di ballerini formano un cerchio (\"Rueda\" in spagnolo significa \"Ruota\"), con mosse di danza pronunciate da una persona. Molte de"
        }
       ],
       "say_otherwise": []
