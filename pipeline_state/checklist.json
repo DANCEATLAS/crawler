@@ -7581,7 +7581,8 @@
    "not_understood": [
     "Counted for the first time on 17 December, the day he asked to be 'absolutely sure' through cross-references: 1,258 published profiles, 8,371 statements whose quote was found in the source they name. By that source: the encyclopedia in English 6,781, in another language 1,230, the heritage register 140, the encyclopedia's table of facts 108, a digitised book 107, another site 5. 636 profiles cite one text; 1,137 cite only the encyclopedia.",
     "Each profile carries a citation rate and a confidence (1.0 for 463 profiles). They say that a quote was found in its one source. They read as certainty and are not (the register, J32).",
-    "With no person confirming anything (X3), 'absolutely sure' can only be a count of sources of different kinds that state the same thing. Nothing else here makes a statement surer."
+    "With no person confirming anything (X3), 'absolutely sure' can only be a count of sources of different kinds that state the same thing. Nothing else here makes a statement surer.",
+    "17 December, the first twelve dances read, those best supplied with other sources (atlas_daily 131): of 75 statements, none is held by a second source in its own words. What had been gathered cannot make a statement sure: the encyclopedia in other languages is translation, the register is where the encyclopedia took its sentences, and several books found by a dance's name were a magazine and a novel."
    ],
    "with": [
     "X7",
@@ -7595,12 +7596,13 @@
   {
    "id": "X1.2",
    "parent": "X1",
-   "state": "paper",
+   "state": "partial",
    "text": "The statements are read against the other sources gathered for their dance: a sentence copied and found word for word, a second model's judgement, a false statement in every reading (pipeline/witness.py)",
    "not_understood": [
     "Built on 17 December and tested with stand-in models. 793 published dances have a source to be read against: for 235 one of them is of another kind than the encyclopedia (a book for 176, the register for 77), for 558 only the same encyclopedia (another language, or its table of facts against its article). At 50 dances a night the first pass takes about sixteen nights.",
     "The reader has to find a sentence in Spanish, Greek or Japanese that states what an English statement states, and a small model judges it. How often the two are wrong together is not known: the false statement in every reading catches a reader that says yes to anything, not one that misreads a language.",
-    "A book's passages are the stretches around the dance's name. A sentence about another thing of the same name can stand in them."
+    "A book's passages are the stretches around the dance's name. A sentence about another thing of the same name can stand in them.",
+    "The first run kept 15 statements as said too by the encyclopedia in another language; the sentences were visibly translations of one another. What is refused (a part, not in the source, the two readers differed) is written down from the second run on, so that a reading can be read by eye."
    ],
    "with": [
     "X2",
@@ -7608,7 +7610,8 @@
     "A2"
    ],
    "added": "2026-12-17",
-   "examined": "2026-12-17"
+   "examined": "2026-12-17",
+   "shown_by": "atlas_daily 131 (17 December, 12 dances, 75 statements), read by eye: all 22 sentences kept as stating the same did state it, and in no reading did the false statement come out as stated. The 2 sentences kept as stating otherwise contradicted nothing: 'otherwise' was narrowed the same day to what cannot be true together with the statement"
   },
   {
    "id": "X1.3",
@@ -7616,7 +7619,8 @@
    "state": "nothing",
    "text": "A second source is found for the dances researched from one text: 465 published dances have nothing to be read against",
    "not_understood": [
-    "The search for digitised books asks English words with the dance's name and found a book for 176 of the published dances. Nothing asks an index of scholarship (the study of dance, its history, theses: A11.7), a country's own register of heritage (A11.6), or books in the dance's own language."
+    "The search for digitised books asks English words with the dance's name and found a book for 176 of the published dances. Nothing asks an index of scholarship (the study of dance, its history, theses: A11.7), a country's own register of heritage (A11.6), or books in the dance's own language.",
+    "17 December: a dance researched from one text is asked of the index of scholarship too; when the index has nothing that speaks of it, that is written and it is asked again after two months."
    ],
    "with": [
     "A11.6",
@@ -7644,27 +7648,31 @@
   {
    "id": "X1.5",
    "parent": "X1",
-   "state": "nothing",
+   "state": "partial",
    "text": "Whether two sources depend on each other is known: a book the encyclopedia drew on, or one that drew on it, is one witness",
    "not_understood": [
-    "A digitised book and the encyclopedia are counted as two kinds. An article often rests on such a book, and newer books copy the encyclopedia. Nothing reads an article's own references."
+    "A digitised book and the encyclopedia are counted as two kinds. An article often rests on such a book, and newer books copy the encyclopedia. Nothing reads an article's own references.",
+    "A source that says the same in its own words may still have drawn on the other; nothing reads an article's own references. Translation hides copying from this rule: it sees wording only within one language."
    ],
    "with": [
     "X6",
     "X5"
    ],
    "added": "2026-12-17",
-   "examined": "2026-12-17"
+   "examined": "2026-12-17",
+   "shown_by": "pipeline/witness.py: a sentence of another kind of source that stands nearly word for word in the statement's own source is marked 'in the same words' and holds nothing (pipeline/test_witness.py). Seen in atlas_daily 131: both statements that came out as held by the heritage register were the register's own sentences in the encyclopedia"
   },
   {
    "id": "X1.6",
    "parent": "X1",
-   "state": "nothing",
+   "state": "paper",
    "text": "Every bit that speaks of a dance is gathered from every open place, however small, and kept as a witness to be cross-referenced: a big picture built from crumbs (the owner, 17 December, 15:10)",
    "not_understood": [
     "Gathered for a dance today: its encyclopedia article in up to five languages, the encyclopedia's table of facts, an entry in the heritage register for 77 published dances, passages of one to three digitised books for 176. Nothing else is asked.",
     "Open places with an index that asks no payment and no sign-in were never asked: indexes of scholarship, national libraries and their digitised newspapers, open-access books and theses, the captions of archive pictures and films, record catalogues. The dance's name in its own language is known for 662 dances in 59 languages and is asked of none of these places.",
-    "A crumb is a weak witness: a caption, a line in a festival programme. What a count of crumbs is worth against one careful source is not known, and many crumbs copy one another (X1.5)."
+    "A crumb is a weak witness: a caption, a line in a festival programme. What a count of crumbs is worth against one careful source is not known, and many crumbs copy one another (X1.5).",
+    "17 December: the open index of scholarship is asked one question a dance, the dance's name with a word for dancing, and the titles and abstracts of works that name the dance are read as sources of a kind of their own. Tried by hand that day: 157 works answer for a Greek dance, among them a study of how it is counted; 46 for a Mongolian dance, among them field notes on its variants. Only the abstract is read, never the work.",
+    "Since February 2026 that index gives a key only to a registered user, free: about 1,000 questions a day with a key; without one about 100, counted by address, and the night's machines share their addresses with strangers. Whether to open an account was put to the owner on 17 December (Q7)."
    ],
    "with": [
     "X1.3",
@@ -9261,11 +9269,13 @@
    "id": "A11.7",
    "parent": "A11",
    "text": "Research beyond medicine: ethnochoreology, dance history, theses",
-   "state": "unknown",
+   "state": "paper",
    "not_understood": [
-    "A row of the plan of 30 November; not re-read against what was built since."
+    "A row of the plan of 30 November; not re-read against what was built since.",
+    "17 December: the open index of scholarship is asked for every dance that is read for a second witness (X1.6). Abstracts only; the works themselves, and theses in other languages, are read by nothing."
    ],
-   "added": "2026-12-13"
+   "added": "2026-12-13",
+   "examined": "2026-12-17"
   },
   {
    "id": "A11.8",
@@ -16351,6 +16361,17 @@
    "lines": [
     "P4.1",
     "L1.1"
+   ],
+   "answered": null
+  },
+  {
+   "id": "Q7",
+   "on": "2026-12-17",
+   "asks": "May a free account be opened at the open index of scholarship, for a key that lets the night ask it about every dance?",
+   "put_to_him": "2026-12-17",
+   "lines": [
+    "X1.6",
+    "A11.7"
    ],
    "answered": null
   }

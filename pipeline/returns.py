@@ -180,24 +180,29 @@ def measure(root=".", today=None):
     c = _c(last, "crossref")
     if c:
         two, one = int(c.get("counted_and_held_by_two_teachers") or 0), int(c.get("counted_by_one_teacher_waiting_for_a_second") or 0)
-        words, held, same, against, alone = (int(c.get(k) or 0) for k in ("statements_the_profiles_make_in_words", "statements_held_by_a_second_source_of_another_kind",
-                                                                         "statements_the_same_encyclopedia_says_too_in_another_language", "statements_a_source_says_otherwise", "dances_researched_from_one_text"))
+        words, held, same, against, alone, copied = (int(c.get(k) or 0) for k in (
+            "statements_the_profiles_make_in_words", "statements_held_by_a_second_source_of_another_kind", "statements_the_same_encyclopedia_says_too_in_another_language",
+            "statements_a_source_says_otherwise", "dances_researched_from_one_text", "statements_another_kind_of_source_says_in_the_same_words"))
         # 17 December 2026: what the profiles state in words is counted too. Until that day each statement stood on one source and nothing here said so.
         put("crossref", "the count is held by two teachers for %d dances; for %d one teacher counts and no second was found" % (two, one)
-            + ("; of %d statements the profiles make in words, %d are held by a second source of another kind, %d more are said too by the same encyclopedia in another language, "
-               "a source says otherwise for %d; %d dances were researched from one text and have nothing to be read against" % (words, held, same, against, alone) if words else ""),
-            two * 2 < one or (words and held * 2 < words), held_by_two=two, one_witness=one, statements=words, statements_held=held, statements_said_too_by_the_same_encyclopedia=same,
-            statements_a_source_says_otherwise=against, dances_researched_from_one_text=alone)
+            + ("; of %d statements the profiles make in words, %d are held by a second source of another kind in its own words, %d more are said by another kind of source in the same words "
+               "(one copied the other), %d by the same encyclopedia in another language, a source says otherwise for %d; %d dances were researched from one text"
+               % (words, held, copied, same, against, alone) if words else ""),
+            two * 2 < one or (words and held * 2 < words), held_by_two=two, one_witness=one, statements=words, statements_held=held, statements_said_in_the_same_words_by_another_kind=copied,
+            statements_said_too_by_the_same_encyclopedia=same, statements_a_source_says_otherwise=against, dances_researched_from_one_text=alone)
     # the second witness of a statement made in words (17 December 2026): how many dances were read against their other sources, and what the reading kept
     c = _c(last, "witness")
     if c:
-        read, waits, stated, other, same, against, thrown, asked = (int(c.get(k) or 0) for k in (
+        read, waits, stated, other, same, against, thrown, asked, copied, with_study, studies, no_index = (int(c.get(k) or 0) for k in (
             "dances_read_so_far", "dances_waiting_to_be_read", "statements_read_so_far", "stated_too_by_a_source_of_another_kind_so_far", "stated_too_only_by_the_same_encyclopedia_so_far",
-            "a_source_states_otherwise_so_far", "readings_thrown_away_by_a_control_so_far", "llm_requests"))
-        put("witness", "%d dances are read against the other sources gathered for them and %d wait; of %d statements read, a source of another kind states %d too, only the same encyclopedia in another language %d, "
-                       "and a source states %d otherwise; %d readings were thrown away by a control; tonight: %d questions" % (read, waits, stated, other, same, against, thrown, asked),
+            "a_source_states_otherwise_so_far", "readings_thrown_away_by_a_control_so_far", "llm_requests", "stated_too_in_the_same_words_by_another_kind_so_far",
+            "dances_read_against_a_work_of_scholarship_so_far", "works_of_scholarship_read_against", "dances_the_index_of_scholarship_did_not_answer_for"))
+        put("witness", "%d dances are read against the other sources gathered for them and %d wait; of %d statements read, a source of another kind states %d too in its own words and %d in the same words, "
+                       "only the same encyclopedia in another language %d, and a source states %d otherwise; %d readings were thrown away by a control; %d dances were read against a work of scholarship; "
+                       "tonight: %d questions, %d works of scholarship, the index of scholarship did not answer for %d dances" % (read, waits, stated, other, copied, same, against, thrown, with_study, asked, studies, no_index),
             read < waits or (stated >= 50 and other * 10 < stated), dances_read=read, dances_waiting=waits, statements_read=stated, stated_too_by_another_kind=other,
-            stated_too_only_by_the_same_encyclopedia=same, a_source_states_otherwise=against, thrown_away_by_a_control=thrown, questions_tonight=asked)
+            stated_too_in_the_same_words=copied, stated_too_only_by_the_same_encyclopedia=same, a_source_states_otherwise=against, thrown_away_by_a_control=thrown,
+            dances_read_against_a_work_of_scholarship=with_study, questions_tonight=asked, works_of_scholarship_tonight=studies, index_of_scholarship_away_for=no_index)
     c = _c(last, "moves")
     if c:
         n, d, w = int(c.get("steps_named") or 0), int(c.get("different_names") or 0), int(c.get("words_shared_by_five_dances") or 0)

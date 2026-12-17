@@ -125,6 +125,9 @@ jobs:
           # other sources gathered for them. Two short text questions a dance, of the two cheap models; 666 of about 1,000 free cheap questions
           # were asked on the night of 16 December. 793 published dances have a source to be read against: about sixteen nights for the first pass.
           WITNESS_BUDGET: "50"
+          # The open index of scholarship (OpenAlex) is asked one question a dance. It answers without a key on a small free allowance counted by
+          # address; a free key raises the allowance tenfold. The secret is the owner's to create or not: unset, the line below gives an empty value.
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
           WITNESS_MAX_MINUTES: "30"
           # teaching research for the Best Dance Friend (BDF_TEACHING_SYSTEM.md): lessons watched a day for HOW the teacher teaches
           # (one free video call each, read together with the public comments; BASICS_SHARE of them teach what every dance shares),
