@@ -5207,7 +5207,7 @@
    "shown_by": "atlas_daily 128 (17 December, by hand, 03:28 UTC): the teaching stage read five subjects from it, three preprints each, and the watch read one subject from it (23 preprints of two years, 5 read, 2 readings kept, both on the line C1), while the first index did not answer",
    "not_understood": [
     "Asked by hand through the owner's browser on 17 December 2026, the preprint server's interface for machines answered every one of 23 questions (17 subjects of study, 6 subjects of the watch), and the first four papers of each were read by title: they are of the field asked about. Its terms: no key, no cost, one request every three seconds.",
-    "Run once on the service, by hand (atlas_daily 128 (17 December, by hand, 03:28 UTC)). Twelve of its 17 subjects of study and five of the watch's six have not been read from it yet.",
+    "Run three times on the service on 17 December, by hand. Nine of its 17 subjects of study and five of the watch's six have not been read from it, or did not stand on it alone.",
     "A preprint is reviewed by nobody. Each is marked so and the reader is told. How a reading from a preprint is weighed against one from a reviewed study is decided nowhere."
    ],
    "added": "2026-12-13",
@@ -15115,14 +15115,15 @@
    "parent": "T2",
    "text": "Every subject of study is asked a question it can answer, of an index that holds its field: the subjects about the person had neither until 17 December",
    "state": "partial",
-   "shown_by": "atlas_daily 128 (17 December, by hand, 03:28 UTC): five of the 32 subjects about the person stand on findings whose quotes are found in their sources; the nightly account says 'of the 32 about the person, 5'; the five notes were read against their quotes by a session that day",
+   "shown_by": "atlas_daily 128 and 130 (17 December, by hand): eight of the 32 subjects about the person stand on findings whose quotes are found in their sources; the nightly account says 'of the 32 about the person, 8'; the eight notes were read against their quotes by a session that day",
    "not_understood": [
     "Read by eye on 17 December: of the 32 subjects about the person, twelve had been tried on the two nights of 16 December and not one kept a finding. Six had four papers each and the reader offered no quote: the question asked whether the sources were about teaching movement. For six the index of papers did not answer (503 for hours) and each was written 'thin' or 'no sources' from an encyclopedia page, to wait a month.",
     "Changed that day (pull request 94): a subject is judged against itself; a subject about the person is asked a question of its own, written in a sentence; a second index for the field of machines; an index that does not answer writes nothing against a subject; what stood thin under the old question is asked again, these subjects first.",
     "Read by eye the same day, the first five notes written under the new question (atlas_daily 128 (17 December, by hand, 03:28 UTC)): 18 quotes offered and all 18 the sources' own words, on the subject asked; each note says that its findings rest on preprints. Six of the 18 are sentences of the encyclopedia page, and two of those are an example or a sentence out of its place, not a finding.",
     "The first index had not answered since the night before, so all five were read from the second index and the encyclopedia alone; they are read again in a week, with both. What the first index gives for these subjects is still not looked at by eye, and the subjects that only it holds (what dancing does to the body, the mind and sleep) wait for it.",
     "What a note tells the figure to do is checked by nothing (T2.3).",
-    "Seen the same morning (atlas_daily 129): with the first index away for a day, the six subjects due were five that only it holds and one that did not stand without it. All six were left, and the night read nothing, while eight subjects that the second index holds stood behind them. Since pull request 96 the night takes four times the subjects it reads, in their order, and stops at the number it asks about."
+    "Seen the same morning (atlas_daily 129): with the first index away for a day, the six subjects due were five that only it holds and one that did not stand without it. All six were left, and the night read nothing, while eight subjects that the second index holds stood behind them. Since pull request 96 the night takes four times the subjects it reads, in their order, and stops at the number it asks about.",
+    "Run the same morning (atlas_daily 130): the night got past the five subjects left for the first index and asked about six. Three stand. Three were asked about and did not stand on the second index alone (how a talk with a machine is begun, a machine that speaks first, how a figure moves when it talks); nothing was written against them and nothing said why. Since pull request 97 the night's note says why each fell. The three notes that stood were read by eye that morning: each is on its subject and its ten quotes are its sources' own words."
    ],
    "with": [
     "L12.1",
@@ -15162,6 +15163,7 @@
    "state": "nothing",
    "not_understood": [
     "Read by eye on 17 December in the first five notes about the person (19 instructions): one told the figure to stay with a person in distress and not to send them to others, where its source only describes that some machines do the one and some the other. Several carry what was found with recommenders of text, with classrooms and with robots over to a dance friend, and do not say so.",
+    "The check finds a quote in its source. It does not ask whether the quote carries the finding written above it: in one of the eight notes read on 17 December a finding says more than the words quoted for it.",
     "Held since that day (pull request 95): what a note about the person tells the figure to do is not joined into the mentor's system and not shown in the reading list. It stays in the note, a lead for a session. The principle and the findings are joined as before.",
     "The instructions of the hundred notes of the older strands are joined as they always were. Nobody has read them as a set.",
     "The way out is the one used elsewhere on this list: a second model, and a control that is false by construction."
