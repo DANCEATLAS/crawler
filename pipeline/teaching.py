@@ -1318,7 +1318,7 @@ def science_note(item, llm, sources=None, topic=None, away_tonight=None):
         rec["said_not_about_it"] = True                # the reader said the sources do not speak to the subject: whoever reads this record knows which it was
     rec["status"] = "ok" if (jd.get("relevant") is not False and len(good) >= 2 and rec["principle"] and rec["tags"]) else "thin"
     if away and rec["status"] != "ok":
-        rec["status"] = "index_away"                   # thin, perhaps only because an index was away: nothing is written against the subject
+        rec["status"], rec["model_asked"] = "index_away", True     # thin, perhaps only because an index was away: nothing is written against the subject
     return rec
 
 def pick_science(notes, n, today=None):
@@ -1698,9 +1698,14 @@ def run(budget=8, science=None, only=None, looks=None):
     # The reading of research comes first. These are text questions that any free model answers, and they are what the owner
     # asked for first (21 November 2026). That night they came last and were never asked: on the tenth lesson one model answered
     # 429 and the next refused the video, the stage read that as "nobody can be asked", and it stopped before reading one topic.
-    todo, unread, dead, away, away_tonight = [], 0, False, {}, set()
+    todo, unread, dead, away, away_tonight, want, asked = [], 0, False, {}, set(), 0, 0
     if live:
-        todo = [(item, None, None) for item in pick_science(notes, env("SCIENCE_BUDGET", "3") if science is None else science)]
+        want = env("SCIENCE_BUDGET", "3") if science is None else science
+        # Four times the subjects a night reads are taken, in their order, and the night stops at the number it reads. 17 December 2026
+        # (atlas_daily 129): the first index had been away for a day, the six subjects due were five that only it holds and one that did
+        # not stand without it, and behind them stood eight subjects the second index could have given. A subject left for an index that
+        # is away costs nothing and must not stand in the way of the next.
+        todo = [(item, None, None) for item in pick_science(notes, 4 * want)]
         try:
             todo += [((paper_key(p), "", "", []), [p], p["title"]) for p in discover_papers(state, notes, env("PAPER_BUDGET", "2") if science is None else 0)]
             jsave(STATE, state)
@@ -1712,6 +1717,8 @@ def run(budget=8, science=None, only=None, looks=None):
     for item, sources, topic in todo:
         if time.time() > deadline or unread >= 3:   # three questions in a row without an answer: the models are away, the topics are not to blame
             rep.inc("stopped_early"); break
+        if sources is None and asked >= want:        # the night's subjects were asked about: the rest of those taken wait their turn
+            continue
         try:
             before = nobody()
             note = science_note(item, llm, sources=sources, topic=topic, away_tonight=away_tonight)
@@ -1719,7 +1726,10 @@ def run(budget=8, science=None, only=None, looks=None):
                 rep.inc("science_left_for_a_night_the_index_answers")
                 for name in note.get("indexes_that_did_not_answer") or []:
                     away[name] = away.get(name, 0) + 1
+                if note.get("model_asked"):          # a question was spent on it and it did not stand on the index that answered: it counts as one of the night's
+                    asked += 1; rep.inc("science_asked_and_did_not_stand_with_an_index_away")
                 continue
+            asked += 0 if sources else 1
             if note["status"] == "failed":
                 unread += 1
                 if sources:   # a paper nobody answered about is free to be found again by its search
