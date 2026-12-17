@@ -1,8 +1,8 @@
 {
  "slug": "cajun-waltz",
- "version": 1,
+ "version": 2,
  "fingerprint": "8bbace77bcd84926",
- "asked_at": "2026-12-17T08:20:09Z",
+ "asked_at": "2026-12-17T08:39:31Z",
  "human_verified": false,
  "read_against": [
   {
@@ -56,14 +56,7 @@
    "text": "At Cajun dances, about half of the musical repertoire consists of waltzes and the other half consists of two-steps.",
    "stands_on": "https://archive.org/details/ERIC_ED356223",
    "said_too": [],
-   "said_otherwise": [
-    {
-     "source": "https://es.wikipedia.org/wiki/Música_cajún",
-     "kind": "encyclopedia",
-     "the_same_encyclopedia": false,
-     "quote": "Los bailes más habituales eran el vals y el two-step."
-    }
-   ]
+   "said_otherwise": []
   },
   {
    "text": "Cajun style waltzing is traditionally danced cheek to cheek with minimal vertical movement.",
@@ -81,12 +74,26 @@
    "text": "In 1948, Iry LeJeune recorded La Valse du Pont d'Amour, sparking a revival of the traditional French-language style.",
    "stands_on": "https://es.wikipedia.org/wiki/Música_cajún",
    "said_too": [],
-   "said_otherwise": []
+   "said_otherwise": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Cajun-Musik",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Bekannte Cajun-Komponisten und -Interpreten wie Iry LeJeune behielten den klassischen Stil jedoch bei, und Ende der 1960er Jahre setzte eine Renaissance ein."
+    }
+   ]
   },
   {
    "text": "The first commercial recording of Cajun music was made in April 1928 by Joe Falcon and Cléoma Breaux.",
    "stands_on": "https://en.wikipedia.org/wiki/Cajun_music",
-   "said_too": [],
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Música_cajún",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La primera grabación comercial de música cajún, «Lafayette», hoy conocida como «Allons à Lafayette», la realizaron en Nueva Orleans el acordeonista Joe Falcon y su futura esposa, la guitarrista Cléoma Breaux, para Columbia Records el 27 de abril de 1928."
+    }
+   ],
    "said_otherwise": []
   },
   {
@@ -98,22 +105,51 @@
   {
    "text": "The traditional instruments of the music include the accordion, fiddle, and triangle.",
    "stands_on": "https://archive.org/details/ERIC_ED356223",
-   "said_too": [],
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Cajun_music",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "This style comprises the roots of Cajun dance music, involving only a few instruments such as the Cajun accordion, fiddle, and triangle."
+    },
+    {
+     "source": "https://es.wikipedia.org/wiki/Música_cajún",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "Además de la voz, solo hay dos instrumentos melódicos, el acordeón y el violín, a los que suele acompañar de fondo el sonido agudo y nítido de un triángulo metálico."
+    }
+   ],
    "said_otherwise": []
   }
  ],
  "tally": {
   "offered": 8,
   "names_nothing": 0,
-  "from_its_own_source": 2,
+  "from_its_own_source": 1,
   "not_in_the_source": 0,
   "reached_the_second_reader": 7,
-  "same": 0,
+  "same": 3,
   "otherwise": 1,
-  "part": 5,
+  "part": 2,
   "no": 0,
   "the_two_differed": 0,
-  "not_judged": 0
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "verdict": "read"
+ "refused": [
+  {
+   "statement": 6,
+   "source": "https://en.wikipedia.org/wiki/Cajun_music",
+   "quote": "In Cajun Louisiana, public dancehalls are known as fais do-dos.",
+   "why": "part"
+  },
+  {
+   "statement": 6,
+   "source": "https://es.wikipedia.org/wiki/Música_cajún",
+   "quote": "En la Luisiana cajún, los bailes públicos de los salones se conocen como fais do-dos.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": false
 }

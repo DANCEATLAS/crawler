@@ -1,99 +1,5 @@
 [
  {
-  "stage": "research",
-  "started": "2026-12-07T22:59:32Z",
-  "finished": "2026-12-08T00:21:29Z",
-  "counters": {
-   "screened_out_move": 2,
-   "researched_researched": 66,
-   "researched_no_sources": 1,
-   "researched_llm_failed": 3,
-   "llm_calls": 82,
-   "llm_failures": 22,
-   "llm_requests": 60,
-   "llm_unanswered": 0
-  },
-  "notes": [
-   "targets: 70 (llm enabled=True)",
-   "model trouble: waited_seconds 45, overloaded 12, day_quota_used_up 5, unusable_answer 3, model_gone 2",
-   "refused for quota: gemini-3.8-flash (GenerateRequestsPerDayPerProjectPerModel-FreeTier limit 20, retry in 29717s); gemini-3.7-flash (GenerateRequestsPerDayPerProjectPerModel-FreeTier limit 20, retry in 29717s); gemini-3.6-flash (GenerateRequestsPerDayPerProjectPerModel-FreeTier limit 20, retry in 28888s); gemini-3.5-flash (GenerateRequestsPerDayPerProjectPerModel-FreeTier limit 20, retry in 28805s); gemini-3-flash-preview (GenerateRequestsPerDayPerProjectPerModel-FreeTier limit 20, retry in 27830s)"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "qc",
-  "started": "2026-12-08T00:21:29Z",
-  "finished": "2026-12-08T00:33:40Z",
-  "counters": {
-   "restriction_open": 35,
-   "restriction_unclear": 5,
-   "gate_review": 25,
-   "gate_publish": 36,
-   "gate_reject": 19,
-   "llm_calls": 139,
-   "llm_failures": 0,
-   "llm_requests": 137,
-   "llm_unanswered": 0
-  },
-  "notes": [
-   "profiles marked by keywords alone, to read for a restriction: 40",
-   "profiles without the word living, revived or historical, to read: 0",
-   "qc targets: 80 (judge enabled=True)",
-   "model trouble: waited_seconds 58",
-   "refused for quota: gemini-3.5-flash-lite (GenerateRequestsPerMinutePerProjectPerModel-FreeTier limit 15, retry in 56s)"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "hero_qc",
-  "started": "2026-12-08T00:33:40Z",
-  "finished": "2026-12-08T00:37:47Z",
-  "counters": {
-   "new_video_requeued": 17,
-   "gone_film_requeued": 0,
-   "videos_fetched": 57,
-   "verdict_fail": 16,
-   "replaced": 2,
-   "evicted_for_recrawl": 14,
-   "verdict_pass": 13,
-   "llm_calls": 43,
-   "llm_failures": 0,
-   "llm_requests": 41,
-   "llm_unanswered": 0
-  },
-  "notes": [
-   "hero qc targets: 29 of 1562 heroes (vision=True)",
-   "model trouble: waited_seconds 60",
-   "refused for quota: gemini-3.5-flash-lite (GenerateRequestsPerMinutePerProjectPerModel-FreeTier limit 15, retry in 59s)"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "build",
-  "started": "2026-12-08T00:37:47Z",
-  "finished": "2026-12-08T00:38:23Z",
-  "counters": {
-   "retired_by_audit": 122,
-   "new_rejected_hidden": 385,
-   "new_publish": 685,
-   "existing_research_rejected": 67,
-   "existing_reject": 67,
-   "existing_publish": 309,
-   "new_review_hidden": 223,
-   "existing_review": 96,
-   "country_corrected": 24,
-   "region_corrected": 15
-  },
-  "notes": [
-   "catalogue built: {'generated_at': '2026-12-08T00:38:22Z', 'count': 1577, 'with_hero': 1277, 'hero_qc_pass': 1032, 'deep_profiles': 994, 'movie_ready': 344, 'with_albums': 107, 'with_images': 718, 'with_tutorials': 392, 'content_ready': 1346, 'new_from_pipeline': 685, 'retired': 122, 'counters': {'retired_by_audit': 122, 'new_rejected_hidden': 385, 'new_publish': 685, 'existing_research_rejected': 67, 'existing_reject': 67, 'existing_publish': 309, 'new_review_hidden': 223, 'existing_review': 96, 'country_corrected': 24, 'region_corrected': 15}, 'pipeline': 'v3.3', 'research_gates': {'unreviewed': 420, 'publish': 994, 'review': 96, 'reject': 67}}"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
   "stage": "teaching",
   "started": "2026-12-08T00:38:23Z",
   "finished": "2026-12-08T00:47:42Z",
@@ -10419,6 +10325,159 @@
    "shield_dances_that_answer_the_whole_scene": 0,
    "shield_long_lead_items_not_begun": 6,
    "shield_ties_that_can_be_judged_today": 132,
+   "grew_by": 15
+  },
+  "notes": [
+   "weakest links: C1 (7 parts of the launch rest on it); B1 (6 parts of the launch rest on it); E3 (6 parts of the launch rest on it)",
+   "weakest domains: B The mentor's body (18 of 19 lines do not work); E The mentor's eyes and ears (13 of 14 lines do not work); K Community (19 of 22 lines do not work)"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "witness",
+  "started": "2026-12-17T08:34:46Z",
+  "finished": "2026-12-17T08:42:07Z",
+  "counters": {
+   "sources_that_did_not_come": 0,
+   "works_of_scholarship_read_against": 0,
+   "dances_the_index_of_scholarship_did_not_answer_for": 12,
+   "verdict_read": 12,
+   "false_statement_made_by_changing_a_year": 11,
+   "tonight_offered": 61,
+   "tonight_names_nothing": 0,
+   "tonight_from_its_own_source": 10,
+   "tonight_not_in_the_source": 3,
+   "tonight_reached_the_second_reader": 57,
+   "tonight_same": 18,
+   "tonight_otherwise": 1,
+   "tonight_part": 15,
+   "tonight_no": 4,
+   "tonight_the_two_differed": 3,
+   "tonight_not_judged": 0,
+   "tonight_in_the_same_words": 0,
+   "false_statement_taken_from_another_dance": 1,
+   "dances_read_so_far": 12,
+   "statements_read_so_far": 75,
+   "stated_too_by_a_source_of_another_kind_so_far": 2,
+   "stated_too_in_the_same_words_by_another_kind_so_far": 0,
+   "stated_too_only_by_the_same_encyclopedia_so_far": 11,
+   "a_source_states_otherwise_so_far": 1,
+   "readings_thrown_away_by_a_control_so_far": 0,
+   "dances_read_against_a_work_of_scholarship_so_far": 0,
+   "dances_waiting_to_be_read": 781,
+   "llm_calls": 29,
+   "llm_failures": 6,
+   "llm_requests": 22,
+   "llm_unanswered": 0
+  },
+  "notes": [
+   "dances whose statements wait to be read against their other sources: 793; taken now: 12",
+   "model trouble: waited_seconds 270, overloaded 5, model_gone 1"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "crossref",
+  "started": "2026-12-17T08:42:07Z",
+  "finished": "2026-12-17T08:42:08Z",
+  "counters": {
+   "dances_whose_teachers_count_aloud": 410,
+   "counted_and_held_by_two_teachers": 114,
+   "counted_by_one_teacher_waiting_for_a_second": 273,
+   "counted_and_the_teachers_do_not_agree": 23,
+   "counted_held_with_a_teacher_who_says_otherwise": 10,
+   "dances_with_a_tempo_from_the_research_or_a_measure": 270,
+   "tempo_held_by_two_witnesses": 23,
+   "tempo_with_one_witness_waiting_for_a_second": 227,
+   "tempo_where_the_measure_says_otherwise": 20,
+   "tempo_where_the_research_span_is_too_wide_to_test": 28,
+   "statements_the_profiles_make_in_words": 8371,
+   "statements_held_by_a_second_source_of_another_kind": 2,
+   "statements_another_kind_of_source_says_in_the_same_words": 0,
+   "statements_the_same_encyclopedia_says_too_in_another_language": 11,
+   "statements_a_source_says_otherwise": 1,
+   "statements_on_one_source": 8358,
+   "dances_read_for_a_second_witness": 12,
+   "dances_waiting_to_be_read_for_one": 781,
+   "dances_researched_from_one_text": 465,
+   "file_rewritten": 1
+  },
+  "notes": [],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "returns",
+  "started": "2026-12-17T08:42:08Z",
+  "finished": "2026-12-17T08:42:08Z",
+  "counters": {
+   "stages_read": 17,
+   "stages_that_gave_little": 14
+  },
+  "notes": [
+   "canon: a song is held for 57 of 818 dances asked; for 643 the music has another name or none in the catalogue",
+   "choices: of 64 choices a mentor can put before a person, 54 have a ready dance with a moment of a lesson to show, 53 one in which the dance is danced, and 10 have nothing to show; 55 of 161 places have a ready dance; of 202 ready dances 77 hold the dance danced; the mentor can move, sing and play nothing itself; no moment was looked at for whether it shows the thing chosen; which choice is shown first is not known (0 of 5 subjects of study read)",
+   "craft: of 29 talks of movement directors found, 5 are read to the end (196 of 463 minutes); 79 things said about how movement is taught are kept; of the 10 talks of the person the owner named, 5 are read to the end; her interviews in writing and her podcasts outside the video platform are read by nothing",
+   "crossref: the count is held by two teachers for 114 dances; for 273 one teacher counts and no second was found; of 8371 statements the profiles make in words, 2 are held by a second source of another kind in its own words, 0 more are said by another kind of source in the same words (one copied the other), 11 by the same encyclopedia in another language, a source says otherwise for 1; 465 dances were researched from one text",
+   "episodes: 8 of 1266 episode packs are complete",
+   "for_whom: of 72 lessons made for a kind of person, 147 of 1081 minutes are read; 27 things done for such learners are kept; tonight: 23 questions, 30 statements reached the second model, 1 of them said to any class; before it 0 gave no fact about the learners as their reason and 0 only repeated the title; 0 readings thrown out by a control",
+   "free_music: 620 free recordings gathered for 173 dances; 0 read; 0 offered to a learner",
+   "hero_qc: 276 listed dances have no film; 137 of them were looked for under the newest search; the videos left out, by reason: its title and description do not name the dance 3923, a music video, a song or a film 360, fewer than 5 likes 116, few likes or no comments, and its title does not name the dance 97",
+   "moves: of 2516 steps teachers named, 2100 carry a name no other lesson uses; 94 words are shared by five dances",
+   "pedagogy: 221 lessons found wait to be watched; last night 99 were watched and 28 of them were not lessons; the steps question gave counted steps for 3 of 23 dances asked (15 teachers do not count aloud, 5 times the two readers differed); of 910 lessons watched whose reader named the language, 554 are taught in English; 45 languages are named in all (after English: spanish 110, indonesian 50, portuguese 18)",
+   "research: of 216 new candidates the writer researched in 7 days, 54 were published; 83 were not dances and 74 were second pages of listed dances; 0 candidates are queued; 139 listed dances were never researched",
+   "teaching: of 144 subjects of study, 103 stand on findings found in their sources; of the 32 about the person, 8; 23 have a record on which nothing stood; last night 3 were read and stood and 0 did not stand; 8 were left unread because an index of papers did not answer",
+   "tempo: a tempo is measured for 147 of 667 recordings found",
+   "witness: 12 dances are read against the other sources gathered for them and 781 wait; of 75 statements read, a source of another kind states 2 too in its own words and 0 in the same words, only the same encyclopedia in another language 11, and a source states 1 otherwise; 0 readings were thrown away by a control; 0 dances were read against a work of scholarship; tonight: 22 questions, 0 works of scholarship, the index of scholarship did not answer for 12 dances"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "checklist",
+  "started": "2026-12-17T08:42:08Z",
+  "finished": "2026-12-17T08:42:08Z",
+  "counters": {
+   "page_read_in_full_characters": 68540,
+   "lines": 1206,
+   "written_by_hand": 524,
+   "proposed_by_the_machine": 0,
+   "moved_in_7_days_better": 50,
+   "moved_in_7_days_worse": 12,
+   "moved_in_7_days_new": 262,
+   "moved_in_7_days_gone": 14,
+   "do_not_work": 704,
+   "work_in_part": 402,
+   "work": 100,
+   "questions_nobody_has_answered": 520,
+   "ties_declared": 985,
+   "ties_that_hold": 12,
+   "ties_that_do_not_fit": 37,
+   "ties_open": 936,
+   "never_gone_over_by_a_session": 751,
+   "still_one_line": 338,
+   "not_reached_from_the_launch": 0,
+   "documents_never_read_for_the_list": 19,
+   "not_on_the_list": 0,
+   "bound_to_something_that_is_gone": 0,
+   "forecasts_due": 0,
+   "faults_of_the_source": 0,
+   "shield_weakest_links": 177,
+   "shield_said_and_every_line_at_nothing": 46,
+   "shield_oldest_said_at_nothing_days": 36,
+   "shield_messages_of_the_chat": 69,
+   "shield_messages_carried_by_no_entry": 0,
+   "shield_messages_compared_long_ago": 0,
+   "shield_asked_of_the_owner_and_open": 5,
+   "shield_decisions_of_his_never_put_to_him": 4,
+   "shield_weak_domains_the_night_feeds_nothing_in": 2,
+   "shield_states_on_the_word_of_a_session": 98,
+   "shield_launch_lines_with_no_measure_of_good_enough": 16,
+   "shield_dances_that_answer_the_whole_scene": 0,
+   "shield_long_lead_items_not_begun": 6,
+   "shield_ties_that_can_be_judged_today": 134,
    "grew_by": 15
   },
   "notes": [

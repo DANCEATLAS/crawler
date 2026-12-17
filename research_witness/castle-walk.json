@@ -1,8 +1,8 @@
 {
  "slug": "castle-walk",
- "version": 1,
+ "version": 2,
  "fingerprint": "c8e751e7ce47ead0",
- "asked_at": "2026-12-17T08:21:29Z",
+ "asked_at": "2026-12-17T08:41:38Z",
  "human_verified": false,
  "read_against": [
   {
@@ -19,10 +19,11 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "no sentence that stands was offered for any statement"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
  "statements": [
   {
@@ -63,10 +64,39 @@
   }
  ],
  "tally": {
-  "offered": 2,
+  "offered": 4,
   "names_nothing": 0,
   "from_its_own_source": 0,
-  "not_in_the_source": 2
+  "not_in_the_source": 2,
+  "reached_the_second_reader": 3,
+  "same": 0,
+  "otherwise": 0,
+  "part": 0,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "verdict": "read"
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://archive.org/details/danceman161",
+   "quote": "Originated and made famous by Mr. and Mrs. Vernon Castle, the Castle Walk has become immensely popular through its introduction into the Tango.",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 3,
+   "source": "https://archive.org/details/danceman161",
+   "quote": "In this figure the man continually goes forward and the lady backward.",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 4,
+   "source": "https://archive.org/details/danceman161",
+   "quote": "The man starts forward with his left foot and the lady backward with her right, simply walking, but keeping on the toes, one count of the music to each step.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": false
 }

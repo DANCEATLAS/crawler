@@ -1,8 +1,8 @@
 {
  "slug": "candombe",
- "version": 1,
+ "version": 2,
  "fingerprint": "e235271177887b82",
- "asked_at": "2026-12-17T08:21:01Z",
+ "asked_at": "2026-12-17T08:40:29Z",
  "human_verified": false,
  "read_against": [
   {
@@ -55,6 +55,12 @@
      "kind": "encyclopedia",
      "the_same_encyclopedia": true,
      "quote": "Le candombe est inscrit en 2009 par l'Unesco sur la liste représentative du patrimoine culturel immatériel de l’humanité."
+    },
+    {
+     "source": "https://pt.wikipedia.org/wiki/Candombe",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "O candombe foi integrado pela UNESCO na lista representativa do Patrimônio Cultural Imaterial da Humanidade em 2009."
     }
    ],
    "said_otherwise": []
@@ -62,39 +68,13 @@
   {
    "text": "Uruguayan candombe uses chico, repique, and piano drums.",
    "stands_on": "https://en.wikipedia.org/wiki/Candombe",
-   "said_too": [
-    {
-     "source": "https://fr.wikipedia.org/wiki/Candombe",
-     "kind": "encyclopedia",
-     "the_same_encyclopedia": true,
-     "quote": "Les trois sortes de tamborilles sont le chico (le plus aigu), le repique (registre medium) et le piano (grave)."
-    },
-    {
-     "source": "https://pt.wikipedia.org/wiki/Candombe",
-     "kind": "encyclopedia",
-     "the_same_encyclopedia": true,
-     "quote": "O candombe, na atualidade, é executado por três tipos distintos de tambores - tambor piano, tambor chico e tambor repique -, que são denominados, em conjunto, como cuerda."
-    }
-   ],
+   "said_too": [],
    "said_otherwise": []
   },
   {
    "text": "Played during February carnival in Montevideo at llamadas.",
    "stands_on": "https://en.wikipedia.org/wiki/Candombe",
-   "said_too": [
-    {
-     "source": "https://es.wikipedia.org/wiki/Candombe",
-     "kind": "encyclopedia",
-     "the_same_encyclopedia": true,
-     "quote": "Si bien el candombe se toca todo el año por las barriadas montevideanas, en febrero se realiza en los barrios Sur y Palermo de Montevideo el desfile de llamadas"
-    },
-    {
-     "source": "https://de.wikipedia.org/wiki/Candombe",
-     "kind": "encyclopedia",
-     "the_same_encyclopedia": true,
-     "quote": "Am ersten Wochenende im Februar finden die traditionellen „llamadas“, im Rahmen des Karnevals, statt."
-    }
-   ],
+   "said_too": [],
    "said_otherwise": []
   },
   {
@@ -125,14 +105,7 @@
   {
    "text": "Found in several Argentine cities.",
    "stands_on": "https://pt.wikipedia.org/wiki/Candombe",
-   "said_too": [
-    {
-     "source": "https://es.wikipedia.org/wiki/Candombe",
-     "kind": "encyclopedia",
-     "the_same_encyclopedia": true,
-     "quote": "El candombe proveniente de tiempos del virreinato, puede encontrarse en Argentina en ciudades como las de Buenos Aires, La Plata, Santa Fe, Paraná, Chaco y Corrientes, entre otras."
-    }
-   ],
+   "said_too": [],
    "said_otherwise": []
   },
   {
@@ -143,17 +116,51 @@
   }
  ],
  "tally": {
-  "offered": 13,
+  "offered": 14,
   "names_nothing": 0,
-  "from_its_own_source": 3,
+  "from_its_own_source": 4,
   "not_in_the_source": 0,
   "reached_the_second_reader": 11,
-  "same": 8,
+  "same": 4,
   "otherwise": 0,
-  "part": 2,
+  "part": 5,
   "no": 0,
   "the_two_differed": 0,
-  "not_judged": 0
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "verdict": "read"
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Candombe",
+   "quote": "Les trois sortes de tamborilles sont le chico (le plus aigu), le repique (registre medium) et le piano (grave).",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://pt.wikipedia.org/wiki/Candombe",
+   "quote": "O candombe, na atualidade, é executado por três tipos distintos de tambores - tambor piano, tambor chico e tambor repique -, que são denominados, em conjunto, como cuerda.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://de.wikipedia.org/wiki/Candombe",
+   "quote": "Am ersten Wochenende im Februar finden die traditionellen „llamadas“, im Rahmen des Karnevals, statt.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://ich.unesco.org/en/RL/00182",
+   "quote": "Every Sunday and on many holidays, the ''llamadas'' ''de'' ''tambores'' ''de'' ''candombe'' or candombe drum calls enliven the Sur, Palermo and Cordón districts in southern Montevideo, Uruguay, home to a population of African descent.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://es.wikipedia.org/wiki/Candombe",
+   "quote": "Existen manifestaciones propias de candombe, desarrolladas desde la época del virreinato hasta ahora, en Uruguay, Paraguay, Argentina y Brasil",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": false
 }

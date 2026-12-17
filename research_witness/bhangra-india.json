@@ -1,8 +1,8 @@
 {
  "slug": "bhangra-india",
- "version": 1,
+ "version": 2,
  "fingerprint": "04e52e1c16996431",
- "asked_at": "2026-12-17T08:18:53Z",
+ "asked_at": "2026-12-17T08:36:12Z",
  "human_verified": false,
  "read_against": [
   {
@@ -30,14 +30,7 @@
    "text": "Bhangra is associated with the vernal Vaisakhi festival during harvest season.",
    "stands_on": "https://en.wikipedia.org/wiki/Bhangra_(dance)",
    "said_too": [],
-   "said_otherwise": [
-    {
-     "source": "https://archive.org/details/celebrationoflif0000pani",
-     "kind": "book",
-     "the_same_encyclopedia": false,
-     "quote": "After the wheat seeds are sown the Bhangra is performed in the full moon night."
-    }
-   ]
+   "said_otherwise": []
   },
   {
    "text": "Traditional bhangra originates from the historical Sialkot District and neighboring areas.",
@@ -77,17 +70,33 @@
   }
  ],
  "tally": {
-  "offered": 4,
+  "offered": 2,
   "names_nothing": 0,
   "from_its_own_source": 0,
   "not_in_the_source": 0,
-  "reached_the_second_reader": 5,
+  "reached_the_second_reader": 3,
   "same": 0,
-  "otherwise": 1,
-  "part": 2,
+  "otherwise": 0,
+  "part": 1,
   "no": 1,
   "the_two_differed": 0,
-  "not_judged": 0
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "verdict": "read"
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://archive.org/details/celebrationoflif0000pani",
+   "quote": "After the wheat seeds are sown the Bhangra is performed in the full moon night.",
+   "why": "no"
+  },
+  {
+   "statement": 3,
+   "source": "https://archive.org/details/celebrationoflif0000pani",
+   "quote": "Hearing the drum beats dancers come and gather in the open place.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": false
 }

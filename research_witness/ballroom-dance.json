@@ -1,8 +1,8 @@
 {
  "slug": "ballroom-dance",
- "version": 1,
+ "version": 2,
  "fingerprint": "86ff953bc39b1d05",
- "asked_at": "2026-12-17T08:18:47Z",
+ "asked_at": "2026-12-17T08:35:57Z",
  "human_verified": false,
  "read_against": [
   {
@@ -59,14 +59,7 @@
   {
    "text": "Ballroom dance is a set of partner dances enjoyed socially and competitively worldwide.",
    "stands_on": "https://en.wikipedia.org/wiki/Ballroom_dance",
-   "said_too": [
-    {
-     "source": "https://es.wikipedia.org/wiki/Baile_de_salón",
-     "kind": "encyclopedia",
-     "the_same_encyclopedia": true,
-     "quote": "Los bailes de salón (en inglés: ballroom dance) son un conjunto de bailes de pareja, que se disfrutan social y competitivamente en todo el mundo."
-    }
-   ],
+   "said_too": [],
    "said_otherwise": []
   },
   {
@@ -78,14 +71,7 @@
   {
    "text": "In 1650, the minuet originated as a peasant dance of Poitou and was introduced into Paris.",
    "stands_on": "https://es.wikipedia.org/wiki/Baile_de_salón",
-   "said_too": [
-    {
-     "source": "https://en.wikipedia.org/wiki/Ballroom_dance",
-     "kind": "encyclopedia",
-     "the_same_encyclopedia": true,
-     "quote": "In 1650, the Minuet, originally a peasant dance of Poitou, was introduced into Paris and set to music by Jean-Baptiste Lully and danced by the King Louis XIV in public."
-    }
-   ],
+   "said_too": [],
    "said_otherwise": []
   },
   {
@@ -114,17 +100,33 @@
   }
  ],
  "tally": {
-  "offered": 8,
+  "offered": 3,
   "names_nothing": 0,
-  "from_its_own_source": 4,
-  "not_in_the_source": 1,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
   "reached_the_second_reader": 4,
-  "same": 2,
+  "same": 0,
   "otherwise": 0,
   "part": 0,
   "no": 0,
-  "the_two_differed": 0,
-  "not_judged": 0
+  "the_two_differed": 2,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "verdict": "read"
+ "refused": [
+  {
+   "statement": 2,
+   "source": "https://en.wikipedia.org/wiki/Ballroom_dance",
+   "quote": "In 1650, the Minuet, originally a peasant dance of Poitou, was introduced into Paris and set to music by Jean-Baptiste Lully and danced by the King Louis XIV in public.",
+   "why": "the two readers differed"
+  },
+  {
+   "statement": 5,
+   "source": "https://en.wikipedia.org/wiki/Ballroom_dance",
+   "quote": "Here Vernon and Irene Castle were important, and so was a generation of English dancers in the 1920s, including Josephine Bradley and Victor Silvester. These professionals analysed, codified, published, and taught a number of standard dance",
+   "why": "the two readers differed"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": false
 }

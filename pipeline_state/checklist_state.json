@@ -52,7 +52,7 @@
    "lines": 1206,
    "by_hand": 524,
    "by_the_machine": 0,
-   "questions": 513,
+   "questions": 520,
    "questions_by_the_machine": 47,
    "ties": 985,
    "hold": 12,
@@ -540,11 +540,11 @@
   "T.drill.words_on_the_count": "nothing",
   "T.drill.cross_checked": "nothing",
   "X1.1": "nothing",
-  "X1.2": "paper",
+  "X1.2": "partial",
   "X1.3": "nothing",
   "X1.4": "kept",
-  "X1.5": "nothing",
-  "X1.6": "nothing",
+  "X1.5": "partial",
+  "X1.6": "paper",
   "W.drill.where_it_belongs": "nightly",
   "W.drill.on_the_map": "partial",
   "W.drill.three_pictures": "partial",
@@ -686,7 +686,7 @@
   "A11.4": "unknown",
   "A11.5": "nothing",
   "A11.6": "unknown",
-  "A11.7": "unknown",
+  "A11.7": "paper",
   "A11.8": "unknown",
   "A11.9": "unknown",
   "A11.10": "unknown",
@@ -3747,6 +3747,34 @@
    "how": "new",
    "to": "gap",
    "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "X1.2",
+   "how": "better",
+   "from": "paper",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "X1.5",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "X1.6",
+   "how": "better",
+   "from": "nothing",
+   "to": "paper"
+  },
+  {
+   "day": "2026-12-17",
+   "id": "A11.7",
+   "how": "better",
+   "from": "unknown",
+   "to": "paper"
   }
  ]
 }

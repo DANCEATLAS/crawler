@@ -1,8 +1,8 @@
 {
  "slug": "big-apple",
- "version": 1,
+ "version": 2,
  "fingerprint": "748ac598e2fb59d0",
- "asked_at": "2026-12-17T08:19:02Z",
+ "asked_at": "2026-12-17T08:36:18Z",
  "human_verified": false,
  "read_against": [
   {
@@ -19,11 +19,10 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "not stated by any source"
+  "came_out": "no sentence that stands was offered for any statement"
  },
  "readers": [
-  "gemini-3.1-flash-lite",
-  "gemini-3.5-flash-lite"
+  "gemini-3.1-flash-lite"
  ],
  "statements": [
   {
@@ -58,17 +57,19 @@
   }
  ],
  "tally": {
-  "offered": 3,
+  "offered": 2,
   "names_nothing": 0,
   "from_its_own_source": 1,
-  "not_in_the_source": 0,
-  "reached_the_second_reader": 3,
-  "same": 0,
-  "otherwise": 0,
-  "part": 1,
-  "no": 1,
-  "the_two_differed": 0,
-  "not_judged": 0
+  "not_in_the_source": 1
  },
- "verdict": "read"
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://archive.org/details/GAT_1937111601",
+   "quote": "The Big Apple got its name from a negro night club—the Big Apple Club-set up in Columbia, S.C., in an abandoned synagogue, which was known as the House of Peace. The dance itself was a negro invention passed on to a crowd of college youngst",
+   "why": "not in the source word for word"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": false
 }

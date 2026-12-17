@@ -59,7 +59,7 @@ The product, as the owner defined it on 13 December: the best teacher, with the 
 | part | state | lines it rests on | work | in part | do not |
 |---|---|---|---|---|---|
 | **L0.1** The best teacher | partial | 261 | 8 | 173 | 80 |
-| **L0.2** The widest knowledge | partial | 232 | 21 | 79 | 132 |
+| **L0.2** The widest knowledge | partial | 232 | 21 | 81 | 130 |
 | **L0.3** Its behaviour fitted to each person | nothing | 104 | 4 | 29 | 71 |
 | **L0.4** People want to keep using it | nothing | 58 | 2 | 8 | 48 |
 
@@ -71,13 +71,17 @@ The weakest links: the lines where nothing exists that the most of the launch re
 - **C5** The rights in a choreography (6 parts of the launch rest on it)
 - **X1.1** Every statement a profile makes in words is held by a second source of another kind: on 17 December each of 8,371 stood on one source, 6,781 of them on the encyclopedia in English (6 parts of the launch rest on it)
 - **X1.3** A second source is found for the dances researched from one text: 465 published dances have nothing to be read against (6 parts of the launch rest on it)
-- **X1.5** Whether two sources depend on each other is known: a book the encyclopedia drew on, or one that drew on it, is one witness (6 parts of the launch rest on it)
-- **X1.6** Every bit that speaks of a dance is gathered from every open place, however small, and kept as a witness to be cross-referenced: a big picture built from crumbs (the owner, 17 December, 15:10) (6 parts of the launch rest on it)
 - **R1** The feed: BDF shows and offers without being asked; moving between styles costs no effort (5 parts of the launch rest on it)
+- **V3** The universal map: each step written as part of the body, action, direction, timing, effort (5 parts of the launch rest on it)
+- **P2** The conversation that finds what fits without questioning the person: showing, not asking (5 parts of the launch rest on it)
 
 ## What moved in the last seven days
 
-better: 46, worse: 12, new: 262, gone: 14
+better: 50, worse: 12, new: 262, gone: 14
+- better: **A11.7** from unknown to paper (2026-12-17)
+- better: **X1.6** from nothing to paper (2026-12-17)
+- better: **X1.5** from nothing to partial (2026-12-17)
+- better: **X1.2** from paper to partial (2026-12-17)
 - better: **T.topic.a_figure_that_stays_with_a_person_for_months** from nothing to partial (2026-12-17)
 - better: **T.topic.taking_turns_with_a_machine** from nothing to partial (2026-12-17)
 - better: **T.topic.rapport_with_a_figure_on_a_screen** from nothing to partial (2026-12-17)
@@ -94,21 +98,18 @@ better: 46, worse: 12, new: 262, gone: 14
 - better: **F.watch.children_and_devices** from nothing to partial (2026-12-17)
 - better: **F8.1.4** from unknown to paper (2026-12-17)
 - better: **X.chair.wheelchair_dancer** from nothing to partial (2026-12-16)
-- worse: **N.stage.teaching** from nightly to partial (2026-12-16)
-- better: **N.stage.health** from partial to nightly (2026-12-16)
-- better: **X.chair.older_beginner** from nothing to partial (2026-12-16)
-- better: **F.watch.makers_of_music** from nothing to partial (2026-12-16)
 
 ## What waits for a session
 
 - Lines the machine proposed and a second model confirmed, to be adopted or thrown out by a session: 0.
 - Candidates of the red team waiting for a judgement: 26.
-- Lines never gone over by a session: 752.
+- Lines never gone over by a session: 751.
 - What only the owner can decide, and is not decided:
   - **Q3** How many dances must stand ready at the launch: all that may be taught, or a first set that is whole? (never put to him)
   - **Q4** In which countries first? (never put to him)
   - **Q5** Is anything done in public before the gate opens? (never put to him)
   - **Q6** When the learner is a child of five, who wears the device: is the learner then the adult who leads the children? (never put to him)
+  - **Q7** May a free account be opened at the open index of scholarship, for a key that lets the night ask it about every dance? (put to him on 2026-12-17, no answer)
 
 ## Every line kept by hand (524), by domain
 
@@ -416,13 +417,13 @@ better: 46, worse: 12, new: 262, gone: 14
 - [ ] **R8** Progress that means something to the person
 - [ ] **R9** Being reminded, without being nagged
 
-### X. Truth (63 lines: 5 work, 26 in part, 32 do not)
+### X. Truth (63 lines: 5 work, 28 in part, 30 do not)
 - [~] **X1** Nothing is put before a person on one witness (rule 12)
   - [ ] **X1.1** Every statement a profile makes in words is held by a second source of another kind: on 17 December each of 8,371 stood on one source, 6,781 of them on the encyclopedia in English
-  - [ ] **X1.2** The statements are read against the other sources gathered for their dance: a sentence copied and found word for word, a second model's judgement, a false statement in every reading (pipeline/witness.py)
+  - [~] **X1.2** The statements are read against the other sources gathered for their dance: a sentence copied and found word for word, a second model's judgement, a false statement in every reading (pipeline/witness.py)
   - [ ] **X1.3** A second source is found for the dances researched from one text: 465 published dances have nothing to be read against
   - [x] **X1.4** The encyclopedia in another language is the same encyclopedia: that it says the same is counted on its own and holds nothing
-  - [ ] **X1.5** Whether two sources depend on each other is known: a book the encyclopedia drew on, or one that drew on it, is one witness
+  - [~] **X1.5** Whether two sources depend on each other is known: a book the encyclopedia drew on, or one that drew on it, is one witness
   - [ ] **X1.6** Every bit that speaks of a dance is gathered from every open place, however small, and kept as a witness to be cross-referenced: a big picture built from crumbs (the owner, 17 December, 15:10)
 - [ ] **X10** This list itself: that it grows, that every line is gone over, that it does not flatter
   - [~] **X10.1** The list's own first run was read by eye (13 December, atlas_daily 106): what it calls 'works' is 73 lines the machine makes every night and 27 rules kept on trust; no line is 'proven'
@@ -688,4 +689,4 @@ Each is bound to a thing the machine makes or keeps (a stage of the night, a sub
 - `watch`: 14 lines: 0 work, 5 in part, 9 do not
 - `workflow`: 13 lines: 0 work, 0 in part, 13 do not
 
-_This page is 68401 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._
+_This page is 68368 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._
