@@ -1,4 +1,4 @@
-"""Cross-reference: the first two statements that are compared by rule (7 December 2026; LEDGER rule 12).
+"""Cross-reference: the statements that are compared by rule (7 December 2026; LEDGER rule 12).
 
 The owner: "crossreferencing is prob the most important rule". Nothing is put before a person on one witness. For many
 dances the library already holds the same thing said by sources that do not depend on each other, and nothing compared
@@ -9,12 +9,17 @@ them. This stage compares them and writes, for each statement, who holds it and 
             does not. It is what teachers say, not the meter: samba teachers count three steps over two beats.
   tempo     How fast its music is. Witnesses of two kinds: the tempo the dance's research gives (words, taken from
             written sources) and the measured tempo of each recording offered for the dance (a measure of the sound).
+  said      (17 December 2026) What the dance's profile states in words: where it comes from, who dances it, when.
+            Each statement stands on one source. `pipeline/witness.py` reads it against the other sources gathered for
+            the dance and writes down which of them state the same and which state it otherwise, each with its
+            sentence. The rule is applied here. A witness is a source of another kind than the statement's own: the
+            heritage register, a book, a site, against the encyclopedia. The encyclopedia in another language is the
+            same encyclopedia; that it says the same is counted on its own and holds nothing.
 
 A statement is held when at least two witnesses agree and they outnumber those who say otherwise. The dissent stays in
 the record, by name. A dance with one witness is counted as waiting for a second; nothing is concluded about it.
 
-What this is not: the machine for statements made in words (what goes wrong, where a dance comes from, which music it
-is danced to). Those need a reader, and two readers of one source check a reading; they are not two witnesses
+What this is not: a reader. Two readers of one source check a reading; they are not two witnesses
 (`VULNERABILITIES.md` C1). No model is asked here and no service: everything compared is already in the repository.
 """
 import collections
@@ -105,17 +110,47 @@ def tempo(text, meter, measured):
     return dict(out, measured=sorted(round(r["bpm"], 1) for r in measured), held_by=held_by, against=people(other), held=held_by >= 2 and held_by > people(other), say_otherwise=other[:4])
 
 
-def compute(studies, names, profiles, music, tempos):
+def said(cl, sources, reading, fp):
+    """What a dance's profile states in words, with its second witnesses. cl: witness.claims(record); sources:
+    witness.listed(record); reading: the dance's entry written by pipeline/witness.py, or None; fp: the fingerprint of
+    the record as it stands (a reading of older statements is not used)."""
+    from . import witness as W
+    out = {"statements": len(cl), "held": 0, "the_same_encyclopedia_says_it_too": 0, "a_source_says_otherwise": 0, "on_one_source": len(cl)}
+    if not (isinstance(reading, dict) and reading.get("version") == W.VERSION and reading.get("verdict") == "read" and reading.get("fingerprint") == fp):
+        out["waits"] = "to be read against the other sources gathered for it" if W.readable(cl, sources) else "nothing was gathered to read it against: it was researched from one text"
+        return out
+    cut = lambda ws: [{"source": w.get("source"), "kind": w.get("kind"), "quote": str(w.get("quote") or "")[:240]} for w in ws]
+    found = []
+    for s in reading.get("statements") or []:
+        too = [w for w in s.get("said_too") or [] if isinstance(w, dict)]
+        other, same = [w for w in too if not w.get("the_same_encyclopedia")], [w for w in too if w.get("the_same_encyclopedia")]
+        against = [w for w in s.get("said_otherwise") or [] if isinstance(w, dict)]
+        held = bool(other) and 1 + len(other) > len(against)         # its own source and those of another kind, against all who say otherwise
+        out["held"] += 1 if held else 0
+        out["the_same_encyclopedia_says_it_too"] += 1 if (same and not held) else 0
+        out["a_source_says_otherwise"] += 1 if against else 0
+        if too or against:
+            found.append({"says": s.get("text"), "stands_on": W.kind(s.get("stands_on")), "held": held, "witnesses": cut(other),
+                          "the_same_encyclopedia_says_it_too": cut(same), "say_otherwise": cut(against)})
+    out["on_one_source"] = len(cl) - out["held"] - out["the_same_encyclopedia_says_it_too"]
+    out.update(read_on=str(reading.get("asked_at") or "")[:10], found=found)
+    return out
+
+
+def compute(studies, names, profiles, music, tempos, stated=None):
     """studies: moves.read_studies(); names: {slug: name}; profiles: {slug: the research's music profile};
-    music: music_results.json; tempos: music_tempo.json."""
+    music: music_results.json; tempos: music_tempo.json; stated: {slug: said(...)} for every published dance."""
+    stated = stated or {}
     lessons = {}
     for slug, vid, channel, ex in studies:
         scheme = str(ex.get("counting_scheme") or "").strip()
         if scheme and scheme.lower() not in ("null", "none", "n/a"):
             lessons.setdefault(slug, []).append((channel, vid, scheme))
     dances = {}
-    for slug in sorted(set(lessons) | {s for s in profiles if s in names}):
+    for slug in sorted(set(lessons) | {s for s in profiles if s in names} | {s for s in stated if s in names}):
         entry = {}
+        if stated.get(slug):
+            entry["said"] = stated[slug]
         c = counted(lessons.get(slug) or [])
         if c:
             entry["counted"] = c
@@ -141,8 +176,17 @@ def compute(studies, names, profiles, music, tempos):
               "tempo_with_one_witness_waiting_for_a_second": has("tempo", lambda t: not t["held"] and not t["against"]),
               "tempo_where_the_measure_says_otherwise": has("tempo", lambda t: not t["held"] and t["against"]),
               "tempo_where_the_research_span_is_too_wide_to_test": has("tempo", lambda t: bool(t.get("too_wide_for_a_measure_to_test")))}
+    words = [d["said"] for d in dances.values() if "said" in d]
+    counts.update({"statements_the_profiles_make_in_words": sum(w["statements"] for w in words),
+                   "statements_held_by_a_second_source_of_another_kind": sum(w["held"] for w in words),
+                   "statements_the_same_encyclopedia_says_too_in_another_language": sum(w["the_same_encyclopedia_says_it_too"] for w in words),
+                   "statements_a_source_says_otherwise": sum(w["a_source_says_otherwise"] for w in words),
+                   "statements_on_one_source": sum(w["on_one_source"] for w in words),
+                   "dances_read_for_a_second_witness": sum(1 for w in words if "read_on" in w),
+                   "dances_waiting_to_be_read_for_one": sum(1 for w in words if str(w.get("waits") or "").startswith("to be read")),
+                   "dances_researched_from_one_text": sum(1 for w in words if str(w.get("waits") or "").startswith("nothing was gathered"))})
     return {"contract": CONTRACT,
-            "what_this_is": "For each dance, statements compared across witnesses that do not depend on each other, by rule. counted: how teachers of different channels count the dance aloud (what they say, not the meter). tempo: how fast its music is, by the dance's research and by the measured tempo of recordings offered for it. held is true when at least two witnesses agree and outnumber those who say otherwise; say_otherwise names the dissent. One witness is not a conclusion.",
+            "what_this_is": "For each dance, statements compared across witnesses that do not depend on each other, by rule. counted: how teachers of different channels count the dance aloud (what they say, not the meter). said: what its profile states in words, each statement with the sources of another kind that state the same and those that state it otherwise, as two models read them (pipeline/witness.py); the encyclopedia in another language is counted on its own and holds nothing. tempo: how fast its music is, by the dance's research and by the measured tempo of recordings offered for it. held is true when at least two witnesses agree and outnumber those who say otherwise; say_otherwise names the dissent. One witness is not a conclusion.",
             "counts": counts, "dances": dances}
 
 
@@ -154,13 +198,19 @@ def run(root="."):
     rep = Report("crossref")
     docs = load_docs(root)
     may = {s for s, d in docs.items() if d.get("state") not in WITHHELD and not (d.get("card") or {}).get("_is_sacred")}
-    profiles = {}
-    for slug in may:
-        mp = (((jload(os.path.join(RESULTS_DIR, slug + ".json"), {}) or {}).get("profile") or {}).get("music_profile") or {})
-        if isinstance(mp, dict) and mp:
+    from . import witness as W
+    profiles, stated = {}, {}
+    published = {s for s, d in docs.items() if d.get("state") != "not_published"}     # a dance whose teaching is withheld still has its story told: its statements count
+    for slug in sorted(may | published):
+        rec = jload(os.path.join(root, RESULTS_DIR, slug + ".json"), {}) or {}
+        mp = (rec.get("profile") or {}).get("music_profile") or {}
+        if slug in may and isinstance(mp, dict) and mp:
             profiles[slug] = mp
-    obj = compute(read_studies(root, may), {s: docs[s].get("name") or s for s in may}, profiles,
-                  jload(os.path.join(root, "music_results.json"), {}) or {}, jload(os.path.join(root, "music_tempo.json"), {}) or {})
+        cl = W.claims(rec)
+        if slug in published and cl:
+            stated[slug] = said(cl, W.listed(rec), jload(os.path.join(root, W.OUT_DIR, slug + ".json"), None), W.fingerprint(rec))
+    obj = compute(read_studies(root, may), {s: docs[s].get("name") or s for s in may | published}, profiles,
+                  jload(os.path.join(root, "music_results.json"), {}) or {}, jload(os.path.join(root, "music_tempo.json"), {}) or {}, stated)
     for k, v in obj["counts"].items():
         rep.inc(k, v)
     rep.inc("file_rewritten", 1 if save_if_changed(os.path.join(root, "public", "catalog", "crossref.json"), obj, today()) else 0)

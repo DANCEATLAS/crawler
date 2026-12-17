@@ -29,7 +29,7 @@ def _env_int(k, d):
     except Exception:
         return d
 
-DAILY = ["bootstrap", "health", "audit", "discover", "research", "qc", "hero_qc", "build", "teaching", "craft", "for_whom", "pedagogy", "footage", "pictures", "canon", "music", "free_music", "tempo", "episodes", "translate", "activation", "readiness", "door", "near", "survival", "films", "moves", "crossref", "teaching_music", "music_orders", "person", "fit", "bundle", "experience", "choices", "redteam", "returns", "watch", "checklist_work", "checklist", "sync", "report"]
+DAILY = ["bootstrap", "health", "audit", "discover", "research", "qc", "hero_qc", "build", "teaching", "craft", "for_whom", "pedagogy", "footage", "pictures", "canon", "music", "free_music", "tempo", "episodes", "translate", "activation", "readiness", "door", "near", "survival", "films", "moves", "witness", "crossref", "teaching_music", "music_orders", "person", "fit", "bundle", "experience", "choices", "redteam", "returns", "watch", "checklist_work", "checklist", "sync", "report"]
 
 
 def stages_of(stage):
@@ -119,6 +119,8 @@ def main(argv=None):
                 from . import films; results[st] = films.run(budget=_env_int("FILMS_BUDGET", 60), comments=_env_int("FILMS_COMMENTS", 250) if daily else _env_int("FILMS_COMMENTS_BACKLOG", 600))
             elif st == "moves":      # 7 December 2026: the words of movement that teachers of different dances share, and what they say, by rule from the lesson studies
                 from . import moves; results[st] = moves.run()
+            elif st == "witness":    # 17 December 2026, rule 12: what a profile states in words is read against the other sources gathered for the dance; a second model judges every copied sentence; two controls on every dance
+                from . import witness; results[st] = witness.run(budget=budget("WITNESS_BUDGET", _env_int("WITNESS_BUDGET", 40)) if daily else _env_int("WITNESS_BACKLOG", 12), only=only)
             elif st == "crossref":   # 7 December 2026, rule 12: what witnesses that do not depend on each other agree on, by rule (how teachers count; how fast the music is)
                 from . import crossref; results[st] = crossref.run()
             elif st == "teaching_music":   # 7 December 2026: the music card of each dance, what a maker of teaching music must know, point by point with its witnesses

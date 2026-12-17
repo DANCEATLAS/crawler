@@ -26,7 +26,10 @@ class ReturnsTests(TemporaryProject):
         self.save("dance_list.json", [{"slug": s, "publish": True, "has_hero": s == "waltz"} for s in ("waltz", "polka", "hora", "jig")])
         self.save("crawler_cache.json", {"polka": {"status": "blank", "tried_at": "2026-12-01"}, "hora": {"status": "blank", "rule": 2, "left_out": {"fewer than 5 likes": 3}}, "jig": {"hero_video_youtube_id": "v"}})
         self.save("tutorial_results.json", {"waltz": {"lessons": [{"youtube_id": "w%d" % i} for i in range(9)]}})
-        self.save("pedagogy/videos/w0.json", {"youtube_id": "w0", "status": "ok"})
+        self.save("pedagogy/videos/w0.json", {"youtube_id": "w0", "status": "ok", "extraction": {"language": "Spanish (Mexico)"}})
+        for n, said in enumerate(("English", "en", "es", "Indonesian and English", "unknown", "")):          # the language the reader named for each lesson it watched
+            self.save("pedagogy/videos/lang%d.json" % n, {"youtube_id": "lang%d" % n, "status": "ok", "extraction": {"language": said}})
+        self.save("pedagogy/videos/not.json", {"youtube_id": "not", "status": "not_a_lesson", "extraction": {"language": "English"}})
         self.save("pipeline_state/active_ready.json", {"profiles": {"waltz": {"state": "active_ready", "missing": []}, "polka": {"state": "building", "missing": ["footwork_counts"]},
                                                                     "hora": {"state": "building", "missing": ["footwork_counts", "hero_video"]}, "jig": {"state": "not_published", "missing": ["published"]}}})
         runs = [run_of("health"), run_of("research", llm_requests=60, screen_not_a_dance=5, screen_listed_already=2, waiting_to_be_read=9), run_of("pedagogy", video_ok=1, video_not_a_lesson=1, steps_ok=1, steps_no_counts=6, steps_differ=3, llm_requests=30),
@@ -41,6 +44,11 @@ class ReturnsTests(TemporaryProject):
         self.assertIn("of 12 new candidates the writer researched in 7 days, 1 were published; 10 were not dances and 1 were second pages of listed dances; last night two readers took 7 out of the queue before the writer and 9 wait to be read",
                       m["research"]["says"])                                              # the profile judged in November is outside the seven days
         self.assertEqual((m["pedagogy"]["weak"], m["pedagogy"]["figures"]["lessons_waiting"], m["pedagogy"]["figures"]["steps_counted"]), (True, 8, 1))        # eight found lessons wait and two were watched: more than three nights long
+        # 17 December 2026: the languages the lessons watched are taught in, by the reader's own word. "es" and "Spanish (Mexico)" are one language; a lesson with no language named, and a video that is not a lesson, are left out
+        f = m["pedagogy"]["figures"]
+        self.assertEqual((f["lessons_with_a_language_named"], f["taught_in_english"], f["languages_named"], f["lessons_by_language"]), (5, 2, 3, {"english": 2, "spanish": 2, "indonesian": 1}))
+        self.assertIn("of 5 lessons watched whose reader named the language, 2 are taught in English; 3 languages are named in all (after English: spanish 2, indonesian 1)", m["pedagogy"]["says"])
+        self.assertEqual([returns.language(x) for x in ("Bahasa Indonesia", "Mandarin Chinese / English", "N/A", None, "Acoli")], ["indonesian", "chinese", "", "", "acholi"])
         self.assertEqual((m["hero_qc"]["weak"], m["hero_qc"]["figures"]), (True, {"without_a_film": 2, "looked_for_under_the_newest_search": 1, "left_out_by_reason": {"fewer than 5 likes": 3}}))
         self.assertEqual((m["canon"]["weak"], m["free_music"]["weak"], m["free_music"]["says"], m["episodes"]["weak"]), (True, True, "7 free recordings gathered for 3 dances; 0 read; 0 offered to a learner", False))
         self.assertEqual(m["experience"]["says"], "1 dances are ready and 2 are on the way; they lack most: footwork_counts 2, hero_video 1; 1 lack one item only (footwork_counts 1)")

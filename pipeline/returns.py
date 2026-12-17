@@ -17,6 +17,7 @@ it is not a measure of quality, and a stage that is not marked is not thereby go
 """
 import glob
 import os
+import re
 import time
 from collections import Counter, OrderedDict
 
@@ -31,6 +32,19 @@ KEEP = 60                   # nights of figures kept, to see what does not move
 
 def _j(root, *parts, default=None):
     return jload(os.path.join(root, *parts), default)
+
+
+LANGUAGE = {"en": "english", "es": "spanish", "id": "indonesian", "pt": "portuguese", "fr": "french", "de": "german", "it": "italian", "ja": "japanese", "ko": "korean", "ru": "russian",
+            "zh": "chinese", "hi": "hindi", "ar": "arabic", "tr": "turkish", "el": "greek", "ms": "malay", "sr": "serbian", "mandarin": "chinese", "mandarin chinese": "chinese",
+            "bahasa indonesia": "indonesian", "brazilian portuguese": "portuguese", "filipino": "tagalog", "acoli": "acholi"}
+NO_LANGUAGE = ("", "none", "unknown", "n/a", "no speech", "instrumental", "null")
+
+
+def language(said):
+    """The language a reader named for a lesson, as one word: "Spanish (Mexico)" and "es" are spanish. "" when it named none."""
+    whole = re.sub(r"\s*\(.*$", "", str(said or "").strip().lower())
+    s = whole if whole in NO_LANGUAGE else re.split(r"[,/;]| and | with ", whole)[0].strip()
+    return "" if s in NO_LANGUAGE else LANGUAGE.get(s, s)
 
 
 def _last(runs):
@@ -87,7 +101,11 @@ def measure(root=".", today=None):
     # the lessons: found, watched, and what the watching gave
     tut = _j(root, "tutorial_results.json", default={}) or {}
     found = {l.get("youtube_id") for v in tut.values() if isinstance(v, dict) for l in (v.get("lessons") or []) if isinstance(l, dict) and l.get("youtube_id")}
-    watched = {(jload(f, {}) or {}).get("youtube_id") for f in glob.glob(os.path.join(root, "pedagogy", "videos", "*.json"))}
+    studied = [jload(f, {}) or {} for f in glob.glob(os.path.join(root, "pedagogy", "videos", "*.json"))]
+    watched = {v.get("youtube_id") for v in studied}
+    # 17 December 2026: the reader that watches a lesson names the language it is taught in, and nothing counted it. The owner: searching
+    # for lessons in every language is "very important". One model's word for each lesson; a lesson whose reader named none is left out.
+    tongues = Counter(t for t in (language((v.get("extraction") or {}).get("language")) for v in studied if v.get("status") == "ok") if t)
     if "pedagogy" in last:
         c = _c(last, "pedagogy")
         ok, nl = int(c.get("video_ok") or 0), int(c.get("video_not_a_lesson") or 0)
@@ -95,8 +113,12 @@ def measure(root=".", today=None):
         waiting, asked = len(found - watched), so + nc + df
         says = "%d lessons found wait to be watched; last night %d were watched and %d of them were not lessons" % (waiting, ok + nl, nl)
         says += "; the steps question gave counted steps for %d of %d dances asked (%d teachers do not count aloud, %d times the two readers differed)" % (so, asked, nc, df) if asked else ""
+        named, english = sum(tongues.values()), tongues.get("english", 0)
+        says += "; of %d lessons watched whose reader named the language, %d are taught in English; %d languages are named in all (after English: %s)" % (
+            named, english, len(tongues), ", ".join("%s %d" % (k, v) for k, v in tongues.most_common(4) if k != "english")[:120] or "none") if named else ""
         put("pedagogy", says, waiting > 3 * max(1, ok + nl) or (asked >= 10 and so * 4 < asked), lessons_waiting=waiting, watched_last_night=ok + nl, not_lessons=nl,
-            steps_asked=asked, steps_counted=so, teachers_do_not_count=nc, readers_differed=df)
+            steps_asked=asked, steps_counted=so, teachers_do_not_count=nc, readers_differed=df, lessons_with_a_language_named=named, taught_in_english=english,
+            languages_named=len(tongues), lessons_by_language=dict(tongues.most_common(12)))
 
     # the reading of studies (17 December 2026). Nothing here counted it until that day, and twelve subjects about the person had a record
     # and not one finding: a subject with a record is not a subject read. Counted from the notes themselves, not from the night's counters.
@@ -158,7 +180,24 @@ def measure(root=".", today=None):
     c = _c(last, "crossref")
     if c:
         two, one = int(c.get("counted_and_held_by_two_teachers") or 0), int(c.get("counted_by_one_teacher_waiting_for_a_second") or 0)
-        put("crossref", "the count is held by two teachers for %d dances; for %d one teacher counts and no second was found" % (two, one), two * 2 < one, held_by_two=two, one_witness=one)
+        words, held, same, against, alone = (int(c.get(k) or 0) for k in ("statements_the_profiles_make_in_words", "statements_held_by_a_second_source_of_another_kind",
+                                                                         "statements_the_same_encyclopedia_says_too_in_another_language", "statements_a_source_says_otherwise", "dances_researched_from_one_text"))
+        # 17 December 2026: what the profiles state in words is counted too. Until that day each statement stood on one source and nothing here said so.
+        put("crossref", "the count is held by two teachers for %d dances; for %d one teacher counts and no second was found" % (two, one)
+            + ("; of %d statements the profiles make in words, %d are held by a second source of another kind, %d more are said too by the same encyclopedia in another language, "
+               "a source says otherwise for %d; %d dances were researched from one text and have nothing to be read against" % (words, held, same, against, alone) if words else ""),
+            two * 2 < one or (words and held * 2 < words), held_by_two=two, one_witness=one, statements=words, statements_held=held, statements_said_too_by_the_same_encyclopedia=same,
+            statements_a_source_says_otherwise=against, dances_researched_from_one_text=alone)
+    # the second witness of a statement made in words (17 December 2026): how many dances were read against their other sources, and what the reading kept
+    c = _c(last, "witness")
+    if c:
+        read, waits, stated, other, same, against, thrown, asked = (int(c.get(k) or 0) for k in (
+            "dances_read_so_far", "dances_waiting_to_be_read", "statements_read_so_far", "stated_too_by_a_source_of_another_kind_so_far", "stated_too_only_by_the_same_encyclopedia_so_far",
+            "a_source_states_otherwise_so_far", "readings_thrown_away_by_a_control_so_far", "llm_requests"))
+        put("witness", "%d dances are read against the other sources gathered for them and %d wait; of %d statements read, a source of another kind states %d too, only the same encyclopedia in another language %d, "
+                       "and a source states %d otherwise; %d readings were thrown away by a control; tonight: %d questions" % (read, waits, stated, other, same, against, thrown, asked),
+            read < waits or (stated >= 50 and other * 10 < stated), dances_read=read, dances_waiting=waits, statements_read=stated, stated_too_by_another_kind=other,
+            stated_too_only_by_the_same_encyclopedia=same, a_source_states_otherwise=against, thrown_away_by_a_control=thrown, questions_tonight=asked)
     c = _c(last, "moves")
     if c:
         n, d, w = int(c.get("steps_named") or 0), int(c.get("different_names") or 0), int(c.get("words_shared_by_five_dances") or 0)
