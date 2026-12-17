@@ -2183,6 +2183,17 @@
     "N14",
     "X15.21"
    ]
+  },
+  {
+   "id": "W138",
+   "on": "2026-12-17",
+   "says": "Yes to one automatic check of the web once a month (the question put to him on 13, 14 and 16 December). That yes schedules this one thing and nothing else",
+   "lines": [
+    "L1.12.8.1",
+    "O14.17",
+    "F8",
+    "F9"
+   ]
   }
  ],
  "items": [
@@ -2400,6 +2411,22 @@
    ],
    "added": "2026-12-13",
    "examined": "2026-12-13"
+  },
+  {
+   "id": "L1.2.m1",
+   "parent": "L1.2",
+   "text": "Balance and the eyes while dancing with a picture before them: dizziness when the person turns and the scene does not stay with the room",
+   "state": "unknown",
+   "not_understood": [
+    "Named by the red team (R13). No review found speaks of moving fast or turning in any of the glasses (L1.1.7). Not read anywhere."
+   ],
+   "with": [
+    "L1.1.7",
+    "W11",
+    "E8"
+   ],
+   "added": "2026-12-17",
+   "examined": "2026-12-17"
   },
   {
    "id": "L1.3",
@@ -2708,7 +2735,8 @@
    "text": "The watch that says 'now': by search, at every session, against the list of what a platform must be able to do (L1.1.1 to L1.1.11)",
    "state": "partial",
    "not_understood": [
-    "It runs only when a session is open: no machine here can search. Between sessions nobody says 'now' (the register, J12)."
+    "Since 17 December 2026 it also runs once a month by itself, by the owner's yes of that day: a session opens on the 13th, reads the web against L1.1.1 to L1.1.11 and tells him whether a platform is worth trying. Its first run is 13 January 2027. Until its first reading is read by eye, nobody knows that it reads well.",
+    "It changes nothing in the repository: what it reads reaches this list only when a session with his browser enters it. Between its runs and between sessions nobody says 'now' (the register, J12)."
    ],
    "with": [
     "F8",
@@ -2716,7 +2744,7 @@
     "D1"
    ],
    "added": "2026-12-13",
-   "examined": "2026-12-13"
+   "examined": "2026-12-17"
   },
   {
    "id": "N.hole.J12",
@@ -4550,6 +4578,21 @@
    "examined": "2026-12-13"
   },
   {
+   "id": "C3.m1",
+   "parent": "C3",
+   "text": "What the sensors take in stays on the device; what leaves it is written down, item by item",
+   "state": "nothing",
+   "not_understood": [
+    "No such list exists. Which reader of movement runs on the device and which elsewhere is not decided (E3)."
+   ],
+   "with": [
+    "E3",
+    "E1"
+   ],
+   "added": "2026-12-17",
+   "examined": "2026-12-17"
+  },
+  {
    "id": "C4",
    "parent": "C",
    "text": "The rights in music: recordings, compositions, what a maker's terms allow",
@@ -4620,6 +4663,37 @@
    ],
    "added": "2026-12-13",
    "examined": "2026-12-13"
+  },
+  {
+   "id": "C10.m2",
+   "parent": "C10",
+   "text": "A person in distress is led to people who can help: when, to whom, in which country",
+   "state": "nothing",
+   "not_understood": [
+    "Nothing is written: not the signs BDF acts on, not whom it names in each country, not what it says."
+   ],
+   "with": [
+    "C2",
+    "E5"
+   ],
+   "added": "2026-12-17",
+   "examined": "2026-12-17"
+  },
+  {
+   "id": "C10.m3",
+   "parent": "C10",
+   "text": "In distress BDF does not become the person's only support: the hour of greatest need is the hour a bond with a machine holds most",
+   "state": "nothing",
+   "not_understood": [
+    "Nothing is designed. It is the hardest case of 'cannot harm' (L12.1). The subjects of study that would speak to it were not read until 17 December (T2.1)."
+   ],
+   "with": [
+    "L12.1",
+    "T4",
+    "R5.2"
+   ],
+   "added": "2026-12-17",
+   "examined": "2026-12-17"
   },
   {
    "id": "C11",
@@ -5124,12 +5198,19 @@
    "id": "F8.1.4",
    "parent": "F8.1",
    "text": "A second open index of papers: the makers of motion and of music post their newest work as preprints outside the index read now",
-   "state": "unknown",
+   "state": "paper",
    "not_understood": [
-    "The preprint server's interface refused the session's reader on 13 December, so its terms for a machine were not read and it was not added. Whether a machine may read it is not known."
+    "Asked by hand through the owner's browser on 17 December 2026, the preprint server's interface for machines answered every one of 23 questions (17 subjects of study, 6 subjects of the watch), and the first four papers of each were read by title: they are of the field asked about. Its terms: no key, no cost, one request every three seconds.",
+    "Built that day (pull request 94) for the watch's six subjects whose field posts there and for 17 subjects of study about machines that talk with people. Not yet run on the service.",
+    "A preprint is reviewed by nobody. Each is marked so and the reader is told. How a reading from a preprint is weighed against one from a reviewed study is decided nowhere."
    ],
    "added": "2026-12-13",
-   "examined": "2026-12-13"
+   "examined": "2026-12-17",
+   "with": [
+    "X15.12",
+    "T2.1",
+    "F1.7"
+   ]
   },
   {
    "id": "F8.1.5",
@@ -6933,6 +7014,51 @@
    "added": "2026-12-13"
   },
   {
+   "id": "C1.m1",
+   "parent": "C1",
+   "text": "The age of the person is known before BDF speaks with them: by what means, and how surely",
+   "state": "nothing",
+   "not_understood": [
+    "No means is chosen. The law read on 16 December differs from place to place (C1). The age on a device's own account is the only sign there is today (L1.1.11)."
+   ],
+   "with": [
+    "L1.1.11",
+    "P4"
+   ],
+   "added": "2026-12-17",
+   "examined": "2026-12-17"
+  },
+  {
+   "id": "C1.m2",
+   "parent": "C1",
+   "text": "A parent's tools: to allow, to see, to stop",
+   "state": "nothing",
+   "not_understood": [
+    "Nothing is designed. With no sign-in (D9) there is no parent's account to hold them."
+   ],
+   "with": [
+    "D9",
+    "K5"
+   ],
+   "added": "2026-12-17",
+   "examined": "2026-12-17"
+  },
+  {
+   "id": "C1.m3",
+   "parent": "C1",
+   "text": "What of a child's voice, picture and movement may leave the device",
+   "state": "nothing",
+   "not_understood": [
+    "Not written for any age. It is the hardest case of C3."
+   ],
+   "with": [
+    "C3",
+    "E1"
+   ],
+   "added": "2026-12-17",
+   "examined": "2026-12-17"
+  },
+  {
    "id": "C.hole.I5",
    "parent": "C5",
    "bound": {
@@ -7419,6 +7545,22 @@
    "added": "2026-12-13"
   },
   {
+   "id": "R1.m1",
+   "parent": "R1",
+   "text": "What is offered next: chosen from what the person has just done, without their asking",
+   "state": "nothing",
+   "not_understood": [
+    "Nothing chooses. The choices a mentor can put before a person are listed every night (P2.2); nothing orders them by what the person did."
+   ],
+   "with": [
+    "P2.2",
+    "P2.5",
+    "R12"
+   ],
+   "added": "2026-12-17",
+   "examined": "2026-12-17"
+  },
+  {
    "id": "T.drill.knows_when_to_speak",
    "parent": "T6",
    "bound": {
@@ -7426,6 +7568,37 @@
     "ref": "knows_when_to_speak"
    },
    "added": "2026-12-13"
+  },
+  {
+   "id": "T6.m1",
+   "parent": "T6",
+   "text": "The moment BDF begins to speak while music plays: on which beat, over which part of the music",
+   "state": "nothing",
+   "not_understood": [
+    "Not decided and not tried. The voice over the music (T9) and sound in time on the device (M12) stand at nothing too."
+   ],
+   "with": [
+    "T9",
+    "M12",
+    "E7"
+   ],
+   "added": "2026-12-17",
+   "examined": "2026-12-17"
+  },
+  {
+   "id": "T6.m2",
+   "parent": "T6",
+   "text": "Being interrupted: BDF hears that the person has begun to speak, and stops",
+   "state": "nothing",
+   "not_understood": [
+    "Read 13 December: platforms on which an agent talks can be interrupted (L1.1.1). In a room where music plays, whether the person is heard at all is not known (E4). A subject of study since 16 December (taking turns with a machine)."
+   ],
+   "with": [
+    "L1.1.1",
+    "E4"
+   ],
+   "added": "2026-12-17",
+   "examined": "2026-12-17"
   },
   {
    "id": "K.drill.where_to_dance_nearby",
@@ -12476,9 +12649,10 @@
   {
    "id": "O14.17",
    "parent": "O14",
-   "text": "Nothing further is scheduled",
+   "text": "Nothing is scheduled without his yes: one check of the web a month, by his yes of 17 December, and nothing else",
    "state": "kept",
-   "added": "2026-12-13"
+   "added": "2026-12-13",
+   "examined": "2026-12-17"
   },
   {
    "id": "O14.18",
@@ -13545,7 +13719,8 @@
    "text": "What is free to read is read: the watch reads studies because they cost nothing, not because they answer its question",
    "state": "paper",
    "not_understood": [
-    "Of the watch's eleven subjects none is answered by a search of the web; a session with a search is the only reader of the market and the devices (rule 16)."
+    "Of the watch's eleven subjects none is answered by a search of the web; a session with a search is the only reader of the market and the devices (rule 16).",
+    "17 December: the same leaning in the subjects of study. The one index read was an index of the life sciences, because it was the one already read. Asked how a system finds what a person likes, it gave papers on the valuing of states of health (T2.1, F8.1.4)."
    ],
    "with": [
     "F8",
@@ -13553,7 +13728,7 @@
     "F6"
    ],
    "added": "2026-12-14",
-   "examined": "2026-12-14"
+   "examined": "2026-12-17"
   },
   {
    "id": "X15.13",
@@ -14130,6 +14305,41 @@
    "added": "2026-12-16"
   },
   {
+   "id": "N.hole.J29",
+   "parent": "T2",
+   "bound": {
+    "kind": "hole",
+    "ref": "J29"
+   },
+   "added": "2026-12-17"
+  },
+  {
+   "id": "N.hole.J30",
+   "parent": "T2",
+   "bound": {
+    "kind": "hole",
+    "ref": "J30"
+   },
+   "added": "2026-12-17"
+  },
+  {
+   "id": "N1.m1",
+   "parent": "N1",
+   "text": "A stage's error is seen without opening the record: a stage that raises makes the run fail; an error a stage writes in its own record leaves the run green",
+   "state": "partial",
+   "shown_by": "pipeline/run.py returns a failure when a stage raises; atlas_daily 127 (16 December) ended green with an error in one stage's record",
+   "not_understood": [
+    "Seen on the night of 16 December (atlas_daily 127): the run ended green with one error written in the teaching stage's record. GitHub writes to the owner only for a run that failed, so nobody was told.",
+    "That error was an outside index of papers that did not answer; since 17 December that is a note and not an error. An error of our own written in a record would still pass in a green run."
+   ],
+   "with": [
+    "O14.16",
+    "N1"
+   ],
+   "added": "2026-12-17",
+   "examined": "2026-12-17"
+  },
+  {
    "id": "N.open.45",
    "parent": "N12",
    "bound": {
@@ -14155,6 +14365,15 @@
     "ref": "open 47"
    },
    "added": "2026-12-16"
+  },
+  {
+   "id": "N.open.48",
+   "parent": "N12",
+   "bound": {
+    "kind": "ledger",
+    "ref": "open 48"
+   },
+   "added": "2026-12-17"
   },
   {
    "id": "L12",
@@ -14565,6 +14784,25 @@
    "examined": "2026-12-16"
   },
   {
+   "id": "X15.22",
+   "parent": "X15",
+   "text": "A record is taken for a reading: a subject that had been asked was said to be 'being read', and twelve subjects about the person had a record and not one finding",
+   "state": "paper",
+   "not_understood": [
+    "Found on 17 December by reading the notes themselves. On 16 December the session told the owner that the machine would begin reading these subjects that night. That was a statement about what the code would do. What was read was never looked at.",
+    "Guarded since that day by the nightly account (returns.json, stage teaching): how many subjects stand on findings found in their sources, and how many of those about the person. The counter 'topic notes' in the night's own note counted records.",
+    "Which other counts on this list are counts of records and not of what the records hold is not known."
+   ],
+   "with": [
+    "T2.1",
+    "X15.20",
+    "X15.14",
+    "A16"
+   ],
+   "added": "2026-12-17",
+   "examined": "2026-12-17"
+  },
+  {
    "id": "T.topic.finding_what_a_person_likes_by_showing",
    "parent": "T2",
    "bound": {
@@ -14851,13 +15089,53 @@
     "ref": "a_figure_that_stays_with_a_person_for_months"
    },
    "added": "2026-12-16"
+  },
+  {
+   "id": "T2.1",
+   "parent": "T2",
+   "text": "Every subject of study is asked a question it can answer, of an index that holds its field: the subjects about the person had neither until 17 December",
+   "state": "paper",
+   "not_understood": [
+    "Read by eye on 17 December: of the 32 subjects about the person, twelve had been tried on the two nights of 16 December and not one kept a finding. Six had four papers each and the reader offered no quote: the question asked whether the sources were about teaching movement. For six the index of papers did not answer (503 for hours) and each was written 'thin' or 'no sources' from an encyclopedia page, to wait a month.",
+    "Changed that day (pull request 94): a subject is judged against itself; a subject about the person is asked a question of its own, written in a sentence; a second index for the field of machines; an index that does not answer writes nothing against a subject; what stood thin under the old question is asked again, these subjects first.",
+    "Not shown: no note has been written under the new question. A question that lets more through can let the wrong thing through, so the first notes are read against their sources by a session.",
+    "What the first index gives for these subjects was never looked at by eye: it did not answer on 17 December."
+   ],
+   "with": [
+    "L12.1",
+    "L12.4",
+    "R5.2",
+    "E5.1",
+    "F1.7",
+    "F8.1.4",
+    "X15.22"
+   ],
+   "added": "2026-12-17",
+   "examined": "2026-12-17"
+  },
+  {
+   "id": "T2.2",
+   "parent": "T2",
+   "text": "A subject on which nothing stood is looked at, not asked again in the same words a month later",
+   "state": "nothing",
+   "not_understood": [
+    "Seventeen subjects of the older strands stood 'thin' on 17 December, most since November: how a tutor adapts, mentoring, coaching by a machine, learning a dance online among them. For eleven the reader had offered no quote. Each was to be asked again after a month: the same question, the same index, the same search.",
+    "Each is asked again once under the question judged against the subject itself, after the subjects about the person. A record now says when the reader found its sources not about the subject. What happens to a subject that is thin a second time is not built (the register, J30)."
+   ],
+   "with": [
+    "T2.1",
+    "T19",
+    "X15.22"
+   ],
+   "added": "2026-12-17",
+   "examined": "2026-12-17"
   }
  ],
  "how_it_grows_by_itself": [
   "Every night, with no session, the stage checklist_work goes over a few lines (the never visited and the weakest first), reads one part of one document no session read, and judges two of the red team's candidates.",
   "One model proposes; a different model, not shown the reasons, says yes or no. Among the proposals there is always one that is false by construction; a checker that says yes to it enters nothing that night.",
   "What the two agree on is entered in pipeline_state/checklist_machine.json, in the state 'unknown', with the names of both models. The source kept by hand is never touched. One model alone enters nothing.",
-  "The stage watch asks one question a night about the world outside of a free model that searches the web, and keeps the answer only with the addresses it was found at. No free model searches (13 December), so it also reads studies: for the eight subjects studies can answer (three of them since 16 December: how an AI behaves naturally with a person, machines that befriend, what dancing does), one a night, the newest studies of an open index of papers. One model says in its own words what each abstract found and which line it bears on; a different model checks the reading against the abstract, with a false claim among them. A reading is a lead for a session, never a fact, and it changes the state of no line written by hand.",
+  "The stage watch asks one question a night about the world outside of a free model that searches the web, and keeps the answer only with the addresses it was found at. No free model searches (13 December), so it also reads studies: for the eight subjects studies can answer (three of them since 16 December: how an AI behaves naturally with a person, machines that befriend, what dancing does), one a night, the newest studies of an open index of papers, and since 17 December, for the six whose field posts its work as preprints, of a second one too (each such paper says it is a preprint). One model says in its own words what each abstract found and which line it bears on; a different model checks the reading against the abstract, with a false claim among them. A reading is a lead for a session, never a fact, and it changes the state of no line written by hand.",
   "The stage checklist writes what moved since the last count: the lines that rose, that fell, that are new, that are gone. This is how the list knows what was solved.",
   "A session's first work, after reading the list, is the machine's lines since the last session: each is written into the source in the session's own words, or named in the source's machine_lines_thrown_out. What is thrown out is the machine's score.",
   "No machine does these, and they wait for a session: the state of a line written by hand; what made a tie hold; the launch gate; reading a first real run by eye; publishing code.",
@@ -14871,7 +15149,14 @@
   "K9.m1",
   "V11.m1",
   "W10.m2",
-  "W11.m2"
+  "W11.m2",
+  "O14.m1",
+  "N10.m1",
+  "R1.m2",
+  "P2.m1",
+  "P2.m2",
+  "N16.m1",
+  "C10.m1"
  ],
  "the_chat": [
   {
@@ -15556,6 +15841,16 @@
     "W137"
    ],
    "compared_on": "2026-12-16"
+  },
+  {
+   "n": 149,
+   "on": "2026-12-17",
+   "kind": "says",
+   "gist": "'yes' and 'open': yes to the one question put to him the day before, whether a check of the web may run by itself once a month; and his browser is open for the work",
+   "carried_by": [
+    "W138"
+   ],
+   "compared_on": "2026-12-17"
   }
  ],
  "asked_of_the_owner": [
@@ -15569,7 +15864,7 @@
     "O14.17",
     "L1.12.8.1"
    ],
-   "answered": null
+   "answered": "17 December: yes. A session opens by itself on the 13th of every month, reads the web against the lines L1.1.1 to L1.1.11 and tells him, in Hebrew, whether a platform is worth trying. It changes nothing in the repository. Only this is scheduled."
   },
   {
    "id": "Q2",
