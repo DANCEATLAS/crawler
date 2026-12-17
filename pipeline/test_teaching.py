@@ -951,9 +951,43 @@ class TeachingResearchTests(Project):
         c = rec["counters"]
         self.assertEqual(len(asked_of_the_index), 1)           # found away once, by the open search: it is not asked again for every subject of the night
         self.assertEqual((rec["errors"], c.get("science_left_for_a_night_the_index_answers"), c.get("open_paper_search_not_answered"), c.get("science_thin"), c.get("science_no_sources"), model.asked),
-                         ([], 3, 1, None, None, []))
+                         ([], 12, 1, None, None, []))            # four times the night's three are taken in order; none could be read
         self.assertEqual(([f for f in os.listdir("pedagogy/science")] if os.path.isdir("pedagogy/science") else [], jload("pedagogy/research_state.json")["paper_search"]), ([], 5))
-        self.assertTrue(any("did not answer tonight (Europe PMC" in n and "3 subjects left unread" in n for n in rec["notes"]))
+        self.assertTrue(any("did not answer tonight (Europe PMC" in n and "12 subjects left unread" in n for n in rec["notes"]))
+
+    def test_a_subject_left_for_an_index_that_is_away_does_not_stand_in_the_way_of_the_next(self):
+        # 17 December 2026 (atlas_daily 129): the first index had been away for a day. The six subjects due were five that only it holds and one
+        # that did not stand without it; behind them stood eight that the second index could have given, and the night read nothing.
+        down = common.HttpError(503, '{"errMsg": "Search service is temporarily unavailable"}', "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=x")
+        stands = {"status": "ok", "written_at": "2026-12-17T03:29:00Z", "question": teaching.QUESTION}
+        for key, _, _, _ in teaching.SCIENCE:
+            if key not in teaching.PERSON_TOPICS or key in teaching.PERSON_READ_IN[:5]:
+                jsave("pedagogy/science/%s.json" % key, dict(stands, key=key))
+        due = [k for k in teaching.PERSON_READ_IN if k not in teaching.PERSON_READ_IN[:5]]
+        self.assertEqual(([k in teaching.ARXIV for k in due[:8]], [i[0] for i in teaching.pick_science(teaching._records(teaching.SCIENCE_DIR), 8, dt.date(2026, 12, 17))]),
+                         ([False, False, False, False, False, True, True, True], due[:8]))
+        jsave("tutorial_results.json", LESSONS)
+        jsave("pedagogy/research_state.json", {"paper_first": len(teaching.FIRST_QUERIES), "paper_search": 5})
+        preprints = [dict(PAPER, url="https://arxiv.org/abs/2501.0000%d" % i, kind="preprint", journal="arXiv (a preprint: not reviewed)") for i in (1, 2, 3)]
+        good = dict(NOTE, tags=["imagery"], findings=[dict(f, source=preprints[0]["url"]) for f in NOTE["findings"]])
+
+        class SecondDoesNotStand(Model):          # the first subject the second index gives finds nothing to stand on; the two after it stand
+            def json(self, system, user, **kw):
+                Model.json(self, system, user, **kw)
+                return dict(good, findings=[]) if len(self.asked) == 1 else good
+        model = SecondDoesNotStand()
+
+        def away(q, n=4):
+            raise down
+        with patch.object(teaching, "LLM", return_value=model), patch.object(teaching, "ytdlp_search", return_value=[]), patch.object(teaching, "europe_pmc", side_effect=away), \
+                patch.object(teaching, "arxiv", return_value=preprints), patch("pipeline.sources.wiki_page", return_value=None), patch.object(common, "log"), patch.object(common, "warn"), patch.object(teaching, "warn"):
+            rec = teaching.run(budget=0, science=2)
+        c = rec["counters"]
+        written = sorted(k for k in due if os.path.exists("pedagogy/science/%s.json" % k))
+        # five were left at no cost, the sixth was asked about and did not stand (nothing is written against it), the seventh stood: two questions, the night's number
+        self.assertEqual((rec["errors"], model.asked, c.get("science_ok"), c.get("science_left_for_a_night_the_index_answers"), c.get("science_asked_and_did_not_stand_with_an_index_away"), written),
+                         ([], ["science", "science"], 1, 6, 1, [due[6]]))
+        self.assertEqual(jload("pedagogy/science/%s.json" % due[6])["indexes_that_did_not_answer"], ["Europe PMC"])
 
     def test_with_the_engine_off_nothing_is_asked_and_the_tables_are_still_rebuilt(self):
         jsave("tutorial_results.json", LESSONS)

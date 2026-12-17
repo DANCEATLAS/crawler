@@ -956,3 +956,13 @@ The owner's third talk of the day (`PRODUCT_VISION.md`, 12:52; `LEDGER.md`, "Wha
 **The list.** T2.1 and F8.1.4 from "paper" to "partial", each with what shows it; T2.3 (an instruction is checked against its finding: nothing); the hole J31; T4 and L12.1 with what the first notes say; P14.6 from "paper" to "partial" with the reading by eye; X15.20 and X15.22.
 
 **Not done.** 27 subjects about the person are not read: six a night. The first index had not answered for more than a day when this was written. No second model checks an instruction. The instructions of the older strands were not read. 440 tests.
+
+**The same day, third part: run 129 read; a subject left for an absent index no longer stands in the way of the next (pull request 96).**
+
+**Run 129** by hand at 03:50 UTC, after pull request 95 was merged as `0d1c2f8`: `teaching,returns,checklist,door`, 9 minutes, no error (commit `ef5d048`).
+- What a note about the person tells the figure to do is out of the mentor's system, of its page, of the reading list and of the brief: looked for in the four files and not found. The joined notes say how many were held: 19 in five notes.
+- The reading: the first index still did not answer. The six subjects due were five that only it holds and one of the second index's that was asked about and did not stand without the first. All six were left and nothing was written against them. Behind them stood eight subjects that the second index holds, and the night read none.
+
+**Built.** `pipeline/teaching.py`: the night takes four times the subjects it reads, in their order, and stops at the number it asks about. A subject left at no cost for an index that is away does not count; one that was asked about and did not stand counts, and is still not written. A counter says how many of those there were.
+
+**Not shown at the time of this entry.** This change had not run on the service. 441 tests.
