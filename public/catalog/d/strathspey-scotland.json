@@ -83,6 +83,19 @@
     "named"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "lf7ShnUZv0Q",
+    "title": "Tutorial 3 of Moira Stacey's Scottish Dancing - Strathspey Travelling and Setting",
+    "channel": "Moira Stacey",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "highland-fling",
    "reel-scotland",
@@ -316,6 +329,146 @@
  },
  "lessons": [
   {
+   "youtube_id": "_70yAmbEeY4",
+   "url": "https://www.youtube.com/watch?v=_70yAmbEeY4",
+   "title": "Step dance tutorial - three strathspey setting steps",
+   "channel": "Dancing Deb",
+   "analysed_on": "2026-12-18",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "step-close-step-hop",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction to the Strathspey rhythm and setting steps."
+    },
+    {
+     "t": "0:24",
+     "seconds": 24,
+     "segment": "other",
+     "note": "A musician plays a Strathspey for the teacher to demonstrate the rhythm."
+    },
+    {
+     "t": "1:12",
+     "seconds": 72,
+     "segment": "breakdown",
+     "note": "Breakdown of the basic setting step."
+    },
+    {
+     "t": "1:58",
+     "seconds": 118,
+     "segment": "music_practice",
+     "note": "Practicing the basic setting step to music."
+    },
+    {
+     "t": "3:08",
+     "seconds": 188,
+     "segment": "breakdown",
+     "note": "Breakdown of the Highland Schottische step."
+    },
+    {
+     "t": "4:10",
+     "seconds": 250,
+     "segment": "music_practice",
+     "note": "Practicing the Highland Schottische step to music."
+    },
+    {
+     "t": "5:35",
+     "seconds": 335,
+     "segment": "breakdown",
+     "note": "Breakdown of arm positions for the Highland Schottische step."
+    },
+    {
+     "t": "7:23",
+     "seconds": 443,
+     "segment": "music_practice",
+     "note": "Practicing the Highland Schottische step with arm movements to music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic setting step",
+     "counts": "1-2-3-4",
+     "description": "A step-close-step-hop sequence with the foot turned out."
+    },
+    {
+     "name": "Highland Schottische step",
+     "counts": "1-2-3-4",
+     "description": "A side-behind-side-in front sequence with a hop on each step."
+    }
+   ],
+   "cues": [
+    "step, close, step, hop",
+    "side, behind, side, in front",
+    "keep the foot turned out",
+    "keep the arm stretched"
+   ],
+   "images": [
+    "fingers on the first joint of the middle finger"
+   ],
+   "common_mistakes": [
+    "arm drooping while moving to the side"
+   ],
+   "safety": [
+    "keep the arm stretched"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions with a focus on technique and posture. She uses a calm, encouraging tone and demonstrates each movement multiple times to ensure clarity.",
+   "distinctive_method": "The teacher uses a live musician to demonstrate the rhythm and tempo of the dance, which helps the student understand the musicality of the Strathspey.",
+   "what_works": [
+    "clear verbal cues",
+    "repetition of steps",
+    "demonstration with music"
+   ],
+   "what_hinders": [
+    "limited camera angles"
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher stands in front of the camera and introduces the lesson.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 25,
+     "end_s": 35,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the rhythm while a musician plays.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 120,
+     "end_s": 130,
+     "topic": "movement",
+     "observation": "The teacher breaks down the basic setting step.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 310,
+     "end_s": 320,
+     "topic": "movement",
+     "observation": "The teacher breaks down the Highland Schottische step.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "lf7ShnUZv0Q",
    "url": "https://www.youtube.com/watch?v=lf7ShnUZv0Q",
    "title": "Tutorial 3 of Moira Stacey's Scottish Dancing - Strathspey Travelling and Setting",
@@ -524,6 +677,6 @@
   "polished": false,
   "file": "episodes/strathspey-scotland.json"
  },
- "fingerprint": "874e5a3164342e1e",
- "updated": "2026-12-17"
+ "fingerprint": "985259fde2726707",
+ "updated": "2026-12-18"
 }

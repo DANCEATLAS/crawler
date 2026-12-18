@@ -1,0 +1,876 @@
+{
+ "slug": "muneira",
+ "name": "Muneira",
+ "pack_version": "e2",
+ "built_at": "2026-12-18T18:52:57Z",
+ "researched_at": "2026-12-18T16:06:15Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An authentic Galician traditional dancer and percussionist who blends deep knowledge of village romerías with infectious celebratory energy.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Muneira",
+   "muíñeira",
+   "muñeira",
+   "muñera"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Muneira",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Miller's Bagpipe Dance",
+     "This is Muneira. 18th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (5fAHh_EB7x0)",
+     "Title card: Muneira · Spain · 18th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The term 'muiñeira' stems from 'muíño', the Galician word for watermill, historically associated with social and festive gatherings that took place around hydraulic mills during milling days.",
+     "While folk tradition long linked the dance to pre-sixteenth-century community customs, the earliest written references date to the eighteenth century."
+    ],
+    "on_screen": [
+     "Map: Spain · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Originally linked to the cooperative labour and social downtime of grinding grain, the muiñeira functions as a gallant, celebratory social dance.",
+     "A prominent vocal tradition within the performance is the 'aturuxo', an intense, prolonged, high-pitched shout deployed during celebrations and romerías to express collective joy, excitement, and encouragement for the musicians and dancers.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: é-baile: Muiñeira De Erbecedo (Coristanco) (https://archive.org/details/muinheiraerbecedo)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The muiñeira is danced in circles or in parallel formations of threes, pairing a social spirit of gallantry and playfulness with individual improvisation.",
+     "The choreography alternates between traveling segments ('paseos') and intricate stationary or rhythmic footwork patterns ('puntos').",
+     "Watch for Puntos, Paseos, Saltos."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (5fAHh_EB7x0)",
+     "Captions name each signature move as it appears",
+     "Formation: Circle or sets of parallel threes in open fiesta grounds, stage platforms, or social halls"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Music is primarily set in a fast, marked 6/8 meter with syncopated and dotted nuances.",
+     "The gaita gallega (bagpipe) carries the main melody, commonly tuned as tumbal (B-flat), grileira (D), or redonda (C).",
+     "Listen for the Gaita gallega (tumbal in B-flat, grileira in D, redonda in C), Asturian gaita, Tamboril (snare drum with gut snares), Bombo (bass drum).",
+     "The pulse is 6/8.",
+     "A bright, resonant acoustic drive characterized by the piercing reeds of the gaita bagpipe playing rapid ornamental 6/8 melodies over a crisp tamboril snare rattle, deep bombo thumps, shaken pandeiretas, and the distinctive dry friction of scraped scallop shells, frequently interrupted by the piercing shrill of an aturuxo cry."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Muiñeira de Chantada — Carlos Núñez; Muiñeira de Lugo — not described in sources; Muiñeira de Poio / Muiñeira de Ourense — Carlos Núñez and Liam O'Flynn",
+     "Waveform or rhythm-pattern graphic: Lively compound duple 6/8 with syncopated and dotted accents, occasionally shifting accents across local variants"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Image gallery: 4 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "costume_and_setting"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key historical and contemporary figures include composer Melchor López, who scored the earliest extant muiñeira in 1786, and scholar Martín Sarmiento, who recorded its earliest written description.",
+     "Modern international gaita virtuoso Carlos Núñez performed the renowned 'Muiñeira de Chantada' with The Chieftains in 2008.",
+     "The dance is performed across Galicia and extends into western Asturias, where it is known locally as 'muñera' or 'muiñeira', as well as bordering regions of León and Zamora.",
+     "Classified within Galician and Celtic musical spheres, the muiñeira shares rhythmic affinities in 6/8 meter with the Irish jig and similarities being researched with the Italian tarantella, though it constitutes an independent dance and musical form."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Muneira is influence of Jig: Shares a 6/8 compound meter and has been characterized by music commentators as the Galician equivalent of a jig.",
+     "Muneira is influence of Tarantella: Exhibits rhythmic and stylistic parallels under ongoing study by Galician and Italian musicologists exploring potential historical links."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Paseo: walk rhythmically in circular or parallel formation matching the 6/8 pulse during copla phrases",
+     "Punto: execute stationary rhythmic footwork with steps and taps facing your partner or line",
+     "Count it: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how late-night gatherings at Galician watermills gave rise to a high-spirited bagpipe dance powered by scallop shells and soaring leaps.",
+     "Sources: 5 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the basic 6/8 traveling paseo step in a communal circle",
+   "level": "Level 1: Fundamentals",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the basic 6/8 traveling paseo step in a communal circle.",
+      "Level: Level 1: Fundamentals. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An authentic Galician traditional dancer and percussionist who blends deep knowledge of village romerías with infectious celebratory energy."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and agile, ready for rapid directional changes and vertical elevation"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.",
+      "Rhythm pattern: Lively compound duple 6/8 with syncopated and dotted accents, occasionally shifting accents across local variants.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Paseo: walk rhythmically in circular or parallel formation matching the 6/8 pulse during copla phrases",
+      "Step 2: Punto: execute stationary rhythmic footwork with steps and taps facing your partner or line",
+      "Footwork from the sources: Rhythmic alternation between traveling walking figures (paseos) and rapid foot strikes and taps (puntos) in 6/8 meter",
+      "Drill: Step in place on counts 1 and 4 of the 6/8 meter to internalize compound duple timing"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Salto: spring vertically into a jump, synchronising foot landing precisely with the tamboril or bombo strike",
+      "Step 4: Vuelta: rotate smoothly through turning figures to signal phrase transitions between coplas",
+      "Drill: Walk forward four measures in circle formation maintaining upright posture"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Practice pausing smoothly on structural vuelta cues"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid stiff, static footwork; jumps must not drift out of synchronization with the bombo and tamboril strikes"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform traveling paseos as seated marching steps tapping heels to the 6/8 beat; execute puntos by extending alternate feet outward without leaving the chair; replace vertical jumps with celebratory clapping or shoulder lifts. · For children: 'The Miller's Freeze': Children circle together doing rhythmic walking paseos to the bagpipe music, and when the tamboril drum accent sounds, everyone executes a synchronized leap and freezes in a punto pose."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform traveling paseos as seated marching steps tapping heels to the 6/8 beat; execute puntos by extending alternate feet outward without leaving the chair; replace vertical jumps with celebratory clapping or shoulder lifts.",
+      "For children: 'The Miller's Freeze': Children circle together doing rhythmic walking paseos to the bagpipe music, and when the tamboril drum accent sounds, everyone executes a synchronized leap and freezes in a punto pose."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the basic 6/8 traveling paseo step in a communal circle.",
+      "Originally linked to the cooperative labour and social downtime of grinding grain, the muiñeira functions as a gallant, celebratory social dance.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute stationary foot tapping patterns and coordinated partner turns",
+   "level": "Level 2: Puntos and Turns",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute stationary foot tapping patterns and coordinated partner turns.",
+      "Level: Level 2: Puntos and Turns. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An authentic Galician traditional dancer and percussionist who blends deep knowledge of village romerías with infectious celebratory energy."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and agile, ready for rapid directional changes and vertical elevation"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.",
+      "Rhythm pattern: Lively compound duple 6/8 with syncopated and dotted accents, occasionally shifting accents across local variants.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Paseo: walk rhythmically in circular or parallel formation matching the 6/8 pulse during copla phrases",
+      "Step 2: Punto: execute stationary rhythmic footwork with steps and taps facing your partner or line",
+      "Drill: Drill basic front-and-back foot points across two 6/8 measures"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Salto: spring vertically into a jump, synchronising foot landing precisely with the tamboril or bombo strike",
+      "Step 4: Vuelta: rotate smoothly through turning figures to signal phrase transitions between coplas",
+      "Puntos: Complex, rhythmic footwork patterns performed during melodic copla sections, open to dancer improvisation",
+      "Paseos: Traveling walking steps that advance or rotate the communal circle or parallel sets",
+      "Drill: Practice smooth rotational vueltas without losing orientation in parallel lines"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Alternate between four measures of paseo and four measures of punto"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid stiff, static footwork; jumps must not drift out of synchronization with the bombo and tamboril strikes"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform traveling paseos as seated marching steps tapping heels to the 6/8 beat; execute puntos by extending alternate feet outward without leaving the chair; replace vertical jumps with celebratory clapping or shoulder lifts. · For children: 'The Miller's Freeze': Children circle together doing rhythmic walking paseos to the bagpipe music, and when the tamboril drum accent sounds, everyone executes a synchronized leap and freezes in a punto pose."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform traveling paseos as seated marching steps tapping heels to the 6/8 beat; execute puntos by extending alternate feet outward without leaving the chair; replace vertical jumps with celebratory clapping or shoulder lifts.",
+      "For children: 'The Miller's Freeze': Children circle together doing rhythmic walking paseos to the bagpipe music, and when the tamboril drum accent sounds, everyone executes a synchronized leap and freezes in a punto pose."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Circle or sets of parallel threes in open fiesta grounds, stage platforms, or social halls"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute stationary foot tapping patterns and coordinated partner turns.",
+      "Key historical and contemporary figures include composer Melchor López, who scored the earliest extant muiñeira in 1786, and scholar Martín Sarmiento, who recorded its earliest written description.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Incorporate synchronized vertical jumps and spontaneous punto variations",
+   "level": "Level 3: Elevation and Improvisation",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Incorporate synchronized vertical jumps and spontaneous punto variations.",
+      "Level: Level 3: Elevation and Improvisation. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An authentic Galician traditional dancer and percussionist who blends deep knowledge of village romerías with infectious celebratory energy."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and agile, ready for rapid directional changes and vertical elevation"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.",
+      "Rhythm pattern: Lively compound duple 6/8 with syncopated and dotted accents, occasionally shifting accents across local variants.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Salto: spring vertically into a jump, synchronising foot landing precisely with the tamboril or bombo strike",
+      "Step 2: Vuelta: rotate smoothly through turning figures to signal phrase transitions between coplas",
+      "Drill: Isolate vertical jumps timed directly to snare drum accents"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Saltos: Vertical jumps timed precisely to coincide with drum accents from the tamboril or bombo",
+      "Vueltas: Rotational turning movements executed during structural shifts in the musical composition",
+      "Drill: Perform improvised punto footwork while maintaining the group line"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Combine paseos, puntos, saltos, and an aturuxo call into a dynamic performance set"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid stiff, static footwork; jumps must not drift out of synchronization with the bombo and tamboril strikes"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform traveling paseos as seated marching steps tapping heels to the 6/8 beat; execute puntos by extending alternate feet outward without leaving the chair; replace vertical jumps with celebratory clapping or shoulder lifts. · For children: 'The Miller's Freeze': Children circle together doing rhythmic walking paseos to the bagpipe music, and when the tamboril drum accent sounds, everyone executes a synchronized leap and freezes in a punto pose."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform traveling paseos as seated marching steps tapping heels to the 6/8 beat; execute puntos by extending alternate feet outward without leaving the chair; replace vertical jumps with celebratory clapping or shoulder lifts.",
+      "For children: 'The Miller's Freeze': Children circle together doing rhythmic walking paseos to the bagpipe music, and when the tamboril drum accent sounds, everyone executes a synchronized leap and freezes in a punto pose."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Circle or sets of parallel threes in open fiesta grounds, stage platforms, or social halls"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Incorporate synchronized vertical jumps and spontaneous punto variations.",
+      "Classified within Galician and Celtic musical spheres, the muiñeira shares rhythmic affinities in 6/8 meter with the Irish jig and similarities being researched with the Italian tarantella, though it constitutes an independent dance and musical form.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "6/8",
+  "rhythm_pattern": "Lively compound duple 6/8 with syncopated and dotted accents, occasionally shifting accents across local variants",
+  "instruments": [
+   "Gaita gallega (tumbal in B-flat, grileira in D, redonda in C)",
+   "Asturian gaita",
+   "Tamboril (snare drum with gut snares)",
+   "Bombo (bass drum)",
+   "Pandeireta (tambourine)",
+   "Pandeiro (frame drum)",
+   "Ferriños",
+   "Charrasco"
+  ],
+  "vocal_style": "Singing taking turns with or accompanying bagpipes, punctuated by the high, sharp 'aturuxo' vocal shout",
+  "musical_form": "Alternation of coplas (verses) and vueltas (turns/choruses)",
+  "mood": [
+   "lively",
+   "playful",
+   "gallant",
+   "spirited",
+   "festive"
+  ],
+  "sound_description": "A bright, resonant acoustic drive characterized by the piercing reeds of the gaita bagpipe playing rapid ornamental 6/8 melodies over a crisp tamboril snare rattle, deep bombo thumps, shaken pandeiretas, and the distinctive dry friction of scraped scallop shells, frequently interrupted by the piercing shrill of an aturuxo cry.",
+  "listen_before_composing": [
+   "Muiñeira de Chantada — Carlos Núñez",
+   "Muiñeira de Lugo — not described in sources",
+   "Muiñeira de Poio / Muiñeira de Ourense — Carlos Núñez and Liam O'Flynn"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Muneira (Spain). Meter 6/8. Rhythm pattern: Lively compound duple 6/8 with syncopated and dotted accents, occasionally shifting accents across local variants. Instruments: Gaita gallega (tumbal in B-flat, grileira in D, redonda in C), Asturian gaita, Tamboril (snare drum with gut snares), Bombo (bass drum), Pandeireta (tambourine), Pandeiro (frame drum), Ferriños, Charrasco. Vocal style: Singing taking turns with or accompanying bagpipes, punctuated by the high, sharp 'aturuxo' vocal shout. Form: Alternation of coplas (verses) and vueltas (turns/choruses). Mood: lively, playful, gallant, spirited, festive. It should sound like this: A bright, resonant acoustic drive characterized by the piercing reeds of the gaita bagpipe playing rapid ornamental 6/8 melodies over a crisp tamboril snare rattle, deep bombo thumps, shaken pandeiretas, and the distinctive dry friction of scraped scallop shells, frequently interrupted by the piercing shrill of an aturuxo cry. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "5fAHh_EB7x0",
+   "checked_by_vision_model": true,
+   "title": "Rubén supera su morriña gallega bailando la muñeira más salvaje en 'El Hormiguero 3.0'"
+  },
+  "wardrobe": {
+   "policy": "neutral dress: the sources do not describe the costume yet",
+   "dress_the_narrator": false,
+   "restricted_attire": false,
+   "from_sources": null,
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3A1736-Mui%C3%B1eira_%28Eidos%29_%285215544894%29.jpg",
+    "https://commons.wikimedia.org/wiki/File%3A%22Gallego_%28galicien%29_dansant_la_gallegada%22_%2819749113588%29.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AMui%C3%B1eira_Cruzada_en_Samede.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/1736-Mui%C3%B1eira_%28Eidos%29_%285215544894%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/1736-Mui%C3%B1eira_%28Eidos%29_%285215544894%29.jpg/1280px-1736-Mui%C3%B1eira_%28Eidos%29_%285215544894%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Jose Luis Cernadas Iglesias from Coruña, España / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A1736-Mui%C3%B1eira_%28Eidos%29_%285215544894%29.jpg",
+    "description": "Este verano en los cantones coruñeses durante el festival de folclore\n\nwww.youtube.com/watch?v=FpUBUryGhCY"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/%22Gallego_%28galicien%29_dansant_la_gallegada%22_%2819749113588%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/%22Gallego_%28galicien%29_dansant_la_gallegada%22_%2819749113588%29.jpg/1280px-%22Gallego_%28galicien%29_dansant_la_gallegada%22_%2819749113588%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Gustave Doré / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%22Gallego_%28galicien%29_dansant_la_gallegada%22_%2819749113588%29.jpg",
+    "description": "Autor: Davillier, Jean Charles, barón, 1823-1883\n\nDescripción bibliográfica: L'Espagne / par Le Baron CH. Davillier ; ilustrée de 309 gravures dessinées su bois par Gustave Doré. - Paris : Librairie Hachette, 1874. - 799 p. : il.\n\nMateria: España- Geografía\nMateria: España- Usos y costumbres\nIlustrador: Doré, Gustave, 1832-1883\n\nEditor: Libreria Hachette\n\nLugar de impresión: Francia, París\n\nLocali"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Mui%C3%B1eira_Cruzada_en_Samede.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/56/Mui%C3%B1eira_Cruzada_en_Samede.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Atoblue / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMui%C3%B1eira_Cruzada_en_Samede.jpg",
+    "description": "Muiñeira Cruzada no Entroido de Samede"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/D%C3%ADa_da_Mui%C3%B1eira.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/D%C3%ADa_da_Mui%C3%B1eira.jpg/1280px-D%C3%ADa_da_Mui%C3%B1eira.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Adrián Estévez (Estevoaei) / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AD%C3%ADa_da_Mui%C3%B1eira.jpg",
+    "description": "XXXIX día da Muiñeira de Pontevedra, celebrado na avenida de Montero Ríos"
+   }
+  ],
+  "footage": [
+   {
+    "title": "é-baile: Muiñeira De Erbecedo (Coristanco)",
+    "url": "https://archive.org/details/muinheiraerbecedo",
+    "year": 2018,
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "é-baile: Muiñeira Da Pontraga (Tordoia)",
+    "url": "https://archive.org/details/muinheirapontraga",
+    "year": 2018,
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Rustic granite watermills and flowing stream waters",
+   "Carved gaita bagpipes and rhythmic clacking of scallop shells (cunchas)",
+   "Airborne leaps caught in mid-air against festival crowds",
+   "Circular and parallel line formations shifting in open plazas"
+  ],
+  "costume_notes": null,
+  "setting_notes": "Originally linked to the cooperative labour and social downtime of grinding grain, the muiñeira functions as a gallant, celebratory social dance. A prominent vocal tradition within the performance is the 'aturuxo', an intense, prolonged, high-pitched shout deployed during celebrations and romerías to express collective joy, excitement, and encouragement for the musicians and dancers.",
+  "map": {
+   "country": "Spain",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "391 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 391,
+  "counting": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "hop back",
+   "remate",
+   "let's go",
+   "putar",
+   "golpe",
+   "1 2 3 4 5 6",
+   "step kick step kick"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "the costume & setting section"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Mui%C3%B1eira",
+  "https://www.wikidata.org/wiki/Q1550501",
+  "https://es.wikipedia.org/wiki/Muñeira",
+  "https://fr.wikipedia.org/wiki/Muiñeira",
+  "https://de.wikipedia.org/wiki/Muiñeira"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "f675a56308fd2792777c97854414c4d2b59c76d43b0f0cdde28a3d29f1a666a0",
+ "hero_checked": "pass"
+}

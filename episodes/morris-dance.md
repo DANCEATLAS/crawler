@@ -1,6 +1,6 @@
 # Morris dance — episode pack
 
-*Status: complete · built 2026-12-17 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: complete · built 2026-12-18 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A seasoned 'Squire' of a Morris side, wearing a tattered top hat and baldrick, blending historical authority with a sense of fun.

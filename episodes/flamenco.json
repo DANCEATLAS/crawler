@@ -2,7 +2,7 @@
  "slug": "flamenco",
  "name": "Flamenco",
  "pack_version": "e2",
- "built_at": "2026-12-17T19:25:48Z",
+ "built_at": "2026-12-18T18:52:56Z",
  "researched_at": "2026-12-11T03:46:04Z",
  "qc_score": 10.0,
  "status": "complete",
@@ -848,11 +848,15 @@
   "counting": "1-2-3-4",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, mirror, back",
+   "views used by most teachers: front, back, side",
    "tempo progression: slow → full",
    "repetitions per step: about 4"
   ],
   "cues": [
+   "1 2 3 4",
+   "golpe y palmas",
+   "derecha",
+   "izquierda",
    "colocamos los brazos encima de nuestra cabeza",
    "bajamos a la mitad",
    "bajamos hasta la altura del ombligo",
@@ -860,11 +864,7 @@
    "hacer crculos hacia dentro y hacia fuera",
    "separando dedo por dedo",
    "stay in compas",
-   "rounded arms",
-   "keep your arms up",
-   "start off with the pinky",
-   "1 2 3 4",
-   "golpe y palmas"
+   "rounded arms"
   ],
   "common_mistakes": [
    "que no se nos caigan los codos hacia abajo",
@@ -880,21 +880,6 @@
    "music_practice"
   ],
   "steps_as_taught": [
-   {
-    "name": "Brazos básicos",
-    "counts": "",
-    "description": "Arm movements starting from above the head, moving to chest height, and then to the navel."
-   },
-   {
-    "name": "Movimiento de manos",
-    "counts": "",
-    "description": "Wrist circles combined with finger articulation from the pinky to the index finger."
-   },
-   {
-    "name": "Hand clapping rhythm in compas",
-    "counts": "1-2-3-4",
-    "description": "Hand clapping in a four-count compas rhythm for tangos."
-   },
    {
     "name": "Paso 1",
     "counts": "1-2-3-4",
@@ -914,6 +899,21 @@
     "name": "Paso 4",
     "counts": "1-2-3-4",
     "description": "Foot drag with rhythmic taps"
+   },
+   {
+    "name": "Brazos básicos",
+    "counts": "",
+    "description": "Arm movements starting from above the head, moving to chest height, and then to the navel."
+   },
+   {
+    "name": "Movimiento de manos",
+    "counts": "",
+    "description": "Wrist circles combined with finger articulation from the pinky to the index finger."
+   },
+   {
+    "name": "Hand clapping rhythm in compas",
+    "counts": "1-2-3-4",
+    "description": "Hand clapping in a four-count compas rhythm for tangos."
    }
   ]
  },
@@ -930,6 +930,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "25efb0529ef99e6556a16e2c78384ecf45588a5957e72f8160cbcc5a46f5938d",
+ "input_fingerprint": "fdb3b2d3360d9b4bca0dc9f5211dcdfbaa2c7f3155b562b6c27451c1f46edf0e",
  "hero_checked": "pass"
 }

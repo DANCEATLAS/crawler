@@ -1,6 +1,6 @@
 # Joget — episode pack
 
-*Status: draft · built 2026-12-17 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -77,7 +77,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Step forward with the right foot on the first beat
 NARRATION: Close with the left foot while maintaining a slight bounce
-NARRATION: Count it: count the Duple and triple (2/4 and 6/8) bar out loud, then in pairs of bars.
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -106,7 +106,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Duple and triple (2/4 and 6/8) bar out loud, then in pairs of bars. The meter is Duple and triple (2/4 and 6/8).
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is Duple and triple (2/4 and 6/8).
 NARRATION: Rhythm pattern: Simultaneous duple and triple beat divisions.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -118,10 +118,10 @@ NARRATION: Step 1: Step forward with the right foot on the first beat
 NARRATION: Step 2: Close with the left foot while maintaining a slight bounce
 NARRATION: Footwork from the sources: Quick, light steps often in a four-beat cycle, emphasizing the shift between duple and triple time.
 NARRATION: Drill: Static bouncing to the gong beat
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the Duple and triple (2/4 and 6/8) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step back with the right foot to return to center
@@ -129,7 +129,7 @@ NARRATION: Step 4: Repeat the sequence starting with the left foot
 NARRATION: Drill: Clapping the triple-beat over a duple-step
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: count the Duple and triple (2/4 and 6/8) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -147,7 +147,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the teasing hand gestures and rhythmic foot tapping while seated in a sturdy chair. · For children: A 'mirror game' where children must copy the 'teasing' gestures of a leader without touching them. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Duple and triple (2/4 and 6/8) bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 140 bpm
@@ -178,7 +178,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Duple and triple (2/4 and 6/8) bar out loud, then in pairs of bars. The meter is Duple and triple (2/4 and 6/8).
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is Duple and triple (2/4 and 6/8).
 NARRATION: Rhythm pattern: Simultaneous duple and triple beat divisions.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -188,10 +188,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Incorporate a teasing hand gesture, moving hands near the torso without touching the partner
 NARRATION: Drill: Maju Mundur (forward/back) steps in 4 counts
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the Duple and triple (2/4 and 6/8) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Maju Mundur: The basic forward and backward teasing step between partners.
@@ -199,7 +199,7 @@ NARRATION: Drill: Maintaining eye contact without closing the 2-foot gap
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the Duple and triple (2/4 and 6/8) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -217,7 +217,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the teasing hand gestures and rhythmic foot tapping while seated in a sturdy chair. · For children: A 'mirror game' where children must copy the 'teasing' gestures of a leader without touching them. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Duple and triple (2/4 and 6/8) bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Partners face each other, moving forward and backward or in small circles while maintaining a consistent gap.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 140 bpm
@@ -248,7 +248,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Duple and triple (2/4 and 6/8) bar out loud, then in pairs of bars. The meter is Duple and triple (2/4 and 6/8).
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is Duple and triple (2/4 and 6/8).
 NARRATION: Rhythm pattern: Simultaneous duple and triple beat divisions.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -259,10 +259,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Repeat the sequence starting with the left foot
 NARRATION: Step 2: Incorporate a teasing hand gesture, moving hands near the torso without touching the partner
 NARRATION: Drill: Synchronizing steps with a group
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the Duple and triple (2/4 and 6/8) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Maju Mundur: The basic forward and backward teasing step between partners.
@@ -270,7 +270,7 @@ NARRATION: Drill: Adding hand flourishes while maintaining the footwork speed
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the Duple and triple (2/4 and 6/8) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -288,7 +288,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the teasing hand gestures and rhythmic foot tapping while seated in a sturdy chair. · For children: A 'mirror game' where children must copy the 'teasing' gestures of a leader without touching them. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Duple and triple (2/4 and 6/8) bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Partners face each other, moving forward and backward or in small circles while maintaining a consistent gap.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 140 bpm
@@ -325,9 +325,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 383 tutorial(s) of the folk-circle family studied · videos studied: 383
-Counting: count the Duple and triple (2/4 and 6/8) bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; remate; step kick step kick; hop back; golpe; 1 2 3 4 5 6; let's go; putar
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4-5-6-7-8
+Demonstration: views used by most teachers: front; tempo progression: slow
+Cues: 1-2-3-4-5-6-7-8
 
 Sources (2): https://en.wikipedia.org/wiki/Joget; https://www.wikidata.org/wiki/Q6214746

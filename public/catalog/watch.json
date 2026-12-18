@@ -176,10 +176,10 @@
    "found_at": [],
    "studies": {
     "index": "Europe PMC and arXiv (preprints)",
-    "last_read": null,
-    "current": false,
-    "read": 0,
-    "kept": 0
+    "last_read": "2026-12-18",
+    "current": true,
+    "read": 5,
+    "kept": 1
    }
   },
   "machines_that_befriend": {
@@ -214,6 +214,22 @@
   }
  },
  "read_outside": [
+  {
+   "on": "2026-12-18",
+   "subject": "natural_behaviour_with_a_person",
+   "title": "Known in Latent, Lost in Decoding: The Representation--Execution Gap in Full-Duplex Speech",
+   "published": "2026-12-04",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "address": "https://arxiv.org/abs/2612.07578",
+   "says": "Probing four full-duplex models uncovered a universal Representation-Execution Gap, which learnable gates in BRIDGE resolved to improve turn-taking execution.",
+   "touches": "E3",
+   "how": "supports",
+   "why": "It addresses turn-taking execution and interruption handling needed for real-time interaction.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
   {
    "on": "2026-12-17",
    "subject": "children_and_devices",
@@ -439,8 +455,8 @@
    }
   }
  ],
- "studies_read": 25,
- "readings_kept": 14,
+ "studies_read": 30,
+ "readings_kept": 15,
  "subjects_no_open_index_answers": [
   "glasses",
   "assistants",
@@ -469,5 +485,5 @@
  },
  "answered": 0,
  "current": 0,
- "updated": "2026-12-17"
+ "updated": "2026-12-18"
 }

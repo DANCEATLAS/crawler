@@ -2,7 +2,7 @@
  "slug": "hit-dem-folks",
  "name": "Hit Dem Folks",
  "pack_version": "e2",
- "built_at": "2026-12-17T19:25:48Z",
+ "built_at": "2026-12-18T18:52:56Z",
  "researched_at": "2026-12-03T12:08:53Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -320,9 +320,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: bringing the leg up too far to the side resembling an a shape",
       "Teachers of this dance warn against: doing the hit in the wrong part of the music",
-      "Teachers of this dance warn against: being too lazy to try the move"
+      "Teachers of this dance warn against: being too lazy to try the move",
+      "Teachers of this dance warn against: bringing the leg up too far to the side resembling an a shape"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -472,9 +472,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: bringing the leg up too far to the side resembling an a shape",
       "Teachers of this dance warn against: doing the hit in the wrong part of the music",
-      "Teachers of this dance warn against: being too lazy to try the move"
+      "Teachers of this dance warn against: being too lazy to try the move",
+      "Teachers of this dance warn against: bringing the leg up too far to the side resembling an a shape"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -622,9 +622,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: bringing the leg up too far to the side resembling an a shape",
       "Teachers of this dance warn against: doing the hit in the wrong part of the music",
-      "Teachers of this dance warn against: being too lazy to try the move"
+      "Teachers of this dance warn against: being too lazy to try the move",
+      "Teachers of this dance warn against: bringing the leg up too far to the side resembling an a shape"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -770,23 +770,23 @@
    "tempo progression: slow → full"
   ],
   "cues": [
-   "tree pose",
-   "flex",
    "hit dem folks",
    "slam that mother down",
    "pay attention to how i'm knocking my head",
-   "bounce with it",
-   "one leg go up",
-   "put a little bounce into it",
    "in",
    "hit",
    "cross",
-   "pull"
+   "pull",
+   "tree pose",
+   "flex",
+   "bounce with it",
+   "one leg go up",
+   "put a little bounce into it"
   ],
   "common_mistakes": [
-   "bringing the leg up too far to the side resembling an a shape",
    "doing the hit in the wrong part of the music",
    "being too lazy to try the move",
+   "bringing the leg up too far to the side resembling an a shape",
    "doing it without a bounce",
    "having your arm too close in your face"
   ],
@@ -798,6 +798,22 @@
    "recap"
   ],
   "steps_as_taught": [
+   {
+    "name": "Hit Dem Folks",
+    "counts": "1-2",
+    "description": "step with left foot, then right foot; bend body, left arm on top, then switch",
+    "t": "1:01"
+   },
+   {
+    "name": "Hit Dem Folks Core Move",
+    "counts": "1-2-3 / 5-6-7-8",
+    "description": "Cross arms twice, then hit with an arm up and opposite leg lift."
+   },
+   {
+    "name": "Hit Dem Folks",
+    "counts": "1-2-3 and 4 5-6-7 and 8",
+    "description": "Cross arms twice, pull up and hit with leg lift"
+   },
    {
     "name": "Tree pose leg lift",
     "counts": "",
@@ -814,17 +830,6 @@
     "description": "Hand on chest or lower down taking a bow"
    },
    {
-    "name": "Hit Dem Folks",
-    "counts": "1-2",
-    "description": "step with left foot, then right foot; bend body, left arm on top, then switch",
-    "t": "1:01"
-   },
-   {
-    "name": "Hit Dem Folks Core Move",
-    "counts": "1-2-3 / 5-6-7-8",
-    "description": "Cross arms twice, then hit with an arm up and opposite leg lift."
-   },
-   {
     "name": "Hit Dem Folks variation 1",
     "counts": "",
     "description": "Raise one leg up on tiptoes with a bounce and punch arm upwards."
@@ -838,11 +843,6 @@
     "name": "Hit Dem Folks variation 3",
     "counts": "",
     "description": "Using two hands in the hit pose."
-   },
-   {
-    "name": "Hit Dem Folks",
-    "counts": "1-2-3 and 4 5-6-7 and 8",
-    "description": "Cross arms twice, pull up and hit with leg lift"
    }
   ]
  },
@@ -861,6 +861,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "fbdc127820587982991f7666a8a4643a56fadb0628017a2423d447fb19a81ebd",
+ "input_fingerprint": "482d0a5724283d4aff213f93184319ca99211cec3534184f7877ad60b69759c0",
  "hero_checked": "pass"
 }

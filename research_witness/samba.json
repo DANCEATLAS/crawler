@@ -2,7 +2,7 @@
  "slug": "samba",
  "version": 4,
  "fingerprint": "082b617699d693d5",
- "asked_at": "2026-12-17T19:39:42Z",
+ "asked_at": "2026-12-18T19:00:16Z",
  "human_verified": false,
  "read_against": [
   {
@@ -79,20 +79,86 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "Samba is a broad term for many of the rhythms that compose the better known Brazilian music genres",
+   "stands_on": "https://en.wikipedia.org/wiki/Samba",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 2005 UNESCO declared Samba de Roda part of Intangible Cultural Heritage of Humanity",
+   "stands_on": "https://en.wikipedia.org/wiki/Samba",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Samba_(musique)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La samba de roda, forme ancestrale de danse de samba originaire du Recôncavo de Bahia, est pour sa part inscrite comme chefs-d'œuvre du patrimoine oral et immatériel de l'humanité par l'UNESCO en 2005."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Its traditional instrumentation is composed of percussion instruments such as the pandeiro, cuíca, tamborim, ganzá and surdo",
+   "stands_on": "https://en.wikipedia.org/wiki/Samba",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Fue llevada a Río de Janeiro tras la abolición de la esclavitud en 1888, por los negros traídos como esclavos",
+   "stands_on": "https://es.wikipedia.org/wiki/Samba_(música)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "La samba urbaine de Rio a essentiellement un rythme 2/4 et un tempo varié",
+   "stands_on": "https://fr.wikipedia.org/wiki/Samba_(musique)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "1928 wurde in Rio die erste Sambaschule namens Deixa Falar gegründet.",
+   "stands_on": "https://de.wikipedia.org/wiki/Samba_(Musik)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Samba de Roda, which involves music, dance and poetry, is a popular festive event",
+   "stands_on": "https://ich.unesco.org/en/RL/00101",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
   "offered": 3,
   "names_nothing": 0,
   "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 1,
+  "otherwise": 0,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "one_reading",
+ "refused": [
+  {
+   "statement": 5,
+   "source": "https://es.wikipedia.org/wiki/Samba_(música)",
+   "quote": "En los años 1930, un grupo de músicos liderados por Ismael Silva, entre quienes estaba Heitor dos Prazeres, fundó la primera escuela de samba, Deixa Falar, en el barrio de Estácio.",
+   "why": "the two readers differed"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

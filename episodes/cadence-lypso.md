@@ -1,8 +1,8 @@
 # Cadence-lypso — episode pack
 
-*Status: draft · built 2026-12-17 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A Dominican cultural historian and veteran musician who witnessed the 1970s dancehall explosion firsthand.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Creole Beat That Shook the Caribbean
 NARRATION: This is Cadence-lypso. 1970s.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (fxNmeRJhlx8)
 ON SCREEN: Title card: Cadence-lypso · Dominica · 1970s
 MUSIC: theme (30 s)
 
@@ -32,7 +32,7 @@ ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (fxNmeRJhlx8)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Dance clubs, music halls, and outdoor festival savannahs
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -111,7 +111,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 NEEDS: teaching steps
@@ -173,7 +173,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 NEEDS: teaching steps
@@ -235,7 +235,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 NEEDS: teaching steps
@@ -288,7 +288,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Cadence-lypso thrived in commercial dance clubs, school dances, dance halls, and open-air festival spaces such as Roseau's Newtown Savannah. Overseas, Dominican performers played iconic Parisian venues including the Théâtre Noir, Cirque d'Hiver, and Théâtre de la Renaissance. Visual aesthetics and community style reflected the 1970s Black Power and Rastafarian movements, emphasizing Black identity, pro-African pride, and contemporary popular fashion.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'fxNmeRJhlx8', 'checked_by_vision_model': False, 'title': 'Gordon Henderson returns for Cadence Lypso Tribute'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Brass horn sections gleaming under vintage dancehall stage lights, Early synthesizer keyboards and dual electric guitars, Archival posters of Exile One and Grammacks in 1970s attire, Community crowds grooving at the open-air Newtown Savannah
@@ -298,9 +298,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 38 tutorial(s) of the latin-caribbean family studied · videos studied: 38
+Source: 39 tutorial(s) of the latin-caribbean family studied · videos studied: 39
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: change your weight; change the angle; one two three five six seven; forward on one back on five; march on the spot; walk forward; do it again; to the side; turn; tuck your elbows into your sides; keep your partner close to you; step to the left
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 2
+Cues: let it go; open lunge; simple turn; illusion; left right left; right left right; shift your weight; hands above the waist; one two three tap five six seven tap; one two three four five six seven eight; abre cierra abre tap; ancho de tus hombros
 
 Sources (3): https://en.wikipedia.org/wiki/Cadence-lypso; https://www.wikidata.org/wiki/Q2932658; https://fr.wikipedia.org/wiki/Cadence-lypso

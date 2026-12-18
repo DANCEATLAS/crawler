@@ -5,15 +5,19 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
+  "held": 3,
   "one_witness": 8,
-  "missing": 21
+  "missing": 18
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "held",
+   "value": "Cueca",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "a work's own title"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -113,13 +117,43 @@
  },
  "canon": {
   "songs": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Cueca del coto celoso",
+     "by": null,
+     "year": "1983",
+     "wikidata": "Q123924116",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
   },
   "performers": {
    "state": "missing"
   },
   "albums": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Las cuecas del tío Roberto",
+     "by": "Ángel Parra",
+     "year": "1972",
+     "wikidata": "Q5971035",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
   },
   "recordings": {
    "state": "missing"
@@ -155,5 +189,5 @@
   "the_tradition_is_named": "Chile, South America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-17"
+ "updated": "2026-12-18"
 }

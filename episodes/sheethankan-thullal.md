@@ -1,8 +1,8 @@
 # Sheethankan Thullal — episode pack
 
-*Status: draft · built 2026-12-17 · judge 8.65 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 8.65 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; a hero video; licensed reference footage; signature moves; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed reference footage; signature moves; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Slow Poetry of Ambalappuzha
 NARRATION: This is Sheethankan Thullal. 18th century.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (SCSENIqvQS4)
 ON SCREEN: Title card: Sheethankan Thullal · India · 18th century
 MUSIC: theme (30 s)
 
@@ -32,7 +32,7 @@ MUSIC: underscore
 ### 4. Watch it (75 s) · `watch`
 NARRATION: The dance is performed in a very slow tempo, with the performer emphasizing gestures over vocal actions.
 NARRATION: A minimum of three people is required: one to perform and two to play musical instruments.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (SCSENIqvQS4)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Staged performance with at least one performer and two musicians
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -282,7 +282,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Performers apply yellow-colored powder to their faces and wear costumes constructed from coconut leaves. Performances typically occur at midnight, though they may take place during the day without the use of stage lamps.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'SCSENIqvQS4', 'checked_by_vision_model': True, 'title': 'Seethankan Thullal | ഒരു ശീതങ്കൻ തുള്ളൽ അവതരണം | Kunchan Nambiar Memorial Lakkidi'}
 Images: 3 licensed — Mohanraj Kolathapilly / Wikimedia Commons / CC BY-SA 2.0 (CC BY-SA 2.0); Pranchiyettan / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Mohanraj Kolathapilly / Wikimedia Commons / CC BY-SA 2.0 (CC BY-SA 2.0)
 Footage: MISSING
 Motifs: Yellow facial powder, Coconut leaf costumes, Midnight stage lighting
@@ -292,9 +292,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 95 tutorial(s) of the ritual-sacred family studied · videos studied: 95
+Source: 96 tutorial(s) of the ritual-sacred family studied · videos studied: 96
 Counting: count the Kakali bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; deong-ttakki-deongtta-eolssu; satu dua tiga empat; uno dos; one two three; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; dhalangu thakadhi thakatha thikithathom; thakka dhimmi thakka jonnu; keep those shoulders down
+Cues: 1-2-3; 1-2-3-4; uno dos; deong-ttakki-deongtta-eolssu; one two three; satu dua tiga empat; patia; lua pati; le manu; turn to your right side; you have to smile; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2
 
 Sources (2): https://en.wikipedia.org/wiki/Sheethankan_Thullal; https://www.wikidata.org/wiki/Q16134567

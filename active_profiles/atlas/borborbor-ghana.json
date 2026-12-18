@@ -1,0 +1,132 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Dancers hold two white handkerchiefs while performing.",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "1017a5c000d5a877ce06f06bb592e6060980a54529ff9cc5287284db41a9e91e",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture, formation_and_space, what_to_avoid",
+      "music_structure: meter, rhythm_pattern, sound_description",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What instrumentation and rhythmic drum patterns accompany Borborbor performances? Evidence needed: Ethnomusicological transcription or recorded audio breakdown of Borborbor drumming ensembles."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact basic footwork counts, posture, and handkerchief motion patterns used in traditional Borborbor? Evidence needed: Field video analysis or practical instructional demonstration by an Ewe dance master."
+    ]
+  },
+  "id": "atlas:borborbor-ghana",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Borborbor",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "c67cbc149c5b6a9e",
+      "next_evidence": "Field video analysis or practical instructional demonstration by an Ewe dance master.",
+      "question": "What are the exact basic footwork counts, posture, and handkerchief motion patterns used in traditional Borborbor?",
+      "source": "https://en.wikipedia.org/wiki/Borborbor",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement technique details are absent from current textual sources, preventing accurate instructional step breakdown."
+    },
+    {
+      "domain": "research",
+      "id": "d60d2c2a3d28dd91",
+      "next_evidence": "Ethnomusicological transcription or recorded audio breakdown of Borborbor drumming ensembles.",
+      "question": "What instrumentation and rhythmic drum patterns accompany Borborbor performances?",
+      "source": "https://en.wikipedia.org/wiki/Borborbor",
+      "status": "candidate_unreviewed",
+      "why_needed": "Musical specifications are unlisted in the sources beyond scholar citations."
+    }
+  ],
+  "research_file": "research_results/borborbor-ghana.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "borborbor-ghana",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Borborbor",
+    "https://www.wikidata.org/wiki/Q4944382"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

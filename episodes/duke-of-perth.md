@@ -1,8 +1,8 @@
 # Duke of Perth — episode pack
 
-*Status: draft · built 2026-12-17 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; notable figures; two or more connections; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; notable figures; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A traditional Scottish dance master with a focus on historical accuracy and social grace.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Reel of the Hunt Ball
 NARRATION: This is Duke of Perth. 19th century.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (jIA78PzTVOE)
 ON SCREEN: Title card: Duke of Perth · Scotland · 19th century
 MUSIC: theme (30 s)
 
@@ -31,7 +31,7 @@ ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (jIA78PzTVOE)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Longwise sets (standard for Scottish country dance)
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -288,7 +288,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Historically performed at hunt balls in the regions of Angus, east Fife, and Perthshire.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'jIA78PzTVOE', 'checked_by_vision_model': True, 'title': 'The Duke of Perth'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Tartan sashes, Wooden ballroom floors, Fiddle bows, Perthshire landscapes
@@ -298,9 +298,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 383 tutorial(s) of the folk-circle family studied · videos studied: 383
+Source: 391 tutorial(s) of the folk-circle family studied · videos studied: 391
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; remate; step kick step kick; hop back; golpe; 1 2 3 4 5 6; let's go; putar
+Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; remate; let's go; putar; golpe; 1 2 3 4 5 6; step kick step kick
 
 Sources (2): https://en.wikipedia.org/wiki/Duke_of_Perth_(reel); https://www.wikidata.org/wiki/Q5313084

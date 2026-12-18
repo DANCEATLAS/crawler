@@ -35,16 +35,6 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Troika_(dance)",
   "wikidata_qid": "Q2471215",
   "unesco": false,
-  "hero_video_youtube_id": "CEKgwXSFByI",
-  "video_stack": [
-   {
-    "youtube_id": "CEKgwXSFByI",
-    "role": "hero",
-    "title": "Troika",
-    "channel": "Peter Schneeweis",
-    "hd": false
-   }
-  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -58,10 +48,9 @@
   "profile_long": "The Troika takes its name from the Russian three-horse harness team historically used to pull sleds and carriages across open country. In 1948, choreographer Nadezhda Nadezhdina developed the initial staged folk choreography for her newly founded folklore dance troupe, Beryozka. Drawing inspiration from rural Russian social dances, Nadezhdina structured the performance around groups of three dancers who mimic the prancing gait and unified momentum of horses in harness. While the original 1948 formulation placed a male dancer in the center flanked by two female partners, subsequent arrangements developed combinations featuring one woman between two men or all-female trios. Following its debut with Beryozka, the piece was adopted widely across Russian ethnographic dance ensembles and amateur groups, establishing itself as a staple of concert folk dance.\n\nThe dance is organized along a large communal ring where multiple trios stand one behind the other facing counterclockwise. The choreography is structured in four distinct phases of equal duration that repeat continuously until the music concludes. In the first phase, each trio joins hands side by side and moves forward along the circle with light, rhythmic trotting steps. This forward travel establishes the carriage formation, matching the synchronized clip of a horse team. The second phase introduces an arching underpass figure: the central dancer raises their left arm towards the center of the ring, allowing the dancer on the right to pass underneath the arch. The center dancer follows behind, turns, and raises the right arm to guide the left-hand partner through, returning all three into their original line of three.\n\nIn the third phase, the trio breaks out of the forward-facing line to form a tight three-person ring, resting their hands on one another's shoulders. They circle clockwise at a lively pace, capping the final two beats of the phrase with two sharp foot stamps, one stamp on each beat. In the fourth phase, the three dancers immediately reverse direction, circling counterclockwise. On the concluding beats of this final phase, the two outer partners eject or push the center dancer forward along the line of dance. The center dancer runs ahead to catch the waiting pair directly in front, instantly reforming the troika structure with a new set of partners as the cycle recommences.\n\nCostume and musical arrangements in historical concert performances reflect regional Russian folk traditions, though specific musical scores, meters, and garment details are not described in sources. The dance shares structural and cultural affinities with several European trio dances. In Poland, the folk dance Trojak features a similar three-person formation with a central dancer flanked by two partners. A related German contra dance called Triolet was recorded in 1829 for groups of one man and two women, while a Cajun dance bearing the name Troika has also been documented, with folklorists suggesting an origin linked to Russian Cossack troops stationed in Paris.",
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "pass",
-   "checked_at": "2026-12-17T17:48:21Z",
+   "verdict": "fail",
+   "checked_at": "2026-12-17T19:01:11Z",
    "soft_fail": []
   },
   "tutorials": [
@@ -299,7 +288,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 8,
   "of": 15,
   "missing": [
    {
@@ -319,6 +308,10 @@
     "label": "the instruments and what the music sounds like"
    },
    {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    },
@@ -332,11 +325,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 8,
+  "gaps": 9,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/troika-dance.json"
  },
- "fingerprint": "36acc38a30d394e3",
- "updated": "2026-12-17"
+ "fingerprint": "a4f725275190751a",
+ "updated": "2026-12-18"
 }

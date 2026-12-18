@@ -52,6 +52,13 @@
     "https://arxiv.org/abs/2610.35725",
     "https://arxiv.org/abs/2611.28029",
     "https://arxiv.org/abs/2606.30942"
+   ],
+   "natural_behaviour_with_a_person": [
+    "https://arxiv.org/abs/2612.28180",
+    "https://arxiv.org/abs/2612.16012",
+    "https://arxiv.org/abs/2612.09197",
+    "https://arxiv.org/abs/2612.08536",
+    "https://arxiv.org/abs/2612.07578"
    ]
   },
   "last_read": {
@@ -59,21 +66,24 @@
    "why_people_stay": "2026-12-14",
    "teaching_with_devices": "2026-12-15",
    "makers_of_music": "2026-12-16",
-   "children_and_devices": "2026-12-17"
+   "children_and_devices": "2026-12-17",
+   "natural_behaviour_with_a_person": "2026-12-18"
   },
   "read": {
    "makers_of_motion": 5,
    "why_people_stay": 5,
    "teaching_with_devices": 5,
    "makers_of_music": 5,
-   "children_and_devices": 5
+   "children_and_devices": 5,
+   "natural_behaviour_with_a_person": 5
   },
   "kept": {
    "makers_of_motion": 2,
    "why_people_stay": 4,
    "teaching_with_devices": 3,
    "makers_of_music": 3,
-   "children_and_devices": 2
+   "children_and_devices": 2,
+   "natural_behaviour_with_a_person": 1
   },
   "found": [
    {
@@ -299,6 +309,22 @@
      "read": "gemini-3.5-flash-lite",
      "confirmed": "gemini-3.1-flash-lite"
     }
+   },
+   {
+    "on": "2026-12-18",
+    "subject": "natural_behaviour_with_a_person",
+    "title": "Known in Latent, Lost in Decoding: The Representation--Execution Gap in Full-Duplex Speech",
+    "published": "2026-12-04",
+    "journal": "arXiv (a preprint: not reviewed)",
+    "address": "https://arxiv.org/abs/2612.07578",
+    "says": "Probing four full-duplex models uncovered a universal Representation-Execution Gap, which learnable gates in BRIDGE resolved to improve turn-taking execution.",
+    "touches": "E3",
+    "how": "supports",
+    "why": "It addresses turn-taking execution and interruption handling needed for real-time interaction.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
    }
   ],
   "nights": [
@@ -373,8 +399,23 @@
     ],
     "how": "read",
     "kept": 2
+   },
+   {
+    "day": "2026-12-18",
+    "subject": "natural_behaviour_with_a_person",
+    "from_the_second_index": 25,
+    "in_the_index": 31,
+    "given_newest_first": true,
+    "new": 5,
+    "readings": 2,
+    "models": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "how": "read",
+    "kept": 1
    }
   ],
-  "turn": 5
+  "turn": 6
  }
 }

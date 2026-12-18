@@ -1,6 +1,6 @@
 # Polka — episode pack
 
-*Status: complete · built 2026-12-17 · judge 9.65 · 6/7 claims verified · narration assembled from the profile*
+*Status: complete · built 2026-12-18 · judge 9.65 · 6/7 claims verified · narration assembled from the profile*
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic cultural historian who isn't afraid to break a sweat demonstrating the 'Schnellpolka'.
@@ -78,7 +78,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Step forward or sideways with the leading foot (Count 1)
 NARRATION: Close the trailing foot to the leading foot (Count &)
-NARRATION: Count it: 1-2-3.
+NARRATION: Count it: 1-and-2 / 3-and-4 / triple-1 / triple-2.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -107,7 +107,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3. The meter is 2/4.
+NARRATION: Count: 1-and-2 / 3-and-4 / triple-1 / triple-2. The meter is 2/4.
 NARRATION: Rhythm pattern: Staccato eighth and sixteenth notes with a strong downbeat and 'oom-pah' bass..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,7 +122,7 @@ NARRATION: Drill: Side-close-side steps to a slow 2/4 beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-and-2 / 3-and-4 / triple-1 / triple-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step forward or sideways again with the leading foot (Count 2)
@@ -130,7 +130,7 @@ NARRATION: Step 4: Perform a small hop or lift on the leading foot while bringin
 NARRATION: Drill: Walking the 'step-close-step' in a straight line
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-and-2 / 3-and-4 / triple-1 / triple-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -151,7 +151,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 'step-close-step' using only the feet while seated, tapping toes to the 2/4 rhythm. · For children: The 'White Horse' game: children dance the polka step in a circle, and when the music stops, they must 'freeze' like a statue of a horse. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: 1-and-2 / 3-and-4 / triple-1 / triple-2.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -182,7 +182,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3. The meter is 2/4.
+NARRATION: Count: 1-and-2 / 3-and-4 / triple-1 / triple-2. The meter is 2/4.
 NARRATION: Rhythm pattern: Staccato eighth and sixteenth notes with a strong downbeat and 'oom-pah' bass..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -196,7 +196,7 @@ NARRATION: Drill: Adding a small lift (hop) on the final '&' count
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-and-2 / 3-and-4 / triple-1 / triple-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step forward or sideways again with the leading foot (Count 2)
@@ -207,7 +207,7 @@ NARRATION: Drill: Practicing the step-hop while turning 90 degrees
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-and-2 / 3-and-4 / triple-1 / triple-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -228,7 +228,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 'step-close-step' using only the feet while seated, tapping toes to the 2/4 rhythm. · For children: The 'White Horse' game: children dance the polka step in a circle, and when the music stops, they must 'freeze' like a statue of a horse. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: 1-and-2 / 3-and-4 / triple-1 / triple-2.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples travel counter-clockwise around the dance floor in a circular path.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -259,7 +259,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3. The meter is 2/4.
+NARRATION: Count: 1-and-2 / 3-and-4 / triple-1 / triple-2. The meter is 2/4.
 NARRATION: Rhythm pattern: Staccato eighth and sixteenth notes with a strong downbeat and 'oom-pah' bass..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -273,7 +273,7 @@ NARRATION: Drill: Increasing tempo to 140+ bpm
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-and-2 / 3-and-4 / triple-1 / triple-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Polka Step: A chassis step (step-close-step) followed by a hop.
@@ -282,7 +282,7 @@ NARRATION: Drill: Executing full rotations while traveling the circle
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-and-2 / 3-and-4 / triple-1 / triple-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -303,7 +303,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 'step-close-step' using only the feet while seated, tapping toes to the 2/4 rhythm. · For children: The 'White Horse' game: children dance the polka step in a circle, and when the music stops, they must 'freeze' like a statue of a horse. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: 1-and-2 / 3-and-4 / triple-1 / triple-2.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples travel counter-clockwise around the dance floor in a circular path.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -343,9 +343,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3
+Counting: 1-and-2 / 3-and-4 / triple-1 / triple-2
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full
-Cues: right foot left foot right foot; 1 2 3; triple step; start and finish; yes and no
+Cues: triple step; start and finish; yes and no; right foot left foot right foot; 1 2 3
 Common mistakes the studied teachers name: zigzagging instead of staying in a straight line; blurring the lines of which triple has the turn
 
 Sources (8): https://en.wikipedia.org/wiki/Polka; https://www.wikidata.org/wiki/Q153071; https://es.wikipedia.org/wiki/Polca; https://fr.wikipedia.org/wiki/Polka_(danse); https://pt.wikipedia.org/wiki/Polca; https://de.wikipedia.org/wiki/Polka; https://archive.org/details/danceman235; https://archive.org/details/concertinahowtop00devi

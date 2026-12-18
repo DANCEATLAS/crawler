@@ -1,6 +1,6 @@
 # Tango Liso — episode pack
 
-*Status: draft · built 2026-12-17 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -340,9 +340,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 48 tutorial(s) of the ballroom-partner family studied · videos studied: 48
+Source: 50 tutorial(s) of the ballroom-partner family studied · videos studied: 50
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: side close side; slow slow quick quick; 1 2 3; side step; side; 1-2-3; side together side; triple step; heel heel ball ball flat; side together; gentlemen left lady right; step point step point
+Cues: side close side; 1-2-3; side together side; side step; 1 2 3; side; slow slow quick quick; triple step; man starts with right foot forward; lady starts with left foot back; back it up; walk walk
 
 Sources (2): https://en.wikipedia.org/wiki/Tango_Liso; https://www.wikidata.org/wiki/Q131378736

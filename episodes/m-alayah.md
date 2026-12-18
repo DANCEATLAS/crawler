@@ -1,8 +1,8 @@
 # M'alayah — episode pack
 
-*Status: draft · built 2026-12-17 · judge 9.6 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 9.6 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; notable figures; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; notable figures; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A respected community elder or a seasoned wedding performer from the UAE.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Pulse of the Gulf
 NARRATION: This is M'alayah. Contemporary/Traditional.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (FTcztieVUIk)
 ON SCREEN: Title card: M'alayah · Oman, United Arab Emirates · Contemporary/Traditional
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: The dance is defined by rapid, rhythmic movements of the hips and but
 NARRATION: Dancers synchronize these isolations with the beat of local folk songs.
 NARRATION: The technique involves high-frequency vibrations of the lower body, often maintaining a stable upper body to emphasize the pelvic and gluteal motion.
 NARRATION: Watch for Hip Vibration.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (FTcztieVUIk)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Social gatherings and weddings
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -305,7 +305,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The dance is most commonly performed at weddings. Dancers typically wear traditional Gulf attire, though the sources do not specify unique costume requirements beyond the standard celebratory dress of the region. The setting is usually a social, communal space such as a wedding hall or a private home during festivities.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'FTcztieVUIk', 'checked_by_vision_model': False, 'title': 'مع فرقة المالود  - دور معلاية 😍🔥 ( حفلة الورقاء ) '}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Traditional Gulf wedding decor, Rapidly moving fabric over the hips, Percussive instruments
@@ -315,9 +315,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 383 tutorial(s) of the folk-circle family studied · videos studied: 383
+Source: 391 tutorial(s) of the folk-circle family studied · videos studied: 391
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; remate; step kick step kick; hop back; golpe; 1 2 3 4 5 6; let's go; putar
+Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; remate; let's go; putar; golpe; 1 2 3 4 5 6; step kick step kick
 
 Sources (2): https://en.wikipedia.org/wiki/M%27alayah; https://www.wikidata.org/wiki/Q6711892

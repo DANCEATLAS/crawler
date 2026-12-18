@@ -1,0 +1,110 @@
+{
+ "slug": "hopak",
+ "version": 4,
+ "fingerprint": "5948cb9c83bbfbe7",
+ "asked_at": "2026-12-18T19:20:38Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Hopak",
+   "kind": "encyclopedia",
+   "chars": 9091
+  },
+  {
+   "url": "https://archive.org/details/voropaj",
+   "kind": "book",
+   "chars": 1091
+  },
+  {
+   "url": "https://doi.org/10.51678/2226-0072-2024-4-668-697",
+   "kind": "study",
+   "chars": 1274,
+   "index": "doaj",
+   "title": "Piano Pieces by M.P. Mussorgsky. Article I. Dancing, Opera Scenes, Scherzo"
+  },
+  {
+   "url": "https://doi.org/10.16926/sit.2023.03.03",
+   "kind": "study",
+   "chars": 1363,
+   "index": "doaj",
+   "title": "Volodymyr Pilat – the creator and leader of the Fighting Hopak style. Contribution to the modern history of Ukrainian martial arts"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Hopak originated in the 16th century among the Zaporozhian Cossacks.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hopak",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The name Hopak comes from the verb 'hopaty' meaning to hop.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hopak",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Modern concert Hopak was developed by Vasyl Verkhovynets.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hopak",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The 1935 London Hopak was a 3-part dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hopak",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Hopak is performed in pairs in village settings.",
+   "stands_on": "https://archive.org/details/voropaj",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is considered the national dance of Ukraine.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hopak",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 1,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 0,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 4,
+   "source": "https://en.wikipedia.org/wiki/Hopak",
+   "quote": "Hopak (Ukrainian: гопак, IPA: [ɦoˈpɑk]) is a Ukrainian folk dance originating as a male dance among the Zaporozhian Cossacks, but later danced by couples, male soloists, and mixed groups of dancers.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 2,
+  "hal": 0,
+  "eric": 0
+ }
+}

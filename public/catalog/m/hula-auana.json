@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 2,
-  "one_witness": 4,
-  "missing": 23
+  "one_witness": 8,
+  "missing": 19
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -30,7 +30,11 @@
    ]
   },
   "described": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "A melodic, Western-influenced sound featuring acoustic stringed instruments and vocal harmonies.",
+   "witnesses": [
+    "the dance's research"
+   ]
   }
  },
  "time": {
@@ -107,10 +111,24 @@
  },
  "sound": {
   "instruments": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    "Guitar",
+    "ʻUkulele",
+    "Double bass",
+    "Steel guitar"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
   },
   "voice": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "Lead voice in a major scale with occasional harmony.",
+   "witnesses": [
+    "the dance's research"
+   ]
   },
   "key_and_mode": {
    "state": "missing"
@@ -124,7 +142,11 @@
  },
  "form": {
   "form": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "Strophic text format.",
+   "witnesses": [
+    "the dance's research"
+   ]
   },
   "length": {
    "state": "missing"
@@ -213,5 +235,5 @@
   "the_tradition_is_named": "USA (Hawaii), Hawaii",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-11"
+ "updated": "2026-12-18"
 }

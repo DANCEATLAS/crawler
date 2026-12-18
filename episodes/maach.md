@@ -1,6 +1,6 @@
 # Maach — episode pack
 
-*Status: draft · built 2026-12-17 · judge 9.45 · 17/17 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 9.45 · 17/17 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); posture, arms and hands; the how-it-is-danced section; signature moves; what to avoid / common mistakes
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Maach: The Dawn-Long Songs of Malwa's Stage
 NARRATION: This is Maach. 18th-19th century origins, shaped in 19th century.
-ON SCREEN: Hero video, first 10 seconds (zv9k0fOg7Zg)
+ON SCREEN: Hero video, first 10 seconds (AUBrosATMuU)
 ON SCREEN: Title card: Maach · India · 18th-19th century origins, shaped in 19th century
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ ON SCREEN: Footage: Maach (https://archive.org/details/dni.ncaa.CVI-SUR_R_1260-U
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-ON SCREEN: Hero video full screen, 30–45 s (zv9k0fOg7Zg)
+ON SCREEN: Hero video full screen, 30–45 s (AUBrosATMuU)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Performed on a raised stage (manch) with dancers moving individually or in groups; no partner work
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -304,7 +304,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'zv9k0fOg7Zg', 'checked_by_vision_model': False, 'title': 'Maach..A Theatrical Folk Form'}
+Hero video: {'youtube_id': 'AUBrosATMuU', 'checked_by_vision_model': False, 'title': 'ਪਟਿਆਲਾ ਅਬਲੋਵਾਲ ਵਿਖੇ ਹਰ ਘਰ ਤਰੰਗਾ ਦੀ ਮੁਹਿਮ ਤਹਿਤ ਤਿਰੰਗਾ ਮਾਚ ਕੱਢਿਆ ਗਿਆ'}
 Images: 0 licensed
 Footage: Maach — https://archive.org/details/dni.ncaa.CVI-SUR_R_1260-UMHB; Maach — https://archive.org/details/dni.ncaa.CVI-SUR_R_1257-UMHB
 Motifs: raised stage (manch), colorful costumes, clouds of colored powder, traditional instruments, male performers in female roles
@@ -314,9 +314,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 383 tutorial(s) of the folk-circle family studied · videos studied: 383
+Source: 391 tutorial(s) of the folk-circle family studied · videos studied: 391
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; remate; step kick step kick; hop back; golpe; 1 2 3 4 5 6; let's go; putar
+Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; remate; let's go; putar; golpe; 1 2 3 4 5 6; step kick step kick
 
 Sources (2): https://en.wikipedia.org/wiki/Maach; https://www.wikidata.org/wiki/Q13560108

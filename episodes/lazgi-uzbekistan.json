@@ -1,0 +1,831 @@
+{
+ "slug": "lazgi-uzbekistan",
+ "name": "Lazgi (Khorezm Dance)",
+ "pack_version": "e2",
+ "built_at": "2026-12-18T18:52:57Z",
+ "researched_at": "2026-12-18T17:06:20Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An energetic Uzbek master dancer who emphasizes expressive hand isolations and rhythmic acceleration.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Lazgi (Khorezm Dance)",
+   "Lyazgi",
+   "Khorazm Lazgi",
+   "Khorezm dance Lazgi"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Lazgi (Khorezm Dance)",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Awakening Soul of Khorezm",
+     "This is Lazgi (Khorezm Dance). Ancient origin; UNESCO listed 2019."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (DpzKWoEZxDs)",
+     "Title card: Lazgi (Khorezm Dance) · Uzbekistan · Ancient origin; UNESCO listed 2019"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Lazgi originates from the Khorezm region of Uzbekistan.",
+     "Oral traditions explain its creation through stories of staying warm in cold weather or the soul entering a clay human body.",
+     "Komiljon Otaniyozov helped popularize the dance by advocating for its inclusion in the 1958 film Maftuningman."
+    ],
+    "on_screen": [
+     "Map: Uzbekistan · Central Asia",
+     "Image — MISSING"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Lazgi symbolizes the soul animating the human body and warming the spirit.",
+     "It is showcased at weddings, cultural events, and regional dance festivals, embodying Khorezmian cultural identity.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The performance starts slowly on bent legs.",
+     "Dancers initiate movement in the fingers, wrists, and elbows before involving the whole body.",
+     "As tempo builds, complex foot, hand, and torso combinations alternate with musical section repetitions.",
+     "Watch for Finger and Wrist Awakening, Shoulder Shaking."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (DpzKWoEZxDs)",
+     "Captions name each signature move as it appears",
+     "Formation: Solo or group stage alignment"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Music is set in 6/8 meter with a lively rhythm comprising an introduction and three parts.",
+     "Instruments include surnay, dutor, qayroq (stone castanets), garmon, and drums.",
+     "Listen for the Surnay, Dutor, Qayroq (stone castanets), Garmon.",
+     "The pulse is 6/8.",
+     "A 6/8 rhythm driving an accelerating melody played on surnay, dutor, or garmon, accompanied by stone castanets (qayroq) and vocal calls."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Loyiq — A. Otajonov and M. Rahimov; Kimni sevar yorisan — K. Otaniyozov; Parang roʻmol — O. Khudoyshukurov",
+     "Waveform or rhythm-pattern graphic: Lively 6/8 meter beginning slowly and steadily increasing in tempo across three main musical sections"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Performers wear traditional Khorezmian apparel.",
+     "A notable feature is the attachment of small bells to the hands that ring as hands move.",
+     "Settings range from local festive gatherings and international opera houses to the biennial Lazgi International Dance Festival in Khiva."
+    ],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Dancers Tamara Khanum, Mukarrama Turgunbayeva, and Gavhar Matyakubova brought the dance to world stages.",
+     "Musicians Komiljon Otaniyozov, Abdusharif Otajonov, and Matniyoz Yusupov modernized and documented the music.",
+     "Khorezm traditional types include Qayroq lazgi, Dutor lazgi, Surnay lazgi, Masxaraboz lazgi, Saroy lazgi, Changak lazgi, Khiva lazgi, and Garmon lazgi.",
+     "Originating in Khorezm folk heritage, Lazgi has evolved into structured instrumental genres, lyrical yalla songs, classical suite adaptations, and contemporary ballet staged worldwide."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [],
+    "on_screen": [
+     "Connections — MISSING"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Awaken fingers, wrists, and elbows while keeping knees slightly bent",
+     "Isolate shoulder shakes in sync with the 6/8 pulse",
+     "Count it: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover Lazgi, Uzbekistan's explosive dance of spirit, fire, and accelerating rhythm.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master finger, wrist, and elbow isolations",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master finger, wrist, and elbow isolations.",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic Uzbek master dancer who emphasizes expressive hand isolations and rhythmic acceleration."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Bent knees with isolated mobility in fingers, wrists, elbows, and shoulders",
+      "Hand shaking and wrist rotations, often accented by hand bells",
+      "Full-body engagement progressing from small isolations to intense torso movements"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.",
+      "Rhythm pattern: Lively 6/8 meter beginning slowly and steadily increasing in tempo across three main musical sections.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Awaken fingers, wrists, and elbows while keeping knees slightly bent",
+      "Step 2: Isolate shoulder shakes in sync with the 6/8 pulse",
+      "Footwork from the sources: Complex step combinations performed on bent legs",
+      "Drill: Practice wrist rotations in slow 6/8 count"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Step on bent knees while executing rapid hand flutter",
+      "Step 4: Accelerate footwork and body turns as tempo increases",
+      "Drill: Isolate individual finger flexes keeping arms relaxed"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Combine wrist turns with slight knee bends"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid starting at maximum speed; the dance must build gradually from fingers to full body."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform finger, wrist, elbow, and shoulder isolations from a secure chair, following the 6/8 musical rhythm without stepping. · For children: Play 'Soul Awakening', starting frozen like clay statues and reviving one body part at a time as the music speeds up."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform finger, wrist, elbow, and shoulder isolations from a secure chair, following the 6/8 musical rhythm without stepping.",
+      "For children: Play 'Soul Awakening', starting frozen like clay statues and reviving one body part at a time as the music speeds up."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master finger, wrist, and elbow isolations.",
+      "Lazgi symbolizes the soul animating the human body and warming the spirit.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Integrate shoulder shaking and footwork on bent knees",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Integrate shoulder shaking and footwork on bent knees.",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic Uzbek master dancer who emphasizes expressive hand isolations and rhythmic acceleration."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Bent knees with isolated mobility in fingers, wrists, elbows, and shoulders",
+      "Hand shaking and wrist rotations, often accented by hand bells",
+      "Full-body engagement progressing from small isolations to intense torso movements"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.",
+      "Rhythm pattern: Lively 6/8 meter beginning slowly and steadily increasing in tempo across three main musical sections.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Execute final energetic full-body sequence and freeze abruptly on the closing beat",
+      "Drill: Maintain bent-knee stance while stepping to a 6/8 meter"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Finger and Wrist Awakening: Initial slow isolation starting from fingers, wrists, and elbows",
+      "Shoulder Shaking: Rapid tremolo of the shoulders on bent legs",
+      "Drill: Execute rapid shoulder shivers during stepping patterns"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Attach hand bells to practice steady rhythmic shaking"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid starting at maximum speed; the dance must build gradually from fingers to full body."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform finger, wrist, elbow, and shoulder isolations from a secure chair, following the 6/8 musical rhythm without stepping. · For children: Play 'Soul Awakening', starting frozen like clay statues and reviving one body part at a time as the music speeds up."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform finger, wrist, elbow, and shoulder isolations from a secure chair, following the 6/8 musical rhythm without stepping.",
+      "For children: Play 'Soul Awakening', starting frozen like clay statues and reviving one body part at a time as the music speeds up."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Solo or group stage alignment"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Integrate shoulder shaking and footwork on bent knees.",
+      "Dancers Tamara Khanum, Mukarrama Turgunbayeva, and Gavhar Matyakubova brought the dance to world stages.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Perform full structural acceleration with sudden stop",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Perform full structural acceleration with sudden stop.",
+      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic Uzbek master dancer who emphasizes expressive hand isolations and rhythmic acceleration."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Bent knees with isolated mobility in fingers, wrists, elbows, and shoulders",
+      "Hand shaking and wrist rotations, often accented by hand bells",
+      "Full-body engagement progressing from small isolations to intense torso movements"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.",
+      "Rhythm pattern: Lively 6/8 meter beginning slowly and steadily increasing in tempo across three main musical sections.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Accelerate footwork and body turns as tempo increases",
+      "Step 2: Execute final energetic full-body sequence and freeze abruptly on the closing beat",
+      "Drill: Drill section transitions from slow to medium to maximum tempo"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Finger and Wrist Awakening: Initial slow isolation starting from fingers, wrists, and elbows",
+      "Shoulder Shaking: Rapid tremolo of the shoulders on bent legs",
+      "Drill: Execute male heroic or female lyrical stylizations"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Practice sudden, precise stopping on the final beat"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid starting at maximum speed; the dance must build gradually from fingers to full body."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform finger, wrist, elbow, and shoulder isolations from a secure chair, following the 6/8 musical rhythm without stepping. · For children: Play 'Soul Awakening', starting frozen like clay statues and reviving one body part at a time as the music speeds up."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform finger, wrist, elbow, and shoulder isolations from a secure chair, following the 6/8 musical rhythm without stepping.",
+      "For children: Play 'Soul Awakening', starting frozen like clay statues and reviving one body part at a time as the music speeds up."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Solo or group stage alignment"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Perform full structural acceleration with sudden stop.",
+      "Originating in Khorezm folk heritage, Lazgi has evolved into structured instrumental genres, lyrical yalla songs, classical suite adaptations, and contemporary ballet staged worldwide.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "6/8",
+  "rhythm_pattern": "Lively 6/8 meter beginning slowly and steadily increasing in tempo across three main musical sections",
+  "instruments": [
+   "Surnay",
+   "Dutor",
+   "Qayroq (stone castanets)",
+   "Garmon",
+   "Bells (attached to hands)"
+  ],
+  "vocal_style": "Yalla vocal style, often introduced with vocal call 'Omon-ey, omon!' and sung to classical ghazals",
+  "musical_form": "Small introduction followed by 3 accelerating sections",
+  "mood": [
+   "fiery",
+   "energetic",
+   "lively",
+   "intense",
+   "courageous"
+  ],
+  "sound_description": "A 6/8 rhythm driving an accelerating melody played on surnay, dutor, or garmon, accompanied by stone castanets (qayroq) and vocal calls.",
+  "listen_before_composing": [
+   "Loyiq — A. Otajonov and M. Rahimov",
+   "Kimni sevar yorisan — K. Otaniyozov",
+   "Parang roʻmol — O. Khudoyshukurov",
+   "Maral Ibragimova-Lazgi 2013 — Maral Ibragimova"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Lazgi (Khorezm Dance) (Uzbekistan). Meter 6/8. Rhythm pattern: Lively 6/8 meter beginning slowly and steadily increasing in tempo across three main musical sections. Instruments: Surnay, Dutor, Qayroq (stone castanets), Garmon, Bells (attached to hands). Vocal style: Yalla vocal style, often introduced with vocal call 'Omon-ey, omon!' and sung to classical ghazals. Form: Small introduction followed by 3 accelerating sections. Mood: fiery, energetic, lively, intense, courageous. It should sound like this: A 6/8 rhythm driving an accelerating melody played on surnay, dutor, or garmon, accompanied by stone castanets (qayroq) and vocal calls. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "DpzKWoEZxDs",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Performers wear traditional Khorezmian apparel. A notable feature is the attachment of small bells to the hands that ring as hands move. Settings range from local festive gatherings and international opera houses to the biennial Lazgi International Dance Festival in Khiva.",
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [],
+  "motifs": [
+   "Khiva city minarets and ancient walls",
+   "Fingers fluttering with small wrist-mounted bells",
+   "Stone castanets (qayroq) clacking in hand",
+   "Swirling traditional Khorezmian robes during fast turns"
+  ],
+  "costume_notes": "Performers wear traditional Khorezmian apparel. A notable feature is the attachment of small bells to the hands that ring as hands move. Settings range from local festive gatherings and international opera houses to the biennial Lazgi International Dance Festival in Khiva.",
+  "setting_notes": "Lazgi symbolizes the soul animating the human body and warming the spirit. It is showcased at weddings, cultural events, and regional dance festivals, embodying Khorezmian cultural identity.",
+  "map": {
+   "country": "Uzbekistan",
+   "region": "Central Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "391 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 391,
+  "counting": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "hop back",
+   "remate",
+   "let's go",
+   "putar",
+   "golpe",
+   "1 2 3 4 5 6",
+   "step kick step kick"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Lazgi",
+  "https://www.wikidata.org/wiki/Q12825911",
+  "https://it.wikipedia.org/wiki/Lazgi"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "67eabbdf8482d38a9318fb9d8c6debf5320b0a51522e0a1331bb611a9caee5c5",
+ "hero_checked": "pass"
+}

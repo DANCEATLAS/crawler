@@ -112,6 +112,17 @@
     "ratio": 0.5,
     "evidence": [],
     "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "CI4Fu5Fr2ZY",
+    "title": "¡Danza de la pluma! Pasos básicos \"Espacio\"",
+    "channel": "Bray-Brau",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
    }
   ],
   "related_slugs": [
@@ -313,16 +324,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
@@ -332,10 +339,103 @@
    "signature_moves": "lesson",
    "rhythm": "performance",
    "lesson_plan": "lesson",
+   "mistakes": "lesson",
    "study_video": "lesson"
   }
  },
  "lessons": [
+  {
+   "youtube_id": "4I5XB7-AvHk",
+   "url": "https://www.youtube.com/watch?v=4I5XB7-AvHk",
+   "title": "Paso a paso Danza de la Pluma",
+   "channel": "PURO GUAJE ",
+   "analysed_on": "2026-12-18",
+   "level": "beginner",
+   "language": "es",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Title screen and introduction to Danza de la Pluma steps."
+    },
+    {
+     "t": "0:13",
+     "seconds": 13,
+     "segment": "context",
+     "note": "Explanation of posture and hand placement for balance."
+    },
+    {
+     "t": "0:26",
+     "seconds": 26,
+     "segment": "breakdown",
+     "note": "Step-by-step breakdown of the right foot movement."
+    },
+    {
+     "t": "0:50",
+     "seconds": 50,
+     "segment": "breakdown",
+     "note": "Instruction on repeating the step with the left foot."
+    },
+    {
+     "t": "0:58",
+     "seconds": 58,
+     "segment": "context",
+     "note": "Detailed breakdown of the costume elements."
+    },
+    {
+     "t": "2:16",
+     "seconds": 136,
+     "segment": "full_demo",
+     "note": "Full performance footage of dancers on stage."
+    },
+    {
+     "t": "2:35",
+     "seconds": 155,
+     "segment": "other",
+     "note": "Closing remarks and encouragement to practice."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Paso básico con piquete",
+     "description": "Levantar el pie derecho hacia atrás con un pequeño salto, hacer un piquete en el suelo y cambiar de peso."
+    }
+   ],
+   "cues": [
+    "manos en los costados de las costillas",
+    "levantar pie derecho",
+    "piquete en el suelo"
+   ],
+   "safety": [
+    "apretando el abdomen, esencial para mantener el equilibrio y evitar que el peso del penacho nos tambalee"
+   ],
+   "teacher_style": "The teacher breaks down the basic footwork step by step using text overlays on screen. They combine instructional footage with humorous reaction clips and costume breakdown graphics.",
+   "distinctive_method": "Combining traditional step tutorials with meme cutaways and detailed costume explanations using labeled graphics.",
+   "what_works": [
+    "Clear text instructions on screen describing each movement",
+    "Repetition of the steps with alternate legs"
+   ],
+   "what_hinders": [
+    "Meme overlays and rapid cuts can distract from instructional clarity"
+   ],
+   "evidence": [
+    {
+     "start_s": 26,
+     "end_s": 49,
+     "topic": "movement",
+     "observation": "Dancer demonstrates footwork showing weight transfer and jumps in place.",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "exact weight distribution under shoes",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "CI4Fu5Fr2ZY",
    "url": "https://www.youtube.com/watch?v=CI4Fu5Fr2ZY",
@@ -605,6 +705,6 @@
   "polished": false,
   "file": "episodes/danza-de-la-pluma.json"
  },
- "fingerprint": "daab77ab5845a197",
- "updated": "2026-12-17"
+ "fingerprint": "e993d46a0dbf1c39",
+ "updated": "2026-12-18"
 }

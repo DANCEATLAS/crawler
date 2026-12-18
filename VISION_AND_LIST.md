@@ -1,6 +1,6 @@
 # Dance Atlas: what it is for, and the whole list
 
-_The machine wrote this page on 2026-12-17 from `pipeline/purpose.py` and `pipeline_state/checklist.json`. It is made to be read in full at the start of every session (`LEDGER.md`, rule 19): first what the product is for, then every line of the list kept by hand, with its state. Having read it, the session says, unasked, what brings the product closer to the vision. Nothing here is written by hand. The longer copies: `LEDGER.md`, "What this is for"; `CHECKLIST.md`, every line with what is not understood about it._
+_The machine wrote this page on 2026-12-18 from `pipeline/purpose.py` and `pipeline_state/checklist.json`. It is made to be read in full at the start of every session (`LEDGER.md`, rule 19): first what the product is for, then every line of the list kept by hand, with its state. Having read it, the session says, unasked, what brings the product closer to the vision. Nothing here is written by hand. The longer copies: `LEDGER.md`, "What this is for"; `CHECKLIST.md`, every line with what is not understood about it._
 
 ## What it is for
 
@@ -61,9 +61,9 @@ The product, as the owner defined it on 13 December: the best teacher, with the 
 
 | part | state | lines it rests on | work | in part | do not |
 |---|---|---|---|---|---|
-| **L0.1** The best teacher | partial | 261 | 8 | 179 | 74 |
+| **L0.1** The best teacher | partial | 261 | 8 | 185 | 68 |
 | **L0.2** The widest knowledge | partial | 238 | 21 | 84 | 133 |
-| **L0.3** Its behaviour fitted to each person | nothing | 104 | 4 | 29 | 71 |
+| **L0.3** Its behaviour fitted to each person | nothing | 105 | 4 | 29 | 72 |
 | **L0.4** People want to keep using it | nothing | 58 | 2 | 8 | 48 |
 
 The weakest links: the lines where nothing exists that the most of the launch rests on.
@@ -80,7 +80,17 @@ The weakest links: the lines where nothing exists that the most of the launch re
 
 ## What moved in the last seven days
 
-better: 59, worse: 12, new: 270, gone: 14
+better: 69, worse: 12, new: 271, gone: 14
+- better: **T.topic.dance_and_good_mood** from nothing to partial (2026-12-18)
+- better: **T.topic.dance_and_the_brain** from nothing to partial (2026-12-18)
+- better: **T.topic.dance_and_the_muscles** from nothing to partial (2026-12-18)
+- better: **T.topic.dance_and_how_a_person_sees_themselves** from nothing to partial (2026-12-18)
+- better: **T.topic.dance_and_sleep** from nothing to partial (2026-12-18)
+- better: **T.topic.dance_and_troubles_of_the_mind** from nothing to partial (2026-12-18)
+- better: **N.stage.craft** from partial to nightly (2026-12-18)
+- better: **X.chair.blind_learner** from nothing to partial (2026-12-18)
+- better: **N.stage.teaching** from partial to nightly (2026-12-18)
+- better: **F.watch.natural_behaviour_with_a_person** from nothing to partial (2026-12-18)
 - better: **T.topic.when_moving_itself_becomes_a_compulsion** from nothing to partial (2026-12-17)
 - better: **T.topic.a_passion_that_is_good_and_one_that_holds** from nothing to partial (2026-12-17)
 - better: **T.topic.moving_in_place_of_a_screen_that_holds** from nothing to partial (2026-12-17)
@@ -91,21 +101,12 @@ better: 59, worse: 12, new: 270, gone: 14
 - better: **A11.20** from paper to partial (2026-12-17)
 - better: **A11.7** from paper to partial (2026-12-17)
 - better: **A11.7** from unknown to paper (2026-12-17)
-- better: **X1.6** from nothing to paper (2026-12-17)
-- better: **X1.5** from nothing to partial (2026-12-17)
-- better: **X1.2** from paper to partial (2026-12-17)
-- better: **T.topic.a_figure_that_stays_with_a_person_for_months** from nothing to partial (2026-12-17)
-- better: **T.topic.taking_turns_with_a_machine** from nothing to partial (2026-12-17)
-- better: **T.topic.rapport_with_a_figure_on_a_screen** from nothing to partial (2026-12-17)
-- better: **T2.1** from paper to partial (2026-12-17)
-- better: **X15.22** from paper to partial (2026-12-17)
-- better: **P14.6** from paper to partial (2026-12-17)
-- better: **F8.1.4** from paper to partial (2026-12-17)
 
 ## What waits for a session
 
-- Lines the machine proposed and a second model confirmed, to be adopted or thrown out by a session: 0.
-- Candidates of the red team waiting for a judgement: 29.
+- Lines the machine proposed and a second model confirmed, to be adopted or thrown out by a session: 1.
+  - **P5.m1** Joint stress metrics for specific physical conditions like prosthetic hips are mapped to ensure safe movement instruction.
+- Candidates of the red team waiting for a judgement: 33.
 - Lines never gone over by a session: 753.
 - What only the owner can decide, and is not decided:
   - **Q3** How many dances must stand ready at the launch: all that may be taught, or a first set that is whole? (never put to him)
@@ -683,17 +684,17 @@ better: 59, worse: 12, new: 270, gone: 14
 ## The lines the machine counts (685), by kind
 
 Each is bound to a thing the machine makes or keeps (a stage of the night, a subject of study, a hole, an open item of the ledger) and takes its state from it. `CHECKLIST.md` writes each one out.
-- `topic`: 144 lines: 0 work, 113 in part, 31 do not
+- `topic`: 144 lines: 0 work, 119 in part, 25 do not
 - `board`: 110 lines: 41 work, 35 in part, 34 do not
 - `hole`: 96 lines: 0 work, 0 in part, 96 do not
 - `ledger`: 81 lines: 0 work, 0 in part, 81 do not
 - `need`: 44 lines: 0 work, 17 in part, 27 do not
-- `stage`: 44 lines: 25 work, 15 in part, 4 do not
+- `stage`: 44 lines: 27 work, 13 in part, 4 do not
 - `practice`: 43 lines: 0 work, 43 in part, 0 do not
 - `drill`: 40 lines: 2 work, 20 in part, 18 do not
 - `card`: 29 lines: 0 work, 14 in part, 15 do not
-- `chair`: 27 lines: 0 work, 6 in part, 21 do not
-- `watch`: 14 lines: 0 work, 5 in part, 9 do not
+- `chair`: 27 lines: 0 work, 7 in part, 20 do not
+- `watch`: 14 lines: 0 work, 6 in part, 8 do not
 - `workflow`: 13 lines: 0 work, 0 in part, 13 do not
 
-_This page is 70805 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._
+_This page is 71072 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._

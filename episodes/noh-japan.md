@@ -1,8 +1,8 @@
 # Noh — episode pack
 
-*Status: withheld-chapters · built 2026-12-17 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-18 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed reference footage; signature moves
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; signature moves
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** Traditional Noh practitioner or cultural historian
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Ancient Masked Theatre of Japan
 NARRATION: This is Noh. 14th century.
-ON SCREEN: Hero video, first 10 seconds (lp3wWpx04Ro)
+ON SCREEN: Hero video, first 10 seconds (QTtRzKiJR_4)
 ON SCREEN: Title card: Noh · Japan · 14th century
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ MUSIC: underscore
 NARRATION: Noh integrates masks, costumes and various props in a dance-based performance, requiring highly trained actors and musicians.
 NARRATION: Emotions are primarily conveyed by stylized conventional gestures while the iconic masks represent specific roles such as ghosts, women, deities, and demons.
 NARRATION: Every detail in movements and positions was reproduced by masters, generally resulting in an increasingly slow, ceremonial tempo over time.
-ON SCREEN: Hero video full screen, 30–45 s (lp3wWpx04Ro)
+ON SCREEN: Hero video full screen, 30–45 s (QTtRzKiJR_4)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: complete openness on stage without proscenium or curtains
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -102,7 +102,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'lp3wWpx04Ro', 'checked_by_vision_model': False, 'title': None}
+Hero video: {'youtube_id': 'QTtRzKiJR_4', 'checked_by_vision_model': True, 'title': 'Kanze Noh Theatre: Lion Dance from “Shakkyo”'}
 Images: 8 licensed — 不明（スキャン：Sat666 (talk)） / Wikimedia Commons / Public domain (Public domain); sailko / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Daderot / Wikimedia Commons / CC0 (CC0); 東京国立博物館 / Wikimedia Commons / Public domain (Public domain); 東京国立博物館 / Wikimedia Commons / Public domain (Public domain)
 Footage: MISSING
 Motifs: Noh mask carved from Japanese cypress, Open wooden Noh stage, Hayashi ensemble instruments
@@ -112,9 +112,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 95 tutorial(s) of the ritual-sacred family studied · videos studied: 95
+Source: 96 tutorial(s) of the ritual-sacred family studied · videos studied: 96
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; deong-ttakki-deongtta-eolssu; satu dua tiga empat; uno dos; one two three; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; dhalangu thakadhi thakatha thikithathom; thakka dhimmi thakka jonnu; keep those shoulders down
+Cues: 1-2-3; 1-2-3-4; uno dos; deong-ttakki-deongtta-eolssu; one two three; satu dua tiga empat; patia; lua pati; le manu; turn to your right side; you have to smile; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2
 
 Sources (5): https://en.wikipedia.org/wiki/Noh; https://www.wikidata.org/wiki/Q1037119; https://fr.wikipedia.org/wiki/Nōgaku; https://pt.wikipedia.org/wiki/Nogaku; https://de.wikipedia.org/wiki/Nōgaku

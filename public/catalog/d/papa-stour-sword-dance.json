@@ -26,6 +26,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Papa_Stour_Sword_Dance",
   "wikidata_qid": "Q85792089",
   "unesco": false,
+  "hero_video_youtube_id": "oZsMjY4xo_0",
+  "video_stack": [
+   {
+    "youtube_id": "oZsMjY4xo_0",
+    "role": "hero",
+    "title": "Papa Stour Sword Dance",
+    "channel": "Jan Alter",
+    "hd": true
+   },
+   {
+    "youtube_id": "dreNZHhb4VQ",
+    "role": "rendition",
+    "title": "The Papa Stour Sword Dance",
+    "channel": "RSCDS London",
+    "hd": false
+   },
+   {
+    "youtube_id": "_8PKljFER78",
+    "role": "rendition",
+    "title": "Papa Stour Sword Dance",
+    "channel": "storyquine",
+    "hd": false
+   },
+   {
+    "youtube_id": "qJEGQqv6eBg",
+    "role": "rendition",
+    "title": "Papa Stour Sword Dance",
+    "channel": "Francis Attanasio",
+    "hd": false
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -38,7 +69,13 @@
   "pipeline_version": "v3.3",
   "profile_long": "The Papa Stour Sword Dance, also known as the Shetland Sword Dance, is a distinct British linked sword dance that serves as a living historical record of the island of Papa Stour. The dance is structured around seven performers, each embodying one of the Seven Champions of Christendom: St. James of Spain, St. Denis of France, St. David of Wales, St. Patrick of Ireland, St. Anthony of Italy, St. Andrew of Scotland, and St. George of England. This performance tradition, which originated on the island of Papa Stour, faced a period of decline in the early 1800s, nearly reaching the point of extinction. Its survival is largely attributed to the interest of Sir Walter Scott, who included a fictionalized account of the dance in his 1820 novel, 'The Pirate'. Scott later provided a more detailed description and the original lyrics in the notes to the 1831 Magnum Opus edition of the same work, referring to it as a 'Danish or Norwegian Ballet.'\n\nThe musical structure of the dance is as precise as its choreography. It is performed in the key of A major, typically by a solo fiddle. The performance is divided into two primary segments: 'The Tripp' and the 'Dance Proper.' The Tripp serves as a short, introductory section in quadruple meter, providing the musical backdrop for each of the seven dancers to perform a 'pas seul.' Following these individual introductions, the Dance Proper commences. This section is described as a 'muckle reel' by Peter Cook, a key figure in the preservation of Shetland fiddle traditions. The Dance Proper is composed of three distinct sections that are repeated as necessary until the performance concludes. These sections shift in meter: the A section is in duple meter, the B section transitions to quadruple meter, and the C section moves into triple meter.\n\nThe lyrical component of the dance is equally significant. Before each repetition of the Tripp, the dancers recite verses to introduce the characters. These lyrics, which describe the origins and exploits of each champion, were documented by both Sir Walter Scott and Dr. Samuel Hibbert, the latter of whom published his own version in his 1822 work, 'Description of the Shetland Islands.' These historical scripts remain the primary reference for modern performers. The dance has undergone a series of revivals since the 19th century and continues to be practiced today. Currently, the tradition is maintained by a group of 25 members, split between junior and senior teams, ensuring that the choreography and the accompanying fiddle music remain a part of the Shetland cultural landscape. The dance is a testament to the endurance of local performance traditions, having transitioned from a near-extinct practice to a documented and actively performed piece of heritage.",
   "movie_ready": false,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-18T17:49:31Z",
+   "soft_fail": []
+  }
  },
  "profile": {
   "sections": {
@@ -184,7 +221,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 6,
+  "have": 7,
   "of": 15,
   "missing": [
    {
@@ -216,10 +253,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
@@ -229,11 +262,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 11,
+  "gaps": 10,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/papa-stour-sword-dance.json"
  },
- "fingerprint": "dda602e068f82c45",
- "updated": "2026-11-21"
+ "fingerprint": "f1049ad3ce5a02f9",
+ "updated": "2026-12-18"
 }

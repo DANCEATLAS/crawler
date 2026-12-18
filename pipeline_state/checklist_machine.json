@@ -427,6 +427,18 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "added": "2026-12-16"
+  },
+  {
+   "id": "P5.m1",
+   "parent": "P5",
+   "text": "Joint stress metrics for specific physical conditions like prosthetic hips are mapped to ensure safe movement instruction.",
+   "why": "named by the red team: The mentor will give a seventy-year-old with a new hip a dance that dislocates it because joint loads are unmapped.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-18",
+   "from": "R17"
   }
  ],
  "ties": [
@@ -1140,6 +1152,42 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "added": "2026-12-16"
+  },
+  {
+   "line": "X1.3",
+   "asks": "How should a dance remain classified when no second published source can ever be found anywhere?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-18"
+  },
+  {
+   "line": "X1.3",
+   "asks": "Which scholarly indexes should be queried automatically for the missing secondary sources?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-18"
+  },
+  {
+   "line": "X3",
+   "asks": "How will the system distinguish between a learner enjoying the experience and a learner successfully acquiring a new skill?",
+   "by": {
+    "proposed": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3.5-flash-lite"
+   },
+   "added": "2026-12-18"
+  },
+  {
+   "line": "X3",
+   "asks": "What specific evidence or data points will be accepted as conclusive proof that a person has learned from the BDF?",
+   "by": {
+    "proposed": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3.5-flash-lite"
+   },
+   "added": "2026-12-18"
   }
  ],
  "refused": [
@@ -1672,6 +1720,56 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "on": "2026-12-16"
+  },
+  {
+   "line": "X1.9",
+   "what": "A precise grid aligning written dance steps with film frames slot by slot for comparison.",
+   "said": "already on the list as X1.9. This is a task or method for implementation, not a required element.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-18"
+  },
+  {
+   "line": "X1.9",
+   "what": "A designated control dance with no supporting sources to test false positives.",
+   "said": "already on the list as X1.9. This is a task or method for implementation, not a required element.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-18"
+  },
+  {
+   "line": "X1.1",
+   "what": "How will the encyclopedia states be updated automatically before launch?",
+   "said": "This is a task for the development team, not a required element.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-18"
+  },
+  {
+   "line": "X3",
+   "what": "A structured repository or log for documenting feedback from real learners and dancers.",
+   "said": "already on the list as X4. It is a task or a repository, not an element.",
+   "by": {
+    "proposed": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3.5-flash-lite"
+   },
+   "on": "2026-12-18"
+  },
+  {
+   "line": "X3",
+   "what": "Defined metrics or evaluation criteria to determine if a learner has successfully learned a dance.",
+   "said": "already on the list as P10. Metrics belong under level and progress of the person.",
+   "by": {
+    "proposed": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3.5-flash-lite"
+   },
+   "on": "2026-12-18"
   }
  ],
  "nights": [
@@ -2632,6 +2730,122 @@
     "gemini-3.5-flash-lite",
     "gemini-3.1-flash-lite"
    ]
+  },
+  {
+   "day": "2026-12-18",
+   "visited": [
+    {
+     "line": "X1.3",
+     "how": "gone over",
+     "needed": [
+      "A second published source confirming the dance's description",
+      "An index of dance scholarship covering books and papers",
+      "A search method for scholarly descriptions by dance name",
+      "A rule to handle dances stuck with one single text",
+      "A record of dances found in only one published text",
+      "Verification that the second source describes the same dance"
+     ],
+     "returned": {
+      "children": 1,
+      "ties": 1,
+      "questions": 2
+     },
+     "offered": 2
+    },
+    {
+     "line": "X1.9",
+     "how": "gone over",
+     "needed": [
+      "A standard format for comparing two dance records slot by slot.",
+      "A rule for what constitutes a match between written steps and film.",
+      "A collection of control dances with zero sources for comparison.",
+      "A method to pair written formations with film formations reliably.",
+      "An automated reader for both written descriptions and video files.",
+      "A validator that tests whether the reader's output aligns correctly."
+     ],
+     "returned": {
+      "children": 2,
+      "ties": 3,
+      "questions": 2
+     },
+     "offered": 2
+    },
+    {
+     "line": "X1.1",
+     "how": "gone over",
+     "needed": [
+      "A second source for every statement in a profile",
+      "A parser for encyclopedia entries in English",
+      "A link between each profile statement and its second source",
+      "A count of profiles whose statements have two sources",
+      "A verification that no statement rests on the encyclopedia alone",
+      "A rule for what counts as an independent second source"
+     ],
+     "returned": {
+      "children": 0,
+      "ties": 0,
+      "questions": 2
+     },
+     "offered": 1
+    },
+    {
+     "line": "X3",
+     "how": "gone over",
+     "needed": [
+      "A protocol for gathering and recording feedback from real learners.",
+      "A standardized way to measure if a learner successfully learned a dance.",
+      "A method to verify that a dancer's movements are accurately represented.",
+      "A system to store and display evidence of dancer and learner confirmation.",
+      "Defined criteria for what constitutes a successful learning outcome.",
+      "A process to iterate on lessons based on feedback from real participants."
+     ],
+     "returned": {
+      "children": 2,
+      "ties": 3,
+      "questions": 2
+     },
+     "offered": 4
+    }
+   ],
+   "documents": [
+    {
+     "document": "LOVABLE_UI_PROMPT.md",
+     "part": 1,
+     "of": 1,
+     "how": "read: nothing to add",
+     "depends_on": [
+      "Website catalogue loads JSON from repository via automated daily updates",
+      "Deep research profiles stored in static JSON files in GitHub repository",
+      "Caching profiles in browser session storage for performance",
+      "Displaying dance style pages with sections, media, and source verification",
+      "Handling sacred or restricted dances by withholding teaching and movement data",
+      "Adapting dance content for seniors and children through structured profiles",
+      "Linking related dances and external reference footage securely",
+      "Maintaining existing design language, typography, and color schemes without backends"
+     ],
+     "returned": 0,
+     "offered": 0
+    }
+   ],
+   "candidates": [
+    {
+     "candidate": "R16",
+     "how": "known"
+    },
+    {
+     "candidate": "R17",
+     "how": "new"
+    }
+   ],
+   "proposed": 9,
+   "confirmed": 5,
+   "refused": 5,
+   "control_failed": 0,
+   "new_lines": 1,
+   "models": [
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite"
+   ]
   }
  ],
  "visited": {
@@ -2662,7 +2876,11 @@
   "M12": "2026-12-16",
   "C10": "2026-12-16",
   "P4": "2026-12-16",
-  "P10": "2026-12-16"
+  "P10": "2026-12-16",
+  "X1.3": "2026-12-18",
+  "X1.9": "2026-12-18",
+  "X1.1": "2026-12-18",
+  "X3": "2026-12-18"
  },
  "documents": {
   "ACTIVE_PROFILE_STANDARD.md": {
@@ -2705,6 +2923,13 @@
    "parts_read": 1,
    "of": 1,
    "on": "2026-12-16",
+   "by": "gemini-3.5-flash-lite"
+  },
+  "LOVABLE_UI_PROMPT.md": {
+   "mark": "bae4edc76cc5",
+   "parts_read": 1,
+   "of": 1,
+   "on": "2026-12-18",
    "by": "gemini-3.5-flash-lite"
   }
  },
@@ -2813,19 +3038,36 @@
    "on": "2026-12-16",
    "why": "The checklist already covers health boundaries and exclusions under 'Health: BDF never prescribes; it asks before moving'.",
    "as": "C2"
+  },
+  "R16": {
+   "verdict": "known",
+   "by": "gemini-3.5-flash-lite",
+   "on": "2026-12-18",
+   "why": "E2 already covers checking each step to ensure proper form and execution.",
+   "as": "E2"
+  },
+  "R17": {
+   "verdict": "new",
+   "by": "gemini-3.1-flash-lite",
+   "on": "2026-12-18",
+   "why": "",
+   "as": "P5.m1"
   }
  },
  "score": {
   "gemini-3.5-flash-lite": {
-   "proposed": 160,
-   "refused": 53,
-   "confirmed": 105,
-   "thrown_out_by_a_session": 14
+   "proposed": 165,
+   "refused": 56,
+   "confirmed": 107,
+   "thrown_out_by_a_session": 14,
+   "checked": 4
   },
   "gemini-3.1-flash-lite": {
-   "checked": 158,
+   "checked": 163,
    "failed_the_control": 1,
-   "proposed": 4
+   "proposed": 8,
+   "refused": 2,
+   "confirmed": 2
   }
  },
  "contract": "da_checklist_machine_v1",

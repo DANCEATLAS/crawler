@@ -1,6 +1,6 @@
 # Mirzayi — episode pack
 
-*Status: draft · built 2026-12-17 · judge 7.5 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 7.5 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -288,9 +288,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 383 tutorial(s) of the folk-circle family studied · videos studied: 383
+Source: 391 tutorial(s) of the folk-circle family studied · videos studied: 391
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; remate; step kick step kick; hop back; golpe; 1 2 3 4 5 6; let's go; putar
+Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; remate; let's go; putar; golpe; 1 2 3 4 5 6; step kick step kick
 
 Sources (3): https://en.wikipedia.org/wiki/Mirzayi; https://www.wikidata.org/wiki/Q3792025; https://fr.wikipedia.org/wiki/Mirzayi

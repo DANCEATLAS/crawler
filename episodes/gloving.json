@@ -2,7 +2,7 @@
  "slug": "gloving",
  "name": "Gloving",
  "pack_version": "e2",
- "built_at": "2026-12-17T19:25:48Z",
+ "built_at": "2026-12-18T18:52:56Z",
  "researched_at": "2026-11-23T22:29:20Z",
  "qc_score": 9.25,
  "status": "draft",
@@ -815,10 +815,6 @@
    "tempo progression: slow → full"
   ],
   "cues": [
-   "start off with your hands fingers facing out",
-   "pivot over and under",
-   "fan that way",
-   "put your elbows up",
    "l-shaped sort of tut",
    "roll it outwards",
    "close it",
@@ -826,7 +822,11 @@
    "pinky out",
    "index out",
    "pointer to pinky",
-   "rotate over"
+   "rotate over",
+   "point the thumb out",
+   "hit him",
+   "flip it",
+   "throw it"
   ],
   "common_mistakes": [
    "not bending wrists back 90 degrees, resulting in smaller circles and sloppy illusions",
@@ -837,16 +837,11 @@
   "segment_order": [
    "intro",
    "context",
-   "layering",
    "breakdown",
+   "layering",
    "mistakes"
   ],
   "steps_as_taught": [
-   {
-    "name": "Figure 8s",
-    "counts": "",
-    "description": "Crossed hands pivoting over and under with fanning motions and elbow guidance"
-   },
    {
     "name": "Whips",
     "counts": "",
@@ -891,6 +886,11 @@
     "name": "Overhand Fingerroll",
     "counts": "1-2-3-4",
     "description": "Fingerroll performed with palms facing downwards, looking for a U-shape or plane of symmetry."
+   },
+   {
+    "name": "Underhand to Overhand Fingerroll Transition",
+    "counts": "1-2-3-4",
+    "description": "Transition moving from underhand fingerroll into overhand fingerroll."
    }
   ]
  },
@@ -905,6 +905,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "cb0da61acad555c41a459411558392b552e80949a2239c310cbddf0a780a1d78",
+ "input_fingerprint": "7dd553b2100c7be0f7cc25668199565ef895750a92b3f06b68e40378c59801df",
  "hero_checked": "pass"
 }

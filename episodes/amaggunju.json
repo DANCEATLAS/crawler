@@ -2,7 +2,7 @@
  "slug": "amaggunju",
  "name": "Amaggunju",
  "pack_version": "e2",
- "built_at": "2026-12-17T19:25:48Z",
+ "built_at": "2026-12-18T18:52:55Z",
  "researched_at": "2026-12-04T18:55:47Z",
  "qc_score": 9.3,
  "status": "draft",
@@ -65,7 +65,7 @@
      "This is Amaggunju. Pre-colonial to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (xUmlqmwzq2s)",
      "Title card: Amaggunju · Uganda · Pre-colonial to present"
     ],
     "music": "theme (30 s)"
@@ -105,7 +105,7 @@
     "duration_s": 75,
     "narration": [],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (xUmlqmwzq2s)",
      "Signature moves — MISSING"
     ],
     "music": "diegetic (the video's own sound), underscore under narration",
@@ -703,7 +703,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "xUmlqmwzq2s",
+   "checked_by_vision_model": true,
+   "title": "Bahani Jeannot dancing Amaggunju Dance"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -750,8 +754,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "383 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 383,
+  "source": "391 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 391,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -761,17 +765,17 @@
   ],
   "cues": [
    "1-2-3-4",
-   "1-2-3",
    "1-2-3-4-5-6-7-8",
+   "1-2-3",
    "1 2 3 4",
    "5-6-7-8",
-   "remate",
-   "step kick step kick",
    "hop back",
+   "remate",
+   "let's go",
+   "putar",
    "golpe",
    "1 2 3 4 5 6",
-   "let's go",
-   "putar"
+   "step kick step kick"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -790,7 +794,6 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "posture, arms and hands",
@@ -806,6 +809,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "e667b0ecbf0b4f89f3f3975b162175ee87fb01b61b13127e4f39402888d8f530",
- "hero_checked": null
+ "input_fingerprint": "6399ac2847a153ad934cd56c1521122808420adc120d2e24afaf646b232529f0",
+ "hero_checked": "pass"
 }

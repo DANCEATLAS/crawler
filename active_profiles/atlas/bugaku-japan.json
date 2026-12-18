@@ -1,0 +1,147 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Highly stylized and controlled gestures that vary significantly between the Chinese-derived and Korean-derived repertoires.",
+      "difficulty": "advanced",
+      "footwork": "Slow, precise steps that emphasize stability and contact with the platform.",
+      "formation_and_space": "Performed on a square platform, usually 5.5 to 6 yards on each side.",
+      "hips_and_torso": "Stable and centered; movement originates from a strong core to maintain the slow tempo.",
+      "levels_and_jumps": "Primarily grounded; jumps are rare and highly stylized if present.",
+      "partnering": "Usually performed in unison or symmetrical formations rather than interactive partnering.",
+      "posture": "Refined and upright, often described through metaphors like a tree swaying in a cool breeze.",
+      "signature_moves": [
+        {
+          "description": "A famous set-piece depicting two dragons interacting.",
+          "name": "Dragon Frolicking"
+        },
+        {
+          "description": "Stylized movements depicting ancient combat.",
+          "name": "Legendary Battle"
+        }
+      ],
+      "tempo_feel": "Solemn and majestic, with an emphasis on the space between movements.",
+      "what_to_avoid": "Avoid fast or jerky movements; the aesthetic requires absolute smoothness and 'regal' composure."
+    },
+    "music_profile": {
+      "instruments": [
+        "Sho (mouth organ)",
+        "Hichiriki (oboe-like instrument)",
+        "Ryuteki (flute)",
+        "Kakko (drum)",
+        "Shoko (gong)"
+      ],
+      "meter": "Often non-metrical or free-rhythm (jo-ha-kyu structure)",
+      "mood_keywords": [
+        "solemn",
+        "regal",
+        "ancient",
+        "meditative"
+      ],
+      "musical_form": "Divided into Togaku (Left) and Komagaku (Right) styles",
+      "reference_recordings": [],
+      "rhythm_pattern": "Cyclical and repetitive",
+      "sound_description": "A dense, heterophonic texture characterized by the piercing tone of the hichiriki and the ethereal clusters of the sho, punctuated by deliberate percussion.",
+      "tempo_bpm": "Very slow",
+      "vocal_style": "Primarily instrumental for Bugaku, though gagaku includes vocal forms (utaimono)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Assume a grounded, regal posture based on natural metaphors",
+        "Execute slow, deliberate steps onto the square platform",
+        "Perform precise arm gestures corresponding to the specific repertoire (Left or Right)",
+        "Maintain a focused, meditative state of mind throughout the movement",
+        "Repeat the core movement pattern in synchronization with the gagaku cycle"
+      ],
+      "formation": "Solo or small groups on a 5.5m x 5.5m square platform.",
+      "level_notes": "Extremely difficult due to the required muscular control for slow-motion movement and the mental discipline needed for long, repetitive cycles.",
+      "rhythm": "Cyclical and slow, following the breath-based timing of gagaku music."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "45aa3b96ecc847516741f092748d9f4c2487b2ee6d2e38ad2f36bc68e341c141",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific names of the 'ancient instruction manuals' mentioned? Evidence needed: https://en.wikipedia.org/wiki/Bugaku"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific differences in footwork between Saho (Left) and Uho (Right) styles? Evidence needed: https://fr.wikipedia.org/wiki/Bugaku"
+    ]
+  },
+  "id": "atlas:bugaku-japan",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Bugaku",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "7185726dee285fcf",
+      "next_evidence": "https://fr.wikipedia.org/wiki/Bugaku",
+      "question": "What are the specific differences in footwork between Saho (Left) and Uho (Right) styles?",
+      "source": "https://fr.wikipedia.org/wiki/Bugaku",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources mention the styles are different but do not provide the technical mechanics needed for teaching."
+    },
+    {
+      "domain": "research",
+      "id": "93a30098ecfd5d6f",
+      "next_evidence": "https://en.wikipedia.org/wiki/Bugaku",
+      "question": "What are the specific names of the 'ancient instruction manuals' mentioned?",
+      "source": "https://en.wikipedia.org/wiki/Bugaku",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide authentic terminology for the natural metaphors and postures used in training."
+    }
+  ],
+  "research_file": "research_results/bugaku-japan.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "bugaku-japan",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bugaku",
+    "https://www.wikidata.org/wiki/Q282337",
+    "https://fr.wikipedia.org/wiki/Bugaku",
+    "https://it.wikipedia.org/wiki/Bugaku",
+    "https://ich.unesco.org/en/RL/00275"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

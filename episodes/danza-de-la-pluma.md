@@ -1,6 +1,6 @@
 # Danza de la Pluma — episode pack
 
-*Status: draft · built 2026-12-17 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -288,9 +288,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 
-Demonstration: views used by most teachers: front; tempo progression: full
-Cues: say the count before the move; name the body part, then the direction; one correction at a time
+Demonstration: views used by most teachers: front; tempo progression: slow → full
+Cues: manos en los costados de las costillas; levantar pie derecho; piquete en el suelo
 
 Sources (3): https://en.wikipedia.org/wiki/Mar%C3%ADa_La_Ribot; https://www.wikidata.org/wiki/Q5799167; https://es.wikipedia.org/wiki/Danza_de_la_Pluma

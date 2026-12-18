@@ -1,8 +1,8 @@
 # Sammi (dance) — episode pack
 
-*Status: draft · built 2026-12-17 · judge 9.45 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 9.45 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the music & instruments section; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the music & instruments section; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A grounded cultural bearer from Punjab demonstrating the rhythmic swing and traditional song refrain.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Song of Sandal Bar
 NARRATION: This is Sammi (dance). historical origins, practiced into the modern era.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (TDP6UFH7MBA)
 ON SCREEN: Title card: Sammi (dance) · Pakistan · historical origins, practiced into the modern era
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ MUSIC: underscore
 NARRATION: Performers form a circle similar to Giddha.
 NARRATION: The dancers stand in a ring, swinging their hands upward from their sides until they meet directly in front of them.
 NARRATION: Watch for Side-to-front hand swing.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (TDP6UFH7MBA)
 ON SCREEN: Captions name each signature move as it appears
 MUSIC: diegetic (the video's own sound), underscore under narration
 
@@ -296,7 +296,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Costumes consist of bright-colored kurtas paired with flowing skirts termed ghagra or lehenga. Performers wear a peculiar silver hair ornament specifically associated with this dance.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'TDP6UFH7MBA', 'checked_by_vision_model': False, 'title': 'ਪੰਜਾਬੀ ਲੋਕ ਨਾਚ/ਸੰਮੀ/ਪੰਜਾਬੀ ਲੋਕਧਾਰਾ/ਪੰਜਾਬੀ ਸੱਭਿਆਚਾਰ/Punjabi folk dance/Sammi/Punjabi Culture/Punjabi'}
 Images: 1 licensed — Terimaadiphudi / Wikimedia Commons / CC0 (CC0)
 Footage: MISSING
 Motifs: Brightly dyed flowing ghagras swaying in motion, Silver hair jewelry catching the light, Concentric arcs of women's hands lifting simultaneously
@@ -306,9 +306,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 383 tutorial(s) of the folk-circle family studied · videos studied: 383
+Source: 391 tutorial(s) of the folk-circle family studied · videos studied: 391
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; remate; step kick step kick; hop back; golpe; 1 2 3 4 5 6; let's go; putar
+Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; remate; let's go; putar; golpe; 1 2 3 4 5 6; step kick step kick
 
 Sources (2): https://en.wikipedia.org/wiki/Sammi_(dance); https://www.wikidata.org/wiki/Q7409668

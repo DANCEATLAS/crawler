@@ -1,0 +1,154 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Men hold a hat in the left hand and a whip in the right; women often hold their skirts or perform graceful hand flourishes.",
+      "difficulty": "advanced",
+      "footwork": "Heavy rhythmic stomping (zapateo) to activate bells; high knees during the march.",
+      "formation_and_space": "Linear rows moving forward through streets; large group synchronization.",
+      "hips_and_torso": "Women use rhythmic hip swaying; men use torso contortions during jumps.",
+      "levels_and_jumps": "Frequent high jumps and low crouches for men; women stay mostly on one level with high-heeled steps.",
+      "partnering": "Usually non-partnered; dancers perform in gender-segregated blocks.",
+      "posture": "Upright and proud; men lean slightly forward during jumps, women maintain a graceful, slightly arched back.",
+      "signature_moves": [
+        {
+          "description": "A high, athletic jump with one or both knees tucked or legs kicked out.",
+          "name": "Salto del Caporal"
+        },
+        {
+          "description": "Rhythmic shaking of the legs to sound the boot bells.",
+          "name": "Cascabeleo"
+        }
+      ],
+      "tempo_feel": "Driving and urgent.",
+      "what_to_avoid": "Avoid confusing the rhythm with the slower, more grounded Afro-Bolivian Saya."
+    },
+    "music_profile": {
+      "instruments": [
+        "Trumpets",
+        "Trombones",
+        "Tuba",
+        "Bombo (bass drum)",
+        "Snare drum",
+        "Charango",
+        "Quena"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "energetic",
+        "martial",
+        "celebratory",
+        "powerful"
+      ],
+      "musical_form": "Intro, verse, chorus, and extended percussion breaks for choreography.",
+      "reference_recordings": [
+        {
+          "artist": "Los Kjarkas",
+          "title": "Llorando se fue"
+        }
+      ],
+      "rhythm_pattern": "Strong, driving martial beat with syncopated percussion.",
+      "sound_description": "A powerful brass-heavy sound characterized by a driving martial rhythm and the constant metallic jingle of cascabeles (bells) from the dancers' boots.",
+      "tempo_bpm": "110-130",
+      "vocal_style": "Group chanting and melodic verses, often celebratory."
+    },
+    "teaching": {
+      "basic_steps": [
+        "The March: A rhythmic, progressive walk with a slight bounce.",
+        "The Stomp: Forceful downward step to ring the boot bells (cascabeles).",
+        "The Kick: A high, athletic kick into the air (primarily for male roles).",
+        "The Spin: A quick turn while maintaining the march rhythm.",
+        "The Whip Flourish: A rhythmic movement of the right arm as if holding a whip."
+      ],
+      "formation": "Progressive march in rows or columns, usually separated by gender.",
+      "level_notes": "Requires high cardiovascular fitness for the jumping and stomping sequences.",
+      "rhythm": "Martial, driving 4/4 or 2/4 beat with heavy emphasis on the downbeat."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "7c3da801aab1c17960c476d25c452c11cc82c186fec125a482db9a4547ac7cb1",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic counts for the 'macha' steps compared to the traditional male steps? Evidence needed: https://en.wikipedia.org/wiki/Caporales"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there specific variations in the 'zapateo' (footwork) patterns between the Paceño and Cochabambino styles? Evidence needed: https://es.wikipedia.org/wiki/Caporales"
+    ]
+  },
+  "id": "atlas:caporales-bolivia",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Caporales",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "496683062ef9d1ec",
+      "next_evidence": "https://es.wikipedia.org/wiki/Caporales",
+      "question": "Are there specific variations in the 'zapateo' (footwork) patterns between the Paceño and Cochabambino styles?",
+      "source": "https://es.wikipedia.org/wiki/Caporales",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate instructional drills for different regional variants."
+    },
+    {
+      "domain": "research",
+      "id": "b9efbd61c7d3993d",
+      "next_evidence": "https://en.wikipedia.org/wiki/Caporales",
+      "question": "What are the specific rhythmic counts for the 'macha' steps compared to the traditional male steps?",
+      "source": "https://en.wikipedia.org/wiki/Caporales",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source mentions women dancing male roles (machas) but does not detail if the counts or tempo feel change."
+    }
+  ],
+  "research_file": "research_results/caporales-bolivia.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "caporales-bolivia",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Caporales",
+    "https://www.wikidata.org/wiki/Q536422",
+    "https://es.wikipedia.org/wiki/Caporales",
+    "https://pt.wikipedia.org/wiki/Caporales",
+    "https://it.wikipedia.org/wiki/Caporales"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

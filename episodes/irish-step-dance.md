@@ -1,8 +1,8 @@
 # Irish Stepdance — episode pack
 
-*Status: draft · built 2026-12-17 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An experienced dance master or certified CLRG teacher.
@@ -80,7 +80,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Maintain rigid torso with arms at sides
 NARRATION: Rise onto the balls of the feet
-NARRATION: Count it: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count it: the teacher does not use a formal counting scheme, instead u.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +108,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4, 4/4, 6/8, 9/8.
+NARRATION: Count: the teacher does not use a formal counting scheme, instead u. The meter is 2/4, 4/4, 6/8, 9/8.
 NARRATION: Rhythm pattern: Varies by dance; hard shoe involves percussive taps, trebles, and stamps..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -121,10 +121,10 @@ NARRATION: Step 1: Maintain rigid torso with arms at sides
 NARRATION: Step 2: Rise onto the balls of the feet
 NARRATION: Footwork from the sources: Performed on the balls of the feet with legs crossed and knees close together.
 NARRATION: Drill: Standing with rigid torso
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, instead u · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Cross legs and keep knees close together
@@ -132,7 +132,7 @@ NARRATION: Step 4: Execute rapid footwork sequences
 NARRATION: Drill: Rising to balls of feet
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, instead u · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -144,14 +144,14 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: the student struggles to keep his arms still while dancing
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on foot tapping and arm positioning while seated. · For children: Rhythm-based footwork games focusing on timing.
 MUSIC: silence
 OPTIONS: Seated or supported option: Focus on foot tapping and arm positioning while seated. · For children: Rhythm-based footwork games focusing on timing. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: the teacher does not use a formal counting scheme, instead u.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -181,7 +181,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4, 4/4, 6/8, 9/8.
+NARRATION: Count: the teacher does not use a formal counting scheme, instead u. The meter is 2/4, 4/4, 6/8, 9/8.
 NARRATION: Rhythm pattern: Varies by dance; hard shoe involves percussive taps, trebles, and stamps..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -193,10 +193,10 @@ NEEDS: tempo
 NARRATION: Step 1: Maintain rigid torso with arms at sides
 NARRATION: Step 2: Rise onto the balls of the feet
 NARRATION: Drill: Executing simple reel steps
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, instead u · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Cross legs and keep knees close together
@@ -207,7 +207,7 @@ NARRATION: Drill: Practicing basic treble movements
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, instead u · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -218,14 +218,14 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: the student struggles to keep his arms still while dancing
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on foot tapping and arm positioning while seated. · For children: Rhythm-based footwork games focusing on timing.
 MUSIC: silence
 OPTIONS: Seated or supported option: Focus on foot tapping and arm positioning while seated. · For children: Rhythm-based footwork games focusing on timing. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: the teacher does not use a formal counting scheme, instead u.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo or group (céilí) formations.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -255,7 +255,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4, 4/4, 6/8, 9/8.
+NARRATION: Count: the teacher does not use a formal counting scheme, instead u. The meter is 2/4, 4/4, 6/8, 9/8.
 NARRATION: Rhythm pattern: Varies by dance; hard shoe involves percussive taps, trebles, and stamps..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -267,10 +267,10 @@ NEEDS: tempo
 NARRATION: Step 1: Cross legs and keep knees close together
 NARRATION: Step 2: Execute rapid footwork sequences
 NARRATION: Drill: Performing St. Patrick's Day set
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, instead u · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Stamps: The entire foot striking the floor.
@@ -278,7 +278,7 @@ NARRATION: Drill: Integrating heel clicks and stamps
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, instead u · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -289,14 +289,14 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: the student struggles to keep his arms still while dancing
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on foot tapping and arm positioning while seated. · For children: Rhythm-based footwork games focusing on timing.
 MUSIC: silence
 OPTIONS: Seated or supported option: Focus on foot tapping and arm positioning while seated. · For children: Rhythm-based footwork games focusing on timing. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: the teacher does not use a formal counting scheme, instead u.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo or group (céilí) formations.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -333,9 +333,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 383 tutorial(s) of the folk-circle family studied · videos studied: 383
-Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; remate; step kick step kick; hop back; golpe; 1 2 3 4 5 6; let's go; putar
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: the teacher does not use a formal counting scheme, instead u
+Demonstration: views used by most teachers: front; tempo progression: slow
+Cues: tuck it in behind; keep your arms down; kick out; jump
+Common mistakes the studied teachers name: the student struggles to keep his arms still while dancing
 
 Sources (2): https://en.wikipedia.org/wiki/Irish_stepdance; https://www.wikidata.org/wiki/Q1865501

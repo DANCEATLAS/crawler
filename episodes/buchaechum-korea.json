@@ -1,0 +1,820 @@
+{
+ "slug": "buchaechum-korea",
+ "name": "Buchaechum",
+ "pack_version": "e2",
+ "built_at": "2026-12-18T18:52:55Z",
+ "researched_at": "2026-12-18T16:29:08Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An elegant, precise master instructor of traditional Korean dance focusing on spatial harmony, wrist control, and floor lightness.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Buchaechum",
+   "Fan dance",
+   "Korean fan dance",
+   "Buchae chum"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Buchaechum",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Floating Flowers of Seoul",
+     "This is Buchaechum. 1954."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (SH2uBEIc_9M)",
+     "Title card: Buchaechum · South Korea · 1954"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Buchaechum was choreographed in 1954 by dancer Kim Baek-bong, emerging during a period after the Korean War when Korean dancers established private studios to reinvent traditional arts.",
+     "Designed as part of the new Korean dance movement known as sinmuyong, it drew structural inspiration from Joseon dynasty court dances and shamanic ritual traditions, where fans were historically held by spiritual practitioners to channel energy and honor deities."
+    ],
+    "on_screen": [
+     "Map: South Korea · East Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Buchaechum is performed at major national and cultural celebrations, including the Lunar New Year (Seollal), traditional dance competitions, regional festivals, and international stage showcases.",
+     "While originally developed for public stage viewing, its thematic roots echo ancient shamanic ceremonies intended to banish negative energy, invoke prosperity, and celebrate the awakening of spring through organic motifs.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Performances begin with dancers seated low on the stage, hiding their faces entirely behind folded or open fans.",
+     "As the musical accompaniment begins, the dancers reveal archaic smiles and rise upward to symbolize the arrival of spring.",
+     "The footwork relies on a rapid, delicate tiptoe step beneath floor-length skirts, creating the visual impression that the dancers are floating weightlessly across the floor.",
+     "Watch for Face Reveal, Mulberry Fan Snap, Peony Blossom Group Formation."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (SH2uBEIc_9M)",
+     "Captions name each signature move as it appears",
+     "Formation: Troupe formation creating dynamic floral blossoms, wave ripples, and organic nature shapes"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Buchaechum is performed to traditional Korean musical styles, most frequently minyo (folk song) or sanjo (instrumental solo compositions).",
+     "Court orchestra pieces and shamanic ritual music are also utilized depending on the setting.",
+     "Listen for the Mulberry paper fans (percussive acoustic snap), Traditional Korean folk ensemble instruments.",
+     "The pulse is 3/4 or 6/8 traditional Korean rhythmic cycles (jangdan) at about 90 beats a minute.",
+     "Bright folk song or instrumental solo music combined with the sharp unison cracking sound of rigid mulberry paper fans snapping open."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Traditional folk minyo or instrumental sanjo phrasing punctuated by unison fan snaps"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The performance costume is based on traditional Korean royal court attire.",
+     "Dancers wear brightly colored hanbok featuring floor-length skirts that obscure the lower legs and feet, alongside the ceremonial tunic known as the Dangui.",
+     "Dancers wear decorative tiaras on their heads called Jokduri, a crown-like headpiece historically reserved for royal ceremonies and weddings."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Kim Baek-bong created and first presented Buchaechum in 1954, establishing its core movement aesthetic and fan manipulation technique.",
+     "Contemporary artist Jimin of the music group BTS performed Buchaechum during the 2018 Melon Music Awards broadcast, introducing the dance form to a global contemporary pop audience.",
+     "While performed across South Korea and internationally as a representative Korean dance, Buchaechum holds explicit regional heritage status in South Pyongan Province, where it was inscribed on the provincial intangible cultural heritage registry in October 2014.",
+     "The tradition traces its technical roots to Joseon dynasty court dances and ritual shamanic dance props."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [],
+    "on_screen": [
+     "Connections — MISSING"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Seated posture with face obscured by folded fan",
+     "Slow unmasking gesture while standing smoothly to open music",
+     "Count it: 1-2-3, 2-2-3 (three counts a bar).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how 1950s choreographer Kim Baek-bong transformed shamanic fan props into a globally celebrated stage spectacle of floating skirts and snapping paper fans.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master fan hold and the face reveal gesture",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master fan hold and the face reveal gesture.",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An elegant, precise master instructor of traditional Korean dance focusing on spatial harmony, wrist control, and floor lightness."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, floating carriage with soft shoulders and an archaic facial smile",
+      "Fluid arm extension emphasizing fan movement, face concealment, and sudden fan opening",
+      "Stable upper body keeping the torso smooth while knees absorb movement"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 6/8 traditional Korean rhythmic cycles (jangdan).",
+      "Rhythm pattern: Traditional folk minyo or instrumental sanjo phrasing punctuated by unison fan snaps.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 62 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Seated posture with face obscured by folded fan",
+      "Step 2: Slow unmasking gesture while standing smoothly to open music",
+      "Footwork from the sources: Concealed rapid tiptoe step (tippelnde Schritt) producing a smooth gliding effect across the floor",
+      "Drill: Seated posture and opening fan smoothly in front of face"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Gliding tiptoe step beneath long skirt to maintain smooth upper-body level",
+      "Step 4: Synchronized fan snap opening to produce mulberry paper acoustic accent",
+      "Drill: Rising to standing position while opening fan into full arch"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Practicing the unison wrist snap to sound the mulberry paper"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid heavy heel contact that interrupts the floating skirt motion or weak wrist snaps that fail to produce the paper acoustic sound."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform fan opening, closing, face reveal, and dynamic arm formations entirely from a sturdy chair. · For children: 'Blooming Flowers': Children crouch low hidden behind fans, then 'bloom' and glide when music plays, freezing into wave shapes when music stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform fan opening, closing, face reveal, and dynamic arm formations entirely from a sturdy chair.",
+      "For children: 'Blooming Flowers': Children crouch low hidden behind fans, then 'bloom' and glide when music plays, freezing into wave shapes when music stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 90 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master fan hold and the face reveal gesture.",
+      "Buchaechum is performed at major national and cultural celebrations, including the Lunar New Year (Seollal), traditional dance competitions, regional festivals, and international stage showcases.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute the gliding tiptoe step with steady upper body",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute the gliding tiptoe step with steady upper body.",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An elegant, precise master instructor of traditional Korean dance focusing on spatial harmony, wrist control, and floor lightness."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, floating carriage with soft shoulders and an archaic facial smile",
+      "Fluid arm extension emphasizing fan movement, face concealment, and sudden fan opening",
+      "Stable upper body keeping the torso smooth while knees absorb movement"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 6/8 traditional Korean rhythmic cycles (jangdan).",
+      "Rhythm pattern: Traditional folk minyo or instrumental sanjo phrasing punctuated by unison fan snaps.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 62 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Group formation into flower blossom, wave, or butterfly patterns",
+      "Drill: Tiptoe gliding across floor without bouncing the shoulders"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Face Reveal: Lowering folded or open fans from the face while rising from a seated position with a smile.",
+      "Mulberry Fan Snap: Rapid unison opening of mulberry paper fans to create an acoustic snapping sound.",
+      "Drill: Combining tiptoe walk with continuous fan waving"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Group alignment drill forming simple lines and half-circles"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid heavy heel contact that interrupts the floating skirt motion or weak wrist snaps that fail to produce the paper acoustic sound."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform fan opening, closing, face reveal, and dynamic arm formations entirely from a sturdy chair. · For children: 'Blooming Flowers': Children crouch low hidden behind fans, then 'bloom' and glide when music plays, freezing into wave shapes when music stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform fan opening, closing, face reveal, and dynamic arm formations entirely from a sturdy chair.",
+      "For children: 'Blooming Flowers': Children crouch low hidden behind fans, then 'bloom' and glide when music plays, freezing into wave shapes when music stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
+      "Full tempo, the whole sequence, twice. Formation: Troupe formation creating dynamic floral blossoms, wave ripples, and organic nature shapes"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 90 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute the gliding tiptoe step with steady upper body.",
+      "Kim Baek-bong created and first presented Buchaechum in 1954, establishing its core movement aesthetic and fan manipulation technique.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Perform complex group formations and wave ripples",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Perform complex group formations and wave ripples.",
+      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An elegant, precise master instructor of traditional Korean dance focusing on spatial harmony, wrist control, and floor lightness."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, floating carriage with soft shoulders and an archaic facial smile",
+      "Fluid arm extension emphasizing fan movement, face concealment, and sudden fan opening",
+      "Stable upper body keeping the torso smooth while knees absorb movement"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 6/8 traditional Korean rhythmic cycles (jangdan).",
+      "Rhythm pattern: Traditional folk minyo or instrumental sanjo phrasing punctuated by unison fan snaps.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 62 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Synchronized fan snap opening to produce mulberry paper acoustic accent",
+      "Step 2: Group formation into flower blossom, wave, or butterfly patterns",
+      "Drill: Sequential fan snapping across a line to create a ripple effect"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Peony Blossom Group Formation: Troupe gathering into a circular cluster with fans angled outward to mimic a blooming flower.",
+      "Drill: Peony blossom formation assembly and dissolution"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Full choreography integrating face reveals, tiptoe gliding, and group shapes"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid heavy heel contact that interrupts the floating skirt motion or weak wrist snaps that fail to produce the paper acoustic sound."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform fan opening, closing, face reveal, and dynamic arm formations entirely from a sturdy chair. · For children: 'Blooming Flowers': Children crouch low hidden behind fans, then 'bloom' and glide when music plays, freezing into wave shapes when music stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform fan opening, closing, face reveal, and dynamic arm formations entirely from a sturdy chair.",
+      "For children: 'Blooming Flowers': Children crouch low hidden behind fans, then 'bloom' and glide when music plays, freezing into wave shapes when music stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
+      "Full tempo, the whole sequence, twice. Formation: Troupe formation creating dynamic floral blossoms, wave ripples, and organic nature shapes"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 90 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Perform complex group formations and wave ripples.",
+      "The tradition traces its technical roots to Joseon dynasty court dances and ritual shamanic dance props.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 90,
+  "meter": "3/4 or 6/8 traditional Korean rhythmic cycles (jangdan)",
+  "rhythm_pattern": "Traditional folk minyo or instrumental sanjo phrasing punctuated by unison fan snaps",
+  "instruments": [
+   "Mulberry paper fans (percussive acoustic snap)",
+   "Traditional Korean folk ensemble instruments"
+  ],
+  "vocal_style": "Optional minyo traditional folk singing",
+  "musical_form": "Sectional form transitioning from slow introductory rising movement to animated group formations",
+  "mood": [
+   "joyful",
+   "elegant",
+   "flowing",
+   "spring-like",
+   "percussive"
+  ],
+  "sound_description": "Bright folk song or instrumental solo music combined with the sharp unison cracking sound of rigid mulberry paper fans snapping open.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Buchaechum (South Korea). Meter 3/4 or 6/8 traditional Korean rhythmic cycles (jangdan). Tempo about 90 bpm. Rhythm pattern: Traditional folk minyo or instrumental sanjo phrasing punctuated by unison fan snaps. Instruments: Mulberry paper fans (percussive acoustic snap), Traditional Korean folk ensemble instruments. Vocal style: Optional minyo traditional folk singing. Form: Sectional form transitioning from slow introductory rising movement to animated group formations. Mood: joyful, elegant, flowing, spring-like, percussive. It should sound like this: Bright folk song or instrumental solo music combined with the sharp unison cracking sound of rigid mulberry paper fans snapping open. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 62
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 90
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "SH2uBEIc_9M",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "The performance costume is based on traditional Korean royal court attire. Dancers wear brightly colored hanbok featuring floor-length skirts that obscure the lower legs and feet, alongside the ceremonial tunic known as the Dangui. Dancers wear decorative tiaras on their heads called Jokduri, a crown-like headpiece historically reserved for royal ceremonies and weddings. The large wooden-ribbed fans are crafted from mulberry paper and decorated with hand-painted motifs of pink peony blossoms, lotus flowers, cherry branches, waves, and butterflies, bordered with colorful feather trim.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AKorean.Dance-Buchaechum-01.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Korean.Dance-Buchaechum-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Korean.Dance-Buchaechum-01.jpg/1280px-Korean.Dance-Buchaechum-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "originally by photoren / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKorean.Dance-Buchaechum-01.jpg",
+    "description": "Buchaechum, one of the Korean traditional dance for Royal court of Joseon Dynasty"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Peony blossoms painted on mulberry paper",
+   "Brightly colored royal court Dangui tunics and Jokduri tiaras",
+   "Feathered fan borders rippling in synchronized movement"
+  ],
+  "costume_notes": "The performance costume is based on traditional Korean royal court attire. Dancers wear brightly colored hanbok featuring floor-length skirts that obscure the lower legs and feet, alongside the ceremonial tunic known as the Dangui. Dancers wear decorative tiaras on their heads called Jokduri, a crown-like headpiece historically reserved for royal ceremonies and weddings. The large wooden-ribbed fans are crafted from mulberry paper and decorated with hand-painted motifs of pink peony blossoms, lotus flowers, cherry branches, waves, and butterflies, bordered with colorful feather trim.",
+  "setting_notes": "Buchaechum is performed at major national and cultural celebrations, including the Lunar New Year (Seollal), traditional dance competitions, regional festivals, and international stage showcases. While originally developed for public stage viewing, its thematic roots echo ancient shamanic ceremonies intended to banish negative energy, invoke prosperity, and celebrate the awakening of spring through organic motifs.",
+  "map": {
+   "country": "South Korea",
+   "region": "East Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "26 tutorial(s) of the stage-contemporary family studied",
+  "videos_studied": 26,
+  "counting": "1-2-3, 2-2-3 (three counts a bar)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, side, back",
+   "tempo progression: slow → full",
+   "repetitions per step: about 2"
+  ],
+  "cues": [
+   "split your legs",
+   "lets start with arms",
+   "make sure that you're grounded",
+   "feel yourself and just have fun",
+   "take your time",
+   "don't lose your balance",
+   "tight core",
+   "strong arms",
+   "push to the ceiling",
+   "satu dua tiga empat lima enam tujuh lapan",
+   "dilakukan 1 kali gong",
+   "bergeser ke kiri 1 gong ke kanan 1 gong"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "warmup",
+   "context",
+   "breakdown",
+   "follow_along",
+   "full_demo",
+   "music_practice"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Buchaechum",
+  "https://www.wikidata.org/wiki/Q1049193",
+  "https://es.wikipedia.org/wiki/Buchaechum",
+  "https://fr.wikipedia.org/wiki/Buchaechum",
+  "https://de.wikipedia.org/wiki/Buchaechum",
+  "https://it.wikipedia.org/wiki/Buchaechum"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "92588466f4e53afb809e8452f63e8135c2d2fab1e06cffbff0420409335e6faa",
+ "hero_checked": "pass"
+}

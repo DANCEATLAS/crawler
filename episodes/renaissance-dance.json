@@ -2,7 +2,7 @@
  "slug": "renaissance-dance",
  "name": "Renaissance dance",
  "pack_version": "e2",
- "built_at": "2026-12-17T19:25:49Z",
+ "built_at": "2026-12-18T18:52:57Z",
  "researched_at": "2026-11-21T19:15:13Z",
  "qc_score": 9.0,
  "status": "draft",
@@ -246,7 +246,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: spezzato-spezzato-step-step-destice.",
+      "Count: kick-kick-kick-kick-step.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -269,7 +269,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "spezzato-spezzato-step-step-destice",
+     "counts": "kick-kick-kick-kick-step",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -284,7 +284,7 @@
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "spezzato-spezzato-step-step-destice",
+     "counts": "kick-kick-kick-kick-step",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -325,7 +325,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: spezzato-spezzato-step-step-destice.",
+      "Count-in: kick-kick-kick-kick-step.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -389,7 +389,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: spezzato-spezzato-step-step-destice.",
+      "Count: kick-kick-kick-kick-step.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -412,7 +412,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "spezzato-spezzato-step-step-destice",
+     "counts": "kick-kick-kick-kick-step",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -430,7 +430,7 @@
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "spezzato-spezzato-step-step-destice",
+     "counts": "kick-kick-kick-kick-step",
      "repetitions": 3
     },
     {
@@ -468,7 +468,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: spezzato-spezzato-step-step-destice.",
+      "Count-in: kick-kick-kick-kick-step.",
       "Full tempo, the whole sequence, twice. Formation: Dances are performed in couples, lines, or circles."
      ],
      "on_screen": [
@@ -532,7 +532,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: spezzato-spezzato-step-step-destice.",
+      "Count: kick-kick-kick-kick-step.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -555,7 +555,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "spezzato-spezzato-step-step-destice",
+     "counts": "kick-kick-kick-kick-step",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -573,7 +573,7 @@
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "spezzato-spezzato-step-step-destice",
+     "counts": "kick-kick-kick-kick-step",
      "repetitions": 3
     },
     {
@@ -611,7 +611,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: spezzato-spezzato-step-step-destice.",
+      "Count-in: kick-kick-kick-kick-step.",
       "Full tempo, the whole sequence, twice. Formation: Dances are performed in couples, lines, or circles."
      ],
      "on_screen": [
@@ -766,7 +766,7 @@
  "teaching_formula": {
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
-  "counting": "spezzato-spezzato-step-step-destice",
+  "counting": "kick-kick-kick-kick-step",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
    "views used by most teachers: front, side",
@@ -774,13 +774,13 @@
    "repetitions per step: about 4"
   ],
   "cues": [
+   "kick kick kick kick step",
+   "curtsy and bow",
+   "turn side by side",
    "left foot forward",
    "left foot back",
    "bend both of your knees",
-   "straightening putting both feet together",
-   "kick kick kick kick step",
-   "curtsy and bow",
-   "turn side by side"
+   "straightening putting both feet together"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -790,6 +790,11 @@
    "full_demo"
   ],
   "steps_as_taught": [
+   {
+    "name": "Galliard Basic",
+    "counts": "1-2-3-4-5",
+    "description": "Four kicks followed by a stomp/step"
+   },
    {
     "name": "Riverenza",
     "counts": "",
@@ -804,11 +809,6 @@
     "name": "Saltarello",
     "counts": "spezzato-spezzato-step-step-destice",
     "description": "A lively dance step sequence."
-   },
-   {
-    "name": "Galliard Basic",
-    "counts": "1-2-3-4-5",
-    "description": "Four kicks followed by a stomp/step"
    }
   ]
  },
@@ -833,6 +833,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "a6dc4b55a6419b6b21f78bc25f8edad07efa5e878b201e52ce307e4b4fa11670",
+ "input_fingerprint": "ff4c232301709fe427ce60f392d20ae155725788a1b67b93b735c736e7af6d83",
  "hero_checked": "pass"
 }

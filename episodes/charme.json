@@ -2,7 +2,7 @@
  "slug": "charme",
  "name": "Charme",
  "pack_version": "e2",
- "built_at": "2026-12-17T19:25:48Z",
+ "built_at": "2026-12-18T18:52:56Z",
  "researched_at": "2026-12-16T05:43:57Z",
  "qc_score": 9.55,
  "status": "draft",
@@ -316,16 +316,15 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: dancers often go in different directions, leading to confusion"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -458,16 +457,15 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: dancers often go in different directions, leading to confusion"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -600,16 +598,15 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: dancers often go in different directions, leading to confusion"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -742,33 +739,49 @@
   ]
  },
  "teaching_formula": {
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
   "counting": "1-2-3-4",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, mirror",
+   "views used by most teachers: front, mirror, back",
    "tempo progression: slow → full",
    "repetitions per step: about 4"
   ],
   "cues": [
+   "1-2-3-4",
+   "direita esquerda esquerda direita",
+   "perna na frente voltou girou",
    "chuta chuta joga pra trs",
    "anda pra frente joga o p",
    "1 2 3 e 4",
-   "1-2-3-4",
-   "direita esquerda esquerda direita",
-   "perna na frente voltou girou"
+   "1-2-3-4-5-6-7-8",
+   "lento lento rpido rpido lento",
+   "deixa o corpo fluir"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "dancers often go in different directions, leading to confusion"
+  ],
   "segment_order": [
    "intro",
    "full_demo",
+   "context",
    "breakdown",
    "music_practice",
    "slow_practice",
    "follow_along"
   ],
   "steps_as_taught": [
+   {
+    "name": "Passo básico",
+    "counts": "1-2-3-4",
+    "description": "A rhythmic step involving weight transfer and a turn."
+   },
+   {
+    "name": "Passo com firulas",
+    "counts": "1-2-3-4",
+    "description": "The basic step with added stylistic flourishes."
+   },
    {
     "name": "1º passo",
     "counts": "1-2-3-4",
@@ -790,14 +803,24 @@
     "description": "Walking cross steps forward."
    },
    {
-    "name": "Passo básico",
-    "counts": "1-2-3-4",
-    "description": "A rhythmic step involving weight transfer and a turn."
+    "name": "Passinho 1",
+    "counts": "1-8",
+    "description": "A side-to-side step with a weight shift and a rhythmic bounce."
    },
    {
-    "name": "Passo com firulas",
-    "counts": "1-2-3-4",
-    "description": "The basic step with added stylistic flourishes."
+    "name": "Passinho 2",
+    "counts": "1-8",
+    "description": "A side-to-side step with a rhythmic bounce and arm movements."
+   },
+   {
+    "name": "Passinho 3",
+    "counts": "1-8",
+    "description": "A side-to-side step with a rhythmic bounce and a specific arm movement."
+   },
+   {
+    "name": "Passinho 4",
+    "counts": "1-8",
+    "description": "A side-to-side step with a rhythmic bounce and a turn."
    }
   ]
  },
@@ -810,8 +833,7 @@
   "licensed reference footage",
   "posture, arms and hands",
   "two or more connections",
-  "teaching steps written out",
-  "what to avoid / common mistakes"
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Charme_(dance)",
@@ -825,6 +847,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "1f0a0f078614c36df2712b9d2cdc38f0ea9b56db98527adf608ce9acf35f5f36",
+ "input_fingerprint": "7f1bb706386231d966cd4f641a071d4763064d858fba0d52c0f555070dc80dae",
  "hero_checked": "pass"
 }

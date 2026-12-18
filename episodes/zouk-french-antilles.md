@@ -1,8 +1,6 @@
 # Zouk — episode pack
 
-*Status: draft · built 2026-12-17 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
-
-**Gaps** (handed to the research queue): licensed images (3 needed)
+*Status: complete · built 2026-12-18 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic Antillean dancer and historian who emphasizes cultural pride, musicality, and partner connection.
@@ -22,7 +20,7 @@ NARRATION: Zouk was conceived in 1979 by Guadeloupean musician Pierre-Édouard D
 NARRATION: Teaming up with his brother Georges Décimus and guitarist Jacob Desvarieux, he established the band Kassav'.
 NARRATION: The ensemble released their debut album, Love and Ka Dance, blending traditional Guadeloupean gwo ka drumming with studio synthesizers, drum machines, horn arrangements, and funk elements.
 ON SCREEN: Map: Guadeloupe · Caribbean
-ON SCREEN: Image — MISSING
+ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
@@ -57,10 +55,9 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Zouk is closely tied to public street carnivals, festive dance halls, and social gatherings across Guadeloupe and Martinique.
 NARRATION: Dancers at street parades wear vibrant, lightweight carnival attire suited for high-tempo solo movement, while social hall and private house party dancers dress in contemporary party wear suitable for close partner contact.
-ON SCREEN: Images — MISSING
+ON SCREEN: Image gallery: 4 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
-NEEDS: images
 
 ### 7. The people (60 s) · `people`
 NARRATION: Pierre-Édouard Décimus, Georges Décimus, and Jacob Desvarieux stand as the foundational architects of zouk through their creation of Kassav'.
@@ -123,7 +120,7 @@ NARRATION: Step 1: Lead wraps right arm tightly around follower's upper back whi
 NARRATION: Step 2: Maintain continuous upper-body contact while shifting weight smoothly side to side.
 NARRATION: Footwork from the sources: Smooth, small weight-shifting steps keeping close contact with the floor.
 NARRATION: Drill: Practice side-to-side weight shifts keeping feet grounded.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 1
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -194,7 +191,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Lead wraps right arm tightly around follower's upper back while follower drapes left arm over lead's shoulder.
 NARRATION: Step 2: Maintain continuous upper-body contact while shifting weight smoothly side to side.
 NARRATION: Drill: Lead and follow rhythm changes and musical cuts.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 1
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -266,7 +263,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute subtle, fluid hip movements (dehanchement) matching the underlying percussive pulse.
 NARRATION: Step 2: Incorporate distinct structural cuts, pauses, and rhythmic strikes as dictated by the drum track.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 1
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -324,7 +321,7 @@ Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconst
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'ITRCYkFMqfk', 'checked_by_vision_model': True, 'title': None}
-Images: 0 licensed
+Images: 4 licensed — "berg-chabot-0241" by berg_chabot is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/72933517@N00/15789503352 (CC BY 2.0); "berg-chabot-0081" by berg_chabot is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/72933517@N00/15168600073 (CC BY 2.0); "berg-chabot-0004" by berg_chabot is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/72933517@N00/15764337866 (CC BY 2.0); "berg-chabot-0129" by berg_chabot is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/72933517@N00/15602526628 (CC BY 2.0)
 Footage: ZOUK - PARTNER DANCE — https://archive.org/details/zouk-erola; Zouk Trio — https://archive.org/details/zouk-trio_202407; Zouk Partner Dance — https://archive.org/details/zouk_20240714
 Motifs: Close-up shots of ka drum heads hit alongside electronic MIDI keyboards., Vibrant street carnival crowds moving in sync., Silhouetted partner pairs displaying subtle hip motion.
 Costume notes: Zouk is closely tied to public street carnivals, festive dance halls, and social gatherings across Guadeloupe and Martinique. Dancers at street parades wear vibrant, lightweight carnival attire suited for high-tempo solo movement, while social hall and private house party dancers dress in contemporary party wear suitable for close partner contact.
@@ -333,9 +330,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 38 tutorial(s) of the latin-caribbean family studied · videos studied: 38
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: change your weight; change the angle; one two three five six seven; forward on one back on five; march on the spot; walk forward; do it again; to the side; turn; tuck your elbows into your sides; keep your partner close to you; step to the left
+Demonstration: views used by most teachers: front; tempo progression: full; repetitions per step: about 1
+Cues: say the count before the move; name the body part, then the direction; one correction at a time
 
 Sources (6): https://en.wikipedia.org/wiki/Zouk; https://www.wikidata.org/wiki/Q227045; https://es.wikipedia.org/wiki/Zouk; https://fr.wikipedia.org/wiki/Zouk; https://pt.wikipedia.org/wiki/Zouk; https://de.wikipedia.org/wiki/Zouk

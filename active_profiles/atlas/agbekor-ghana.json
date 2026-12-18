@@ -1,0 +1,167 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex atsimevu signals",
+          "Extended duration of the fast section"
+        ],
+        "counts": "Simplified 4-beat cycles to ground them before introducing polyrhythms.",
+        "duration_minutes": "10",
+        "game_version": "A 'Simon Says' style game where children must change movements only when they hear the lead drum's 'call'."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid pivots",
+          "Fast section jumps",
+          "Sudden weight shifts"
+        ],
+        "counts": "Follow the lead drummer's primary pulse rather than the complex polyrhythms.",
+        "seated_version": "Focus on the upper body responses to the drum calls and participating in the hatsiatsia singing.",
+        "standing_version": "Perform the slow section movements with reduced range; use a chair for balance during the 'call to turn'.",
+        "tempo_and_range": "Stick to the slow section; avoid the fast section to manage heart rate and joint stress."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Recognition of the 'Call to Turn' rhythmic signal.",
+          "source": "https://en.wikipedia.org/wiki/Agbekor"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Group dance led by a lead drummer directing the ensemble.",
+          "source": "https://en.wikipedia.org/wiki/Agbekor"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "Group dancers responding to a central lead drummer",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "none",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "A specific movement pattern that precedes and follows every drum-cued sequence.",
+          "name": "The Call to Turn"
+        }
+      ],
+      "tempo_feel": "Shifts between a deliberate slow section and an energetic fast section",
+      "what_to_avoid": "Moving out of sync with the lead drummer's specific rhythmic calls."
+    },
+    "music_profile": {
+      "instruments": [
+        "Lead drum (atsimevu)",
+        "Multiple percussion instruments",
+        "Bells (implied by hatsiatsia context)"
+      ],
+      "meter": "Polymetric",
+      "mood_keywords": [
+        "powerful",
+        "complex",
+        "martial",
+        "communal"
+      ],
+      "musical_form": "Sectional (Slow section, Fast section, Interlude songs)",
+      "reference_recordings": [],
+      "rhythm_pattern": "Highly polyrhythmic interactions between multiple percussion instruments",
+      "sound_description": "A dense layer of interlocking percussion rhythms where a lead drum provides signals that cut through the polyphony. The sound shifts between intense drumming and melodic vocal interludes.",
+      "tempo_bpm": "Variable (Slow and Fast sections)",
+      "vocal_style": "Interlude songs (hatsiatsia)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Listen for the lead drummer's call to turn",
+        "Execute the slow section movements in response to specific drum patterns",
+        "Transition to the fast section upon the drummer's cue",
+        "Perform hatsiatsia interlude songs between drumming cycles"
+      ],
+      "formation": "Group of dancers led by a lead drummer",
+      "level_notes": "Requires high rhythmic intelligence to decode drum 'calls'.",
+      "rhythm": "Highly polyrhythmic"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "feb278f06a8878e1aab7e6c15a338d3806a8c852c80ea983fc16ea1a8c197fb3",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture",
+      "interaction: feedback_rules, prerequisites",
+      "Investigate: What are the specific rhythmic patterns (drum language) for the 'calls' in the slow vs. fast sections? Evidence needed: https://en.wikipedia.org/wiki/Agbekor"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific physical movements associated with the 'call to turn'? Evidence needed: https://en.wikipedia.org/wiki/Agbekor"
+    ]
+  },
+  "id": "atlas:agbekor-ghana",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Agbekor",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "6c00218e6725fbab",
+      "next_evidence": "https://en.wikipedia.org/wiki/Agbekor",
+      "question": "What are the specific physical movements associated with the 'call to turn'?",
+      "source": "https://en.wikipedia.org/wiki/Agbekor",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source mentions the call is 'preceded and followed' by a movement, but does not describe the movement itself, which is essential for teaching."
+    },
+    {
+      "domain": "research",
+      "id": "10b18090df8c40f1",
+      "next_evidence": "https://en.wikipedia.org/wiki/Agbekor",
+      "question": "What are the specific rhythmic patterns (drum language) for the 'calls' in the slow vs. fast sections?",
+      "source": "https://en.wikipedia.org/wiki/Agbekor",
+      "status": "candidate_unreviewed",
+      "why_needed": "To create an interactive system, the software must recognize specific drum patterns that trigger specific dance responses."
+    }
+  ],
+  "research_file": "research_results/agbekor-ghana.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "agbekor-ghana",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Agbekor",
+    "https://www.wikidata.org/wiki/Q4691650"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

@@ -2,10 +2,10 @@
  "slug": "zouk-french-antilles",
  "name": "Zouk",
  "pack_version": "e2",
- "built_at": "2026-12-17T19:25:50Z",
+ "built_at": "2026-12-18T18:52:58Z",
  "researched_at": "2026-12-17T16:59:13Z",
  "qc_score": 10.0,
- "status": "draft",
+ "status": "complete",
  "release_status": "not_validated",
  "sacred": false,
  "chapters_note": null,
@@ -84,7 +84,7 @@
     ],
     "on_screen": [
      "Map: Guadeloupe · Caribbean",
-     "Image — MISSING"
+     "Image 1 with attribution"
     ],
     "music": "underscore"
    },
@@ -147,13 +147,10 @@
      "Dancers at street parades wear vibrant, lightweight carnival attire suited for high-tempo solo movement, while social hall and private house party dancers dress in contemporary party wear suitable for close partner contact."
     ],
     "on_screen": [
-     "Images — MISSING",
+     "Image gallery: 4 licensed images with attribution",
      "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
     ],
-    "music": "underscore",
-    "needs": [
-     "images"
-    ]
+    "music": "underscore"
    },
    {
     "code": "people",
@@ -279,7 +276,7 @@
       "Drill: Practice side-to-side weight shifts keeping feet grounded."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 1",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -425,7 +422,7 @@
       "Drill: Lead and follow rhythm changes and musical cuts."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 1",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -572,7 +569,7 @@
       "Step 2: Incorporate distinct structural cuts, pauses, and rhythmic strikes as dictated by the drum track."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 1",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -735,7 +732,11 @@
    "dress_the_narrator": true,
    "restricted_attire": false,
    "from_sources": "Zouk is closely tied to public street carnivals, festive dance halls, and social gatherings across Guadeloupe and Martinique. Dancers at street parades wear vibrant, lightweight carnival attire suited for high-tempo solo movement, while social hall and private house party dancers dress in contemporary party wear suitable for close partner contact.",
-   "reference_images": [],
+   "reference_images": [
+    "https://www.flickr.com/photos/72933517@N00/15789503352",
+    "https://www.flickr.com/photos/72933517@N00/15168600073",
+    "https://www.flickr.com/photos/72933517@N00/15764337866"
+   ],
    "care": [
     "every element traceable to the costume notes or a licensed image; nothing added for effect",
     "no caricature, no exaggeration, no mixing of regions or eras",
@@ -743,7 +744,40 @@
     "credits name the tradition and the sources of the reconstruction"
    ]
   },
-  "images": [],
+  "images": [
+   {
+    "url": "https://live.staticflickr.com/7498/15789503352_e493c9d2e7_b.jpg",
+    "thumb": "https://live.staticflickr.com/7498/15789503352_e493c9d2e7_b.jpg",
+    "attribution": "\"berg-chabot-0241\" by berg_chabot is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/72933517@N00/15789503352",
+    "license": "CC BY 2.0",
+    "source_page": "https://www.flickr.com/photos/72933517@N00/15789503352",
+    "description": ""
+   },
+   {
+    "url": "https://live.staticflickr.com/5607/15168600073_659ef5f057_b.jpg",
+    "thumb": "https://live.staticflickr.com/5607/15168600073_659ef5f057_b.jpg",
+    "attribution": "\"berg-chabot-0081\" by berg_chabot is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/72933517@N00/15168600073",
+    "license": "CC BY 2.0",
+    "source_page": "https://www.flickr.com/photos/72933517@N00/15168600073",
+    "description": ""
+   },
+   {
+    "url": "https://live.staticflickr.com/5607/15764337866_092d308618_b.jpg",
+    "thumb": "https://live.staticflickr.com/5607/15764337866_092d308618_b.jpg",
+    "attribution": "\"berg-chabot-0004\" by berg_chabot is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/72933517@N00/15764337866",
+    "license": "CC BY 2.0",
+    "source_page": "https://www.flickr.com/photos/72933517@N00/15764337866",
+    "description": ""
+   },
+   {
+    "url": "https://live.staticflickr.com/5607/15602526628_09188c7f61_b.jpg",
+    "thumb": "https://live.staticflickr.com/5607/15602526628_09188c7f61_b.jpg",
+    "attribution": "\"berg-chabot-0129\" by berg_chabot is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/72933517@N00/15602526628",
+    "license": "CC BY 2.0",
+    "source_page": "https://www.flickr.com/photos/72933517@N00/15602526628",
+    "description": ""
+   }
+  ],
   "footage": [
    {
     "title": "ZOUK - PARTNER DANCE",
@@ -786,45 +820,80 @@
   ]
  },
  "teaching_formula": {
-  "source": "38 tutorial(s) of the latin-caribbean family studied",
-  "videos_studied": 38,
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 3"
+   "views used by most teachers: front",
+   "tempo progression: full",
+   "repetitions per step: about 1"
   ],
   "cues": [
-   "change your weight",
-   "change the angle",
-   "one two three five six seven",
-   "forward on one back on five",
-   "march on the spot",
-   "walk forward",
-   "do it again",
-   "to the side",
-   "turn",
-   "tuck your elbows into your sides",
-   "keep your partner close to you",
-   "step to the left"
+   "say the count before the move",
+   "name the body part, then the direction",
+   "one correction at a time"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
-   "context",
-   "breakdown",
-   "slow_practice",
    "full_demo",
-   "follow_along",
-   "recap",
-   "music_practice"
+   "recap"
   ],
-  "steps_as_taught": []
+  "steps_as_taught": [
+   {
+    "name": "Basic Step",
+    "counts": "",
+    "description": "A fundamental step in Zouk."
+   },
+   {
+    "name": "1/2 Basic Step",
+    "counts": "",
+    "description": "A variation of the basic step."
+   },
+   {
+    "name": "Elastic",
+    "counts": "",
+    "description": "A step involving a stretch-like motion."
+   },
+   {
+    "name": "Viradinha",
+    "counts": "",
+    "description": "A turning step."
+   },
+   {
+    "name": "Lateral",
+    "counts": "",
+    "description": "A side-to-side movement."
+   },
+   {
+    "name": "Lateral + waves",
+    "counts": "",
+    "description": "A lateral step combined with body waves."
+   },
+   {
+    "name": "Opening",
+    "counts": "",
+    "description": "A step that opens the dance frame."
+   },
+   {
+    "name": "Yo-yo",
+    "counts": "",
+    "description": "A rhythmic back-and-forth movement."
+   },
+   {
+    "name": "Turn",
+    "counts": "",
+    "description": "A full rotation."
+   },
+   {
+    "name": "Lunge",
+    "counts": "",
+    "description": "A deep step with a weight shift."
+   }
+  ]
  },
- "gaps": [
-  "licensed images (3 needed)"
- ],
+ "gaps": [],
  "sources": [
   "https://en.wikipedia.org/wiki/Zouk",
   "https://www.wikidata.org/wiki/Q227045",
@@ -836,6 +905,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "ed515775bb4ca11ec4dec0afda70d1a67927fd0d50bf516a3c417ef7654a71c4",
+ "input_fingerprint": "bc8e8f580210826be11897f6c0e724063b3ef7347da2b87f292076cb8bac78ef",
  "hero_checked": "pass"
 }

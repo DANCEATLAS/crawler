@@ -1,0 +1,849 @@
+{
+ "slug": "basse-danse-france",
+ "name": "Basse danse",
+ "pack_version": "e2",
+ "built_at": "2026-12-18T18:52:55Z",
+ "researched_at": "2026-12-18T16:49:39Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A meticulous Renaissance dancing master, calm and authoritative, emphasizing poise, upright carriage, and mathematical step phrasing.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Basse danse",
+   "bassedanse",
+   "bassa danza",
+   "bassadanza",
+   "baixa dansa"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Basse danse",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Stately Glide of the Burgundian Dukes",
+     "This is Basse danse. 15th–16th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (2kh1lHNbKKo)",
+     "Title card: Basse danse · France · 15th–16th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The earliest known mention of the basse danse appears in an Occitan poem from the 1320s by the troubadour Raimon de Cornet, who recorded that joglars performed them.",
+     "Around 1415, Alain Chartier referenced the form in poetry.",
+     "The dance flourished across 15th-century European courts, finding its most celebrated expression in Burgundy during the reigns of dukes Philip the Good and Charles the Bold."
+    ],
+    "on_screen": [
+     "Map: France · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The basse danse served as a dignified ceremonial entrance dance for European aristocratic balls.",
+     "Its controlled, grounded carriage embodied courtly decorum, social hierarchy, and restraint, deliberately contrasting with the high-spirited jumping dances of rustic or theatrical origin.",
+     "Antonio Cornazzano regarded it as the queen of dance measures, representing nobility through calm posture and smooth weight transitions.",
+     "Today it is a historical tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The basse danse is performed by couples moving in an open processional cortege.",
+     "Dancers proceed with slow, gliding walking steps without lifting both feet off the floor in jumps or leaps.",
+     "Watch for Révérence, Branle, Démarche (Reprise)."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (2kh1lHNbKKo)",
+     "Captions name each signature move as it appears",
+     "Formation: Open cortege procession advancing forward through the hall."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Early basse danse compositions were built upon a tenor cantus firmus drawn from popular French chansons, with the length of the dance choreography often determined by the chanson verse.",
+     "Instrumental ensembles of three or four musicians improvised polyphony and ornamentation over this tenor.",
+     "The pulse is Combined 6/4 and 3/2.",
+     "A stately, measured polyphonic texture flowing over a slow, sustained tenor cantus firmus borrowed from French chansons. The ensemble weaves contrapuntal lines and subtle melodic embellishments that rhythmically shift between triple and duple accents via hemiola. The resulting atmosphere is dignified, unhurried, and continuous, providing a majestic pulse without percussive acceleration."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: La brosse — Pierre Attaingnant; Dixhuit basses danses — Pierre Attaingnant; Danseries de 4 parties — Pierre Attaingnant",
+     "Waveform or rhythm-pattern graphic: Hemiola alternating between two bars of 3/4 (3-3) and three bars of 2/4 (2-2-2) over a 6-beat cycle"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Image gallery: 3 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "costume_and_setting"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key historical figures who recorded and codified the basse danse include Italian masters Domenico da Piacenza, Guglielmo Ebreo da Pesaro, and Antonio Cornazzano; French printer Michel de Toulouze; legal poet Antonius Arena; royal music printer Pierre Attaingnant; and cleric Thoinot Arbeau, whose 1589 'Orchésographie' recorded its late structure.",
+     "In Italy, the bassa danza allowed greater choreographic freedom in step variety, participant numbers, and vertical dynamic shading ('campeggiare' and raising/lowering the body).",
+     "Serving as the late medieval predecessor to the Renaissance pavane, the basse danse pioneered the aristocratic processional couple suite."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Basse danse is child of Pavane: The basse danse served as the direct 15th-century precursor to the 16th-century processional pavane.",
+     "Basse danse is shares music of Tourdion: The basse danse was routinely paired with the faster, leaping tourdion as an en suite after-dance.",
+     "Basse danse is influence of Saltarello: Contrasted as an 'alta danza' or leaping high dance against the grounded basse danse.",
+     "Basse danse is variant of Galliard: Followed the pairing precedent set by the basse danse and tourdion when paired with the pavane."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Révérence (R): Solemn bow or curtsy taking place over one measure, beginning on the left foot.",
+     "Branle (b): Step left shifting weight, then close right foot back to left with a slight torso oscillation in 6/4 time.",
+     "Count it: count the Combined 6/4 and 3/2 bar out loud, then in pairs of bars.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Step into the 15th-century court of Burgundy to master the majestic, unhurried low dance that banned leaping in favour of pure aristocratic poise.",
+     "Sources: 7 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Execute the fundamental révérence, branle, and pas simples.",
+   "level": "Level 1: The Core Motifs",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Execute the fundamental révérence, branle, and pas simples..",
+      "Level: Level 1: The Core Motifs. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A meticulous Renaissance dancing master, calm and authoritative, emphasizing poise, upright carriage, and mathematical step phrasing."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, calm, and dignified; subtle vertical lifting and lowering of the body without jumping.",
+      "Subtle oscillation of the body during the branle; continuous grounded carriage without abrupt jerks."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the Combined 6/4 and 3/2 bar out loud, then in pairs of bars. The meter is Combined 6/4 and 3/2.",
+      "Rhythm pattern: Hemiola alternating between two bars of 3/4 (3-3) and three bars of 2/4 (2-2-2) over a 6-beat cycle.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Révérence (R): Solemn bow or curtsy taking place over one measure, beginning on the left foot.",
+      "Step 2: Branle (b): Step left shifting weight, then close right foot back to left with a slight torso oscillation in 6/4 time.",
+      "Footwork from the sources: Gliding or walking steps along the floor, executing simple steps, doubles, backward démarches on the toes, and sideways branles.",
+      "Drill: Perform the opening révérence bow over one complete measure."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Combined 6/4 and 3/2 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Pas simples (ss): Two steps taken in sequence—step forward left and close right, then step forward right and close left.",
+      "Step 4: Pas double (d): Three walking steps forward (left, right, left) and join the right foot to the left, spanning 3/2 time.",
+      "Drill: Practice the lateral branle step to the left with gentle body oscillation."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Combined 6/4 and 3/2 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Drill the pas simples pair stepping forward left-close, right-close."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Any leaping, hopping, or jumping off the ground, which violates the defining low quality of the dance."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform seated weight shifts, extending feet forward left then right for simples, tapping heel forward three counts for doubles, and swaying the torso gently side to side for the branle. · For children: The Royal Glide Game: Dancers imagine carrying a glass of water on their head and must travel across the room without spilling a drop, freezing instantly into a royal bow whenever the music pauses."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform seated weight shifts, extending feet forward left then right for simples, tapping heel forward three counts for doubles, and swaying the torso gently side to side for the branle.",
+      "For children: The Royal Glide Game: Dancers imagine carrying a glass of water on their head and must travel across the room without spilling a drop, freezing instantly into a royal bow whenever the music pauses."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the Combined 6/4 and 3/2 bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute the fundamental révérence, branle, and pas simples..",
+      "The basse danse served as a dignified ceremonial entrance dance for European aristocratic balls.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Master the forward double step and backward shifting reprise.",
+   "level": "Level 2: The Double and the Démarche",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Master the forward double step and backward shifting reprise..",
+      "Level: Level 2: The Double and the Démarche. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A meticulous Renaissance dancing master, calm and authoritative, emphasizing poise, upright carriage, and mathematical step phrasing."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, calm, and dignified; subtle vertical lifting and lowering of the body without jumping.",
+      "Subtle oscillation of the body during the branle; continuous grounded carriage without abrupt jerks."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the Combined 6/4 and 3/2 bar out loud, then in pairs of bars. The meter is Combined 6/4 and 3/2.",
+      "Rhythm pattern: Hemiola alternating between two bars of 3/4 (3-3) and three bars of 2/4 (2-2-2) over a 6-beat cycle.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Démarche or Reprise (r): Step back with the right foot on the ball/toe, shift weight forward, then shift weight back to initial position.",
+      "Drill: Execute three progressive walking steps forward (pas double) closing on four."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Combined 6/4 and 3/2 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Révérence: Formal opening or closing bow executed over one full measure starting with the left foot.",
+      "Branle: Lateral two-step to the left with an oscillating body sway across two motions in 6/4 feel.",
+      "Drill: Drill the démarche stepping back on the right toe and shifting weight forward and back."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Combined 6/4 and 3/2 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Combine two simples and one double in continuous 6-beat phrasing."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Any leaping, hopping, or jumping off the ground, which violates the defining low quality of the dance."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform seated weight shifts, extending feet forward left then right for simples, tapping heel forward three counts for doubles, and swaying the torso gently side to side for the branle. · For children: The Royal Glide Game: Dancers imagine carrying a glass of water on their head and must travel across the room without spilling a drop, freezing instantly into a royal bow whenever the music pauses."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform seated weight shifts, extending feet forward left then right for simples, tapping heel forward three counts for doubles, and swaying the torso gently side to side for the branle.",
+      "For children: The Royal Glide Game: Dancers imagine carrying a glass of water on their head and must travel across the room without spilling a drop, freezing instantly into a royal bow whenever the music pauses."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the Combined 6/4 and 3/2 bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Open cortege procession advancing forward through the hall."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the forward double step and backward shifting reprise..",
+      "Key historical figures who recorded and codified the basse danse include Italian masters Domenico da Piacenza, Guglielmo Ebreo da Pesaro, and Antonio Cornazzano; French printer Michel de Toulouze; legal poet Antonius Arena; royal music printer Pierre Attaingnant; and cleric Thoinot Arbeau, whose 1589 'Orchésographie' recorded its late structure.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Dance a complete grande mesure sequence in procession with a partner.",
+   "level": "Level 3: Full Mesure Sequences",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Dance a complete grande mesure sequence in procession with a partner..",
+      "Level: Level 3: Full Mesure Sequences. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A meticulous Renaissance dancing master, calm and authoritative, emphasizing poise, upright carriage, and mathematical step phrasing."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, calm, and dignified; subtle vertical lifting and lowering of the body without jumping.",
+      "Subtle oscillation of the body during the branle; continuous grounded carriage without abrupt jerks."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the Combined 6/4 and 3/2 bar out loud, then in pairs of bars. The meter is Combined 6/4 and 3/2.",
+      "Rhythm pattern: Hemiola alternating between two bars of 3/4 (3-3) and three bars of 2/4 (2-2-2) over a 6-beat cycle.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Pas double (d): Three walking steps forward (left, right, left) and join the right foot to the left, spanning 3/2 time.",
+      "Step 2: Démarche or Reprise (r): Step back with the right foot on the ball/toe, shift weight forward, then shift weight back to initial position.",
+      "Drill: Rehearse the five consecutive pas doubles of the grande mesure entry."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Combined 6/4 and 3/2 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Démarche (Reprise): Backward step on the toe followed by a forward and backward weight shift across three motions.",
+      "Pas double: Three progressive walking steps forward followed by closing the feet together.",
+      "Drill: Execute the triple démarche sequence (rrr) with controlled balance."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Combined 6/4 and 3/2 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Perform the complete phrase: R b ss ddddd ss rrr b in partner alignment."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Any leaping, hopping, or jumping off the ground, which violates the defining low quality of the dance."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform seated weight shifts, extending feet forward left then right for simples, tapping heel forward three counts for doubles, and swaying the torso gently side to side for the branle. · For children: The Royal Glide Game: Dancers imagine carrying a glass of water on their head and must travel across the room without spilling a drop, freezing instantly into a royal bow whenever the music pauses."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform seated weight shifts, extending feet forward left then right for simples, tapping heel forward three counts for doubles, and swaying the torso gently side to side for the branle.",
+      "For children: The Royal Glide Game: Dancers imagine carrying a glass of water on their head and must travel across the room without spilling a drop, freezing instantly into a royal bow whenever the music pauses."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the Combined 6/4 and 3/2 bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Open cortege procession advancing forward through the hall."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Dance a complete grande mesure sequence in procession with a partner..",
+      "Serving as the late medieval predecessor to the Renaissance pavane, the basse danse pioneered the aristocratic processional couple suite.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "Combined 6/4 and 3/2",
+  "rhythm_pattern": "Hemiola alternating between two bars of 3/4 (3-3) and three bars of 2/4 (2-2-2) over a 6-beat cycle",
+  "instruments": [],
+  "vocal_style": null,
+  "musical_form": "Binary form with repeats (AABB), constructed over a tenor cantus firmus",
+  "mood": [
+   "stately",
+   "dignified",
+   "slow",
+   "majestic",
+   "calm"
+  ],
+  "sound_description": "A stately, measured polyphonic texture flowing over a slow, sustained tenor cantus firmus borrowed from French chansons. The ensemble weaves contrapuntal lines and subtle melodic embellishments that rhythmically shift between triple and duple accents via hemiola. The resulting atmosphere is dignified, unhurried, and continuous, providing a majestic pulse without percussive acceleration.",
+  "listen_before_composing": [
+   "La brosse — Pierre Attaingnant",
+   "Dixhuit basses danses — Pierre Attaingnant",
+   "Danseries de 4 parties — Pierre Attaingnant"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Basse danse (France). Meter Combined 6/4 and 3/2. Rhythm pattern: Hemiola alternating between two bars of 3/4 (3-3) and three bars of 2/4 (2-2-2) over a 6-beat cycle. Form: Binary form with repeats (AABB), constructed over a tenor cantus firmus. Mood: stately, dignified, slow, majestic, calm. It should sound like this: A stately, measured polyphonic texture flowing over a slow, sustained tenor cantus firmus borrowed from French chansons. The ensemble weaves contrapuntal lines and subtle melodic embellishments that rhythmically shift between triple and duple accents via hemiola. The resulting atmosphere is dignified, unhurried, and continuous, providing a majestic pulse without percussive acceleration. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "2kh1lHNbKKo",
+   "checked_by_vision_model": false,
+   "title": "Pierre Attaingnant: 5 Basses Dances (c.1530)"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": null,
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ABasse_danse_couleur.jpg",
+    "https://commons.wikimedia.org/wiki/File%3APrint%2C_Dance_at_Herod%27s_Court%2C_ca._1490_%28CH_18420585-2%29.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AR-20100927-0036.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Basse_danse_couleur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/15/Basse_danse_couleur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Original uploader was Huster at fr.wikipedia / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABasse_danse_couleur.jpg",
+    "description": "http://www.staff.uni-mainz.de/grosskre/abb5.jpg"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Print%2C_Dance_at_Herod%27s_Court%2C_ca._1490_%28CH_18420585-2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Print%2C_Dance_at_Herod%27s_Court%2C_ca._1490_%28CH_18420585-2%29.jpg/1280px-Print%2C_Dance_at_Herod%27s_Court%2C_ca._1490_%28CH_18420585-2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Israhel van Meckenem / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APrint%2C_Dance_at_Herod%27s_Court%2C_ca._1490_%28CH_18420585-2%29.jpg",
+    "description": "A banquet scene in a palace. In foreground, several couples dancing around musicians standing on a high stand. In background, left: beheading of St. John, the Baptist; right: Herod’s family with the head of St. John."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/R-20100927-0036.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/R-20100927-0036.jpg/1280px-R-20100927-0036.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Matthäus Zasinger / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AR-20100927-0036.jpg",
+    "description": "Master MZ (German, active c. 1500 ), The Ball, 1500, engraving, Rosenwald Collection 1943.3.183"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Close-up of velvet shoes gliding smoothly over stone paving without lifting.",
+   "Illuminated notation letters R, b, ss, d, r from the Brussels manuscript.",
+   "The sweeping, dignified cortege of paired nobles moving down a banquet hall."
+  ],
+  "costume_notes": null,
+  "setting_notes": "The basse danse served as a dignified ceremonial entrance dance for European aristocratic balls. Its controlled, grounded carriage embodied courtly decorum, social hierarchy, and restraint, deliberately contrasting with the high-spirited jumping dances of rustic or theatrical origin. Antonio Cornazzano regarded it as the queen of dance measures, representing nobility through calm posture and smooth weight transitions.",
+  "map": {
+   "country": "France",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "50 tutorial(s) of the ballroom-partner family studied",
+  "videos_studied": 50,
+  "counting": "count the Combined 6/4 and 3/2 bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → full",
+   "repetitions per step: about 3"
+  ],
+  "cues": [
+   "side close side",
+   "1-2-3",
+   "side together side",
+   "side step",
+   "1 2 3",
+   "side",
+   "slow slow quick quick",
+   "triple step",
+   "man starts with right foot forward",
+   "lady starts with left foot back",
+   "back it up",
+   "walk walk"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "recap",
+   "music_practice"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "instruments",
+  "a verified recording to listen to",
+  "the hero video's vision check",
+  "licensed reference footage",
+  "the costume & setting section"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Basse_danse",
+  "https://www.wikidata.org/wiki/Q810479",
+  "https://fr.wikipedia.org/wiki/Basse_danse",
+  "https://es.wikipedia.org/wiki/Baja_danza",
+  "https://pt.wikipedia.org/wiki/Basse_dance",
+  "https://de.wikipedia.org/wiki/Basse_danse",
+  "https://archive.org/details/capriolsuitefors0000warl"
+ ],
+ "claims_verified": 9,
+ "claims": 9,
+ "polished": false,
+ "input_fingerprint": "95f42921d9cc12771a60481b49a8581a7cd8a6964b8f88bdf1cd0a63378c9b85",
+ "hero_checked": "fail"
+}

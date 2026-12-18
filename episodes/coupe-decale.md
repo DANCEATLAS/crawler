@@ -1,6 +1,6 @@
 # Coupe-Decale — episode pack
 
-*Status: draft · built 2026-12-17 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; the costume & setting section
 
@@ -119,7 +119,7 @@ NARRATION: Step 1: Coupé-cloué baseline: bounce hips while shifting weight rap
 NARRATION: Step 2: Bien galopper: execute fast galloping side-steps to the percussive pulse
 NARRATION: Footwork from the sources: Fast galloping side-steps ('bien galopper'), weight shifts, and steps adapted from ndombolo and urban hip-hop.
 NARRATION: Drill: Practice the Farot-Farot chest-out stance
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 / 1-2-3 · repetitions: 3
@@ -143,6 +143,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff posture, somber facial expressions, or rigid mechanical stepping; the emphasis is on swagger, attitude, and playful gesture.
+NARRATION: Teachers of this dance warn against: being static and awkward
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform upper-body gestures while seated, including the farot-farot chest expansion, motorcycle handlebar pantomime, and money-throwing gestures. · For children: Play 'MC Says': Children follow the leader's calls to switch between 'Danse de la Moto', 'Grippe Aviaire', and 'Drogbacité'.
 MUSIC: silence
@@ -190,7 +191,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Travaillement mimicry: reach into jacket and peel off imaginary bills over the floor
 NARRATION: Drill: Bien galopper side-to-side shuffle
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 / 1-2-3 · repetitions: 3
@@ -215,6 +216,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff posture, somber facial expressions, or rigid mechanical stepping; the emphasis is on swagger, attitude, and playful gesture.
+NARRATION: Teachers of this dance warn against: being static and awkward
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform upper-body gestures while seated, including the farot-farot chest expansion, motorcycle handlebar pantomime, and money-throwing gestures. · For children: Play 'MC Says': Children follow the leader's calls to switch between 'Danse de la Moto', 'Grippe Aviaire', and 'Drogbacité'.
 MUSIC: silence
@@ -263,7 +265,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Grippe Aviaire gesture: flap elbows rhythmically while stepping side to side
 NARRATION: Step 2: Travaillement mimicry: reach into jacket and peel off imaginary bills over the floor
 NARRATION: Drill: Coupé-cloué ndombolo-hiphop fusion pattern
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 / 1-2-3 · repetitions: 3
@@ -288,6 +290,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff posture, somber facial expressions, or rigid mechanical stepping; the emphasis is on swagger, attitude, and playful gesture.
+NARRATION: Teachers of this dance warn against: being static and awkward
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform upper-body gestures while seated, including the farot-farot chest expansion, motorcycle handlebar pantomime, and money-throwing gestures. · For children: Play 'MC Says': Children follow the leader's calls to switch between 'Danse de la Moto', 'Grippe Aviaire', and 'Drogbacité'.
 MUSIC: silence
@@ -333,9 +336,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 5-6-7-8 / 1-2-3
-Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full
-Cues: feel the waist movement; have your hand gestures; give them that look; 1 2 3; head chest hip; 5 6 7 and
+Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full; repetitions per step: about 4
+Cues: feel the waist movement; have your hand gestures; give them that look; 1 2 3; head chest hip; 5 6 7 and; step forward left back back; single single double; drive drive; squat for two pulse for two; jack it out
+Common mistakes the studied teachers name: being static and awkward
 
 Sources (5): https://en.wikipedia.org/wiki/Coup%C3%A9-d%C3%A9cal%C3%A9; https://www.wikidata.org/wiki/Q513357; https://fr.wikipedia.org/wiki/Coupé-décalé; https://es.wikipedia.org/wiki/Coupé-décalé; https://de.wikipedia.org/wiki/Coupé_Décalé

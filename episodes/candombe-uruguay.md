@@ -1,6 +1,6 @@
 # Candombe — episode pack
 
-*Status: complete · built 2026-12-17 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: complete · built 2026-12-18 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A veteran comparsa directress from Montevideo with decades of experience marching Isla de Flores, teaching with warmth, rhythmic rigor, and deep cultural grounding.
@@ -331,9 +331,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 71 tutorial(s) of the african-diaspora family studied · videos studied: 71
+Source: 72 tutorial(s) of the african-diaspora family studied · videos studied: 72
 Counting: count the 2/2 or 4/4 bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: rock step; 1-2-3; have fun; bend your knees; 1-2-3-4; triple step; y cierra; y uno dos tres cuatro cinco seis siete ocho; side step; breathe when you need to; make it bigger with more hands; corrida
+Cues: 1-2-3; rock step; 1-2-3-4; triple step; have fun; bend your knees; flexin de rodillas; movimiento de cadera; lado lado; pasitos pasitos; press and then a step; opposite arm drives the upper body movement
 
 Sources (7): https://en.wikipedia.org/wiki/Candombe; https://www.wikidata.org/wiki/Q1033073; https://es.wikipedia.org/wiki/Candombe; https://fr.wikipedia.org/wiki/Candombe; https://pt.wikipedia.org/wiki/Candombe; https://de.wikipedia.org/wiki/Candombe; https://ich.unesco.org/en/RL/00182

@@ -1,0 +1,194 @@
+{
+ "slug": "charleston",
+ "version": 4,
+ "fingerprint": "4465e81ce314a3a7",
+ "asked_at": "2026-12-18T19:18:07Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Charleston_(dance)",
+   "kind": "encyclopedia",
+   "chars": 15178
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Charlestón",
+   "kind": "encyclopedia",
+   "chars": 2205
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Charleston_(danse)",
+   "kind": "encyclopedia",
+   "chars": 4909
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Charleston_(dança)",
+   "kind": "encyclopedia",
+   "chars": 1298
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Charleston_(Tanz)",
+   "kind": "encyclopedia",
+   "chars": 3878
+  },
+  {
+   "url": "https://archive.org/details/TheComingFury",
+   "kind": "book",
+   "chars": 4374
+  },
+  {
+   "url": "https://doi.org/10.6092/issn.2611-0563/10569",
+   "kind": "study",
+   "chars": 2237,
+   "index": "doaj",
+   "title": "Imagining Cool Fashion Bodies and “Exoticism” in the Literature of the Weimar Republic"
+  },
+  {
+   "url": "https://hal.science/hal-05240403v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal",
+   "title": "De la musique à la danse, l'autre couple du tango"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED482843",
+   "kind": "study",
+   "chars": 756,
+   "index": "eric",
+   "title": "Dancetime! 500 Years of Social Dance. Volume II: 20th Century. [Videotape]."
+  },
+  {
+   "url": "https://www.critical-stages.org/23/performance-and-politics-in-a-time-of-confinement-virtual-stages-between-south-africa-and-african-america/",
+   "kind": "study",
+   "chars": 1407,
+   "index": "doaj",
+   "title": "Performance and Politics in a Time of Confinement: Virtual Stages between South Africa and African America"
+  },
+  {
+   "url": "https://bnf.hal.science/hal-04352230v1",
+   "kind": "study",
+   "chars": 1596,
+   "index": "hal",
+   "title": "Danser à Paris dans l'entre-deux-guerres : Lieux, pratiques et imaginaires des danses de société des Amériques (1919-1939)"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Charleston is a dance named after the harbor city of Charleston, South Carolina.",
+   "stands_on": "https://en.wikipedia.org/wiki/Charleston_(dance)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Charlestón",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Es un baile llamado así por la ciudad-puerto de Charleston (Carolina del Sur)"
+    },
+    {
+     "source": "https://pt.wikipedia.org/wiki/Charleston_(dança)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "O nome se origina da cidade estadunidense de Charleston (Carolina do Sul)."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The rhythm was popularized in mainstream dance music in the United States by a 1923 tune called The Charleston by composer/pianist James P. Johnson.",
+   "stands_on": "https://en.wikipedia.org/wiki/Charleston_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Runnin' Wild ran from 28 October 1923 through 28 June 1924.",
+   "stands_on": "https://en.wikipedia.org/wiki/Charleston_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Der Tanz lässt sich im Wesentlichen auf den Juba-Dance zurückführen, einen Plantagentanz, den afroamerikanische, aus Westafrika stammende Sklaven tanzten.",
+   "stands_on": "https://de.wikipedia.org/wiki/Charleston_(Tanz)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Le charleston se danse en solo, en duo ou en groupe, sur des rythmes endiablés du hot jazz, avec un tempo rapide de 50 à 75 battements par minute.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Charleston_(danse)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Las mujeres usaban faldas o vestidos con listones colgando como si fueran pequeños flecos, para hacer notar el movimiento de las bailarinas.",
+   "stands_on": "https://es.wikipedia.org/wiki/Charlestón",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 9,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 10,
+  "same": 2,
+  "otherwise": 0,
+  "part": 4,
+  "no": 1,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Charlestón",
+   "quote": "ya que fue popularizado por una melodía de 1923 llamada The Charleston, del compositor James P. Johnson.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Charleston_(danse)",
+   "quote": "Le titre The Charleston est composé par le pianiste de jazz américain James P. Johnson (considéré comme « le père du piano stride ») pour sa comédie musicale de Broadway « Runnin' Wild » créée le 29 octobre 1923",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Charlestón",
+   "quote": "Esta melodía formaba parte del espectáculo de Broadway Runnin' Wild, que fue interpretada entre el 29 de octubre de 1923 y el 28 de junio de 1924",
+   "why": "the two readers differed"
+  },
+  {
+   "statement": 3,
+   "source": "https://en.wikipedia.org/wiki/Charleston_(dance)",
+   "quote": "While the dance probably came from the \"star\" or challenge dances that were all part of the African-American dance called Juba",
+   "why": "no"
+  },
+  {
+   "statement": 4,
+   "source": "https://de.wikipedia.org/wiki/Charleston_(Tanz)",
+   "quote": "Der Charleston ist ein verhältnismäßig schneller Tanz bei 50 bis 75 Takten pro Minute.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://fr.wikipedia.org/wiki/Charleston_(danse)",
+   "quote": "Cette danse est associée au mouvement de « mode Charleston » des années 1920, inspirée du mouvement Art déco très en vogue de l'époque, à base de robes de soirée et looks Charleston iconiques, glamour, garçonnes, et sensuelles, aux formes g",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 3,
+  "hal": 6,
+  "eric": 2
+ }
+}

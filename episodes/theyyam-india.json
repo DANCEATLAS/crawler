@@ -1,0 +1,482 @@
+{
+ "slug": "theyyam-india",
+ "name": "Theyyam",
+ "pack_version": "e2",
+ "built_at": "2026-12-18T18:52:58Z",
+ "researched_at": "2026-12-18T16:40:01Z",
+ "qc_score": 9.85,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "Documentary guide respecting traditional knowledge and cultural sanctity.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Theyyam",
+   "Kaliyattam",
+   "Thirayattam",
+   "Theyyattam",
+   "Teyyam"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Theyyam",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "When Gods Walk the Earth: The Night of Theyyam",
+     "This is Theyyam. Ancient origins to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (XEpWrWou9EE)",
+     "Title card: Theyyam · India · Ancient origins to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Theyyam traces its origin to ancient traditions of spirit worship, hero-worship, and ancestor veneration.",
+     "Scholars and historical texts identify its foundational elements in Neolithic and Chalcolithic practices, as well as early Sangam literature referencing the Velan ritual dancers who performed Orakel invocations and goat sacrifices.",
+     "Over centuries, these local cults synthesized with Shaktism, Shaivism, and Vaishnavism."
+    ],
+    "on_screen": [
+     "Map: India · South Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Theyyam is fundamentally a sacred rite of divine invocation and propitiation.",
+     "It is performed during the annual temple and kavu festival season lasting from the Malayalam month of Thulam to Edavam (October to June), as well as for family vows and ancestor worship.",
+     "Within the ritual, the dancer is believed to transcend human consciousness, becoming a physical medium for the god, goddess, spirit, or hero.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Theyyam - Kandanarkelan.webm (https://upload.wikimedia.org/wikipedia/commons/5/5b/Theyyam_-_Kandanarkelan.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Theyyam is performed without a elevated stage or curtain, taking place directly in open shrine courtyards or sacred groves surrounded by standing or seated devotees.",
+     "The ritual begins with the Thottam or Vellattam phase, where the dancer wears simple attire and recites narrative songs describing the deity's origin.",
+     "In the main phase, after donning full makeup and costume, the performer puts on the heavy sacred headgear (mudi).",
+     "Watch for Kalaasams, Shrine Circumambulation."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (XEpWrWou9EE)",
+     "Captions name each signature move as it appears",
+     "Formation: Open courtyard theatre (thirumuttam); continuous circular circumambulation of the shrine."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Music forms an essential structural core of Theyyam, accompanying both the vocal invocations and the physical choreography.",
+     "During the preliminary Thottam phase, the performer along with specialized drummers recites extended ritual songs (Thottam Pattu) detailing the deity's history and mythology.",
+     "Listen for the chenda, tudi, veekni, kuzhal.",
+     "The pulse is Additive folk rhythm patterns driving footwork at about 140 beats a minute.",
+     "Hypnotic, loud percussion dominated by the piercing tones of the kuzhal double-reed horn and the sharp, thunderous beats of the chenda drum, punctuated by live vocal recitations of ancient ritual songs."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Rhythmic patterns played on chenda and tudi driving eight-step Kalaasams"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The setting for Theyyam is an open theatre, usually the open courtyard (thirumuttam) of a shrine, a family ancestral home (tharavadu), or a sacred grove (kavu).",
+     "Costumes are elaborate and visually striking, dominated by bright red and orange colors.",
+     "Performers undergo hours of intricate face painting using specialized patterns like vairadelam, kattaram, kozhipuspam, kottumpurikam, and prakkezhuthu applied with contrasting primary and secondary colors."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "The tradition honors numerous legendary figures deified as Theyyams, such as Mandhappan Chekavar, a Thiyya warrior commemorated in the Kathivanoor Veeran Theyyam, and Puthiyaramban, a renowned martial artist of Allada Swaroopam deified after betrayal in Kalari.",
+     "Historical sponsors include the Kolathiri royal family, whose shrines at Madayi Kavu and Kalarivathukkal Bhagavathy Temple mark the annual ritual season's end.",
+     "Theyyam is predominantly practiced in the North Malabar region of Kerala, spanning the Kasaragod, Kannur, Wayanad (Mananthavady), and Kozhikode (Vadakara and Koyilandy) districts.",
+     "Theyyam traditions are preserved and transmitted through specific hereditary communities, including the Vannan, Malayan, Pulayar, Velan, Anhoottan, Munnoottan, Mavilan, Koppalan, Kalanaadi, and Paravan."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Theyyam is variant of Bhuta Kola: Similar spirit embodiment ritual practiced in neighbouring Tulu Nadu (Karnataka).",
+     "Theyyam is influence of Kathakali: Shares elaborate face painting techniques and Kerala dance-drama heritage.",
+     "Theyyam is sibling of Mudiyettu: Sacred ritual dance-drama of Kerala featuring divine embodiment and floor paintings."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Theyyam is a sacred living worship ritual. Outsiders must respect shrine guidelines and refrain from interrupting performers who are in a state of divine embodiment."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "In the sacred groves of North Malabar, a performer dons massive headgear, enters a divine trance, and transforms into a living deity.",
+     "Sources: 5 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 140,
+  "meter": "Additive folk rhythm patterns driving footwork",
+  "rhythm_pattern": "Rhythmic patterns played on chenda and tudi driving eight-step Kalaasams",
+  "instruments": [
+   "chenda",
+   "tudi",
+   "veekni",
+   "kuzhal"
+  ],
+  "vocal_style": "Resonant, narrative ritual chanting (Thottam Pattu) reciting deity myths and lineage",
+  "musical_form": "Two-part structure: preliminary vocal invocation (Thottam/Vellattam) followed by high-tempo instrumental percussion driving divine possession dance",
+  "mood": [
+   "sacred",
+   "intense",
+   "ecstatic",
+   "devotional",
+   "trance"
+  ],
+  "sound_description": "Hypnotic, loud percussion dominated by the piercing tones of the kuzhal double-reed horn and the sharp, thunderous beats of the chenda drum, punctuated by live vocal recitations of ancient ritual songs.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Theyyam (India). Meter Additive folk rhythm patterns driving footwork. Tempo about 140 bpm. Rhythm pattern: Rhythmic patterns played on chenda and tudi driving eight-step Kalaasams. Instruments: chenda, tudi, veekni, kuzhal. Vocal style: Resonant, narrative ritual chanting (Thottam Pattu) reciting deity myths and lineage. Form: Two-part structure: preliminary vocal invocation (Thottam/Vellattam) followed by high-tempo instrumental percussion driving divine possession dance. Mood: sacred, intense, ecstatic, devotional, trance. It should sound like this: Hypnotic, loud percussion dominated by the piercing tones of the kuzhal double-reed horn and the sharp, thunderous beats of the chenda drum, punctuated by live vocal recitations of ancient ritual songs. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 98
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 140
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "XEpWrWou9EE",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "The setting for Theyyam is an open theatre, usually the open courtyard (thirumuttam) of a shrine, a family ancestral home (tharavadu), or a sacred grove (kavu). Costumes are elaborate and visually striking, dominated by bright red and orange colors. Performers undergo hours of intricate face painting using specialized patterns like vairadelam, kattaram, kozhipuspam, kottumpurikam, and prakkezhuthu applied with contrasting primary and secondary colors. The key functional and symbolic element of the attire is the mudi, a towering headpiece made of bamboo, wood, and cloth. Performers typically carry a metal sword (kadthala) and shield during their movements.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3APuliyooru_Kaali_-_Thamburatti_Theyyam.JPG",
+    "https://commons.wikimedia.org/wiki/File%3AKathivanoor_Veeran_Theyyam_Eripuram_Kannur.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AKathivanoor_Veeran_Chemmarathi_Thara-Eripuram.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Puliyooru_Kaali_-_Thamburatti_Theyyam.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Puliyooru_Kaali_-_Thamburatti_Theyyam.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Mullookkaaran / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APuliyooru_Kaali_-_Thamburatti_Theyyam.JPG",
+    "description": "പുള്ളിക്കരിങ്കാളി - ചെറിയ തമ്പുരാട്ടി തെയ്യം"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Kathivanoor_Veeran_Theyyam_Eripuram_Kannur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Kathivanoor_Veeran_Theyyam_Eripuram_Kannur.jpg/1280px-Kathivanoor_Veeran_Theyyam_Eripuram_Kannur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Uajith / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKathivanoor_Veeran_Theyyam_Eripuram_Kannur.jpg",
+    "description": "Kathivanoor Veeran Theyyam pefrormed at Eripuram in Kannur District of Kerala."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Kathivanoor_Veeran_Chemmarathi_Thara-Eripuram.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Kathivanoor_Veeran_Chemmarathi_Thara-Eripuram.jpg/1280px-Kathivanoor_Veeran_Chemmarathi_Thara-Eripuram.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Uajith / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKathivanoor_Veeran_Chemmarathi_Thara-Eripuram.jpg",
+    "description": "Kathivanoor Veeran theyyam performing . A bunch of torches seen enlighten on a stone block which is known as Chemmarathi Thara which depicts Chemmarathi , the widow of the protagonist."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Gulikan_theyyam_purappadu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Gulikan_theyyam_purappadu.jpg/1280px-Gulikan_theyyam_purappadu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Abhilash raman / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGulikan_theyyam_purappadu.jpg",
+    "description": "Gulikan theyyam purappadu"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Vishnumoorthy_daiva.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Vishnumoorthy_daiva.jpg/1280px-Vishnumoorthy_daiva.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "RAKHESH KUMAR B / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AVishnumoorthy_daiva.jpg",
+    "description": "Vishnumoorthy daiva is an part of tulunada daivaradhane, It is influence of Theyyam northern Kerala"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Theyyam_of_Kerala_by_Shagil_Kannur_%2839%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Theyyam_of_Kerala_by_Shagil_Kannur_%2839%29.jpg/1280px-Theyyam_of_Kerala_by_Shagil_Kannur_%2839%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Shagil Kannur / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATheyyam_of_Kerala_by_Shagil_Kannur_%2839%29.jpg",
+    "description": "Theyyam is a ritual art form of northern Kerala, India. In consists of many types of folk culture like folk painting, folk dance, folk music etc."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Theyyam_of_Kerala_by_Shagil_Kannur_215.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Theyyam_of_Kerala_by_Shagil_Kannur_215.jpg/1280px-Theyyam_of_Kerala_by_Shagil_Kannur_215.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Shagil Kannur / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATheyyam_of_Kerala_by_Shagil_Kannur_215.jpg",
+    "description": "Theyyam is a ritual art form of Kerala"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/20240303141951_MG_6394_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/20240303141951_MG_6394_%281%29.jpg/1280px-20240303141951_MG_6394_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Pk.potraits / Wikimedia Commons / CC BY 4.0",
+    "license": "CC BY 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A20240303141951_MG_6394_%281%29.jpg",
+    "description": "Muchilottu bagavathy Theyyam  the \"Beautiful God \"it is the trditional ritual in kerala,kannur ."
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Theyyam - Kandanarkelan.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Theyyam_-_Kandanarkelan.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Athulvis / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Theyyam video - Wikimania 2022.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Theyyam_video_-_Wikimania_2022.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Indartica / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Pottan Theyyam in Aati Month.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Pottan_Theyyam_in_Aati_Month.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Karavali Wikimedians User Group / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Kathivanoor Veeran Theyyam at Mambalam, Kannur 01.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Kathivanoor_Veeran_Theyyam_at_Mambalam%2C_Kannur_01.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Jinoy Tom Jacob / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Vayanattu Kulavan Theyyam at Kannur.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Vayanattu_Kulavan_Theyyam_at_Kannur.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Jinoy Tom Jacob / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:A Theyyam performer in divine trance at a Kerala festival.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/A_Theyyam_performer_in_divine_trance_at_a_Kerala_festival.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Vishnumaya Suresh / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "Theyyam: A Folk Dance of Kerala (Vol. I)",
+    "url": "https://archive.org/details/dni.ncaa.IGNCA-24-VHS",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Vibrant red face painting patterns against dark night lighting",
+   "Towering decorated mudi headpiece balanced against the sky",
+   "Dancer's feet stamping to the rhythm of chenda drums",
+   "Sacred weapons (kadthala sword and shield) flashing in open courtyards"
+  ],
+  "costume_notes": "The setting for Theyyam is an open theatre, usually the open courtyard (thirumuttam) of a shrine, a family ancestral home (tharavadu), or a sacred grove (kavu). Costumes are elaborate and visually striking, dominated by bright red and orange colors. Performers undergo hours of intricate face painting using specialized patterns like vairadelam, kattaram, kozhipuspam, kottumpurikam, and prakkezhuthu applied with contrasting primary and secondary colors. The key functional and symbolic element of the attire is the mudi, a towering headpiece made of bamboo, wood, and cloth. Performers typically carry a metal sword (kadthala) and shield during their movements.",
+  "setting_notes": "Theyyam is fundamentally a sacred rite of divine invocation and propitiation. It is performed during the annual temple and kavu festival season lasting from the Malayalam month of Thulam to Edavam (October to June), as well as for family vows and ancestor worship. Within the ritual, the dancer is believed to transcend human consciousness, becoming a physical medium for the god, goddess, spirit, or hero. Devotees approach the embodied deity to present grievances, seek advice, and receive divine blessings. The tradition also functions as a temporary inversion of social hierarchy, where performers from marginalized communities are revered by all members of society during the divine manifestation.",
+  "map": {
+   "country": "India",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "96 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 96,
+  "counting": "count the Additive folk rhythm patterns driving footwork bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "uno dos",
+   "deong-ttakki-deongtta-eolssu",
+   "one two three",
+   "satu dua tiga empat",
+   "patia",
+   "lua pati",
+   "le manu",
+   "turn to your right side",
+   "you have to smile",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Theyyam",
+  "https://www.wikidata.org/wiki/Q1639582",
+  "https://fr.wikipedia.org/wiki/Theyyam",
+  "https://de.wikipedia.org/wiki/Teyyam",
+  "https://it.wikipedia.org/wiki/Theyyam"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "5e6735b3e97fffb78a4bcf681b0d5c41c2f5d4ca1a8e572eeaef02423c60469c",
+ "hero_checked": "pass"
+}

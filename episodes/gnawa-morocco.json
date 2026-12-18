@@ -1,0 +1,409 @@
+{
+ "slug": "gnawa-morocco",
+ "name": "Gnawa",
+ "pack_version": "e2",
+ "built_at": "2026-12-18T18:52:56Z",
+ "researched_at": "2026-12-18T17:19:52Z",
+ "qc_score": 9.35,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A knowledgeable maâlem or cultural historian.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Gnawa",
+   "Gnaoua",
+   "Gnawi",
+   "Tagnawit",
+   "Ghanawi music"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Gnawa",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Path of the Seven Spirits",
+     "This is Gnawa. 16th-17th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (wjBtja-kKHY)",
+     "Title card: Gnawa · Morocco · 16th-17th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Gnawa music developed from the traditions of enslaved West Africans brought to Morocco between the 11th and 17th centuries.",
+     "The term 'Gnawa' is linked to the Berber 'agnaw' (black person) and historical regions of West Africa.",
+     "The tradition is closely associated with the royal 'Black Guard' of Morocco."
+    ],
+    "on_screen": [
+     "Map: Morocco · Africa",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The lila or derdeba is an all-night ceremony dedicated to healing, prayer, and the negotiation of relationships with mluk spirits.",
+     "It serves to reintegrate and balance the powers of the human body.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Busso Ganga. Musica e danze delle confraternite Gnawa del Marocco: 4 dicembre 1992 - Multisala via dello Scalo (https://archive.org/details/19921204.sm121.busso.ganga)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is primarily an ecstatic, trance-based practice (jedba).",
+     "It begins with the aâda, a swirling, acrobatic dance performed by musicians playing the krakeb.",
+     "During the ritual, participants perform specific footsteps associated with each of the seven mluk spirits while being covered in veils of seven different colors.",
+     "Watch for Aâda, Jedba."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (wjBtja-kKHY)",
+     "Captions name each signature move as it appears",
+     "Formation: Group (zriba) formation"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Central instruments include the three-stringed guembri (also called hajhuj or sentir), the iron qraqeb (krakeb) castanets, and the tbel drum.",
+     "The guembri is played with a 'brushless drop-thumb frailing' technique, producing a throbbing drone and percussive patterns.",
+     "Listen for the guembri (hajhuj/sintir), qraqeb (krakeb), tbel.",
+     "The pulse is Interplay between triple and duple meters.",
+     "A hypnotic, percussive sound driven by the metallic clatter of iron castanets and the throbbing, bass-heavy drone of the three-stringed guembri. The music is characterized by long, repetitive call-and-response chants that build in intensity to facilitate trance."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: The Splendid Master Gnawa Musicians of Morocco — Abdellah El Gourd and Randy Weston",
+     "Waveform or rhythm-pattern graphic: Continuous rhythmic patterns using krakeb and tbel"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "In urban settings, practitioners wear colorful, embroidered costumes.",
+     "In rural areas, white attire with accessories is common.",
+     "The ritual takes place in a consecrated space, often in private homes or zaouias, using specific incense for each of the seven mluk."
+    ],
+    "on_screen": [
+     "Image gallery: 4 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Prominent maâlems include Mahmoud Guinia, Brahim Belkane, Hamid El Kasri, H'mida Boussou, Chérif Regragui, Mahjoub Khalmous, Allal Soudani, Abdellah El Gourd, Omar Hayat, Abelkebir Merchane, and Abdeslam Alikkane.",
+     "Urban practices often feature the guembri and krakeb with embroidered costumes, while rural practices utilize large drums and krakeb with white attire.",
+     "The tradition is maintained by brotherhoods (zriba) led by a maâlem and a moqadma, with knowledge transmitted across generations."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Gnawa is shares region of Issawa: Another Moroccan brotherhood that relates its spiritual authority to a saint.",
+     "Gnawa is shares region of Hamadsha: A Moroccan brotherhood that also uses spiritual prescriptions to assert authority."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "The lila/derdeba is a sacred healing and possession ritual. Outsiders should respect the privacy of these ceremonies and the spiritual nature of the trance state."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "An exploration of the Gnawa lila, a night-long ritual of healing and trance in Morocco.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "Interplay between triple and duple meters",
+  "rhythm_pattern": "Continuous rhythmic patterns using krakeb and tbel",
+  "instruments": [
+   "guembri (hajhuj/sintir)",
+   "qraqeb (krakeb)",
+   "tbel"
+  ],
+  "vocal_style": "Call-response refrains",
+  "musical_form": "Suites of chants invoking spirits (mluk)",
+  "mood": [
+   "hypnotic",
+   "trance-inducing",
+   "devotional"
+  ],
+  "sound_description": "A hypnotic, percussive sound driven by the metallic clatter of iron castanets and the throbbing, bass-heavy drone of the three-stringed guembri. The music is characterized by long, repetitive call-and-response chants that build in intensity to facilitate trance.",
+  "listen_before_composing": [
+   "The Splendid Master Gnawa Musicians of Morocco — Abdellah El Gourd and Randy Weston"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Gnawa (Morocco). Meter Interplay between triple and duple meters. Rhythm pattern: Continuous rhythmic patterns using krakeb and tbel. Instruments: guembri (hajhuj/sintir), qraqeb (krakeb), tbel. Vocal style: Call-response refrains. Form: Suites of chants invoking spirits (mluk). Mood: hypnotic, trance-inducing, devotional. It should sound like this: A hypnotic, percussive sound driven by the metallic clatter of iron castanets and the throbbing, bass-heavy drone of the three-stringed guembri. The music is characterized by long, repetitive call-and-response chants that build in intensity to facilitate trance. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "wjBtja-kKHY",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "In urban settings, practitioners wear colorful, embroidered costumes. In rural areas, white attire with accessories is common. The ritual takes place in a consecrated space, often in private homes or zaouias, using specific incense for each of the seven mluk.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AGnaoua_in_a_North_African_Interior.jpg",
+    "https://commons.wikimedia.org/wiki/File%3A%D9%85%D8%B9%D9%84%D9%85_%D8%A7%D9%84%DA%AF%D9%86%D8%A7%D9%88%D8%A9.jpg",
+    "https://commons.wikimedia.org/wiki/File%3A%D9%81%D9%86%D8%A7%D9%86_%D9%83%D9%8B%D9%86%D8%A7%D9%88%D9%8A_%D9%81_%D8%B3%D9%88%D8%B1_%D8%B3%D9%84%D8%A7.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Gnaoua_in_a_North_African_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/98/Gnaoua_in_a_North_African_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Rudolf Ernst / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGnaoua_in_a_North_African_Interior.jpg",
+    "description": "Gnaoua in a North African Interior"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/%D9%85%D8%B9%D9%84%D9%85_%D8%A7%D9%84%DA%AF%D9%86%D8%A7%D9%88%D8%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/%D9%85%D8%B9%D9%84%D9%85_%D8%A7%D9%84%DA%AF%D9%86%D8%A7%D9%88%D8%A9.jpg/1280px-%D9%85%D8%B9%D9%84%D9%85_%D8%A7%D9%84%DA%AF%D9%86%D8%A7%D9%88%D8%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Sambasoccer27 / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%D9%85%D8%B9%D9%84%D9%85_%D8%A7%D9%84%DA%AF%D9%86%D8%A7%D9%88%D8%A9.jpg",
+    "description": "A gnawa performer dressed in traditional gnawa"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/%D9%81%D9%86%D8%A7%D9%86_%D9%83%D9%8B%D9%86%D8%A7%D9%88%D9%8A_%D9%81_%D8%B3%D9%88%D8%B1_%D8%B3%D9%84%D8%A7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/%D9%81%D9%86%D8%A7%D9%86_%D9%83%D9%8B%D9%86%D8%A7%D9%88%D9%8A_%D9%81_%D8%B3%D9%88%D8%B1_%D8%B3%D9%84%D8%A7.jpg/1280px-%D9%81%D9%86%D8%A7%D9%86_%D9%83%D9%8B%D9%86%D8%A7%D9%88%D9%8A_%D9%81_%D8%B3%D9%88%D8%B1_%D8%B3%D9%84%D8%A7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Anass Sedrati / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%D9%81%D9%86%D8%A7%D9%86_%D9%83%D9%8B%D9%86%D8%A7%D9%88%D9%8A_%D9%81_%D8%B3%D9%88%D8%B1_%D8%B3%D9%84%D8%A7.jpg",
+    "description": "Man playing a guembri in Salé, Morocco."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Ancient_Gnawa_amazigh.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/20/Ancient_Gnawa_amazigh.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "https://ar.wikipedia.org/wiki/%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%89_%D9%85%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9 / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAncient_Gnawa_amazigh.png",
+    "description": "Maroc Ancient Gnawa amazigh"
+   }
+  ],
+  "footage": [
+   {
+    "title": "Busso Ganga. Musica e danze delle confraternite Gnawa del Marocco: 4 dicembre 1992 - Multisala via dello Scalo",
+    "url": "https://archive.org/details/19921204.sm121.busso.ganga",
+    "year": 1992,
+    "license": "https://creativecommons.org/licenses/by-nd/4.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Iron krakeb castanets",
+   "Colorful veils",
+   "Burning incense",
+   "The guembri lute"
+  ],
+  "costume_notes": "In urban settings, practitioners wear colorful, embroidered costumes. In rural areas, white attire with accessories is common. The ritual takes place in a consecrated space, often in private homes or zaouias, using specific incense for each of the seven mluk.",
+  "setting_notes": "The lila or derdeba is an all-night ceremony dedicated to healing, prayer, and the negotiation of relationships with mluk spirits. It serves to reintegrate and balance the powers of the human body.",
+  "map": {
+   "country": "Morocco",
+   "region": "Africa",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "96 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 96,
+  "counting": "count the Interplay between triple and duple meters bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "uno dos",
+   "deong-ttakki-deongtta-eolssu",
+   "one two three",
+   "satu dua tiga empat",
+   "patia",
+   "lua pati",
+   "le manu",
+   "turn to your right side",
+   "you have to smile",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Gnawa_music",
+  "https://www.wikidata.org/wiki/Q2000173",
+  "https://es.wikipedia.org/wiki/Música_gnawa",
+  "https://fr.wikipedia.org/wiki/Musique_gnaoua",
+  "https://it.wikipedia.org/wiki/Musica_gnawa",
+  "https://ich.unesco.org/en/RL/01170"
+ ],
+ "claims_verified": 5,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "2a2104c13ce157ec2cfd6428f34c6a8f2ebe37dbb9b06468bbfd85057badac28",
+ "hero_checked": "pass"
+}

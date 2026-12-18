@@ -44,34 +44,27 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Chaconne",
   "wikidata_qid": "Q841238",
   "unesco": false,
-  "hero_video_youtube_id": "LavXxIEEetU",
+  "hero_video_youtube_id": "j4jaJ_CK6JE",
   "video_stack": [
    {
-    "youtube_id": "LavXxIEEetU",
+    "youtube_id": "j4jaJ_CK6JE",
     "role": "hero",
-    "title": "[4K]230730 'Chaconne' ENHYPEN 엔하이픈 WORLD TOUR FATE in SEOUL DAY 2",
-    "channel": "Jay’s Corn Life",
-    "hd": true
-   },
-   {
-    "youtube_id": "w9G2mmdghKc",
-    "role": "rendition",
-    "title": "[Mirrored] ENHYPEN - ‘Chaconne‘ dance practice",
-    "channel": "nini",
-    "hd": true
-   },
-   {
-    "youtube_id": "MPZ8PaVeUHo",
-    "role": "rendition",
-    "title": "CHACONNE  (Music: Gluck / Choreography: Balanchine)",
-    "channel": "John Clifford",
+    "title": "Baroque Dance: \"La Chaconne de Phaestons\"",
+    "channel": "LaBelleDanse",
     "hd": false
    },
    {
-    "youtube_id": "uNKq2Gfbu-k",
+    "youtube_id": "sumyG46Js7I",
     "role": "rendition",
-    "title": "Suzanne Farrell and Sean Lavery   ‘Chaconne' Chore George Balanchine",
-    "channel": "John Clifford",
+    "title": "Baroque Dance: Chaconne des Maures",
+    "channel": "LaBelleDanse",
+    "hd": true
+   },
+   {
+    "youtube_id": "7a3iuWko0BA",
+    "role": "rendition",
+    "title": "José Limón's \"Chaconne\" | 2022 Vail Dance Festival",
+    "channel": "Vail Dance Festival",
     "hd": true
    }
   ],
@@ -108,10 +101,10 @@
   ],
   "movie_ready": true,
   "tradition_status": "revived",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-17T17:40:36Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-18T17:40:47Z",
    "soft_fail": []
   },
   "related_slugs": [
@@ -333,16 +326,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    },
    {
     "key": "study_video",
@@ -358,11 +347,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 3,
+  "gaps": 2,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/chaconne-spain.json"
  },
- "fingerprint": "1cb100ed02bc0d3d",
- "updated": "2026-12-17"
+ "fingerprint": "a3c9204533271775",
+ "updated": "2026-12-18"
 }

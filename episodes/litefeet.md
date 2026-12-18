@@ -1,6 +1,6 @@
 # Litefeet — episode pack
 
-*Status: draft · built 2026-12-17 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): meter; a verified recording to listen to; licensed images (3 needed); posture, arms and hands; two or more connections
 
@@ -75,7 +75,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. shuffling
 NARRATION: Tone Wop
-NARRATION: Count it: 1-2-3.
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -102,7 +102,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3.
+NARRATION: Count: 1-2-3-4-5-6-7-8.
 NARRATION: Rhythm pattern: fast-paced rap beats and drum kits.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -117,14 +117,14 @@ NARRATION: Drill: shuffling footwork drill
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Chicken Noodle Soup
 NARRATION: Step 4: Aunt Jackie
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -143,7 +143,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Seated shuffling and upper body movements inspired by Litefeet. · For children: A fun rhythm game mimicking the weightless footwork of Litefeet. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 105 bpm
@@ -172,7 +172,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3.
+NARRATION: Count: 1-2-3-4-5-6-7-8.
 NARRATION: Rhythm pattern: fast-paced rap beats and drum kits.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -186,7 +186,7 @@ NARRATION: Step 2: Tone Wop
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Chicken Noodle Soup
@@ -196,7 +196,7 @@ NARRATION: Chicken Noodle Soup: a popular Litefeet dance
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -215,7 +215,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Seated shuffling and upper body movements inspired by Litefeet. · For children: A fun rhythm game mimicking the weightless footwork of Litefeet. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: performed on subways in New York City and at Union Square
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 105 bpm
@@ -244,7 +244,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3.
+NARRATION: Count: 1-2-3-4-5-6-7-8.
 NARRATION: Rhythm pattern: fast-paced rap beats and drum kits.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -258,7 +258,7 @@ NARRATION: Step 2: Aunt Jackie
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Tone Wop: a popular Litefeet dance
@@ -267,7 +267,7 @@ NARRATION: Aunt Jackie: a popular Litefeet dance
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -286,7 +286,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Seated shuffling and upper body movements inspired by Litefeet. · For children: A fun rhythm game mimicking the weightless footwork of Litefeet. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: performed on subways in New York City and at Union Square
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 105 bpm
@@ -324,9 +324,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: 1-2-3
+Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full; repetitions per step: about 8
-Cues: raise your leg; bring it down; put your hands together; tell a friend; feel me; rev up; ok
+Cues: tell a friend; feel me; rev up; ok; raise your leg; bring it down; put your hands together
 Common mistakes the studied teachers name: doing a shuffle instead of a place; the teacher mentions that the right foot can be raised or kept on the ground, and that the hand movements for the 'rock in' step are flexible
 
 Sources (3): https://en.wikipedia.org/wiki/Litefeet; https://www.wikidata.org/wiki/Q20657199; https://pt.wikipedia.org/wiki/Litefeet

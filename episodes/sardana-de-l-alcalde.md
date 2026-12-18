@@ -1,8 +1,8 @@
 # Sardana de l'Alcalde — episode pack
 
-*Status: draft · built 2026-12-17 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A local historian or tradition-bearer from Amer.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: In the town of Amer, the Sardana de l'Alcalde is danced in an open circle that never closes, a unique tradition preserved since its 1949 revival following a decades-long political ban.
 NARRATION: This is Sardana de l'Alcalde. 18th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (1ogeOs9whnU)
 ON SCREEN: Title card: Sardana de l'Alcalde · Spain · 18th century to present
 MUSIC: theme (30 s)
 
@@ -32,7 +32,7 @@ ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (1ogeOs9whnU)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Open circle that never closes
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -278,7 +278,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Traditionally performed during the town's main festival, historically on August 15, now held on the night of August 16 due to logistical reasons.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': '1ogeOs9whnU', 'checked_by_vision_model': True, 'title': "Amer, Sardana de l'Alcalde 2024"}
 Images: 0 licensed
 Footage: MISSING
 Motifs: The open circle of dancers, The town square of Amer, Historical documents and musical scores
@@ -288,9 +288,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 383 tutorial(s) of the folk-circle family studied · videos studied: 383
+Source: 391 tutorial(s) of the folk-circle family studied · videos studied: 391
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; remate; step kick step kick; hop back; golpe; 1 2 3 4 5 6; let's go; putar
+Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; remate; let's go; putar; golpe; 1 2 3 4 5 6; step kick step kick
 
 Sources (3): https://en.wikipedia.org/wiki/La_Sardana_de_l%27alcalde; https://www.wikidata.org/wiki/Q31074782; https://es.wikipedia.org/wiki/La_Sardana_del_Alcalde

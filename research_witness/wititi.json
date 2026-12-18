@@ -2,7 +2,7 @@
  "slug": "wititi",
  "version": 4,
  "fingerprint": "0c45894e4ddbd470",
- "asked_at": "2026-12-17T19:42:21Z",
+ "asked_at": "2026-12-18T19:04:14Z",
  "human_verified": false,
  "read_against": [
   {
@@ -46,20 +46,79 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of another dance",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "The Wititi dance of the Colca Valley is a traditional folk dance associated with the beginning of adult life.",
+   "stands_on": "https://ich.unesco.org/en/RL/01056",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "It takes the form of a courtship ritual and is typically performed by young people during religious festivities celebrated throughout the rainy season.",
+   "stands_on": "https://ich.unesco.org/en/RL/01056",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "It is danced in troupes with rows of male and female couples performing a variety of steps to the beat of a band.",
+   "stands_on": "https://ich.unesco.org/en/RL/01056",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Female dancers wear garments finely embroidered with colourful natural motifs and distinctive hats, while male dancers wear overlapping women’s skirts, military shirts, slings and ‘strong hats’.",
+   "stands_on": "https://ich.unesco.org/en/RL/01056",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance coincides with the beginning of the agricultural production cycle and symbolizes the renewal of nature and society.",
+   "stands_on": "https://ich.unesco.org/en/RL/01056",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Wititi dance of the Colca Valley is learned through direct observation by youth and children in school and at private family gatherings, such as christenings, birthdays and weddings.",
+   "stands_on": "https://ich.unesco.org/en/RL/01056",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
   "offered": 2,
   "names_nothing": 0,
   "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 3,
+  "same": 0,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "one_reading",
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://archive.org/details/RCD45",
+   "quote": "Mariano regresa a Chivay, la ciudad de sus abuelos, en la temporada en que se festeja el Carnaval de Wititi, un baile típico en el que hombres y mujeres visten polleras largas y ornamentadas como un cortejo para encontrar el amor.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://archive.org/details/RCD45",
+   "quote": "Mariano regresa a Chivay, la ciudad de sus abuelos, en la temporada en que se festeja el Carnaval de Wititi, un baile típico en el que hombres y mujeres visten polleras largas y ornamentadas como un cortejo para encontrar el amor.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

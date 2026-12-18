@@ -1,6 +1,6 @@
 # Samaia — episode pack
 
-*Status: draft · built 2026-12-17 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed reference footage; the how-it-is-danced section; teaching steps written out; what to avoid / common mistakes
 
@@ -298,6 +298,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 26 tutorial(s) of the stage-contemporary family studied · videos studied: 26
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 2
-Cues: split your legs; lets start with arms; just be open; open lungs; open eyes; open ears; open senses; open and awake; push three and four; up seven down eight; roll six up seven; satu dua tiga empat lima enam tujuh lapan
+Cues: split your legs; lets start with arms; make sure that you're grounded; feel yourself and just have fun; take your time; don't lose your balance; tight core; strong arms; push to the ceiling; satu dua tiga empat lima enam tujuh lapan; dilakukan 1 kali gong; bergeser ke kiri 1 gong ke kanan 1 gong
 
 Sources (3): https://en.wikipedia.org/wiki/Georgian_dance; https://www.wikidata.org/wiki/Q3647082; https://fr.wikipedia.org/wiki/Danse_traditionnelle_géorgienne

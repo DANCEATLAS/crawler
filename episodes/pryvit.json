@@ -2,7 +2,7 @@
  "slug": "pryvit",
  "name": "Pryvit",
  "pack_version": "e2",
- "built_at": "2026-12-17T19:25:49Z",
+ "built_at": "2026-12-18T18:52:57Z",
  "researched_at": "2026-11-27T19:26:29Z",
  "qc_score": 9.3,
  "status": "draft",
@@ -66,7 +66,7 @@
      "This is Pryvit. 20th century."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (3jMqFlCfqNA)",
      "Title card: Pryvit · Ukraine · 20th century"
     ],
     "music": "theme (30 s)"
@@ -107,7 +107,7 @@
      "Watch for Offering of bread and salt."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (3jMqFlCfqNA)",
      "Captions name each signature move as it appears",
      "Formation: Dancers move across the stage to preview regional dances, with one or more dancers stepping forward to greet the audience."
     ],
@@ -693,7 +693,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "3jMqFlCfqNA",
+   "checked_by_vision_model": true,
+   "title": "'Привіт' / 'Pryvit' by Зірка / Zirka Ukrainian Dance Ensemble of Dauphin, Manitoba"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -751,16 +755,16 @@
   "cues": [
    "split your legs",
    "lets start with arms",
-   "just be open",
-   "open lungs",
-   "open eyes",
-   "open ears",
-   "open senses",
-   "open and awake",
-   "push three and four",
-   "up seven down eight",
-   "roll six up seven",
-   "satu dua tiga empat lima enam tujuh lapan"
+   "make sure that you're grounded",
+   "feel yourself and just have fun",
+   "take your time",
+   "don't lose your balance",
+   "tight core",
+   "strong arms",
+   "push to the ceiling",
+   "satu dua tiga empat lima enam tujuh lapan",
+   "dilakukan 1 kali gong",
+   "bergeser ke kiri 1 gong ke kanan 1 gong"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -779,7 +783,6 @@
   "meter",
   "instruments",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "the how-it-is-danced section",
@@ -796,6 +799,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "324b59fc944632d8e242a0d19846e84edfc0a26d8b2730ab29c3f4e040a2f9c9",
- "hero_checked": null
+ "input_fingerprint": "6c347066f3c2464b7606ab90ee333896070fe912ef949ec000cf53545f321a9f",
+ "hero_checked": "pass"
 }

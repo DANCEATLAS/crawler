@@ -1,6 +1,6 @@
 # Cha-cha-cha (dance) — episode pack
 
-*Status: draft · built 2026-12-17 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
 
@@ -147,9 +147,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid counting 1-2-cha-cha-cha which shifts timing off the authentic downbeat; avoid lifting feet high or bouncing vertically.
+NARRATION: Teachers of this dance warn against: rocking on 1 in cha cha
 NARRATION: Teachers of this dance warn against: stepping too far back and forward instead of keeping the movement small and underneath the body
 NARRATION: Teachers of this dance warn against: premature ejac-a-footation
-NARRATION: Teachers of this dance warn against: lazy ass
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the 2, 3, 4-and-1 count from a firm chair, tapping feet forward on count 2, returning on count 3, and shuffling side-together-side for the chassé. · For children: The 'Floor Wiper' game: children imagine wiping a leaf or paper across the floor with their feet on 'cha-cha-cha' without jumping.
 MUSIC: silence
@@ -225,9 +225,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid counting 1-2-cha-cha-cha which shifts timing off the authentic downbeat; avoid lifting feet high or bouncing vertically.
+NARRATION: Teachers of this dance warn against: rocking on 1 in cha cha
 NARRATION: Teachers of this dance warn against: stepping too far back and forward instead of keeping the movement small and underneath the body
 NARRATION: Teachers of this dance warn against: premature ejac-a-footation
-NARRATION: Teachers of this dance warn against: lazy ass
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the 2, 3, 4-and-1 count from a firm chair, tapping feet forward on count 2, returning on count 3, and shuffling side-together-side for the chassé. · For children: The 'Floor Wiper' game: children imagine wiping a leaf or paper across the floor with their feet on 'cha-cha-cha' without jumping.
 MUSIC: silence
@@ -300,9 +300,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid counting 1-2-cha-cha-cha which shifts timing off the authentic downbeat; avoid lifting feet high or bouncing vertically.
+NARRATION: Teachers of this dance warn against: rocking on 1 in cha cha
 NARRATION: Teachers of this dance warn against: stepping too far back and forward instead of keeping the movement small and underneath the body
 NARRATION: Teachers of this dance warn against: premature ejac-a-footation
-NARRATION: Teachers of this dance warn against: lazy ass
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the 2, 3, 4-and-1 count from a firm chair, tapping feet forward on count 2, returning on count 3, and shuffling side-together-side for the chassé. · For children: The 'Floor Wiper' game: children imagine wiping a leaf or paper across the floor with their feet on 'cha-cha-cha' without jumping.
 MUSIC: silence
@@ -350,8 +350,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 2-3-4-and-1
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
-Cues: side together side; back replace forward; forward forward forward; hold the one; move your ass; stroke the floor; rock replace side together side; weight on the left foot
-Common mistakes the studied teachers name: stepping too far back and forward instead of keeping the movement small and underneath the body; premature ejac-a-footation; lazy ass; rocking on 1 in cha cha
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full
+Cues: rock replace side together side; weight on the left foot; side together side; back replace forward; forward forward forward; hold the one; move your ass; stroke the floor
+Common mistakes the studied teachers name: rocking on 1 in cha cha; stepping too far back and forward instead of keeping the movement small and underneath the body; premature ejac-a-footation; lazy ass
 
 Sources (6): https://en.wikipedia.org/wiki/Cha-cha-cha_(dance); https://www.wikidata.org/wiki/Q208370; https://es.wikipedia.org/wiki/Chachachá_(baile); https://fr.wikipedia.org/wiki/Cha-cha-cha_(danse); https://pt.wikipedia.org/wiki/Chá-chá-chá_(dança); https://de.wikipedia.org/wiki/Cha-Cha-Cha

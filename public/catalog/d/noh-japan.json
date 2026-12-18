@@ -40,7 +40,30 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Noh",
   "wikidata_qid": "Q1037119",
   "unesco": true,
-  "hero_video_youtube_id": "lp3wWpx04Ro",
+  "hero_video_youtube_id": "QTtRzKiJR_4",
+  "video_stack": [
+   {
+    "youtube_id": "QTtRzKiJR_4",
+    "role": "hero",
+    "title": "Kanze Noh Theatre: Lion Dance from “Shakkyo”",
+    "channel": "Lincoln Center",
+    "hd": false
+   },
+   {
+    "youtube_id": "Zk76K59z4DU",
+    "role": "rendition",
+    "title": "Excerpt from the Noh play 'Kuroduka'",
+    "channel": "iCLA (International College of Liberal Arts)",
+    "hd": true
+   },
+   {
+    "youtube_id": "1M-GrlxbhTA",
+    "role": "rendition",
+    "title": "Noh -Noh Play Hagoromo (Celestial Feather Robe), Gigei Seizui Esprit of Aichi",
+    "channel": "【愛知県伝統文化】伎芸精髄 あいちのエスプリ",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": true,
@@ -146,13 +169,11 @@
   "sacred_note": "Noh is deeply rooted in Shinto and Buddhist ritual traditions, closely guarded by the iemoto system and the Nohgaku Performers' Association.",
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-10T19:15:53Z",
-   "soft_fail": [
-    "named"
-   ]
+   "verdict": "pass",
+   "checked_at": "2026-12-18T17:41:26Z",
+   "soft_fail": []
   },
   "related_slugs": [
    "kabuki"
@@ -368,16 +389,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 5,
   "of": 6,
   "missing": [
    {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    }
   ]
  },
@@ -386,11 +403,11 @@
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 6,
+  "gaps": 5,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/noh-japan.json"
  },
- "fingerprint": "407409b441ad3b7d",
- "updated": "2026-12-17"
+ "fingerprint": "b9d65937b1aeaddc",
+ "updated": "2026-12-18"
 }

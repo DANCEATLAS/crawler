@@ -1,6 +1,6 @@
 # International Standard Waltz — episode pack
 
-*Status: draft · built 2026-12-17 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
@@ -337,7 +337,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3
-Demonstration: views used by most teachers: back, front, side; tempo progression: slow → full
-Cues: forward; side; close; back; 1-2-3; man starts with right foot forward; lady starts with left foot back
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
+Cues: 1-2-3; man starts with right foot forward; lady starts with left foot back; forward; side; close; back
 
 Sources (5): https://en.wikipedia.org/wiki/International_standard_waltz; https://www.wikidata.org/wiki/Q1087985; https://fr.wikipedia.org/wiki/Valse_anglaise; https://de.wikipedia.org/wiki/Langsamer_Walzer; https://it.wikipedia.org/wiki/Valzer_lento

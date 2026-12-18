@@ -30,6 +30,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Get_Silly",
   "wikidata_qid": "Q5554159",
   "unesco": false,
+  "hero_video_youtube_id": "WeERze0e8tA",
+  "video_stack": [
+   {
+    "youtube_id": "WeERze0e8tA",
+    "role": "hero",
+    "title": "Anime Get Silly",
+    "channel": "kakashisluver",
+    "hd": false
+   },
+   {
+    "youtube_id": "UoFpvMfU2C8",
+    "role": "rendition",
+    "title": "YoungSista28 - The Curry Dance (get silly)",
+    "channel": "YoungSista28",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -54,7 +71,16 @@
    }
   ],
   "movie_ready": false,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_qc": {
+   "verdict": "fail",
+   "checked_at": "2026-12-18T17:47:46Z",
+   "soft_fail": [
+    "hd",
+    "camera_ok"
+   ]
+  }
  },
  "profile": {
   "sections": {
@@ -278,6 +304,6 @@
   "polished": false,
   "file": "episodes/get-silly.json"
  },
- "fingerprint": "c56d8bf8c8cc8148",
- "updated": "2026-12-03"
+ "fingerprint": "ad6bc9c8fbe90a61",
+ "updated": "2026-12-18"
 }

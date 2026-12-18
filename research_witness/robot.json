@@ -2,7 +2,7 @@
  "slug": "robot",
  "version": 4,
  "fingerprint": "9ab75740f322202a",
- "asked_at": "2026-12-17T19:39:20Z",
+ "asked_at": "2026-12-18T18:59:55Z",
  "human_verified": false,
  "read_against": [
   {
@@ -64,20 +64,87 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "The robot, also called mannequin or dancing machine, is a street dance style—often confused with popping—that suggests the stilted movements of a dancing robot or mannequin.",
+   "stands_on": "https://en.wikipedia.org/wiki/Robot_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Roboting gained fame in the 1970s after Michael Jackson used the dance when he performed \"Dancing Machine\" with his brothers.",
+   "stands_on": "https://en.wikipedia.org/wiki/Robot_(dance)",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Robot_(danza)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Secondo diverse testimonianze e ricostruzioni fu Michael Jackson l'inventore della \"robot\", alla giovane età di 14 anni, nel marzo del 1973, mentre si esibiva sul palco coi fratelli, i Jackson 5, nella loro canzone di successo Dancing Machine durante alcuni concerti e programmi musicali televisivi statunitensi come Sou"
+    }
+   ]
+  },
+  {
+   "text": "Movements of the robot are normally started and finished with a dimestop (a very abrupt stop), to give the impression of motors starting and stopping.",
+   "stands_on": "https://en.wikipedia.org/wiki/Robot_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Charles \"Robot\" Washington and his partner \"Robot Ann\" were the first to socially couple dance the style to music at parties and clubs.",
+   "stands_on": "https://en.wikipedia.org/wiki/Robot_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Jackson 5 first performed \"Dancing Machine\" on Soul Train on November 3, 1973, where Michael Jackson performed a robot dance during the song's musical break.",
+   "stands_on": "https://en.wikipedia.org/wiki/Robot_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "All robot movements begin and end with a locking step, giving the impression of a motor starting or stopping.",
+   "stands_on": "https://it.wikipedia.org/wiki/Robot_(danza)",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Robot_(dance)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Movements of the robot are normally started and finished with a dimestop (a very abrupt stop), to give the impression of motors starting and stopping"
+    }
+   ]
+  }
+ ],
  "tally": {
   "offered": 5,
   "names_nothing": 0,
   "from_its_own_source": 2,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 0,
+  "otherwise": 2,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "one_reading",
+ "refused": [
+  {
+   "statement": 2,
+   "source": "https://it.wikipedia.org/wiki/Robot_(danza)",
+   "quote": "Tutti i movimenti della robot iniziano e finiscono con un passo di locking, per dare l'impressione di un motore che parte o che si ferma.",
+   "why": "the two readers differed"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

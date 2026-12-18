@@ -1,8 +1,8 @@
 # Round dance (ballroom) — episode pack
 
-*Status: draft · built 2026-12-17 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); posture, arms and hands; the costume & setting section; teaching steps written out
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); posture, arms and hands; the costume & setting section; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An experienced Roundalab-certified cuer who values precision, musicality, and communal rhythm.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Follow the Caller: The Ballroom that Moves as One
 NARRATION: This is Round dance (ballroom). 20th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (zPu8v4-S4DA)
 ON SCREEN: Title card: Round dance (ballroom) · United States · 20th century to present
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: Couples progress counter-clockwise around the room in a circular path
 NARRATION: Rather than improvising lead-and-follow patterns, couples listen to a cuer situated at the front of the ballroom who names each dance figure just ahead of the beat.
 NARRATION: This vocal lead gives partners time to execute the figure in unison with every other couple on the floor.
 NARRATION: Watch for Rising and stretching figure, Syncopated step.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (zPu8v4-S4DA)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Circular counter-clockwise progression around the ballroom floor
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -294,7 +294,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'zPu8v4-S4DA', 'checked_by_vision_model': False, 'title': 'What is Choreographed Ballroom Dance?'}
 Images: 0 licensed
 Footage: Great Plain Squares — https://archive.org/details/Great_Plain_Squares
 Motifs: Overhead wide shot of couples moving counter-clockwise like interlocking gears, Close-up of a printed cue sheet with musical notes and figure names, The cuer speaking into the microphone just ahead of the beat
@@ -304,9 +304,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 48 tutorial(s) of the ballroom-partner family studied · videos studied: 48
+Source: 50 tutorial(s) of the ballroom-partner family studied · videos studied: 50
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: side close side; slow slow quick quick; 1 2 3; side step; side; 1-2-3; side together side; triple step; heel heel ball ball flat; side together; gentlemen left lady right; step point step point
+Cues: side close side; 1-2-3; side together side; side step; 1 2 3; side; slow slow quick quick; triple step; man starts with right foot forward; lady starts with left foot back; back it up; walk walk
 
 Sources (2): https://en.wikipedia.org/wiki/Round_dance; https://www.wikidata.org/wiki/Q55273250

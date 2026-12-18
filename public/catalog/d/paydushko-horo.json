@@ -41,7 +41,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Paydushko_horo",
   "wikidata_qid": "Q648545",
   "unesco": false,
-  "hero_video_youtube_id": "0_ao2g8jfQs",
+  "hero_video_youtube_id": "0KUs1f1oaGc",
+  "video_stack": [
+   {
+    "youtube_id": "0KUs1f1oaGc",
+    "role": "hero",
+    "title": "05  Пайдушко хоро урок",
+    "channel": "Ivan Popov",
+    "hd": false
+   }
+  ],
   "image_significance": "The limping 5/16 dance. A representative image shows folk dress and patterned partner or group figures — pan-Balkan, Bulgaria.",
   "lat": 42.73,
   "lng": 25.49,
@@ -56,13 +65,26 @@
   "profile_long": "Paydushko Horo is a cornerstone of Balkan folk tradition, appearing under various linguistic iterations such as Pajduško oro in North Macedonia and Payduşka in Turkey. The dance is structurally defined by its 5/8 time signature, which is typically felt as a 'quick-slow' pulse (2+3). This rhythmic asymmetry gives the dance its name, which is rooted in the Turkish term for a person with uneven legs or a limp. Historically, the dance was a masculine display of coordination and stamina, though modern practice across the Balkans has transitioned into a social activity for both men and women.\n\nThe movement begins with the dancers joined in a line, traditionally facing left and holding hands. The choreography is built on three primary phases: a series of lift-steps moving to the right, a crossing sequence moving to the left, and a retreat moving backwards. The central 'limping' motif occurs during the leftward movement, where the right foot crosses in front of the left, followed by a weight transfer that pulls the left foot toward the right. This specific sequence is repeated four times, creating a rhythmic swaying motion that has earned the dance the nickname 'Pijano Oro' or 'Drunken Dance' in North Macedonian contexts.\n\nWhile the basic structure remains consistent, regional diversity is a hallmark of the tradition. In some villages, the simple crossing step is replaced by a more complex grapevine pattern, alternating front and back crosses. The backward movement phase is also a site for individual or regional expression; dancers may substitute the standard lift-steps with sharp scissor-steps or conclude the phrase with a pas-de-basque. One of the most recognized specific variants is the Jambolsko Pajduško, originating from the Yambol region of Bulgaria. The dance also maintains a significant presence in Turkey, preserved by communities of Macedonian descent who trace the dance's arrival back to the early Ottoman period.",
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-11T18:45:37Z",
-   "soft_fail": []
+   "verdict": "pass",
+   "checked_at": "2026-12-18T17:41:40Z",
+   "soft_fail": [
+    "hd"
+   ]
   },
   "tutorials": [
+   {
+    "youtube_id": "9Q426l8O3IU",
+    "title": "45. ПАЙДУШКО ХОРО 2/ Paidushko dance- урок по народни танци ",
+    "channel": "Bulgarian folk dancing  tutorial with Petya",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.25,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
    {
     "youtube_id": "0KUs1f1oaGc",
     "title": "05  Пайдушко хоро урок",
@@ -272,7 +294,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 6,
+  "have": 7,
   "of": 15,
   "missing": [
    {
@@ -302,10 +324,6 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    },
    {
     "key": "picture",
@@ -615,11 +633,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 11,
+  "gaps": 10,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/paydushko-horo.json"
  },
- "fingerprint": "6873e7b11e1e542e",
- "updated": "2026-12-17"
+ "fingerprint": "3d7872b7a850895b",
+ "updated": "2026-12-18"
 }

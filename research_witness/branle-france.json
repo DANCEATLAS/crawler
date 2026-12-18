@@ -1,0 +1,181 @@
+{
+ "slug": "branle-france",
+ "version": 4,
+ "fingerprint": "3d07bec9bc7e7ed3",
+ "asked_at": "2026-12-18T19:17:20Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Branle",
+   "kind": "encyclopedia",
+   "chars": 12431
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Branle",
+   "kind": "encyclopedia",
+   "chars": 6124
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Branle",
+   "kind": "encyclopedia",
+   "chars": 4506
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Branle",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Branle",
+   "kind": "encyclopedia",
+   "chars": 674
+  },
+  {
+   "url": "https://archive.org/details/danceman056",
+   "kind": "book",
+   "chars": 4407
+  },
+  {
+   "url": "https://archive.org/details/danceman160",
+   "kind": "book",
+   "chars": 4401
+  },
+  {
+   "url": "https://archive.org/details/danceman023",
+   "kind": "book",
+   "chars": 1091
+  },
+  {
+   "url": "https://doi.org/10.48734/akofena.n015.vol.4.17.2025",
+   "kind": "study",
+   "chars": 814,
+   "index": "doaj",
+   "title": "La perception de soi et d’autrui : sources de conflit dans les romans d’Alice Ferney"
+  },
+  {
+   "url": "https://shs.hal.science/halshs-00160553v1",
+   "kind": "study",
+   "chars": 1003,
+   "index": "hal",
+   "title": "De la danse telle qu'elle se donne à la danse telle qu'elle est reçue: le question du corpus comme engagement."
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED356223",
+   "kind": "study",
+   "chars": 1283,
+   "index": "eric",
+   "title": "Let the Good Times Roll = Laissez les bons rouler."
+  },
+  {
+   "url": "https://www.ziglobitha.org/wp-content/uploads/2023/06/014-Art.-Ignace-KOFFI.pdf",
+   "kind": "study",
+   "chars": 1681,
+   "index": "doaj",
+   "title": "Les maisons de placement d’argent en Côte d’Ivoire, 2002-2006, entre espoirs et désillusion"
+  },
+  {
+   "url": "https://dumas.ccsd.cnrs.fr/dumas-00994362v1",
+   "kind": "study",
+   "chars": 1295,
+   "index": "hal",
+   "title": "La technique de la danse de bal vers 1660 : nouvelles perspectives"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The name branle comes from the verb meaning to sway or shake.",
+   "stands_on": "https://en.wikipedia.org/wiki/Branle",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Branle",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Selon le linguiste Alain Rey, le nom branle, déverbal du verbe branler qui signifie osciller, bouger dans un sens et dans l'autre, apparaît au XIIIe siècle pour caractériser un mouvement d'oscillation."
+    },
+    {
+     "source": "https://de.wikipedia.org/wiki/Branle",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Die Bezeichnung Branle leitet sich von dem altfranzösischen Wort branler her, mit der Bedeutung „wiegen“, „schwanken“ oder „schaukeln“"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Every formal ball began with a specific set of four branles.",
+   "stands_on": "https://en.wikipedia.org/wiki/Branle",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance moves primarily to the left through alternating step sizes.",
+   "stands_on": "https://en.wikipedia.org/wiki/Branle",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Branle de Poitou is a potential precursor to the minuet.",
+   "stands_on": "https://en.wikipedia.org/wiki/Branle",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "At the court of Louis XIV, only high-ranking royalty could dance it.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Branle",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The washerwoman's branle involved clapping to mimic laundry tools.",
+   "stands_on": "https://archive.org/details/danceman056",
+   "said_too": [
+    {
+     "source": "https://archive.org/details/danceman160",
+     "kind": "book",
+     "the_same_encyclopedia": false,
+     "quote": "le branle des avandières, où l'on frappait dans les mains comme si on lavait du linge"
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 3,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 3,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://archive.org/details/danceman056",
+   "quote": "Les Branles, les Brandons, les Rondes jouaient aussi un grand rôle dans les plaisirs du temps; surtout les Branles par lesquels commençaient presque tous les Bals.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 9,
+  "hal": 8,
+  "eric": 1
+ }
+}

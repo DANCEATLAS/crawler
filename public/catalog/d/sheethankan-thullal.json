@@ -30,6 +30,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Sheethankan_Thullal",
   "wikidata_qid": "Q16134567",
   "unesco": false,
+  "hero_video_youtube_id": "SCSENIqvQS4",
+  "video_stack": [
+   {
+    "youtube_id": "SCSENIqvQS4",
+    "role": "hero",
+    "title": "Seethankan Thullal | ഒരു ശീതങ്കൻ തുള്ളൽ അവതരണം | Kunchan Nambiar Memorial Lakkidi",
+    "channel": "KeralaCulture",
+    "hd": true
+   },
+   {
+    "youtube_id": "noKNtiv2aW8",
+    "role": "rendition",
+    "title": "ശീതങ്കൻ തുള്ളൽ | Seethankan Thullal | Virtual Onam 2021 | Kerala Tourism",
+    "channel": "Kerala Tourism",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -78,6 +95,12 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-18T17:50:00Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "ottan-thullal",
    "parayan-thullal"
@@ -270,7 +293,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 6,
+  "have": 7,
   "of": 15,
   "missing": [
    {
@@ -302,10 +325,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
@@ -315,11 +334,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 8,
+  "gaps": 7,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/sheethankan-thullal.json"
  },
- "fingerprint": "9f5e7f65c162613a",
- "updated": "2026-11-26"
+ "fingerprint": "1814aae754c9df92",
+ "updated": "2026-12-18"
 }

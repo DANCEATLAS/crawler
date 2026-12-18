@@ -1,6 +1,6 @@
 # Nihon Buyo — episode pack
 
-*Status: draft · built 2026-12-17 · judge 9.85 · 6/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 9.85 · 6/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to
 
@@ -135,9 +135,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: 背中が猫背にならないように
-NARRATION: Teachers of this dance warn against: このようなお辞儀にならないように
 NARRATION: Teachers of this dance warn against: 足がばらつく (feet are scattered)
+NARRATION: Teachers of this dance warn against: 内股になる (becoming pigeon-toed)
+NARRATION: Teachers of this dance warn against: ハイヒールになる (becoming like a high heel)
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on upper body gestures using the fan while seated on a chair. · For children: Fan-handling games focusing on mimicry of daily actions.
 MUSIC: silence
@@ -206,9 +206,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: 背中が猫背にならないように
-NARRATION: Teachers of this dance warn against: このようなお辞儀にならないように
 NARRATION: Teachers of this dance warn against: 足がばらつく (feet are scattered)
+NARRATION: Teachers of this dance warn against: 内股になる (becoming pigeon-toed)
+NARRATION: Teachers of this dance warn against: ハイヒールになる (becoming like a high heel)
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on upper body gestures using the fan while seated on a chair. · For children: Fan-handling games focusing on mimicry of daily actions.
 MUSIC: silence
@@ -276,9 +276,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: 背中が猫背にならないように
-NARRATION: Teachers of this dance warn against: このようなお辞儀にならないように
 NARRATION: Teachers of this dance warn against: 足がばらつく (feet are scattered)
+NARRATION: Teachers of this dance warn against: 内股になる (becoming pigeon-toed)
+NARRATION: Teachers of this dance warn against: ハイヒールになる (becoming like a high heel)
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on upper body gestures using the fan while seated on a chair. · For children: Fan-handling games focusing on mimicry of daily actions.
 MUSIC: silence
@@ -326,6 +326,6 @@ Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: none used
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow; repetitions per step: about 3
 Cues: right foot half step back; right knee down; align both knees; fix the hem; left hand holds obi; right hand pulls fan; place in front; form a triangle with hands
-Common mistakes the studied teachers name: 背中が猫背にならないように; このようなお辞儀にならないように; 足がばらつく (feet are scattered); 内股になる (becoming pigeon-toed); ハイヒールになる (becoming like a high heel); none mentioned
+Common mistakes the studied teachers name: 足がばらつく (feet are scattered); 内股になる (becoming pigeon-toed); ハイヒールになる (becoming like a high heel); none mentioned; 背中が猫背にならないように; このようなお辞儀にならないように
 
 Sources (4): https://en.wikipedia.org/wiki/Nihon-buy%C5%8D; https://www.wikidata.org/wiki/Q1303389; https://fr.wikipedia.org/wiki/Nihon-buyō; https://de.wikipedia.org/wiki/Nihon_Buyō

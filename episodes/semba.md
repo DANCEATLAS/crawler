@@ -1,6 +1,6 @@
 # Semba — episode pack
 
-*Status: draft · built 2026-12-17 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
@@ -343,7 +343,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-together
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full
-Cues: feet together is marca; weight 50-50; feet flat on the ground; side side; rock and rock; balanceo; one two together
+Cues: side side; rock and rock; balanceo; one two together; feet together is marca; weight 50-50; feet flat on the ground
 Common mistakes the studied teachers name: staggering feet when bringing them together; having space between the feet
 
 Sources (6): https://en.wikipedia.org/wiki/Semba; https://www.wikidata.org/wiki/Q1470503; https://pt.wikipedia.org/wiki/Semba; https://es.wikipedia.org/wiki/Semba; https://fr.wikipedia.org/wiki/Semba_(musique); https://ich.unesco.org/en/RL/02420

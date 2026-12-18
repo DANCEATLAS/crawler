@@ -34,14 +34,14 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Anyeint",
   "wikidata_qid": "Q4778246",
   "unesco": false,
-  "hero_video_youtube_id": "0CCXXbZVPzc",
+  "hero_video_youtube_id": "5zgOfnlAeOw",
   "video_stack": [
    {
-    "youtube_id": "0CCXXbZVPzc",
+    "youtube_id": "5zgOfnlAeOw",
     "role": "hero",
-    "title": "Monut Thuzar Anyeint performed by Zarganar and the group on Myanmar TV.",
-    "channel": "ch017ma",
-    "hd": false
+    "title": "အေဝတီသင်း  ဘိုမ  အငြိမ့်",
+    "channel": "Myanmar Tradational Dance and Dramatic Arts",
+    "hd": true
    }
   ],
   "tier": "content_ready",
@@ -68,13 +68,11 @@
   "publish_gate": "publish",
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_weak",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-30T23:46:19Z",
-   "soft_fail": [
-    "hd"
-   ]
+   "verdict": "pass",
+   "checked_at": "2026-12-18T17:39:30Z",
+   "soft_fail": []
   },
   "related_slugs": [
    "khon",
@@ -238,7 +236,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 6,
+  "have": 7,
   "of": 15,
   "missing": [
    {
@@ -270,10 +268,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
@@ -283,11 +277,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 11,
+  "gaps": 10,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/anyeint.json"
  },
- "fingerprint": "a1df30bc7e3d5e80",
- "updated": "2026-12-01"
+ "fingerprint": "fd278136c7b2dd3f",
+ "updated": "2026-12-18"
 }

@@ -1,6 +1,6 @@
 # Kete — episode pack
 
-*Status: draft · built 2026-12-16 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); posture, arms and hands; the how-it-is-danced section; signature moves; lineage; two or more connections; teaching steps written out
 
@@ -126,8 +126,8 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: the teacher mentions that students often forget to move their hands
 NARRATION: Teachers of this dance warn against: watch out to practice the hand movements
+NARRATION: Teachers of this dance warn against: the teacher mentions that students often forget to move their hands
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -191,8 +191,8 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: the teacher mentions that students often forget to move their hands
 NARRATION: Teachers of this dance warn against: watch out to practice the hand movements
+NARRATION: Teachers of this dance warn against: the teacher mentions that students often forget to move their hands
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -256,8 +256,8 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: the teacher mentions that students often forget to move their hands
 NARRATION: Teachers of this dance warn against: watch out to practice the hand movements
+NARRATION: Teachers of this dance warn against: the teacher mentions that students often forget to move their hands
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -301,7 +301,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: right-left
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: right; left; watch out to practice; the hand movements
-Common mistakes the studied teachers name: the teacher mentions that students often forget to move their hands; watch out to practice the hand movements
+Cues: watch out to practice; the hand movements; right; left
+Common mistakes the studied teachers name: watch out to practice the hand movements; the teacher mentions that students often forget to move their hands
 
 Sources (2): https://en.wikipedia.org/wiki/Kete_drums; https://www.wikidata.org/wiki/Q140569366

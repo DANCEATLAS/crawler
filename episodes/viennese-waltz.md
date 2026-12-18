@@ -1,6 +1,6 @@
 # Viennese Waltz — episode pack
 
-*Status: draft · built 2026-12-17 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed)
 
@@ -77,7 +77,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Natural Turn (clockwise rotation)
 NARRATION: Reverse Turn (counter-clockwise rotation)
-NARRATION: Count it: 1-2-3 / 4-5-6.
+NARRATION: Count it: 1-2-3.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -106,7 +106,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3 / 4-5-6. The meter is 3/4.
+NARRATION: Count: 1-2-3. The meter is 3/4.
 NARRATION: Rhythm pattern: One basic step consists of six steps covering two full measures..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -121,14 +121,14 @@ NARRATION: Drill: Weight transfer in 3/4 time
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 1
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 4-5-6 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Closed Change steps
 NARRATION: Drill: Basic forward and backward steps
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 4-5-6 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -140,16 +140,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive rising in the feet; keep knees flexible.
-NARRATION: Teachers of this dance warn against: head becomes dizzy from continuous turns
 NARRATION: Teachers of this dance warn against: shifting during the dance
 NARRATION: Teachers of this dance warn against: spotting on one spot
+NARRATION: Teachers of this dance warn against: head becomes dizzy from continuous turns
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated rotation with upper body focus. · For children: Circle dance with simple 1-2-3 steps.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated rotation with upper body focus. · For children: Circle dance with simple 1-2-3 steps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3 / 4-5-6.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 180 bpm
@@ -180,7 +180,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3 / 4-5-6. The meter is 3/4.
+NARRATION: Count: 1-2-3. The meter is 3/4.
 NARRATION: Rhythm pattern: One basic step consists of six steps covering two full measures..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -194,7 +194,7 @@ NARRATION: Drill: Natural turn practice
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 1
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 4-5-6 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Closed Change steps
@@ -204,7 +204,7 @@ NARRATION: Drill: Reverse turn practice
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 4-5-6 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -216,16 +216,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive rising in the feet; keep knees flexible.
-NARRATION: Teachers of this dance warn against: head becomes dizzy from continuous turns
 NARRATION: Teachers of this dance warn against: shifting during the dance
 NARRATION: Teachers of this dance warn against: spotting on one spot
+NARRATION: Teachers of this dance warn against: head becomes dizzy from continuous turns
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated rotation with upper body focus. · For children: Circle dance with simple 1-2-3 steps.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated rotation with upper body focus. · For children: Circle dance with simple 1-2-3 steps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3 / 4-5-6.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Progressive dance moving counter-clockwise around the room.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 180 bpm
@@ -256,7 +256,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3 / 4-5-6. The meter is 3/4.
+NARRATION: Count: 1-2-3. The meter is 3/4.
 NARRATION: Rhythm pattern: One basic step consists of six steps covering two full measures..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -270,7 +270,7 @@ NARRATION: Drill: Continuous rotation without stopping
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 1
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 4-5-6 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Natural Turn: A clockwise rotation.
@@ -279,7 +279,7 @@ NARRATION: Drill: Transitioning between turns
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 4-5-6 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -291,16 +291,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive rising in the feet; keep knees flexible.
-NARRATION: Teachers of this dance warn against: head becomes dizzy from continuous turns
 NARRATION: Teachers of this dance warn against: shifting during the dance
 NARRATION: Teachers of this dance warn against: spotting on one spot
+NARRATION: Teachers of this dance warn against: head becomes dizzy from continuous turns
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated rotation with upper body focus. · For children: Circle dance with simple 1-2-3 steps.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated rotation with upper body focus. · For children: Circle dance with simple 1-2-3 steps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3 / 4-5-6.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Progressive dance moving counter-clockwise around the room.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 180 bpm
@@ -340,9 +340,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: 1-2-3 / 4-5-6
+Counting: 1-2-3
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 1
-Cues: heel toe toe heel; toe heel ball of the foot flat; 1 2 3; side; cross; keep your right hip forward; stay left and away from partner; step down the line of dance; keep solid contact with the floor
-Common mistakes the studied teachers name: head becomes dizzy from continuous turns; shifting during the dance; spotting on one spot
+Cues: keep your right hip forward; stay left and away from partner; step down the line of dance; keep solid contact with the floor; heel toe toe heel; toe heel ball of the foot flat; 1 2 3; side; cross
+Common mistakes the studied teachers name: shifting during the dance; spotting on one spot; head becomes dizzy from continuous turns
 
 Sources (5): https://en.wikipedia.org/wiki/Viennese_waltz; https://www.wikidata.org/wiki/Q878948; https://de.wikipedia.org/wiki/Wiener_Walzer; https://es.wikipedia.org/wiki/Vals_vienés; https://fr.wikipedia.org/wiki/Valse_viennoise

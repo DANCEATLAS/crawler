@@ -1,6 +1,6 @@
 # Floss — episode pack
 
-*Status: draft · built 2026-12-17 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); the music & instruments section; the costume & setting section; lineage; two or more connections
 
@@ -66,7 +66,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Clench fists.
 NARRATION: Swing arms from back to front on alternating sides.
-NARRATION: Count it: 1-2-3-4.
+NARRATION: Count it: 1-and-2-3-and-4-5-and-6-7-and-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -95,7 +95,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4.
+NARRATION: Count: 1-and-2-3-and-4-5-and-6-7-and-8.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -109,7 +109,7 @@ NARRATION: Drill: Practice clenching fists.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-and-2-3-and-4-5-and-6-7-and-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Perform two swings in front of the body.
@@ -117,7 +117,7 @@ NARRATION: Step 4: Perform one swing behind the body.
 NARRATION: Drill: Swing arms side to side without hip movement.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-and-2-3-and-4-5-and-6-7-and-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -136,7 +136,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform arm swings while seated, focusing on shoulder range of motion. · For children: The 'Floss-Off' challenge: who can keep the rhythm longest. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: 1-and-2-3-and-4-5-and-6-7-and-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -167,7 +167,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4.
+NARRATION: Count: 1-and-2-3-and-4-5-and-6-7-and-8.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -180,7 +180,7 @@ NARRATION: Drill: Add counter-hip swings to the arm motion.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-and-2-3-and-4-5-and-6-7-and-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Floss: Two swings in front of the body, one swing behind the body.
@@ -188,7 +188,7 @@ NARRATION: Drill: Practice the 2-front, 1-back rhythm.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-and-2-3-and-4-5-and-6-7-and-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -207,7 +207,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform arm swings while seated, focusing on shoulder range of motion. · For children: The 'Floss-Off' challenge: who can keep the rhythm longest. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: 1-and-2-3-and-4-5-and-6-7-and-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -238,7 +238,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4.
+NARRATION: Count: 1-and-2-3-and-4-5-and-6-7-and-8.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -251,14 +251,14 @@ NARRATION: Step 2: Coordinate with counter-hip movements.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-and-2-3-and-4-5-and-6-7-and-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Floss: Two swings in front of the body, one swing behind the body.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-and-2-3-and-4-5-and-6-7-and-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -277,7 +277,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform arm swings while seated, focusing on shoulder range of motion. · For children: The 'Floss-Off' challenge: who can keep the rhythm longest. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: 1-and-2-3-and-4-5-and-6-7-and-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -314,9 +314,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: 1-2-3-4
+Counting: 1-and-2-3-and-4-5-and-6-7-and-8
 Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 4
-Cues: one two three four; back forward change; right side change left side change; 1 2 3; push through; thrust your hip through the gap
+Cues: back forward change; right side change left side change; one two three four; 1 2 3; push through; thrust your hip through the gap
 Common mistakes the studied teachers name: elbows bending; stopping when losing the rhythm
 
 Sources (6): https://en.wikipedia.org/wiki/Floss_(dance); https://www.wikidata.org/wiki/Q55135808; https://es.wikipedia.org/wiki/Baile_del_hilo_dental; https://de.wikipedia.org/wiki/Floss_(Tanz); https://it.wikipedia.org/wiki/Floss_(danza); https://archive.org/details/NPCM19350902

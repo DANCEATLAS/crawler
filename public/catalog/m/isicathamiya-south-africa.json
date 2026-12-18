@@ -5,15 +5,19 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
+  "held": 3,
   "one_witness": 8,
-  "missing": 21
+  "missing": 18
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "held",
+   "value": "Isicathamiya",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "performers whom MusicBrainz users tag with it"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -111,14 +115,133 @@
    "state": "missing"
   },
   "performers": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "name": "Ladysmith Black Mambazo",
+     "musicbrainz": "c1982570-8efb-4cf7-bb5b-c9c026c0e8f4",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Brothers With Voices",
+     "musicbrainz": "0b6ac11f-3c58-4065-8af7-def7e40dfd5d",
+     "made_a_work_filed_under_the_style": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
   },
   "albums": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Shaka Zulu",
+     "by": "Ladysmith Black Mambazo",
+     "year": "1987",
+     "wikidata": "Q1287477",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Ezinkulu",
+     "by": "Ladysmith Black Mambazo",
+     "year": "1979",
+     "wikidata": "Q5423294",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Ibhayibheli Liyindlela",
+     "by": "Ladysmith Black Mambazo",
+     "year": "1984",
+     "wikidata": "Q5984015",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Ilembe",
+     "by": "Ladysmith Black Mambazo",
+     "year": "2007",
+     "wikidata": "Q5997511",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Indlela yaseZulwini",
+     "by": "Ladysmith Black Mambazo",
+     "year": "1978",
+     "wikidata": "Q6025396",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Induku Zethu",
+     "by": "Ladysmith Black Mambazo",
+     "year": "1983",
+     "wikidata": "Q6027333",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Inkazimulo",
+     "by": "Ladysmith Black Mambazo",
+     "year": "1985",
+     "wikidata": "Q16986710",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Lihl' Ixhiba Likagogo",
+     "by": "Ladysmith Black Mambazo",
+     "year": "2000",
+     "wikidata": "Q6546941",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Live at the Royal Albert Hall",
+     "by": "Ladysmith Black Mambazo",
+     "year": "1999",
+     "wikidata": "Q6656992",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Long Walk to Freedom",
+     "by": "Ladysmith Black Mambazo",
+     "year": "2006",
+     "wikidata": "Q6673356",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
   },
   "recordings": {
    "state": "one witness",
    "value": [
+    {
+     "title": "Homeless",
+     "performer": "Ladysmith Black Mambazo",
+     "musicbrainz": "31bfcb7f-3d61-4f70-982d-b50f667016c8",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    },
     {
      "title": "Diamonds on the Soles of Her Shoes",
      "performer": "Paul Simon & Ladysmith Black Mambazo",
@@ -162,5 +285,5 @@
   "the_tradition_is_named": "South Africa, Africa",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-17"
+ "updated": "2026-12-18"
 }

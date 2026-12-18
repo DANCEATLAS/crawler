@@ -1,0 +1,819 @@
+{
+ "slug": "passepied-france",
+ "name": "Passepied",
+ "pack_version": "e2",
+ "built_at": "2026-12-18T18:52:57Z",
+ "researched_at": "2026-12-18T17:22:42Z",
+ "qc_score": 9.85,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A dance historian specializing in Baroque and Breton traditions.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Passepied",
+   "Paspy",
+   "Pach-pi",
+   "Passepîd",
+   "Passe-pied"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Passepied",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Pass-Foot: From Breton Fields to Versailles",
+     "This is Passepied. 16th-20th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (kG7zlB3617M)",
+     "Title card: Passepied · France · 16th-20th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "First documented in 1548 by Noël du Fail, the dance originated as a Breton branle.",
+     "It was adopted by the French aristocracy in the 17th century, where it was transformed into a refined triple-meter dance associated with pastoral themes."
+    ],
+    "on_screen": [
+     "Map: France · Europe",
+     "Image — MISSING"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Historically a courtly entertainment and a folk ronde.",
+     "It is currently performed in Breton fest-noz events.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The folk version is a ronde alternating two parts: a displacement to the left via walking or galloping steps, and a stationary section with a specific crossing step.",
+     "The courtly version utilized minuet-like steps, tracing elaborate floor patterns.",
+     "Watch for Pass-foot."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (kG7zlB3617M)",
+     "Captions name each signature move as it appears"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Typically in 3/8, 6/8, or 3/4 time.",
+     "Baroque compositions often feature two passepieds in contrasting keys, played in an I-II-I sequence.",
+     "Listen for the Harpsichord, Orchestral strings, Traditional Breton instruments.",
+     "The pulse is 3/8, 6/8, 3/4 (courtly); 2/4, 4/4 (folk).",
+     "A light, fast-paced triple-meter dance characterized by anacrusis and a playful, pastoral quality."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Passepieds 1 and 2, from Recorder Suite in A minor — Telemann; Passepied from Le roi s'amuse — Léo Delibes; Recorder Suite in A minor / Viola Concerto / Tafelmusik — Georg Philipp Telemann, Capella Istropolitana, Richard Edlinger (1989)",
+     "Waveform or rhythm-pattern graphic: Phrases often start on the last beat of the measure (anacrusis)."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Associated with pastoral scenes in 18th-century French opera and ballet.",
+     "Folk practice occurs in traditional Breton settings."
+    ],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Jean-Baptiste Lully, Jean-Philippe Rameau, J.S. Bach, Léo Delibes, Claude Debussy, Igor Stravinsky.",
+     "Pach-pi (Brittany), Passepîd (Wallonia), Riqueniée (Loudéac).",
+     "Derived from the Breton branle; influenced the development of the fast minuet."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Passepied is parent of Branle: The passepied originated as a type of Breton branle.",
+     "Passepied is influence of Minuet: The courtly passepied was adapted to be a faster version of the minuet."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Walking or galloping steps moving to the left in a circle.",
+     "Stationary crossing step (pass-foot) performed in place.",
+     "Count it: count the 3/8, 6/8, 3/4 (courtly); 2/4, 4/4 (folk) bar out loud, then in pairs of bars.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover the lively history of the passepied, a dance that bridged the gap between rustic Breton circles and the refined courts of Louis XIV.",
+     "Sources: 8 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the basic ronde walking step.",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the basic ronde walking step..",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A dance historian specializing in Baroque and Breton traditions."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Rhythmic support for the dance."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the 3/8, 6/8, 3/4 (courtly); 2/4, 4/4 (folk) bar out loud, then in pairs of bars. The meter is 3/8, 6/8, 3/4 (courtly); 2/4, 4/4 (folk).",
+      "Rhythm pattern: Phrases often start on the last beat of the measure (anacrusis)..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Walking or galloping steps moving to the left in a circle.",
+      "Step 2: Stationary crossing step (pass-foot) performed in place.",
+      "Footwork from the sources: Walking or galloping steps; crossing steps (pass-foot).",
+      "Drill: Walking in a circle to a 3/8 beat."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 3/8, 6/8, 3/4 (courtly); 2/4, 4/4 (folk) bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Drill: Maintaining consistent spacing in the ronde."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 3/8, 6/8, 3/4 (courtly); 2/4, 4/4 (folk) bar out loud, then in pairs of bars",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Perform the arm movements and foot-tapping to the rhythm while seated. · For children: A circle game where children walk to the left and perform a 'cross-step' when the music changes."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the arm movements and foot-tapping to the rhythm while seated.",
+      "For children: A circle game where children walk to the left and perform a 'cross-step' when the music changes."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the 3/8, 6/8, 3/4 (courtly); 2/4, 4/4 (folk) bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the basic ronde walking step..",
+      "Historically a courtly entertainment and a folk ronde.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute the crossing step.",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute the crossing step..",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A dance historian specializing in Baroque and Breton traditions."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Rhythmic support for the dance."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the 3/8, 6/8, 3/4 (courtly); 2/4, 4/4 (folk) bar out loud, then in pairs of bars. The meter is 3/8, 6/8, 3/4 (courtly); 2/4, 4/4 (folk).",
+      "Rhythm pattern: Phrases often start on the last beat of the measure (anacrusis)..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Walking or galloping steps moving to the left in a circle.",
+      "Step 2: Stationary crossing step (pass-foot) performed in place.",
+      "Drill: Practicing the cross-over foot movement in place."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 3/8, 6/8, 3/4 (courtly); 2/4, 4/4 (folk) bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Pass-foot: A crossing step where one foot passes over the other.",
+      "Drill: Transitioning between walking and the crossing step."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 3/8, 6/8, 3/4 (courtly); 2/4, 4/4 (folk) bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Perform the arm movements and foot-tapping to the rhythm while seated. · For children: A circle game where children walk to the left and perform a 'cross-step' when the music changes."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the arm movements and foot-tapping to the rhythm while seated.",
+      "For children: A circle game where children walk to the left and perform a 'cross-step' when the music changes."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the 3/8, 6/8, 3/4 (courtly); 2/4, 4/4 (folk) bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute the crossing step..",
+      "Jean-Baptiste Lully, Jean-Philippe Rameau, J.S. Bach, Léo Delibes, Claude Debussy, Igor Stravinsky.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Passepied",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Passepied.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A dance historian specializing in Baroque and Breton traditions."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Rhythmic support for the dance."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the 3/8, 6/8, 3/4 (courtly); 2/4, 4/4 (folk) bar out loud, then in pairs of bars. The meter is 3/8, 6/8, 3/4 (courtly); 2/4, 4/4 (folk).",
+      "Rhythm pattern: Phrases often start on the last beat of the measure (anacrusis)..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Walking or galloping steps moving to the left in a circle.",
+      "Step 2: Stationary crossing step (pass-foot) performed in place."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 3/8, 6/8, 3/4 (courtly); 2/4, 4/4 (folk) bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Pass-foot: A crossing step where one foot passes over the other."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 3/8, 6/8, 3/4 (courtly); 2/4, 4/4 (folk) bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Perform the arm movements and foot-tapping to the rhythm while seated. · For children: A circle game where children walk to the left and perform a 'cross-step' when the music changes."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the arm movements and foot-tapping to the rhythm while seated.",
+      "For children: A circle game where children walk to the left and perform a 'cross-step' when the music changes."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the 3/8, 6/8, 3/4 (courtly); 2/4, 4/4 (folk) bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Passepied.",
+      "Derived from the Breton branle; influenced the development of the fast minuet.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "3/8, 6/8, 3/4 (courtly); 2/4, 4/4 (folk)",
+  "rhythm_pattern": "Phrases often start on the last beat of the measure (anacrusis).",
+  "instruments": [
+   "Harpsichord",
+   "Orchestral strings",
+   "Traditional Breton instruments"
+  ],
+  "vocal_style": null,
+  "musical_form": "Often binary with repeats; courtly suites use contrasting pairs (I, II, I).",
+  "mood": [
+   "Brisk",
+   "Light",
+   "Pastoral",
+   "Frivolous"
+  ],
+  "sound_description": "A light, fast-paced triple-meter dance characterized by anacrusis and a playful, pastoral quality.",
+  "listen_before_composing": [
+   "Passepieds 1 and 2, from Recorder Suite in A minor — Telemann",
+   "Passepied from Le roi s'amuse — Léo Delibes",
+   "Recorder Suite in A minor / Viola Concerto / Tafelmusik — Georg Philipp Telemann, Capella Istropolitana, Richard Edlinger (1989)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Passepied (France). Meter 3/8, 6/8, 3/4 (courtly); 2/4, 4/4 (folk). Rhythm pattern: Phrases often start on the last beat of the measure (anacrusis).. Instruments: Harpsichord, Orchestral strings, Traditional Breton instruments. Form: Often binary with repeats; courtly suites use contrasting pairs (I, II, I).. Mood: Brisk, Light, Pastoral, Frivolous. It should sound like this: A light, fast-paced triple-meter dance characterized by anacrusis and a playful, pastoral quality. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "kG7zlB3617M",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Associated with pastoral scenes in 18th-century French opera and ballet. Folk practice occurs in traditional Breton settings.",
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [],
+  "motifs": [
+   "18th-century pastoral paintings",
+   "Breton coastal landscapes",
+   "Baroque dance notation (Feuillet)"
+  ],
+  "costume_notes": "Associated with pastoral scenes in 18th-century French opera and ballet. Folk practice occurs in traditional Breton settings.",
+  "setting_notes": "Historically a courtly entertainment and a folk ronde. It is currently performed in Breton fest-noz events.",
+  "map": {
+   "country": "France",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "391 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 391,
+  "counting": "count the 3/8, 6/8, 3/4 (courtly); 2/4, 4/4 (folk) bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "hop back",
+   "remate",
+   "let's go",
+   "putar",
+   "golpe",
+   "1 2 3 4 5 6",
+   "step kick step kick"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "teaching steps written out",
+  "what to avoid / common mistakes"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Passepied",
+  "https://www.wikidata.org/wiki/Q902965",
+  "https://fr.wikipedia.org/wiki/Passepied",
+  "https://es.wikipedia.org/wiki/Paspié",
+  "https://pt.wikipedia.org/wiki/Passepied",
+  "https://de.wikipedia.org/wiki/Passepied",
+  "https://archive.org/details/modernpianocompo02unse",
+  "https://archive.org/details/concertfoliofoli00elma"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "796ab0992886dbc64890e2608e61c624f3cf1980dd012eb1be19d9324556fc65",
+ "hero_checked": "pass"
+}

@@ -1,0 +1,439 @@
+{
+ "slug": "gelede-benin",
+ "name": "Gelede",
+ "pack_version": "e2",
+ "built_at": "2026-12-18T18:52:56Z",
+ "researched_at": "2026-12-18T17:19:29Z",
+ "qc_score": 9.35,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A knowledgeable member of the Yoruba-Nago community or a cultural historian.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Gelede",
+   "Gelede",
+   "Gèlèdè",
+   "Guèlèdé",
+   "Efe-Gelede"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Gelede",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Masked Power of the Mothers",
+     "This is Gelede. 19th century onward; UNESCO proclaimed 2001."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (DaQuGEndA8k)",
+     "Title card: Gelede · Benin, Nigeria, Togo · 19th century onward; UNESCO proclaimed 2001"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The Gelede tradition is linked to the Yoruba-Nago community in Benin, Nigeria, and Togo.",
+     "Kétou is widely considered the birthplace of the practice, which likely emerged between the 18th and 19th centuries.",
+     "It is associated with the transition from matriarchal to patriarchal social structures and serves as a tribute to the primordial mother, Iya Nla."
+    ],
+    "on_screen": [
+     "Map: Benin, Nigeria, Togo · Africa",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Performed annually after harvests, or during times of drought, epidemics, or significant life events.",
+     "It is a ritual to honor mothers, promote fertility, and ensure social harmony by appeasing the mystical powers of women.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is performed by men wearing wooden headdresses and elaborate costumes.",
+     "The performance involves synchronized footwork, where dancers must match the sound of their metal anklets with the drums.",
+     "The ceremony follows a specific sequence, starting with the Efe concert at night, followed by daytime performances in the marketplace featuring various mask characters like Ogbagba, Agbena, and Apana.",
+     "Watch for Masked dance."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (DaQuGEndA8k)",
+     "Captions name each signature move as it appears",
+     "Formation: Public square or marketplace, circular or group-based"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The music is driven by an orchestra of four drums: the Iya Ilu (mother drum), Ako Ilu (male drum), Omélé Abo (female accompaniment drum), and Omélé Ako (male accompaniment drum).",
+     "The singing is characterized by the Oriki genre, which combines poetry and song.",
+     "Listen for the Iya Ilu (mother drum), Ako Ilu (male drum), Omélé Abo (female accompaniment drum), Omélé Ako (male accompaniment drum).",
+     "A dense, polyrhythmic percussion ensemble featuring four distinct drum types, accompanied by satirical, poetic singing in the Yoruba language."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Complex percussion-driven patterns"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The 'mask' is a wooden headdress worn on top of the head, with a veil covering the face.",
+     "Costumes include colorful cloth panels, baby sashes, and metal anklets.",
+     "Performances typically take place in public squares or marketplaces."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Iyalase (Chief Priestess), Babalase (Chief Priest), Abore (Male Priest), Elefe (Humorist/Efe mask wearer), and Arugi (the masker/dancer).",
+     "Practiced across the Yoruba-Nago regions of Benin, Nigeria, and Togo, with variations in titles and specific performance details between communities.",
+     "Yoruba-Nago cultural tradition."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Gelede is shares region of Ifa Divination: Both are significant Yoruba cultural practices recognized as intangible heritage."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "The Gelede society is a ritualized, secret-society-linked tradition; the Iyalase is the only person allowed to enter the Ase shrine."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Explore the Gelede ceremony, a unique Yoruba-Nago tradition where men dance to honor the spiritual power of women.",
+     "Sources: 7 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Complex percussion-driven patterns",
+  "instruments": [
+   "Iya Ilu (mother drum)",
+   "Ako Ilu (male drum)",
+   "Omélé Abo (female accompaniment drum)",
+   "Omélé Ako (male accompaniment drum)"
+  ],
+  "vocal_style": "Oriki (poetry and song)",
+  "musical_form": "Call and response, satirical singing",
+  "mood": [
+   "vigorous",
+   "satirical",
+   "didactic",
+   "ceremonial"
+  ],
+  "sound_description": "A dense, polyrhythmic percussion ensemble featuring four distinct drum types, accompanied by satirical, poetic singing in the Yoruba language.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Gelede (Benin, Nigeria, Togo). Rhythm pattern: Complex percussion-driven patterns. Instruments: Iya Ilu (mother drum), Ako Ilu (male drum), Omélé Abo (female accompaniment drum), Omélé Ako (male accompaniment drum). Vocal style: Oriki (poetry and song). Form: Call and response, satirical singing. Mood: vigorous, satirical, didactic, ceremonial. It should sound like this: A dense, polyrhythmic percussion ensemble featuring four distinct drum types, accompanied by satirical, poetic singing in the Yoruba language. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "DaQuGEndA8k",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "The 'mask' is a wooden headdress worn on top of the head, with a veil covering the face. Costumes include colorful cloth panels, baby sashes, and metal anklets. Performances typically take place in public squares or marketplaces.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AGule_Wamkulu_mask.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AGelede_Mask.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ABenin%2C_kifouli_dossou%2C_maschere_gueled%C3%A9%2C_02.JPG"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Gule_Wamkulu_mask.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Gule_Wamkulu_mask.jpg/1280px-Gule_Wamkulu_mask.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Rachael Zylstra from East Lansing, USA / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGule_Wamkulu_mask.jpg",
+    "description": "Gule Wamkulu mask; Chewa people; Malawi. Exhibition MASK: Secrets and Revelations, Michigan State University Museum, East Lansing."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Gelede_Mask.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Gelede_Mask.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Birmingham Museum of Art / Wikimedia Commons / CC BY 3.0",
+    "license": "CC BY 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGelede_Mask.jpg",
+    "description": "Mask/headdress composed of male face with beard and pierced eyes, topped by head-ware which includes sculpted drum resting on framework, held in place by sculpted fabric tie."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Benin%2C_kifouli_dossou%2C_maschere_gueled%C3%A9%2C_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Benin%2C_kifouli_dossou%2C_maschere_gueled%C3%A9%2C_02.JPG/1280px-Benin%2C_kifouli_dossou%2C_maschere_gueled%C3%A9%2C_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Sailko / Wikimedia Commons / CC BY 3.0",
+    "license": "CC BY 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABenin%2C_kifouli_dossou%2C_maschere_gueled%C3%A9%2C_02.JPG",
+    "description": "Museu Afro Brasil"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/G%C3%A8l%C3%A8d%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/G%C3%A8l%C3%A8d%C3%A9.jpg/1280px-G%C3%A8l%C3%A8d%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Michaël Wittmer / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AG%C3%A8l%C3%A8d%C3%A9.jpg",
+    "description": "Le Gèlèdé, Gèlèdè, ou Guèlèdé, est une cérémonie pratiquée par la communauté Yoruba-Nago établie dans la région Yoruba-Nago au Bénin, au Nigeria et au Togo. Des chants en langue yoruba, de la musique par quatre tambours et des danses masquées ont lieu à la fin des récoltes, et lors d'événements importants comme certaines naissances, certains décès, et mariages ou en cas de sécheresse ou d'épidémie"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Beninese_culture_-Gu%C3%A8l%C3%A8de_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Beninese_culture_-Gu%C3%A8l%C3%A8de_dance.jpg/1280px-Beninese_culture_-Gu%C3%A8l%C3%A8de_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "DEGAN Gabin / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABeninese_culture_-Gu%C3%A8l%C3%A8de_dance.jpg",
+    "description": "Guèlède dance to amaze the peoples of Beninese diversity"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Isese_religion.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Isese_religion.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Ìṣẹ̀ṣeAssembly / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AIsese_religion.png",
+    "description": "The philosophical concept of the four cardinal point of the earth."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Gelede.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Gelede.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "fatherlandgazette / Wikimedia Commons / CC BY 3.0",
+    "license": "CC BY 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGelede.jpg",
+    "description": "Gelede Festival"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Festival_ds_masques_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Festival_ds_masques_08.jpg/1280px-Festival_ds_masques_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Romario COFFI / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFestival_ds_masques_08.jpg",
+    "description": "Masques Guèlèdè"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Carved wooden headdresses",
+   "Colorful cloth costumes",
+   "Metal anklets",
+   "Public marketplace"
+  ],
+  "costume_notes": "The 'mask' is a wooden headdress worn on top of the head, with a veil covering the face. Costumes include colorful cloth panels, baby sashes, and metal anklets. Performances typically take place in public squares or marketplaces.",
+  "setting_notes": "Performed annually after harvests, or during times of drought, epidemics, or significant life events. It is a ritual to honor mothers, promote fertility, and ensure social harmony by appeasing the mystical powers of women.",
+  "map": {
+   "country": "Benin, Nigeria, Togo",
+   "region": "Africa",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "96 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 96,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "uno dos",
+   "deong-ttakki-deongtta-eolssu",
+   "one two three",
+   "satu dua tiga empat",
+   "patia",
+   "lua pati",
+   "le manu",
+   "turn to your right side",
+   "you have to smile",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "licensed reference footage",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/G%E1%BA%B9l%E1%BA%B9d%E1%BA%B9",
+  "https://www.wikidata.org/wiki/Q1418137",
+  "https://fr.wikipedia.org/wiki/Gèlèdé",
+  "https://es.wikipedia.org/wiki/Gelede",
+  "https://pt.wikipedia.org/wiki/Guelede",
+  "https://de.wikipedia.org/wiki/Gelede",
+  "https://ich.unesco.org/en/RL/00002"
+ ],
+ "claims_verified": 5,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "4b1fd5d74d9fc9b27a835bfd5da7fbb4192b8f2e5f002f7ff8d15ed5d47a4a03",
+ "hero_checked": "pass"
+}

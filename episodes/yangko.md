@@ -1,6 +1,6 @@
 # Yangko — episode pack
 
-*Status: draft · built 2026-12-17 · judge 9.15 · 5/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 9.15 · 5/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
@@ -342,7 +342,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 5-6-7-8 / 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front, mirror, back; tempo progression: slow → full
+Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full
 Cues: 5-6-7-8; 1-2-3-4-5-6-7-8
 Common mistakes the studied teachers name: 注意我们的胳膊肘不是伸直的，要有和一个圆弧形; the hands should not swing back and forth
 

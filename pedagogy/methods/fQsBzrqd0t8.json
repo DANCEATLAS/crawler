@@ -6,7 +6,7 @@
  "teacher": "Underdog Electronic Music School",
  "teacher_key": "underdog-electronic-music-school",
  "teacher_score": 41.0,
- "analysed_at": "2026-11-23T03:00:08Z",
+ "analysed_at": "2026-12-18T17:56:18Z",
  "url": "https://www.youtube.com/watch?v=fQsBzrqd0t8",
  "comments_read": 60,
  "schema": 3,
@@ -17,44 +17,93 @@
   "human_verified": false
  },
  "method": {
-  "teacher_system": "The teacher introduces three core groove energies—down energy, up energy, and side-to-side energy—explaining their theoretical and felt qualities. He demonstrates how each energy functions individually and combined within musical tracks, using digital audio workstation software to illustrate the concepts.",
-  "signature": "Explaining rhythm and groove through conceptual energy levels rather than traditional grid mechanics or strict notation.",
+  "teacher_system": "The teacher introduces three core 'energies' of groove: down, up, and side-to-side. He demonstrates how to build a beat by layering these energies, explaining the rationale behind each. Finally, he encourages learners to balance these elements to create a cohesive, groovy composition.",
+  "signature": "The teacher uses abstract, energetic concepts ('down energy', 'up energy', 'side-to-side energy') instead of traditional music theory terminology to explain rhythm and groove.",
   "screen": {
    "views": [
-    "front",
-    "split_screen"
+    "front"
    ],
    "on_screen": [
     "step_names",
-    "arrows_or_diagrams",
     "captions"
    ],
-   "editing": []
+   "editing": [
+    "speed_labels"
+   ]
   },
   "practices": [
    {
-    "tag": "counts_and_rhythm",
-    "t": "0:30",
-    "what": "Explains down energy as the pulse felt on the count, grounding the beat."
+    "tag": "reason_for_the_movement",
+    "t": "0:32",
+    "what": "The teacher explains 'down energy' as the pulse of the music, emphasizing the grounding feeling of the downbeat."
    },
    {
-    "tag": "counts_and_rhythm",
+    "tag": "layering",
+    "t": "1:10",
+    "what": "The teacher demonstrates layering hats or claps over a kick drum to mark the down energy."
+   },
+   {
+    "tag": "reason_for_the_movement",
     "t": "1:34",
-    "what": "Introduces up energy as the bounce back or lift between down energies."
+    "what": "The teacher defines 'up energy' as the bounce that occurs between downbeats, providing contrast."
    },
    {
-    "tag": "counts_and_rhythm",
-    "t": "3:16",
-    "what": "Presents side-to-side energy as syncopation falling on the spaces between beats."
+    "tag": "layering",
+    "t": "1:55",
+    "what": "The teacher shows how to use high hats to represent 'up energy' and balance the down energy."
+   },
+   {
+    "tag": "layering",
+    "t": "2:33",
+    "what": "The teacher uses a delay knob to add 'up energy' to a synth, demonstrating how it changes the feel."
+   },
+   {
+    "tag": "reason_for_the_movement",
+    "t": "3:36",
+    "what": "The teacher introduces 'side-to-side energy' (syncopation) as a way to break the symmetry of down and up energies."
+   },
+   {
+    "tag": "layering",
+    "t": "4:07",
+    "what": "The teacher adds a 'grindy' side-to-side riff to the beat to create a more complex groove."
+   },
+   {
+    "tag": "recap_and_practice_plan",
+    "t": "6:31",
+    "what": "The teacher suggests exploring different combinations of these energies in different parts of a song."
    }
   ],
-  "adaptations": [],
+  "adaptations": [
+   {
+    "t": "2:13",
+    "difficulty": "The music feels too bouncy and light.",
+    "adjustment": "Reground the track by adding a kick drum or any element with down energy.",
+    "kind": "easier"
+   },
+   {
+    "t": "2:58",
+    "difficulty": "The music feels too heavy or robotic.",
+    "adjustment": "Remove some down energy to give focus to the up energy.",
+    "kind": "easier"
+   },
+   {
+    "t": "3:06",
+    "difficulty": "The music lacks focus.",
+    "adjustment": "Remove the up energy to give focus to the down energy.",
+    "kind": "easier"
+   },
+   {
+    "t": "5:05",
+    "difficulty": "The track feels overwhelming due to too much side-to-side energy.",
+    "adjustment": "Choose a single accent that doesn't fall on the down or up energy.",
+    "kind": "easier"
+   }
+  ],
   "entry_points": [
-   "rhythm_first",
    "feel_first"
   ],
   "pace": {
-   "talk_vs_move": "mostly_talk",
+   "talk_vs_move": "balanced",
    "seconds_before_first_movement": 30,
    "pieces_taught": 3
   },
@@ -72,13 +121,8 @@
      "about": "how_people_learn"
     },
     {
-     "t": "5:46",
-     "belief": "Learning involves establishing an order or structure and then challenging that order.",
-     "about": "how_people_learn"
-    },
-    {
      "t": "5:56",
-     "belief": "Life and music are similar in that they are structured but interrupted by unforeseen circumstances that challenge that structure.",
+     "belief": "Music composition mirrors life: you establish a structure and then challenge it with unforeseen circumstances.",
      "about": "how_people_learn"
     }
    ],
@@ -86,7 +130,7 @@
     {
      "t": "5:03",
      "feeling": "overwhelmed",
-     "response": "The teacher suggests choosing an accent that does not fall on the down or up energy to manage the feeling."
+     "response": "The teacher suggests choosing a single accent to simplify the composition and avoid feeling overwhelmed."
     }
    ],
    "moments": [
@@ -120,38 +164,47 @@
   "learner_voice": {
    "struggles": [
     {
-     "theme": "Finding it difficult to articulate musical roles or use grid-based explanations",
+     "theme": "Difficulty understanding rhythm based solely on sound",
      "tag": "other",
-     "count": 5
+     "count": 1
     }
    ],
    "clicked": [
     {
-     "theme": "Abstract and energetic explanation made rhythm and syncopation finally click",
-     "tag": "feel_and_groove",
-     "count": 22
-    }
-   ],
-   "requests": [
-    {
-     "theme": "Asking for more explanations and tutorials in this style",
+     "theme": "The abstract 'up-down-side' analogy made groove easy to understand",
      "tag": "other",
-     "count": 4
+     "count": 5
+    },
+    {
+     "theme": "The teacher explains the rationale behind the process",
+     "tag": "other",
+     "count": 1
+    },
+    {
+     "theme": "The teacher's calm and clear communication style",
+     "tag": "other",
+     "count": 2
     }
    ],
+   "requests": [],
    "meant": [
     {
-     "theme": "Re-inspired old producers and music teachers to view groove refreshingly",
-     "tag": "reason_to_return",
-     "count": 12
+     "theme": "Feeling more confident in music production",
+     "tag": "other",
+     "count": 1
+    },
+    {
+     "theme": "Feeling inspired by the storytelling approach",
+     "tag": "other",
+     "count": 2
     }
    ]
   },
-  "limits": "The video is a lecture-style tutorial seated at a desk with DAW software, so no physical dance movement is demonstrated by the teacher."
+  "limits": "The video focuses on electronic music production in a DAW, so it does not show physical dance movements or body-based rhythm exercises."
  },
- "kind": "teacher_talk",
+ "kind": "lesson",
  "status": "ok",
- "attempts": 1,
+ "attempts": 2,
  "mentor_look": {
   "at": "2026-11-24T22:19:21Z",
   "attempts": 1,

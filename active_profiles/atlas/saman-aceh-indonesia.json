@@ -1,0 +1,169 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Prolonged kneeling without breaks",
+          "Excessive force when slapping chest"
+        ],
+        "counts": "Basic 4-count rhythm (clap, chest, thigh, snap).",
+        "duration_minutes": "5",
+        "game_version": "Follow-the-leader seated rhythm game where children copy chest slaps and claps in unison."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Kneeling on floor/heels",
+          "Rapid acceleration",
+          "Extreme neck twisting"
+        ],
+        "counts": "Simple 4-count or 8-count repeating clap and chest-slap patterns.",
+        "seated_version": "Perform hand claps, chest slaps, and upper body sways while seated upright in a standard chair.",
+        "standing_version": "not described in sources",
+        "tempo_and_range": "Maintain a steady moderate tempo without accelerating; limit deep forward torso bends."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Seated posture alignment in a tight single row",
+          "source": "https://ich.unesco.org/en/USL/00509"
+        },
+        {
+          "description": "Body percussion sequence comprising hand claps, chest slaps, thigh slaps, and floor strikes",
+          "source": "https://ich.unesco.org/en/USL/00509"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Single horizontal tight line format seated shoulder-to-shoulder",
+          "source": "https://en.wikipedia.org/wiki/Saman_(dance)"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hand claps, chest slaps, thigh slaps, finger clicks, and floor taps performed in unison or alternating waves",
+      "difficulty": "advanced",
+      "footwork": "Static seated posture on heels or knees; foot movement is stationary",
+      "formation_and_space": "Single continuous horizontal line on stage",
+      "hips_and_torso": "Dynamic upper body swaying, forward bending, and head twisting in strict synchronization",
+      "levels_and_jumps": "Seated low-level execution without jumps",
+      "partnering": "Group cohesion; precise timing relative to adjacent seated dancers",
+      "posture": "Kneeling on heels (seiza position) in a tight shoulder-to-shoulder line",
+      "signature_moves": [
+        {
+          "description": "Alternating chest slaps, hand claps, and thigh slaps executed across the line",
+          "name": "Body Percussion Wave"
+        },
+        {
+          "description": "Synchronized side-to-side and forward tilting of the upper body while seated",
+          "name": "Torso Sway"
+        }
+      ],
+      "tempo_feel": "Starts moderate and steadily builds to a fast, driving speed",
+      "what_to_avoid": "Out-of-sync hand placement, breaking the continuous line formation, or failing to match acceleration"
+    },
+    "music_profile": {
+      "instruments": [
+        "None (original Gayo Lues form)",
+        "Kendang (in some variants)"
+      ],
+      "meter": "Flexible percussive meter driven by vocal verses",
+      "mood_keywords": [
+        "energetic",
+        "synchronous",
+        "percussive",
+        "reverent",
+        "communal"
+      ],
+      "musical_form": "Call-and-response verse structure accelerating progressively",
+      "reference_recordings": [],
+      "rhythm_pattern": "Interlocking body percussion of hand claps, chest slaps, thigh slaps, and floor strikes",
+      "sound_description": "The soundscape relies on vocal chanting in Gayo led by a central singer, rhythmically accentuated by loud unison and alternating body percussion—clapping hands, slapping chests, slapping thighs, snapping fingers, and striking the ground without melodic instrument accompaniment.",
+      "tempo_bpm": "Medium to fast accelerating tempo",
+      "vocal_style": "Solo leader chant (syair in Gayo language) with group vocal response"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Sit in a tight single row kneeling on heels in seiza position",
+        "Clap hands together in front of torso to establish rhythm",
+        "Alternately slap chest and thighs with open palms",
+        "Strike the floor in front of knees with palms",
+        "Snap fingers while swaying torso and head in sync with neighboring dancers"
+      ],
+      "formation": "Single tight line seated shoulder-to-shoulder",
+      "level_notes": "Requires intense precise synchronization, upper body coordination, and stamina in kneeling seating",
+      "rhythm": "Accelerating meter driven by body percussion and leader chant"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "bf7d06ec358e9f60e657409687b01b02d21eff6baa865e37d4f9dea49e3ba6de",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "interaction: feedback_rules, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the precise micro-timing breakdowns of the accelerating body percussion sequences performed by Gayo master dancers? Evidence needed: Multi-angle high-frame-rate video footage of traditional Gayo Saman masters in Gayo Lues."
+    ]
+  },
+  "id": "atlas:saman-aceh-indonesia",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Saman Dance",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "e011e018b11bc5da",
+      "next_evidence": "Multi-angle high-frame-rate video footage of traditional Gayo Saman masters in Gayo Lues.",
+      "question": "What are the precise micro-timing breakdowns of the accelerating body percussion sequences performed by Gayo master dancers?",
+      "source": "https://ich.unesco.org/en/USL/00509",
+      "status": "candidate_unreviewed",
+      "why_needed": "To train computer vision models for automated rhythm and pattern checking in interactive learning apps."
+    }
+  ],
+  "research_file": "research_results/saman-aceh-indonesia.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "saman-aceh-indonesia",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Saman_(dance)",
+    "https://www.wikidata.org/wiki/Q2367252",
+    "https://es.wikipedia.org/wiki/Saman_(baile)",
+    "https://fr.wikipedia.org/wiki/Saman_(danse)",
+    "https://it.wikipedia.org/wiki/Saman_(danza)",
+    "https://ich.unesco.org/en/USL/00509"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

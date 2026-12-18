@@ -34,6 +34,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Makedonikos_antikristos",
   "wikidata_qid": "Q16950252",
   "unesco": false,
+  "hero_video_youtube_id": "Qa4wJL5x62Q",
+  "video_stack": [
+   {
+    "youtube_id": "Qa4wJL5x62Q",
+    "role": "hero",
+    "title": "Dance tutorial ''Enteka'' from Greece",
+    "channel": "Horos Project",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -47,6 +57,12 @@
   "profile_long": "Endeka Kozanis, also known simply as Enteka, is a cornerstone of the cultural identity of Kozani in Western Macedonia. The name 'Endeka' translates to 'eleven' in Greek, a title that carries dual significance. Structurally, the dance is composed of eleven distinct steps. Historically, it served as a temporal marker; during the Ottoman occupation of Greece, which lasted in this region until 1912, Christian populations were subject to strict curfews. Local tradition holds that this specific song and dance were the final items permitted during public celebrations, signaling that the 11:00 PM deadline for congregation had arrived. \n\nAs a form of 'antikristos', the dance is characterized by its face-to-face orientation. Unlike the more common Greek circle dances, the antikristos focuses on the interaction between two individuals. While it is most frequently performed by a man and a woman, the format emphasizes a mirrored or responsive movement pattern between the partners. The dance is deeply rooted in the urban and regional festivities of Kozani, maintaining its status as the most recognizable local melody and movement style. \n\nThe music accompanying Endeka is a vital component of the Macedonian soundscape. The rhythm supports the eleven-step count, creating a specific cadence that distinguishes it from other regional antikristos variations. In the context of Kozani's history, the music was not merely entertainment but a social signal. The transition to the Endeka melody informed the community that the festivities must conclude to comply with the legal restrictions of the time. \n\nIn modern practice, Endeka Kozanis remains a living tradition, frequently performed at weddings, festivals, and cultural displays. It represents a transition from the collective circle to the individual pair, allowing for personal expression within a rigid numerical framework. The dance serves as a living archive of the city's resilience under Ottoman rule, preserving the memory of the 11:00 PM curfew through a rhythmic and physical medium that continues to be taught and celebrated by the people of Western Macedonia.",
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-18T17:50:26Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "antikristos",
    "karsilamas"
@@ -235,7 +251,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
+  "have": 6,
   "of": 15,
   "missing": [
    {
@@ -267,10 +283,6 @@
     "label": "the instruments and what the music sounds like"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    },
@@ -284,11 +296,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 10,
+  "gaps": 9,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/endeka-kozanis.json"
  },
- "fingerprint": "b6ba22f440140836",
- "updated": "2026-11-21"
+ "fingerprint": "b99d84e048ec932b",
+ "updated": "2026-12-18"
 }

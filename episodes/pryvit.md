@@ -1,8 +1,8 @@
 # Pryvit — episode pack
 
-*Status: draft · built 2026-12-17 · judge 9.3 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 9.3 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; the music & instruments section; two or more connections; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; the music & instruments section; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An experienced Ukrainian stage dance ballet master or ensemble performer.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Bread, Salt, and Welcome
 NARRATION: This is Pryvit. 20th century.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (3jMqFlCfqNA)
 ON SCREEN: Title card: Pryvit · Ukraine · 20th century
 MUSIC: theme (30 s)
 
@@ -33,7 +33,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Offering of bread and salt.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (3jMqFlCfqNA)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Dancers move across the stage to preview regional dances, with one or more dancers stepping forward to greet the audience.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -281,7 +281,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Pryvit is performed in stage settings, concert halls, and historically on village squares outside churches. A core feature of the theatrical presentation is the exhibition of various regional Ukrainian folk costumes worn by the cast, foreshadowing the regional styles presented in subsequent pieces.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': '3jMqFlCfqNA', 'checked_by_vision_model': True, 'title': "'Привіт' / 'Pryvit' by Зірка / Zirka Ukrainian Dance Ensemble of Dauphin, Manitoba"}
 Images: 1 licensed — No machine-readable author provided. Yakudza assumed (based on copyright claims). / Wikimedia Commons / CC BY 2.5 (CC BY 2.5)
 Footage: MISSING
 Motifs: Braided bread and salt cellar, Stalks of wheat, Regional Ukrainian embroidered shirts and folk costumes
@@ -294,6 +294,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 26 tutorial(s) of the stage-contemporary family studied · videos studied: 26
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 2
-Cues: split your legs; lets start with arms; just be open; open lungs; open eyes; open ears; open senses; open and awake; push three and four; up seven down eight; roll six up seven; satu dua tiga empat lima enam tujuh lapan
+Cues: split your legs; lets start with arms; make sure that you're grounded; feel yourself and just have fun; take your time; don't lose your balance; tight core; strong arms; push to the ceiling; satu dua tiga empat lima enam tujuh lapan; dilakukan 1 kali gong; bergeser ke kiri 1 gong ke kanan 1 gong
 
 Sources (3): https://en.wikipedia.org/wiki/Pavlo_Virsky; https://www.wikidata.org/wiki/Q7253290; https://archive.org/details/voropaj

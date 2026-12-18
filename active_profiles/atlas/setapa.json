@@ -1,13 +1,123 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Heavy impact on hard surfaces without cushioned shoes",
+          "Overly complex horn blowing while moving"
+        ],
+        "counts": "4-count gallop sequences alternating with 4-count dragging steps.",
+        "duration_minutes": "15",
+        "game_version": "Rhythm imitation game: children echo animal sounds, switching on signal between galloping horse steps (dipitse) and dragging steps (go goga maoto)."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid galloping shifts",
+          "Aggressive floor dragging that compromises footing",
+          "Unassisted high-impact stamping"
+        ],
+        "counts": "Simple 1-2-1-2 steady downbeat stepping.",
+        "seated_version": "Perform seated alternate foot tapping into the floor, using strapped rattles or hand percussion to maintain rhythmic ground strikes without bearing full body weight.",
+        "standing_version": "Stationary alternate foot stepping into the floor with chair support nearby for balance.",
+        "tempo_and_range": "Moderate, deliberate tempo; low foot lift height (1-2 inches above ground)."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Differentiate downward continuous stamping strikes from dragging foot motions corresponding to the specific variant being danced.",
+          "source": "https://en.wikipedia.org/wiki/Setapa"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Continuous ground stamping ('go tapa-tapa') in synchronization with group vocal singing to produce clear percussive accents through foot rattles.",
+          "source": "https://en.wikipedia.org/wiki/Setapa"
+        },
+        {
+          "description": "Acoustic equestrian footwork in Setapa sa dipitse to recreate the sound of a galloping horse against the ground.",
+          "source": "https://en.wikipedia.org/wiki/Setapa"
+        },
+        {
+          "description": "Grounded foot-dragging mechanics in Setapa sa go goga maoto borrowed from Basarwa Tsutsube dance.",
+          "source": "https://en.wikipedia.org/wiki/Setapa"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Lower-limb endurance and stability for continuous earth stamping and sliding foot contact.",
+          "source": "https://en.wikipedia.org/wiki/Setapa"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Mixed-gender ensemble performance with equal participation of men and women in coordinated rhythmic stamping.",
+          "source": "https://en.wikipedia.org/wiki/Setapa"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Men hold and manipulate whistles and heifer horns to blow into them; arm gestures otherwise not described in sources.",
+      "difficulty": "intermediate",
+      "footwork": "Rhythmic, continuous downward stamping into the ground; galloping acoustic footfalls imitating horses; dragging steps across the earth.",
+      "formation_and_space": "Group or troupe formation comprising an equal mix of men and women.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Primarily grounded earth-level impacts; dragging motions along the surface; jumping not described in sources.",
+      "partnering": "Group ensemble dancing; individual partner contact not described in sources.",
+      "posture": "Upright or slightly lowered to allow grounded stamping, with lower legs freed for rattling percussive strikes.",
+      "signature_moves": [
+        {
+          "description": "Continuous, steady rhythmic downward stepping into the ground.",
+          "name": "Go tapa-tapa"
+        },
+        {
+          "description": "Rhythmic stamping pattern executed to mimic the sound of a galloping horse.",
+          "name": "Dipitse stride"
+        },
+        {
+          "description": "A grounded sliding or dragging motion of the feet across the surface.",
+          "name": "Go goga maoto"
+        }
+      ],
+      "tempo_feel": "Continuous, driving, percussive downward momentum into the earth.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Foot shells / leg rattles",
+        "Whistles",
+        "Heifer horns",
+        "Human voices (choir)"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "rhythmic",
+        "percussive",
+        "communal",
+        "grounded",
+        "resonant"
+      ],
+      "musical_form": "Vocal call and choral singing accompanied by acoustic foot percussions and aerophone blasts",
+      "reference_recordings": [],
+      "rhythm_pattern": "Continuous rhythmic stamping accented by leg rattles and periodic horn/whistle blasts",
+      "sound_description": "The soundscape is defined by choral singing layered over rhythmic, textured ground impacts. Brown shells or leg rattles strapped to the feet hiss and clatter with every strike, while male dancers introduce sharp, piercing whistle bursts and resonant heifer horn blasts.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Choir or group singing accompanying the dance"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Continuous ground stamping: Strike the ground firmly and repeatedly with alternate feet in rhythm with choral singing.",
+        "Galloping step (Setapa sa dipitse): Step with forward momentum in an alternating rhythmic cadence that produces the acoustic cadence of a galloping horse.",
+        "Foot dragging (Setapa sa go goga maoto): Drag the soles along the earth while maintaining steady rhythmic contact with the ground."
+      ],
+      "formation": "Troupe arrangement featuring an equal mix of men and women dancing together.",
+      "level_notes": "Beginners focus on steady continuous foot stamping and sound production using leg rattles before practicing galloping or dragging foot mechanics.",
+      "rhythm": "Rhythmic stamping coordinated with choral singing, punctuated by whistle blasts and heifer horn calls."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "a6ccbc341beda28bb6cbc6771d9d00b5768d470fc3554f26cefc22da972c7af4",
+  "fingerprint": "31719ddbfc91dd188bbc8f727ce77e6ed6e341e0378fc8c6401972180297d377",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +125,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: what_to_avoid",
+      "music_structure: meter"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -30,11 +138,13 @@
       "Declare languages, audiences, session modes and territories covered by review"
     ],
     "rights": [
-      "Two musically reviewed choices with composition AND recording rights for intended uses"
+      "Two musically reviewed choices with composition AND recording rights for intended uses",
+      "Investigate: What communal permissions or kgotla protocols govern public demonstration and instruction of Setapa outside Kanye village? Evidence needed: Interviews with Bangwaketse community leadership, tribal authorities in Kanye, and Botswana Department of Arts and Culture guidelines."
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact rhythmic counts, step subdivisions, and posture angles used in Setapa sa dipitse versus Setapa sa go goga maoto? Evidence needed: Field video recordings and choreographic transcriptions of Bangwaketse troupes in Kanye performing all three variants."
     ]
   },
   "id": "atlas:setapa",
@@ -45,8 +155,27 @@
   ],
   "music_options": [],
   "name": "Setapa",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "6945233b3d505c9b",
+      "next_evidence": "Field video recordings and choreographic transcriptions of Bangwaketse troupes in Kanye performing all three variants.",
+      "question": "What are the exact rhythmic counts, step subdivisions, and posture angles used in Setapa sa dipitse versus Setapa sa go goga maoto?",
+      "source": "https://en.wikipedia.org/wiki/Setapa",
+      "status": "candidate_unreviewed",
+      "why_needed": "The written source specifies the acoustic outcome (galloping horse sound, dragging feet) but does not record counts, body lean, or arm carriage."
+    },
+    {
+      "domain": "rights",
+      "id": "c7875086387bc11d",
+      "next_evidence": "Interviews with Bangwaketse community leadership, tribal authorities in Kanye, and Botswana Department of Arts and Culture guidelines.",
+      "question": "What communal permissions or kgotla protocols govern public demonstration and instruction of Setapa outside Kanye village?",
+      "source": "https://en.wikipedia.org/wiki/Setapa",
+      "status": "candidate_unreviewed",
+      "why_needed": "Wikipedia notes Setapa 'is regarded as the dance for the tribe,' requiring clarity on heritage protocols for cultural representation."
+    }
+  ],
+  "research_file": "research_results/setapa.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +187,7 @@
   "slug": "setapa",
   "sources": [
     "https://en.wikipedia.org/wiki/Setapa",
-    "https://www.tasteofsouthernafrica.com/blog/2019/3/5/setapa-traditional-dance-from-botswana"
+    "https://www.wikidata.org/wiki/Q48783520"
   ],
   "state": "researching",
   "video_evidence": []

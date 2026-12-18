@@ -1,8 +1,8 @@
 # Charme — episode pack
 
-*Status: draft · built 2026-12-17 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; two or more connections; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
@@ -131,9 +131,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: dancers often go in different directions, leading to confusion
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -195,9 +195,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: dancers often go in different directions, leading to confusion
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -259,9 +259,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: dancers often go in different directions, leading to confusion
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -301,9 +301,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4
-Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full; repetitions per step: about 4
-Cues: chuta chuta joga pra trs; anda pra frente joga o p; 1 2 3 e 4; 1-2-3-4; direita esquerda esquerda direita; perna na frente voltou girou
+Demonstration: views used by most teachers: front, mirror, back; tempo progression: slow → full; repetitions per step: about 4
+Cues: 1-2-3-4; direita esquerda esquerda direita; perna na frente voltou girou; chuta chuta joga pra trs; anda pra frente joga o p; 1 2 3 e 4; 1-2-3-4-5-6-7-8; lento lento rpido rpido lento; deixa o corpo fluir
+Common mistakes the studied teachers name: dancers often go in different directions, leading to confusion
 
 Sources (7): https://en.wikipedia.org/wiki/Charme_(dance); https://www.wikidata.org/wiki/Q18243472; https://pt.wikipedia.org/wiki/Charme_(música); https://es.wikipedia.org/wiki/Charme; https://fr.wikipedia.org/wiki/Charme_(musique); https://archive.org/details/LBT_1990071301; https://archive.org/details/ashma

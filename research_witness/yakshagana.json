@@ -2,7 +2,7 @@
  "slug": "yakshagana",
  "version": 4,
  "fingerprint": "5002d82b3c3f0588",
- "asked_at": "2026-12-17T19:42:25Z",
+ "asked_at": "2026-12-18T19:04:25Z",
  "human_verified": false,
  "read_against": [
   {
@@ -24,20 +24,110 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "Yakshagana is a traditional stage performance found in coastal Karnataka and parts of Kerala.",
+   "stands_on": "https://en.wikipedia.org/wiki/Yakshagana",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The first written evidence of the art form dates back to 1556 CE.",
+   "stands_on": "https://en.wikipedia.org/wiki/Yakshagana",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The performance is divided into the musicians (himmela) and the actors (mummela).",
+   "stands_on": "https://en.wikipedia.org/wiki/Yakshagana",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dialogue in Yakshagana is improvised by the actors.",
+   "stands_on": "https://en.wikipedia.org/wiki/Yakshagana",
+   "said_too": [
+    {
+     "source": "https://archive.org/details/Yakshagana",
+     "kind": "book",
+     "the_same_encyclopedia": false,
+     "quote": "Dialogues extempore, lengthy at times, thrill the audience and instruct them in the rudi- ments of Indian Culture, Philosophy and DHARMA."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Tenkutittu style is known for jumping spins called dhiginas.",
+   "stands_on": "https://en.wikipedia.org/wiki/Yakshagana",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The tradition is performed from dusk until dawn.",
+   "stands_on": "https://en.wikipedia.org/wiki/Yakshagana",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "It is a living tradition that has entertained rural masses for 400 years.",
+   "stands_on": "https://archive.org/details/Yakshagana",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
   "offered": 6,
   "names_nothing": 0,
   "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 1,
+  "otherwise": 0,
+  "part": 2,
+  "no": 2,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "one_reading",
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://de.wikipedia.org/wiki/Yakshagana",
+   "quote": "Yakshagana (kannada ಯಕ್ಷಗಾನ, yakṣagāna, tulu ಯಕ್ಷಗಾನ) ist ein mit stark geschminkten und kostümierten Darstellern aufgeführter, traditioneller Tanztheaterstil im südindischen Bundesstaat Karnataka. Sein Verbreitungsgebiet ist der Küstenstre",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://de.wikipedia.org/wiki/Yakshagana",
+   "quote": "Am Lakshminarayana-Tempel im Dorf Kurugod (gehört zur Kleinstadt Somasamudra im Ballari-Distrikt) wurde eine Inschrift aus dem Jahr 1556 gefunden, nach der einer Darstellertruppe Pachtland übereignet worden war als finanzielle Unterstützung",
+   "why": "the two readers differed"
+  },
+  {
+   "statement": 2,
+   "source": "https://de.wikipedia.org/wiki/Yakshagana",
+   "quote": "Der Schauspieldirektor und Erzähler (bhagavata) gibt den Takt mit einer Zimbel (tala) vor, seine Begleitmusiker spielen die zweifellige Doppelkonustrommel (maddale), die Zylindertrommel (chande) und als Borduninstrument Harmonium oder Shrut",
+   "why": "no"
+  },
+  {
+   "statement": 5,
+   "source": "https://de.wikipedia.org/wiki/Yakshagana",
+   "quote": "Das Yakshagana-Theater wird von professionellen Truppen aufgeführt, die ab Oktober/November mit dem Beginn der Trockenzeit bis zu deren Ende im April umherziehen und auf Einladung von Hindutempel-Verwaltern oder einzelnen Gläubigen Aufführu",
+   "why": "part"
+  },
+  {
+   "statement": 6,
+   "source": "https://de.wikipedia.org/wiki/Yakshagana",
+   "quote": "Der Name yakshagana, zusammengesetzt aus Sanskrit yaksha, eine Klasse von Halbgöttern, und gāna („Lied“), steht seit dem 1. Jahrtausend n. Chr. für eine bestimmte musikalische Form, der heutige Tanztheaterstil entwickelte sich im 16. oder 1",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

@@ -2,7 +2,7 @@
  "slug": "garland-dance",
  "name": "Garland dance",
  "pack_version": "e2",
- "built_at": "2026-12-17T19:25:48Z",
+ "built_at": "2026-12-18T18:52:56Z",
  "researched_at": "2026-11-20T18:07:44Z",
  "qc_score": 9.3,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Garland dance. 19th century."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (vQlL9VKUJXM)",
      "Title card: Garland dance · England · 19th century"
     ],
     "music": "theme (30 s)"
@@ -104,7 +104,7 @@
     "duration_s": 75,
     "narration": [],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (vQlL9VKUJXM)",
      "Signature moves — MISSING",
      "Formation: Processional paths suitable for town parades and group demonstrations."
     ],
@@ -678,7 +678,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "vQlL9VKUJXM",
+   "checked_by_vision_model": true,
+   "title": "The Britannia Coconut Dancers, Garland Dance"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -723,8 +727,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "383 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 383,
+  "source": "391 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 391,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -734,17 +738,17 @@
   ],
   "cues": [
    "1-2-3-4",
-   "1-2-3",
    "1-2-3-4-5-6-7-8",
+   "1-2-3",
    "1 2 3 4",
    "5-6-7-8",
-   "remate",
-   "step kick step kick",
    "hop back",
+   "remate",
+   "let's go",
+   "putar",
    "golpe",
    "1 2 3 4 5 6",
-   "let's go",
-   "putar"
+   "step kick step kick"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -764,7 +768,6 @@
   "meter",
   "instruments",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "the how-it-is-danced section",
@@ -780,6 +783,6 @@
  "claims_verified": 5,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "3bc2c57196b418798a48bc792c49b85f26b8e3f157ee9c3c6bb05f9005fded1f",
- "hero_checked": null
+ "input_fingerprint": "1e8a0ccec1e2233e525b1beb181c0ecbf934acff9ed5b1336aea784a5779ba1d",
+ "hero_checked": "pass"
 }

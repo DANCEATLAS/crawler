@@ -2,7 +2,7 @@
  "slug": "tarantella",
  "version": 4,
  "fingerprint": "c7c55436b098fa2e",
- "asked_at": "2026-12-17T19:41:38Z",
+ "asked_at": "2026-12-18T19:03:25Z",
  "human_verified": false,
  "read_against": [
   {
@@ -84,20 +84,112 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of another dance",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "The dance is characterized by a fast 6/8 or 12/8 tempo accompanied by tambourines.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tarantella",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The ritual was believed to cure the bite of the Lycosa tarantula spider.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tarantella",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Tarantela",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Es más, durante la Edad Media, en algunas partes del sur de Italia se creía que bailar el solo de la tarantela, imitando el acto de espantar a la misma, curaba un tipo de locura supuestamente producida por la picadura de la mayor araña europea, la llamada araña lobo o tarántula"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Roman Senate suppressed the original rites in 186 BC.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tarantella",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is performed without physical contact between partners.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Tarentelle",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Tarantella",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "However, other forms of the dance were and still are dances of couples usually either mimicking courtship or a sword fight."
+    }
+   ]
+  },
+  {
+   "text": "The basic skipping step is a hop preceded by a step, danced staccato.",
+   "stands_on": "https://archive.org/details/dancesongsofnati00marz",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is still practiced today in various regional forms.",
+   "stands_on": "https://it.wikipedia.org/wiki/Tarantella",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Tarentelle",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Les formes plus connues et pratiquées sont la pizzica et la tammurriata."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
-  "offered": 8,
+  "offered": 7,
   "names_nothing": 0,
-  "from_its_own_source": 2,
-  "not_in_the_source": 0
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 8,
+  "same": 2,
+  "otherwise": 1,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "one_reading",
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://it.wikipedia.org/wiki/Tarantella",
+   "quote": "La tarantella è un tipo di danza tradizionale dell'Italia meridionale e insulare (Sicilia), accompagnata da melodie in tempo vivace e metro vario, spesso composto (68 o 128) ma in molti casi anche semplice (44)",
+   "why": "part"
+  },
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Tarantela",
+   "quote": "En su forma moderna más común, es una danza de galanteo entre parejas con una música en un compás de seis octavos que va aumentando progresivamente su velocidad y que va acompañada de castañuelas y panderetas.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://it.wikipedia.org/wiki/Tarantella",
+   "quote": "In quelle zone il ballo della tarantella è in parte legato alla terapia del morso della tarantola.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://en.wikipedia.org/wiki/Tarantella",
+   "quote": "However, other forms of the dance were and still are dances of couples usually either mimicking courtship or a sword fight.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

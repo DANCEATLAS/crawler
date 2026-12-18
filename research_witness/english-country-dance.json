@@ -1,0 +1,70 @@
+{
+ "slug": "english-country-dance",
+ "version": 4,
+ "fingerprint": "e2050626c9f6e81f",
+ "asked_at": "2026-12-18T19:19:47Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Country_dance",
+   "kind": "encyclopedia",
+   "chars": 14618
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Danse_country",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Country_dance",
+   "kind": "encyclopedia",
+   "chars": 1429
+  },
+  {
+   "url": "https://archive.org/details/danceman168",
+   "kind": "book",
+   "chars": 4428
+  },
+  {
+   "url": "https://archive.org/details/atranslationnin00trangoog",
+   "kind": "book",
+   "chars": 3162
+  },
+  {
+   "url": "https://archive.org/details/danceman171",
+   "kind": "book",
+   "chars": 4392
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not asked about"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite"
+ ],
+ "statements": [],
+ "tally": {
+  "offered": 2,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 1
+ },
+ "refused": [
+  {
+   "statement": 3,
+   "source": "https://archive.org/details/danceman168",
+   "quote": "An English Country Dance may be composed either of three coüples or one hundred, and have its parts equally complete in both.",
+   "why": "not in the source word for word"
+  }
+ ],
+ "verdict": "one_reading",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

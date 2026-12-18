@@ -2,7 +2,7 @@
  "slug": "bomba-del-chota",
  "name": "Bomba del Chota",
  "pack_version": "e2",
- "built_at": "2026-12-16T22:32:05Z",
+ "built_at": "2026-12-18T18:52:55Z",
  "researched_at": "2026-12-15T07:16:52Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -775,13 +775,13 @@
    "repetitions per step: about 4"
   ],
   "cues": [
-   "otra vez repito",
-   "vamos a hacerlo ms seguido",
-   "excelente",
    "hacia el frente",
    "hacia atrs",
    "media punta",
-   "caderas"
+   "caderas",
+   "otra vez repito",
+   "vamos a hacerlo ms seguido",
+   "excelente"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -791,6 +791,21 @@
    "full_demo"
   ],
   "steps_as_taught": [
+   {
+    "name": "Paso 1",
+    "counts": "1-8",
+    "description": "Step forward with one leg, then return, alternating legs with hip movement."
+   },
+   {
+    "name": "Paso 2",
+    "counts": "1-8",
+    "description": "Step forward and back with one leg, then the other, with hip movement."
+   },
+   {
+    "name": "Paso 3",
+    "counts": "1-8",
+    "description": "Walk forward with small steps, then turn."
+   },
    {
     "name": "Paso N°1",
     "counts": "1-8",
@@ -815,21 +830,6 @@
     "name": "Paso N°5",
     "counts": "1-8",
     "description": "Circular step pattern with arms"
-   },
-   {
-    "name": "Paso 1",
-    "counts": "1-8",
-    "description": "Step forward with one leg, then return, alternating legs with hip movement."
-   },
-   {
-    "name": "Paso 2",
-    "counts": "1-8",
-    "description": "Step forward and back with one leg, then the other, with hip movement."
-   },
-   {
-    "name": "Paso 3",
-    "counts": "1-8",
-    "description": "Walk forward with small steps, then turn."
    }
   ]
  },
@@ -850,6 +850,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "cbe0bbeeb5f1ae6c713df30fa30fa183631d80b0414581e88380e06b014b6bad",
+ "input_fingerprint": "be0df27487b4450a26c00324da1c78db07620b636665bf9c3507adf92e0e1f1c",
  "hero_checked": "pass"
 }

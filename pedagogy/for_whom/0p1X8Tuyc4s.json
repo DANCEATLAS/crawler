@@ -49,6 +49,27 @@
     "invented"
    ],
    "on": "2026-12-17"
+  },
+  {
+   "start": 600,
+   "end": 746,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.1-flash-lite",
+   "proposed": 3,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not show any physical dance steps or exercises.",
+   "made_for": "dance teachers or students returning to dance after a break",
+   "checker": "gemini-3.5-flash-lite",
+   "controls": [
+    "said elsewhere",
+    "invented",
+    "said to anyone"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-18"
   }
  ],
  "moves": [
@@ -117,12 +138,45 @@
    "reader": "gemini-3.5-flash-lite",
    "checker": "gemini-3.1-flash-lite",
    "stretch": 0
+  },
+  {
+   "t": "10:11",
+   "who": "",
+   "kind": "because_of_who",
+   "says": "The teacher advises bringing a water bottle and a hand towel to class to manage sweating, which she notes can make her feel self-conscious and uncomfortable.",
+   "cue": "Bring your water + hand towel",
+   "case": "These learners may feel self-conscious about sweating when returning to dance.",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "10:29",
+   "who": "",
+   "kind": "because_of_who",
+   "says": "The teacher suggests bringing personal items like powder or deodorant to class to help the learner feel more comfortable and less self-conscious.",
+   "cue": "Bring your necessities",
+   "case": "These learners may feel self-conscious about their appearance when returning to dance.",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "10:53",
+   "who": "",
+   "kind": "because_of_who",
+   "says": "The teacher recommends using the Mindbody app to find dance studios and classes, noting that it is an easy way to see what is available in their area.",
+   "cue": "Download the Mindbody app",
+   "case": "These learners are looking for ways to find dance classes after a break.",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 600
   }
  ],
  "tries": {
   "600": 1
  },
- "read_to": 600,
+ "read_to": 746,
  "speakers": [],
  "people_of_the_craft": [],
  "made_for": "Getting Back Into Dance After a Break as a Dance Teacher or Student"

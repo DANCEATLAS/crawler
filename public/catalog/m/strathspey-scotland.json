@@ -5,8 +5,8 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 11,
+  "held": 1,
+  "one_witness": 10,
   "missing": 18
  },
  "a_first_piece_could_be_asked_for": false,
@@ -72,8 +72,20 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
+    {
+     "step": "Basic setting step",
+     "counts": "1-2-3-4",
+     "teacher": "Dancing Deb",
+     "lesson": "_70yAmbEeY4"
+    },
+    {
+     "step": "Highland Schottische step",
+     "counts": "1-2-3-4",
+     "teacher": "Dancing Deb",
+     "lesson": "_70yAmbEeY4"
+    },
     {
      "step": "Strathspey Travelling Step",
      "counts": "4/4",
@@ -88,6 +100,7 @@
     }
    ],
    "witnesses": [
+    "the teacher Dancing Deb, in a filmed lesson",
     "the teacher Moira Stacey, in a filmed lesson"
    ]
   },
@@ -196,5 +209,5 @@
   "the_tradition_is_named": "United Kingdom, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-17"
+ "updated": "2026-12-18"
 }

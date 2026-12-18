@@ -1,8 +1,8 @@
 # Papa Stour Sword Dance — episode pack
 
-*Status: draft · built 2026-12-17 · judge 8.95 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 8.95 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); posture, arms and hands; the how-it-is-danced section; signature moves; the costume & setting section; two or more connections; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); posture, arms and hands; the how-it-is-danced section; signature moves; the costume & setting section; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A local Shetland fiddler or dance historian.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Seven Champions of Papa Stour
 NARRATION: This is Papa Stour Sword Dance. 18th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (oZsMjY4xo_0)
 ON SCREEN: Title card: Papa Stour Sword Dance · United Kingdom · 18th century to present
 MUSIC: theme (30 s)
 
@@ -33,7 +33,7 @@ ON SCREEN: Footage: File:Papa Stour Sword Dance.webm (https://upload.wikimedia.o
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (oZsMjY4xo_0)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Linked sword dance formation.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -284,7 +284,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'oZsMjY4xo_0', 'checked_by_vision_model': True, 'title': 'Papa Stour Sword Dance'}
 Images: 0 licensed
 Footage: File:Papa Stour Sword Dance.webm — https://upload.wikimedia.org/wikipedia/commons/f/fc/Papa_Stour_Sword_Dance.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 Motifs: Shetland coastline, Historical manuscripts of 'The Pirate', Solo fiddle performance, Seven dancers in linked formation
@@ -294,9 +294,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 383 tutorial(s) of the folk-circle family studied · videos studied: 383
+Source: 391 tutorial(s) of the folk-circle family studied · videos studied: 391
 Counting: count the Quadruple (Tripp); Duple, Quadruple, Triple (Dance Proper). bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; remate; step kick step kick; hop back; golpe; 1 2 3 4 5 6; let's go; putar
+Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; remate; let's go; putar; golpe; 1 2 3 4 5 6; step kick step kick
 
 Sources (2): https://en.wikipedia.org/wiki/Papa_Stour_Sword_Dance; https://www.wikidata.org/wiki/Q85792089

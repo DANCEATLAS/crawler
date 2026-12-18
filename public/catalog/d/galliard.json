@@ -96,6 +96,19 @@
    "checked_at": "2026-11-08T17:21:01Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "5Bbl5wt9jmM",
+    "title": "Uncover Snow White's Secret Renaissance Dance: Galliard Tutorial",
+    "channel": "Adventures In Dance",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "pavane",
    "saltarello",
@@ -333,13 +346,9 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 13,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "arms",
     "label": "arms and hands"
@@ -347,13 +356,134 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "zHzQx4Hfig8",
+   "url": "https://www.youtube.com/watch?v=zHzQx4Hfig8",
+   "title": "Day 11 Galliard Line dance tutorial 12th Night Fun to WE WISH YOU A MERRY CHRISTMAS!",
+   "channel": "Adventures In Dance",
+   "analysed_on": "2026-12-18",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-1 / 1-hold-2-3-1-2-3",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces the dance as part of a 12-day Christmas series."
+    },
+    {
+     "t": "0:27",
+     "seconds": 27,
+     "segment": "context",
+     "note": "The teacher provides historical background on the Galliard."
+    },
+    {
+     "t": "3:20",
+     "seconds": 200,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the basic step."
+    },
+    {
+     "t": "3:39",
+     "seconds": 219,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates the basic step from the side."
+    },
+    {
+     "t": "4:05",
+     "seconds": 245,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the canter step."
+    },
+    {
+     "t": "4:47",
+     "seconds": 287,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates the full sequence from behind."
+    },
+    {
+     "t": "6:32",
+     "seconds": 392,
+     "segment": "full_demo",
+     "note": "The teacher performs the full dance with music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Galliard basic",
+     "counts": "1-2-3-4-and",
+     "description": "Four kicks followed by a tap."
+    },
+    {
+     "name": "Canter step",
+     "counts": "1-hold-2-3-1-2-3",
+     "description": "A forward and backward step sequence."
+    }
+   ],
+   "cues": [
+    "kick, kick, kick, kick, and",
+    "right, left, right, left, hold, tap",
+    "forward, close, forward, back, close, back"
+   ],
+   "teacher_style": "The teacher provides historical context for the dance before breaking down the steps. She uses clear, repetitive verbal cues and demonstrates the steps from multiple angles.",
+   "distinctive_method": "The teacher integrates historical storytelling with the dance instruction, framing the dance as a specific cultural activity.",
+   "what_works": [
+    "The teacher breaks the dance into two distinct, manageable steps.",
+    "The use of multiple camera angles helps with understanding the movement."
+   ],
+   "what_hinders": [
+    "The counting scheme is slightly inconsistent throughout the video."
+   ],
+   "evidence": [
+    {
+     "start_s": 326,
+     "end_s": 335,
+     "topic": "movement",
+     "observation": "The teacher performs four kicks with alternating feet, followed by a tap.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 343,
+     "end_s": 353,
+     "topic": "movement",
+     "observation": "The teacher performs the basic step from the side, showing the weight transfer.",
+     "viewpoint": "side",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 410,
+     "end_s": 423,
+     "topic": "movement",
+     "observation": "The teacher performs the canter step, moving forward and backward.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 452,
+     "end_s": 459,
+     "topic": "movement",
+     "observation": "The teacher performs the full sequence from behind.",
+     "viewpoint": "back",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -363,6 +493,6 @@
   "polished": false,
   "file": "episodes/galliard.json"
  },
- "fingerprint": "c802dc223d1e7dfc",
- "updated": "2026-12-17"
+ "fingerprint": "84b558983b6ff6e6",
+ "updated": "2026-12-18"
 }

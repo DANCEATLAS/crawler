@@ -2,7 +2,7 @@
  "slug": "papa-stour-sword-dance",
  "name": "Papa Stour Sword Dance",
  "pack_version": "e2",
- "built_at": "2026-12-17T19:25:49Z",
+ "built_at": "2026-12-18T18:52:57Z",
  "researched_at": "2026-11-11T17:55:13Z",
  "qc_score": 8.95,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Papa Stour Sword Dance. 18th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (oZsMjY4xo_0)",
      "Title card: Papa Stour Sword Dance · United Kingdom · 18th century to present"
     ],
     "music": "theme (30 s)"
@@ -104,7 +104,7 @@
     "duration_s": 75,
     "narration": [],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (oZsMjY4xo_0)",
      "Signature moves — MISSING",
      "Formation: Linked sword dance formation."
     ],
@@ -683,7 +683,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "oZsMjY4xo_0",
+   "checked_by_vision_model": true,
+   "title": "Papa Stour Sword Dance"
+  },
   "wardrobe": {
    "policy": "neutral dress: the sources do not describe the costume yet",
    "dress_the_narrator": false,
@@ -727,8 +731,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "383 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 383,
+  "source": "391 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 391,
   "counting": "count the Quadruple (Tripp); Duple, Quadruple, Triple (Dance Proper). bar out loud, then in pairs of bars",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -738,17 +742,17 @@
   ],
   "cues": [
    "1-2-3-4",
-   "1-2-3",
    "1-2-3-4-5-6-7-8",
+   "1-2-3",
    "1 2 3 4",
    "5-6-7-8",
-   "remate",
-   "step kick step kick",
    "hop back",
+   "remate",
+   "let's go",
+   "putar",
    "golpe",
    "1 2 3 4 5 6",
-   "let's go",
-   "putar"
+   "step kick step kick"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -766,7 +770,6 @@
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "posture, arms and hands",
   "the how-it-is-danced section",
@@ -783,6 +786,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "4579f494b12823c2f218bde85b8c7bcaf19d5ee94422129b530e5d738375b8bb",
- "hero_checked": null
+ "input_fingerprint": "87f9b6643946324fd4f44d9df62ea12ce7614f06b25ac81449394a84daa6d746",
+ "hero_checked": "pass"
 }

@@ -1,10 +1,10 @@
 {
  "slug": "jamaican-quadrille",
- "qc_at": "2026-11-02T14:49:08Z",
+ "qc_at": "2026-12-18T17:29:53Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
- "qc_score": 6.1,
+ "qc_score": 6.6,
  "gates": [
   {
    "gate": "has_name",
@@ -14,17 +14,17 @@
   {
    "gate": "tagline_len",
    "ok": true,
-   "detail": "69"
+   "detail": "91"
   },
   {
    "gate": "insight_len",
    "ok": true,
-   "detail": "151"
+   "detail": "147"
   },
   {
    "gate": "insight_concrete",
    "ok": true,
-   "detail": "In Jamaica, the imported European quadrille transformed into a traditional folk "
+   "detail": "In Jamaica, the imported European quadrille evolved into a traditional folk danc"
   },
   {
    "gate": "profile_len",
@@ -33,23 +33,23 @@
   },
   {
    "gate": "profile_long_len",
-   "ok": false,
-   "detail": "692"
+   "ok": true,
+   "detail": "1322"
   },
   {
    "gate": "sections_filled",
-   "ok": true,
-   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,occasions_and_meaning,regional_variants,lineage"
+   "ok": false,
+   "detail": "origins_and_history"
   },
   {
    "gate": "citations",
-   "ok": false,
-   "detail": "2/2 rate=1.0"
+   "ok": true,
+   "detail": "6/6 rate=1.0"
   },
   {
    "gate": "sources",
    "ok": true,
-   "detail": "4"
+   "detail": "6"
   },
   {
    "gate": "country",
@@ -84,39 +84,40 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=[]"
+   "detail": "sacred=False cues=[] read=None"
   }
  ],
  "judge": {
   "accuracy": 8,
-  "respect": 9,
-  "specificity": 3,
+  "respect": 10,
+  "specificity": 4,
   "teaching_value": 2,
   "is_a_dance": true,
   "factual_doubt": [
-   "While European iterations involved figures like Le Pantalon, L'été, La Poule, La Pastourelle, and the Finale, the specific nuances, costumes, and musical instrumentation unique to the Jamaican campstyle and ballroom variants remain largely unrecorded in the general sources."
+   "Unlike the standardized European versions which followed rigid five-part structures such as 'Le Pantalon' or 'L'été', the Jamaican tradition bifurcated into two distinct performance modes: ballroom and campstyle."
   ],
   "harm_or_disrespect": [],
   "duplicate_suspicion": null,
   "insight_ok": true,
   "album_doubt": [],
-  "overall": 5,
+  "adaptations_safe": true,
+  "overall": 6,
   "verdict": "review",
-  "notes": "The profile relies heavily on admissions that specific details are missing from sources, making it very thin on practical teaching value and specific content. Accuracy to the limited evidence is high, but specificity and teaching usefulness suffer."
+  "notes": "Profile is accurate based on evidence, but heavily lacks specificity and teaching value because much of the technical data is missing from the sources."
  },
- "judge_reused": true,
+ "judge_reused": false,
  "duplicate_of": null,
  "is_sacred": false,
+ "restriction": null,
  "reasons": [
-  "citations",
-  "profile_long_len",
-  "judge_score=6.1",
+  "sections_filled",
+  "judge_score=6.6",
   "doubts=1"
  ],
  "citation": {
-  "claims": 2,
-  "supported": 2,
+  "claims": 6,
+  "supported": 6,
   "rate": 1.0
  },
- "researched_at": "2026-10-29T02:42:12Z"
+ "researched_at": "2026-12-18T17:20:33Z"
 }

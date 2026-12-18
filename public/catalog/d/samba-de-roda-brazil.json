@@ -404,10 +404,123 @@
    }
   ],
   "via": {
-   "study_video": "performance"
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "6CPxhDgtsV0",
+   "url": "https://www.youtube.com/watch?v=6CPxhDgtsV0",
+   "title": "Samba de Roda - Passo a Passo",
+   "channel": "Circuito Dandô",
+   "analysed_on": "2026-12-18",
+   "level": "beginner",
+   "language": "Portuguese",
+   "parts": [
+    {
+     "t": "0:11",
+     "seconds": 11,
+     "segment": "intro",
+     "note": "The teachers introduce themselves and the topic through a skit."
+    },
+    {
+     "t": "0:55",
+     "seconds": 55,
+     "segment": "context",
+     "note": "The teachers explain the cultural origins and meaning of the roda de samba."
+    },
+    {
+     "t": "1:52",
+     "seconds": 112,
+     "segment": "breakdown",
+     "note": "The female teacher explains the components of the roda and the role of the dancers."
+    },
+    {
+     "t": "2:24",
+     "seconds": 144,
+     "segment": "breakdown",
+     "note": "The female teacher explains the difference between samba de roda and samba carioca."
+    },
+    {
+     "t": "3:21",
+     "seconds": 201,
+     "segment": "breakdown",
+     "note": "The female teacher demonstrates the umbigada invitation."
+    },
+    {
+     "t": "3:44",
+     "seconds": 224,
+     "segment": "music_practice",
+     "note": "The teachers perform the dance while singing a song."
+    }
+   ],
+   "steps": [
+    {
+     "name": "miudinho",
+     "description": "A step characterized by keeping feet close to the ground with hip oscillations."
+    },
+    {
+     "name": "umbigada",
+     "description": "A belly bump used as an invitation to enter the circle."
+    }
+   ],
+   "cues": [
+    "Samba de roda",
+    "Roda de samba",
+    "Passo miudinho",
+    "Umbigada"
+   ],
+   "images": [
+    "The roda is the place where the energy of the group concentrates.",
+    "The samba ferments in the middle of the roda."
+   ],
+   "teacher_style": "The teachers use a conversational, storytelling approach to introduce the cultural context of the dance. They alternate between casual dialogue and direct instruction to explain the significance and mechanics of the movements.",
+   "distinctive_method": "The teachers use a skit to introduce the dance, which is an unusual and engaging way to start a tutorial.",
+   "what_works": [
+    "The use of a skit makes the introduction engaging.",
+    "The teachers clearly explain the cultural context before demonstrating the steps."
+   ],
+   "what_hinders": [
+    "The lack of a structured breakdown of the steps makes it difficult to learn the technique.",
+    "The video focuses more on the cultural aspects than on teaching the dance steps."
+   ],
+   "evidence": [
+    {
+     "start_s": 152,
+     "end_s": 158,
+     "topic": "teaching",
+     "observation": "The female teacher stands in front of the male teacher and explains the concept of the roda.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 242,
+     "end_s": 247,
+     "topic": "movement",
+     "observation": "The female teacher demonstrates the miudinho step with small, quick foot movements.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 328,
+     "end_s": 333,
+     "topic": "movement",
+     "observation": "The female teacher demonstrates the umbigada by bumping her belly against the male teacher.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "w9ucBmUrboI",
@@ -458,6 +571,6 @@
   "polished": false,
   "file": "episodes/samba-de-roda-brazil.json"
  },
- "fingerprint": "637dc907c42534f3",
- "updated": "2026-12-17"
+ "fingerprint": "f01835d362fbe97f",
+ "updated": "2026-12-18"
 }

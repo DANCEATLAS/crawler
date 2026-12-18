@@ -1,8 +1,8 @@
 # Anyeint — episode pack
 
-*Status: draft · built 2026-12-17 · judge 9.55 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 9.55 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; posture, arms and hands; signature moves; two or more connections; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; signature moves; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A cultural historian or traditional Burmese performing artist.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Gentle Art of Burmese Comedy
 NARRATION: This is Anyeint. 20th century to present.
-ON SCREEN: Hero video, first 10 seconds (0CCXXbZVPzc)
+ON SCREEN: Hero video, first 10 seconds (5zgOfnlAeOw)
 ON SCREEN: Title card: Anyeint · Myanmar · 20th century to present
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ MUSIC: underscore
 NARRATION: The performance centers on the anyeint minthami, who performs solo and group dances to instrumental music.
 NARRATION: Comedians provide slapstick routines while the actress changes costumes.
 NARRATION: The dance is characterized by the minthami's interaction with the comedians, who provide improvised jokes and insults that the dancer must rebut.
-ON SCREEN: Hero video full screen, 30–45 s (0CCXXbZVPzc)
+ON SCREEN: Hero video full screen, 30–45 s (5zgOfnlAeOw)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Lead actress performs on stage with comedians who enter and exit during costume changes.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -281,7 +281,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Performers wear costumes identical to those seen in traditional Burmese marionette theater. Comedians typically wear checkered-patterned Taungshay-style longyi (sarongs) and loose coats, a style innovated by U Po Sein.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': '0CCXXbZVPzc', 'checked_by_vision_model': False, 'title': 'Monut Thuzar Anyeint performed by Zarganar and the group on Myanmar TV.'}
+Hero video: {'youtube_id': '5zgOfnlAeOw', 'checked_by_vision_model': True, 'title': 'အေဝတီသင်း  ဘိုမ  အငြိမ့်'}
 Images: 1 licensed — wimcp / Wikimedia Commons / CC BY 2.0 (CC BY 2.0)
 Footage: MISSING
 Motifs: Marionette-style costumes, Pattala xylophone, Checkered Taungshay-style longyi
@@ -291,9 +291,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 95 tutorial(s) of the ritual-sacred family studied · videos studied: 95
+Source: 96 tutorial(s) of the ritual-sacred family studied · videos studied: 96
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; deong-ttakki-deongtta-eolssu; satu dua tiga empat; uno dos; one two three; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; dhalangu thakadhi thakatha thikithathom; thakka dhimmi thakka jonnu; keep those shoulders down
+Cues: 1-2-3; 1-2-3-4; uno dos; deong-ttakki-deongtta-eolssu; one two three; satu dua tiga empat; patia; lua pati; le manu; turn to your right side; you have to smile; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2
 
 Sources (2): https://en.wikipedia.org/wiki/Anyeint; https://www.wikidata.org/wiki/Q4778246

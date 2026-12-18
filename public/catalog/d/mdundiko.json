@@ -30,6 +30,30 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Mdundiko",
   "wikidata_qid": "Q3853406",
   "unesco": false,
+  "hero_video_youtube_id": "F4hqHjaC4Gc",
+  "video_stack": [
+   {
+    "youtube_id": "F4hqHjaC4Gc",
+    "role": "hero",
+    "title": "Mdundiko Ngoma Ya Asili Sisimizi Kutoka Morogoro Tangeni",
+    "channel": "Rich MAUJANJA TV",
+    "hd": true
+   },
+   {
+    "youtube_id": "iZM3w8znZsY",
+    "role": "rendition",
+    "title": "Mdundiko",
+    "channel": "THE CULTURE YOUTH GROUP",
+    "hd": true
+   },
+   {
+    "youtube_id": "n6TeUM_GhbQ",
+    "role": "rendition",
+    "title": "MDUNDIKO NGOMA YA ASILI MABELE kutoka Mji kasoro Bahari",
+    "channel": "Rich MAUJANJA TV",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -50,7 +74,13 @@
    }
   ],
   "movie_ready": false,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-18T17:50:36Z",
+   "soft_fail": []
+  }
  },
  "profile": {
   "sections": {
@@ -216,7 +246,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
+  "have": 6,
   "of": 15,
   "missing": [
    {
@@ -248,10 +278,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    },
@@ -266,11 +292,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 11,
+  "gaps": 10,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/mdundiko.json"
  },
- "fingerprint": "08352be93fb2fc84",
- "updated": "2026-12-04"
+ "fingerprint": "e539cefdc94d35af",
+ "updated": "2026-12-18"
 }

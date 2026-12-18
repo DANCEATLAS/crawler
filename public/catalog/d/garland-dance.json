@@ -30,6 +30,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Garland_dance",
   "wikidata_qid": "Q5523445",
   "unesco": false,
+  "hero_video_youtube_id": "vQlL9VKUJXM",
+  "video_stack": [
+   {
+    "youtube_id": "vQlL9VKUJXM",
+    "role": "hero",
+    "title": "The Britannia Coconut Dancers, Garland Dance",
+    "channel": "It's Traditional",
+    "hd": false
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -56,6 +66,14 @@
   ],
   "movie_ready": false,
   "tradition_status": "historical",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-18T17:47:44Z",
+   "soft_fail": [
+    "hd"
+   ]
+  },
   "related_slugs": [
    "morris-dance",
    "maypole"
@@ -206,7 +224,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 6,
+  "have": 7,
   "of": 15,
   "missing": [
    {
@@ -238,10 +256,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
@@ -251,11 +265,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 12,
+  "gaps": 11,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/garland-dance.json"
  },
- "fingerprint": "057fbb7c224caebc",
- "updated": "2026-11-21"
+ "fingerprint": "50bd92b409d14617",
+ "updated": "2026-12-18"
 }

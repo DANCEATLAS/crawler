@@ -1,6 +1,6 @@
 # Samba de Roda — episode pack
 
-*Status: draft · built 2026-12-17 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm)
 
@@ -120,7 +120,7 @@ NARRATION: Step 1: Form a circle with other participants
 NARRATION: Step 2: Clap hands in a syncopated 2/4 rhythm
 NARRATION: Footwork from the sources: The 'miudinho' involves a subtle va-et-vient of the feet kept glued to the ground.
 NARRATION: Drill: Listen for the 'absent beat' in the 2/4 rhythm
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -191,7 +191,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Perform the umbigada to invite a new person into the center
 NARRATION: Drill: Keep feet flat and close together
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -265,7 +265,7 @@ NEEDS: tempo
 NARRATION: Step 1: Incorporate fluid hip swaying (requebrando)
 NARRATION: Step 2: Perform the umbigada to invite a new person into the center
 NARRATION: Drill: Practice the umbigada gesture with a partner
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -334,9 +334,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 383 tutorial(s) of the folk-circle family studied · videos studied: 383
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; remate; step kick step kick; hop back; golpe; 1 2 3 4 5 6; let's go; putar
+Demonstration: views used by most teachers: front; tempo progression: full
+Cues: samba de roda; roda de samba; passo miudinho; umbigada
 
 Sources (7): https://en.wikipedia.org/wiki/Samba_(Brazilian_dance); https://www.wikidata.org/wiki/Q9300201; https://pt.wikipedia.org/wiki/Samba_de_roda; https://es.wikipedia.org/wiki/Samba_de_roda; https://fr.wikipedia.org/wiki/Samba_de_roda; https://it.wikipedia.org/wiki/Samba_de_roda; https://ich.unesco.org/en/RL/00101

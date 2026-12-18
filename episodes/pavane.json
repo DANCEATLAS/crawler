@@ -2,7 +2,7 @@
  "slug": "pavane",
  "name": "Pavane",
  "pack_version": "e2",
- "built_at": "2026-12-17T19:25:49Z",
+ "built_at": "2026-12-18T18:52:57Z",
  "researched_at": "2026-12-14T01:45:23Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -798,15 +798,15 @@
   "cues": [
    "left up down",
    "right up down",
+   "simple links",
+   "simple rechts",
+   "double links",
    "left",
    "right",
    "close",
    "forward",
    "back",
-   "sideways",
-   "simple links",
-   "simple rechts",
-   "double links"
+   "sideways"
   ],
   "common_mistakes": [
    "putting your weight on the right foot too early"
@@ -821,6 +821,16 @@
     "name": "Simple step and double step",
     "counts": "left up down, right up down, left, right, left, right up dow",
     "description": "Basic simple and double steps moving forward and backward in a circle"
+   },
+   {
+    "name": "Simple step",
+    "counts": "sample links / sample rechts",
+    "description": "Single step to the side or forward."
+   },
+   {
+    "name": "Double step",
+    "counts": "double",
+    "description": "Double step sequence."
    },
    {
     "name": "sideways step",
@@ -841,16 +851,6 @@
     "name": "pavan bow",
     "counts": "various",
     "description": "Knee bend and eye gaze to the ground for ladies and men"
-   },
-   {
-    "name": "Simple step",
-    "counts": "sample links / sample rechts",
-    "description": "Single step to the side or forward."
-   },
-   {
-    "name": "Double step",
-    "counts": "double",
-    "description": "Double step sequence."
    }
   ]
  },
@@ -872,6 +872,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "150556fd5030511aa8dc7628845c512638647ea66c40886293f619e16fb9637c",
+ "input_fingerprint": "659fa943f5c32bf48ec799c89896b7e817d69540cfe9eeb6b91b233adf9662af",
  "hero_checked": "pass"
 }

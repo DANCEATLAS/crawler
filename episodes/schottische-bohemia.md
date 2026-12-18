@@ -1,6 +1,6 @@
 # Schottische — episode pack
 
-*Status: draft · built 2026-12-17 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
 
@@ -81,7 +81,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Side-close-side-hop to the left (leader)
 NARRATION: Side-close-side-hop to the right (leader)
-NARRATION: Count it: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count it: 5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -110,7 +110,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.
+NARRATION: Count: 5-6-7-8. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Dotted or steady eighth-note patterns with accented quarter-note bar endings.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,17 +122,17 @@ NARRATION: Step 1: Side-close-side-hop to the left (leader)
 NARRATION: Step 2: Side-close-side-hop to the right (leader)
 NARRATION: Footwork from the sources: Side-close-side step followed by a hop; four pivoting turning steps on alternating feet
 NARRATION: Drill: Practice lateral steps solo to binary count
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Four hopping pivot steps turning clockwise as a couple
 NARRATION: Drill: Add small hop on count 4
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -145,13 +145,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Over-hopping on hard surfaces; losing partner connection during tight rotations.
+NARRATION: Teachers of this dance warn against: pulling back too hard on the lady's arm
+NARRATION: Teachers of this dance warn against: crowding the dance floor
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform side-to-side steps while seated, tapping feet on counts 1-3 and lifting the knee slightly on count 4. · For children: Hop-along circle game where partners freeze on the fourth count.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform side-to-side steps while seated, tapping feet on counts 1-3 and lifting the knee slightly on count 4. · For children: Hop-along circle game where partners freeze on the fourth count. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 95 bpm
@@ -182,7 +184,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.
+NARRATION: Count: 5-6-7-8. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Dotted or steady eighth-note patterns with accented quarter-note bar endings.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -192,10 +194,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Side-close-side-hop to the left (leader)
 NARRATION: Step 2: Side-close-side-hop to the right (leader)
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Four hopping pivot steps turning clockwise as a couple
@@ -203,7 +205,7 @@ NARRATION: Chotis Madrileño pivot: Leader turns on his axis on a single tile wh
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -215,13 +217,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Over-hopping on hard surfaces; losing partner connection during tight rotations.
+NARRATION: Teachers of this dance warn against: pulling back too hard on the lady's arm
+NARRATION: Teachers of this dance warn against: crowding the dance floor
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform side-to-side steps while seated, tapping feet on counts 1-3 and lifting the knee slightly on count 4. · For children: Hop-along circle game where partners freeze on the fourth count.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform side-to-side steps while seated, tapping feet on counts 1-3 and lifting the knee slightly on count 4. · For children: Hop-along circle game where partners freeze on the fourth count. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples moving counterclockwise around a room or rotating on a spot
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 95 bpm
@@ -252,7 +256,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.
+NARRATION: Count: 5-6-7-8. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Dotted or steady eighth-note patterns with accented quarter-note bar endings.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -262,17 +266,17 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Side-close-side-hop to the right (leader)
 NARRATION: Step 2: Four hopping pivot steps turning clockwise as a couple
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Chotis Madrileño pivot: Leader turns on his axis on a single tile while the follower circles him.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -284,13 +288,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Over-hopping on hard surfaces; losing partner connection during tight rotations.
+NARRATION: Teachers of this dance warn against: pulling back too hard on the lady's arm
+NARRATION: Teachers of this dance warn against: crowding the dance floor
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform side-to-side steps while seated, tapping feet on counts 1-3 and lifting the knee slightly on count 4. · For children: Hop-along circle game where partners freeze on the fourth count.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform side-to-side steps while seated, tapping feet on counts 1-3 and lifting the knee slightly on count 4. · For children: Hop-along circle game where partners freeze on the fourth count. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples moving counterclockwise around a room or rotating on a spot
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 95 bpm
@@ -329,9 +335,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 48 tutorial(s) of the ballroom-partner family studied · videos studied: 48
-Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: side close side; slow slow quick quick; 1 2 3; side step; side; 1-2-3; side together side; triple step; heel heel ball ball flat; side together; gentlemen left lady right; step point step point
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 5-6-7-8
+Demonstration: views used by most teachers: front; tempo progression: slow
+Cues: left behind left touch; right left right touch; walk two three scuff; step scuff step scuff; back two three scuff; rock touch
+Common mistakes the studied teachers name: pulling back too hard on the lady's arm; crowding the dance floor
 
 Sources (8): https://en.wikipedia.org/wiki/Schottische; https://www.wikidata.org/wiki/Q329385; https://es.wikipedia.org/wiki/Chotis; https://fr.wikipedia.org/wiki/Scottish; https://pt.wikipedia.org/wiki/Chotiça; https://de.wikipedia.org/wiki/Schottisch_(Tanz); https://archive.org/details/concertinahowtop00devi; https://archive.org/details/winnerstunesofwo00winn

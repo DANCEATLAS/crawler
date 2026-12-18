@@ -1,6 +1,6 @@
 # Bharatanatyam — episode pack
 
-*Status: withheld-chapters · built 2026-12-17 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-18 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; two or more connections
 
@@ -111,8 +111,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: dhalangu-thakadhi-thakatha-thikithathom-thakka-dhimmi-thakka
+Counting: ta-ka-di-mi-ta-ka-ja-nu
 Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 2
-Cues: dhalangu thakadhi thakatha thikithathom; thakka dhimmi thakka jonnu; ta-ka-di-mi-ta-ka-ja-nu; flag; scissors; peacock; half moon; fist; heroism; snake's head; lotus bud
+Cues: flag; scissors; peacock; half moon; fist; heroism; snake's head; lotus bud; ta-ka-di-mi-ta-ka-ja-nu; dhalangu thakadhi thakatha thikithathom; thakka dhimmi thakka jonnu
 
 Sources (6): https://en.wikipedia.org/wiki/Bharatanatyam; https://www.wikidata.org/wiki/Q334156; https://es.wikipedia.org/wiki/Bharatanatyam; https://fr.wikipedia.org/wiki/Bharata_natyam; https://pt.wikipedia.org/wiki/Bharatanatyam; https://de.wikipedia.org/wiki/Bharatanatyam

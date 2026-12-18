@@ -1,0 +1,914 @@
+{
+ "slug": "dragon-dance-china",
+ "name": "Dragon Dance",
+ "pack_version": "e2",
+ "built_at": "2026-12-18T18:52:56Z",
+ "researched_at": "2026-12-18T16:58:25Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An energetic team captain emphasizing unity, precise timing, and athletic coordination.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Dragon Dance",
+   "Wu long",
+   "Long dance",
+   "Loong dance",
+   "Liang liong"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Dragon Dance",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Awakening the Serpentine Spirit",
+     "This is Dragon Dance. Han dynasty roots; modern forms developed later."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (Ep6FJmh3jJ4)",
+     "Title card: Dragon Dance · China · Han dynasty roots; modern forms developed later"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The dragon dance traces its roots to ancient China, where early forms were documented during the Han dynasty.",
+     "Ancient texts such as Dong Zhongshu's Luxuriant Dew of the Spring and Autumn Annals describe rain rituals performed during droughts using clay figures of dragons, where adults or children danced to appeal for rain, as the dragon Yinglong and Shenlong were associated with controlling wind and water."
+    ],
+    "on_screen": [
+     "Map: China · East Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The dragon dance is performed during major festive celebrations, most notably Chinese New Year and the Lantern Festival, as well as business openings and auspicious gatherings.",
+     "In traditional belief, the Chinese dragon represents power, dignity, wisdom, fertility, and good fortune.",
+     "Bringing a dragon puppet to life and parading it through a community is believed to drive away evil spirits and usher in good luck and prosperity.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Go Jetters Series 3 25. Chinese New Year Dragon Dance Drama m000dw9c signed (https://archive.org/details/Go_Jetters_Series_3_-_25._Chinese_New_Year_Dragon_Dance_Drama_m000dw9c_signed)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "A team of experienced dancers manipulates the long body of the dragon using poles attached at regular intervals.",
+     "The primary spatial movement is a continuous wave-like pattern achieved by swinging each body section in tight succession.",
+     "The team simulates the undulating and sinuous movement of a river spirit, following the path of a performer who leads the front with a pole holding a spherical object known as the pearl of wisdom.",
+     "Watch for Dragon Chasing the Pearl, Cloud Cave, Whirlpool."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (Ep6FJmh3jJ4)",
+     "Captions name each signature move as it appears",
+     "Formation: Serpentine single file following a lead pearl, traveling in straight lines, loops, spirals, and circles"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The movement of the dragon is driven entirely by live percussion ensemble music.",
+     "The rhythm set consists of a central drum accompanied by loud gongs and cymbals.",
+     "Listen for the drum, gong, cymbals.",
+     "A boisterous percussion ensemble driven by a central drum that signals movement changes, accompanied by bright, resonant gongs and clashing cymbals to drive festive public parades."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Continuous driving percussive rhythm matching head undulations and pattern cues"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The dragon puppet consists of an ornamental head, a segmented serpentine body formed of hoops attached to poles, and a tail section.",
+     "Traditionally built from wood, bamboo hoops, and fabric, contemporary dragons utilize lightweight materials such as aluminium, plastic tubing, and synthetic cloth.",
+     "The recommended standard body spans 34 metres across nine major sections and 81 rings, though lengths range from 2 metres for small displays up to 50 to 70 metres for large ceremonial parades."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "More than 700 distinct regional forms of the dragon dance exist across China."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore",
+    "needs": [
+     "notable_figures",
+     "lineage"
+    ]
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Dragon Dance is sibling of Lion Dance: Frequently performed alongside the dragon dance during festive Chinese New Year celebrations."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Grasp pole firmly at chest height with both hands",
+     "Swing pole left and right in rhythmic coordination with adjacent team members",
+     "Count it: .",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how teams of dancers bring massive dragon puppets to life through synchronized wave mechanics and dynamic percussive rhythms.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master synchronized single-pole wave timing in a 3-person line",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master synchronized single-pole wave timing in a 3-person line.",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic team captain emphasizing unity, precise timing, and athletic coordination."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, active athletic stance maintaining pole height control",
+      "Two-handed grip on control poles, swinging in succession to produce continuous waves",
+      "Dynamic side-to-side torso swinging aligned with pole section movements"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Continuous driving percussive rhythm matching head undulations and pattern cues.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Grasp pole firmly at chest height with both hands",
+      "Step 2: Swing pole left and right in rhythmic coordination with adjacent team members",
+      "Footwork from the sources: Running, leaping, and coordinated stepping to maneuver pole formations",
+      "Drill: Practice rhythmic side-to-side pole swinging matching a simple drum tempo"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Follow lead pearl performer along an undulating path while maintaining uniform distance",
+      "Step 4: Execute synchronized leaps over lower body sections during spiral movements",
+      "Drill: Stagger swing timing by one beat per person to form a continuous wave"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Walk forward in single file while maintaining consistent wave height"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid out-of-sync pole movements that break the smooth wave pattern or cause pole tangling."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Performers hold individual handheld ribbons or mini-poles, moving hands side-to-side in a coordinated seated wave rhythm. · For children: A game where children hold a long lightweight fabric banner with poles, taking turns as the 'pearl leader' leading the group through obstacle paths."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Performers hold individual handheld ribbons or mini-poles, moving hands side-to-side in a coordinated seated wave rhythm.",
+      "For children: A game where children hold a long lightweight fabric banner with poles, taking turns as the 'pearl leader' leading the group through obstacle paths."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master synchronized single-pole wave timing in a 3-person line.",
+      "The dragon dance is performed during major festive celebrations, most notably Chinese New Year and the Lantern Festival, as well as business openings and auspicious gatherings.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute turning and coiling formations as a team",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute turning and coiling formations as a team.",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic team captain emphasizing unity, precise timing, and athletic coordination."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, active athletic stance maintaining pole height control",
+      "Two-handed grip on control poles, swinging in succession to produce continuous waves",
+      "Dynamic side-to-side torso swinging aligned with pole section movements"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Continuous driving percussive rhythm matching head undulations and pattern cues.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Grasp pole firmly at chest height with both hands",
+      "Step 2: Swing pole left and right in rhythmic coordination with adjacent team members",
+      "Drill: Follow a lead pearl carrier in circular S-curve pathways"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Follow lead pearl performer along an undulating path while maintaining uniform distance",
+      "Step 4: Execute synchronized leaps over lower body sections during spiral movements",
+      "Dragon Chasing the Pearl: The lead dragon head follows the motion of a spherical pearl object held on a pole.",
+      "Cloud Cave: A choreographed pattern forming circular and looping pathways.",
+      "Drill: Practice tightening into a spiral Whirlpool formation without dropping pole height"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid out-of-sync pole movements that break the smooth wave pattern or cause pole tangling."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Performers hold individual handheld ribbons or mini-poles, moving hands side-to-side in a coordinated seated wave rhythm. · For children: A game where children hold a long lightweight fabric banner with poles, taking turns as the 'pearl leader' leading the group through obstacle paths."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Performers hold individual handheld ribbons or mini-poles, moving hands side-to-side in a coordinated seated wave rhythm.",
+      "For children: A game where children hold a long lightweight fabric banner with poles, taking turns as the 'pearl leader' leading the group through obstacle paths."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Serpentine single file following a lead pearl, traveling in straight lines, loops, spirals, and circles"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute turning and coiling formations as a team.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Perform jumping section-crossovers and elevated maneuvers",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Perform jumping section-crossovers and elevated maneuvers.",
+      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic team captain emphasizing unity, precise timing, and athletic coordination."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, active athletic stance maintaining pole height control",
+      "Two-handed grip on control poles, swinging in succession to produce continuous waves",
+      "Dynamic side-to-side torso swinging aligned with pole section movements"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Continuous driving percussive rhythm matching head undulations and pattern cues.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Follow lead pearl performer along an undulating path while maintaining uniform distance",
+      "Step 2: Execute synchronized leaps over lower body sections during spiral movements",
+      "Drill: Time low section dips with adjacent dancers jumping over body poles"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Whirlpool: A spiral maneuver where the dragon body twists inward on itself.",
+      "Dragon Encircling the Pillar: A coiled vertical or central formation wrapping around a point.",
+      "Drill: Practice rapid corkscrew rotation tricks while maintaining full dragon speed"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid out-of-sync pole movements that break the smooth wave pattern or cause pole tangling."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Performers hold individual handheld ribbons or mini-poles, moving hands side-to-side in a coordinated seated wave rhythm. · For children: A game where children hold a long lightweight fabric banner with poles, taking turns as the 'pearl leader' leading the group through obstacle paths."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Performers hold individual handheld ribbons or mini-poles, moving hands side-to-side in a coordinated seated wave rhythm.",
+      "For children: A game where children hold a long lightweight fabric banner with poles, taking turns as the 'pearl leader' leading the group through obstacle paths."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Serpentine single file following a lead pearl, traveling in straight lines, loops, spirals, and circles"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Perform jumping section-crossovers and elevated maneuvers.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Continuous driving percussive rhythm matching head undulations and pattern cues",
+  "instruments": [
+   "drum",
+   "gong",
+   "cymbals"
+  ],
+  "vocal_style": null,
+  "musical_form": null,
+  "mood": [
+   "festive",
+   "energetic",
+   "joyous",
+   "auspicious"
+  ],
+  "sound_description": "A boisterous percussion ensemble driven by a central drum that signals movement changes, accompanied by bright, resonant gongs and clashing cymbals to drive festive public parades.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Dragon Dance (China). Rhythm pattern: Continuous driving percussive rhythm matching head undulations and pattern cues. Instruments: drum, gong, cymbals. Mood: festive, energetic, joyous, auspicious. It should sound like this: A boisterous percussion ensemble driven by a central drum that signals movement changes, accompanied by bright, resonant gongs and clashing cymbals to drive festive public parades. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "Ep6FJmh3jJ4",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "The dragon puppet consists of an ornamental head, a segmented serpentine body formed of hoops attached to poles, and a tail section. Traditionally built from wood, bamboo hoops, and fabric, contemporary dragons utilize lightweight materials such as aluminium, plastic tubing, and synthetic cloth. The recommended standard body spans 34 metres across nine major sections and 81 rings, though lengths range from 2 metres for small displays up to 50 to 70 metres for large ceremonial parades. Ultra-paint is applied to touch up dragon fabrics prior to performances. Dragon colors hold specific symbolic meanings: green symbolizes a bountiful harvest, yellow represents the solemn empire, gold and silver signify prosperity, and red expresses excitement and good fortune. Scales and tails feature glittery or metallic finishes to create a celebratory atmosphere. In modern competition contexts, dragons painted with luminous paints that fluoresce under black light are also used. Displays take place outdoors in open fields, city streets, temple courtyards, or competition arenas.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AChu%E1%BB%99t_r%C6%B0%E1%BB%9Bc_%C4%91%C3%A8n.JPG",
+    "https://commons.wikimedia.org/wiki/File%3AChinese_draak.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AFire_Dragon_dance.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Chu%E1%BB%99t_r%C6%B0%E1%BB%9Bc_%C4%91%C3%A8n.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Chu%E1%BB%99t_r%C6%B0%E1%BB%9Bc_%C4%91%C3%A8n.JPG/1280px-Chu%E1%BB%99t_r%C6%B0%E1%BB%9Bc_%C4%91%C3%A8n.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChu%E1%BB%99t_r%C6%B0%E1%BB%9Bc_%C4%91%C3%A8n.JPG",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Chinese_draak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Chinese_draak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Caseman / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChinese_draak.jpg",
+    "description": "Chinese dragon in a dragon-dance in Apeldoorn."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Fire_Dragon_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/74/Fire_Dragon_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "山脉 / Wikimedia Commons / CC BY 2.5 cn",
+    "license": "CC BY 2.5 cn",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFire_Dragon_dance.jpg",
+    "description": "Fire dragon dance for Chinese New Year 2003 at Midnight."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Chinese_dragon%2C_Seattle%2C_c._1909.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Chinese_dragon%2C_Seattle%2C_c._1909.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChinese_dragon%2C_Seattle%2C_c._1909.jpg",
+    "description": "Parade perhaps in celebration of China Day for the Alaska-Yukon-Pacific Exposition.\nPH Coll 792.SD12\nSubjects (LCSH):\nParades--Washington (State)--Seattle\nHotel Shirley--Washington (State)--Seattle\nFifth Avenue (Seattle, Wash.)\nCentral business districts--Washington (State)--Seattle\nDigital Collection:\nAlaska-Yukon-Pacific Exposition Collection\nhttp://content.lib.washington.edu/aypweb/index.html\nI"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/2010-10-09_%E5%8D%97%E7%91%A4%E5%AE%AE_%E5%BD%B0%E5%8C%96%E7%B8%A3%E4%B8%AD%E6%AD%A3%E5%9C%8B%E5%B0%8F%E8%88%9E%E9%BE%8D%E9%9A%8A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/2010-10-09_%E5%8D%97%E7%91%A4%E5%AE%AE_%E5%BD%B0%E5%8C%96%E7%B8%A3%E4%B8%AD%E6%AD%A3%E5%9C%8B%E5%B0%8F%E8%88%9E%E9%BE%8D%E9%9A%8A.jpg/1280px-2010-10-09_%E5%8D%97%E7%91%A4%E5%AE%AE_%E5%BD%B0%E5%8C%96%E7%B8%A3%E4%B8%AD%E6%AD%A3%E5%9C%8B%E5%B0%8F%E8%88%9E%E9%BE%8D%E9%9A%8A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "蔡滄龍 / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A2010-10-09_%E5%8D%97%E7%91%A4%E5%AE%AE_%E5%BD%B0%E5%8C%96%E7%B8%A3%E4%B8%AD%E6%AD%A3%E5%9C%8B%E5%B0%8F%E8%88%9E%E9%BE%8D%E9%9A%8A.jpg",
+    "description": "​彰化縣彰化市南瑤宮前，彰化縣二林鎮中正國民小學舞龍隊。"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Senso-ji_Kinryu-no-mai_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Senso-ji_Kinryu-no-mai_02.jpg/1280px-Senso-ji_Kinryu-no-mai_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Tak1701d / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASenso-ji_Kinryu-no-mai_02.jpg",
+    "description": "Kinryū no mai (Golden dragon dance) of Sensō-ji"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Dragon_dance_celebrating_Tet_and_the_12th_Communist_Party_congress.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Dragon_dance_celebrating_Tet_and_the_12th_Communist_Party_congress.jpg/1280px-Dragon_dance_celebrating_Tet_and_the_12th_Communist_Party_congress.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Vuong Tri Binh / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADragon_dance_celebrating_Tet_and_the_12th_Communist_Party_congress.jpg",
+    "description": "Dragon dance celebrating Tet and the 12th Communist Party congress."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Chinese_New_Year_celebrations_in_Melbourne%27s_Chinatown.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Chinese_New_Year_celebrations_in_Melbourne%27s_Chinatown.jpg/1280px-Chinese_New_Year_celebrations_in_Melbourne%27s_Chinatown.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Alpha / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChinese_New_Year_celebrations_in_Melbourne%27s_Chinatown.jpg",
+    "description": "\"Dragon Parade (throughout the China Town Precinct)\nThe famous Dai Loong Dragon (“Big Dragon”) will be awakened from its home at the Chinese Museum in Cohen Place before making its way through the streets, visiting restaurants spreading great luck and fortune\""
+   }
+  ],
+  "footage": [
+   {
+    "title": "Go Jetters Series 3 25. Chinese New Year Dragon Dance Drama m000dw9c signed",
+    "url": "https://archive.org/details/Go_Jetters_Series_3_-_25._Chinese_New_Year_Dragon_Dance_Drama_m000dw9c_signed",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Dragon Dance Chinese New Year @ GlobalCAFE",
+    "url": "https://archive.org/details/Globalcafe-DragonDanceChineseNewYearGlobalCAFE528",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Glistening dragon scales illuminated by daylight or black light",
+   "Dynamic wave curves flowing down a 34-meter fabric body",
+   "A spherical pearl leading the giant open-mouthed dragon head",
+   "Swirling clouds of smoke or pyrotechnic effects from the head frame"
+  ],
+  "costume_notes": "The dragon puppet consists of an ornamental head, a segmented serpentine body formed of hoops attached to poles, and a tail section. Traditionally built from wood, bamboo hoops, and fabric, contemporary dragons utilize lightweight materials such as aluminium, plastic tubing, and synthetic cloth. The recommended standard body spans 34 metres across nine major sections and 81 rings, though lengths range from 2 metres for small displays up to 50 to 70 metres for large ceremonial parades. Ultra-paint is applied to touch up dragon fabrics prior to performances. Dragon colors hold specific symbolic meanings: green symbolizes a bountiful harvest, yellow represents the solemn empire, gold and silver signify prosperity, and red expresses excitement and good fortune. Scales and tails feature glittery or metallic finishes to create a celebratory atmosphere. In modern competition contexts, dragons painted with luminous paints that fluoresce under black light are also used. Displays take place outdoors in open fields, city streets, temple courtyards, or competition arenas.",
+  "setting_notes": "The dragon dance is performed during major festive celebrations, most notably Chinese New Year and the Lantern Festival, as well as business openings and auspicious gatherings. In traditional belief, the Chinese dragon represents power, dignity, wisdom, fertility, and good fortune. Bringing a dragon puppet to life and parading it through a community is believed to drive away evil spirits and usher in good luck and prosperity. Cultural tradition holds that the length of the dragon is directly tied to the amount of luck brought to the community; consequently, longer dragons are created for major civic events. Historically associated with imperial authority, the dragon dance also serves as an emblem of cultural identity, with Chinese communities worldwide referring to themselves as \"Descendants of the Dragon\".",
+  "map": {
+   "country": "China",
+   "region": "East Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "391 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 391,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "hop back",
+   "remate",
+   "let's go",
+   "putar",
+   "golpe",
+   "1 2 3 4 5 6",
+   "step kick step kick"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "notable figures",
+  "lineage",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Dragon_dance",
+  "https://www.wikidata.org/wiki/Q636304",
+  "https://es.wikipedia.org/wiki/Danza_del_dragón",
+  "https://fr.wikipedia.org/wiki/Danse_du_dragon",
+  "https://pt.wikipedia.org/wiki/Dança_do_dragão",
+  "https://de.wikipedia.org/wiki/Drachentanz"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "4631d248f1382d6946aed392304ad4e378bbef7e66cfc521b455607010eff79d",
+ "hero_checked": "pass"
+}

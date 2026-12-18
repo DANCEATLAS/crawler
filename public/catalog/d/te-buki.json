@@ -40,13 +40,34 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Music_of_Kiribati",
   "wikidata_qid": "Q6942139",
   "unesco": false,
-  "hero_video_youtube_id": "0ENOTPX-Btk",
+  "hero_video_youtube_id": "TEnrWt0opZU",
   "video_stack": [
    {
-    "youtube_id": "0ENOTPX-Btk",
+    "youtube_id": "TEnrWt0opZU",
     "role": "hero",
-    "title": "बुकी फूल Herbe Chha-Buki Fula oldgurungmoviesong",
-    "channel": "Pranil Ghale",
+    "title": "Traditional dance te buki",
+    "channel": "Tebwaara Boota",
+    "hd": true
+   },
+   {
+    "youtube_id": "d6QxiglZccM",
+    "role": "rendition",
+    "title": "Kiribati KWAI (Waikato) te buki NEW ZEALAND",
+    "channel": "Rosalie Lameses",
+    "hd": true
+   },
+   {
+    "youtube_id": "UxuzzmLYGLs",
+    "role": "rendition",
+    "title": "LAUTOKA TE BUKI AO TE BINO",
+    "channel": "Wirintekai Tekena Tiroa",
+    "hd": true
+   },
+   {
+    "youtube_id": "jdWZwWc2SaE",
+    "role": "rendition",
+    "title": "Part 2 kabotikiraoi 2023 Kiribati te buki dancing",
+    "channel": "Tiaon Arobati",
     "hd": false
    }
   ],
@@ -80,14 +101,11 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_small",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-15T18:00:26Z",
-   "soft_fail": [
-    "hd",
-    "camera_ok"
-   ]
+   "verdict": "pass",
+   "checked_at": "2026-12-18T17:43:01Z",
+   "soft_fail": []
   },
   "related_slugs": [
    "te-kaimatoa"
@@ -246,7 +264,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
+  "have": 6,
   "of": 15,
   "missing": [
    {
@@ -282,10 +300,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
@@ -295,11 +309,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 12,
+  "gaps": 11,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/te-buki.json"
  },
- "fingerprint": "db561797372457ed",
- "updated": "2026-11-24"
+ "fingerprint": "2bb1f2c5c672e1ac",
+ "updated": "2026-12-18"
 }

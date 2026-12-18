@@ -1,0 +1,179 @@
+{
+ "slug": "allemande",
+ "version": 4,
+ "fingerprint": "fbe1d5d622c4b602",
+ "asked_at": "2026-12-18T19:10:32Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Allemande",
+   "kind": "encyclopedia",
+   "chars": 3849
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Allemande",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Alemanda",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Allemande_(danse)",
+   "kind": "encyclopedia",
+   "chars": 5389
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Allemanda",
+   "kind": "encyclopedia",
+   "chars": 4271
+  },
+  {
+   "url": "https://archive.org/details/choixdelivresan00olscgoog",
+   "kind": "book",
+   "chars": 3870
+  },
+  {
+   "url": "https://archive.org/details/danceman219",
+   "kind": "book",
+   "chars": 4374
+  },
+  {
+   "url": "https://archive.org/details/pianofortealbumc02bohm",
+   "kind": "book",
+   "chars": 968
+  },
+  {
+   "url": "https://doi.org/10.58335/football-s.944",
+   "kind": "study",
+   "chars": 918,
+   "index": "doaj",
+   "title": "Les terrains du « football du dimanche » : le stade René Corbelle à Bully-les-Mines (Pas-de-Calais)"
+  },
+  {
+   "url": "https://ujm.hal.science/ujm-00598909v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal",
+   "title": "Prométhée est-il un héros dansant ?"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED482841",
+   "kind": "study",
+   "chars": 848,
+   "index": "eric",
+   "title": "How To Dance through Time. Volume IV: The Elegance of Baroque Social Dance. [Videotape]."
+  },
+  {
+   "url": "https://doi.org/10.54563/mosaique.1389",
+   "kind": "study",
+   "chars": 947,
+   "index": "doaj",
+   "title": "Travail et reconnaissance dans la Phénoménologie de l’esprit de Hegel. Retour sur un épisode de philosophie sociale allemande"
+  },
+  {
+   "url": "https://shs.hal.science/halshs-02959204v1",
+   "kind": "study",
+   "chars": 1078,
+   "index": "hal",
+   "title": "La danse dans l'espace germanique"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "An allemande is a Renaissance and Baroque dance and a common instrumental style in Baroque music.",
+   "stands_on": "https://en.wikipedia.org/wiki/Allemande",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The allemande originated in the 16th century as a duple metre dance with a characteristic double-knocking upbeat.",
+   "stands_on": "https://en.wikipedia.org/wiki/Allemande",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In an allemande, couples hold one forearm and turn around each other to the left or right.",
+   "stands_on": "https://en.wikipedia.org/wiki/Allemande",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "A later triple-time allemande variant survives in Germany and Switzerland as a social dance related to the waltz.",
+   "stands_on": "https://en.wikipedia.org/wiki/Allemande",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Thoinot Arbeau described the allemande in 1588 as a slow processional dance in quadruple time with a lighter third section.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Allemande_(danse)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "L'allemanda è una popolare danza di coppia rinascimentale e barocca d'origine tedesca.",
+   "stands_on": "https://it.wikipedia.org/wiki/Allemanda",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 4,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 2,
+  "reached_the_second_reader": 3,
+  "same": 0,
+  "otherwise": 0,
+  "part": 1,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": "the false one",
+   "source": "https://archive.org/details/danceman219",
+   "quote": "En 1588-1589, Thoinot Arbeau la décrit comme une danse lente de cortège à 4 temps, composée de trois parties musicales, dont la troisième est plus légère et plus sautillante.",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 4,
+   "source": "https://archive.org/details/danceman219",
+   "quote": "En 1588-1589, Thoinot Arbeau la décrit comme une danse lente de cortège à 4 temps, composée de trois parties musicales, dont la troisième est plus légère et plus sautillante.",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 2,
+   "source": "https://it.wikipedia.org/wiki/Allemanda",
+   "quote": "Il ballo ha stile processionale e la coreografia che ne offre l'Orchésographie prevede che le coppie di ballerini procedano in fila da un capo all'altro della sala, ruotando infine intorno al partner per invertire la fila e tornare così al ",
+   "why": "no"
+  },
+  {
+   "statement": 5,
+   "source": "https://es.wikipedia.org/wiki/Alemanda",
+   "quote": "El origen de esta danza es alemán aunque se exprese con el término francés allemande.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 9,
+  "hal": 6,
+  "eric": 1
+ }
+}

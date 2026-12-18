@@ -2,7 +2,7 @@
  "slug": "stepping",
  "version": 4,
  "fingerprint": "774c98faab2a4533",
- "asked_at": "2026-12-17T19:40:14Z",
+ "asked_at": "2026-12-18T19:01:56Z",
  "human_verified": false,
  "read_against": [
   {
@@ -59,20 +59,107 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "Stepping is a percussive dance form in African American culture where the performer's body is used as an instrument.",
+   "stands_on": "https://en.wikipedia.org/wiki/Stepping_(African-American)",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Stepping_(danse)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le step, step-dancing ou stepping (un type de claquettes) est une forme de danse percussive dans la culture afro-américaine. Le corps entier du participant est utilisé comme instrument pour produire des rythmes et des sons complexes à travers un mélange de pas, de paroles et de applaudissements."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Stepping acquired its percussive style after lawmakers banned slave drumming following the 1739 Stono Rebellion.",
+   "stands_on": "https://en.wikipedia.org/wiki/Stepping_(African-American)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The first official national Greek Show was held at Howard University in 1976.",
+   "stands_on": "https://en.wikipedia.org/wiki/Stepping_(African-American)",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Stepping_(danse)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La première exposition grecque officielle a eu lieu à l'Université Howard en 1976."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The first nationally syndicated stepping contest S.T.O.M.P. aired in 1992.",
+   "stands_on": "https://en.wikipedia.org/wiki/Stepping_(African-American)",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Stepping_(danse)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le premier concours de stepping diffusé à l'échelle nationale, STOMP, diffusé en 1992, a été créé par Frank Mercardo Valdes, produit par le World African Network et Vic Bulluck et chorégraphié par Vernon Jackson et Jimmy Hamilton de la fraternité Alpha Phi Alpha, chapitre Pi Kappa."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Remo System created under Art of Stepping teaches step dance through a written language recognized by the copyright office.",
+   "stands_on": "https://en.wikipedia.org/wiki/Stepping_(African-American)",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Stepping_(danse)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "le bureau des droits d'auteur dispose d'un langage officiel du stepping appelé : Système Remo, créé sous la compagnie Art of Stepping qui enseigne le step-dancing à travers un langage écrit."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Stepping is currently practiced by groups today on college campuses, schools, churches, and international competitions.",
+   "stands_on": "https://en.wikipedia.org/wiki/Stepping_(African-American)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
   "offered": 6,
   "names_nothing": 0,
   "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 4,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "one_reading",
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Stepping_(danse)",
+   "quote": "Le stepping acquiert son style percussif distinctif après la rébellion de Stono de 1739 en Caroline du Sud.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://fr.wikipedia.org/wiki/Stepping_(danse)",
+   "quote": "Le stepping est également pratiqué par les écoles, les églises, les équipes de pom-pom girls et les équipes d'exercices.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

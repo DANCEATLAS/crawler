@@ -2,7 +2,7 @@
  "slug": "chicago-stepping",
  "name": "Chicago stepping",
  "pack_version": "e2",
- "built_at": "2026-12-16T22:32:05Z",
+ "built_at": "2026-12-18T18:52:56Z",
  "researched_at": "2026-12-02T07:40:55Z",
  "qc_score": 9.55,
  "status": "draft",
@@ -319,8 +319,8 @@
      "duration_s": 60,
      "narration": [
       "Teachers of this dance warn against: thinking the dance is complicated",
-      "Teachers of this dance warn against: stepping on the wrong foot",
-      "Teachers of this dance warn against: not turning at the right count"
+      "Teachers of this dance warn against: not keeping the rhythm",
+      "Teachers of this dance warn against: not staying in the correct position"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -462,8 +462,8 @@
      "duration_s": 60,
      "narration": [
       "Teachers of this dance warn against: thinking the dance is complicated",
-      "Teachers of this dance warn against: stepping on the wrong foot",
-      "Teachers of this dance warn against: not turning at the right count"
+      "Teachers of this dance warn against: not keeping the rhythm",
+      "Teachers of this dance warn against: not staying in the correct position"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -606,8 +606,8 @@
      "duration_s": 60,
      "narration": [
       "Teachers of this dance warn against: thinking the dance is complicated",
-      "Teachers of this dance warn against: stepping on the wrong foot",
-      "Teachers of this dance warn against: not turning at the right count"
+      "Teachers of this dance warn against: not keeping the rhythm",
+      "Teachers of this dance warn against: not staying in the correct position"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -766,19 +766,19 @@
    "right foot is 2",
    "pause",
    "left right left",
-   "1-2-3 4-5-6 7-8",
-   "cross step",
-   "boomerang right here",
    "left foot all the time",
    "left right left right left right",
-   "remember there's a pause"
+   "remember there's a pause",
+   "1-2-3 4-5-6 7-8",
+   "cross step",
+   "boomerang right here"
   ],
   "common_mistakes": [
    "thinking the dance is complicated",
-   "stepping on the wrong foot",
-   "not turning at the right count",
    "not keeping the rhythm",
-   "not staying in the correct position"
+   "not staying in the correct position",
+   "stepping on the wrong foot",
+   "not turning at the right count"
   ],
   "segment_order": [
    "intro",
@@ -796,16 +796,6 @@
     "name": "Basic #2 (Front)",
     "counts": "1-8",
     "description": "The second basic move focusing on front-and-back spatial patterns."
-   },
-   {
-    "name": "Cross step",
-    "counts": "1-2-3 4-5-6 7-8",
-    "description": "Basic stepping pattern crossing feet on the count"
-   },
-   {
-    "name": "Boomerang",
-    "counts": "1-2-3 4-5-6 7-8",
-    "description": "Turning partner movement ending in closed position"
    },
    {
     "name": "First basic step",
@@ -826,6 +816,16 @@
     "name": "Fake step",
     "counts": "1-2-3-4-5-6-7-8",
     "description": "A step involving a left foot step back."
+   },
+   {
+    "name": "Cross step",
+    "counts": "1-2-3 4-5-6 7-8",
+    "description": "Basic stepping pattern crossing feet on the count"
+   },
+   {
+    "name": "Boomerang",
+    "counts": "1-2-3 4-5-6 7-8",
+    "description": "Turning partner movement ending in closed position"
    }
   ]
  },
@@ -845,6 +845,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "06235adc55c495a9382a34b247cfc546b95ef07fc494adb49ad1e4856c693ecb",
+ "input_fingerprint": "1bf56c8e314308e586bafb1692fea5dbff4db971720f83c788a79188caad0c06",
  "hero_checked": null
 }

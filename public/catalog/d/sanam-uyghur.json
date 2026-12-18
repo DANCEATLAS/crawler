@@ -35,7 +35,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Sanam_(dance)",
   "wikidata_qid": "Q2797513",
   "unesco": false,
-  "hero_video_youtube_id": "m9Ylt-yr-tI",
+  "hero_video_youtube_id": "8BTBK7J2Cn8",
+  "video_stack": [
+   {
+    "youtube_id": "8BTBK7J2Cn8",
+    "role": "hero",
+    "title": "Sanam & Mohena's MOST SENSUAL PERFORMANCE - Dance India Dance Season 3",
+    "channel": "Dance India Dance",
+    "hd": false
+   },
+   {
+    "youtube_id": "r2wuAH7giqU",
+    "role": "rendition",
+    "title": "Sanam And Jay's Mind blowing Performance On \"Mast Baharon Ka Main Ashiq\" | Super Dancer Chapter 3",
+    "channel": "SET India",
+    "hd": true
+   },
+   {
+    "youtube_id": "slL7Pz-FYcI",
+    "role": "rendition",
+    "title": "JAY CHOAND WITH SUPER GURU SANAM SIR",
+    "channel": "Blued Site",
+    "hd": true
+   },
+   {
+    "youtube_id": "R1DApCNHWuQ",
+    "role": "rendition",
+    "title": "Sanam की Choreography है Best! | India’s Best Dancer 2 | Geeta Kapoor, Malaika Arora, Terence Lewis",
+    "channel": "SET India",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -52,11 +82,28 @@
   "hero_source": "crawler:qc_failed_pending_recrawl",
   "hero_qc": {
    "verdict": "fail",
-   "checked_at": "2026-11-11T18:47:44Z",
+   "checked_at": "2026-12-18T17:41:45Z",
    "soft_fail": [
-    "named"
+    "hd",
+    "not_talking_head"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "KPtD12B3hhA",
+    "title": "Tujhe dekha to yeh jana Sanam - DDLJ - Easy Piano Tutorial with Notes & Chords - PIX Series - Hindi",
+    "channel": "PIX Series",
+    "level": "beginner",
+    "pos": 2,
+    "neg": 0,
+    "ratio": 2.0,
+    "evidence": [
+     "Great teacher and noble cause 👏",
+     "You are a great teacher"
+    ],
+    "lesson_status": "in_review"
+   }
+  ],
   "related_slugs": [
    "semah-alevi-bektasi-ritual"
   ]
@@ -261,6 +308,6 @@
   "polished": false,
   "file": "episodes/sanam-uyghur.json"
  },
- "fingerprint": "f9a248e8d44b1a16",
- "updated": "2026-12-17"
+ "fingerprint": "5a9db8a45e7f75e7",
+ "updated": "2026-12-18"
 }

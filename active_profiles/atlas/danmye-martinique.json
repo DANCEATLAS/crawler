@@ -1,0 +1,174 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Contact striking",
+          "Forceful grappling throws",
+          "Joint locks (kakan)"
+        ],
+        "counts": "2-count stepping, 4-count dodge-and-freeze.",
+        "duration_minutes": "20",
+        "game_version": "Play 'Follow the Tambou': children circle in alélawonn, freeze in a low posture when drumming stops, and perform non-contact high-fives as dodge drills."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Inverted circular kicks",
+          "Floor grappling",
+          "Explosive jumps"
+        ],
+        "counts": "4-count stance shifts, 2-count strike and return.",
+        "seated_version": "Perform arm strikes (kou épi lanmen) and defensive dodges (eskiv) while seated, maintaining chest upright.",
+        "standing_version": "Execute posture shifts between high stance and gentle semi-crouch without deep ground contact.",
+        "tempo_and_range": "Reduce kick height to waist level or below; maintain slow to moderate drum cadence."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Execution of basic combat postures (pozisyon kò doubout, pozisyon kò ba, pozisyon kò ba atè).",
+          "source": "https://en.wikipedia.org/wiki/Danmy%C3%A9"
+        },
+        {
+          "description": "Pre-combat ring circulation and drumming alignment (alélawonn et monté matjé tanbou-a).",
+          "source": "https://fr.wikipedia.org/wiki/Danmyé"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Dual combatants engaged in one-on-one combat surrounded by a ring of supporters and spectators (atlaj).",
+          "source": "https://en.wikipedia.org/wiki/Danmy%C3%A9"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hand strikes (kou épi lanmen) delivered with open or closed hands, elbow strikes (kou épi koud), and defensive blocking (blokaj).",
+      "difficulty": "advanced",
+      "footwork": "Circling walks, leaps, sweep kicks (balé), circular inverted kicks (wolo), and rapid crouches.",
+      "formation_and_space": "Two fighters moving inside a human circle (won) formed by spectators and supporters.",
+      "hips_and_torso": "Rocking motion in crouched positions, twisting torso for circular kicks and evasions (eskiv).",
+      "levels_and_jumps": "Transitions between high standing, low crouches, ground positions, and explosive leaping attacks.",
+      "partnering": "Non-partnered adversarial interaction featuring striking, dodging, and controlled grappling (lité).",
+      "posture": "Three combat postures: upright (pozisyon kò doubout), low (pozisyon kò ba), and very low (pozisyon kò ba atè).",
+      "signature_moves": [
+        {
+          "description": "Circling run, walk, or leap in cadence around the combat ring before fighting.",
+          "name": "alélawonn"
+        },
+        {
+          "description": "Inverted circular kick executed while shifting balance to the ground or hands.",
+          "name": "wolo"
+        },
+        {
+          "description": "Fluid defensive dodge to evade incoming strikes.",
+          "name": "eskiv"
+        }
+      ],
+      "tempo_feel": "Hypnotic rocking punctuated by sudden explosive leaps, strikes, and evasions.",
+      "what_to_avoid": "Striking with full uncalibrated force; direct forceful contact is restricted in modern practice to prevent injury."
+    },
+    "music_profile": {
+      "instruments": [
+        "tambou (drum)",
+        "ti-bwa (wooden sticks played on drum body)",
+        "hand claps",
+        "call-and-response vocals"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "combative",
+        "rhythmic",
+        "tense",
+        "hypnotic"
+      ],
+      "musical_form": "Cyclical drum cadence with vocal call and audience response driving combat intensity.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Kalenda-Bèlè percussion cadence played on drum skin and ti-bwa wooden shell.",
+      "sound_description": "A driving Caribbean drum pattern where skin strikes blend with crisp ti-bwa wooden stick beats on the drum body, surrounded by rhythmic hand clapping and resonant Creole chants.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Improvised call-and-response chants led by singers."
+    },
+    "teaching": {
+      "basic_steps": [
+        "alélawonn (circling the space in cadence)",
+        "monté matjé tanbou-a (approaching the drum to build focus and energy)",
+        "lonè-respé (formal bow to the drum, referee, partner, and lawonn)",
+        "pozisyon kò doubout (entering the upright combat posture)",
+        "pozisyon kò ba (dropping to a low combat posture)",
+        "eskiv (evading an incoming strike)"
+      ],
+      "formation": "Circle (won) formed by supporters (atlaj) around two central combatants (danmyétè).",
+      "level_notes": "Beginners focus on posture transitions, ceremonial etiquette (lonè-respé), rhythm responsiveness, and non-contact evasions.",
+      "rhythm": "Regulated by the double-played tanbou drum and ti-bwa stick rhythm."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "d253c360fb898198f1958b6c1dd024044b17464b7eabfb517bc07312406fe47b",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "music_structure: meter",
+      "interaction: feedback_rules, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific footwork patterns distinguish the nine families of kicks (kout pié) in high-speed combat? Evidence needed: Frame-by-frame video analysis of master danmyétè demonstrations."
+    ]
+  },
+  "id": "atlas:danmye-martinique",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Danmye",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "462a9d80db5b1fa3",
+      "next_evidence": "Frame-by-frame video analysis of master danmyétè demonstrations.",
+      "question": "What specific footwork patterns distinguish the nine families of kicks (kout pié) in high-speed combat?",
+      "source": "https://fr.wikipedia.org/wiki/Danmyé",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure accurate interactive instruction of specialized kick techniques like alawonn and dématé."
+    }
+  ],
+  "research_file": "research_results/danmye-martinique.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "danmye-martinique",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Danmy%C3%A9",
+    "https://www.wikidata.org/wiki/Q16546068",
+    "https://fr.wikipedia.org/wiki/Danmyé"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

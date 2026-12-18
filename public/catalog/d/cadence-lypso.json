@@ -38,6 +38,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Cadence-lypso",
   "wikidata_qid": "Q2932658",
   "unesco": false,
+  "hero_video_youtube_id": "fxNmeRJhlx8",
+  "video_stack": [
+   {
+    "youtube_id": "fxNmeRJhlx8",
+    "role": "hero",
+    "title": "Gordon Henderson returns for Cadence Lypso Tribute",
+    "channel": "EmoNews EmoNews",
+    "hd": false
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -65,6 +75,15 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_qc": {
+   "verdict": "fail",
+   "checked_at": "2026-12-18T17:50:18Z",
+   "soft_fail": [
+    "hd",
+    "not_talking_head"
+   ]
+  },
   "related_slugs": [
    "calypso",
    "zouk",
@@ -306,6 +325,6 @@
   "polished": false,
   "file": "episodes/cadence-lypso.json"
  },
- "fingerprint": "84e31c7d9d6f4365",
- "updated": "2026-12-04"
+ "fingerprint": "3d180a6d5dfb0b4f",
+ "updated": "2026-12-18"
 }

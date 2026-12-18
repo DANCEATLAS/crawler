@@ -98,6 +98,17 @@
   },
   "tutorials": [
    {
+    "youtube_id": "77bROwEZdA0",
+    "title": "Afrobeat Dance Moves Tutorial -  Coupé Décalé dance",
+    "channel": "OneHowto",
+    "level": "general",
+    "pos": 1,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
     "youtube_id": "2FgWJzlSWSg",
     "title": "How to do the coupe decale dance",
     "channel": "K 1",
@@ -338,19 +349,16 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "study_video": "lesson"
   }
  },
@@ -434,6 +442,173 @@
      "observation": "The teachers perform a dance sequence with hip and hand movements.",
      "viewpoint": "front",
      "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "5SGfutVESDs",
+   "url": "https://www.youtube.com/watch?v=5SGfutVESDs",
+   "title": "HOW TO TUTORIAL | Beat de chez beat - Coupé Décalé | Bora B.Fit | Dance Workout",
+   "channel": "Bora Bijou",
+   "analysed_on": "2026-12-18",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:09",
+     "seconds": 9,
+     "segment": "intro",
+     "note": "The teacher introduces herself and the workout."
+    },
+    {
+     "t": "0:47",
+     "seconds": 47,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the first step."
+    },
+    {
+     "t": "1:14",
+     "seconds": 74,
+     "segment": "other",
+     "note": "The teacher explains the importance of attitude and style."
+    },
+    {
+     "t": "1:39",
+     "seconds": 99,
+     "segment": "breakdown",
+     "note": "The teacher introduces the curl and lift steps."
+    },
+    {
+     "t": "2:13",
+     "seconds": 133,
+     "segment": "breakdown",
+     "note": "The teacher introduces the drive step."
+    },
+    {
+     "t": "2:48",
+     "seconds": 168,
+     "segment": "breakdown",
+     "note": "The teacher introduces the squat and pulse."
+    },
+    {
+     "t": "3:30",
+     "seconds": 210,
+     "segment": "breakdown",
+     "note": "The teacher introduces the hip movement."
+    },
+    {
+     "t": "5:56",
+     "seconds": 356,
+     "segment": "breakdown",
+     "note": "The teacher introduces the jack step."
+    },
+    {
+     "t": "7:15",
+     "seconds": 435,
+     "segment": "full_demo",
+     "note": "The teacher performs the full sequence."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Step",
+     "counts": "1-2-3-4",
+     "description": "Stepping forward, left, back, and back."
+    },
+    {
+     "name": "Curl",
+     "counts": "1-2-3-4",
+     "description": "Single, single, double curl."
+    },
+    {
+     "name": "Drive",
+     "counts": "1-2-3-4",
+     "description": "Driving with hands on the wheel."
+    },
+    {
+     "name": "Squat",
+     "counts": "1-2",
+     "description": "Squatting and pulsing for two counts."
+    },
+    {
+     "name": "Jack",
+     "counts": "1-2-3-4",
+     "description": "Jumping and turning around."
+    }
+   ],
+   "cues": [
+    "Step forward, left, back, back",
+    "Single, single, double",
+    "Drive, drive",
+    "Squat for two, pulse for two",
+    "Jack it out"
+   ],
+   "images": [
+    "Hands on the wheel",
+    "Shaking that booty",
+    "Touch the belly"
+   ],
+   "common_mistakes": [
+    "Being static and awkward"
+   ],
+   "safety": [
+    "Slight bending to the knee to work the quad muscles"
+   ],
+   "teacher_style": "The teacher is energetic and encouraging, using a friendly, conversational tone to guide the viewer. She breaks down the choreography into manageable segments, emphasizing both the physical technique and the attitude required for the dance.",
+   "distinctive_method": "The teacher uses descriptive, sometimes unusual, words and descriptions to help the viewer visualize the movements.",
+   "what_works": [
+    "The teacher breaks down the steps into small, manageable segments.",
+    "The teacher uses clear, repetitive cues."
+   ],
+   "what_hinders": [
+    "The lack of music in the tutorial might make it harder to understand the rhythm."
+   ],
+   "evidence": [
+    {
+     "start_s": 104,
+     "end_s": 114,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the step forward, left, back, and back.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 140,
+     "end_s": 147,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the curl and lift steps.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 226,
+     "end_s": 232,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the drive step.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 250,
+     "end_s": 254,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the squat and pulse.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 339,
+     "end_s": 342,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the hip movement.",
+     "viewpoint": "front",
      "verification": "model_candidate"
     }
    ],
@@ -597,6 +772,6 @@
   "polished": false,
   "file": "episodes/coupe-decale.json"
  },
- "fingerprint": "7c8ca0db9a33ed85",
- "updated": "2026-12-17"
+ "fingerprint": "eeefeac7b4ae22e4",
+ "updated": "2026-12-18"
 }

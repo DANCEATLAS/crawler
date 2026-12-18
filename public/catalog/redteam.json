@@ -1,27 +1,28 @@
 {
  "contract": "da_redteam_v1",
  "what_this_is": "The red team's nightly hunt for what nobody has named. Each night one chair (someone who would see what we do not) is seated before one part of the vision, shown what the library holds there and the gaps already known, and asked by two different free models what is missing. What a chair names is a candidate: it is not believed until a working session confirms it with a figure and enters it in the register (VULNERABILITIES.md). Nothing here reaches a learner.",
- "nights": 6,
+ "nights": 7,
  "tonight": {
   "sat": true,
-  "chair": "deaf_learner",
-  "who": "a learner who is deaf",
-  "part": "ground",
+  "chair": "blind_learner",
+  "who": "a learner who is blind",
+  "part": "mentor",
   "models": [
+   "gemini-3.5-flash-lite",
    "gemini-3.1-flash-lite"
   ],
-  "named": 3,
-  "new": 3,
+  "named": 4,
+  "new": 4,
   "named_again": 0,
   "said_again_what_is_known": 0
  },
  "next": {
-  "chair": "blind_learner",
-  "part": "mentor"
+  "chair": "keeper_of_a_tradition",
+  "part": "music"
  },
  "candidates": {
-  "named_so_far": 29,
-  "waiting_for_a_judgement": 29,
+  "named_so_far": 33,
+  "waiting_for_a_judgement": 33,
   "confirmed": 0,
   "already_known": 0,
   "dismissed": 0,
@@ -405,6 +406,58 @@
    "models": [
     "gemini-3.1-flash-lite"
    ]
+  },
+  {
+   "id": "R30",
+   "what": "Haptic floor-vibration profiles for translating rhythmic counts into tactile pulses for blind learners.",
+   "why": "Without physical vibration data on the floorboards, a blind learner cannot feel the beat beneath their feet, failing the promise of an accessible mentor.",
+   "fill": "Sub-bass frequency translation rules measured in Hz per step count against standard domestic flooring types.",
+   "count": "1022 tactile rhythm translation maps",
+   "chairs": [
+    "blind_learner"
+   ],
+   "models": [
+    "gemini-3.5-flash-lite"
+   ]
+  },
+  {
+   "id": "R31",
+   "what": "Haptic feedback definitions for the cadence and intensity of steps.",
+   "why": "A blind learner cannot see the mentor; without haptic cues, they cannot synchronize their rhythm or identify missed steps.",
+   "fill": "A standard lexicon for mapping rhythmic counts to vibration patterns in wearable devices.",
+   "count": "0 of 1022 dances",
+   "chairs": [
+    "blind_learner"
+   ],
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
+  },
+  {
+   "id": "R32",
+   "what": "Spatial orientation and 'home base' anchor points for non-visual navigation.",
+   "why": "Without visual references, the learner loses their place in the room, leading to collisions with furniture.",
+   "fill": "A spatial coordinate protocol relative to a fixed starting point (e.g., the chair).",
+   "count": "0 of 1772 dances",
+   "chairs": [
+    "blind_learner"
+   ],
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
+  },
+  {
+   "id": "R33",
+   "what": "Verbal descriptions of 'flow' and artistic weight distribution.",
+   "why": "Technical instruction misses the 'feeling' of movement, leaving the learner unable to express the dance's character.",
+   "fill": "A library of qualitative movement descriptors translated into touch-based movement guides.",
+   "count": "0 of 1022 dances",
+   "chairs": [
+    "blind_learner"
+   ],
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
   }
  ],
  "the_team_measures_itself": {
@@ -462,22 +515,31 @@
     "waiting": 3,
     "sat": 1,
     "to_replace": false
+   },
+   "blind_learner": {
+    "named": 4,
+    "confirmed": 0,
+    "already_known": 0,
+    "dismissed": 0,
+    "waiting": 4,
+    "sat": 1,
+    "to_replace": false
    }
   },
   "models": {
    "gemini-3.5-flash-lite": {
-    "named": 11,
+    "named": 12,
     "confirmed": 0,
     "already_known": 0,
     "dismissed": 0,
-    "waiting": 11
+    "waiting": 12
    },
    "gemini-3.1-flash-lite": {
-    "named": 18,
+    "named": 21,
     "confirmed": 0,
     "already_known": 0,
     "dismissed": 0,
-    "waiting": 18
+    "waiting": 21
    }
   },
   "chairs_to_replace": []
@@ -542,6 +604,18 @@
    "model": "gemini-3.1-flash-lite",
    "on": "2026-12-17",
    "who": "A teacher of the deaf who specializes in kinesthetic learning through vibration and visual stimulus."
+  },
+  {
+   "by": "blind_learner",
+   "model": "gemini-3.5-flash-lite",
+   "on": "2026-12-18",
+   "who": "An instructor of partner dances focusing on tactile connection and weight-sharing."
+  },
+  {
+   "by": "blind_learner",
+   "model": "gemini-3.1-flash-lite",
+   "on": "2026-12-18",
+   "who": "A physical therapist specialized in proprioceptive training for the blind."
   }
  ],
  "said_to_be_wrong": [
@@ -552,5 +626,5 @@
    "says": "The existing list fails to distinguish between 'beginner' and 'geriatric beginner'; a seventy-year-old's 'beginner' is not the same as a thirty-year-old's."
   }
  ],
- "updated": "2026-12-17"
+ "updated": "2026-12-18"
 }

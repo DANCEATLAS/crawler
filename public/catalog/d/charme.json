@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "charme",
  "name": "Charme",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BR"
@@ -95,6 +95,17 @@
     "youtube_id": "9lAO800Toko",
     "title": "4 Passinhos Básicos de baile charme(tutorial)",
     "channel": "As Irmãs Frill",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "RKG_0QgsZo0",
+    "title": "APRENDA A DANÇAR CHARME  PASSO A PASSO",
+    "channel": "JEBLACK",
     "level": "general",
     "pos": 0,
     "neg": 0,
@@ -261,14 +272,8 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
    "posture": "performance",
@@ -278,6 +283,7 @@
    "rhythm": "lesson",
    "sound": "performance",
    "lesson_plan": "lesson",
+   "mistakes": "lesson",
    "study_video": "lesson"
   }
  },
@@ -513,6 +519,154 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "phkVJAc_iaA",
+   "url": "https://www.youtube.com/watch?v=phkVJAc_iaA",
+   "title": "Aprenda os passinhos do Charme Dance/Funky Melody/Flashback (baile das antigas) (aula #01)",
+   "channel": "Dança de Salão Online",
+   "analysed_on": "2026-12-18",
+   "level": "beginner",
+   "language": "Portuguese",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "full_demo",
+     "note": "The teachers perform a short, energetic routine to music."
+    },
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "intro",
+     "note": "The teachers introduce themselves and the topic of the lesson."
+    },
+    {
+     "t": "0:27",
+     "seconds": 27,
+     "segment": "context",
+     "note": "The teachers explain the cultural context of the dance and why they are teaching it."
+    },
+    {
+     "t": "2:16",
+     "seconds": 136,
+     "segment": "breakdown",
+     "note": "The teachers explain the counting scheme and the structure of the lesson."
+    },
+    {
+     "t": "3:00",
+     "seconds": 180,
+     "segment": "breakdown",
+     "note": "The teachers break down the first step."
+    },
+    {
+     "t": "4:02",
+     "seconds": 242,
+     "segment": "breakdown",
+     "note": "The teachers break down the second step."
+    },
+    {
+     "t": "4:40",
+     "seconds": 280,
+     "segment": "breakdown",
+     "note": "The teachers break down the third step."
+    },
+    {
+     "t": "5:17",
+     "seconds": 317,
+     "segment": "breakdown",
+     "note": "The teachers break down the fourth step."
+    },
+    {
+     "t": "6:05",
+     "seconds": 365,
+     "segment": "music_practice",
+     "note": "The teachers perform the full routine to music, first facing the camera and then with their backs to the camera."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Passinho 1",
+     "counts": "1-8",
+     "description": "A side-to-side step with a weight shift and a rhythmic bounce."
+    },
+    {
+     "name": "Passinho 2",
+     "counts": "1-8",
+     "description": "A side-to-side step with a rhythmic bounce and arm movements."
+    },
+    {
+     "name": "Passinho 3",
+     "counts": "1-8",
+     "description": "A side-to-side step with a rhythmic bounce and a specific arm movement."
+    },
+    {
+     "name": "Passinho 4",
+     "counts": "1-8",
+     "description": "A side-to-side step with a rhythmic bounce and a turn."
+    }
+   ],
+   "cues": [
+    "1-2-3-4-5-6-7-8",
+    "Lento, lento, rápido, rápido, lento",
+    "Deixa o corpo fluir"
+   ],
+   "images": [
+    "Viagem no tempo",
+    "Queimar calorias",
+    "Trabalhar a memória"
+   ],
+   "common_mistakes": [
+    "Dancers often go in different directions, leading to confusion."
+   ],
+   "safety": [
+    "None mentioned"
+   ],
+   "teacher_style": "The teachers are energetic and enthusiastic, frequently engaging with the camera to maintain a friendly, accessible tone. They work as a pair, with one teacher demonstrating while the other provides verbal guidance and encouragement.",
+   "distinctive_method": "The teachers use a 'remember' approach, framing the dance as a way to reconnect with the 1980s and 1990s.",
+   "what_works": [
+    "The teachers break down the steps into small, manageable parts.",
+    "The teachers use a consistent counting scheme.",
+    "The teachers demonstrate the steps from multiple angles."
+   ],
+   "what_hinders": [
+    "The teachers talk a lot, which can be distracting."
+   ],
+   "evidence": [
+    {
+     "start_s": 300,
+     "end_s": 310,
+     "topic": "movement",
+     "observation": "The teacher demonstrates a side-to-side step with a weight shift and a rhythmic bounce.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 402,
+     "end_s": 412,
+     "topic": "movement",
+     "observation": "The teacher demonstrates a side-to-side step with a rhythmic bounce and arm movements.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 440,
+     "end_s": 450,
+     "topic": "movement",
+     "observation": "The teacher demonstrates a side-to-side step with a rhythmic bounce and a specific arm movement.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -571,11 +725,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 10,
+  "gaps": 9,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/charme.json"
  },
- "fingerprint": "0d74682bb311a0ef",
- "updated": "2026-12-17"
+ "fingerprint": "17de72abfa85fb28",
+ "updated": "2026-12-18"
 }

@@ -1,6 +1,6 @@
 # Chicago stepping — episode pack
 
-*Status: draft · built 2026-12-16 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; the hero video's vision check; licensed images (3 needed); licensed reference footage; signature moves
 
@@ -136,8 +136,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: thinking the dance is complicated
-NARRATION: Teachers of this dance warn against: stepping on the wrong foot
-NARRATION: Teachers of this dance warn against: not turning at the right count
+NARRATION: Teachers of this dance warn against: not keeping the rhythm
+NARRATION: Teachers of this dance warn against: not staying in the correct position
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -203,8 +203,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: thinking the dance is complicated
-NARRATION: Teachers of this dance warn against: stepping on the wrong foot
-NARRATION: Teachers of this dance warn against: not turning at the right count
+NARRATION: Teachers of this dance warn against: not keeping the rhythm
+NARRATION: Teachers of this dance warn against: not staying in the correct position
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -270,8 +270,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: thinking the dance is complicated
-NARRATION: Teachers of this dance warn against: stepping on the wrong foot
-NARRATION: Teachers of this dance warn against: not turning at the right count
+NARRATION: Teachers of this dance warn against: not keeping the rhythm
+NARRATION: Teachers of this dance warn against: not staying in the correct position
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -318,7 +318,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full; repetitions per step: about 3
-Cues: left foot is 1; right foot is 2; pause; left right left; 1-2-3 4-5-6 7-8; cross step; boomerang right here; left foot all the time; left right left right left right; remember there's a pause
-Common mistakes the studied teachers name: thinking the dance is complicated; stepping on the wrong foot; not turning at the right count; not keeping the rhythm; not staying in the correct position
+Cues: left foot is 1; right foot is 2; pause; left right left; left foot all the time; left right left right left right; remember there's a pause; 1-2-3 4-5-6 7-8; cross step; boomerang right here
+Common mistakes the studied teachers name: thinking the dance is complicated; not keeping the rhythm; not staying in the correct position; stepping on the wrong foot; not turning at the right count
 
 Sources (2): https://en.wikipedia.org/wiki/Chicago_stepping; https://www.wikidata.org/wiki/Q16987027

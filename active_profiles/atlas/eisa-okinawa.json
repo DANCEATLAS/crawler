@@ -1,0 +1,149 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Basic Paarankuu drum strike on downbeat during forward step march.",
+          "source": "https://en.wikipedia.org/wiki/Eisa_(dance)"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Wide sweeping arm extensions striking drums with wooden bachi sticks or playing hand castanets (yotsutake).",
+      "difficulty": "intermediate",
+      "footwork": "Rhythmic marching steps, high knee lifts, wide low stances, and swift pivot turns while carrying heavy drums.",
+      "formation_and_space": "Doubled lines marching forward in parade style (michi junee) or concentric circles expanding outwards.",
+      "hips_and_torso": "Dynamic torso rotation driving drum strikes while maintaining strong core stability.",
+      "levels_and_jumps": "Frequent transitions between wide, low stances and vertical knee-lift steps or small explosive jumps.",
+      "partnering": "None; group synchronization across parallel lines or circular formations.",
+      "posture": "Upright yet grounded posture with deep knee bends (kiba-dachi influenced), open chest, and firm arm extensions.",
+      "signature_moves": [
+        {
+          "description": "Leaping step turn while swinging a heavy barrel drum across the torso to strike the outer head.",
+          "name": "Odaiko Strike"
+        },
+        {
+          "description": "Rapid overhead turn of a small hand drum combined with a sharp downward stick strike.",
+          "name": "Paarankuu Snap"
+        }
+      ],
+      "tempo_feel": "Vigorous, steady, and propulsive.",
+      "what_to_avoid": "Avoid slumping shoulders or dropping the heavy odaiko forward; keep core engaged and steps grounded."
+    },
+    "music_profile": {
+      "instruments": [
+        "sanshin",
+        "ōdaiko",
+        "shimedaiko",
+        "paarankuu",
+        "yotsutake"
+      ],
+      "meter": "2/4 or 4/4",
+      "mood_keywords": [
+        "festive",
+        "reverent",
+        "energetic",
+        "rhythmic",
+        "communal"
+      ],
+      "musical_form": "Strophic folk song structure beginning with traditional nembutsu chants followed by mid-to-fast tempo Ryukyuan melodies.",
+      "reference_recordings": [
+        {
+          "artist": "Hidekatsu",
+          "title": "Mirukumunari"
+        },
+        {
+          "artist": "Traditional Okinawan Youth Associations",
+          "title": "Mamauya Ninbuchi"
+        }
+      ],
+      "rhythm_pattern": "Steady quarter-note drum strikes punctuated by syncopated vocal calls and sanshin off-beat strums.",
+      "sound_description": "Bright, metallic sanshin strumming over thunderous low odaiko thuds and crisp paarankuu hand-drum strikes, layered with high-energy unison vocal chants.",
+      "tempo_bpm": "110-135",
+      "vocal_style": "Resonant call-and-response chanting with rhythmic exclamations ('Eisa Eisa Hiyargaesa')."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step forward on the left foot while raising the right hand or drum bachi stick overhead.",
+        "Bring the right foot forward, striking the head of the drum (odaiko, shimedaiko, or paarankuu) on the downbeat.",
+        "Step back onto the right foot, swinging the drum down to thigh level with open torso posture.",
+        "Execute a low knee-bend pivot to turn 90 degrees left into double-line formation."
+      ],
+      "formation": "Doubled parallel lines or large open circle.",
+      "level_notes": "Beginners start with basic step-strikes using lightweight paarankuu hand drums or drumless arm gestures before managing heavy odaiko barrel drums.",
+      "rhythm": "Duple meter driven by rhythmic vocal shouts, sanshin strumming, and steady taiko strikes."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "bbe3931a50ef6e800186f7190a1871755bda0b0300c448715e047ddc28ffa215",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "interaction: feedback_rules, social_formats, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact step-and-strike counts for traditional Paarankuu Eisa vs Taiko Eisa? Evidence needed: Video analysis of traditional Uruma Paarankuu Eisa and Okinawa City Taiko Eisa performances."
+    ]
+  },
+  "id": "atlas:eisa-okinawa",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Eisa",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "a1a79cb8d514f4cf",
+      "next_evidence": "Video analysis of traditional Uruma Paarankuu Eisa and Okinawa City Taiko Eisa performances.",
+      "question": "What are the exact step-and-strike counts for traditional Paarankuu Eisa vs Taiko Eisa?",
+      "source": "https://en.wikipedia.org/wiki/Eisa_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To create accurate 3D motion capture interactive tutorials for online learners."
+    }
+  ],
+  "research_file": "research_results/eisa-okinawa.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "eisa-okinawa",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Eisa_(dance)",
+    "https://www.wikidata.org/wiki/Q795532",
+    "https://fr.wikipedia.org/wiki/Eisa_(danse)"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

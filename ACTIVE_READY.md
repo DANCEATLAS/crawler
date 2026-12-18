@@ -1,8 +1,8 @@
 # Active-ready — the starting line
 
-_Measured 2026-12-17 by `pipeline/readiness.py` (standard AR-1); no model calls. The goal: many thousands._
+_Measured 2026-12-18 by `pipeline/readiness.py` (standard AR-1); no model calls. The goal: many thousands._
 
-## 204 profiles are active-ready
+## 208 profiles are active-ready
 
 Active-ready means the machine has gathered and source-checked everything an AI teaching service needs to write the lesson for that dance. It is not human-reviewed, rights-cleared or platform-tested: that comes after this line (ACTIVE_PROFILE_STANDARD.md).
 
@@ -12,37 +12,37 @@ Since 30 November 2026 a studied video is read against what the dance is (`pipel
 
 | Step | Profiles |
 |---|---:|
-| In the atlas | 1,729 |
-| Researched from sources (in the atlas) | 1,481 |
-| Published (passed every gate) | 1,303 |
-| **Active-ready** | **204** |
-| One item short | 245 |
-| Two items short | 149 |
-| Three to five short | 240 |
-| Story-ready, teaching withheld (sacred or restricted) | 183 |
+| In the atlas | 1,772 |
+| Researched from sources (in the atlas) | 1,529 |
+| Published (passed every gate) | 1,351 |
+| **Active-ready** | **208** |
+| One item short | 248 |
+| Two items short | 155 |
+| Three to five short | 253 |
+| Story-ready, teaching withheld (sacred or restricted) | 195 |
 
-Video studied so far: 986 lessons, 973 performances.
+Video studied so far: 1,002 lessons, 973 performances.
 
-Pace over the last two weeks: +48 active-ready a week.
-Pace over the last two weeks: +218 published a week.
+Pace over the last two weeks: +44 active-ready a week.
+Pace over the last two weeks: +225 published a week.
 
 ## What holds profiles back most
 
 | Missing item | Profiles |
 |---|---:|
-| the steps with their counts | 599 |
-| what to avoid: common mistakes or safety | 353 |
-| a licensed picture or licensed footage | 268 |
-| a hero video that passed the vision check | 247 |
-| a lesson or performance the machine studied, with timestamps | 229 |
-| two or more signature moves | 179 |
-| ordered basic steps or a lesson ladder | 163 |
-| posture | 139 |
-| arms and hands | 134 |
-| tempo, meter or the teacher's count | 125 |
-| origins, meaning and occasions, dress and setting — written from sources | 111 |
-| the instruments and what the music sounds like | 99 |
-| formation and use of space | 62 |
+| the steps with their counts | 627 |
+| what to avoid: common mistakes or safety | 358 |
+| a licensed picture or licensed footage | 277 |
+| a lesson or performance the machine studied, with timestamps | 253 |
+| a hero video that passed the vision check | 230 |
+| two or more signature moves | 189 |
+| ordered basic steps or a lesson ladder | 166 |
+| posture | 147 |
+| arms and hands | 142 |
+| tempo, meter or the teacher's count | 137 |
+| origins, meaning and occasions, dress and setting — written from sources | 119 |
+| the instruments and what the music sounds like | 102 |
+| formation and use of space | 67 |
 | known to be living, revived or historical | 6 |
 
 ## Closest to the line
@@ -53,6 +53,7 @@ Pace over the last two weeks: +218 published a week.
 - **Al-Ayyala** — needs: the steps with their counts
 - **Alegrías** — needs: the steps with their counts
 - **Allemande** — needs: a hero video that passed the vision check
+- **Allemande** — needs: origins, meaning and occasions, dress and setting — written from sources
 - **Apache** — needs: the steps with their counts
 - **Assiko** — needs: the steps with their counts
 - **Attan** — needs: a hero video that passed the vision check
@@ -86,7 +87,6 @@ Pace over the last two weeks: +218 published a week.
 - **Capoeira** — needs: the steps with their counts
 - **Carimbó** — needs: what to avoid: common mistakes or safety
 - **Cariñosa** — needs: what to avoid: common mistakes or safety
-- **Carolina shag** — needs: a licensed picture or licensed footage
 
 ## The fifteen items
 

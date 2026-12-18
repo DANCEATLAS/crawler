@@ -1,8 +1,8 @@
 # Hiplet (dance style) — episode pack
 
-*Status: draft · built 2026-12-17 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; signature moves
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; signature moves
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** Homer Hans Bryant or a CMDC trained instructor
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Pointe Meets Pavement: The Rise of Hiplet
 NARRATION: This is Hiplet (dance style). 21st century.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (lxvUfgAKZi8)
 ON SCREEN: Title card: Hiplet (dance style) · United States · 21st century
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ MUSIC: underscore
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Built on a core of traditional ballet, dancers train for years to advance to pointe work.
 NARRATION: The movement style resembles classical ballet mixed with sharper angles and less restricted movements, performed to urban music rather than classical scores by dancers aged 12 to 16.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (lxvUfgAKZi8)
 ON SCREEN: Signature moves — MISSING
 MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: signature_moves
@@ -287,7 +287,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Dancers usually wear traditional ballet attire, including hair buns, leotards, and tights. Many performers wear tights and pointe shoes custom-dyed to match their skin color. Training and performance primarily center around the Chicago Multi-Cultural Dance Center.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'lxvUfgAKZi8', 'checked_by_vision_model': True, 'title': 'Hip-Hop En Pointe: The Rhythm and Beat of Hiplet'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Traditional ballet buns and leotards paired with skin-toned pointe shoes, Sharp, fluid angles breaking standard ballet lines
@@ -300,6 +300,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 26 tutorial(s) of the stage-contemporary family studied · videos studied: 26
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 2
-Cues: split your legs; lets start with arms; just be open; open lungs; open eyes; open ears; open senses; open and awake; push three and four; up seven down eight; roll six up seven; satu dua tiga empat lima enam tujuh lapan
+Cues: split your legs; lets start with arms; make sure that you're grounded; feel yourself and just have fun; take your time; don't lose your balance; tight core; strong arms; push to the ceiling; satu dua tiga empat lima enam tujuh lapan; dilakukan 1 kali gong; bergeser ke kiri 1 gong ke kanan 1 gong
 
 Sources (3): https://en.wikipedia.org/wiki/Hiplet_(dance_style); https://www.wikidata.org/wiki/Q28457579; https://es.wikipedia.org/wiki/Hiplet

@@ -1,6 +1,6 @@
 # Frevo — episode pack
 
-*Status: draft · built 2026-12-13 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
 
@@ -336,6 +336,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: the teacher does not use a formal counting scheme, but inste
 Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full
-Cues: ponta de p; calcanhar; ponta; chute; direita; esquerda
+Cues: ponta de p; calcanhar; direita; esquerda; ponta; chute
 
 Sources (7): https://en.wikipedia.org/wiki/Frevo; https://www.wikidata.org/wiki/Q1455932; https://pt.wikipedia.org/wiki/Frevo; https://es.wikipedia.org/wiki/Frevo; https://fr.wikipedia.org/wiki/Frevo; https://de.wikipedia.org/wiki/Frevo; https://ich.unesco.org/en/RL/00603

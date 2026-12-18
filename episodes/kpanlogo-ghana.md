@@ -1,6 +1,6 @@
 # Kpanlogo — episode pack
 
-*Status: draft · built 2026-12-17 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; signature moves; the costume & setting section; what to avoid / common mistakes
 
@@ -317,9 +317,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 71 tutorial(s) of the african-diaspora family studied · videos studied: 71
+Source: 72 tutorial(s) of the african-diaspora family studied · videos studied: 72
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: rock step; 1-2-3; have fun; bend your knees; 1-2-3-4; triple step; y cierra; y uno dos tres cuatro cinco seis siete ocho; side step; breathe when you need to; make it bigger with more hands; corrida
+Cues: 1-2-3; rock step; 1-2-3-4; triple step; have fun; bend your knees; flexin de rodillas; movimiento de cadera; lado lado; pasitos pasitos; press and then a step; opposite arm drives the upper body movement
 
 Sources (3): https://en.wikipedia.org/wiki/Kpanlogo; https://www.wikidata.org/wiki/Q16733731; https://fr.wikipedia.org/wiki/Kpanlogo_(danse)

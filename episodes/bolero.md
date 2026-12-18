@@ -1,6 +1,6 @@
 # Bolero — episode pack
 
-*Status: draft · built 2026-12-17 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed)
 
@@ -336,7 +336,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full; repetitions per step: about 2
-Cues: uno dos abro tres punta cuatro; izquierdo adelante regreso al centro tres al centro; arrastro; un dos tres cuatro; cinco seis siete ocho
+Demonstration: views used by most teachers: front, mirror, back; tempo progression: slow → full; repetitions per step: about 2
+Cues: un dos tres cuatro; cinco seis siete ocho; uno dos abro tres punta cuatro; izquierdo adelante regreso al centro tres al centro; arrastro
 
 Sources (9): https://en.wikipedia.org/wiki/Bolero; https://www.wikidata.org/wiki/Q15830404; https://es.wikipedia.org/wiki/Bolero; https://fr.wikipedia.org/wiki/Boléro_cubain; https://pt.wikipedia.org/wiki/Bolero; https://de.wikipedia.org/wiki/Bolero_(Musikstil); https://ich.unesco.org/en/RL/01990; https://archive.org/details/dancesongsofnati00marz

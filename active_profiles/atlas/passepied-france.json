@@ -1,0 +1,160 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex Baroque floor patterns",
+          "High-speed galloping"
+        ],
+        "counts": "Simplified 1-2-3 count.",
+        "duration_minutes": "3",
+        "game_version": "A circle game where children walk to the left and perform a 'cross-step' when the music changes."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumping",
+          "Rapid changes of direction",
+          "Unstable crossing steps"
+        ],
+        "counts": "Use a simplified 1-2-3 count.",
+        "seated_version": "Perform the arm movements and foot-tapping to the rhythm while seated.",
+        "standing_version": "Perform the ronde walking steps with support, omitting the crossing step if balance is an issue.",
+        "tempo_and_range": "Reduce tempo to a moderate pace; limit range of motion for crossing steps."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Rhythmic support for the dance.",
+      "difficulty": "intermediate",
+      "footwork": "Walking or galloping steps; crossing steps (pass-foot).",
+      "formation_and_space": "Ronde (circle).",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "A crossing step where one foot passes over the other.",
+          "name": "Pass-foot"
+        }
+      ],
+      "tempo_feel": "Fast and light.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Harpsichord",
+        "Orchestral strings",
+        "Traditional Breton instruments"
+      ],
+      "meter": "3/8, 6/8, 3/4 (courtly); 2/4, 4/4 (folk)",
+      "mood_keywords": [
+        "Brisk",
+        "Light",
+        "Pastoral",
+        "Frivolous"
+      ],
+      "musical_form": "Often binary with repeats; courtly suites use contrasting pairs (I, II, I).",
+      "reference_recordings": [
+        {
+          "artist": "Telemann",
+          "title": "Passepieds 1 and 2, from Recorder Suite in A minor"
+        },
+        {
+          "artist": "Léo Delibes",
+          "title": "Passepied from Le roi s'amuse"
+        }
+      ],
+      "rhythm_pattern": "Phrases often start on the last beat of the measure (anacrusis).",
+      "sound_description": "A light, fast-paced triple-meter dance characterized by anacrusis and a playful, pastoral quality.",
+      "tempo_bpm": "Fast",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Walking or galloping steps moving to the left in a circle.",
+        "Stationary crossing step (pass-foot) performed in place."
+      ],
+      "formation": "Ronde (circle).",
+      "level_notes": "Requires agility for the fast tempo and coordination for the crossing footwork.",
+      "rhythm": "Triple meter (3/8, 6/8, or 3/4) or duple meter (folk tradition)."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "6c019dbc5bfadfc306316d1f5f0a9c477dba349920915e99962a37573992da76",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: posture, what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific, standardized steps for the modern Breton fest-noz version of the passepied? Evidence needed: Ethnographic dance manuals from Brittany."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:passepied-france",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Passepied",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "f0711931456d4a93",
+      "next_evidence": "Ethnographic dance manuals from Brittany.",
+      "question": "What are the specific, standardized steps for the modern Breton fest-noz version of the passepied?",
+      "source": "https://fr.wikipedia.org/wiki/Passepied",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate, actionable teaching material for the living tradition."
+    }
+  ],
+  "research_file": "research_results/passepied-france.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "passepied-france",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Passepied",
+    "https://www.wikidata.org/wiki/Q902965",
+    "https://fr.wikipedia.org/wiki/Passepied",
+    "https://es.wikipedia.org/wiki/Paspié",
+    "https://pt.wikipedia.org/wiki/Passepied",
+    "https://de.wikipedia.org/wiki/Passepied",
+    "https://archive.org/details/modernpianocompo02unse",
+    "https://archive.org/details/concertfoliofoli00elma"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

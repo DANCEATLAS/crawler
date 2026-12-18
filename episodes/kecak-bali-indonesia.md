@@ -1,6 +1,6 @@
 # Kecak — episode pack
 
-*Status: draft · built 2026-12-17 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): instruments; a verified recording to listen to
 
@@ -78,7 +78,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Sit cross-legged in a tight concentric circle facing the center
 NARRATION: Sway torso rhythmically to the left and right in unison with adjacent chanters
-NARRATION: Count it: silang / interlocking vocal rhythms.
+NARRATION: Count it: the teacher uses rhythmic vocal syllables like 'yangir', 'ca.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -107,7 +107,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: silang / interlocking vocal rhythms. The meter is Polymetric interlocking voice patterns.
+NARRATION: Count: the teacher uses rhythmic vocal syllables like 'yangir', 'ca. The meter is Polymetric interlocking voice patterns.
 NARRATION: Rhythm pattern: Interlocking 'chak-a-chak-a-chak' polyrhythms with steady 'po-po-po-po' pulse.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,7 +122,7 @@ NARRATION: Drill: Practice rhythmic left-to-right torso swaying
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: silang / interlocking vocal rhythms · repetitions: 3
+COUNTS: the teacher uses rhythmic vocal syllables like 'yangir', 'ca · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Raise both hands above head with palm open and tremble fingers rapidly
@@ -130,7 +130,7 @@ NARRATION: Step 4: Chant interlocking 'chak-a-chak' vocables continuously follow
 NARRATION: Drill: Chant steady 4-count 'chak' syllables on the beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: silang / interlocking vocal rhythms · repetitions: 3
+COUNTS: the teacher uses rhythmic vocal syllables like 'yangir', 'ca · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -149,7 +149,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the entire chorus sequence seated comfortably in a standard chair, executing torso sways and arm movements. · For children: Call-and-response vocal rhythm game where children take turns leading vocal commands ('Diih!') while others chant interlocking 'chak' sounds. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: silang / interlocking vocal rhythms.
+NARRATION: Count-in: the teacher uses rhythmic vocal syllables like 'yangir', 'ca.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -180,7 +180,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: silang / interlocking vocal rhythms. The meter is Polymetric interlocking voice patterns.
+NARRATION: Count: the teacher uses rhythmic vocal syllables like 'yangir', 'ca. The meter is Polymetric interlocking voice patterns.
 NARRATION: Rhythm pattern: Interlocking 'chak-a-chak-a-chak' polyrhythms with steady 'po-po-po-po' pulse.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -194,7 +194,7 @@ NARRATION: Drill: Divide group into two sections for off-beat vocal entry
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: silang / interlocking vocal rhythms · repetitions: 3
+COUNTS: the teacher uses rhythmic vocal syllables like 'yangir', 'ca · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Raise both hands above head with palm open and tremble fingers rapidly
@@ -205,7 +205,7 @@ NARRATION: Drill: Add hand trembling gesture during raised arm sequence
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: silang / interlocking vocal rhythms · repetitions: 3
+COUNTS: the teacher uses rhythmic vocal syllables like 'yangir', 'ca · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -224,7 +224,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the entire chorus sequence seated comfortably in a standard chair, executing torso sways and arm movements. · For children: Call-and-response vocal rhythm game where children take turns leading vocal commands ('Diih!') while others chant interlocking 'chak' sounds. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: silang / interlocking vocal rhythms.
+NARRATION: Count-in: the teacher uses rhythmic vocal syllables like 'yangir', 'ca.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Concentric circles surrounding a central performance arena containing a multi-tiered lamp.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -255,7 +255,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: silang / interlocking vocal rhythms. The meter is Polymetric interlocking voice patterns.
+NARRATION: Count: the teacher uses rhythmic vocal syllables like 'yangir', 'ca. The meter is Polymetric interlocking voice patterns.
 NARRATION: Rhythm pattern: Interlocking 'chak-a-chak-a-chak' polyrhythms with steady 'po-po-po-po' pulse.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -269,7 +269,7 @@ NARRATION: Drill: Respond to vocal commands ('Diih!', 'Chiaaat!') for sudden sto
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: silang / interlocking vocal rhythms · repetitions: 3
+COUNTS: the teacher uses rhythmic vocal syllables like 'yangir', 'ca · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Trembling finger raise: Raising hands high into the air while rapidly trembling fingers during high-intensity chanting.
@@ -278,7 +278,7 @@ NARRATION: Drill: Maintain rhythm while solo character dances in center
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: silang / interlocking vocal rhythms · repetitions: 3
+COUNTS: the teacher uses rhythmic vocal syllables like 'yangir', 'ca · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -297,7 +297,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the entire chorus sequence seated comfortably in a standard chair, executing torso sways and arm movements. · For children: Call-and-response vocal rhythm game where children take turns leading vocal commands ('Diih!') while others chant interlocking 'chak' sounds. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: silang / interlocking vocal rhythms.
+NARRATION: Count-in: the teacher uses rhythmic vocal syllables like 'yangir', 'ca.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Concentric circles surrounding a central performance arena containing a multi-tiered lamp.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -338,8 +338,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: silang / interlocking vocal rhythms
+Counting: the teacher uses rhythmic vocal syllables like 'yangir', 'ca
 Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: silakan disimak dengan baik; yangir yangur yanger yangsir; cak-e cak-cak-e; cak-e cak-e cak-e; cakcak-cak-e; cak-ecak ecak ecak-ecak
+Cues: yangir yangur yanger yangsir; cak-e cak-cak-e; cak-e cak-e cak-e; cakcak-cak-e; cak-ecak ecak ecak-ecak; silakan disimak dengan baik
 
 Sources (5): https://en.wikipedia.org/wiki/Kecak; https://www.wikidata.org/wiki/Q1737691; https://es.wikipedia.org/wiki/Kechak; https://fr.wikipedia.org/wiki/Kecak; https://de.wikipedia.org/wiki/Kecak

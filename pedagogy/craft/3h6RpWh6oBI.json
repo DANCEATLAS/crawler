@@ -10,10 +10,61 @@
    "end": 150,
    "status": "no reader",
    "on": "2026-12-15"
+  },
+  {
+   "start": 0,
+   "end": 150,
+   "status": "read",
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 2,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not show any practical movement exercises being demonstrated with actors in the studio.",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "said elsewhere",
+    "invented"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-18"
   }
  ],
- "moves": [],
+ "moves": [
+  {
+   "t": "0:56",
+   "who": "Simon Pittman",
+   "kind": "the_reason",
+   "says": "Actors are coached to find the passive floating movements and inertia of being in space without having to actively demonstrate them.",
+   "cue": "",
+   "case": "Apollo 13: The Dark Side of the Moon",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "1:25",
+   "who": "Simon Pittman",
+   "kind": "order_of_work",
+   "says": "Actors worked hard on core strength to hold floating postures and shoot from unusual angles in zero gravity simulations.",
+   "cue": "",
+   "case": "Apollo 13: The Dark Side of the Moon",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  }
+ ],
  "tries": {
   "0": 0
- }
+ },
+ "read_to": 150,
+ "speakers": [
+  {
+   "name": "Simon Pittman",
+   "role": "movement director"
+  }
+ ],
+ "people_of_the_craft": [
+  "Simon Pittman"
+ ]
 }

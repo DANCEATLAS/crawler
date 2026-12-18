@@ -1,8 +1,8 @@
 # Troika (dance) — episode pack
 
-*Status: draft · built 2026-12-17 · judge 10.0 · 10/10 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 10.0 · 10/10 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the music & instruments section; the costume & setting section
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the music & instruments section; the costume & setting section
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic rehearsal director focused on crisp timing, light footwork, and seamless trio transitions.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Harnessing the Three-Horse Team
 NARRATION: This is Troika (dance). 1948.
-ON SCREEN: Hero video, first 10 seconds (CEKgwXSFByI)
+ON SCREEN: Hero video — MISSING
 ON SCREEN: Title card: Troika (dance) · Russia · 1948
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: The dance is performed by trios arranged one behind the other in a ci
 NARRATION: The sequence is divided into four equal phases repeated in cycles.
 NARRATION: In phase one, trios hold hands in a line of three and trot forward along the circle.
 NARRATION: Watch for Under-arm arch duck, Shoulder circle and double stamp, Center ejection.
-ON SCREEN: Hero video full screen, 30–45 s (CEKgwXSFByI)
+ON SCREEN: Hero video — MISSING
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Trios positioned in a cortege along a large circle moving counterclockwise.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -308,7 +308,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'CEKgwXSFByI', 'checked_by_vision_model': True, 'title': 'Troika'}
+Hero video: MISSING
 Images: 0 licensed
 Footage: MISSING
 Motifs: A wide overhead shot showing the concentric motion of the large ring and small spinning trios., A close shot of clasped hands rising into an arch as a dancer ducks through., Boot heels striking the floor on the synchronized double foot stamp.
@@ -318,9 +318,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 383 tutorial(s) of the folk-circle family studied · videos studied: 383
+Source: 391 tutorial(s) of the folk-circle family studied · videos studied: 391
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; remate; step kick step kick; hop back; golpe; 1 2 3 4 5 6; let's go; putar
+Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; remate; let's go; putar; golpe; 1 2 3 4 5 6; step kick step kick
 
 Sources (4): https://en.wikipedia.org/wiki/Troika_(dance); https://www.wikidata.org/wiki/Q2471215; https://fr.wikipedia.org/wiki/Troïka_(danse); https://it.wikipedia.org/wiki/Trojka_(danza)

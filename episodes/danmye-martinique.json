@@ -1,0 +1,854 @@
+{
+ "slug": "danmye-martinique",
+ "name": "Danmye",
+ "pack_version": "e2",
+ "built_at": "2026-12-18T18:52:56Z",
+ "researched_at": "2026-12-18T16:55:12Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An authoritative Creole majò, demonstrating crisp discipline, deep respect for drum guidance, and sharp strategic cunning.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Danmye",
+   "Ladja",
+   "Ladjia",
+   "Kokoyé",
+   "Wonpwen"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Danmye",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Drumbeat Duel of Martinique",
+     "This is Danmye. 17th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (e6N37B9B7zs)",
+     "Title card: Danmye · Martinique · 17th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Origins trace back to African traditions brought by enslaved people through Gorée.",
+     "Authors debate specific origins between Senegal, Benin, or syncretism on Gorée, with West African wrestling (Nuba, Senegalese) contributing to its development.",
+     "Scholar T.J. Desch-Obi argues that while West African styles influenced it, core techniques align with the Bantu system (such as engolo), where victory centers on movement aesthetics rather than clear win-loss outcomes."
+    ],
+    "on_screen": [
+     "Map: Martinique · Caribbean",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore",
+    "needs": [
+     "occasions_and_meaning"
+    ]
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Fighters engage inside a circle ('won') formed by supporters ('atlaj').",
+     "Matches open with 'alélawonn' and 'monté matjé tanbou-a' (circling the space in cadence to build concentration and energy) followed by formal salutes ('lonè-respé').",
+     "Combat uses three postures: upright ('pozisyon kò doubout'), low ('pozisyon kò ba'), and very low ('pozisyon kò ba atè').",
+     "Watch for alélawonn, wolo, eskiv."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (e6N37B9B7zs)",
+     "Captions name each signature move as it appears",
+     "Formation: Two fighters moving inside a human circle (won) formed by spectators and supporters."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Combat is regulated by an orchestra ('mizik-la') linked to Kalenda-Bèlè rhythms.",
+     "The primary drum ('tambou') is played by two people simultaneously: one playing the skin and another striking the wooden drum body ('ti-bwa').",
+     "Listen for the tambou (drum), ti-bwa (wooden sticks played on drum body), hand claps, call-and-response vocals.",
+     "A driving Caribbean drum pattern where skin strikes blend with crisp ti-bwa wooden stick beats on the drum body, surrounded by rhythmic hand clapping and resonant Creole chants."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Kalenda-Bèlè percussion cadence played on drum skin and ti-bwa wooden shell."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Practitioners wear designated attire ('dikanman'): students ('apranti') wear black bottoms and a red top; masters ('djoubaka') wear red bottoms and a black top; competition fighters ('katel') wear black bottoms with an open top choice.",
+     "A madras belt ('djouba') with two wide colored stripes may be worn.",
+     "The tradition's emblem is a hummingbird inside a circle, symbolizing the drum and energy circle ('won danmyéa')."
+    ],
+    "on_screen": [
+     "Image gallery: 3 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Historically, elite fighters were honored with the title 'majò'.",
+     "Anthropologist Katherine Dunham documented and filmed ladja matches in Martinique in 1936.",
+     "Known variously as Danmye, Ladja, Ladjia, Kokoyé, and Wonpwen.",
+     "Derived from West and Central African martial arts (including Bantu engolo and West African wrestling traditions) brought to Martinique by enslaved Africans."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Danmye is sibling of Capoeira: Shares similar movement repertoire, inverted kicks, and Bantu athletic origins.",
+     "Danmye is shares music of Calinda: Shares African drum and dance heritage within the Kalenda-Bèlè complex."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. alélawonn (circling the space in cadence)",
+     "monté matjé tanbou-a (approaching the drum to build focus and energy)",
+     "Count it: .",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Inside a ring of singers and hand claps in Martinique, two combatants battle through dynamic kicks and crouches dictated by a single drum.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master ceremonial entrance and basic stance changes.",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master ceremonial entrance and basic stance changes..",
+      "Level: Beginner. Difficulty of the dance overall: advanced.",
+      "Your instructor: An authoritative Creole majò, demonstrating crisp discipline, deep respect for drum guidance, and sharp strategic cunning."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Three combat postures: upright (pozisyon kò doubout), low (pozisyon kò ba), and very low (pozisyon kò ba atè).",
+      "Hand strikes (kou épi lanmen) delivered with open or closed hands, elbow strikes (kou épi koud), and defensive blocking (blokaj).",
+      "Rocking motion in crouched positions, twisting torso for circular kicks and evasions (eskiv)."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Kalenda-Bèlè percussion cadence played on drum skin and ti-bwa wooden shell..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: alélawonn (circling the space in cadence)",
+      "Step 2: monté matjé tanbou-a (approaching the drum to build focus and energy)",
+      "Footwork from the sources: Circling walks, leaps, sweep kicks (balé), circular inverted kicks (wolo), and rapid crouches.",
+      "Drill: Practice alélawonn cadence walking around a circle."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: lonè-respé (formal bow to the drum, referee, partner, and lawonn)",
+      "Step 4: pozisyon kò doubout (entering the upright combat posture)",
+      "Drill: Perform lonè-respé formal bow to the drum."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Shift between upright stance (pozisyon kò doubout) and low stance (pozisyon kò ba)."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Striking with full uncalibrated force; direct forceful contact is restricted in modern practice to prevent injury."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform arm strikes (kou épi lanmen) and defensive dodges (eskiv) while seated, maintaining chest upright. · For children: Play 'Follow the Tambou': children circle in alélawonn, freeze in a low posture when drumming stops, and perform non-contact high-fives as dodge drills."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform arm strikes (kou épi lanmen) and defensive dodges (eskiv) while seated, maintaining chest upright.",
+      "For children: Play 'Follow the Tambou': children circle in alélawonn, freeze in a low posture when drumming stops, and perform non-contact high-fives as dodge drills."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master ceremonial entrance and basic stance changes..",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute core defense and non-contact footwork.",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute core defense and non-contact footwork..",
+      "Level: Intermediate. Difficulty of the dance overall: advanced.",
+      "Your instructor: An authoritative Creole majò, demonstrating crisp discipline, deep respect for drum guidance, and sharp strategic cunning."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Three combat postures: upright (pozisyon kò doubout), low (pozisyon kò ba), and very low (pozisyon kò ba atè).",
+      "Hand strikes (kou épi lanmen) delivered with open or closed hands, elbow strikes (kou épi koud), and defensive blocking (blokaj).",
+      "Rocking motion in crouched positions, twisting torso for circular kicks and evasions (eskiv)."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Kalenda-Bèlè percussion cadence played on drum skin and ti-bwa wooden shell..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: pozisyon kò ba (dropping to a low combat posture)",
+      "Step 2: eskiv (evading an incoming strike)",
+      "Drill: Practice defensive dodging (eskiv) against timed cues."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "alélawonn: Circling run, walk, or leap in cadence around the combat ring before fighting.",
+      "wolo: Inverted circular kick executed while shifting balance to the ground or hands.",
+      "Drill: Perform controlled non-contact kicks (alawonn, balé)."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Execute fluid transitions down to very low posture (pozisyon kò ba atè)."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Striking with full uncalibrated force; direct forceful contact is restricted in modern practice to prevent injury."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform arm strikes (kou épi lanmen) and defensive dodges (eskiv) while seated, maintaining chest upright. · For children: Play 'Follow the Tambou': children circle in alélawonn, freeze in a low posture when drumming stops, and perform non-contact high-fives as dodge drills."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform arm strikes (kou épi lanmen) and defensive dodges (eskiv) while seated, maintaining chest upright.",
+      "For children: Play 'Follow the Tambou': children circle in alélawonn, freeze in a low posture when drumming stops, and perform non-contact high-fives as dodge drills."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Two fighters moving inside a human circle (won) formed by spectators and supporters."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute core defense and non-contact footwork..",
+      "Historically, elite fighters were honored with the title 'majò'.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Combine strikes, circular kicks, and drumming cues in live circle practice.",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Combine strikes, circular kicks, and drumming cues in live circle practice..",
+      "Level: Advanced. Difficulty of the dance overall: advanced.",
+      "Your instructor: An authoritative Creole majò, demonstrating crisp discipline, deep respect for drum guidance, and sharp strategic cunning."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Three combat postures: upright (pozisyon kò doubout), low (pozisyon kò ba), and very low (pozisyon kò ba atè).",
+      "Hand strikes (kou épi lanmen) delivered with open or closed hands, elbow strikes (kou épi koud), and defensive blocking (blokaj).",
+      "Rocking motion in crouched positions, twisting torso for circular kicks and evasions (eskiv)."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Kalenda-Bèlè percussion cadence played on drum skin and ti-bwa wooden shell..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: pozisyon kò ba (dropping to a low combat posture)",
+      "Step 2: eskiv (evading an incoming strike)",
+      "Drill: Drill inverted circular kicks (wolo) returning smoothly to base posture."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "eskiv: Fluid defensive dodge to evade incoming strikes.",
+      "Drill: Practice lité an déviyasyon grappling entry using opponent momentum."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Engage in rhythmic combat flow matching tambou tempo shifts."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Striking with full uncalibrated force; direct forceful contact is restricted in modern practice to prevent injury."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform arm strikes (kou épi lanmen) and defensive dodges (eskiv) while seated, maintaining chest upright. · For children: Play 'Follow the Tambou': children circle in alélawonn, freeze in a low posture when drumming stops, and perform non-contact high-fives as dodge drills."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform arm strikes (kou épi lanmen) and defensive dodges (eskiv) while seated, maintaining chest upright.",
+      "For children: Play 'Follow the Tambou': children circle in alélawonn, freeze in a low posture when drumming stops, and perform non-contact high-fives as dodge drills."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Two fighters moving inside a human circle (won) formed by spectators and supporters."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Combine strikes, circular kicks, and drumming cues in live circle practice..",
+      "Derived from West and Central African martial arts (including Bantu engolo and West African wrestling traditions) brought to Martinique by enslaved Africans.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Kalenda-Bèlè percussion cadence played on drum skin and ti-bwa wooden shell.",
+  "instruments": [
+   "tambou (drum)",
+   "ti-bwa (wooden sticks played on drum body)",
+   "hand claps",
+   "call-and-response vocals"
+  ],
+  "vocal_style": "Improvised call-and-response chants led by singers.",
+  "musical_form": "Cyclical drum cadence with vocal call and audience response driving combat intensity.",
+  "mood": [
+   "combative",
+   "rhythmic",
+   "tense",
+   "hypnotic"
+  ],
+  "sound_description": "A driving Caribbean drum pattern where skin strikes blend with crisp ti-bwa wooden stick beats on the drum body, surrounded by rhythmic hand clapping and resonant Creole chants.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Danmye (Martinique). Rhythm pattern: Kalenda-Bèlè percussion cadence played on drum skin and ti-bwa wooden shell.. Instruments: tambou (drum), ti-bwa (wooden sticks played on drum body), hand claps, call-and-response vocals. Vocal style: Improvised call-and-response chants led by singers.. Form: Cyclical drum cadence with vocal call and audience response driving combat intensity.. Mood: combative, rhythmic, tense, hypnotic. It should sound like this: A driving Caribbean drum pattern where skin strikes blend with crisp ti-bwa wooden stick beats on the drum body, surrounded by rhythmic hand clapping and resonant Creole chants. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "e6N37B9B7zs",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Practitioners wear designated attire ('dikanman'): students ('apranti') wear black bottoms and a red top; masters ('djoubaka') wear red bottoms and a black top; competition fighters ('katel') wear black bottoms with an open top choice. A madras belt ('djouba') with two wide colored stripes may be worn. The tradition's emblem is a hummingbird inside a circle, symbolizing the drum and energy circle ('won danmyéa'). Matches occur within a circle of onlookers.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ASlave_quarters_on_a_sugar_Plantation_Wellcome_L0045265.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ADanmy%C3%A9_Art_Martial_Martinique_%283%29.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ADanmy%C3%A9_Art_Martial_Martinique_%284%29.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Slave_quarters_on_a_sugar_Plantation_Wellcome_L0045265.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Slave_quarters_on_a_sugar_Plantation_Wellcome_L0045265.jpg/1280px-Slave_quarters_on_a_sugar_Plantation_Wellcome_L0045265.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Julien-Léopold Boilly / Wikimedia Commons / CC BY 4.0",
+    "license": "CC BY 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASlave_quarters_on_a_sugar_Plantation_Wellcome_L0045265.jpg",
+    "description": "Slave quarters in a habitation in Martinique, by Jules Boilly, 1826.\nPicture from the book Voyage pittoresque dans les deux Amériques, by Alcide Dessalines d'Orbigny, published in Paris in 1836."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Danmy%C3%A9_Art_Martial_Martinique_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Danmy%C3%A9_Art_Martial_Martinique_%283%29.jpg/1280px-Danmy%C3%A9_Art_Martial_Martinique_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Dalia Del Arte / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADanmy%C3%A9_Art_Martial_Martinique_%283%29.jpg",
+    "description": "Danmyé Art Martial Martinique"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Danmy%C3%A9_Art_Martial_Martinique_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Danmy%C3%A9_Art_Martial_Martinique_%284%29.jpg/1280px-Danmy%C3%A9_Art_Martial_Martinique_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Dalia Del Arte / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADanmy%C3%A9_Art_Martial_Martinique_%284%29.jpg",
+    "description": "Le Danmyé  art martial martiniquais qui s'apparente à la Capoeira brésilienn"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "The bird emblem symbolizing the humming bird at the ring center.",
+   "Two drummers playing one tambou—one on skin, one striking the ti-bwa wooden side.",
+   "Contrast between red and black traditional dikanman uniforms.",
+   "Low crouches and inverted kicks framed by a surrounding circle of clapping supporters."
+  ],
+  "costume_notes": "Practitioners wear designated attire ('dikanman'): students ('apranti') wear black bottoms and a red top; masters ('djoubaka') wear red bottoms and a black top; competition fighters ('katel') wear black bottoms with an open top choice. A madras belt ('djouba') with two wide colored stripes may be worn. The tradition's emblem is a hummingbird inside a circle, symbolizing the drum and energy circle ('won danmyéa'). Matches occur within a circle of onlookers.",
+  "setting_notes": null,
+  "map": {
+   "country": "Martinique",
+   "region": "Caribbean",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "96 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 96,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "uno dos",
+   "deong-ttakki-deongtta-eolssu",
+   "one two three",
+   "satu dua tiga empat",
+   "patia",
+   "lua pati",
+   "le manu",
+   "turn to your right side",
+   "you have to smile",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "licensed reference footage",
+  "the occasions & meaning section"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Danmy%C3%A9",
+  "https://www.wikidata.org/wiki/Q16546068",
+  "https://fr.wikipedia.org/wiki/Danmyé"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "4cd87b27abcf5dfb605988033e48fc2679f5a578d89383a38ba3b80c17d95551",
+ "hero_checked": "pass"
+}

@@ -33,14 +33,21 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Innaby",
   "wikidata_qid": "Q4201156",
   "unesco": false,
-  "hero_video_youtube_id": "HlGsxGyv4lA",
+  "hero_video_youtube_id": "pjJTBYIoQHA",
   "video_stack": [
    {
-    "youtube_id": "HlGsxGyv4lA",
+    "youtube_id": "pjJTBYIoQHA",
     "role": "hero",
-    "title": "İnnabı Rəqsi – Azerbaijan Folk Music",
-    "channel": "bizim muzik",
+    "title": "İnnabı rəqsi",
+    "channel": "Kemale Rzayeva",
     "hd": true
+   },
+   {
+    "youtube_id": "_wFSyzuWfOA",
+    "role": "rendition",
+    "title": "İnnabı rəqsi - Baxşəli Əliyev ",
+    "channel": "RESOUL",
+    "hd": false
    }
   ],
   "tier": "content_ready",
@@ -56,11 +63,13 @@
   "profile_long": "Innaby is a quintessential Azerbaijani national dance that captures the social dynamics of young women and girls during the early 20th century. Historically categorized as an 'everyday life dance,' it transitioned from domestic settings to more formal celebrations such as weddings and public holidays. The dance is defined by a specific tension between its physical execution and its musical tempo; while the individual motions are described as slow, quiet, and deliberate, the overall pace of the music remains moderately lively, creating a sense of restrained energy.\n\nThe performance is inseparable from the sazandars, a traditional musical ensemble. This group typically features the tar, a long-necked lute; the kamancha, a bowed string instrument; and the daf, a frame drum that provides the essential 6/8 rhythmic foundation. The interaction between the dancers and the musicians is central to the festive atmosphere of Azerbaijani parties. The movements emphasize grace and composure, aligning with the cultural expectations of young women in Azerbaijani society during the period of the dance's peak popularity.\n\nWhile the specific footwork patterns are not detailed in surviving general documentation, the dance's character is established through its 'slow and quiet' motions. This suggests a focus on upper body fluidity and subtle transitions rather than athletic leaps or rapid footwork. As a living tradition, Innaby continues to serve as a bridge to Azerbaijan's past, maintaining its role in the repertoire of folk ensembles and community celebrations across the region.",
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-17T17:43:16Z",
-   "soft_fail": []
+   "verdict": "pass",
+   "checked_at": "2026-12-18T17:43:32Z",
+   "soft_fail": [
+    "hd"
+   ]
   },
   "related_slugs": [
    "yalli"
@@ -221,7 +230,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 7,
+  "have": 8,
   "of": 15,
   "missing": [
    {
@@ -245,10 +254,6 @@
     "label": "two or more signature moves"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    },
@@ -262,11 +267,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 9,
+  "gaps": 8,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/innaby.json"
  },
- "fingerprint": "526a88b763d68a67",
- "updated": "2026-12-17"
+ "fingerprint": "1cab2f7fe7a57591",
+ "updated": "2026-12-18"
 }

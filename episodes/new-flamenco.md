@@ -1,6 +1,6 @@
 # New Flamenco — episode pack
 
-*Status: draft · built 2026-12-17 · judge 8.5 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 8.5 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; the costume & setting section; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -289,9 +289,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 76 tutorial(s) of the classical-court family studied · videos studied: 76
+Source: 78 tutorial(s) of the classical-court family studied · videos studied: 78
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two; sindhet; shoulders down; 1; 2; 3; 4; 5; 6; left foot forward; left foot back; bend both of your knees
+Cues: shoulders down; sindhet; one two; pull that belly button in; lift the chest; breathe inhale up; soft knees; 5 6 7 8; phm thp thp; chui; thng; 1 2 3 start
 
 Sources (5): https://en.wikipedia.org/wiki/New_flamenco; https://www.wikidata.org/wiki/Q3053954; https://es.wikipedia.org/wiki/Nuevo_flamenco; https://fr.wikipedia.org/wiki/Nouveau_flamenco; https://pt.wikipedia.org/wiki/Novo_Flamenco

@@ -1,0 +1,156 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex archaic lyrics (use simplified Tongan or sounds)",
+          "Long periods of sitting perfectly still"
+        ],
+        "counts": "Basic 4-beat cycles.",
+        "duration_minutes": "3",
+        "game_version": "A 'follow the leader' game where children mimic the 'haka' of a central 'chief'."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid torso twisting",
+          "Overextending the neck during head accents"
+        ],
+        "counts": "Simple 1-2 or 1-2-3-4 counts based on the tafua beat.",
+        "seated_version": "The dance is natively seated, making it ideal for seniors.",
+        "standing_version": "Not recommended as it breaks the traditional form.",
+        "tempo_and_range": "Maintain the original subtle tempo; reduce the extension of arm reaches if shoulder mobility is limited."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Prescribed arm gestures known as 'haka'",
+      "difficulty": "intermediate",
+      "footwork": "None (seated)",
+      "formation_and_space": "Half-circle formation facing a central guest",
+      "hips_and_torso": "Subtle body accents and swaying while seated",
+      "levels_and_jumps": "Low level (seated); no jumps",
+      "partnering": "None; group synchronization",
+      "posture": "Seated cross-legged on the ground",
+      "signature_moves": [
+        {
+          "description": "The collective term for the prescribed arm movements that form the core of the dance.",
+          "name": "Haka"
+        }
+      ],
+      "tempo_feel": "Peaceful and subtle",
+      "what_to_avoid": "Avoid standing or using modern Tongan gestures not prescribed by the specific tradition being performed."
+    },
+    "music_profile": {
+      "instruments": [
+        "Tafua (bamboo rolled in a mat)",
+        "Sticks"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "peaceful",
+        "subtle",
+        "rhythmic",
+        "archaic"
+      ],
+      "musical_form": "Binary structure: one part percussion only, one part with singing",
+      "reference_recordings": [],
+      "rhythm_pattern": "Steady beating with sticks on rolled mats",
+      "sound_description": "The sound is dominated by the rhythmic, percussive thud of sticks hitting bamboo rolled in mats (tafua). This is layered with a vocal chorus singing archaic verses, creating a soundscape that is both percussive and melodic.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Choral singing, often in archaic Samoan"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Sit cross-legged on the ground in a semi-circular formation",
+        "Perform rhythmic arm gestures (haka) in synchronization with the percussion",
+        "Incorporate subtle head tilts to accent the arm movements",
+        "Maintain a steady torso with slight rhythmic swaying",
+        "Transition from percussion-only movements to sung-chorus movements"
+      ],
+      "formation": "Half-circle (semi-circle) with the guest of honor at the center",
+      "level_notes": "Focus is on precision of arm gestures and maintaining the seated posture with dignity.",
+      "rhythm": "Steady percussive beat provided by sticks on bamboo-rolled mats"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "c80f4bd943f65b428bc50823d391546e41e0f7dc303948a768fd491d38c754a6",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic patterns (meter) used by the tafua players? Evidence needed: https://en.wikipedia.org/wiki/%CA%BBotuhaka"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there archival recordings of the Lapaha version of the 'otuhaka to verify the specific 'prescribed' arm movements? Evidence needed: https://en.wikipedia.org/wiki/%CA%BBotuhaka"
+    ]
+  },
+  "id": "atlas:otuhaka-tonga",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "'Otuhaka",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "04f772d3cef24630",
+      "next_evidence": "https://en.wikipedia.org/wiki/%CA%BBotuhaka",
+      "question": "Are there archival recordings of the Lapaha version of the 'otuhaka to verify the specific 'prescribed' arm movements?",
+      "source": "https://en.wikipedia.org/wiki/%CA%BBotuhaka",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure the 'how_it_is_danced' section can provide specific technical instruction rather than general descriptions."
+    },
+    {
+      "domain": "research",
+      "id": "99d8bf84676b8b3e",
+      "next_evidence": "https://en.wikipedia.org/wiki/%CA%BBotuhaka",
+      "question": "What are the specific rhythmic patterns (meter) used by the tafua players?",
+      "source": "https://en.wikipedia.org/wiki/%CA%BBotuhaka",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide a composer or student with the exact musical structure needed to accompany the dance."
+    }
+  ],
+  "research_file": "research_results/otuhaka-tonga.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "otuhaka-tonga",
+  "sources": [
+    "https://en.wikipedia.org/wiki/%CA%BBotuhaka",
+    "https://www.wikidata.org/wiki/Q4540581"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

@@ -1,8 +1,8 @@
 # Te Buki — episode pack
 
-*Status: draft · built 2026-12-17 · judge 8.5 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 8.5 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; signature moves; the costume & setting section; two or more connections; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; signature moves; the costume & setting section; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Rhythm of the Box: Te Buki
 NARRATION: This is Te Buki. Traditional.
-ON SCREEN: Hero video, first 10 seconds (0ENOTPX-Btk)
+ON SCREEN: Hero video, first 10 seconds (TEnrWt0opZU)
 ON SCREEN: Title card: Te Buki · Kiribati · Traditional
 MUSIC: theme (30 s)
 
@@ -33,7 +33,7 @@ ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-ON SCREEN: Hero video full screen, 30–45 s (0ENOTPX-Btk)
+ON SCREEN: Hero video full screen, 30–45 s (TEnrWt0opZU)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Women dance while a chorus of men sits around a wooden box.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -278,7 +278,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': '0ENOTPX-Btk', 'checked_by_vision_model': False, 'title': 'बुकी फूल Herbe Chha-Buki Fula oldgurungmoviesong'}
+Hero video: {'youtube_id': 'TEnrWt0opZU', 'checked_by_vision_model': True, 'title': 'Traditional dance te buki'}
 Images: 1 licensed — Julie Lyn from Washington, DC, USA / Wikimedia Commons / CC BY 2.0 (CC BY 2.0)
 Footage: MISSING
 Motifs: Wooden box percussion, Coastal Kiribati landscape, Group performance
@@ -288,9 +288,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 95 tutorial(s) of the ritual-sacred family studied · videos studied: 95
+Source: 96 tutorial(s) of the ritual-sacred family studied · videos studied: 96
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; deong-ttakki-deongtta-eolssu; satu dua tiga empat; uno dos; one two three; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; dhalangu thakadhi thakatha thikithathom; thakka dhimmi thakka jonnu; keep those shoulders down
+Cues: 1-2-3; 1-2-3-4; uno dos; deong-ttakki-deongtta-eolssu; one two three; satu dua tiga empat; patia; lua pati; le manu; turn to your right side; you have to smile; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2
 
 Sources (3): https://en.wikipedia.org/wiki/Music_of_Kiribati; https://www.wikidata.org/wiki/Q6942139; https://es.wikipedia.org/wiki/Música_de_Kiribati

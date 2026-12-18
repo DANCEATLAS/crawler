@@ -1,0 +1,175 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Heavy wooden/metal head props",
+          "High acrobatic lifts",
+          "Leaping over tight section loops"
+        ],
+        "counts": "4-count wave steps matching a slow drum beat.",
+        "duration_minutes": "15",
+        "game_version": "A game where children hold a long lightweight fabric banner with poles, taking turns as the 'pearl leader' leading the group through obstacle paths."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "Shoulder stacking",
+          "Rapid running spirals",
+          "Heavy head lifting"
+        ],
+        "counts": "Simple 4-count left-to-right wave motion.",
+        "seated_version": "Performers hold individual handheld ribbons or mini-poles, moving hands side-to-side in a coordinated seated wave rhythm.",
+        "standing_version": "Stationary side-to-side pole swaying in a short line without rapid running or jumping maneuvers.",
+        "tempo_and_range": "Slower percussive tempo with gentle upper-body arm reach."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Synchronized pole wave movement",
+          "source": "https://en.wikipedia.org/wiki/Dragon_dance"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Group ensemble coordinating single-file serpentine movements led by a pearl holder.",
+          "source": "https://en.wikipedia.org/wiki/Dragon_dance"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Two-handed grip on control poles, swinging in succession to produce continuous waves",
+      "difficulty": "intermediate",
+      "footwork": "Running, leaping, and coordinated stepping to maneuver pole formations",
+      "formation_and_space": "Serpentine single file following a lead pearl, traveling in straight lines, loops, spirals, and circles",
+      "hips_and_torso": "Dynamic side-to-side torso swinging aligned with pole section movements",
+      "levels_and_jumps": "Low running footwork combined with jumps over lower dragon sections and high shoulder-standing pyramids",
+      "partnering": "Group coordination across pole handlers; acrobatic stacking of performers on shoulders/legs for height",
+      "posture": "Upright, active athletic stance maintaining pole height control",
+      "signature_moves": [
+        {
+          "description": "The lead dragon head follows the motion of a spherical pearl object held on a pole.",
+          "name": "Dragon Chasing the Pearl"
+        },
+        {
+          "description": "A choreographed pattern forming circular and looping pathways.",
+          "name": "Cloud Cave"
+        },
+        {
+          "description": "A spiral maneuver where the dragon body twists inward on itself.",
+          "name": "Whirlpool"
+        },
+        {
+          "description": "A coiled vertical or central formation wrapping around a point.",
+          "name": "Dragon Encircling the Pillar"
+        }
+      ],
+      "tempo_feel": "Vibrant and continuous, ranging from steady parade marches to rapid competitive sprints",
+      "what_to_avoid": "Avoid out-of-sync pole movements that break the smooth wave pattern or cause pole tangling."
+    },
+    "music_profile": {
+      "instruments": [
+        "drum",
+        "gong",
+        "cymbals"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "festive",
+        "energetic",
+        "joyous",
+        "auspicious"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "Continuous driving percussive rhythm matching head undulations and pattern cues",
+      "sound_description": "A boisterous percussion ensemble driven by a central drum that signals movement changes, accompanied by bright, resonant gongs and clashing cymbals to drive festive public parades.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Grasp pole firmly at chest height with both hands",
+        "Swing pole left and right in rhythmic coordination with adjacent team members",
+        "Follow lead pearl performer along an undulating path while maintaining uniform distance",
+        "Execute synchronized leaps over lower body sections during spiral movements"
+      ],
+      "formation": "Linear single-file team handling consecutive sections of a flexible dragon body on poles",
+      "level_notes": "Basic team waving moves are accessible, while high-speed competitive tricks, jumping over sections, and shoulder-stacking pyramids require advanced acrobatic athletic training.",
+      "rhythm": "Accented percussive beats on drum, gongs, and cymbals guiding undulating speed and pattern changes"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "64134e1d02870703ab06a266691fc896a5526b58261aba31b912ba1bed5aa47b",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "music_structure: meter",
+      "interaction: feedback_rules, prerequisites",
+      "Investigate: What are the specific percussive rhythmic meters and tempos (BPM) used in traditional versus competitive dragon dance routines? Evidence needed: Transcriptions or audio analysis of regional Chinese dragon dance percussion suites."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:dragon-dance-china",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Dragon Dance",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "4ea133418ce3e0cd",
+      "next_evidence": "Transcriptions or audio analysis of regional Chinese dragon dance percussion suites.",
+      "question": "What are the specific percussive rhythmic meters and tempos (BPM) used in traditional versus competitive dragon dance routines?",
+      "source": "https://en.wikipedia.org/wiki/Dragon_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Required to build precise music generator cues and accurate interactive tempo profiles."
+    }
+  ],
+  "research_file": "research_results/dragon-dance-china.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "dragon-dance-china",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dragon_dance",
+    "https://www.wikidata.org/wiki/Q636304",
+    "https://es.wikipedia.org/wiki/Danza_del_dragón",
+    "https://fr.wikipedia.org/wiki/Danse_du_dragon",
+    "https://pt.wikipedia.org/wiki/Dança_do_dragão",
+    "https://de.wikipedia.org/wiki/Drachentanz"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

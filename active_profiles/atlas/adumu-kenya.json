@@ -1,0 +1,145 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Often holding spears and shields; generally kept close to the body rather than used for momentum.",
+      "difficulty": "advanced",
+      "footwork": "Vertical leaps performed on the balls of the feet; heels must not touch the ground.",
+      "formation_and_space": "A circle formation where dancers take turns jumping in the center.",
+      "hips_and_torso": "Rigid and vertical; no swaying or bending during the leap.",
+      "levels_and_jumps": "Exclusively high vertical jumps.",
+      "partnering": "None; individual competitive display within a group context.",
+      "posture": "Bodies kept as straight and upright as possible.",
+      "signature_moves": [
+        {
+          "description": "A high jump performed with a completely straight body and stiff legs.",
+          "name": "The Vertical Leap"
+        }
+      ],
+      "tempo_feel": "Acrobatic and energetic.",
+      "what_to_avoid": "Avoid bending the knees excessively or letting the heels strike the ground, which signals a lack of stamina."
+    },
+    "music_profile": {
+      "instruments": [
+        "Drums",
+        "Rattles",
+        "Horns",
+        "Human voice (chants)"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "Energetic",
+        "Competitive",
+        "Heroic",
+        "Rhythmic"
+      ],
+      "musical_form": "Cyclical chanting that accompanies the rotation of jumpers.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Rhythmic and melodic accompaniment provided by chanting and percussion.",
+      "sound_description": "The sound is dominated by deep, rhythmic vocal chanting from the circle of warriors, punctuated by the sharp sounds of rattles and the occasional blast of a traditional horn.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Traditional Maasai songs and chants, often call-and-response."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Form a circular perimeter with other participants.",
+        "Step into the center of the circle.",
+        "Keep the torso and legs perfectly straight and rigid.",
+        "Leap vertically using only the balls of the feet.",
+        "Land without allowing the heels to touch the ground.",
+        "Repeat the jump, attempting to increase height with each leap."
+      ],
+      "formation": "A circle of participants with soloists or small groups jumping in the center.",
+      "level_notes": "Beginners should focus on the 'heels-up' landing before attempting maximum height.",
+      "rhythm": "Driven by rhythmic vocal chanting and the pulse of drums or rattles."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "55d7c6dc6a19bf88e16723e1706a70940f9de4bcbcd73f6b68bb5e2f171664fd",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific vocal cues that signal the next dancer to enter the circle? Evidence needed: Field recordings of Eunoto ceremonies."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What is the exact maximum height reached by top practitioners? Evidence needed: https://artsandculture.google.com/story/adamu-the-maasai-moran-dance/6AVR3-7-O-3-Lg"
+    ]
+  },
+  "id": "atlas:adumu-kenya",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Adumu",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "2a19a620e9e93c25",
+      "next_evidence": "https://artsandculture.google.com/story/adamu-the-maasai-moran-dance/6AVR3-7-O-3-Lg",
+      "question": "What is the exact maximum height reached by top practitioners?",
+      "source": "https://en.wikipedia.org/wiki/Adumu",
+      "status": "candidate_unreviewed",
+      "why_needed": "To set realistic but challenging targets for an interactive motion-tracking system."
+    },
+    {
+      "domain": "research",
+      "id": "89d8ddd11a6f12ab",
+      "next_evidence": "Field recordings of Eunoto ceremonies.",
+      "question": "Are there specific vocal cues that signal the next dancer to enter the circle?",
+      "source": "https://it.wikipedia.org/wiki/Adumu",
+      "status": "candidate_unreviewed",
+      "why_needed": "To allow a digital system to recognize the transition between 'waiting' and 'jumping' phases."
+    }
+  ],
+  "research_file": "research_results/adumu-kenya.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "adumu-kenya",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Adumu",
+    "https://www.wikidata.org/wiki/Q64144927",
+    "https://es.wikipedia.org/wiki/Adumu",
+    "https://fr.wikipedia.org/wiki/Adumu",
+    "https://de.wikipedia.org/wiki/Adumu",
+    "https://it.wikipedia.org/wiki/Adumu"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

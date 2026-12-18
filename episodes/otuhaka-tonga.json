@@ -1,0 +1,822 @@
+{
+ "slug": "otuhaka-tonga",
+ "name": "'Otuhaka",
+ "pack_version": "e2",
+ "built_at": "2026-12-18T18:52:57Z",
+ "researched_at": "2026-12-18T17:10:30Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A respected elder or 'punake' from Lapaha who emphasizes precision and historical continuity.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "'Otuhaka",
+   "Otuhaka",
+   "'Otu haka",
+   "Tongan seated dance"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet 'Otuhaka",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The King's Morning Song",
+     "This is 'Otuhaka. Ancient Tongan tradition."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (aiWc1GLzNSI)",
+     "Title card: 'Otuhaka · Tonga · Ancient Tongan tradition"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The 'otuhaka is an ancient Tongan tradition closely associated with the Tu'i Tonga, the spiritual kings.",
+     "It was originally performed by elderly women of high rank who were too senior to stand.",
+     "The village of Lapaha is recognized as the primary guardian of these traditions."
+    ],
+    "on_screen": [
+     "Map: Tonga · Oceania",
+     "Image — MISSING"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Originally a ritual of homage and a royal wake-up call, the 'otuhaka now serves as a formal display of Tongan heritage.",
+     "It carries historical meaning through its lyrics, which document events ranging from ancient maritime voyages to the 1900 annexation of Tutuila.",
+     "It is considered the direct predecessor to the mā'ulu'ulu.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Performers sit cross-legged on the ground, typically arranged in a half-circle.",
+     "The dance consists of 'haka' (arm gestures) accompanied by subtle accents from the head and body.",
+     "The movements are strictly prescribed by tradition.",
+     "Watch for Haka."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (aiWc1GLzNSI)",
+     "Captions name each signature move as it appears",
+     "Formation: Half-circle formation facing a central guest"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The music is defined by the 'tafua,' which are bamboo poles rolled up inside a mat.",
+     "This bundle is struck with sticks to maintain a steady beat.",
+     "Listen for the Tafua (bamboo rolled in a mat), Sticks.",
+     "The sound is dominated by the rhythmic, percussive thud of sticks hitting bamboo rolled in mats (tafua). This is layered with a vocal chorus singing archaic verses, creating a soundscape that is both percussive and melodic."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Steady beating with sticks on rolled mats"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The dance is traditionally performed outdoors or in ceremonial spaces where dancers can sit on the ground.",
+     "The spatial arrangement is a half-circle with the guest of honor at the center.",
+     "Historically, it was performed early in the morning as a subtle way to wake the King."
+    ],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "The people of Lapaha are cited as the traditional guardians of the 'otuhaka.",
+     "Dance masters (punake) maintain specific versions of the choreography, each claiming their lineage stems from ancient times.",
+     "While the core tradition is Tongan, the dance incorporates significant Samoan linguistic and thematic elements.",
+     "The 'otuhaka is the direct ancestor of the mā'ulu'ulu."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "'Otuhaka is parent of mā'ulu'ulu: The 'otuhaka is the direct ancestor of the mā'ulu'ulu.",
+     "'Otuhaka is sibling of ula: Historically, the 'otuhaka was often followed by the 'ula."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Sit cross-legged on the ground in a semi-circular formation",
+     "Perform rhythmic arm gestures (haka) in synchronization with the percussion",
+     "Count it: .",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover the ancient seated dance used to wake Tongan royalty through rhythmic bamboo beats and archaic Samoan chants.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the seated posture and basic rhythm",
+   "level": "beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the seated posture and basic rhythm.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A respected elder or 'punake' from Lapaha who emphasizes precision and historical continuity."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Seated cross-legged on the ground",
+      "Prescribed arm gestures known as 'haka'",
+      "Subtle body accents and swaying while seated"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Steady beating with sticks on rolled mats.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Sit cross-legged on the ground in a semi-circular formation",
+      "Step 2: Perform rhythmic arm gestures (haka) in synchronization with the percussion",
+      "Drill: Practice sitting cross-legged with a straight but relaxed spine"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Incorporate subtle head tilts to accent the arm movements",
+      "Step 4: Maintain a steady torso with slight rhythmic swaying",
+      "Drill: Clap the basic tafua beat (1-2-1-2)"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Synchronize a simple side-to-side head tilt with the beat"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid standing or using modern Tongan gestures not prescribed by the specific tradition being performed."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: The dance is natively seated, making it ideal for seniors. · For children: A 'follow the leader' game where children mimic the 'haka' of a central 'chief'."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: The dance is natively seated, making it ideal for seniors.",
+      "For children: A 'follow the leader' game where children mimic the 'haka' of a central 'chief'."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the seated posture and basic rhythm.",
+      "Originally a ritual of homage and a royal wake-up call, the 'otuhaka now serves as a formal display of Tongan heritage.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute basic arm gestures (haka)",
+   "level": "intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute basic arm gestures (haka).",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A respected elder or 'punake' from Lapaha who emphasizes precision and historical continuity."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Seated cross-legged on the ground",
+      "Prescribed arm gestures known as 'haka'",
+      "Subtle body accents and swaying while seated"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Steady beating with sticks on rolled mats.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Transition from percussion-only movements to sung-chorus movements",
+      "Drill: Learn the 'row' movement: extending arms forward in unison"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Haka: The collective term for the prescribed arm movements that form the core of the dance.",
+      "Drill: Practice the subtle wrist flick at the end of a gesture"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Coordinate arm movements with the sung chorus verses"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid standing or using modern Tongan gestures not prescribed by the specific tradition being performed."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: The dance is natively seated, making it ideal for seniors. · For children: A 'follow the leader' game where children mimic the 'haka' of a central 'chief'."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: The dance is natively seated, making it ideal for seniors.",
+      "For children: A 'follow the leader' game where children mimic the 'haka' of a central 'chief'."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Half-circle formation facing a central guest"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute basic arm gestures (haka).",
+      "The people of Lapaha are cited as the traditional guardians of the 'otuhaka.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Perform a full sequence with traditional nuances",
+   "level": "advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Perform a full sequence with traditional nuances.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A respected elder or 'punake' from Lapaha who emphasizes precision and historical continuity."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Seated cross-legged on the ground",
+      "Prescribed arm gestures known as 'haka'",
+      "Subtle body accents and swaying while seated"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Steady beating with sticks on rolled mats.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Maintain a steady torso with slight rhythmic swaying",
+      "Step 2: Transition from percussion-only movements to sung-chorus movements",
+      "Drill: Memorize a sequence of 4-5 prescribed haka"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Haka: The collective term for the prescribed arm movements that form the core of the dance.",
+      "Drill: Maintain the half-circle formation spatial awareness"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Integrate the body accents without losing the seated stability"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid standing or using modern Tongan gestures not prescribed by the specific tradition being performed."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: The dance is natively seated, making it ideal for seniors. · For children: A 'follow the leader' game where children mimic the 'haka' of a central 'chief'."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: The dance is natively seated, making it ideal for seniors.",
+      "For children: A 'follow the leader' game where children mimic the 'haka' of a central 'chief'."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Half-circle formation facing a central guest"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Perform a full sequence with traditional nuances.",
+      "The 'otuhaka is the direct ancestor of the mā'ulu'ulu.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Steady beating with sticks on rolled mats",
+  "instruments": [
+   "Tafua (bamboo rolled in a mat)",
+   "Sticks"
+  ],
+  "vocal_style": "Choral singing, often in archaic Samoan",
+  "musical_form": "Binary structure: one part percussion only, one part with singing",
+  "mood": [
+   "peaceful",
+   "subtle",
+   "rhythmic",
+   "archaic"
+  ],
+  "sound_description": "The sound is dominated by the rhythmic, percussive thud of sticks hitting bamboo rolled in mats (tafua). This is layered with a vocal chorus singing archaic verses, creating a soundscape that is both percussive and melodic.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of 'Otuhaka (Tonga). Rhythm pattern: Steady beating with sticks on rolled mats. Instruments: Tafua (bamboo rolled in a mat), Sticks. Vocal style: Choral singing, often in archaic Samoan. Form: Binary structure: one part percussion only, one part with singing. Mood: peaceful, subtle, rhythmic, archaic. It should sound like this: The sound is dominated by the rhythmic, percussive thud of sticks hitting bamboo rolled in mats (tafua). This is layered with a vocal chorus singing archaic verses, creating a soundscape that is both percussive and melodic. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "aiWc1GLzNSI",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "The dance is traditionally performed outdoors or in ceremonial spaces where dancers can sit on the ground. The spatial arrangement is a half-circle with the guest of honor at the center. Historically, it was performed early in the morning as a subtle way to wake the King.",
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [],
+  "motifs": [
+   "The rolled mat (tafua) being struck",
+   "Hands moving in perfect unison against a green landscape",
+   "The half-circle formation from an aerial view",
+   "The faces of elders in Lapaha"
+  ],
+  "costume_notes": "The dance is traditionally performed outdoors or in ceremonial spaces where dancers can sit on the ground. The spatial arrangement is a half-circle with the guest of honor at the center. Historically, it was performed early in the morning as a subtle way to wake the King.",
+  "setting_notes": "Originally a ritual of homage and a royal wake-up call, the 'otuhaka now serves as a formal display of Tongan heritage. It carries historical meaning through its lyrics, which document events ranging from ancient maritime voyages to the 1900 annexation of Tutuila. It is considered the direct predecessor to the mā'ulu'ulu.",
+  "map": {
+   "country": "Tonga",
+   "region": "Oceania",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "78 tutorial(s) of the classical-court family studied",
+  "videos_studied": 78,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, side, back",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "shoulders down",
+   "sindhet",
+   "one two",
+   "pull that belly button in",
+   "lift the chest",
+   "breathe inhale up",
+   "soft knees",
+   "5 6 7 8",
+   "phm thp thp",
+   "chui",
+   "thng",
+   "1 2 3 start"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "warmup",
+   "breakdown",
+   "full_demo",
+   "slow_practice",
+   "follow_along",
+   "music_practice"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/%CA%BBotuhaka",
+  "https://www.wikidata.org/wiki/Q4540581"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "36c8d861ee273a0bafdfb7bd4f9bd3dfe93cd94b314d624d932f569669454c71",
+ "hero_checked": "pass"
+}

@@ -83,6 +83,17 @@
     "ratio": 0.25,
     "evidence": [],
     "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "lQzcTm5qigo",
+    "title": "Athens dance class  Trata from Megara",
+    "channel": "Jim Gold International",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.25,
+    "evidence": [],
+    "lesson_status": "candidate"
    }
   ],
   "related_slugs": [
@@ -406,6 +417,154 @@
    }
   },
   {
+   "youtube_id": "2J4NM1kYTV8",
+   "url": "https://www.youtube.com/watch?v=2J4NM1kYTV8",
+   "title": "Trata - Teach | טראטה - לימוד",
+   "channel": "Rokdim",
+   "analysed_on": "2026-12-18",
+   "level": "beginner",
+   "language": "Hebrew",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:04",
+     "seconds": 4,
+     "segment": "intro",
+     "note": "The teacher introduces the dance and its origins."
+    },
+    {
+     "t": "0:13",
+     "seconds": 13,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the first part of the dance."
+    },
+    {
+     "t": "0:30",
+     "seconds": 30,
+     "segment": "slow_practice",
+     "note": "The teacher and the group practice the first part of the dance slowly."
+    },
+    {
+     "t": "0:49",
+     "seconds": 49,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the second part of the dance."
+    },
+    {
+     "t": "1:01",
+     "seconds": 61,
+     "segment": "slow_practice",
+     "note": "The teacher and the group practice the second part of the dance slowly."
+    },
+    {
+     "t": "1:14",
+     "seconds": 74,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the third part of the dance."
+    },
+    {
+     "t": "1:37",
+     "seconds": 97,
+     "segment": "slow_practice",
+     "note": "The teacher and the group practice the third part of the dance slowly."
+    }
+   ],
+   "steps": [
+    {
+     "name": "בית ראשון",
+     "counts": "1-2-3",
+     "description": "A series of steps involving a side step, a look to the left, and a forward step."
+    },
+    {
+     "name": "הצידה",
+     "counts": "1-2-3",
+     "description": "A series of steps involving side steps to the back and a forward step with a slight bend."
+    },
+    {
+     "name": "בית שני",
+     "counts": "1-2-3",
+     "description": "A series of steps involving a side step, a look to the back and front, and a side step with a slight bend."
+    }
+   ],
+   "cues": [
+    "ימין ירידה",
+    "מבט שמאלה",
+    "הצידה לאחור",
+    "לפנים עם כפיפה קלה",
+    "מהר מהר"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions while demonstrating the movements alongside a group. He maintains a steady pace, frequently repeating the steps and counts to ensure the students follow along.",
+   "distinctive_method": "The teacher uses a combination of verbal cues and physical demonstration to teach the dance, breaking it down into smaller, more manageable parts.",
+   "what_works": [
+    "The teacher breaks down the dance into manageable parts.",
+    "The teacher demonstrates the steps clearly and repeats them multiple times."
+   ],
+   "what_hinders": [
+    "The video lacks a full demonstration with music."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher introduces the dance and its origins while standing in front of the group.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 13,
+     "end_s": 20,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the first part of the dance, showing the steps and arm movements.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 30,
+     "end_s": 40,
+     "topic": "movement",
+     "observation": "The teacher and the group practice the first part of the dance together.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 49,
+     "end_s": 55,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the second part of the dance, showing the steps and arm movements.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 101,
+     "end_s": 110,
+     "topic": "movement",
+     "observation": "The teacher and the group practice the second part of the dance together.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 137,
+     "end_s": 145,
+     "topic": "movement",
+     "observation": "The teacher and the group practice the third part of the dance together.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "lQzcTm5qigo",
    "url": "https://www.youtube.com/watch?v=lQzcTm5qigo",
    "title": "Athens dance class  Trata from Megara",
@@ -538,6 +697,6 @@
   "polished": false,
   "file": "episodes/trata.json"
  },
- "fingerprint": "6dad9c304ba0346e",
- "updated": "2026-12-17"
+ "fingerprint": "de51adbf92ec83bc",
+ "updated": "2026-12-18"
 }

@@ -1,8 +1,8 @@
 # Get Silly — episode pack
 
-*Status: draft · built 2026-12-17 · judge 7.95 · 5/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 7.95 · 5/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a hero video; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; two or more connections; teaching steps written out
+**Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic hip-hop historian with a focus on the late 2000s Atlanta scene.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Gold Standard of Getting Silly
 NARRATION: This is Get Silly. 2008.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (WeERze0e8tA)
 ON SCREEN: Title card: Get Silly · United States · 2008
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Getting Silly.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (WeERze0e8tA)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Informal group or solo
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -304,7 +304,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Dancers typically wear 2008-era streetwear. The music video setting includes urban environments and television studio stages, reflecting the dance's origins in social and broadcast media.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'WeERze0e8tA', 'checked_by_vision_model': False, 'title': 'Anime Get Silly'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Finger snaps, 2008 streetwear, BET 106 & Park studio set, Gold record plaques
@@ -314,9 +314,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 203 tutorial(s) of the street-urban family studied · videos studied: 203
+Source: 204 tutorial(s) of the street-urban family studied · videos studied: 204
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two three four; cross; 5-6-7-8; let's go; hit; bend your knees; side step; right left right left; four steps to the right; step touch; out; in
+Cues: one two three four; cross; 5-6-7-8; bend your knees; let's go; hit; stop; shoulders back; out; 5 6 7 8; side step; lean back
 
 Sources (2): https://en.wikipedia.org/wiki/Get_Silly; https://www.wikidata.org/wiki/Q5554159

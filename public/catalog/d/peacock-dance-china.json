@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "peacock-dance-china",
  "name": "Peacock Dance (Dai)",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "CN"
@@ -437,24 +437,134 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   }
-  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "rhythm": "lesson",
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "1YC_jIuTVo0",
+   "url": "https://www.youtube.com/watch?v=1YC_jIuTVo0",
+   "title": "CHINESE DANCE TUTORIAL: 孔雀舞 (傣族舞) PART1 S2 -ONLINE DANCE CLASS BDDS",
+   "channel": "Butterflydreamdancer",
+   "analysed_on": "2026-12-18",
+   "level": "beginner",
+   "language": "Indonesian",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:36",
+     "seconds": 36,
+     "segment": "intro",
+     "note": "The teacher introduces the Dai ethnic dance."
+    },
+    {
+     "t": "0:57",
+     "seconds": 57,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the hand patterns."
+    },
+    {
+     "t": "2:07",
+     "seconds": 127,
+     "segment": "breakdown",
+     "note": "The teacher explains the footwork."
+    },
+    {
+     "t": "3:30",
+     "seconds": 210,
+     "segment": "context",
+     "note": "The teacher compares the Dai dance with the Tibetan dance."
+    },
+    {
+     "t": "5:36",
+     "seconds": 336,
+     "segment": "breakdown",
+     "note": "The teacher starts the first part of the dance."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Hand Pattern 1",
+     "counts": "1-8",
+     "description": "Four fingers closed, thumb at 45 degrees facing up."
+    },
+    {
+     "name": "Hand Pattern 2",
+     "counts": "1-8",
+     "description": "Thumb and index finger joined, three fingers open."
+    },
+    {
+     "name": "Footwork",
+     "counts": "1-8",
+     "description": "Heel-toe movement with knee flexion."
+    }
+   ],
+   "cues": [
+    "tangan seperti ini",
+    "kaki naik ke atas",
+    "kepala lihat ke atas"
+   ],
+   "images": [
+    "seperti kepala burung merak",
+    "seperti kita bawa barang di belakang"
+   ],
+   "common_mistakes": [
+    "the teacher corrects the posture of the back and the position of the arms"
+   ],
+   "safety": [
+    "the teacher advises to keep the body straight and the knees bent"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions with a focus on hand and body positioning. He frequently demonstrates the movements from different angles to ensure the student understands the nuances of the dance.",
+   "distinctive_method": "The teacher uses a comparative approach, contrasting the Dai dance with the Tibetan dance to highlight the differences in posture and movement.",
+   "what_works": [
+    "the teacher breaks down the movements into small, manageable parts",
+    "the teacher uses clear verbal cues and visual demonstrations"
+   ],
+   "what_hinders": [
+    "the video is a bit long and the teacher repeats the same movements multiple times"
+   ],
+   "evidence": [
+    {
+     "start_s": 57,
+     "end_s": 120,
+     "topic": "teaching",
+     "observation": "The teacher demonstrates the hand patterns by showing them close to the camera.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 207,
+     "end_s": 250,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the footwork by showing the heel-toe movement.",
+     "viewpoint": "back, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 330,
+     "end_s": 400,
+     "topic": "teaching",
+     "observation": "The teacher compares the posture of the Dai dance with the Tibetan dance.",
+     "viewpoint": "side, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -464,6 +574,6 @@
   "polished": false,
   "file": "episodes/peacock-dance-china.json"
  },
- "fingerprint": "135401cdb6fcb9ce",
- "updated": "2026-12-17"
+ "fingerprint": "7c0b7c9b74b5a40d",
+ "updated": "2026-12-18"
 }

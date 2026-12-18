@@ -31,6 +31,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Hiplet_(dance_style)",
   "wikidata_qid": "Q28457579",
   "unesco": false,
+  "hero_video_youtube_id": "lxvUfgAKZi8",
+  "video_stack": [
+   {
+    "youtube_id": "lxvUfgAKZi8",
+    "role": "hero",
+    "title": "Hip-Hop En Pointe: The Rhythm and Beat of Hiplet",
+    "channel": "Great Big Story",
+    "hd": true
+   },
+   {
+    "youtube_id": "VJqmS2nmYos",
+    "role": "rendition",
+    "title": "Chicago's Hiplet Ballerinas perform",
+    "channel": "ABC 7 Chicago",
+    "hd": true
+   },
+   {
+    "youtube_id": "6auAfHSE4UM",
+    "role": "rendition",
+    "title": "They Changed Ballet Forever | Hiplet Ballerinas | AGT",
+    "channel": "America's Got Talent",
+    "hd": true
+   },
+   {
+    "youtube_id": "creFTOsKD2c",
+    "role": "rendition",
+    "title": "Performance | The Hiplet Ballerinas | TEDxSanFrancisco",
+    "channel": "TEDx Talks",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -44,6 +75,12 @@
   "profile_long": "Hiplet is a newly recognized dance style that fuses traditional classical ballet with urban hip hop. The term was first coined in 2009, but the style's roots extend back much further. Its creation is attributed to Homer Hans Bryant of the Chicago Multi-Cultural Dance Center (CMDC), building upon precedents such as his 1992 'Rap Ballet' and mid-twentieth-century attempts by artists to cross racialized and gendered dance boundaries. Today, the CMDC remains the only studio in the world that trains dancers specifically in hiplet, with students typically ranging from 12 to 16 years of age.\n\nThe style is notable for its combination of ballet-style movement, which is ethnographically Eurocentric and primarily white, and hip hop, which is rooted in African dance and urban culture from communities of color. Ballet serves as the core of hiplet, and strong technical skills are imperative to safely practice the discipline. Dancers train for years to advance to pointe work. Performers usually wear traditional ballet attire, including buns, leotards, and tights, with many dancers wearing tights and pointe shoes dyed to match their skin color. Visually, hiplet resembles traditional ballet mixed with sharper angles and less restricted movements, all set to urban music rather than conventional classical compositions.\n\nBeyond its technical execution, hiplet carries a powerful social impact within the dance world. Homer Hans Bryant has worked alongside notable figures like Misty Copeland to demonstrate success in traditional ballet while helping Black dancers express a more contemporary, culturally reflective art form. This provides young, predominantly Black dancers of color the opportunity to train in an art discipline that has historically excluded them due to established white-centric physical canons.\n\nThe dissemination of hiplet is a striking example of performance as media consumption. After gaining initial notoriety through Instagram in May 2016—where a performance video accumulated thousands of views—the dancers were invited to perform on televised broadcasts including ABC News and Good Morning America, followed by a presentation at TEDx. This digital journey highlights the tension between performance and archive in dance, demonstrating how digital recordings preserve ephemeral movement traditions and foster participatory media culture while interacting with the cultural contexts of their origins.",
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-18T17:48:05Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "ballet",
    "hip-hop"
@@ -188,7 +225,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 6,
+  "have": 7,
   "of": 15,
   "missing": [
    {
@@ -216,10 +253,6 @@
     "label": "the instruments and what the music sounds like"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    },
@@ -233,11 +266,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 8,
+  "gaps": 7,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/hiplet-dance-style.json"
  },
- "fingerprint": "6e470c637fc216d3",
- "updated": "2026-12-03"
+ "fingerprint": "a0b84f1dec98d0f7",
+ "updated": "2026-12-18"
 }

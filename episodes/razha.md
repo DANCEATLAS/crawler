@@ -1,8 +1,8 @@
 # Razha — episode pack
 
-*Status: draft · built 2026-12-17 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A respected tribal elder who emphasizes that the strength of the leap reflects the strength of one's word.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Sword and the Verse
 NARRATION: This is Razha. Traditional.
-ON SCREEN: Hero video, first 10 seconds (9XXByLk0-LQ)
+ON SCREEN: Hero video, first 10 seconds (1M_VXx7RF4o)
 ON SCREEN: Title card: Razha · Oman · Traditional
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: The dance is performed by men standing in two facing rows.
 NARRATION: The primary movement involves leaping into the air while holding a heavy sword.
 NARRATION: Upon landing, the dancer must remain perfectly stable and upright.
 NARRATION: Watch for The Razha Leap, Sword Toss.
-ON SCREEN: Hero video full screen, 30–45 s (9XXByLk0-LQ)
+ON SCREEN: Hero video full screen, 30–45 s (1M_VXx7RF4o)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Two facing rows in an outdoor space called Al-Maqam.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -321,7 +321,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Performers typically carry traditional Omani swords and shields. In modern social contexts, wooden replicas or sticks (assa) may be used, though the heavy sword remains the standard for the traditional Razha leap. The dance is performed outdoors in a designated space called Al-Maqam, frequently located near cultural or historical landmarks.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': '9XXByLk0-LQ', 'checked_by_vision_model': False, 'title': None}
+Hero video: {'youtube_id': '1M_VXx7RF4o', 'checked_by_vision_model': True, 'title': 'The Razha |Raswa | Traditional dance |Omanfolk dance #traditionaldance #traditional#oman #folkmusic'}
 Images: 2 licensed — Elvert Barnes / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); Hans Birger Nilsen / Wikimedia Commons / CC BY-SA 2.0 (CC BY-SA 2.0)
 Footage: MISSING
 Motifs: The glint of sunlight on a descending sword, Dust rising from a firm, two-footed landing, The symmetrical lines of men in traditional Omani dress, The weathered surface of the Rahmani drum
@@ -331,9 +331,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 383 tutorial(s) of the folk-circle family studied · videos studied: 383
+Source: 391 tutorial(s) of the folk-circle family studied · videos studied: 391
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; remate; step kick step kick; hop back; golpe; 1 2 3 4 5 6; let's go; putar
+Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; remate; let's go; putar; golpe; 1 2 3 4 5 6; step kick step kick
 
 Sources (4): https://en.wikipedia.org/wiki/Music_of_Oman; https://www.wikidata.org/wiki/Q3328734; https://fr.wikipedia.org/wiki/Musique_omanie; https://ich.unesco.org/en/RL/01965

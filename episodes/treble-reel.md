@@ -1,6 +1,6 @@
 # Treble reel — episode pack
 
-*Status: draft · built 2026-12-17 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); notable figures
 
@@ -143,9 +143,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Excessive arm movement, torso swaying, or falling behind the steady 2/2 pulse.
-NARRATION: Teachers of this dance warn against: not pulling up enough
 NARRATION: Teachers of this dance warn against: dropping heels and creating extra sounds that muddy the rhythm
 NARRATION: Teachers of this dance warn against: knees going out instead of staying together and turned out
+NARRATION: Teachers of this dance warn against: not pulling up enough
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform toe and heel rhythm beats seated upright in a chair to the 2/2 reel pulse. · For children: 'Rhythm Mimic': Kids imitate simple 4-beat percussive patterns stamped out by the instructor.
 MUSIC: silence
@@ -219,9 +219,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Excessive arm movement, torso swaying, or falling behind the steady 2/2 pulse.
-NARRATION: Teachers of this dance warn against: not pulling up enough
 NARRATION: Teachers of this dance warn against: dropping heels and creating extra sounds that muddy the rhythm
 NARRATION: Teachers of this dance warn against: knees going out instead of staying together and turned out
+NARRATION: Teachers of this dance warn against: not pulling up enough
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform toe and heel rhythm beats seated upright in a chair to the 2/2 reel pulse. · For children: 'Rhythm Mimic': Kids imitate simple 4-beat percussive patterns stamped out by the instructor.
 MUSIC: silence
@@ -292,9 +292,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Excessive arm movement, torso swaying, or falling behind the steady 2/2 pulse.
-NARRATION: Teachers of this dance warn against: not pulling up enough
 NARRATION: Teachers of this dance warn against: dropping heels and creating extra sounds that muddy the rhythm
 NARRATION: Teachers of this dance warn against: knees going out instead of staying together and turned out
+NARRATION: Teachers of this dance warn against: not pulling up enough
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform toe and heel rhythm beats seated upright in a chair to the 2/2 reel pulse. · For children: 'Rhythm Mimic': Kids imitate simple 4-beat percussive patterns stamped out by the instructor.
 MUSIC: silence
@@ -341,7 +341,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 7-2-3-and-8-2-3
 Demonstration: views used by most teachers: back, front; tempo progression: slow → full; repetitions per step: about 2
-Cues: bang step; bang step treble hop toe heel down; down treble switch treble up; down treble treble step in; bang; step; treble; hop back; 7-2-3 and 8-2-3; treble hop back; treble step in; let's try this all together
-Common mistakes the studied teachers name: not pulling up enough; dropping heels and creating extra sounds that muddy the rhythm; knees going out instead of staying together and turned out
+Cues: bang; step; treble; hop back; 7-2-3 and 8-2-3; treble hop back; treble step in; bang step; bang step treble hop toe heel down; down treble switch treble up; down treble treble step in; let's try this all together
+Common mistakes the studied teachers name: dropping heels and creating extra sounds that muddy the rhythm; knees going out instead of staying together and turned out; not pulling up enough
 
 Sources (6): https://en.wikipedia.org/wiki/Reel_(dance); https://www.wikidata.org/wiki/Q118120; https://es.wikipedia.org/wiki/Reel; https://fr.wikipedia.org/wiki/Reel; https://de.wikipedia.org/wiki/Reel; https://it.wikipedia.org/wiki/Reel

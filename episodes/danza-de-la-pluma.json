@@ -2,7 +2,7 @@
  "slug": "danza-de-la-pluma",
  "name": "Danza de la Pluma",
  "pack_version": "e2",
- "built_at": "2026-12-17T19:25:48Z",
+ "built_at": "2026-12-18T18:52:56Z",
  "researched_at": "2026-12-16T05:34:53Z",
  "qc_score": 8.7,
  "status": "draft",
@@ -771,26 +771,32 @@
   ]
  },
  "teaching_formula": {
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
    "views used by most teachers: front",
-   "tempo progression: full"
+   "tempo progression: slow → full"
   ],
   "cues": [
-   "say the count before the move",
-   "name the body part, then the direction",
-   "one correction at a time"
+   "manos en los costados de las costillas",
+   "levantar pie derecho",
+   "piquete en el suelo"
   ],
   "common_mistakes": [],
   "segment_order": [
+   "intro",
    "context",
    "full_demo",
    "breakdown"
   ],
   "steps_as_taught": [
+   {
+    "name": "Paso básico con piquete",
+    "counts": "",
+    "description": "Levantar el pie derecho hacia atrás con un pequeño salto, hacer un piquete en el suelo y cambiar de peso."
+   },
    {
     "name": "PASO 1",
     "counts": "",
@@ -848,6 +854,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "5f59df20e138be86aeff6d1da047a228d4a3e60f0824d149a810b1e289b4a192",
+ "input_fingerprint": "dd8bcd087e5630a5ffa81507604539b57a47d13c809f71909da6ba2657f8d971",
  "hero_checked": "pass"
 }

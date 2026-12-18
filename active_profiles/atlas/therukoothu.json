@@ -1,0 +1,137 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "advanced",
+      "footwork": "Rhythmic steps emphasized by heavy anklets",
+      "formation_and_space": "Street theater performed in open public places, temples, or village squares; can be mobile (procession) or fixed.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Predominantly male troupes (traditionally), performing in ensemble drama formats.",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Movement designed to flare the special swirling skirts worn by performers.",
+          "name": "Swirling"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "Avoid disrespecting the sacred nature of the performance, especially when dedicated to Draupadi or Mariamman."
+    },
+    "music_profile": {
+      "instruments": [
+        "traditional instruments"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "devotional",
+        "educational",
+        "vibrant",
+        "dramatic"
+      ],
+      "musical_form": "Narrative storytelling through song and background commentary",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "The sound is characterized by live traditional instrumentation accompanying the vocal narration of the kattiyakaran and the singing of the koothar. The rhythmic jingling of heavy anklets provides a percussive layer to the performance.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Narration and singing by performers and a background narrator (kattiyakaran)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Rhythmic footwork emphasized by heavy anklets",
+        "Swirling movements to activate the layered skirts",
+        "Gestural storytelling coordinated with narration",
+        "Character-specific entries and exits"
+      ],
+      "formation": "Open-air street performance, either processional or on a fixed ground space",
+      "level_notes": "Requires high physical stamina for overnight performances and the ability to dance in heavy wooden headgear.",
+      "rhythm": "Driven by traditional percussion and vocal narration"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "88e366d4481d39dc4591290832abc1b2804de551b35e66a54224165ebc529901",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: posture",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific names and meanings of the face paint patterns used for different characters? Evidence needed: https://en.wikipedia.org/wiki/Koothu"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific rhythmic counts for the basic footwork in Kattaikkuttu? Evidence needed: https://en.wikipedia.org/wiki/Koothu"
+    ]
+  },
+  "id": "atlas:therukoothu",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Therukoothu",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "efc4fb61e29bae18",
+      "next_evidence": "https://en.wikipedia.org/wiki/Koothu",
+      "question": "What are the specific rhythmic counts for the basic footwork in Kattaikkuttu?",
+      "source": "https://en.wikipedia.org/wiki/Koothu",
+      "status": "candidate_unreviewed",
+      "why_needed": "To enable interactive rhythm tracking and teaching."
+    },
+    {
+      "domain": "research",
+      "id": "c9298a281896ed3b",
+      "next_evidence": "https://en.wikipedia.org/wiki/Koothu",
+      "question": "What are the specific names and meanings of the face paint patterns used for different characters?",
+      "source": "https://en.wikipedia.org/wiki/Koothu",
+      "status": "candidate_unreviewed",
+      "why_needed": "To accurately represent character archetypes in visual guides."
+    }
+  ],
+  "research_file": "research_results/therukoothu.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "therukoothu",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Koothu",
+    "https://www.wikidata.org/wiki/Q7681407"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

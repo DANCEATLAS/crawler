@@ -1,13 +1,80 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Overly sensual interpretations",
+          "High-impact jumping"
+        ],
+        "counts": "1-2-3-4",
+        "duration_minutes": "5",
+        "game_version": "A 'follow the leader' game focusing on different rhythmic speeds."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid rotations",
+          "Deep knee bends",
+          "Unsupported balance moves"
+        ],
+        "counts": "Simple 1-2-1-2 rhythmic counts.",
+        "seated_version": "Perform hip isolations and rhythmic torso movements while seated in a firm chair.",
+        "standing_version": "Gentle hip sways holding onto a stable surface for balance.",
+        "tempo_and_range": "Reduce tempo and limit the range of hip rotation to avoid strain."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "Intense, rhythmic hip movements and rotations; described as sensual.",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Sensual and rhythmic movement of the hips, central to the dance's identity.",
+          "name": "Hip Rotation"
+        }
+      ],
+      "tempo_feel": "Rhythmic",
+      "what_to_avoid": "Avoid performing in strictly religious or conservative contexts where the dance is eschewed."
+    },
+    "music_profile": {
+      "instruments": [
+        "Percussion"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "sensual",
+        "rhythmic",
+        "energetic"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "The music is characterized by rhythmic patterns that facilitate the sensual hip movements of the dancers, likely featuring heavy percussion influenced by Swahili traditions.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Technique not described in sources"
+      ],
+      "formation": "not described in sources",
+      "level_notes": "The dance is considered sensual and requires significant hip flexibility.",
+      "rhythm": "Rhythmic and driving"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "2cccffb49e50e64555a0a641c4c09b49234b9cef06c086d5cbb1edcadbc4d2d6",
+  "fingerprint": "da76cb7e2d235c38c2ae2cfc3878f5d6564cf791ee68e42dc936cc44de388b0d",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +82,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture, formation_and_space",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific names of the drums or instruments used in a traditional Niiko performance? Evidence needed: https://en.wikipedia.org/wiki/Niiko"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +101,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific footwork patterns that accompany the hip movements in Niiko? Evidence needed: https://en.wikipedia.org/wiki/Niiko"
     ]
   },
   "id": "atlas:niiko",
@@ -45,8 +113,27 @@
   ],
   "music_options": [],
   "name": "Niiko",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "868f8a6766e54f33",
+      "next_evidence": "https://en.wikipedia.org/wiki/Niiko",
+      "question": "What are the specific footwork patterns that accompany the hip movements in Niiko?",
+      "source": "https://en.wikipedia.org/wiki/Niiko",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide a complete movement profile for teaching, as current sources only mention hips."
+    },
+    {
+      "domain": "research",
+      "id": "9fa1115891cb0549",
+      "next_evidence": "https://en.wikipedia.org/wiki/Niiko",
+      "question": "What are the specific names of the drums or instruments used in a traditional Niiko performance?",
+      "source": "https://en.wikipedia.org/wiki/Niiko",
+      "status": "candidate_unreviewed",
+      "why_needed": "To accurately recreate the music profile and sound description."
+    }
+  ],
+  "research_file": "research_results/niiko.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +145,7 @@
   "slug": "niiko",
   "sources": [
     "https://en.wikipedia.org/wiki/Niiko",
-    "Source: Niiko on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Niiko"
+    "https://www.wikidata.org/wiki/Q56280793"
   ],
   "state": "researching",
   "video_evidence": []

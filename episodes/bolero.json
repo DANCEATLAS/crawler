@@ -2,7 +2,7 @@
  "slug": "bolero",
  "name": "Bolero",
  "pack_version": "e2",
- "built_at": "2026-12-17T19:25:48Z",
+ "built_at": "2026-12-18T18:52:55Z",
  "researched_at": "2026-12-06T19:20:45Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -796,16 +796,16 @@
   "counting": "1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, back, mirror",
+   "views used by most teachers: front, mirror, back",
    "tempo progression: slow → full",
    "repetitions per step: about 2"
   ],
   "cues": [
+   "un dos tres cuatro",
+   "cinco seis siete ocho",
    "uno dos abro tres punta cuatro",
    "izquierdo adelante regreso al centro tres al centro",
-   "arrastro",
-   "un dos tres cuatro",
-   "cinco seis siete ocho"
+   "arrastro"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -818,6 +818,16 @@
    "music_practice"
   ],
   "steps_as_taught": [
+   {
+    "name": "paso básico",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "A basic step involving weight transfers across 4/4 time."
+   },
+   {
+    "name": "giro a la izquierda",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "A turn initiated by the leader's back movement."
+   },
    {
     "name": "Básico en el lugar",
     "counts": "1-2-3-4",
@@ -837,16 +847,6 @@
     "name": "Arrastre",
     "counts": "1-2-3-4",
     "description": "A variation where the point is replaced by a drag."
-   },
-   {
-    "name": "paso básico",
-    "counts": "1-2-3-4-5-6-7-8",
-    "description": "A basic step involving weight transfers across 4/4 time."
-   },
-   {
-    "name": "giro a la izquierda",
-    "counts": "1-2-3-4-5-6-7-8",
-    "description": "A turn initiated by the leader's back movement."
    }
   ]
  },
@@ -867,6 +867,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "e8781e102c9a8ad159a0a8cd590b8f906c39437ebee2d518bf8a4e19b81cd90c",
+ "input_fingerprint": "867e966f6cfe3018d07d0f852f24de388a51328ec66b1306c1d2ebb681c64b9e",
  "hero_checked": "pass"
 }

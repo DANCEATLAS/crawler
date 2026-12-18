@@ -1,6 +1,6 @@
 # Dabke — episode pack
 
-*Status: draft · built 2026-12-16 · judge 9.5 · 6/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 9.5 · 6/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to
 
@@ -78,7 +78,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Cross the left foot in front of the right foot.
 NARRATION: Bring the right foot to the side of the left foot, slightly apart.
-NARRATION: Count it: 1-2-3-4-5-6.
+NARRATION: Count it: 1-2-3-4-5-6-7-8-9-10-11-12.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -107,7 +107,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6. The meter is 4/4 or 2/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8-9-10-11-12. The meter is 4/4 or 2/4.
 NARRATION: Rhythm pattern: Driving, syncopated percussive beats with heavy emphasis on the 'one'..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,7 +122,7 @@ NARRATION: Drill: Side-step and cross-step in slow motion.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8-9-10-11-12 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Repeat the cross-step with the left foot.
@@ -130,7 +130,7 @@ NARRATION: Step 4: Lift the left knee to a 90-degree angle (thigh and calf at a 
 NARRATION: Drill: Practice the knee lift and stomp on the 6th count.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8-9-10-11-12 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -150,7 +150,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the cross-steps and stomps while seated, focusing on the rhythmic movement of the feet and clapping. · For children: The 'Follow the Leader' game where children must mimic the lawweeh's silly movements or jumps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8-9-10-11-12.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -181,7 +181,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6. The meter is 4/4 or 2/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8-9-10-11-12. The meter is 4/4 or 2/4.
 NARRATION: Rhythm pattern: Driving, syncopated percussive beats with heavy emphasis on the 'one'..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -194,7 +194,7 @@ NARRATION: Drill: Linking arms and moving laterally as a group.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8-9-10-11-12 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Lawweeh Solo: The leader breaks from the line to perform jumps, turns, and intricate footwork.
@@ -203,7 +203,7 @@ NARRATION: Drill: Matching the stomp intensity of the leader.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8-9-10-11-12 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -223,7 +223,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the cross-steps and stomps while seated, focusing on the rhythmic movement of the feet and clapping. · For children: The 'Follow the Leader' game where children must mimic the lawweeh's silly movements or jumps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8-9-10-11-12.
 NARRATION: Full tempo, the whole sequence, twice. Formation: A line or semicircle that travels laterally, usually from right to left.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -254,7 +254,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6. The meter is 4/4 or 2/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8-9-10-11-12. The meter is 4/4 or 2/4.
 NARRATION: Rhythm pattern: Driving, syncopated percussive beats with heavy emphasis on the 'one'..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -268,7 +268,7 @@ NARRATION: Drill: Twirling a handkerchief while maintaining footwork.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8-9-10-11-12 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Lawweeh Solo: The leader breaks from the line to perform jumps, turns, and intricate footwork.
@@ -277,7 +277,7 @@ NARRATION: Drill: Leading a transition from a slow to a fast tempo.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8-9-10-11-12 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -297,7 +297,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the cross-steps and stomps while seated, focusing on the rhythmic movement of the feet and clapping. · For children: The 'Follow the Leader' game where children must mimic the lawweeh's silly movements or jumps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8-9-10-11-12.
 NARRATION: Full tempo, the whole sequence, twice. Formation: A line or semicircle that travels laterally, usually from right to left.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -337,9 +337,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3-4-5-6
+Counting: 1-2-3-4-5-6-7-8-9-10-11-12
 Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full; repetitions per step: about 3
-Cues: kick with right slide back with left; step kick and slide right left and stomp; hop with your left and your right knee goes up; 1-2-3-4-5-6-7-8-9-10-11-12; 1-2-3
+Cues: 1-2-3-4-5-6-7-8-9-10-11-12; 1-2-3; kick with right slide back with left; step kick and slide right left and stomp; hop with your left and your right knee goes up
 Common mistakes the studied teachers name: leaning forward or to the side while squatting
 
 Sources (6): https://en.wikipedia.org/wiki/Dabke; https://www.wikidata.org/wiki/Q1156570; https://es.wikipedia.org/wiki/Dabke; https://fr.wikipedia.org/wiki/Dabkeh; https://pt.wikipedia.org/wiki/Dabke; https://de.wikipedia.org/wiki/Dabke

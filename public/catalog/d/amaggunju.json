@@ -34,6 +34,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Annet_Nandujja",
   "wikidata_qid": "Q56222345",
   "unesco": false,
+  "hero_video_youtube_id": "xUmlqmwzq2s",
+  "video_stack": [
+   {
+    "youtube_id": "xUmlqmwzq2s",
+    "role": "hero",
+    "title": "Bahani Jeannot dancing Amaggunju Dance",
+    "channel": "bahani jeannot",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -86,6 +96,14 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-18T17:50:05Z",
+   "soft_fail": [
+    "not_talking_head"
+   ]
+  },
   "related_slugs": [
    "bakisimba"
   ]
@@ -264,7 +282,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
+  "have": 6,
   "of": 15,
   "missing": [
    {
@@ -300,10 +318,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
@@ -314,11 +328,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 11,
+  "gaps": 10,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/amaggunju.json"
  },
- "fingerprint": "d1a6e19b0d992651",
- "updated": "2026-12-04"
+ "fingerprint": "6b42bdfe87686f6c",
+ "updated": "2026-12-18"
 }

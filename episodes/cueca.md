@@ -1,6 +1,6 @@
 # Cueca — episode pack
 
-*Status: draft · built 2026-12-16 · judge 9.5 · 6/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 9.5 · 6/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
@@ -341,8 +341,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3
-Demonstration: views used by most teachers: front, mirror, overhead; tempo progression: slow → half → full
-Cues: un dos tres un dos tres; de menor a mayor; con desplazamiento; vuelta; floreo; escobilla'o; zapateo; paseo
+Demonstration: views used by most teachers: front, overhead, side; tempo progression: slow → half → full
+Cues: vuelta; floreo; escobilla'o; zapateo; paseo; un dos tres un dos tres; de menor a mayor; con desplazamiento
 Common mistakes the studied teachers name: pañuelo muy adelante y muy atrás; pañuelo muy abajo ni muy arriba
 
 Sources (6): https://en.wikipedia.org/wiki/Cueca; https://www.wikidata.org/wiki/Q766240; https://es.wikipedia.org/wiki/Cueca; https://fr.wikipedia.org/wiki/Cueca; https://pt.wikipedia.org/wiki/Cueca_(dança); https://de.wikipedia.org/wiki/Cueca

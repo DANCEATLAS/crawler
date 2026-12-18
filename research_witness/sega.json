@@ -2,7 +2,7 @@
  "slug": "sega",
  "version": 4,
  "fingerprint": "43371cc184785ed1",
- "asked_at": "2026-12-17T19:39:54Z",
+ "asked_at": "2026-12-18T19:00:57Z",
  "human_verified": false,
  "read_against": [
   {
@@ -79,20 +79,98 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "Sega is one of the major music genres of Mauritius and Reunion.",
+   "stands_on": "https://en.wikipedia.org/wiki/Sega_(genre)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Sega is danced without the feet ever leaving the ground.",
+   "stands_on": "https://en.wikipedia.org/wiki/Sega_(genre)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Sega music originated among the slave populations of Mauritius and Réunion.",
+   "stands_on": "https://en.wikipedia.org/wiki/Sega_(genre)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Segá",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El segá es la música tradicional de las Islas Mascareñas (Isla de la Reunión e Isla Mauricio),​ y tiene su origen en los esclavos traídos de diferentes países (África, India, etc.) por los colonizadores europeos."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "A particularly big turning point was his performance at the Night of the Sega at Mount Le Morne on 30 October 1964.",
+   "stands_on": "https://en.wikipedia.org/wiki/Sega_(genre)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Sega (traditional Mauritian sega, sega tambour Chagos, sega tambour of Rodrigues Island) has been included in UNESCO's Intangible Cultural Heritage lists.",
+   "stands_on": "https://en.wikipedia.org/wiki/Sega_(genre)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "It is usually in 6/8 meter and has an associated dance form.",
+   "stands_on": "https://en.wikipedia.org/wiki/Sega_(genre)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
   "offered": 5,
   "names_nothing": 0,
   "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 1,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "one_reading",
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Séga",
+   "quote": "Le séga est un genre musical, un chant et une danse traditionnelle majeure des Mascareignes : île Maurice, île de la Réunion et Rodrigues, mais aussi des Seychelles, d'Agaléga, de Saint-Brandon, des îles Chagos et d'autres de l'océan Indien",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Séga",
+   "quote": "Le séga se danse en dandinant les hanches et en tournoyant sur soi et l'homme autour de la femme.",
+   "why": "the two readers differed"
+  },
+  {
+   "statement": 4,
+   "source": "https://pt.wikipedia.org/wiki/Sega_(música)",
+   "quote": "O \"sega tipik\" foi integrado pela UNESCO na lista representativa do Património Cultural Imaterial da Humanidade em 2014.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://fr.wikipedia.org/wiki/Séga",
+   "quote": "Passant progressivement du binaire au ternaire, cette danse appelée au début « quadrille créole » va coloniser toutes les figures du quadrille.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

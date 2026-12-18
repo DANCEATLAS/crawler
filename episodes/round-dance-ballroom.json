@@ -2,7 +2,7 @@
  "slug": "round-dance-ballroom",
  "name": "Round dance (ballroom)",
  "pack_version": "e2",
- "built_at": "2026-12-17T19:25:49Z",
+ "built_at": "2026-12-18T18:52:57Z",
  "researched_at": "2026-12-11T02:53:56Z",
  "qc_score": 9.3,
  "status": "draft",
@@ -66,7 +66,7 @@
      "This is Round dance (ballroom). 20th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (zPu8v4-S4DA)",
      "Title card: Round dance (ballroom) · United States · 20th century to present"
     ],
     "music": "theme (30 s)"
@@ -110,7 +110,7 @@
      "Watch for Rising and stretching figure, Syncopated step."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (zPu8v4-S4DA)",
      "Captions name each signature move as it appears",
      "Formation: Circular counter-clockwise progression around the ballroom floor"
     ],
@@ -705,7 +705,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "zPu8v4-S4DA",
+   "checked_by_vision_model": false,
+   "title": "What is Choreographed Ballroom Dance?"
+  },
   "wardrobe": {
    "policy": "neutral dress: the sources do not describe the costume yet",
    "dress_the_narrator": false,
@@ -748,8 +752,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "48 tutorial(s) of the ballroom-partner family studied",
-  "videos_studied": 48,
+  "source": "50 tutorial(s) of the ballroom-partner family studied",
+  "videos_studied": 50,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -759,17 +763,17 @@
   ],
   "cues": [
    "side close side",
-   "slow slow quick quick",
-   "1 2 3",
-   "side step",
-   "side",
    "1-2-3",
    "side together side",
+   "side step",
+   "1 2 3",
+   "side",
+   "slow slow quick quick",
    "triple step",
-   "heel heel ball ball flat",
-   "side together",
-   "gentlemen left lady right",
-   "step point step point"
+   "man starts with right foot forward",
+   "lady starts with left foot back",
+   "back it up",
+   "walk walk"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -787,7 +791,7 @@
   "meter",
   "instruments",
   "a verified recording to listen to",
-  "a hero video",
+  "the hero video's vision check",
   "licensed images (3 needed)",
   "posture, arms and hands",
   "the costume & setting section",
@@ -800,6 +804,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "9cda6dd75a5ec6e610e87d36823153c0aec00fb98988d7ee067f2c3a473d7928",
- "hero_checked": null
+ "input_fingerprint": "990dcd3b74f0b53b3964c473c2c5c08da856f96653e7f9c42757a32e0f655e5f",
+ "hero_checked": "fail"
 }

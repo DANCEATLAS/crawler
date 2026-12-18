@@ -90,6 +90,19 @@
     "named"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "2qrvnEkSFTA",
+    "title": "BEGINNER TREBLE REEL 〡 Tyler Teaches Irish Dance Tricks & Steps",
+    "channel": "Tyler Schwartz Dance",
+    "level": "beginner",
+    "pos": 2,
+    "neg": 1,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "strathspey-scotland",
    "chapelloise",
@@ -313,7 +326,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -321,19 +334,147 @@
     "label": "origins, meaning and occasions, dress and setting — written from sources"
    },
    {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
     "key": "arms",
     "label": "arms and hands"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "TLhNKcA1i4c",
+   "url": "https://www.youtube.com/watch?v=TLhNKcA1i4c",
+   "title": "Irish Dancing Beginner Reel",
+   "channel": "Brooks Academy ",
+   "analysed_on": "2026-12-18",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7",
+   "parts": [
+    {
+     "t": "0:12",
+     "seconds": 12,
+     "segment": "intro",
+     "note": "The teacher introduces herself and the dance."
+    },
+    {
+     "t": "0:44",
+     "seconds": 44,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the steps one by one."
+    },
+    {
+     "t": "3:18",
+     "seconds": 198,
+     "segment": "slow_practice",
+     "note": "The teacher practices the lead round slowly."
+    },
+    {
+     "t": "5:33",
+     "seconds": 333,
+     "segment": "full_demo",
+     "note": "The teacher performs the full dance."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Jump",
+     "counts": "1-2-3",
+     "description": "A jump with the right leg."
+    },
+    {
+     "name": "Hop",
+     "counts": "1-2-3",
+     "description": "A hop with the right leg."
+    },
+    {
+     "name": "Sevens",
+     "counts": "1-2-3-4-5-6-7",
+     "description": "A series of seven steps."
+    },
+    {
+     "name": "Lead round",
+     "counts": "1-2-3",
+     "description": "A series of steps in a circle."
+    }
+   ],
+   "cues": [
+    "Keep those arms in tight",
+    "Point that toe",
+    "Heels together"
+   ],
+   "safety": [
+    "Keep your arms in tight"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions with a focus on technique and posture. She uses a mirrored approach to make it easier for the viewer to follow along.",
+   "distinctive_method": "The teacher uses a mirrored approach, which is a common and effective teaching method for dance.",
+   "what_works": [
+    "The teacher breaks down the steps into small, manageable parts.",
+    "The teacher uses a mirrored approach, which makes it easier to follow along."
+   ],
+   "what_hinders": [
+    "The video is a bit repetitive."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher explains that she will be performing on the opposite leg to make it easier for the viewer to follow.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 44,
+     "end_s": 50,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the first step, pointing her right toe and jumping over.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 116,
+     "end_s": 125,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the second step, pointing her left toe and jumping over.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 148,
+     "end_s": 155,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the third step, the hop.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 214,
+     "end_s": 224,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the fourth step, the sevens.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 318,
+     "end_s": 330,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the lead round slowly.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -343,6 +484,6 @@
   "polished": false,
   "file": "episodes/reel-scotland.json"
  },
- "fingerprint": "ef9d9aebacadc278",
- "updated": "2026-12-17"
+ "fingerprint": "f3b9c8d2cb507c56",
+ "updated": "2026-12-18"
 }

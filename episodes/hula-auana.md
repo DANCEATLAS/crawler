@@ -1,104 +1,105 @@
 # Hula ʻauana — episode pack
 
-*Status: draft · built 2026-12-17 · judge 10.0 · 5/5 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; licensed reference footage; posture, arms and hands; signature moves; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; signature moves; notable figures; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+**Instructor:** A kumu hula who emphasizes the connection between the lyrics and the movement.
 **Say it:** Hula ʻauana, Modern hula, Hula dance
 
 ## Episode 1 · Meet Hula ʻauana · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: Meaning 'to wander' or 'drift', this style replaced sacred drums with the melodic harmony of guitars and ukuleles to tell stories of the post-1800s world.
+NARRATION: The Wandering Hula: From Ancient Roots to Modern Melody.
 NARRATION: This is Hula ʻauana. 19th–20th century.
 ON SCREEN: Hero video, first 10 seconds (sw51ThkIvRM)
 ON SCREEN: Title card: Hula ʻauana · USA (Hawaii) · 19th–20th century
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
-NARRATION: Hula ʻauana developed in the 19th and 20th centuries as Hawaiian culture adapted to Western influences, specifically Christian morality and melodic harmony.
-NARRATION: While hula was once banned or suppressed following the American overthrow of the Hawaiian Kingdom and the 1896 ban on the Hawaiian language in schools, a cultural resurgence in the late 1960s revitalized the practice.
+NARRATION: Hula ʻauana emerged in the 19th and 20th centuries as a response to Western influence.
+NARRATION: The term 'auana means 'to wander' or 'drift,' reflecting its departure from the ancient, ritualized hula kahiko.
+NARRATION: The style gained prominence during the reign of King David Kalākaua, who encouraged the revival of Hawaiian traditions.
 ON SCREEN: Map: USA (Hawaii) · Oceania
 ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
-NARRATION: Hula ʻauana is performed to comment on significant people, places, or events, or to express emotions.
-NARRATION: While it can be performed for entertainment at festivals like the Merrie Monarch (established 1971), it remains a vital method of preserving the Hawaiian language and oral history.
-NARRATION: The concept of 'mana' (spiritual power) remains central to the poetry (mele), and performers are taught that they bear the consequences of the poetry they deliver.
+NARRATION: Hula ʻauana is used for storytelling, entertainment, and expressing contemporary human experiences.
+NARRATION: It serves as a visual interpretation of the mele (song).
 NARRATION: Today it is a living tradition.
-ON SCREEN: Footage — MISSING (use images)
+ON SCREEN: Footage: Hula For Children! Learn Basic Hula Steps & 3 Hula Songs! [Full VHS] (https://archive.org/details/hula-for-children-learn-basic-hula-steps-3-hula-songs-full-vhs)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-NARRATION: The dance dramatizes the words of a mele (song) through complex hand motions and a library of basic foot and hip movements.
-NARRATION: Hand gestures represent nature, such as waves or trees, or emotions like sadness.
-NARRATION: Basic steps include the kāholo (side-to-side), kaʻo (swaying hips), kāwelu, hela (pointing foot forward), ʻuwehe (lifting heels and pushing knees forward), and ʻami (hip rotations).
+NARRATION: Dancers perform either standing (luna) or sitting (noho).
+NARRATION: The dance uses a standard library of steps: kāholo, kaʻo, kāwelu, hela, ʻuwehe, and ʻami.
+NARRATION: Hand gestures are used to dramatize the lyrics of the song, representing nature or human emotion.
 ON SCREEN: Hero video full screen, 30–45 s (sw51ThkIvRM)
 ON SCREEN: Signature moves — MISSING
 MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: signature_moves
 
 ### 5. Listen (70 s) · `music`
-NARRATION: Unlike ancient hula, ʻauana uses Western-influenced portable acoustic stringed instruments.
-NARRATION: The primary ensemble includes the ʻukulele (rhythm or lead), the guitar (often played in 'slack key' or 'steel guitar' styles), and the double bass to maintain rhythm.
+NARRATION: The music is characterized by Western-influenced stringed instruments, including the guitar, ʻukulele, double bass, and steel guitar.
+NARRATION: Songs are typically sung in a major scale with occasional harmony.
+NARRATION: Listen for the Guitar, ʻUkulele, Double bass, Steel guitar.
+NARRATION: A melodic, Western-influenced sound featuring acoustic stringed instruments and vocal harmonies.
 ON SCREEN: Instrument names on screen as each is mentioned
-ON SCREEN: Listen later: Blue Hawaii — Elvis Presley (1961)
+ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: 
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
 NEEDS: tempo, meter
 
 ### 6. The costume and the setting (60 s) · `costume`
-NARRATION: Regalia in hula ʻauana is generally less revealing than traditional styles, reflecting 19th-century Western influence.
-NARRATION: Women often wear long dresses or skirts rather than the traditional topless pāʻū.
-NARRATION: Dancers frequently wear lei in various forms: lei poʻo (headpieces), necklaces, and kupeʻe (bracelets or anklets).
+NARRATION: Costumes are less revealing than traditional kahiko attire.
+NARRATION: Dancers typically wear lei (garlands) on the head, neck, and wrists.
+NARRATION: The setting is often a hālau (school) or a performance stage.
 ON SCREEN: Image gallery: 8 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 
 ### 7. The people (60 s) · `people`
-NARRATION: The 'kumu hula' is the source of knowledge and master teacher of the dance.
-NARRATION: In the 20th century, Western artists like Elvis Presley popularized a fusion of hula and rock in the film 'Blue Hawaii' with the song 'Rock A Hula Baby', though this is distinct from traditional practice.
-NARRATION: While related dances like the Tahitian 'ote'a or Maori haka exist across Polynesia, hula is unique to the Hawaiian Islands.
-NARRATION: Hula ʻauana is the direct descendant of hula kahiko (ancient hula).
+NARRATION: Hula is unique to the Hawaiian Islands, though it shares roots with other Polynesian dance forms.
+NARRATION: Hula ʻauana evolved from the traditional hula kahiko, adapting to Western musical and moral influences.
 ON SCREEN: Names on screen as they are spoken
 ON SCREEN: Variant names as a small list
 MUSIC: underscore
+NEEDS: notable_figures
 
 ### 8. Family tree (40 s) · `family`
-ON SCREEN: Connections — MISSING
+NARRATION: Hula ʻauana is parent of Hula kahiko: The ancient, sacred form from which ʻauana evolved.
+ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Kāholo (Side-to-side traveling step)
-NARRATION: Kaʻo (Swaying of the hips)
-NARRATION: Count it: 1-2-3-4.
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
-NARRATION: Sources: 4 references are listed with the profile.
+NARRATION: Discover how the Hawaiian hula transformed from a sacred ritual into a global language of storytelling.
+NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — the first steps of Hula ʻauana · 13 min
+## Chapter 1 · First steps — Master the basic kāholo step. · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: the first steps of Hula ʻauana.
-NARRATION: Level: beginner. 
-NARRATION: Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+NARRATION: Chapter 1 — First steps. Today: Master the basic kāholo step..
+NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Your instructor: A kumu hula who emphasizes the connection between the lyrics and the movement.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-ON SCREEN: Demonstration withheld until posture is sourced
+NARRATION: Standing (luna) or sitting (noho).
+NARRATION: Fluid gestures representing nature (swaying trees, ocean waves) and emotions (yearning, fondness).
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
-NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
 NARRATION: Count: 1-2-3-4.
@@ -109,31 +110,35 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Kāholo (Side-to-side traveling step)
-NARRATION: Step 2: Kaʻo (Swaying of the hips)
+NARRATION: Footwork from the sources: Uses a library of steps including kāholo, kaʻo, kāwelu, hela, ʻuwehe, and ʻami.
+NARRATION: Drill: Side-to-side weight transfer.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Hela (One foot is placed forward at an angle)
-NARRATION: Step 4: ʻUwehe (Heels are lifted and knees pushed forward)
+NARRATION: Drill: Maintaining a steady rhythm.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Drill: Coordinating arms with the step.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
+ON SCREEN: Options card: Seated or supported option: Perform the dance using the noho (seated) style. · For children: Focus on hand gestures representing animals and nature.
 MUSIC: silence
+OPTIONS: Seated or supported option: Perform the dance using the noho (seated) style. · For children: Focus on hand gestures representing animals and nature. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -144,8 +149,8 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: the first steps of Hula ʻauana.
-NARRATION: Hula ʻauana is performed to comment on significant people, places, or events, or to express emotions.
+NARRATION: You can now: Master the basic kāholo step..
+NARRATION: Hula ʻauana is used for storytelling, entertainment, and expressing contemporary human experiences.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -155,15 +160,16 @@ MUSIC: theme (10 s)
 
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Hula ʻauana.
-NARRATION: Level: intermediate. 
-NARRATION: Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
+NARRATION: Your instructor: A kumu hula who emphasizes the connection between the lyrics and the movement.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-ON SCREEN: Demonstration withheld until posture is sourced
+NARRATION: Standing (luna) or sitting (noho).
+NARRATION: Fluid gestures representing nature (swaying trees, ocean waves) and emotions (yearning, fondness).
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
-NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
 NARRATION: Count: 1-2-3-4.
@@ -174,12 +180,11 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: ʻAmi (Rotation of the hips)
-NARRATION: Step 2: Hand gestures (Narrative movements representing nature or emotion)
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
@@ -197,7 +202,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
+ON SCREEN: Options card: Seated or supported option: Perform the dance using the noho (seated) style. · For children: Focus on hand gestures representing animals and nature.
 MUSIC: silence
+OPTIONS: Seated or supported option: Perform the dance using the noho (seated) style. · For children: Focus on hand gestures representing animals and nature. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -209,7 +216,6 @@ MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
 NARRATION: You can now: the building the dance of Hula ʻauana.
-NARRATION: The 'kumu hula' is the source of knowledge and master teacher of the dance.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -219,15 +225,16 @@ MUSIC: theme (10 s)
 
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Hula ʻauana.
-NARRATION: Level: advanced. 
-NARRATION: Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
+NARRATION: Your instructor: A kumu hula who emphasizes the connection between the lyrics and the movement.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-ON SCREEN: Demonstration withheld until posture is sourced
+NARRATION: Standing (luna) or sitting (noho).
+NARRATION: Fluid gestures representing nature (swaying trees, ocean waves) and emotions (yearning, fondness).
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
-NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
 NARRATION: Count: 1-2-3-4.
@@ -238,12 +245,11 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: ʻAmi (Rotation of the hips)
-NARRATION: Step 2: Hand gestures (Narrative movements representing nature or emotion)
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
@@ -261,7 +267,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
+ON SCREEN: Options card: Seated or supported option: Perform the dance using the noho (seated) style. · For children: Focus on hand gestures representing animals and nature.
 MUSIC: silence
+OPTIONS: Seated or supported option: Perform the dance using the noho (seated) style. · For children: Focus on hand gestures representing animals and nature. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -273,7 +281,7 @@ MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
 NARRATION: You can now: the dancing it fully of Hula ʻauana.
-NARRATION: Hula ʻauana is the direct descendant of hula kahiko (ancient hula).
+NARRATION: Hula ʻauana evolved from the traditional hula kahiko, adapting to Western musical and moral influences.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -281,17 +289,15 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Hula ʻauana (USA (Hawaii)). New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Hula ʻauana (USA (Hawaii)). Instruments: Guitar, ʻUkulele, Double bass, Steel guitar. Vocal style: Lead voice in a major scale with occasional harmony.. Form: Strophic text format.. Mood: Melodic, Storytelling, Harmonious. It should sound like this: A melodic, Western-influenced sound featuring acoustic stringed instruments and vocal harmonies. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
 Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
-
-Listen before composing (never copy): Blue Hawaii — Elvis Presley (1961)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 
 ## Visual brief
 
-Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
+Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Costumes are less revealing than traditional kahiko attire. Dancers typically wear lei (garlands) on the head, neck, and wrists. The setting is often a hālau (school) or a performance stage.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'sw51ThkIvRM', 'checked_by_vision_model': True, 'title': '2021 Miss Aloha Hula ʻAuana | Ashley Kilioulaninuiamamaohoʻopiʻiwahinekapualokeokalaniākea Lai'}
@@ -306,9 +312,9 @@ Please credit authorship as follows:
 Source attribution by linking to this file page (//commons.wikimedia.org/wiki/File:Hula0080200.jpg) is recommended.
 
 The application Lizenzhinweisgenerator can help to reuse pictures from Wikipedia and the free media file repository easily and legally. / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
-Footage: MISSING
-
-Costume notes: Regalia in hula ʻauana is generally less revealing than traditional styles, reflecting 19th-century Western influence. Women often wear long dresses or skirts rather than the traditional topless pāʻū. Dancers frequently wear lei in various forms: lei poʻo (headpieces), necklaces, and kupeʻe (bracelets or anklets). These may be made from materials gathered in the forest, such as kī leaves, which were historically sacred to the forest goddess Laka.
+Footage: Hula For Children! Learn Basic Hula Steps & 3 Hula Songs! [Full VHS] — https://archive.org/details/hula-for-children-learn-basic-hula-steps-3-hula-songs-full-vhs
+Motifs: Ocean waves, Swaying palm trees, Lei garlands, Acoustic guitars
+Costume notes: Costumes are less revealing than traditional kahiko attire. Dancers typically wear lei (garlands) on the head, neck, and wrists. The setting is often a hālau (school) or a performance stage.
 
 Rules: Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen. No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe. Licensed images and footage are shown with their attribution and licence text.
 
@@ -319,4 +325,4 @@ Counting: 1-2-3-4
 Demonstration: views used by most teachers: front, side; tempo progression: full
 Cues: makaukau; hoomakaukau; right left right left; kholo one two three four; four more; one more time; turn right; turn left; turn front
 
-Sources (4): https://en.wikipedia.org/wiki/Hula; https://www.wikidata.org/wiki/Q866636; https://es.wikipedia.org/wiki/Hula_(danza); https://fr.wikipedia.org/wiki/Hula
+Sources (6): https://en.wikipedia.org/wiki/Hula; https://www.wikidata.org/wiki/Q866636; https://es.wikipedia.org/wiki/Hula_(danza); https://fr.wikipedia.org/wiki/Hula; https://pt.wikipedia.org/wiki/Hula; https://de.wikipedia.org/wiki/Hula_(Tanz)

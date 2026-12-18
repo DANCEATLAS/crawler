@@ -1,6 +1,6 @@
 # Pavane — episode pack
 
-*Status: draft · built 2026-12-17 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed); licensed reference footage
 
@@ -341,7 +341,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: left up down / right up down
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full
-Cues: left up down; right up down; left; right; close; forward; back; sideways; simple links; simple rechts; double links
+Cues: left up down; right up down; simple links; simple rechts; double links; left; right; close; forward; back; sideways
 Common mistakes the studied teachers name: putting your weight on the right foot too early
 
 Sources (9): https://en.wikipedia.org/wiki/Pavane; https://www.wikidata.org/wiki/Q180853; https://it.wikipedia.org/wiki/Pavana; https://es.wikipedia.org/wiki/Pavana; https://fr.wikipedia.org/wiki/Pavane; https://de.wikipedia.org/wiki/Pavane; https://archive.org/details/danceman235; https://archive.org/details/danceman056

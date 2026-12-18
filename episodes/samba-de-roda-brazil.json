@@ -2,7 +2,7 @@
  "slug": "samba-de-roda-brazil",
  "name": "Samba de Roda",
  "pack_version": "e2",
- "built_at": "2026-12-17T19:25:49Z",
+ "built_at": "2026-12-18T18:52:57Z",
  "researched_at": "2026-12-16T20:43:39Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -277,7 +277,7 @@
       "Drill: Listen for the 'absent beat' in the 2/4 rhythm"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -425,7 +425,7 @@
       "Drill: Keep feet flat and close together"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -576,7 +576,7 @@
       "Drill: Practice the umbigada gesture with a partner"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -804,41 +804,39 @@
   ]
  },
  "teaching_formula": {
-  "source": "383 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 383,
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
   "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
+   "views used by most teachers: front",
+   "tempo progression: full"
   ],
   "cues": [
-   "1-2-3-4",
-   "1-2-3",
-   "1-2-3-4-5-6-7-8",
-   "1 2 3 4",
-   "5-6-7-8",
-   "remate",
-   "step kick step kick",
-   "hop back",
-   "golpe",
-   "1 2 3 4 5 6",
-   "let's go",
-   "putar"
+   "samba de roda",
+   "roda de samba",
+   "passo miudinho",
+   "umbigada"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
    "context",
-   "full_demo",
    "breakdown",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
+   "music_practice"
   ],
-  "steps_as_taught": []
+  "steps_as_taught": [
+   {
+    "name": "miudinho",
+    "counts": "",
+    "description": "A step characterized by keeping feet close to the ground with hip oscillations."
+   },
+   {
+    "name": "umbigada",
+    "counts": "",
+    "description": "A belly bump used as an invitation to enter the circle."
+   }
+  ]
  },
  "gaps": [
   "tempo (bpm)"
@@ -855,6 +853,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "58311a9610f5e178f0d38639beb0036c073c2dbbcd2998f45d4b02c6070d308c",
+ "input_fingerprint": "ad9728bcb59d36c4e54569c86cfdfc4753f423575f353fb4f8c13bf6ff901848",
  "hero_checked": "pass"
 }

@@ -1,8 +1,8 @@
 # Karadikali — episode pack
 
-*Status: draft · built 2026-12-17 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); posture, arms and hands; notable figures; two or more connections; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); posture, arms and hands; notable figures; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A Kerala cultural arts researcher with a focus on regional Onam folk traditions.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: When the Bear Visits the Courtyard: The Story of Karadikali
 NARRATION: This is Karadikali.
-ON SCREEN: Hero video, first 10 seconds (a1HnbJAgiTc)
+ON SCREEN: Hero video, first 10 seconds (sPrsTbvo74s)
 ON SCREEN: Title card: Karadikali · India · not described in sources
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: The performance begins when the bear steps to the rhythm.
 NARRATION: In some locations, the performer utilizes a mask made of areca leaves.
 NARRATION: The bear dances to the tune of 'Karadippattu'.
 NARRATION: Watch for Bear Rhythm Step, The Hunter's Shot.
-ON SCREEN: Hero video full screen, 30–45 s (a1HnbJAgiTc)
+ON SCREEN: Hero video full screen, 30–45 s (sPrsTbvo74s)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Performer moves through the courtyards of houses, visiting all houses in the locality.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -297,7 +297,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'a1HnbJAgiTc', 'checked_by_vision_model': False, 'title': 'Karadi Kali | Album Song | Sujesh Subhagan | Kishor Kollam'}
+Hero video: {'youtube_id': 'sPrsTbvo74s', 'checked_by_vision_model': True, 'title': 'ഒരു  അടിപൊളി കരടികളി കണ്ടാലോ  from kadapuzha'}
 Images: 1 licensed — Kannan Shanmugam, Shanmugam Studio,Kollam / Wikimedia Commons / CC BY 4.0 (CC BY 4.0)
 Footage: File:Karadikali - കരടികളി - Wiki Loves Onam 2024.webm — https://upload.wikimedia.org/wikipedia/commons/0/0c/Karadikali_-_%E0%B4%95%E0%B4%B0%E0%B4%9F%E0%B4%BF%E0%B4%95%E0%B4%B3%E0%B4%BF_-_Wiki_Loves_Onam_2024.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 Motifs: Coconut palm leaves covering the bear's body, Lightweight wooden mask made of banana leaves and bamboo, Wooden gun and Sayippu hat, Traditional instruments like the kanjira and kaimani
@@ -307,9 +307,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 383 tutorial(s) of the folk-circle family studied · videos studied: 383
+Source: 391 tutorial(s) of the folk-circle family studied · videos studied: 391
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; remate; step kick step kick; hop back; golpe; 1 2 3 4 5 6; let's go; putar
+Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; remate; let's go; putar; golpe; 1 2 3 4 5 6; step kick step kick
 
 Sources (2): https://en.wikipedia.org/wiki/Karadikali; https://www.wikidata.org/wiki/Q13110989

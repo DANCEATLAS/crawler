@@ -2,7 +2,7 @@
  "slug": "waltz",
  "version": 4,
  "fingerprint": "e3ecb456ec058cd0",
- "asked_at": "2026-12-17T19:42:14Z",
+ "asked_at": "2026-12-18T19:04:06Z",
  "human_verified": false,
  "read_against": [
   {
@@ -79,20 +79,100 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "The waltz originated as a ballroom and folk dance in Germany.",
+   "stands_on": "https://en.wikipedia.org/wiki/Waltz",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Around 1750, lower classes in Alpine regions began dancing the walzer.",
+   "stands_on": "https://en.wikipedia.org/wiki/Waltz",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Vals",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Alrededor de 1750, las clases bajas de las regiones de Baviera, Tirol y Estiria comenzaron a bailar una danza en pareja llamada Walzer."
+    },
+    {
+     "source": "https://pt.wikipedia.org/wiki/Valsa",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Por volta de 1750, as classes baixas camponesas das regiões da Baviera, Tirol e Estíria (Áustria) começaram a dançar uma dança de casais chamada Walzer."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The waltz is recognized as the oldest modern bourgeois social dance.",
+   "stands_on": "https://de.wikipedia.org/wiki/Walzer_(Tanz)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance became fashionable in Vienna around the 1780s and spread internationally.",
+   "stands_on": "https://es.wikipedia.org/wiki/Vals",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Valsa",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "a valsa tornou-se moda em Viena por volta de 1780, espalhando-se por vários países nos anos seguintes."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "In the 21st century, waltzes remain widely used in debutante balls and weddings.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Valsa",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The term comes from the German word for turning in circles.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Valse",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Walzer_(Tanz)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Der Name wird aus von der Tanzfigur „walzen“ bzw. dem Wort „walzen“ abgeleitet, was „drehen“ bedeutet."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
   "offered": 9,
   "names_nothing": 0,
   "from_its_own_source": 4,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 4,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "one_reading",
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Vals",
+   "quote": "Es la evolución de una danza antigua del siglo XII, originaria del Tirol (Austria) y del sur de Alemania.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

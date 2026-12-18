@@ -1,0 +1,817 @@
+{
+ "slug": "kandeka",
+ "name": "Kandeka",
+ "pack_version": "e2",
+ "built_at": "2026-12-18T18:52:56Z",
+ "researched_at": "2026-12-18T16:41:48Z",
+ "qc_score": 9.85,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A focused martial arts historian and practitioner who emphasizes precision, defensive control, and historical context.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Kandeka",
+   "Khandeka",
+   "Onghandeka",
+   "Kandeka slap-boxing"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Kandeka",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Circle of Slaps and Sticks",
+     "This is Kandeka. Pre-colonial; documented 1840s–1850s."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (j3_bcj47OHo)",
+     "Title card: Kandeka · Angola · Pre-colonial; documented 1840s–1850s"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Kandeka developed as a vital combat, pastoral, and movement tradition among the Kunene people of southern Angola.",
+     "It encompasses heavy-stick fighting, ritualized open-palm slap boxing, and war dance displays.",
+     "The term itself is closely related to okukandeka, which translates to 'to avoid or prevent'."
+    ],
+    "on_screen": [
+     "Map: Angola · Africa",
+     "Image — MISSING"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Kandeka carried dual social functions.",
+     "As stick fighting, it was a practical tool of pastoral defense and personal honor, as well as a formal method of disarming community members to resolve interpersonal feuds peacefully.",
+     "As slap boxing, it provided young boys and males a structured combat game to hone defensive reflexes and public presentation skills before participating in full engolo contests.",
+     "Today it is a historical tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Kandeka slap boxing is performed within a large circle composed of community members.",
+     "Musicians and onlookers form the outer ring, maintaining a steady hand-clapped rhythm while individual fighters initiate call-and-response singing that the entire crowd returns in chorus.",
+     "To begin a duel, a challenger enters the open space of the circle and raises both open hands above his head to issue a challenge.",
+     "Watch for Challenge entry, Guard entry, Slap-and-parry exchange."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (j3_bcj47OHo)",
+     "Captions name each signature move as it appears",
+     "Formation: Large outer ring of community members around a central open combat space."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The musical framework of kandeka relies primarily on vocal call-and-response structures and hand clapping.",
+     "There are no specific melodic or percussion instruments detailed in historical accounts; instead, the rhythm is generated entirely by the physical participation of the outer circle.",
+     "Listen for the Hand clapping, Vocal call-and-response.",
+     "The pulse is steady pulse.",
+     "The musical environment is created entirely by human voices and body percussion. An outer circle of onlookers establishes a steady, driving hand-clapped rhythm while an individual fighter sings out a call line, answered immediately by the full chorus of the surrounding crowd."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Hand clapping maintaining a continuous steady rhythm behind call-and-response vocals."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Historically, kandeka stick fighting and slap boxing took place in everyday open-air settings—such as pastures while grazing cattle or informal household grounds.",
+     "For ritualized public displays, matches occurred in open dance circles at community parties and festivals, often serving as a preliminary event before more intense engolo matches.",
+     "In stick dueling, weapons were carved from heavy local hardwoods like guajak, featuring oblong butt ends cut with sharp angles, edges, and carved decorative figures."
+    ],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Historical accounts of kandeka are preserved through the observations of 19th-century writers.",
+     "George Tams recorded the specific dimensions and combat effectiveness of Kunene fighting clubs in the 1840s.",
+     "Regional expressions of kandeka differed based on context and weapon use.",
+     "Kandeka forms part of the broader African combat-dance complex of the Kunene region, standing alongside engolo (angolo)."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Kandeka is sibling of Engolo: Kandeka slap-boxing matches served as preliminary events before full engolo matches in the Kunene region.",
+     "Kandeka is influence of Capoeira: Kandeka is cited alongside engolo as an Angolan combat-dance antecedent to Afro-Brazilian capoeira."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Outer circle forms and establishes steady hand-clapping.",
+     "Lead participant initiates call-and-response singing.",
+     "Count it: count the steady pulse bar out loud, then in pairs of bars.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover Kandeka, the southern Angolan combat tradition where pastoral stick duels and ritual slap boxing set the stage for martial dance inside a singing circle.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the circle clapping and vocal call-and-response rhythm.",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the circle clapping and vocal call-and-response rhythm..",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A focused martial arts historian and practitioner who emphasizes precision, defensive control, and historical context."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, alert stance with hands raised above the head or held palms-forward in a guard position.",
+      "Open hands raised above the head to challenge, or held forward with open palms to guard and deliver face or body slaps.",
+      "Agile dodging and torso twisting to evade strikes."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the steady pulse bar out loud, then in pairs of bars. The meter is steady pulse.",
+      "Rhythm pattern: Hand clapping maintaining a continuous steady rhythm behind call-and-response vocals..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Outer circle forms and establishes steady hand-clapping.",
+      "Step 2: Lead participant initiates call-and-response singing.",
+      "Footwork from the sources: Dance-like movements used to step into the ring and position oneself opposite an opponent.",
+      "Drill: Practice steady hand-clapping to a constant pulse."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the steady pulse bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Challenger steps into the center of the ring, raising open hands above the head.",
+      "Step 4: Responder enters with dance-like movement, raising open hands palms-forward to assume a guard position.",
+      "Drill: Perform call-and-response vocal refrains in a group circle."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the steady pulse bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Striking with closed fists or using unapproved weapons during ritual slap-boxing matches."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the outer-circle hand clapping and call-and-response singing while seated, practicing raised-palm guard positions. · For children: Circle Tag: Children form a ring, clap and sing, while two central players attempt to gently tap open palms without contacting faces."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the outer-circle hand clapping and call-and-response singing while seated, practicing raised-palm guard positions.",
+      "For children: Circle Tag: Children form a ring, clap and sing, while two central players attempt to gently tap open palms without contacting faces."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the steady pulse bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the circle clapping and vocal call-and-response rhythm..",
+      "Kandeka carried dual social functions.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute the entry challenge and defensive guard positions.",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute the entry challenge and defensive guard positions..",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A focused martial arts historian and practitioner who emphasizes precision, defensive control, and historical context."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, alert stance with hands raised above the head or held palms-forward in a guard position.",
+      "Open hands raised above the head to challenge, or held forward with open palms to guard and deliver face or body slaps.",
+      "Agile dodging and torso twisting to evade strikes."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the steady pulse bar out loud, then in pairs of bars. The meter is steady pulse.",
+      "Rhythm pattern: Hand clapping maintaining a continuous steady rhythm behind call-and-response vocals..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Combatants exchange open-palm slaps aimed at the face or body while using parries and dodges.",
+      "Drill: Step into the center with hands raised above the head to challenge."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the steady pulse bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Challenge entry: Stepping into the central circle while raising both open hands above the head.",
+      "Guard entry: Entering the ring with dance-like footwork and raising open hands with palms forward.",
+      "Drill: Enter with dance-like steps, presenting open palms forward in guard."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the steady pulse bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Striking with closed fists or using unapproved weapons during ritual slap-boxing matches."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the outer-circle hand clapping and call-and-response singing while seated, practicing raised-palm guard positions. · For children: Circle Tag: Children form a ring, clap and sing, while two central players attempt to gently tap open palms without contacting faces."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the outer-circle hand clapping and call-and-response singing while seated, practicing raised-palm guard positions.",
+      "For children: Circle Tag: Children form a ring, clap and sing, while two central players attempt to gently tap open palms without contacting faces."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the steady pulse bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Large outer ring of community members around a central open combat space."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute the entry challenge and defensive guard positions..",
+      "Historical accounts of kandeka are preserved through the observations of 19th-century writers.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Perform interactive slap boxing with dodging and parrying.",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Perform interactive slap boxing with dodging and parrying..",
+      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A focused martial arts historian and practitioner who emphasizes precision, defensive control, and historical context."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, alert stance with hands raised above the head or held palms-forward in a guard position.",
+      "Open hands raised above the head to challenge, or held forward with open palms to guard and deliver face or body slaps.",
+      "Agile dodging and torso twisting to evade strikes."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the steady pulse bar out loud, then in pairs of bars. The meter is steady pulse.",
+      "Rhythm pattern: Hand clapping maintaining a continuous steady rhythm behind call-and-response vocals..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Responder enters with dance-like movement, raising open hands palms-forward to assume a guard position.",
+      "Step 2: Combatants exchange open-palm slaps aimed at the face or body while using parries and dodges.",
+      "Drill: Practice controlled open-palm face and body targeting."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the steady pulse bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Slap-and-parry exchange: Delivering open-handed slaps targeting the face or body while employing dodges and parries to defend.",
+      "Drill: Drill evasion through torso turns and arm parries within the ring."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the steady pulse bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Striking with closed fists or using unapproved weapons during ritual slap-boxing matches."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the outer-circle hand clapping and call-and-response singing while seated, practicing raised-palm guard positions. · For children: Circle Tag: Children form a ring, clap and sing, while two central players attempt to gently tap open palms without contacting faces."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the outer-circle hand clapping and call-and-response singing while seated, practicing raised-palm guard positions.",
+      "For children: Circle Tag: Children form a ring, clap and sing, while two central players attempt to gently tap open palms without contacting faces."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the steady pulse bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Large outer ring of community members around a central open combat space."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Perform interactive slap boxing with dodging and parrying..",
+      "Kandeka forms part of the broader African combat-dance complex of the Kunene region, standing alongside engolo (angolo).",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "steady pulse",
+  "rhythm_pattern": "Hand clapping maintaining a continuous steady rhythm behind call-and-response vocals.",
+  "instruments": [
+   "Hand clapping",
+   "Vocal call-and-response"
+  ],
+  "vocal_style": "Solo leader initiating verses with a full-circle choral response.",
+  "musical_form": "Call-and-response structure driven by audience clapping.",
+  "mood": [
+   "ritual",
+   "competitive",
+   "energetic",
+   "communal"
+  ],
+  "sound_description": "The musical environment is created entirely by human voices and body percussion. An outer circle of onlookers establishes a steady, driving hand-clapped rhythm while an individual fighter sings out a call line, answered immediately by the full chorus of the surrounding crowd.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Kandeka (Angola). Meter steady pulse. Rhythm pattern: Hand clapping maintaining a continuous steady rhythm behind call-and-response vocals.. Instruments: Hand clapping, Vocal call-and-response. Vocal style: Solo leader initiating verses with a full-circle choral response.. Form: Call-and-response structure driven by audience clapping.. Mood: ritual, competitive, energetic, communal. It should sound like this: The musical environment is created entirely by human voices and body percussion. An outer circle of onlookers establishes a steady, driving hand-clapped rhythm while an individual fighter sings out a call line, answered immediately by the full chorus of the surrounding crowd. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "j3_bcj47OHo",
+   "checked_by_vision_model": false,
+   "title": "Afro Bros - Kandeka"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Historically, kandeka stick fighting and slap boxing took place in everyday open-air settings—such as pastures while grazing cattle or informal household grounds. For ritualized public displays, matches occurred in open dance circles at community parties and festivals, often serving as a preliminary event before more intense engolo matches. In stick dueling, weapons were carved from heavy local hardwoods like guajak, featuring oblong butt ends cut with sharp angles, edges, and carved decorative figures.",
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [],
+  "motifs": [
+   "Carved wooden fighting sticks with angled butt ends.",
+   "Open hands raised high against an open-air background.",
+   "A tight circular ring of community members clapping in unison."
+  ],
+  "costume_notes": "Historically, kandeka stick fighting and slap boxing took place in everyday open-air settings—such as pastures while grazing cattle or informal household grounds. For ritualized public displays, matches occurred in open dance circles at community parties and festivals, often serving as a preliminary event before more intense engolo matches. In stick dueling, weapons were carved from heavy local hardwoods like guajak, featuring oblong butt ends cut with sharp angles, edges, and carved decorative figures.",
+  "setting_notes": "Kandeka carried dual social functions. As stick fighting, it was a practical tool of pastoral defense and personal honor, as well as a formal method of disarming community members to resolve interpersonal feuds peacefully. As slap boxing, it provided young boys and males a structured combat game to hone defensive reflexes and public presentation skills before participating in full engolo contests. The practice combined physical play, competitive display, and communal ritual.",
+  "map": {
+   "country": "Angola",
+   "region": "Africa",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "96 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 96,
+  "counting": "count the steady pulse bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "uno dos",
+   "deong-ttakki-deongtta-eolssu",
+   "one two three",
+   "satu dua tiga empat",
+   "patia",
+   "lua pati",
+   "le manu",
+   "turn to your right side",
+   "you have to smile",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "the hero video's vision check",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Kandeka",
+  "https://www.wikidata.org/wiki/Q122973540"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "2f39b616ce0a90a6f2dcae07deecd70e490b3b892bd0a54e5b3b6e241538d424",
+ "hero_checked": "fail"
+}

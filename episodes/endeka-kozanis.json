@@ -2,7 +2,7 @@
  "slug": "endeka-kozanis",
  "name": "Endeka Kozanis",
  "pack_version": "e2",
- "built_at": "2026-12-17T19:25:48Z",
+ "built_at": "2026-12-18T18:52:56Z",
  "researched_at": "2026-11-19T19:03:29Z",
  "qc_score": 9.55,
  "status": "draft",
@@ -66,7 +66,7 @@
      "This is Endeka Kozanis. Ottoman Times (up to 1912)."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (Qa4wJL5x62Q)",
      "Title card: Endeka Kozanis · Greece · Ottoman Times (up to 1912)"
     ],
     "music": "theme (30 s)"
@@ -111,7 +111,7 @@
      "Watch for The Eleven Steps."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (Qa4wJL5x62Q)",
      "Captions name each signature move as it appears",
      "Formation: Duo style, face-to-face"
     ],
@@ -721,7 +721,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "Qa4wJL5x62Q",
+   "checked_by_vision_model": true,
+   "title": "Dance tutorial ''Enteka'' from Greece"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -756,8 +760,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "383 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 383,
+  "source": "391 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 391,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -767,17 +771,17 @@
   ],
   "cues": [
    "1-2-3-4",
-   "1-2-3",
    "1-2-3-4-5-6-7-8",
+   "1-2-3",
    "1 2 3 4",
    "5-6-7-8",
-   "remate",
-   "step kick step kick",
    "hop back",
+   "remate",
+   "let's go",
+   "putar",
    "golpe",
    "1 2 3 4 5 6",
-   "let's go",
-   "putar"
+   "step kick step kick"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -797,7 +801,6 @@
   "meter",
   "instruments",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "posture, arms and hands",
@@ -811,6 +814,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "a60477173a7df42a0e7faf148cc9b625d97102d26d9edc876d8f8da145364589",
- "hero_checked": null
+ "input_fingerprint": "512bb5314753a142745a1df49cbfa92bf0f4444ee1eea22c03c1ab9e0c2c47f6",
+ "hero_checked": "pass"
 }

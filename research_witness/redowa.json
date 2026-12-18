@@ -2,7 +2,7 @@
  "slug": "redowa",
  "version": 4,
  "fingerprint": "8d92778a4335aa88",
- "asked_at": "2026-12-17T19:39:03Z",
+ "asked_at": "2026-12-18T18:56:09Z",
  "human_verified": false,
  "read_against": [
   {
@@ -44,20 +44,85 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of another dance",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "A redowa is a dance of Czech origin with turning, leaping waltz steps that was popular in European ballrooms.",
+   "stands_on": "https://en.wikipedia.org/wiki/Redowa",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Originally a folk dance, it first appeared into the salons in Prague in 1829 and fell out of fashion by 1840.",
+   "stands_on": "https://en.wikipedia.org/wiki/Redowa",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The redova is a couple dance of Central European origin introduced to Mexico during the 19th century.",
+   "stands_on": "https://es.wikipedia.org/wiki/Redova",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "A basic redowa step contains one long reaching step and two small leap-steps.",
+   "stands_on": "https://en.wikipedia.org/wiki/Redowa",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "At the time of writing, the redowa is hardly danced anymore.",
+   "stands_on": "https://archive.org/details/danceman020",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
-  "offered": 5,
+  "offered": 4,
   "names_nothing": 0,
   "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 0,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "one_reading",
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://it.wikipedia.org/wiki/Redova",
+   "quote": "Una rèdova (dal cèco rejdowak), (inglese:ˈrɛdəwə, -və), è una danza di origine ceca con passi di valzer che girano e saltano, per lo più popolare nelle sale da ballo europee di epoca vittoriana.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://it.wikipedia.org/wiki/Redova",
+   "quote": "Originariamente una danza popolare, apparve per la prima volta nei salotti di Praga nel 1829 e andò fuori moda nel 1840, anche se nel frattempo si era diffuso oltre la Boemia.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://it.wikipedia.org/wiki/Redova",
+   "quote": "Un passo base di redova contiene un passo lungo e due piccoli passi.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://fr.wikipedia.org/wiki/Redowa",
+   "quote": "La redowa a donné son nom a un gâteau probablement oublié aujourd'hui",
+   "why": "the two readers differed"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

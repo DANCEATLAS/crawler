@@ -1,0 +1,149 @@
+{
+ "slug": "schottische-bohemia",
+ "version": 4,
+ "fingerprint": "11f1fab153d50110",
+ "asked_at": "2026-12-18T19:00:33Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Schottische",
+   "kind": "encyclopedia",
+   "chars": 11807
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Chotis",
+   "kind": "encyclopedia",
+   "chars": 3886
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Scottish",
+   "kind": "encyclopedia",
+   "chars": 1881
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Chotiça",
+   "kind": "encyclopedia",
+   "chars": 682
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Schottisch_(Tanz)",
+   "kind": "encyclopedia",
+   "chars": 4839
+  },
+  {
+   "url": "https://archive.org/details/concertinahowtop00devi",
+   "kind": "book",
+   "chars": 1325
+  },
+  {
+   "url": "https://archive.org/details/winnerstunesofwo00winn",
+   "kind": "book",
+   "chars": 3487
+  },
+  {
+   "url": "https://doi.org/10.63315/jrcd.v21i2.2938",
+   "kind": "study",
+   "chars": 3000,
+   "index": "doaj",
+   "title": "The Peaks and Valleys of Connection: Lessons from the Scottish Highlands and Islands"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED212445",
+   "kind": "study",
+   "chars": 1191,
+   "index": "eric",
+   "title": "Folk Dances of the Southern Mountains: A Beginner's Collection."
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED482840",
+   "kind": "study",
+   "chars": 761,
+   "index": "eric",
+   "title": "How To Dance through Time. Volume I: The Romance of Mid-19th Century Couple Dances. Beginning Level. [Videotape]."
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The schottische originated in Bohemia.",
+   "stands_on": "https://en.wikipedia.org/wiki/Schottische",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Chotiça",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Pensa-se que a dança originou-se na Boémia e passou aos salões de Viena."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was performed at the Royal Palace in Madrid on November 3, 1850.",
+   "stands_on": "https://es.wikipedia.org/wiki/Chotis",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The schottische entered Great Britain in 1848 as the German polka.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Scottish",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The basic step sequence begins with a change-step to the left.",
+   "stands_on": "https://de.wikipedia.org/wiki/Schottisch_(Tanz)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Spanish schottische was also known as the seven step in early 1900s France.",
+   "stands_on": "https://en.wikipedia.org/wiki/Schottische",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The schottische became popular in both urban and rural Paraguay.",
+   "stands_on": "https://es.wikipedia.org/wiki/Chotis",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 3,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 3,
+  "same": 1,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 2,
+   "source": "https://pt.wikipedia.org/wiki/Chotiça",
+   "quote": "A dança entrou em Inglaterra nos meados do século XIX, justamente a época do furor da polca, com o nome de «polca alemã».",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 2
+ }
+}

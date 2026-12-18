@@ -3,31 +3,31 @@
  "what_this_is": "The reading list of the mentor's study. A finding is shown only when the words quoted for it were found in the source. Most studies are about learning movement in general, not dance. Read by a machine, not yet checked by a person.",
  "counts": {
   "topics": 144,
-  "read": 109,
+  "read": 115,
   "next": 6,
-  "waiting": 10,
+  "waiting": 4,
   "thin": 19,
   "no_sources": 0,
   "unanswered": 0,
   "owner_topics": 78,
-  "owner_read": 50,
-  "papers": 68,
-  "papers_shown": 68,
-  "findings_checked": 510,
+  "owner_read": 56,
+  "papers": 72,
+  "papers_shown": 72,
+  "findings_checked": 536,
   "searches": 58,
-  "searches_asked": 37
+  "searches_asked": 38
  },
  "a_night": {
   "topics": 6,
   "papers": 4
  },
  "next": [
-  "dance_and_troubles_of_the_mind",
-  "dance_and_sleep",
-  "dance_and_how_a_person_sees_themselves",
-  "dance_and_the_muscles",
-  "dance_and_the_brain",
-  "dance_and_good_mood"
+  "dancing_and_feeling_less_alone",
+  "what_keeps_people_from_dancing",
+  "a_first_step_for_a_person_who_does_not_move",
+  "moving_in_a_heavy_body",
+  "speaking_without_pressure",
+  "one_habit_opens_the_door_to_others"
  ],
  "groups": [
   {
@@ -2738,58 +2738,291 @@
     {
      "key": "dance_and_troubles_of_the_mind",
      "name": "dance and troubles of the mind",
-     "state": "next",
+     "state": "read",
      "tags": [
       "rest_and_kindness"
+     ],
+     "on": "2026-12-18",
+     "principle": "Reviews of trials indicate that dance and dance movement therapy can significantly reduce depression and stress across various populations when compared to usual care or control groups.",
+     "when_it_does_not_apply": "There remain insufficient high-quality trials to assess the effect of dance movement therapy on symptoms in people with dementia.",
+     "findings": [
+      {
+       "finding": "Three hundred and fifty-one people with depression (mild to severe) participated in studies where 192 attended dance movement therapy groups alongside treatment as usual while 159 received treatment as usual only, with qualitative findings suggesting a decrease in depression scores in favor of the d",
+       "quote": "Three hundred and fifty one people with depression (mild to severe) participated, 192 of whom attended DMT groups while receiving treatment as usual (TAU) and 159 received TAU only. Qualitative findings suggest there was a decrease in depression scores in favor of DMT groups in all studies.",
+       "source": "https://europepmc.org/article/MED/31130889"
+      },
+      {
+       "finding": "In a systematic review of creative arts interventions for stress management, 81.1 percent of the included studies reported a significant reduction of stress in participants.",
+       "quote": "81.1% of the included studies reported a significant reduction of stress in the participants due to interventions of one of the four arts modalities.",
+       "source": "https://europepmc.org/article/MED/29470435"
+      },
+      {
+       "finding": "Dance movement therapy has been shown to be an effective treatment for anxiety and anxiety-related disorders across a wide population and age range, including those with or without intellectual disabilities and musculoskeletal disorders.",
+       "quote": "Dance/movement therapy, alone and in conjunction with other forms of therapy, has been shown to be an effective form of treatment for anxiety and anxiety related disorders across age ranges and across a wide population of individuals.",
+       "source": "https://en.wikipedia.org/wiki/Dance_therapy"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://europepmc.org/article/MED/31130889",
+       "title": "Effectiveness of Dance Movement Therapy in the Treatment of Adults With Depression: A Systematic Review With Meta-Analyses",
+       "authors": "Karkou V, Aithal S, Zubala A, Meekums B.",
+       "year": "2019",
+       "journal": "Frontiers in psychology"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/29470435",
+       "title": "Creative Arts Interventions for Stress Management and Prevention-A Systematic Review",
+       "authors": "Martin L, Oepen R, Bauer K, Nottensteiner A, Mergheim K, Gruber H, Koch SC.",
+       "year": "2018",
+       "journal": "Behavioral sciences (Basel, Switzerland)"
+      },
+      {
+       "url": "https://en.wikipedia.org/wiki/Dance_therapy",
+       "title": "Dance therapy",
+       "authors": "Wikipedia contributors",
+       "journal": "Wikipedia"
+      }
      ]
     },
     {
      "key": "dance_and_sleep",
      "name": "dance and sleep",
-     "state": "next",
+     "state": "read",
      "tags": [
       "rest_and_kindness"
+     ],
+     "on": "2026-12-18",
+     "principle": "Evidence regarding whether dancing improves sleep quality is mixed, showing benefits in some studies of specific populations like university students participating in Biodanza, but no significant sleep enhancement compared to other exercises in other contexts.",
+     "when_it_does_not_apply": "Findings regarding sleep quality vary by population and intervention type, with some meta-analytic evidence in Parkinson's disease finding significant sleep improvements specifically from resistance training rather than dance.",
+     "findings": [
+      {
+       "finding": "In a network meta-analysis of adults aged 50 and older with Parkinson's disease, resistance training significantly enhanced sleep quality, whereas dance showed the best benefits for depression.",
+       "quote": "Only resistance training (RT) significantly enhanced sleep quality and cognition (-1.42, [-2.60 to -0.23]; 0.51, [0.09 to 0.94]). For non-motor symptoms, Dance showed the best benefits for depression (-1.71, [-2.79 to -0.73]).",
+       "source": "https://europepmc.org/article/MED/36271367"
+      },
+      {
+       "finding": "A quasi-experimental study of college undergraduates found significant improvements in depression and sleep quality over time in both team sports and aerobic dance classes, but physical activity alone may not help improve anxiety and perceived stress.",
+       "quote": "Results indicated significant improvement in depression and sleep quality for college students over time ( p p p > .05).",
+       "source": "https://europepmc.org/article/MED/32149577"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://europepmc.org/article/MED/36271367",
+       "title": "Efficacy and evaluation of therapeutic exercises on adults with Parkinson's disease: a systematic review and network meta-analysis",
+       "authors": "Yang Y, Wang G, Zhang S, Wang H, Zhou W, Ren F, Liang H, Wu D, Ji X, Hashimoto M, Wei J.",
+       "year": "2022",
+       "journal": "BMC geriatrics"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/32149577",
+       "title": "Effects of team sports on anxiety, depression, perceived stress, and sleep quality in college students",
+       "authors": "Johnston SA, Roskowski C, He Z, Kong L, Chen W.",
+       "year": "2021",
+       "journal": "Journal of American college health : J of ACH"
+      }
      ]
     },
     {
      "key": "dance_and_how_a_person_sees_themselves",
      "name": "dance and how a person sees themselves",
-     "state": "next",
+     "state": "read",
      "tags": [
       "learner_as_dancer"
+     ],
+     "on": "2026-12-18",
+     "principle": "Dance interventions can positively influence body-related perceptions and self-esteem, though the evidence is inconsistent and varies by population and study design.",
+     "when_it_does_not_apply": "Evidence is inconsistent across different populations (e.g., cancer patients vs. adolescents) and many studies suffer from methodological limitations, small sample sizes, or high risk of bias.",
+     "findings": [
+      {
+       "finding": "A 6-week aerobic dance program significantly reduced body image dissatisfaction and improved physical self-perceptions in adolescent girls, though these effects were not sustained.",
+       "quote": "participation in 6 weeks of aerobic dance significantly reduced body image dissatisfaction (Attractiveness, Feeling Fat, Salience and Strength and Fitness) and enhanced physical self-perceptions",
+       "source": "https://europepmc.org/article/MED/18089209"
+      },
+      {
+       "finding": "A systematic review found that dance interventions can improve body-related perceptions, self-esteem, and self-confidence in both children and adults, but evidence remains poor due to methodological shortcomings.",
+       "quote": "The review showed that dance interventions can have positive effects on aspects of the participants' self.",
+       "source": "https://europepmc.org/article/MED/30065676"
+      },
+      {
+       "finding": "A study on adults with depression found that tango dancing significantly reduced stress levels and was as effective as mindfulness meditation in reducing depression symptoms.",
+       "quote": "Depression levels were significantly reduced in the tango (effect size d=0.50, p=.010), and meditation groups (effect size d=0.54, p=.025), relative to waiting-list controls.",
+       "source": "https://europepmc.org/article/MED/23131367"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://europepmc.org/article/MED/18089209",
+       "title": "Effects of a 6-week aerobic dance intervention on body image and physical self-perceptions in adolescent girls",
+       "authors": "Burgess G, Grogan S, Burwitz L.",
+       "year": "2006",
+       "journal": "Body image"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/30065676",
+       "title": "Effects of Dance Interventions on Aspects of the Participants' Self: A Systematic Review",
+       "authors": "Schwender TM, Spengler S, Oedl C, Mess F.",
+       "year": "2018",
+       "journal": "Frontiers in psychology"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/23131367",
+       "title": "Argentine tango dance compared to mindfulness meditation and a waiting-list control: a randomised trial for treating depression",
+       "authors": "Pinniger R, Brown RF, Thorsteinsson EB, McKinley P.",
+       "year": "2012",
+       "journal": "Complementary therapies in medicine"
+      }
      ]
     },
     {
      "key": "dance_and_the_muscles",
      "name": "dance and the muscles",
-     "state": "next",
+     "state": "read",
      "tags": [
       "body_adaptation",
       "progression"
+     ],
+     "on": "2026-12-18",
+     "principle": "Structured dance is a safe and effective form of exercise that significantly improves musculoskeletal function, balance, gait, and motor symptoms.",
+     "when_it_does_not_apply": "Evidence for specific long-term outcomes or the superiority of one dance style over another remains limited due to the methodological quality and small sample sizes of many existing trials.",
+     "findings": [
+      {
+       "finding": "Dance interventions are as effective as other structured exercise programs for improving musculoskeletal function and body composition.",
+       "quote": "Meta-analyses showed dance interventions significantly improved body composition, blood biomarkers, and musculoskeletal function.",
+       "source": "https://europepmc.org/article/MED/29270864"
+      },
+      {
+       "finding": "For individuals with Parkinson's disease, dance is a recognized intervention that significantly improves balance, gait, and motor symptoms.",
+       "quote": "Dance, Nordic walking, balance and gait training, and martial arts improved motor symptoms, balance, and gait.",
+       "source": "https://europepmc.org/article/MED/32917125"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://europepmc.org/article/MED/29270864",
+       "title": "The Effectiveness of Dance Interventions on Physical Health Outcomes Compared to Other Forms of Physical Activity: A Systematic Review and Meta-Analysis",
+       "authors": "Fong Yan A, Cobley S, Chan C, Pappas E, Nicholson LL, Ward RE, Murdoch RE, Gu Y, Trevor BL, Vassallo AJ, Wewege MA, Hiller CE.",
+       "year": "2018",
+       "journal": "Sports medicine (Auckland, N.Z.)"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/32917125",
+       "title": "Physiotherapy in Parkinson's Disease: A Meta-Analysis of Present Treatment Modalities",
+       "authors": "Radder DLM, Lígia Silva de Lima A, Domingos J, Keus SHJ, van Nimwegen M, Bloem BR, de Vries NM.",
+       "year": "2020",
+       "journal": "Neurorehabilitation and neural repair"
+      }
      ]
     },
     {
      "key": "dance_and_the_brain",
      "name": "dance and the brain",
-     "state": "next",
+     "state": "read",
      "tags": [
       "chunking",
       "long_road"
+     ],
+     "on": "2026-12-18",
+     "principle": "Dancing engages the brain in ways that improve cognitive functions like memory, executive function, and mental flexibility, particularly in older adults.",
+     "when_it_does_not_apply": "The findings primarily focus on older adults and individuals with specific conditions like Parkinson's disease or mild cognitive impairment; results may vary for younger, healthy populations.",
+     "findings": [
+      {
+       "finding": "Dancing improves executive functions, specifically shifting attention and working memory, in older adults when combined with cognitive training.",
+       "quote": "Advantages of the simultaneous cognitive-physical programs were found in two dimensions of executive function. \"Shifting attention\" showed a time×intervention interaction in favor of DANCE/MEMORY versus PHYS",
+       "source": "https://europepmc.org/article/MED/26316729"
+      },
+      {
+       "finding": "Dance interventions improve motor and cognitive functions, including mental rotation and frontal assessment, in patients with Parkinson's disease.",
+       "quote": "Dance was effective in improving motor function, cognitive function, and mental symptoms in PD patients. General symptoms in PD also improved.",
+       "source": "https://europepmc.org/article/MED/25847558"
+      },
+      {
+       "finding": "Long-term dance programs improve memory recall and general cognitive function in older adults with mild cognitive impairment.",
+       "quote": "Long-term cognitive leisure activity programs involving dance or playing musical instruments resulted in improvements in memory and general cognitive function compared with a health education program",
+       "source": "https://europepmc.org/article/MED/28396179"
+      },
+      {
+       "finding": "Mind-body exercises like dance are effective for improving global cognition, cognitive flexibility, and working memory in older adults.",
+       "quote": "Mind-body exercises, especially tai chi and dance mind-body exercise, are beneficial for improving global cognition, cognitive flexibility, working memory, verbal fluency, and learning",
+       "source": "https://europepmc.org/article/MED/30565212"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://europepmc.org/article/MED/26316729",
+       "title": "Does multicomponent physical exercise with simultaneous cognitive training boost cognitive performance in older adults? A 6-month randomized controlled trial with a 1-year follow-up",
+       "authors": "Eggenberger P, Schumacher V, Angst M, Theill N, de Bruin ED.",
+       "year": "2015",
+       "journal": "Clinical interventions in aging"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/25847558",
+       "title": "Effects of dance on motor functions, cognitive functions, and mental symptoms of Parkinson's disease: a quasi-randomized pilot trial",
+       "authors": "Hashimoto H, Takabatake S, Miyaguchi H, Nakanishi H, Naitou Y.",
+       "year": "2015",
+       "journal": "Complementary therapies in medicine"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/28396179",
+       "title": "Effects of Cognitive Leisure Activity on Cognition in Mild Cognitive Impairment: Results of a Randomized Controlled Trial",
+       "authors": "Doi T, Verghese J, Makizako H, Tsutsumimoto K, Hotta R, Nakakubo S, Suzuki T, Shimada H.",
+       "year": "2017",
+       "journal": "Journal of the American Medical Directors Association"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/30565212",
+       "title": "Effects of Mind-Body Exercises on Cognitive Function in Older Adults: A Meta-Analysis",
+       "authors": "Wu C, Yi Q, Zheng X, Cui S, Chen B, Lu L, Tang C.",
+       "year": "2019",
+       "journal": "Journal of the American Geriatrics Society"
+      }
      ]
     },
     {
      "key": "dance_and_good_mood",
      "name": "dance and good mood",
-     "state": "next",
+     "state": "read",
      "tags": [
       "fun_and_energy",
       "names_the_feeling"
+     ],
+     "on": "2026-12-18",
+     "principle": "While physical exercise generally enhances positive mood, the specific impact of a single session of aerobic dance on mood is inconsistent across studies.",
+     "when_it_does_not_apply": "The findings are inconsistent; one study focused on female physical education teachers, while another used a general sample of participants. The results may vary based on the intensity, style of dance, and the individual's baseline state.",
+     "findings": [
+      {
+       "finding": "One study found that while mindful activities like yoga and Feldenkrais improved mood, a single session of aerobic dance did not.",
+       "quote": "Analyses of variance for repeated measures revealed mood improvement following Feldenkrais, swimming, and yoga but not following aerobic dance and computer lessons.",
+       "source": "https://europepmc.org/article/MED/14629072"
+      },
+      {
+       "finding": "Another study reported a significant increase in positive mood after a single session of aerobic dance.",
+       "quote": "Analysis of variance showed a large and significant increase in positive mood after exercise (P 0.05).",
+       "source": "https://europepmc.org/article/MED/9298561"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://europepmc.org/article/MED/14629072",
+       "title": "Mood alterations in mindful versus aerobic exercise modes",
+       "authors": "Netz Y, Lidor R.",
+       "year": "2003",
+       "journal": "The Journal of psychology"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/9298561",
+       "title": "Exercise enhances creativity independently of mood",
+       "authors": "Steinberg H, Sykes EA, Moss T, Lowery S, LeBoutillier N, Dewey A.",
+       "year": "1997",
+       "journal": "British journal of sports medicine"
+      }
      ]
     },
     {
      "key": "dancing_and_feeling_less_alone",
      "name": "dancing and feeling less alone",
-     "state": "waiting",
+     "state": "next",
      "tags": [
       "social_connection"
      ]
@@ -2797,7 +3030,7 @@
     {
      "key": "what_keeps_people_from_dancing",
      "name": "what keeps people from dancing",
-     "state": "waiting",
+     "state": "next",
      "tags": [
       "dance_is_for_everyone",
       "normalise_mistakes"
@@ -2806,7 +3039,7 @@
     {
      "key": "a_first_step_for_a_person_who_does_not_move",
      "name": "a first step for a person who does not move",
-     "state": "waiting",
+     "state": "next",
      "tags": [
       "quick_win",
       "regression"
@@ -2815,7 +3048,7 @@
     {
      "key": "moving_in_a_heavy_body",
      "name": "moving in a heavy body",
-     "state": "waiting",
+     "state": "next",
      "tags": [
       "body_adaptation",
       "dance_is_for_everyone"
@@ -2824,7 +3057,7 @@
     {
      "key": "speaking_without_pressure",
      "name": "speaking without pressure",
-     "state": "waiting",
+     "state": "next",
      "tags": [
       "autonomy",
       "rest_and_kindness"
@@ -2833,7 +3066,7 @@
     {
      "key": "one_habit_opens_the_door_to_others",
      "name": "one habit opens the door to others",
-     "state": "waiting",
+     "state": "next",
      "tags": [
       "reason_to_return",
       "long_road"
@@ -6156,6 +6389,185 @@
  ],
  "papers": [
   {
+   "key": "paper-med-31795815",
+   "title": "Real-time feedback by wearables in running: Current approaches, challenges and suggestions for improvements",
+   "on": "2026-12-18",
+   "tags": [
+    "autonomy",
+    "reason_for_the_movement",
+    "repetition"
+   ],
+   "authors": "Van Hooren B, Goudsmit J, Restrepo J, Vos S.",
+   "year": "2020",
+   "journal": "Journal of sports sciences",
+   "url": "https://europepmc.org/article/MED/31795815",
+   "cited_by": 70,
+   "principle": "Effective movement feedback should combine different modalities and timing while fostering the learner's sense of competence, autonomy, and focus on the external outcome.",
+   "for_the_teacher": [
+    "Provide a mix of immediate feedback during the movement and delayed feedback after the learner has finished a sequence.",
+    "Use cues that direct the learner's attention to the external effect of their movement rather than their internal body parts.",
+    "Ask learners about their personal goals for dancing and tailor your feedback to support those specific motivations.",
+    "Offer choices during the lesson to foster a sense of autonomy, such as letting the learner choose the tempo or the focus of their practice."
+   ],
+   "findings": [
+    {
+     "finding": "A mix of real-time and delayed feedback is more effective than relying on just one approach.",
+     "quote": "the most effective feedback modality and frequency differ between variables and individuals, but a combination of modalities and mixture of real-time and delayed feedback is most effective.",
+     "source": "https://europepmc.org/article/MED/31795815"
+    },
+    {
+     "finding": "Feedback that encourages an external focus and feelings of autonomy improves both learning and motivation.",
+     "quote": "feedback promoting perceived competence, autonomy and an external focus can improve motivation, learning and performance.",
+     "source": "https://europepmc.org/article/MED/31795815"
+    },
+    {
+     "finding": "Aligning feedback with the specific reasons why a person is participating can increase their motivation and compliance.",
+     "quote": "We first discuss the reasons why individuals run and propose that feedback targeted to these reasons can improve motivation and compliance.",
+     "source": "https://europepmc.org/article/MED/31795815"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/31795815",
+     "title": "Real-time feedback by wearables in running: Current approaches, challenges and suggestions for improvements",
+     "authors": "Van Hooren B, Goudsmit J, Restrepo J, Vos S.",
+     "year": "2020",
+     "journal": "Journal of sports sciences"
+    }
+   ]
+  },
+  {
+   "key": "paper-med-28813352",
+   "title": "Optimizing motivation and attention for motor performance and learning",
+   "on": "2026-12-18",
+   "tags": [
+    "autonomy",
+    "praise_and_expectancy"
+   ],
+   "authors": "Lewthwaite R, Wulf G.",
+   "year": "2017",
+   "journal": "Current opinion in psychology",
+   "url": "https://europepmc.org/article/MED/28813352",
+   "cited_by": 79,
+   "principle": "Motor learning is improved when learners are given choices, have positive expectations about their performance, and focus their attention on the intended movement effect.",
+   "for_the_teacher": [
+    "Provide learners with choices during the lesson, such as selecting the practice tempo or the order of exercises.",
+    "Use positive feedback to build the learner's confidence and expectancy of success.",
+    "Encourage learners to focus on the effect of their movement on the environment rather than on their own body mechanics."
+   ],
+   "findings": [
+    {
+     "finding": "Learners perform and learn better when they are given a sense of control over their practice environment.",
+     "quote": "We review three lines of recent research at an intersection of motor learning and sport psychology as they relate to motor skill acquisition: enhanced expectancies, autonomy support, and external attentional focus.",
+     "source": "https://europepmc.org/article/MED/28813352"
+    },
+    {
+     "finding": "Focusing on the outcome of a movement rather than the body parts involved enhances skill acquisition.",
+     "quote": "Findings within these lines of research have been integrated into a new theory, the OPTIMAL (Optimizing Performance through Intrinsic Motivation and Attention for Learning) theory",
+     "source": "https://europepmc.org/article/MED/28813352"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/28813352",
+     "title": "Optimizing motivation and attention for motor performance and learning",
+     "authors": "Lewthwaite R, Wulf G.",
+     "year": "2017",
+     "journal": "Current opinion in psychology"
+    }
+   ]
+  },
+  {
+   "key": "paper-med-23430980",
+   "title": "Understanding Self-Controlled Motor Learning Protocols through the Self-Determination Theory",
+   "on": "2026-12-18",
+   "tags": [
+    "autonomy",
+    "repetition",
+    "tempo_ramp"
+   ],
+   "authors": "Sanli EA, Patterson JT, Bray SR, Lee TD.",
+   "year": "2012",
+   "journal": "Frontiers in psychology",
+   "url": "https://europepmc.org/article/MED/23430980",
+   "cited_by": 96,
+   "principle": "Allowing learners to control aspects of their practice enhances their sense of autonomy and competence, which promotes better long-term motor learning.",
+   "for_the_teacher": [
+    "Allow students to choose when they want to receive feedback or watch a demonstration.",
+    "Provide options for learners to select the tempo or the number of repetitions they perform during a practice session.",
+    "Encourage learners to decide which specific movement or section they want to focus on next."
+   ],
+   "when_it_does_not_apply": "The source notes that while self-controlled practice is beneficial, the specific effects of motivation on these learning outcomes have historically been assumed rather than directly quantified in existing literature.",
+   "findings": [
+    {
+     "finding": "Self-controlled practice environments improve learning by supporting the learner's psychological needs for autonomy and competence.",
+     "quote": "This review suggests that a self-controlled practice context can facilitate such factors as feelings of autonomy and competence of the learner, thereby supporting the psychological needs of the learner",
+     "source": "https://europepmc.org/article/MED/23430980"
+    },
+    {
+     "finding": "Giving learners control over their practice leads to more durable changes in behavior.",
+     "quote": "a self-controlled practice context can facilitate such factors as feelings of autonomy and competence of the learner, thereby supporting the psychological needs of the learner, leading to long term changes to behavior.",
+     "source": "https://europepmc.org/article/MED/23430980"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/23430980",
+     "title": "Understanding Self-Controlled Motor Learning Protocols through the Self-Determination Theory",
+     "authors": "Sanli EA, Patterson JT, Bray SR, Lee TD.",
+     "year": "2012",
+     "journal": "Frontiers in psychology"
+    }
+   ]
+  },
+  {
+   "key": "paper-med-26833314",
+   "title": "Optimizing performance through intrinsic motivation and attention for learning: The OPTIMAL theory of motor learning",
+   "on": "2026-12-18",
+   "tags": [
+    "praise_and_expectancy",
+    "autonomy",
+    "imagery"
+   ],
+   "authors": "Wulf G, Lewthwaite R.",
+   "year": "2016",
+   "journal": "Psychonomic bulletin & review",
+   "url": "https://europepmc.org/article/MED/26833314",
+   "cited_by": 599,
+   "principle": "Motor learning is enhanced when learners have positive expectations, a sense of autonomy, and focus their attention on the external effects of their movements.",
+   "for_the_teacher": [
+    "Provide positive feedback to build the learner's confidence and expectation of success.",
+    "Offer the learner choices, such as selecting the practice tempo or the order of exercises, to foster autonomy.",
+    "Use cues that direct the learner's attention to the movement's effect on the environment rather than their internal body mechanics."
+   ],
+   "findings": [
+    {
+     "finding": "Positive expectations about future performance improve motor learning outcomes.",
+     "quote": "We suggest that motivational and attentional factors contribute to performance and learning by strengthening the coupling of goals to actions.",
+     "source": "https://europepmc.org/article/MED/26833314"
+    },
+    {
+     "finding": "Giving learners choices during practice supports their learning process.",
+     "quote": "Learner autonomy acts perhaps largely through an enhanced expectancy pathway.",
+     "source": "https://europepmc.org/article/MED/26833314"
+    },
+    {
+     "finding": "Focusing on the intended outcome of a movement rather than the body parts themselves improves performance.",
+     "quote": "Furthermore, we consider the influence of an external focus for the establishment of efficient functional connections across brain networks that subserve skilled movement.",
+     "source": "https://europepmc.org/article/MED/26833314"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/26833314",
+     "title": "Optimizing performance through intrinsic motivation and attention for learning: The OPTIMAL theory of motor learning",
+     "authors": "Wulf G, Lewthwaite R.",
+     "year": "2016",
+     "journal": "Psychonomic bulletin & review"
+    }
+   ]
+  },
+  {
    "key": "paper-med-31152188",
    "title": "Neural entrainment is associated with subjective groove and complexity for performed but not mechanical musical rhythms",
    "on": "2026-12-17",
@@ -9033,6 +9445,6 @@
    ]
   }
  ],
- "fingerprint": "c6ea32a1788150bf",
- "updated": "2026-12-17"
+ "fingerprint": "babab528e902a30b",
+ "updated": "2026-12-18"
 }

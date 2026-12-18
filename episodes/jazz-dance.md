@@ -1,6 +1,6 @@
 # Jazz dance — episode pack
 
-*Status: draft · built 2026-12-17 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
 
@@ -147,9 +147,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: avoid turning feet out as in ballet; respect cultural origins and avoid appropriation
-NARRATION: Teachers of this dance warn against: rounding the back during a stretch
-NARRATION: Teachers of this dance warn against: opening up to the side during a lunge
 NARRATION: Teachers of this dance warn against: pitching forward during a sumo squat
+NARRATION: Teachers of this dance warn against: leaning back during a sumo squat
+NARRATION: Teachers of this dance warn against: crunched up back during a pyramid stretch
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform shoulder shimmy and torso isolations while seated to reduce impact. · For children: Play 'Follow the Leader' with simple Charleston steps and shoulder shimmies.
 MUSIC: silence
@@ -222,9 +222,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: avoid turning feet out as in ballet; respect cultural origins and avoid appropriation
-NARRATION: Teachers of this dance warn against: rounding the back during a stretch
-NARRATION: Teachers of this dance warn against: opening up to the side during a lunge
 NARRATION: Teachers of this dance warn against: pitching forward during a sumo squat
+NARRATION: Teachers of this dance warn against: leaning back during a sumo squat
+NARRATION: Teachers of this dance warn against: crunched up back during a pyramid stretch
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform shoulder shimmy and torso isolations while seated to reduce impact. · For children: Play 'Follow the Leader' with simple Charleston steps and shoulder shimmies.
 MUSIC: silence
@@ -298,9 +298,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: avoid turning feet out as in ballet; respect cultural origins and avoid appropriation
-NARRATION: Teachers of this dance warn against: rounding the back during a stretch
-NARRATION: Teachers of this dance warn against: opening up to the side during a lunge
 NARRATION: Teachers of this dance warn against: pitching forward during a sumo squat
+NARRATION: Teachers of this dance warn against: leaning back during a sumo squat
+NARRATION: Teachers of this dance warn against: crunched up back during a pyramid stretch
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform shoulder shimmy and torso isolations while seated to reduce impact. · For children: Play 'Follow the Leader' with simple Charleston steps and shoulder shimmies.
 MUSIC: silence
@@ -349,7 +349,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 5-6-7-8
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 4
-Cues: lift up; keep going; don't forget to breathe; slow it down; hold it there; drop your shoulders; step together step; brush the foot; arms open close in a circle; straight down; straight back up; find length in your spine
-Common mistakes the studied teachers name: rounding the back during a stretch; opening up to the side during a lunge; pitching forward during a sumo squat; leaning back during a sumo squat; crunched up back during a pyramid stretch
+Cues: straight down; straight back up; find length in your spine; squeeze through your glute muscles; step together step; brush the foot; arms open close in a circle; lift up; keep going; don't forget to breathe; slow it down; hold it there
+Common mistakes the studied teachers name: pitching forward during a sumo squat; leaning back during a sumo squat; crunched up back during a pyramid stretch; rounding the back during a stretch; opening up to the side during a lunge
 
 Sources (5): https://en.wikipedia.org/wiki/Jazz_dance; https://www.wikidata.org/wiki/Q936055; https://es.wikipedia.org/wiki/Jazz_(baile); https://fr.wikipedia.org/wiki/Danse_jazz; https://pt.wikipedia.org/wiki/Jazz_dance

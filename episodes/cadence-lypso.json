@@ -2,7 +2,7 @@
  "slug": "cadence-lypso",
  "name": "Cadence-lypso",
  "pack_version": "e2",
- "built_at": "2026-12-17T19:25:48Z",
+ "built_at": "2026-12-18T18:52:55Z",
  "researched_at": "2026-11-15T16:52:48Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -66,7 +66,7 @@
      "This is Cadence-lypso. 1970s."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (fxNmeRJhlx8)",
      "Title card: Cadence-lypso · Dominica · 1970s"
     ],
     "music": "theme (30 s)"
@@ -105,7 +105,7 @@
     "duration_s": 75,
     "narration": [],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (fxNmeRJhlx8)",
      "Signature moves — MISSING",
      "Formation: Dance clubs, music halls, and outdoor festival savannahs"
     ],
@@ -274,7 +274,7 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -418,7 +418,7 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -562,7 +562,7 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -711,7 +711,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "fxNmeRJhlx8",
+   "checked_by_vision_model": false,
+   "title": "Gordon Henderson returns for Cadence Lypso Tribute"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -747,28 +751,28 @@
   ]
  },
  "teaching_formula": {
-  "source": "38 tutorial(s) of the latin-caribbean family studied",
-  "videos_studied": 38,
+  "source": "39 tutorial(s) of the latin-caribbean family studied",
+  "videos_studied": 39,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
    "views used by most teachers: front, back, side",
    "tempo progression: slow → half → full",
-   "repetitions per step: about 3"
+   "repetitions per step: about 2"
   ],
   "cues": [
-   "change your weight",
-   "change the angle",
-   "one two three five six seven",
-   "forward on one back on five",
-   "march on the spot",
-   "walk forward",
-   "do it again",
-   "to the side",
-   "turn",
-   "tuck your elbows into your sides",
-   "keep your partner close to you",
-   "step to the left"
+   "let it go",
+   "open lunge",
+   "simple turn",
+   "illusion",
+   "left right left",
+   "right left right",
+   "shift your weight",
+   "hands above the waist",
+   "one two three tap five six seven tap",
+   "one two three four five six seven eight",
+   "abre cierra abre tap",
+   "ancho de tus hombros"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -787,7 +791,7 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
+  "the hero video's vision check",
   "licensed images (3 needed)",
   "licensed reference footage",
   "posture, arms and hands",
@@ -804,6 +808,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "a78a416f31d78c35e814e3d19a936c8244894e5ad596087975493e33a477d188",
- "hero_checked": null
+ "input_fingerprint": "4e8470bcdf308ebdd42f156831107ae6c56e941605fe816985de0b70a6c67cb0",
+ "hero_checked": "fail"
 }

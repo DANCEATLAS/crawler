@@ -1,0 +1,70 @@
+{
+ "slug": "farruca",
+ "version": 4,
+ "fingerprint": "f05485eddcaad6e6",
+ "asked_at": "2026-12-18T19:19:54Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Farruca",
+   "kind": "encyclopedia",
+   "chars": 15364
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Farruca",
+   "kind": "encyclopedia",
+   "chars": 1588
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Farruca",
+   "kind": "encyclopedia",
+   "chars": 2776
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Farruca",
+   "kind": "encyclopedia",
+   "chars": 1627
+  },
+  {
+   "url": "https://archive.org/details/elsombrerodetres00fall_0",
+   "kind": "book",
+   "chars": 3208
+  },
+  {
+   "url": "https://archive.org/details/31761034898247",
+   "kind": "book",
+   "chars": 3127
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not asked about"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite"
+ ],
+ "statements": [],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 1
+ },
+ "refused": [
+  {
+   "statement": 2,
+   "source": "https://fr.wikipedia.org/wiki/Farruca",
+   "quote": "Cette musique s’appuie sur des tons mineurs et elle suit le tempo du tanguillo. ... traditionnellement dans les tonalités mineures, notamment en la mineur ou en mi mineur.",
+   "why": "not in the source word for word"
+  }
+ ],
+ "verdict": "one_reading",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -434,9 +434,69 @@
      "on": "2026-12-17"
     }
    ]
+  },
+  {
+   "id": "R30",
+   "what": "Haptic floor-vibration profiles for translating rhythmic counts into tactile pulses for blind learners.",
+   "why": "Without physical vibration data on the floorboards, a blind learner cannot feel the beat beneath their feet, failing the promise of an accessible mentor.",
+   "fill": "Sub-bass frequency translation rules measured in Hz per step count against standard domestic flooring types.",
+   "count": "1022 tactile rhythm translation maps",
+   "named_by": [
+    {
+     "chair": "blind_learner",
+     "part": "mentor",
+     "model": "gemini-3.5-flash-lite",
+     "on": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "id": "R31",
+   "what": "Haptic feedback definitions for the cadence and intensity of steps.",
+   "why": "A blind learner cannot see the mentor; without haptic cues, they cannot synchronize their rhythm or identify missed steps.",
+   "fill": "A standard lexicon for mapping rhythmic counts to vibration patterns in wearable devices.",
+   "count": "0 of 1022 dances",
+   "named_by": [
+    {
+     "chair": "blind_learner",
+     "part": "mentor",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "id": "R32",
+   "what": "Spatial orientation and 'home base' anchor points for non-visual navigation.",
+   "why": "Without visual references, the learner loses their place in the room, leading to collisions with furniture.",
+   "fill": "A spatial coordinate protocol relative to a fixed starting point (e.g., the chair).",
+   "count": "0 of 1772 dances",
+   "named_by": [
+    {
+     "chair": "blind_learner",
+     "part": "mentor",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "id": "R33",
+   "what": "Verbal descriptions of 'flow' and artistic weight distribution.",
+   "why": "Technical instruction misses the 'feeling' of movement, leaving the learner unable to express the dance's character.",
+   "fill": "A library of qualitative movement descriptors translated into touch-based movement guides.",
+   "count": "0 of 1022 dances",
+   "named_by": [
+    {
+     "chair": "blind_learner",
+     "part": "mentor",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-18"
+    }
+   ]
   }
  ],
- "last_id": 29,
+ "last_id": 33,
  "chairs_named_as_missing": [
   {
    "by": "parent_of_a_small_child",
@@ -497,6 +557,18 @@
    "model": "gemini-3.1-flash-lite",
    "on": "2026-12-17",
    "who": "A teacher of the deaf who specializes in kinesthetic learning through vibration and visual stimulus."
+  },
+  {
+   "by": "blind_learner",
+   "model": "gemini-3.5-flash-lite",
+   "on": "2026-12-18",
+   "who": "An instructor of partner dances focusing on tactile connection and weight-sharing."
+  },
+  {
+   "by": "blind_learner",
+   "model": "gemini-3.1-flash-lite",
+   "on": "2026-12-18",
+   "who": "A physical therapist specialized in proprioceptive training for the blind."
   }
  ],
  "said_to_be_wrong": [
@@ -507,13 +579,14 @@
    "says": "The existing list fails to distinguish between 'beginner' and 'geriatric beginner'; a seventy-year-old's 'beginner' is not the same as a thirty-year-old's."
   }
  ],
- "turn": 6,
+ "turn": 7,
  "sat": {
   "parent_of_a_small_child": 1,
   "kindergarten_teacher": 1,
   "physiotherapist": 1,
   "older_beginner": 1,
   "wheelchair_dancer": 1,
-  "deaf_learner": 1
+  "deaf_learner": 1,
+  "blind_learner": 1
  }
 }

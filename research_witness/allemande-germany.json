@@ -1,0 +1,193 @@
+{
+ "slug": "allemande-germany",
+ "version": 4,
+ "fingerprint": "d64f8e7d3f424dc7",
+ "asked_at": "2026-12-18T19:11:28Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Allemande",
+   "kind": "encyclopedia",
+   "chars": 3849
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Allemande",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Alemanda",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Allemande_(danse)",
+   "kind": "encyclopedia",
+   "chars": 5389
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Allemanda",
+   "kind": "encyclopedia",
+   "chars": 4271
+  },
+  {
+   "url": "https://archive.org/details/choixdelivresan00olscgoog",
+   "kind": "book",
+   "chars": 3870
+  },
+  {
+   "url": "https://archive.org/details/danceman219",
+   "kind": "book",
+   "chars": 4374
+  },
+  {
+   "url": "https://archive.org/details/pianofortealbumc02bohm",
+   "kind": "book",
+   "chars": 968
+  },
+  {
+   "url": "https://doi.org/10.58335/football-s.944",
+   "kind": "study",
+   "chars": 918,
+   "index": "doaj",
+   "title": "Les terrains du « football du dimanche » : le stade René Corbelle à Bully-les-Mines (Pas-de-Calais)"
+  },
+  {
+   "url": "https://ujm.hal.science/ujm-00598909v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal",
+   "title": "Prométhée est-il un héros dansant ?"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED482841",
+   "kind": "study",
+   "chars": 848,
+   "index": "eric",
+   "title": "How To Dance through Time. Volume IV: The Elegance of Baroque Social Dance. [Videotape]."
+  },
+  {
+   "url": "https://doi.org/10.54563/mosaique.1389",
+   "kind": "study",
+   "chars": 947,
+   "index": "doaj",
+   "title": "Travail et reconnaissance dans la Phénoménologie de l’esprit de Hegel. Retour sur un épisode de philosophie sociale allemande"
+  },
+  {
+   "url": "https://shs.hal.science/halshs-02959204v1",
+   "kind": "study",
+   "chars": 1078,
+   "index": "hal",
+   "title": "La danse dans l'espace germanique"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Thoinot Arbeau published the earliest description of the allemande in his 1588 Orchésographie.",
+   "stands_on": "https://de.wikipedia.org/wiki/Allemande",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The basic step consists of three steps forward followed by a grève leg lift.",
+   "stands_on": "https://de.wikipedia.org/wiki/Allemande",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Allemanda",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "I danzatori compiono in genere tre passi seguiti da una grève, o pied en l'air, che consiste nel sollevamento del piede libero in aria come a mimare un piccolo calcio"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "By 1636 Marin Mersenne noted that the allemande was no longer danced in France.",
+   "stands_on": "https://de.wikipedia.org/wiki/Allemande",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Mattheson described the allemande in 1739 as expressing satisfaction and delighting in order and calm.",
+   "stands_on": "https://en.wikipedia.org/wiki/Allemande",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Allemande_(danse)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Pour Johann Mattheson (c. 1739), c'est  « une véritable invention allemande qui reflète un esprit satisfait et jovial se plaisant dans l’ordre et le calme »."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "In an allemande turn, partners hold one forearm and turn around each other.",
+   "stands_on": "https://en.wikipedia.org/wiki/Allemande",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Late 18th century German dances in triple meter called allemandes anticipated the waltz.",
+   "stands_on": "https://en.wikipedia.org/wiki/Allemande",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 2,
+  "otherwise": 0,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://it.wikipedia.org/wiki/Allemanda",
+   "quote": "Le sue origini sono oscure e l'Orchésographie di Thoinot Arbeau la considera una danza oltremodo antica.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://fr.wikipedia.org/wiki/Allemande_(danse)",
+   "quote": "L'allemande disparaît du bal au début du XVIIe siècle",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://fr.wikipedia.org/wiki/Allemande_(danse)",
+   "quote": "Elle devient une danse à la mode dans les salons parisiens et ses entrelacs et « tours de bras » avec le partenaire bousculent les habitudes des adeptes du menuet.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://it.wikipedia.org/wiki/Allemanda",
+   "quote": "finché il nome passò a designare una nuova danza di metro dispari (34), detta più propriamente tedesca, che aveva preso piede negli anni '30 del secolo e che, fattasi popolare nell'Ottocento, concorse alla nascita del valzer.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 9,
+  "hal": 6,
+  "eric": 1
+ }
+}

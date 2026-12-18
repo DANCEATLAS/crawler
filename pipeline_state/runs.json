@@ -1,959 +1,5 @@
 [
  {
-  "stage": "discover",
-  "started": "2026-12-10T00:11:13Z",
-  "finished": "2026-12-10T00:11:48Z",
-  "counters": {
-   "harvested": 3656,
-   "already_known": 2400,
-   "dup_name": 131,
-   "dup_qid": 123,
-   "not_dance_like": 9,
-   "queued_new": 1
-  },
-  "notes": [
-   "candidate queue: 461 queued, 1819 tracked"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "research",
-  "started": "2026-12-10T00:11:48Z",
-  "finished": "2026-12-10T01:13:12Z",
-  "counters": {
-   "screened_out_move": 1,
-   "researched_researched": 59,
-   "researched_llm_failed": 10,
-   "kept_existing": 1,
-   "llm_calls": 71,
-   "llm_failures": 10,
-   "llm_requests": 61,
-   "llm_unanswered": 0
-  },
-  "notes": [
-   "targets: 70 (llm enabled=True)",
-   "model trouble: overloaded 6, day_quota_used_up 4",
-   "refused for quota: gemini-3.8-flash (GenerateRequestsPerDayPerProjectPerModel-FreeTier limit 20, retry in 26266s); gemini-3.7-flash (GenerateRequestsPerDayPerProjectPerModel-FreeTier limit 20, retry in 26266s); gemini-3.6-flash (GenerateRequestsPerDayPerProjectPerModel-FreeTier limit 20, retry in 25083s); gemini-3.5-flash (GenerateRequestsPerDayPerProjectPerModel-FreeTier limit 20, retry in 25082s)"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "qc",
-  "started": "2026-12-10T01:13:12Z",
-  "finished": "2026-12-10T01:19:34Z",
-  "counters": {
-   "restriction_open": 14,
-   "restriction_unclear": 3,
-   "tradition_read": 1,
-   "gate_reject": 16,
-   "gate_publish": 18,
-   "gate_review": 17,
-   "llm_calls": 89,
-   "llm_failures": 0,
-   "llm_requests": 87,
-   "llm_unanswered": 0
-  },
-  "notes": [
-   "profiles marked by keywords alone, to read for a restriction: 17",
-   "profiles without the word living, revived or historical, to read: 1",
-   "the word read from the profile's own sentences: pangalay: living",
-   "qc targets: 51 (judge enabled=True)",
-   "model trouble: waited_seconds 56",
-   "refused for quota: gemini-3.5-flash-lite (GenerateRequestsPerMinutePerProjectPerModel-FreeTier limit 15, retry in 54s)"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "hero_qc",
-  "started": "2026-12-10T01:19:34Z",
-  "finished": "2026-12-10T01:24:01Z",
-  "counters": {
-   "new_video_requeued": 12,
-   "gone_film_requeued": 0,
-   "videos_fetched": 46,
-   "verdict_fail": 13,
-   "evicted_for_recrawl": 13,
-   "verdict_pass": 4,
-   "llm_calls": 41,
-   "llm_failures": 0,
-   "llm_requests": 38,
-   "llm_unanswered": 0
-  },
-  "notes": [
-   "hero qc targets: 17 of 1574 heroes (vision=True)",
-   "model trouble: waited_seconds 105",
-   "refused for quota: gemini-3.5-flash-lite (GenerateRequestsPerMinutePerProjectPerModel-FreeTier limit 15, retry in 54s); gemini-3.5-flash-lite (GenerateRequestsPerMinutePerProjectPerModel-FreeTier limit 15, retry in 47s)"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "build",
-  "started": "2026-12-10T01:24:01Z",
-  "finished": "2026-12-10T01:24:51Z",
-  "counters": {
-   "retired_by_audit": 122,
-   "new_rejected_hidden": 413,
-   "new_publish": 699,
-   "existing_research_rejected": 67,
-   "existing_reject": 67,
-   "existing_publish": 341,
-   "new_review_hidden": 258,
-   "existing_review": 91,
-   "country_corrected": 25,
-   "region_corrected": 16
-  },
-  "notes": [
-   "catalogue built: {'generated_at': '2026-12-10T01:24:51Z', 'count': 1591, 'with_hero': 1290, 'hero_qc_pass': 1038, 'deep_profiles': 1040, 'movie_ready': 367, 'with_albums': 115, 'with_images': 752, 'with_tutorials': 406, 'content_ready': 1368, 'new_from_pipeline': 699, 'retired': 122, 'counters': {'retired_by_audit': 122, 'new_rejected_hidden': 413, 'new_publish': 699, 'existing_research_rejected': 67, 'existing_reject': 67, 'existing_publish': 341, 'new_review_hidden': 258, 'existing_review': 91, 'country_corrected': 25, 'region_corrected': 16}, 'pipeline': 'v3.3', 'research_gates': {'unreviewed': 393, 'publish': 1040, 'review': 91, 'reject': 67}}"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "teaching",
-  "started": "2026-12-10T01:24:52Z",
-  "finished": "2026-12-10T01:29:48Z",
-  "counters": {
-   "talks_named_by_the_owner_added": 0,
-   "basics_lessons_found": 1,
-   "paper_ok": 2,
-   "paper_thin": 1,
-   "method_ok": 13,
-   "mentor_look_ok": 10,
-   "llm_calls": 29,
-   "llm_failures": 0,
-   "llm_requests": 26,
-   "llm_unanswered": 0
-  },
-  "notes": [
-   "teachers ranked: 969; lessons to study for method: 13 (budget 10, 3 on the basics, 1 of them a teacher's talk; 3 read once more for the practices added since they were read, 127 such lessons waiting); engine on",
-   "model trouble: waited_seconds 110",
-   "refused for quota: gemini-3.5-flash-lite (GenerateContentInputTokensPerModelPerMinute-FreeTier limit 250000, retry in 51s, on a video question); gemini-3.5-flash-lite (GenerateContentInputTokensPerModelPerMinute-FreeTier limit 250000, retry in 55s, on a video question)",
-   "teaching research: 261 lessons of 242 teachers studied (261 with the mentor look), 84 topic notes and 47 paper notes, 36 practices with two or more kinds of evidence"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "pedagogy",
-  "started": "2026-12-10T01:29:48Z",
-  "finished": "2026-12-10T01:43:39Z",
-  "counters": {
-   "video_ok": 30,
-   "video_not_a_lesson": 10,
-   "steps_ok": 7,
-   "steps_differ": 5,
-   "steps_no_counts": 12,
-   "performance_ok": 4,
-   "identity_no_description": 19,
-   "llm_calls": 98,
-   "llm_failures": 4,
-   "llm_requests": 92,
-   "llm_unanswered": 0
-  },
-  "notes": [
-   "lessons to study: 40 (budget 40)",
-   "lessons asked for their steps: 24 of 31 dances waiting",
-   "performances to observe: 4",
-   "studied videos to read against their dance's description: 19",
-   "model trouble: waited_seconds 44, overloaded 2, rate_limited 1, model_gone 1",
-   "refused for quota: gemini-3.5-flash-lite (GenerateContentInputTokensPerModelPerMinute-FreeTier limit 250000, retry in 11s, on a video question); gemini-3.5-flash-lite (GenerateContentInputTokensPerModelPerMinute-FreeTier limit 250000, retry in 58s, on a video question)",
-   "playbook: 671 lessons across 421 dances"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "footage",
-  "started": "2026-12-10T01:43:39Z",
-  "finished": "2026-12-10T01:46:44Z",
-  "counters": {
-   "lists_read": 34,
-   "clips_kept": 51,
-   "clips_left_out": 92,
-   "lists_with_nothing_kept": 13,
-   "lists_waiting": 0,
-   "llm_calls": 37,
-   "llm_failures": 1,
-   "llm_requests": 34,
-   "llm_unanswered": 0
-  },
-  "notes": [
-   "footage lists: 843 read before, 34 to read, 34 this run",
-   "model trouble: waited_seconds 40, overloaded 1",
-   "refused for quota: gemini-3.5-flash-lite (GenerateRequestsPerMinutePerProjectPerModel-FreeTier limit 15, retry in 38s)"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "pictures",
-  "started": "2026-12-10T01:46:44Z",
-  "finished": "2026-12-10T01:57:20Z",
-  "counters": {
-   "kept_before_looking": 23,
-   "looked_back": 12,
-   "pictures_confirmed_by_looking": 15,
-   "pictures_taken_out_by_looking": 30,
-   "profiles_left_without_a_picture": 4,
-   "searched": 60,
-   "searched_in_openverse_only": 34,
-   "pictures_looked_at": 36,
-   "pictures_not_looked_at": 1,
-   "pictures_kept": 24,
-   "pictures_left_out": 219,
-   "nothing_kept": 21,
-   "profiles_given_a_picture": 8,
-   "profiles_given_a_picture_from_openverse": 3,
-   "nothing_found": 31,
-   "waiting": 92,
-   "llm_calls": 101,
-   "llm_failures": 2,
-   "llm_requests": 98,
-   "llm_unanswered": 0
-  },
-  "notes": [
-   "profiles with a picture: 1256; without one and due for a search: 152 (40 of them in Openverse only); this run: 60",
-   "model trouble: overloaded 2"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "canon",
-  "started": "2026-12-10T01:57:20Z",
-  "finished": "2026-12-10T02:04:01Z",
-  "counters": {
-   "asked": 60,
-   "dances_that_may_be_taught": 773,
-   "asked_so_far": 340,
-   "waiting_for_another_night": 433,
-   "dances_with_a_song": 32,
-   "dances_with_five_songs": 20,
-   "dances_with_ten_songs": 14,
-   "dances_with_three_performers": 23,
-   "dances_whose_tag_is_not_shown_to_mean_their_music": 44,
-   "dances_whose_music_has_another_name_or_none": 257,
-   "songs_held_by_two_sources": 341,
-   "songs_one_catalogue_files_under_the_style_alone": 250,
-   "songs_kept_and_not_offered": 45,
-   "albums_held_by_two_witnesses": 179
-  },
-  "notes": [],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "music",
-  "started": "2026-12-10T02:04:01Z",
-  "finished": "2026-12-10T02:08:10Z",
-  "counters": {
-   "dances_that_name_recordings": 565,
-   "recordings_named": 1198,
-   "asked": 60,
-   "found": 43,
-   "not_found": 6,
-   "performer_only": 11,
-   "requests": 98,
-   "found_so_far": 625,
-   "dances_with_a_recording_to_hear_so_far": 306,
-   "withheld_dances_not_offered": 6
-  },
-  "notes": [],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "free_music",
-  "started": "2026-12-10T02:08:10Z",
-  "finished": "2026-12-10T02:08:26Z",
-  "counters": {
-   "asked": 40,
-   "with_a_candidate_tonight": 9,
-   "dances_that_may_be_taught": 773,
-   "asked_so_far": 430,
-   "waiting_for_another_night": 343,
-   "dances_with_a_candidate_so_far": 114,
-   "candidates_so_far": 410,
-   "candidates_read_so_far": 0,
-   "offered_to_learners": 0
-  },
-  "notes": [],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "tempo",
-  "started": "2026-12-10T02:08:26Z",
-  "finished": "2026-12-10T02:09:19Z",
-  "counters": {
-   "not_measured_by_anyone": 31,
-   "taken": 5,
-   "fits_the_dance_as_measured": 26,
-   "fits_the_dance_at_half": 4,
-   "fits_the_dance_at_double": 5,
-   "fits_the_dance_outside": 23,
-   "measured_for_a_dance_with_no_tempo_in_its_research": 66,
-   "recordings_found_by_the_music_stage": 532,
-   "asked_so_far": 532,
-   "with_a_tempo_so_far": 115,
-   "waiting_for_another_night": 0
-  },
-  "notes": [],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "episodes",
-  "started": "2026-12-10T02:09:19Z",
-  "finished": "2026-12-10T02:10:11Z",
-  "counters": {
-   "built": 851,
-   "polished": 4,
-   "status_draft": 797,
-   "unchanged": 197,
-   "status_withheld-chapters": 247,
-   "status_complete": 4,
-   "llm_calls": 6,
-   "llm_failures": 1,
-   "llm_requests": 4,
-   "llm_unanswered": 0
-  },
-  "notes": [
-   "model trouble: overloaded 1",
-   "episode packs: 1048 (4 complete, 8 polished); gaps for 1043 packs"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "translate",
-  "started": "2026-12-10T02:10:11Z",
-  "finished": "2026-12-10T02:12:01Z",
-  "counters": {
-   "translated": 6,
-   "scenes_translated": 204,
-   "scenes_master_kept": 18,
-   "llm_calls": 8,
-   "llm_failures": 1,
-   "llm_requests": 6,
-   "llm_unanswered": 0
-  },
-  "notes": [
-   "languages: es,fr,de,pt,it,ja,zh,ko,ar,hi,ru,id · translations to make: 6 (budget 6)",
-   "translations on file for the current masters: 19 across 12 languages",
-   "model trouble: overloaded 1"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "near",
-  "started": "2026-12-10T02:12:04Z",
-  "finished": "2026-12-10T02:12:06Z",
-  "counters": {
-   "dances_read": 1591,
-   "dances_with_a_page_of_links": 1040,
-   "dances_with_a_near_dance": 962,
-   "dances_with_no_near_dance": 78,
-   "links": 5707,
-   "links_that_a_profile_names": 1548,
-   "links_to_a_dance_on_the_starting_line": 1720,
-   "dances_with_an_entry_measure": 752,
-   "names_in_profiles": 1717,
-   "names_that_meet_a_page": 1035,
-   "named_and_never_researched": 153,
-   "named_and_not_on_the_list": 61,
-   "pairs_that_look_like_one_dance": 52,
-   "of_them_both_on_the_starting_line": 2,
-   "file_rewritten": 1
-  },
-  "notes": [],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "survival",
-  "started": "2026-12-10T02:12:06Z",
-  "finished": "2026-12-10T02:12:06Z",
-  "counters": {
-   "things_on_record": 6166,
-   "new_tonight": 130,
-   "lost_tonight": 28,
-   "back_tonight": 0,
-   "dances_with_three_films": 352,
-   "dances_with_no_film": 301,
-   "dances_with_three_lessons": 101,
-   "dances_with_no_lesson": 1185,
-   "dances_with_three_pictures": 336,
-   "dances_with_no_picture": 839,
-   "dances_with_three_recordings": 30,
-   "dances_with_no_recording": 1376
-  },
-  "notes": [],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "films",
-  "started": "2026-12-10T02:12:06Z",
-  "finished": "2026-12-10T02:12:11Z",
-  "counters": {
-   "requests": 20,
-   "asked": 61,
-   "comments_read_for": 18,
-   "comments_closed": 2,
-   "the_service_did_not_answer": 1,
-   "films_the_door_holds": 2911,
-   "known_so_far": 2911,
-   "waiting_for_another_night": 0,
-   "gone_and_still_in_the_door": 6,
-   "may_not_be_shown_inside_a_page": 0,
-   "three_years_old_or_more": 2531,
-   "with_chapters": 111,
-   "lessons_with_comments_read": 618,
-   "lessons_where_learners_point_to_a_moment": 225
-  },
-  "notes": [],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "moves",
-  "started": "2026-12-10T02:12:11Z",
-  "finished": "2026-12-10T02:12:13Z",
-  "counters": {
-   "lessons": 624,
-   "dances_with_a_studied_lesson": 384,
-   "steps_named": 1812,
-   "different_names": 1565,
-   "words_shared_by_five_dances": 63,
-   "words_with_what_teachers_say": 59,
-   "words_with_what_goes_wrong": 55,
-   "dances_with_a_shared_word": 227,
-   "dances_with_three_shared_words": 121,
-   "dances_whose_teachers_share_three_words_with_another": 72,
-   "file_rewritten": 1
-  },
-  "notes": [],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "crossref",
-  "started": "2026-12-10T02:12:13Z",
-  "finished": "2026-12-10T02:12:14Z",
-  "counters": {
-   "dances_whose_teachers_count_aloud": 309,
-   "counted_and_held_by_two_teachers": 75,
-   "counted_by_one_teacher_waiting_for_a_second": 223,
-   "counted_and_the_teachers_do_not_agree": 11,
-   "counted_held_with_a_teacher_who_says_otherwise": 4,
-   "dances_with_a_tempo_from_the_research_or_a_measure": 209,
-   "tempo_held_by_two_witnesses": 21,
-   "tempo_with_one_witness_waiting_for_a_second": 172,
-   "tempo_where_the_measure_says_otherwise": 16,
-   "file_rewritten": 1
-  },
-  "notes": [],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "teaching_music",
-  "started": "2026-12-10T02:12:14Z",
-  "finished": "2026-12-10T02:12:14Z",
-  "counters": {
-   "cards_rewritten": 104,
-   "cards": 789,
-   "a_first_piece_could_be_asked_for": 5,
-   "held_danced_to": 39,
-   "one_witness_danced_to": 47,
-   "held_tempo": 19,
-   "one_witness_tempo": 180,
-   "held_counted": 72,
-   "one_witness_counted": 190,
-   "held_songs": 32,
-   "one_witness_songs": 0,
-   "held_recordings": 98,
-   "one_witness_recordings": 102,
-   "held_instruments": 0,
-   "one_witness_instruments": 590,
-   "held_rhythm_cell": 0,
-   "one_witness_rhythm_cell": 484,
-   "held_beat_grids": 17,
-   "one_witness_beat_grids": 48,
-   "held_key_and_mode": 17,
-   "one_witness_key_and_mode": 47,
-   "held_calls": 4,
-   "one_witness_calls": 261,
-   "held_where_the_steps_land": 94,
-   "one_witness_where_the_steps_land": 185,
-   "points_nobody_holds_for_any_dance": 7
-  },
-  "notes": [],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "bundle",
-  "started": "2026-12-10T02:12:14Z",
-  "finished": "2026-12-10T02:12:15Z",
-  "counters": {
-   "written": 25,
-   "removed": 2,
-   "bundles": 148,
-   "with_three_ways_to_open": 140,
-   "with_a_moment_to_show": 139,
-   "with_a_moment_from_the_teachers_chapters": 27,
-   "with_a_lesson_map": 35,
-   "with_a_moment_learners_point_to": 15,
-   "with_counted_steps": 148,
-   "with_what_goes_wrong": 101,
-   "with_what_teachers_say": 140,
-   "with_songs_of_the_style_to_discover": 20,
-   "with_performers_of_the_style": 13,
-   "with_a_recording_to_hear": 61,
-   "with_a_next_dance": 143,
-   "with_a_next_dance_that_is_ready": 118,
-   "largest_bytes": 11209,
-   "average_bytes": 5727
-  },
-  "notes": [],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "experience",
-  "started": "2026-12-10T02:12:15Z",
-  "finished": "2026-12-10T02:12:15Z",
-  "counters": {
-   "listed": 1591,
-   "may_be_taught": 795,
-   "ready_dances": 148,
-   "lines_of_the_scene": 40,
-   "lines_not_made_yet": 16,
-   "lines_every_ready_dance_has": 2,
-   "lines_fewer_than_half_have": 14,
-   "have_names_a_song": 61,
-   "library_has_names_a_song": 202,
-   "have_three_songs": 14,
-   "library_has_three_songs": 30,
-   "have_five_songs_for_a_playlist": 9,
-   "library_has_five_songs_for_a_playlist": 17,
-   "have_ten_songs_to_discover": 9,
-   "library_has_ten_songs_to_discover": 14,
-   "have_the_performers_of_the_style": 12,
-   "library_has_the_performers_of_the_style": 23,
-   "have_may_play_it_itself": 0,
-   "library_has_may_play_it_itself": 0,
-   "have_tempo_with_a_second_witness": 5,
-   "library_has_tempo_with_a_second_witness": 19,
-   "have_knows_the_beat_of_the_song": 25,
-   "library_has_knows_the_beat_of_the_song": 65,
-   "have_teaching_music_could_be_asked_for": 1,
-   "library_has_teaching_music_could_be_asked_for": 5,
-   "have_counted_steps": 147,
-   "library_has_counted_steps": 346,
-   "have_a_moment_to_show": 139,
-   "library_has_a_moment_to_show": 328,
-   "have_a_lesson_map": 35,
-   "library_has_a_lesson_map": 63,
-   "have_counts_as_two_teachers_count": 34,
-   "library_has_counts_as_two_teachers_count": 72,
-   "have_shares_words_of_movement": 55,
-   "library_has_shares_words_of_movement": 109,
-   "have_what_teachers_say": 140,
-   "library_has_what_teachers_say": 328,
-   "have_what_goes_wrong": 101,
-   "library_has_what_goes_wrong": 194,
-   "have_what_learners_say": 132,
-   "library_has_what_learners_say": 307,
-   "have_where_it_belongs": 148,
-   "library_has_where_it_belongs": 790,
-   "have_on_the_map": 18,
-   "library_has_on_the_map": 80,
-   "have_three_pictures": 63,
-   "library_has_three_pictures": 234,
-   "have_linked_to_the_world": 148,
-   "library_has_linked_to_the_world": 795,
-   "have_a_seated_version": 143,
-   "library_has_a_seated_version": 770,
-   "have_a_next_dance": 118,
-   "library_has_a_next_dance": 534,
-   "have_ten_things_to_offer": 135,
-   "library_has_ten_things_to_offer": 497,
-   "file_rewritten": 1
-  },
-  "notes": [],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "sync",
-  "started": "2026-12-10T02:12:15Z",
-  "finished": "2026-12-10T02:13:15Z",
-  "counters": {
-   "patched": 7,
-   "skipped_reject_new": 16,
-   "inserted_review": 17,
-   "inserted_publish": 11
-  },
-  "notes": [
-   "dances columns known: 32; pipeline columns present: []",
-   "sync targets: 51"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "report",
-  "started": "2026-12-10T02:13:15Z",
-  "finished": "2026-12-10T02:13:17Z",
-  "counters": {
-   "review_items": 839
-  },
-  "notes": [],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "health",
-  "started": "2026-12-11T02:43:45Z",
-  "finished": "2026-12-11T02:43:45Z",
-  "counters": {
-   "scale_pct": 100
-  },
-  "notes": [
-   "tuning: models healthy (2 of 709 questions unanswered); budgets at 100%",
-   "lessons: 1599 QC records in 30 days; top gate failures [('sections_filled', 246), ('banned_phrasing', 153), ('not_duplicate', 144)]; top script gaps [('a verified recording to listen to', 907), ('tempo (bpm)', 873), ('licensed reference footage', 715)]"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "audit",
-  "started": "2026-12-11T02:43:45Z",
-  "finished": "2026-12-11T02:43:45Z",
-  "counters": {
-   "retired_or_merged_total": 137
-  },
-  "notes": [
-   "audit: 137 entries retired/merged of 1014; judged so far 919"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "discover",
-  "started": "2026-12-11T02:43:45Z",
-  "finished": "2026-12-11T02:44:29Z",
-  "counters": {
-   "harvested": 3656,
-   "already_known": 2401,
-   "dup_qid": 123,
-   "dup_name": 131,
-   "not_dance_like": 9,
-   "queued_new": 0
-  },
-  "notes": [
-   "candidate queue: 421 queued, 1819 tracked"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "research",
-  "started": "2026-12-11T02:44:29Z",
-  "finished": "2026-12-11T03:52:28Z",
-  "counters": {
-   "screened_out_move": 1,
-   "researched_researched": 60,
-   "researched_llm_failed": 9,
-   "kept_existing": 1,
-   "llm_calls": 78,
-   "llm_failures": 16,
-   "llm_requests": 62,
-   "llm_unanswered": 0
-  },
-  "notes": [
-   "targets: 70 (llm enabled=True)",
-   "model trouble: overloaded 10, day_quota_used_up 5, model_gone 1",
-   "refused for quota: gemini-3.8-flash (GenerateRequestsPerDayPerProjectPerModel-FreeTier limit 20, retry in 17439s); gemini-3.7-flash (GenerateRequestsPerDayPerProjectPerModel-FreeTier limit 20, retry in 17327s); gemini-3.6-flash (GenerateRequestsPerDayPerProjectPerModel-FreeTier limit 20, retry in 16396s); gemini-3.5-flash (GenerateRequestsPerDayPerProjectPerModel-FreeTier limit 20, retry in 16201s); gemini-3-flash-preview (GenerateRequestsPerDayPerProjectPerModel-FreeTier limit 20, retry in 14869s)"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "qc",
-  "started": "2026-12-11T03:52:28Z",
-  "finished": "2026-12-11T03:57:30Z",
-  "counters": {
-   "restriction_open": 13,
-   "restriction_unclear": 4,
-   "gate_publish": 20,
-   "gate_reject": 16,
-   "gate_review": 17,
-   "llm_calls": 89,
-   "llm_failures": 2,
-   "llm_requests": 86,
-   "llm_unanswered": 0
-  },
-  "notes": [
-   "profiles marked by keywords alone, to read for a restriction: 17",
-   "profiles without the word living, revived or historical, to read: 0",
-   "qc targets: 53 (judge enabled=True)",
-   "model trouble: overloaded 2"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "hero_qc",
-  "started": "2026-12-11T03:57:30Z",
-  "finished": "2026-12-11T04:00:15Z",
-  "counters": {
-   "new_video_requeued": 8,
-   "gone_film_requeued": 0,
-   "videos_fetched": 42,
-   "verdict_pass": 6,
-   "verdict_fail": 7,
-   "evicted_for_recrawl": 6,
-   "replaced": 1,
-   "llm_calls": 27,
-   "llm_failures": 0,
-   "llm_requests": 26,
-   "llm_unanswered": 0
-  },
-  "notes": [
-   "hero qc targets: 13 of 1579 heroes (vision=True)"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "build",
-  "started": "2026-12-11T04:00:15Z",
-  "finished": "2026-12-11T04:00:49Z",
-  "counters": {
-   "retired_by_audit": 122,
-   "new_rejected_hidden": 429,
-   "new_publish": 705,
-   "existing_research_rejected": 67,
-   "existing_reject": 67,
-   "existing_publish": 353,
-   "new_review_hidden": 275,
-   "existing_review": 91,
-   "country_corrected": 25,
-   "region_corrected": 16
-  },
-  "notes": [
-   "catalogue built: {'generated_at': '2026-12-11T04:00:48Z', 'count': 1597, 'with_hero': 1297, 'hero_qc_pass': 1045, 'deep_profiles': 1058, 'movie_ready': 378, 'with_albums': 118, 'with_images': 767, 'with_tutorials': 428, 'content_ready': 1378, 'new_from_pipeline': 705, 'retired': 122, 'counters': {'retired_by_audit': 122, 'new_rejected_hidden': 429, 'new_publish': 705, 'existing_research_rejected': 67, 'existing_reject': 67, 'existing_publish': 353, 'new_review_hidden': 275, 'existing_review': 91, 'country_corrected': 25, 'region_corrected': 16}, 'pipeline': 'v3.3', 'research_gates': {'publish': 1058, 'unreviewed': 381, 'review': 91, 'reject': 67}}"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "teaching",
-  "started": "2026-12-11T04:00:49Z",
-  "finished": "2026-12-11T04:05:44Z",
-  "counters": {
-   "talks_named_by_the_owner_added": 0,
-   "basics_lessons_found": 0,
-   "method_ok": 13,
-   "mentor_look_ok": 10,
-   "llm_calls": 26,
-   "llm_failures": 1,
-   "llm_requests": 23,
-   "llm_unanswered": 0
-  },
-  "notes": [
-   "teachers ranked: 968; lessons to study for method: 13 (budget 10, 3 on the basics, 1 of them a teacher's talk; 3 read once more for the practices added since they were read, 124 such lessons waiting); engine on",
-   "model trouble: waited_seconds 16, rate_limited 1",
-   "refused for quota: gemini-3.5-flash-lite (GenerateContentInputTokensPerModelPerMinute-FreeTier limit 250000, retry in 14s, on a video question); gemini-3.5-flash-lite (GenerateContentInputTokensPerModelPerMinute-FreeTier limit 250000, retry in 58s, on a video question)",
-   "teaching research: 271 lessons of 252 teachers studied (271 with the mentor look), 84 topic notes and 47 paper notes, 37 practices with two or more kinds of evidence"
-  ],
-  "errors": [
-   "open paper search: HTTP 503 https://www.ebi.ac.uk/europepmc/webservices/rest/search :: {\"errCode\":503,\"errMsg\":\"Search service is temporarily unavailable. Please retry later.\"}"
-  ],
-  "version": "v3.3"
- },
- {
-  "stage": "pedagogy",
-  "started": "2026-12-11T04:05:44Z",
-  "finished": "2026-12-11T04:27:01Z",
-  "counters": {
-   "video_ok": 29,
-   "video_not_a_lesson": 11,
-   "steps_no_counts": 13,
-   "steps_ok": 5,
-   "steps_differ": 5,
-   "steps_failed": 1,
-   "performance_ok": 5,
-   "identity_no_description": 19,
-   "llm_calls": 98,
-   "llm_failures": 6,
-   "llm_requests": 92,
-   "llm_unanswered": 1
-  },
-  "notes": [
-   "lessons to study: 40 (budget 40)",
-   "lessons asked for their steps: 24 of 24 dances waiting",
-   "performances to observe: 5",
-   "studied videos to read against their dance's description: 19",
-   "model trouble: waited_seconds 40, overloaded 3, unusable_answer 2, model_gone 1",
-   "playbook: 699 lessons across 432 dances"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "footage",
-  "started": "2026-12-11T04:27:01Z",
-  "finished": "2026-12-11T04:29:12Z",
-  "counters": {
-   "lists_read": 31,
-   "clips_kept": 52,
-   "clips_left_out": 102,
-   "lists_with_nothing_kept": 12,
-   "lists_waiting": 0,
-   "llm_calls": 34,
-   "llm_failures": 2,
-   "llm_requests": 31,
-   "llm_unanswered": 0
-  },
-  "notes": [
-   "footage lists: 877 read before, 31 to read, 31 this run",
-   "model trouble: overloaded 2"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "pictures",
-  "started": "2026-12-11T04:29:12Z",
-  "finished": "2026-12-11T04:39:32Z",
-  "counters": {
-   "kept_before_looking": 11,
-   "looked_back": 11,
-   "pictures_confirmed_by_looking": 14,
-   "pictures_taken_out_by_looking": 14,
-   "profiles_left_without_a_picture": 3,
-   "searched": 60,
-   "searched_in_openverse_only": 10,
-   "pictures_looked_at": 28,
-   "pictures_not_looked_at": 1,
-   "pictures_kept": 20,
-   "pictures_left_out": 332,
-   "nothing_kept": 31,
-   "profiles_given_a_picture": 8,
-   "nothing_found": 21,
-   "profiles_given_a_picture_from_openverse": 3,
-   "waiting": 52,
-   "llm_calls": 95,
-   "llm_failures": 7,
-   "llm_requests": 87,
-   "llm_unanswered": 0
-  },
-  "notes": [
-   "profiles with a picture: 1296; without one and due for a search: 112 (10 of them in Openverse only); this run: 60",
-   "model trouble: overloaded 7"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "canon",
-  "started": "2026-12-11T04:39:32Z",
-  "finished": "2026-12-11T04:44:03Z",
-  "counters": {
-   "asked": 60,
-   "dances_that_may_be_taught": 789,
-   "asked_so_far": 400,
-   "waiting_for_another_night": 389,
-   "dances_with_a_song": 34,
-   "dances_with_five_songs": 21,
-   "dances_with_ten_songs": 15,
-   "dances_with_three_performers": 26,
-   "dances_whose_tag_is_not_shown_to_mean_their_music": 48,
-   "dances_whose_music_has_another_name_or_none": 309,
-   "songs_held_by_two_sources": 363,
-   "songs_one_catalogue_files_under_the_style_alone": 284,
-   "songs_kept_and_not_offered": 46,
-   "albums_held_by_two_witnesses": 203
-  },
-  "notes": [],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "music",
-  "started": "2026-12-11T04:44:03Z",
-  "finished": "2026-12-11T04:47:42Z",
-  "counters": {
-   "dances_that_name_recordings": 593,
-   "recordings_named": 1245,
-   "asked": 45,
-   "performer_only": 12,
-   "found": 14,
-   "not_found": 19,
-   "catalogue_did_not_answer": 2,
-   "requests": 91,
-   "found_so_far": 639,
-   "dances_with_a_recording_to_hear_so_far": 315,
-   "withheld_dances_not_offered": 7
-  },
-  "notes": [
-   "The catalogue did not answer for a recording of marinera (HTTP 503 https://musicbrainz.org/ws/2/artist :: {\"error\": \"The MusicBrainz web server is currently busy. Please try agai). Nothing was marked; it is asked again another night.",
-   "The catalogue did not answer for a recording of tango-dance (HTTP 503 https://musicbrainz.org/ws/2/recording :: {\"error\": \"The MusicBrainz web server is currently busy. Please try a). Nothing was marked; it is asked again another night."
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "free_music",
-  "started": "2026-12-11T04:47:42Z",
-  "finished": "2026-12-11T04:48:02Z",
-  "counters": {
-   "asked": 40,
-   "with_a_candidate_tonight": 10,
-   "dances_that_may_be_taught": 789,
-   "asked_so_far": 470,
-   "waiting_for_another_night": 319,
-   "dances_with_a_candidate_so_far": 124,
-   "candidates_so_far": 445,
-   "candidates_read_so_far": 0,
-   "offered_to_learners": 0
-  },
-  "notes": [],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "tempo",
-  "started": "2026-12-11T04:48:02Z",
-  "finished": "2026-12-11T04:48:24Z",
-  "counters": {
-   "not_measured_by_anyone": 13,
-   "taken": 1,
-   "fits_the_dance_as_measured": 26,
-   "fits_the_dance_at_half": 4,
-   "fits_the_dance_at_double": 5,
-   "fits_the_dance_outside": 24,
-   "measured_for_a_dance_with_no_tempo_in_its_research": 66,
-   "recordings_found_by_the_music_stage": 545,
-   "asked_so_far": 545,
-   "with_a_tempo_so_far": 116,
-   "waiting_for_another_night": 0
-  },
-  "notes": [],
-  "errors": [],
-  "version": "v3.3"
- },
- {
   "stage": "episodes",
   "started": "2026-12-11T04:48:24Z",
   "finished": "2026-12-11T04:48:51Z",
@@ -10728,6 +9774,1088 @@
   "finished": "2026-12-17T19:43:39Z",
   "counters": {
    "review_items": 1006
+  },
+  "notes": [],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "health",
+  "started": "2026-12-18T15:49:44Z",
+  "finished": "2026-12-18T15:49:44Z",
+  "counters": {
+   "scale_pct": 100
+  },
+  "notes": [
+   "tuning: models healthy (7 of 1046 questions unanswered); budgets at 100%",
+   "lessons: 1803 QC records in 30 days; top gate failures [('sections_filled', 227), ('not_duplicate', 198), ('banned_phrasing', 172)]; top script gaps [('a verified recording to listen to', 1135), ('tempo (bpm)', 1073), ('licensed reference footage', 881)]"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "audit",
+  "started": "2026-12-18T15:49:44Z",
+  "finished": "2026-12-18T15:49:44Z",
+  "counters": {
+   "retired_or_merged_total": 137
+  },
+  "notes": [
+   "audit: 137 entries retired/merged of 1014; judged so far 919"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "discover",
+  "started": "2026-12-18T15:49:44Z",
+  "finished": "2026-12-18T15:50:34Z",
+  "counters": {
+   "harvested": 3657,
+   "already_known": 2402,
+   "dup_qid": 130,
+   "dup_name": 124,
+   "not_dance_like": 9,
+   "queued_new": 0
+  },
+  "notes": [
+   "candidate queue: 0 queued, 1821 tracked"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "research",
+  "started": "2026-12-18T15:50:34Z",
+  "finished": "2026-12-18T17:26:11Z",
+  "counters": {
+   "places_given_to_listed_dances": 40,
+   "researched_researched": 65,
+   "researched_llm_failed": 5,
+   "llm_calls": 84,
+   "llm_failures": 23,
+   "llm_requests": 61,
+   "llm_unanswered": 0
+  },
+  "notes": [
+   "candidates to read before the writer (is it a dance, is it listed already): 0 of 0 unread",
+   "targets: 70 (llm enabled=True)",
+   "model trouble: overloaded 14, day_quota_used_up 5, timeout_or_network 3, model_gone 1",
+   "refused for quota: gemini-3.8-flash (GenerateRequestsPerDayPerProjectPerModel-FreeTier limit 20, retry in 54837s); gemini-3.7-flash (GenerateRequestsPerDayPerProjectPerModel-FreeTier limit 20, retry in 54553s); gemini-3.6-flash (GenerateRequestsPerDayPerProjectPerModel-FreeTier limit 20, retry in 53489s); gemini-3.5-flash (GenerateRequestsPerDayPerProjectPerModel-FreeTier limit 20, retry in 53489s); gemini-3-flash-preview (GenerateRequestsPerDayPerProjectPerModel-FreeTier limit 20, retry in 52830s)"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "qc",
+  "started": "2026-12-18T17:26:11Z",
+  "finished": "2026-12-18T17:39:14Z",
+  "counters": {
+   "restriction_open": 21,
+   "restriction_unclear": 1,
+   "gate_publish": 50,
+   "gate_review": 4,
+   "gate_reject": 2,
+   "llm_calls": 105,
+   "llm_failures": 4,
+   "llm_requests": 100,
+   "llm_unanswered": 0
+  },
+  "notes": [
+   "profiles marked by keywords alone, to read for a restriction: 22",
+   "profiles without the word living, revived or historical, to read: 0",
+   "qc targets: 56 (judge enabled=True)",
+   "model trouble: overloaded 4"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "hero_qc",
+  "started": "2026-12-18T17:39:14Z",
+  "finished": "2026-12-18T17:51:14Z",
+  "counters": {
+   "new_video_requeued": 30,
+   "gone_film_requeued": 0,
+   "videos_fetched": 119,
+   "verdict_pass": 17,
+   "verdict_fail": 29,
+   "evicted_for_recrawl": 20,
+   "replaced": 9,
+   "llm_calls": 125,
+   "llm_failures": 10,
+   "llm_requests": 114,
+   "llm_unanswered": 0
+  },
+  "notes": [
+   "hero qc targets: 46 of 1778 heroes (vision=True)",
+   "model trouble: waited_seconds 45, overloaded 9, model_gone 1"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "build",
+  "started": "2026-12-18T17:51:14Z",
+  "finished": "2026-12-18T17:52:06Z",
+  "counters": {
+   "retired_by_audit": 122,
+   "new_rejected_hidden": 483,
+   "new_publish": 880,
+   "existing_research_rejected": 79,
+   "existing_reject": 79,
+   "existing_publish": 471,
+   "new_review_hidden": 333,
+   "existing_review": 106,
+   "country_corrected": 32,
+   "region_corrected": 20
+  },
+  "notes": [
+   "catalogue built: {'generated_at': '2026-12-18T17:52:06Z', 'count': 1772, 'with_hero': 1630, 'hero_qc_pass': 1375, 'deep_profiles': 1351, 'movie_ready': 532, 'with_albums': 144, 'with_images': 1008, 'with_tutorials': 562, 'content_ready': 1608, 'new_from_pipeline': 880, 'retired': 122, 'counters': {'retired_by_audit': 122, 'new_rejected_hidden': 483, 'new_publish': 880, 'existing_research_rejected': 79, 'existing_reject': 79, 'existing_publish': 471, 'new_review_hidden': 333, 'existing_review': 106, 'country_corrected': 32, 'region_corrected': 20}, 'pipeline': 'v3.3', 'research_gates': {'publish': 1351, 'unreviewed': 236, 'review': 106, 'reject': 79}}"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "teaching",
+  "started": "2026-12-18T17:52:07Z",
+  "finished": "2026-12-18T17:58:27Z",
+  "counters": {
+   "talks_named_by_the_owner_added": 0,
+   "basics_lessons_found": 7,
+   "lessons_for_a_kind_of_person_found": 4,
+   "science_ok": 6,
+   "paper_ok": 4,
+   "method_ok": 12,
+   "method_not_a_lesson": 1,
+   "mentor_look_ok": 9,
+   "llm_calls": 40,
+   "llm_failures": 6,
+   "llm_requests": 32,
+   "llm_unanswered": 0
+  },
+  "notes": [
+   "teachers ranked: 1020; lessons to study for method: 13 (budget 10, 3 on the basics, 0 of them a teacher's talk; 3 read once more for the practices added since they were read, 88 such lessons waiting); engine on",
+   "model trouble: waited_seconds 66, overloaded 3, model_gone 2, rate_limited 1",
+   "refused for quota: gemini-3.1-flash-lite (GenerateContentInputTokensPerModelPerMinute-FreeTier limit 250000, retry in 6s, on a video question); gemini-3.1-flash-lite (GenerateContentInputTokensPerModelPerMinute-FreeTier limit 250000, retry in 58s, on a video question)",
+   "teaching research: 390 lessons of 360 teachers studied (390 with the mentor look), 115 topic notes and 72 paper notes, 39 practices with two or more kinds of evidence"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "craft",
+  "started": "2026-12-18T17:58:27Z",
+  "finished": "2026-12-18T18:05:16Z",
+  "counters": {
+   "talks_taken_from_the_mentors_research": 0,
+   "searches": 2,
+   "talks_found_tonight": 1,
+   "stretches_asked": 8,
+   "stretches_read": 7,
+   "moves_proposed": 26,
+   "moves_kept_tonight": 24,
+   "moves_the_checker_did_not_find": 2,
+   "moves_said_to_anyone": 0,
+   "moves_without_the_learner_named": 0,
+   "moves_that_only_repeat_the_title": 0,
+   "stretches_not_read": 1,
+   "control_failed": 1,
+   "talks_found": 30,
+   "talks_read_to_the_end": 17,
+   "talks_begun": 0,
+   "talks_not_begun": 13,
+   "minutes_found": 465,
+   "minutes_read": 299,
+   "moves_kept": 123,
+   "speakers_a_move_is_kept_from": 15,
+   "talks_of_the_named_person": 10,
+   "of_them_read_to_the_end": 10,
+   "people_of_the_craft": 18,
+   "of_them_searched_for": 12,
+   "talks_whose_video_is_gone": 0,
+   "questions_asked": 16,
+   "moves_that_bear_on_the_owners_question": 42,
+   "llm_calls": 23,
+   "llm_failures": 6,
+   "llm_requests": 16,
+   "llm_unanswered": 0
+  },
+  "notes": [
+   "the craft: 30 talks found (10 of the person the owner named), 17 read to the end, 299 of 465 minutes read; 123 moves kept from 15 speakers",
+   "model trouble: waited_seconds 254, overloaded 5, model_gone 1"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "for_whom",
+  "started": "2026-12-18T18:05:16Z",
+  "finished": "2026-12-18T18:14:05Z",
+  "counters": {
+   "lessons_taken_in": 5,
+   "lessons_under_such_a_topic_whose_title_does_not_say_whom_they_are_for": 40,
+   "stretches_asked": 13,
+   "stretches_read": 11,
+   "moves_proposed": 26,
+   "moves_kept_tonight": 25,
+   "moves_the_checker_did_not_find": 0,
+   "moves_said_to_anyone": 1,
+   "moves_without_the_learner_named": 0,
+   "moves_that_only_repeat_the_title": 0,
+   "stretches_not_read": 2,
+   "control_failed": 2,
+   "lessons_made_for_a_kind_of_person": 101,
+   "lessons_begun": 30,
+   "lessons_read_as_far_as_they_are_read": 21,
+   "minutes_read": 332,
+   "minutes_to_read": 1639,
+   "statements_kept": 68,
+   "kinds_of_person_searched_for": 21,
+   "kinds_with_a_lesson": 18,
+   "kinds_with_a_lesson_read": 18,
+   "questions_asked": 23,
+   "llm_calls": 30,
+   "llm_failures": 6,
+   "llm_requests": 23,
+   "llm_unanswered": 0
+  },
+  "notes": [
+   "lessons made for a kind of person: 101 kept (18 of 21 kinds have one), 332 of 1639 minutes read, 68 statements kept; no lesson yet for: a_heavier_or_unfit_body, a_teenager, hearing_or_sight",
+   "model trouble: waited_seconds 254, overloaded 5, model_gone 1"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "pedagogy",
+  "started": "2026-12-18T18:14:05Z",
+  "finished": "2026-12-18T18:20:57Z",
+  "counters": {
+   "video_not_a_lesson": 17,
+   "video_failed": 4,
+   "video_ok": 16,
+   "stopped_early": 1,
+   "llm_calls": 45,
+   "llm_failures": 11,
+   "llm_requests": 37,
+   "llm_unanswered": 4,
+   "llm_unserved": 3
+  },
+  "notes": [
+   "lessons to study: 100 (budget 100)",
+   "lessons asked for their steps: 0 of 19 dances waiting",
+   "performances to observe: 0",
+   "model trouble: waited_seconds 33, overloaded 5, unusable_answer 2, model_gone 2, key_refused 2, no_model_available 2",
+   "playbook: 1002 lessons across 571 dances"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "footage",
+  "started": "2026-12-18T18:20:57Z",
+  "finished": "2026-12-18T18:23:20Z",
+  "counters": {
+   "lists_read": 30,
+   "clips_kept": 44,
+   "clips_left_out": 55,
+   "lists_with_nothing_kept": 14,
+   "lists_waiting": 0,
+   "llm_calls": 34,
+   "llm_failures": 2,
+   "llm_requests": 30,
+   "llm_unanswered": 0
+  },
+  "notes": [
+   "footage lists: 1118 read before, 30 to read, 30 this run",
+   "model trouble: waited_seconds 14, overloaded 2",
+   "refused for quota: gemini-3.1-flash-lite (GenerateRequestsPerMinutePerProjectPerModel-FreeTier limit 15, retry in 12s)"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "pictures",
+  "started": "2026-12-18T18:23:20Z",
+  "finished": "2026-12-18T18:30:04Z",
+  "counters": {
+   "kept_before_looking": 0,
+   "searched": 17,
+   "searched_in_openverse_only": 4,
+   "pictures_looked_at": 14,
+   "pictures_taken_out_by_looking": 3,
+   "pictures_not_looked_at": 2,
+   "pictures_kept": 11,
+   "pictures_left_out": 66,
+   "nothing_kept": 7,
+   "profiles_given_a_picture": 3,
+   "profiles_given_a_picture_from_openverse": 1,
+   "nothing_found": 7,
+   "openverse_not_reached": 3,
+   "openverse_given_up": 1,
+   "waiting": 0,
+   "llm_calls": 28,
+   "llm_failures": 3,
+   "llm_requests": 24,
+   "llm_unanswered": 0
+  },
+  "notes": [
+   "profiles with a picture: 1665; without one and due for a search: 17 (4 of them in Openverse only); this run: 17",
+   "Openverse did not answer for 3 dances in a row: the rest of this run looks in the Wikimedia places only",
+   "model trouble: overloaded 3"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "canon",
+  "started": "2026-12-18T18:30:04Z",
+  "finished": "2026-12-18T18:44:24Z",
+  "counters": {
+   "asked": 60,
+   "the_second_catalogue_did_not_answer": 7,
+   "dances_that_may_be_taught": 979,
+   "asked_so_far": 938,
+   "waiting_for_another_night": 41,
+   "dances_with_a_song": 68,
+   "dances_with_five_songs": 31,
+   "dances_with_ten_songs": 22,
+   "dances_with_three_performers": 39,
+   "dances_whose_tag_is_not_shown_to_mean_their_music": 115,
+   "dances_whose_music_has_another_name_or_none": 735,
+   "songs_held_by_two_sources": 541,
+   "songs_one_catalogue_files_under_the_style_alone": 479,
+   "songs_kept_and_not_offered": 104,
+   "albums_held_by_two_witnesses": 319
+  },
+  "notes": [],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "music",
+  "started": "2026-12-18T18:44:24Z",
+  "finished": "2026-12-18T18:48:53Z",
+  "counters": {
+   "dances_that_name_recordings": 743,
+   "recordings_named": 1617,
+   "asked": 41,
+   "found": 9,
+   "not_found": 19,
+   "performer_only": 13,
+   "catalogue_did_not_answer": 6,
+   "requests": 84,
+   "found_so_far": 812,
+   "dances_with_a_recording_to_hear_so_far": 370,
+   "withheld_dances_not_offered": 10
+  },
+  "notes": [
+   "The catalogue did not answer for a recording of cotillion-france (HTTP 503 https://musicbrainz.org/ws/2/artist :: {\"error\": \"The MusicBrainz web server is currently busy. Please try agai). Nothing was marked; it is asked again another night.",
+   "The catalogue did not answer for a recording of kolomyika-ukraine (HTTP 503 https://musicbrainz.org/ws/2/artist :: {\"error\": \"The MusicBrainz web server is currently busy. Please try agai). Nothing was marked; it is asked again another night.",
+   "The catalogue did not answer for a recording of lazgi-uzbekistan (HTTP 503 https://musicbrainz.org/ws/2/recording :: {\"error\": \"The MusicBrainz web server is currently busy. Please try a). Nothing was marked; it is asked again another night.",
+   "The catalogue did not answer for a recording of sabar-senegal (HTTP 503 https://musicbrainz.org/ws/2/recording :: {\"error\": \"The MusicBrainz web server is currently busy. Please try a). Nothing was marked; it is asked again another night.",
+   "The catalogue did not answer for a recording of tauolunga-tonga (HTTP 503 https://musicbrainz.org/ws/2/artist :: {\"error\": \"The MusicBrainz web server is currently busy. Please try agai). Nothing was marked; it is asked again another night.",
+   "The catalogue did not answer for a recording of reel-scotland (HTTP 503 https://musicbrainz.org/ws/2/recording :: {\"error\": \"The MusicBrainz web server is currently busy. Please try a). Nothing was marked; it is asked again another night."
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "free_music",
+  "started": "2026-12-18T18:48:53Z",
+  "finished": "2026-12-18T18:49:11Z",
+  "counters": {
+   "asked": 40,
+   "with_a_candidate_tonight": 7,
+   "dances_that_may_be_taught": 979,
+   "asked_so_far": 828,
+   "waiting_for_another_night": 151,
+   "dances_with_a_candidate_so_far": 185,
+   "candidates_so_far": 675,
+   "candidates_read_so_far": 0,
+   "offered_to_learners": 0
+  },
+  "notes": [],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "tempo",
+  "started": "2026-12-18T18:49:11Z",
+  "finished": "2026-12-18T18:52:22Z",
+  "counters": {
+   "the_service_did_not_answer": 3,
+   "fits_the_dance_as_measured": 46,
+   "fits_the_dance_at_half": 8,
+   "fits_the_dance_at_double": 5,
+   "fits_the_dance_outside": 30,
+   "measured_for_a_dance_with_no_tempo_in_its_research": 77,
+   "recordings_found_by_the_music_stage": 687,
+   "asked_so_far": 683,
+   "with_a_tempo_so_far": 152,
+   "waiting_for_another_night": 4
+  },
+  "notes": [
+   "AcousticBrainz did not answer three times in a row: nothing was marked for the recordings not asked about"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "episodes",
+  "started": "2026-12-18T18:52:22Z",
+  "finished": "2026-12-18T18:52:58Z",
+  "counters": {
+   "unchanged": 288,
+   "status_withheld-chapters": 331,
+   "built": 1071,
+   "polished": 4,
+   "status_draft": 1018,
+   "status_complete": 10,
+   "llm_calls": 6,
+   "llm_failures": 1,
+   "llm_requests": 4,
+   "llm_unanswered": 0
+  },
+  "notes": [
+   "model trouble: overloaded 1",
+   "episode packs: 1359 (10 complete, 8 polished); gaps for 1348 packs"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "translate",
+  "started": "2026-12-18T18:52:58Z",
+  "finished": "2026-12-18T18:53:53Z",
+  "counters": {
+   "translated": 6,
+   "scenes_translated": 208,
+   "scenes_master_kept": 14,
+   "llm_calls": 8,
+   "llm_failures": 1,
+   "llm_requests": 6,
+   "llm_unanswered": 0
+  },
+  "notes": [
+   "languages: es,fr,de,pt,it,ja,zh,ko,ar,hi,ru,id · translations to make: 6 (budget 6)",
+   "translations on file for the current masters: 8 across 12 languages",
+   "model trouble: overloaded 1"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "near",
+  "started": "2026-12-18T18:53:58Z",
+  "finished": "2026-12-18T18:54:00Z",
+  "counters": {
+   "dances_read": 1772,
+   "dances_with_a_page_of_links": 1351,
+   "dances_with_a_near_dance": 1285,
+   "dances_with_no_near_dance": 66,
+   "links": 8020,
+   "links_that_a_profile_names": 2665,
+   "links_to_a_dance_on_the_starting_line": 2512,
+   "dances_with_an_entry_measure": 983,
+   "names_in_profiles": 2375,
+   "names_that_meet_a_page": 1517,
+   "named_and_never_researched": 69,
+   "named_and_not_on_the_list": 91,
+   "pairs_that_look_like_one_dance": 121,
+   "of_them_both_on_the_starting_line": 6,
+   "file_rewritten": 1
+  },
+  "notes": [],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "survival",
+  "started": "2026-12-18T18:54:00Z",
+  "finished": "2026-12-18T18:54:00Z",
+  "counters": {
+   "things_on_record": 8481,
+   "new_tonight": 337,
+   "lost_tonight": 56,
+   "back_tonight": 2,
+   "dances_with_three_films": 451,
+   "dances_with_no_film": 142,
+   "dances_with_three_lessons": 140,
+   "dances_with_no_lesson": 1210,
+   "dances_with_three_pictures": 454,
+   "dances_with_no_picture": 764,
+   "dances_with_three_recordings": 48,
+   "dances_with_no_recording": 1505
+  },
+  "notes": [],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "films",
+  "started": "2026-12-18T18:54:00Z",
+  "finished": "2026-12-18T18:54:11Z",
+  "counters": {
+   "requests": 46,
+   "asked": 181,
+   "comments_closed": 3,
+   "comments_read_for": 42,
+   "the_service_did_not_answer": 1,
+   "films_the_door_holds": 3788,
+   "known_so_far": 3788,
+   "waiting_for_another_night": 0,
+   "gone_and_still_in_the_door": 6,
+   "may_not_be_shown_inside_a_page": 0,
+   "three_years_old_or_more": 3271,
+   "with_chapters": 131,
+   "lessons_with_comments_read": 879,
+   "lessons_where_learners_point_to_a_moment": 289
+  },
+  "notes": [],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "moves",
+  "started": "2026-12-18T18:54:11Z",
+  "finished": "2026-12-18T18:54:16Z",
+  "counters": {
+   "lessons": 939,
+   "dances_with_a_studied_lesson": 523,
+   "steps_named": 2703,
+   "different_names": 2246,
+   "words_shared_by_five_dances": 103,
+   "words_with_what_teachers_say": 94,
+   "words_with_what_goes_wrong": 81,
+   "dances_with_a_shared_word": 354,
+   "dances_with_three_shared_words": 192,
+   "dances_whose_teachers_share_three_words_with_another": 119,
+   "file_rewritten": 1
+  },
+  "notes": [],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "witness",
+  "started": "2026-12-18T18:54:16Z",
+  "finished": "2026-12-18T19:21:05Z",
+  "counters": {
+   "sources_that_did_not_come": 1,
+   "works_of_scholarship_read_against": 175,
+   "dances_the_index_of_scholarship_was_asked_about": 50,
+   "works_read_from_openalex": 0,
+   "dances_openalex_was_not_asked_about": 50,
+   "works_read_from_doaj": 81,
+   "dances_doaj_answered_for": 50,
+   "works_read_from_hal": 64,
+   "dances_hal_answered_for": 50,
+   "works_read_from_eric": 30,
+   "dances_eric_answered_for": 50,
+   "verdict_read": 42,
+   "false_statement_made_by_changing_a_year": 36,
+   "tonight_offered": 297,
+   "tonight_names_nothing": 0,
+   "tonight_from_its_own_source": 40,
+   "tonight_not_in_the_source": 8,
+   "tonight_reached_the_second_reader": 241,
+   "tonight_same": 67,
+   "tonight_otherwise": 15,
+   "tonight_part": 81,
+   "tonight_no": 10,
+   "tonight_the_two_differed": 9,
+   "tonight_not_judged": 0,
+   "tonight_in_the_same_words": 0,
+   "false_statement_taken_from_another_dance": 14,
+   "verdict_one_reading": 8,
+   "dances_read_so_far": 84,
+   "statements_read_so_far": 539,
+   "stated_too_by_a_source_of_another_kind_so_far": 12,
+   "stated_too_in_the_same_words_by_another_kind_so_far": 2,
+   "stated_too_only_by_the_same_encyclopedia_so_far": 97,
+   "a_source_states_otherwise_so_far": 21,
+   "readings_thrown_away_by_a_control_so_far": 1,
+   "dances_read_against_a_work_of_scholarship_so_far": 77,
+   "dances_waiting_to_be_read": 782,
+   "llm_calls": 106,
+   "llm_failures": 14,
+   "llm_requests": 92,
+   "llm_unanswered": 1,
+   "llm_unserved": 1
+  },
+  "notes": [
+   "dances whose statements wait to be read against their other sources: 824; taken now: 50",
+   "model trouble: waited_seconds 630, overloaded 13, model_gone 1"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "crossref",
+  "started": "2026-12-18T19:21:05Z",
+  "finished": "2026-12-18T19:21:06Z",
+  "counters": {
+   "dances_whose_teachers_count_aloud": 427,
+   "counted_and_held_by_two_teachers": 124,
+   "counted_by_one_teacher_waiting_for_a_second": 274,
+   "counted_and_the_teachers_do_not_agree": 29,
+   "counted_held_with_a_teacher_who_says_otherwise": 12,
+   "dances_with_a_tempo_from_the_research_or_a_measure": 285,
+   "tempo_held_by_two_witnesses": 25,
+   "tempo_with_one_witness_waiting_for_a_second": 240,
+   "tempo_where_the_measure_says_otherwise": 20,
+   "tempo_where_the_research_span_is_too_wide_to_test": 32,
+   "statements_the_profiles_make_in_words": 9003,
+   "statements_held_by_a_second_source_of_another_kind": 12,
+   "statements_another_kind_of_source_says_in_the_same_words": 2,
+   "statements_the_same_encyclopedia_says_too_in_another_language": 97,
+   "statements_a_source_says_otherwise": 21,
+   "statements_on_one_source": 8892,
+   "dances_read_for_a_second_witness": 84,
+   "dances_waiting_to_be_read_for_one": 782,
+   "dances_researched_from_one_text": 485,
+   "file_rewritten": 1
+  },
+  "notes": [],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "dossier",
+  "started": "2026-12-18T19:21:06Z",
+  "finished": "2026-12-18T19:21:07Z",
+  "counters": {
+   "dances": 1351,
+   "dances_known_by_words_alone": 652,
+   "of_them_with_texts_of_one_family_only": 552,
+   "dances_with_a_film_read_by_the_name_alone": 378,
+   "dances_whose_only_film_was_read_by_a_reader_told_what_the_profile_says": 323,
+   "subjects_of_a_dance_two_kinds_or_more_speak_of": 2972,
+   "of_those_nothing_compares": 2924,
+   "subjects_of_a_dance_whose_witnesses_are_compared": 194,
+   "of_those_held": 145,
+   "subjects_of_a_dance_one_kind_speaks_of": 10565,
+   "subjects_of_a_dance_nothing_speaks_of": 4026,
+   "statements_in_words": 9003,
+   "statements_in_words_held": 12,
+   "file_rewritten": 1
+  },
+  "notes": [],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "teaching_music",
+  "started": "2026-12-18T19:21:07Z",
+  "finished": "2026-12-18T19:21:08Z",
+  "counters": {
+   "cards_rewritten": 107,
+   "cards": 1013,
+   "a_first_piece_could_be_asked_for": 7,
+   "held_danced_to": 85,
+   "one_witness_danced_to": 120,
+   "held_tempo": 24,
+   "one_witness_tempo": 247,
+   "held_counted": 121,
+   "one_witness_counted": 273,
+   "held_songs": 68,
+   "one_witness_songs": 0,
+   "held_recordings": 123,
+   "one_witness_recordings": 127,
+   "held_instruments": 0,
+   "one_witness_instruments": 785,
+   "held_rhythm_cell": 0,
+   "one_witness_rhythm_cell": 658,
+   "held_beat_grids": 24,
+   "one_witness_beat_grids": 59,
+   "held_key_and_mode": 24,
+   "one_witness_key_and_mode": 58,
+   "held_calls": 12,
+   "one_witness_calls": 391,
+   "held_where_the_steps_land": 178,
+   "one_witness_where_the_steps_land": 243,
+   "points_nobody_holds_for_any_dance": 7
+  },
+  "notes": [],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "music_orders",
+  "started": "2026-12-18T19:21:08Z",
+  "finished": "2026-12-18T19:21:08Z",
+  "counters": {
+   "orders_dances": 1013,
+   "orders_ready": 6,
+   "orders_ready_on_the_starting_line": 4,
+   "orders_complete": 0,
+   "orders_ready_with_a_label_that_names_its_tradition": 0,
+   "pieces_wanted": 12,
+   "one_fact_away_danced_to": 2,
+   "lacking_danced_to": 928,
+   "one_fact_away_tempo": 14,
+   "lacking_tempo": 992,
+   "one_fact_away_counted": 6,
+   "lacking_counted": 892,
+   "pieces_kept": 0
+  },
+  "notes": [
+   "no go is written in the spending policy: nothing is asked of any maker"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "person",
+  "started": "2026-12-18T19:21:08Z",
+  "finished": "2026-12-18T19:21:09Z",
+  "counters": {
+   "dances": 1013,
+   "on_the_starting_line": 208,
+   "needs": 44,
+   "needs_with_a_reader": 38,
+   "needs_no_reader_exists_for": 6,
+   "needs_held_for_some_dance": 17,
+   "needs_with_one_witness_only": 20,
+   "needs_that_find_no_dance": 1,
+   "needs_where_no_second_witness_can_exist_yet": 19,
+   "dances_that_answer_no_need": 4,
+   "of_his_twenty_phrases_held_for_some_dance": 9,
+   "of_his_twenty_phrases_nothing_or_one_witness_only": 11
+  },
+  "notes": [],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "fit",
+  "started": "2026-12-18T19:21:09Z",
+  "finished": "2026-12-18T19:21:09Z",
+  "counters": {
+   "kinds_of_person": 22,
+   "spoken_to_by_two_kinds_of_witness_or_more": 20,
+   "spoken_to_by_one_kind_of_witness": 1,
+   "spoken_to_by_nothing": 1,
+   "kinds_with_a_lesson_made_for_them": 18,
+   "kinds_with_such_a_lesson_read": 18,
+   "lessons_made_for_a_kind_of_person": 101,
+   "of_them_read_for_what_is_done_for_them": 30,
+   "minutes_of_them_read": 332,
+   "of_them_read_for_how_they_teach": 65,
+   "things_done_for_them_confirmed_by_a_second_model": 68,
+   "items_of_the_research": 1199,
+   "items_under_a_kind_of_person": 310
+  },
+  "notes": [
+   "the cut by person: of 22 kinds, 20 are spoken to by two kinds of witness, 1 by one, 1 by nothing (hearing_or_sight); 18 have a lesson made for them, 18 have one read; no lesson for: roots, a_teenager, a_heavier_or_unfit_body, hearing_or_sight"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "bundle",
+  "started": "2026-12-18T19:21:09Z",
+  "finished": "2026-12-18T19:21:09Z",
+  "counters": {
+   "written": 48,
+   "bundles": 208,
+   "with_three_ways_to_open": 200,
+   "with_a_moment_to_show": 200,
+   "with_a_moment_from_the_teachers_chapters": 31,
+   "with_a_lesson_map": 42,
+   "with_a_moment_learners_point_to": 17,
+   "with_counted_steps": 208,
+   "with_what_goes_wrong": 148,
+   "with_what_teachers_say": 201,
+   "with_songs_of_the_style_to_discover": 37,
+   "with_performers_of_the_style": 28,
+   "with_a_recording_to_hear": 86,
+   "with_a_next_dance": 205,
+   "with_a_next_dance_that_is_ready": 168,
+   "largest_bytes": 11439,
+   "average_bytes": 6165
+  },
+  "notes": [],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "experience",
+  "started": "2026-12-18T19:21:09Z",
+  "finished": "2026-12-18T19:21:10Z",
+  "counters": {
+   "listed": 1772,
+   "may_be_taught": 1022,
+   "ready_dances": 208,
+   "lines_of_the_scene": 40,
+   "lines_not_made_yet": 17,
+   "lines_every_ready_dance_has": 2,
+   "lines_fewer_than_half_have": 14,
+   "have_names_a_song": 86,
+   "library_has_names_a_song": 252,
+   "have_three_songs": 24,
+   "library_has_three_songs": 47,
+   "have_five_songs_for_a_playlist": 17,
+   "library_has_five_songs_for_a_playlist": 27,
+   "have_ten_songs_to_discover": 15,
+   "library_has_ten_songs_to_discover": 22,
+   "have_the_performers_of_the_style": 25,
+   "library_has_the_performers_of_the_style": 39,
+   "have_may_play_it_itself": 0,
+   "library_has_may_play_it_itself": 0,
+   "have_tempo_with_a_second_witness": 10,
+   "library_has_tempo_with_a_second_witness": 24,
+   "have_knows_the_beat_of_the_song": 36,
+   "library_has_knows_the_beat_of_the_song": 83,
+   "have_teaching_music_could_be_asked_for": 4,
+   "library_has_teaching_music_could_be_asked_for": 7,
+   "have_counted_steps": 206,
+   "library_has_counted_steps": 508,
+   "have_a_moment_to_show": 200,
+   "library_has_a_moment_to_show": 482,
+   "have_a_lesson_map": 42,
+   "library_has_a_lesson_map": 79,
+   "have_counts_as_two_teachers_count": 59,
+   "library_has_counts_as_two_teachers_count": 121,
+   "have_shares_words_of_movement": 88,
+   "library_has_shares_words_of_movement": 180,
+   "have_what_teachers_say": 201,
+   "library_has_what_teachers_say": 491,
+   "have_what_goes_wrong": 148,
+   "library_has_what_goes_wrong": 307,
+   "have_what_learners_say": 185,
+   "library_has_what_learners_say": 458,
+   "have_where_it_belongs": 208,
+   "library_has_where_it_belongs": 1010,
+   "have_on_the_map": 39,
+   "library_has_on_the_map": 137,
+   "have_three_pictures": 89,
+   "library_has_three_pictures": 310,
+   "have_linked_to_the_world": 208,
+   "library_has_linked_to_the_world": 1022,
+   "have_a_next_dance": 168,
+   "library_has_a_next_dance": 721,
+   "have_ten_things_to_offer": 199,
+   "library_has_ten_things_to_offer": 721,
+   "file_rewritten": 1
+  },
+  "notes": [],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "choices",
+  "started": "2026-12-18T19:21:10Z",
+  "finished": "2026-12-18T19:21:10Z",
+  "counters": {
+   "file_rewritten": 1,
+   "axes": 11,
+   "choices": 64,
+   "choices_nothing_answers": 6,
+   "choices_with_a_ready_dance": 54,
+   "choices_with_a_moment_to_show": 54,
+   "choices_with_the_dance_danced": 53,
+   "choices_with_a_song_named": 50,
+   "choices_with_nothing_to_show": 10,
+   "places": 162,
+   "places_with_a_ready_dance": 56,
+   "ready_dances": 208,
+   "ready_dances_with_no_place": 0,
+   "subjects_of_study_it_waits_for": 5,
+   "of_them_read": 3,
+   "ready_with_a_moment_of_a_lesson": 200,
+   "ready_with_the_dance_danced": 81
+  },
+  "notes": [
+   "the choices: of 64 a mentor can put before a person, 54 have a ready dance, 54 a moment of a lesson to show, 53 the dance danced, 50 a song named; 10 have nothing to show; 56 of 162 places have a ready dance; of 208 ready dances 200 hold a moment and 81 the dance danced; no moment was looked at for whether it shows the thing chosen; of 5 subjects of study it waits for, 3 read"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "redteam",
+  "started": "2026-12-18T19:21:10Z",
+  "finished": "2026-12-18T19:21:17Z",
+  "counters": {
+   "questions": 2,
+   "sittings": 1,
+   "named": 4,
+   "new": 4,
+   "named_again": 0,
+   "said_again_what_is_known": 0,
+   "candidates_named_so_far": 33,
+   "candidates_waiting_for_a_judgement": 33,
+   "candidates_confirmed": 0,
+   "candidates_named_by_two_chairs": 0,
+   "candidates_named_by_two_models": 0,
+   "gaps_the_register_names": 96
+  },
+  "notes": [],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "returns",
+  "started": "2026-12-18T19:21:17Z",
+  "finished": "2026-12-18T19:21:17Z",
+  "counters": {
+   "stages_read": 18,
+   "stages_that_gave_little": 13
+  },
+  "notes": [
+   "canon: a song is held for 68 of 938 dances asked; for 735 the music has another name or none in the catalogue",
+   "choices: of 64 choices a mentor can put before a person, 54 have a ready dance with a moment of a lesson to show, 53 one in which the dance is danced, and 10 have nothing to show; 56 of 162 places have a ready dance; of 208 ready dances 81 hold the dance danced; the mentor can move, sing and play nothing itself; no moment was looked at for whether it shows the thing chosen; which choice is shown first is not known (3 of 5 subjects of study read)",
+   "crossref: the count is held by two teachers for 124 dances; for 274 one teacher counts and no second was found; of 9003 statements the profiles make in words, 12 are held by a second source of another kind in its own words, 2 more are said by another kind of source in the same words (one copied the other), 97 by the same encyclopedia in another language, a source says otherwise for 21; 485 dances were researched from one text",
+   "dossier: of 2972 subjects of a dance that two kinds of source or more speak of, nothing compares 2924; witnesses are set side by side on 194 subjects and hold on 145; of 1351 published dances 652 are known by words alone, 552 of them from texts of one family; for 323 dances the only film was read by a reader that had been told what the profile says",
+   "episodes: 10 of 1359 episode packs are complete",
+   "for_whom: of 101 lessons made for a kind of person, 332 of 1639 minutes are read; 68 things done for such learners are kept; tonight: 23 questions, 26 statements reached the second model, 1 of them said to any class; before it 0 gave no fact about the learners as their reason and 0 only repeated the title; 2 readings thrown out by a control",
+   "free_music: 675 free recordings gathered for 185 dances; 0 read; 0 offered to a learner",
+   "hero_qc: 239 listed dances have no film; 186 of them were looked for under the newest search; the videos left out, by reason: its title and description do not name the dance 5263, a music video, a song or a film 574, fewer than 5 likes 205, few likes for its views 144",
+   "moves: of 2703 steps teachers named, 2246 carry a name no other lesson uses; 103 words are shared by five dances",
+   "pedagogy: 180 lessons found wait to be watched; last night 33 were watched and 17 of them were not lessons; of 982 lessons watched whose reader named the language, 594 are taught in English; 49 languages are named in all (after English: spanish 117, indonesian 56, portuguese 21)",
+   "research: of 177 new candidates the writer researched in 7 days, 48 were published; 67 were not dances and 58 were second pages of listed dances; 0 candidates are queued; 127 listed dances were never researched",
+   "tempo: a tempo is measured for 152 of 683 recordings found",
+   "witness: 84 dances are read against the other sources gathered for them and 782 wait; of 539 statements read, a source of another kind states 12 too in its own words and 2 in the same words, only the same encyclopedia in another language 97, and a source states 21 otherwise; 1 readings were thrown away by a control; 77 dances were read against a work of scholarship; tonight: 92 questions, 175 works of scholarship (doaj 81, eric 30, hal 64, openalex 0), no index of scholarship answered for 0 dances"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "watch",
+  "started": "2026-12-18T19:21:17Z",
+  "finished": "2026-12-18T19:21:35Z",
+  "counters": {
+   "studies_in_the_second_index": 25,
+   "studies_in_the_index": 31,
+   "studies_new": 5,
+   "studies_read": 5,
+   "readings_made": 2,
+   "readings_kept": 1,
+   "readings_dropped_as_copied": 3,
+   "readings_dropped_as_unplaced": 0,
+   "questions_about_studies": 2,
+   "subjects": 14,
+   "subjects_answered_so_far": 0,
+   "subjects_current": 0,
+   "models_that_search": 0,
+   "subjects_read_from_studies_so_far": 6,
+   "readings_of_studies_kept_so_far": 15,
+   "llm_calls": 3,
+   "llm_failures": 0,
+   "llm_requests": 2,
+   "llm_unanswered": 0
+  },
+  "notes": [
+   "no free model answered with a search tonight (gemini-2.5-flash-lite: 404 { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-2.5-flash-lite is no lo; gemini-3.1-flash-lite: 429 { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check yo; gemini-3.5-flash-lite: 429 { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check yo)"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "checklist_work",
+  "started": "2026-12-18T19:21:35Z",
+  "finished": "2026-12-18T19:24:33Z",
+  "counters": {
+   "weakest_links": 178,
+   "lines_gone_over": 4,
+   "documents_read_nothing_to_add": 1,
+   "candidates_known": 1,
+   "candidates_new": 1,
+   "questions": 11,
+   "proposed": 9,
+   "confirmed": 5,
+   "refused": 5,
+   "control_failed": 0,
+   "new_lines": 1,
+   "lines_the_machine_has_entered_so_far": 38,
+   "lines_it_has_gone_over_so_far": 32,
+   "llm_calls": 16,
+   "llm_failures": 4,
+   "llm_requests": 11,
+   "llm_unanswered": 0
+  },
+  "notes": [
+   "model trouble: waited_seconds 132, overloaded 2, model_gone 2"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "checklist",
+  "started": "2026-12-18T19:24:33Z",
+  "finished": "2026-12-18T19:24:33Z",
+  "counters": {
+   "page_read_in_full_characters": 71244,
+   "lines": 1215,
+   "written_by_hand": 529,
+   "proposed_by_the_machine": 1,
+   "moved_in_7_days_better": 69,
+   "moved_in_7_days_worse": 12,
+   "moved_in_7_days_new": 271,
+   "moved_in_7_days_gone": 14,
+   "do_not_work": 694,
+   "work_in_part": 419,
+   "work": 102,
+   "questions_nobody_has_answered": 555,
+   "ties_declared": 1000,
+   "ties_that_hold": 12,
+   "ties_that_do_not_fit": 37,
+   "ties_open": 951,
+   "never_gone_over_by_a_session": 753,
+   "still_one_line": 343,
+   "not_reached_from_the_launch": 0,
+   "documents_never_read_for_the_list": 19,
+   "not_on_the_list": 0,
+   "bound_to_something_that_is_gone": 0,
+   "forecasts_due": 0,
+   "faults_of_the_source": 0,
+   "shield_weakest_links": 178,
+   "shield_said_and_every_line_at_nothing": 46,
+   "shield_oldest_said_at_nothing_days": 37,
+   "shield_messages_of_the_chat": 71,
+   "shield_messages_carried_by_no_entry": 0,
+   "shield_messages_compared_long_ago": 0,
+   "shield_asked_of_the_owner_and_open": 4,
+   "shield_decisions_of_his_never_put_to_him": 4,
+   "shield_weak_domains_the_night_feeds_nothing_in": 2,
+   "shield_states_on_the_word_of_a_session": 98,
+   "shield_launch_lines_with_no_measure_of_good_enough": 16,
+   "shield_dances_that_answer_the_whole_scene": 0,
+   "shield_long_lead_items_not_begun": 6,
+   "shield_ties_that_can_be_judged_today": 136,
+   "grew_by": 1
+  },
+  "notes": [
+   "weakest links: C1 (7 parts of the launch rest on it); B1 (6 parts of the launch rest on it); E3 (6 parts of the launch rest on it)",
+   "weakest domains: B The mentor's body (18 of 19 lines do not work); E The mentor's eyes and ears (13 of 14 lines do not work); K Community (19 of 22 lines do not work)"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "sync",
+  "started": "2026-12-18T19:24:33Z",
+  "finished": "2026-12-18T19:25:30Z",
+  "counters": {
+   "patched": 49,
+   "patch_nomatch": 4,
+   "inserted_publish": 3
+  },
+  "notes": [
+   "dances columns known: 32; pipeline columns present: []",
+   "sync targets: 56"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "report",
+  "started": "2026-12-18T19:25:30Z",
+  "finished": "2026-12-18T19:25:32Z",
+  "counters": {
+   "review_items": 1011
   },
   "notes": [],
   "errors": [],

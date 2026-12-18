@@ -38,7 +38,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Music_of_Oman",
   "wikidata_qid": "Q3328734",
   "unesco": false,
-  "hero_video_youtube_id": "9XXByLk0-LQ",
+  "hero_video_youtube_id": "1M_VXx7RF4o",
+  "video_stack": [
+   {
+    "youtube_id": "1M_VXx7RF4o",
+    "role": "hero",
+    "title": "The Razha |Raswa | Traditional dance |Omanfolk dance #traditionaldance #traditional#oman #folkmusic",
+    "channel": "MŶUniverse",
+    "hd": true
+   },
+   {
+    "youtube_id": "tZZHX1BVIv8",
+    "role": "rendition",
+    "title": "Razha (Tiwi, Oman)",
+    "channel": "Tomáš Beránek",
+    "hd": true
+   }
+  ],
   "image_significance": "Omani sword & cane war dance. A representative image shows a line or row formation, often with canes, swords or flowing veils — Dhofar, Oman.",
   "tier": "content_ready",
   "_is_sacred": false,
@@ -73,11 +89,13 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-02T21:17:05Z",
-   "soft_fail": []
+   "verdict": "pass",
+   "checked_at": "2026-12-18T17:40:26Z",
+   "soft_fail": [
+    "not_talking_head"
+   ]
   },
   "related_slugs": [
    "raqs-sharqi",
@@ -313,7 +331,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -325,10 +343,6 @@
     "label": "tempo, meter or the teacher's count"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
@@ -338,11 +352,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 6,
+  "gaps": 5,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/razha.json"
  },
- "fingerprint": "e12a3d5cb5a70bc9",
- "updated": "2026-12-17"
+ "fingerprint": "d12728cad8ae4857",
+ "updated": "2026-12-18"
 }

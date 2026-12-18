@@ -1,0 +1,388 @@
+{
+ "slug": "caporales-bolivia",
+ "name": "Caporales",
+ "pack_version": "e2",
+ "built_at": "2026-12-18T18:52:56Z",
+ "researched_at": "2026-12-18T17:17:31Z",
+ "qc_score": 9.85,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A charismatic 'Caporal Mayor' from a historic fraternity, emphasizing pride, strength, and the weight of the 'promesa'.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Caporales",
+   "Danza de los caporales",
+   "caporal dance",
+   "Caporales San Simon"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Caporales",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Overseer's Stomp",
+     "This is Caporales. Late 20th century (1969)."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (ciFDiKWKT4I)",
+     "Title card: Caporales · Bolivia · Late 20th century (1969)"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The dance was created by the Estrada Pacheco brothers in La Paz, Bolivia, and first presented to the public in 1969.",
+     "It was inspired by the 'caporal' character, the overseer of enslaved people in the Yungas region.",
+     "The brothers were specifically moved by a performance of Afro-Bolivian dancers at the Coliseo Cerrado."
+    ],
+    "on_screen": [
+     "Map: Bolivia · South America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The dance is a central feature of the Carnival of Oruro and the Fiesta del Gran Poder.",
+     "It has a strong religious component, with dancers often making a three-year promise to the Virgin of Socavón.",
+     "It is also a display of 'macho' antics and youthful energy, particularly popular among middle and upper-class university students.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: fantastic Arlington parade (https://archive.org/details/PurpleMotes-fantasticArlingtonParade571)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers move in a progressive march style, typically separated by gender.",
+     "Men perform agile, athletic movements including jumps, air kicks, and contortions to show courage.",
+     "Women focus on graceful, sensual movements.",
+     "Watch for Salto del Caporal, Cascabeleo."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (ciFDiKWKT4I)",
+     "Captions name each signature move as it appears",
+     "Formation: Linear rows moving forward through streets; large group synchronization."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The music features a martial rhythm with both African and European influences.",
+     "While often confused with Saya, the Caporales rhythm is distinct and faster.",
+     "Listen for the Trumpets, Trombones, Tuba, Bombo (bass drum).",
+     "The pulse is 4/4 at about 120 beats a minute.",
+     "A powerful brass-heavy sound characterized by a driving martial rhythm and the constant metallic jingle of cascabeles (bells) from the dancers' boots."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Llorando se fue — Los Kjarkas",
+     "Waveform or rhythm-pattern graphic: Strong, driving martial beat with syncopated percussion."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Male costumes include wide-brimmed hats, loose shirts, military-style trousers, and boots with large bells (cascabeles).",
+     "They often carry a whip.",
+     "Female costumes consist of a minidress (pollera), matching undergarments, high-heeled shoes, and a small round hat (borsalino) pinned to the hair."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "The Estrada Pacheco brothers are the primary creators.",
+     "The group 'Los Uros del Gran Poder' was the first to perform it at the Gran Poder festival in 1972.",
+     "Styles are categorized by city: the original Caporal Paceño (La Paz), the Caporal Orureño (Oruro), and the modern Caporal Cochabambino (Cochabamba).",
+     "Caporales is derived from the Afro-Bolivian Saya and the 'Negritos' or 'Tundiqui' dances."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Caporales is parent of Saya: The primary inspiration for the Caporal character and rhythm.",
+     "Caporales is parent of Tundiqui: A related Afro-Bolivian dance that influenced the early development of Caporales."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "The dance is often performed as a religious promise (promesa) to the Virgin of Socavón, typically for a duration of three years."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "From the colonial mines to the world stage, discover how a character of oppression became Bolivia's most explosive dance of defiance and identity.",
+     "Sources: 5 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 120,
+  "meter": "4/4",
+  "rhythm_pattern": "Strong, driving martial beat with syncopated percussion.",
+  "instruments": [
+   "Trumpets",
+   "Trombones",
+   "Tuba",
+   "Bombo (bass drum)",
+   "Snare drum",
+   "Charango",
+   "Quena"
+  ],
+  "vocal_style": "Group chanting and melodic verses, often celebratory.",
+  "musical_form": "Intro, verse, chorus, and extended percussion breaks for choreography.",
+  "mood": [
+   "energetic",
+   "martial",
+   "celebratory",
+   "powerful"
+  ],
+  "sound_description": "A powerful brass-heavy sound characterized by a driving martial rhythm and the constant metallic jingle of cascabeles (bells) from the dancers' boots.",
+  "listen_before_composing": [
+   "Llorando se fue — Los Kjarkas"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Caporales (Bolivia). Meter 4/4. Tempo about 120 bpm. Rhythm pattern: Strong, driving martial beat with syncopated percussion.. Instruments: Trumpets, Trombones, Tuba, Bombo (bass drum), Snare drum, Charango, Quena. Vocal style: Group chanting and melodic verses, often celebratory.. Form: Intro, verse, chorus, and extended percussion breaks for choreography.. Mood: energetic, martial, celebratory, powerful. It should sound like this: A powerful brass-heavy sound characterized by a driving martial rhythm and the constant metallic jingle of cascabeles (bells) from the dancers' boots. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 84
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 120
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "ciFDiKWKT4I",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Male costumes include wide-brimmed hats, loose shirts, military-style trousers, and boots with large bells (cascabeles). They often carry a whip. Female costumes consist of a minidress (pollera), matching undergarments, high-heeled shoes, and a small round hat (borsalino) pinned to the hair. Colors and designs vary by fraternity but are uniform within a group.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ACaporales_de_Soldati_%28Buenos_Aires%29_en_el_desfile_Integraci%C3%B3n_Cultural_10.10.2015.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Caporales_de_Soldati_%28Buenos_Aires%29_en_el_desfile_Integraci%C3%B3n_Cultural_10.10.2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Caporales_de_Soldati_%28Buenos_Aires%29_en_el_desfile_Integraci%C3%B3n_Cultural_10.10.2015.jpg/1280px-Caporales_de_Soldati_%28Buenos_Aires%29_en_el_desfile_Integraci%C3%B3n_Cultural_10.10.2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Diego argento / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACaporales_de_Soldati_%28Buenos_Aires%29_en_el_desfile_Integraci%C3%B3n_Cultural_10.10.2015.jpg",
+    "description": "Caporales de Soldati (Buenos Aires) en el desfile Integración Cultural (Argentina) (10.10.2015)"
+   }
+  ],
+  "footage": [
+   {
+    "title": "fantastic Arlington parade",
+    "url": "https://archive.org/details/PurpleMotes-fantasticArlingtonParade571",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/by-nc/2.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "The glint of silver bells on leather boots.",
+   "Slow-motion captures of high-altitude jumps in the Andes.",
+   "The vibrant, swirling polleras of the female dancers.",
+   "The dust rising from the street during a synchronized stomp."
+  ],
+  "costume_notes": "Male costumes include wide-brimmed hats, loose shirts, military-style trousers, and boots with large bells (cascabeles). They often carry a whip. Female costumes consist of a minidress (pollera), matching undergarments, high-heeled shoes, and a small round hat (borsalino) pinned to the hair. Colors and designs vary by fraternity but are uniform within a group.",
+  "setting_notes": "The dance is a central feature of the Carnival of Oruro and the Fiesta del Gran Poder. It has a strong religious component, with dancers often making a three-year promise to the Virgin of Socavón. It is also a display of 'macho' antics and youthful energy, particularly popular among middle and upper-class university students.",
+  "map": {
+   "country": "Bolivia",
+   "region": "South America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "391 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 391,
+  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "hop back",
+   "remate",
+   "let's go",
+   "putar",
+   "golpe",
+   "1 2 3 4 5 6",
+   "step kick step kick"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "licensed images (3 needed)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Caporales",
+  "https://www.wikidata.org/wiki/Q536422",
+  "https://es.wikipedia.org/wiki/Caporales",
+  "https://pt.wikipedia.org/wiki/Caporales",
+  "https://it.wikipedia.org/wiki/Caporales"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "606fd85bb8eb08341055671bfaeb44dcd9d70ff970af1f02e79affcf6f5c4df2",
+ "hero_checked": "pass"
+}

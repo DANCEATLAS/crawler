@@ -1,0 +1,444 @@
+{
+ "slug": "mudiyettu-india",
+ "name": "Mudiyettu",
+ "pack_version": "e2",
+ "built_at": "2026-12-18T18:52:57Z",
+ "researched_at": "2026-12-18T16:04:18Z",
+ "qc_score": 9.7,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A hereditary elder practitioner from the Marar or Kuruppu lineages sharing the sacred history and community bonds of the tradition.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Mudiyettu",
+   "Mudiyett",
+   "Mudiyettam",
+   "Muṭiyēttu"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Mudiyettu",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "When a Woman Defeats the Undefeatable",
+     "This is Mudiyettu. 9th-10th century AD origins."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (mXZ7JL1lXT4)",
+     "Title card: Mudiyettu · India · 9th-10th century AD origins"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Mudiyettu traces its historical evolution as an art form as far back as the 9th or 10th century AD according to epigraphists, establishing it as an older ritual tradition that predates modern classical genres like Kathakali.",
+     "Rooted in the Bhadrakali and Bhagavati devotional traditions of central Kerala, it specifically dramatizes the tale of Darika vadham as found in the Puranas and Markandeya Purana."
+    ],
+    "on_screen": [
+     "Map: India · South Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Staged annually between February and May after the summer harvest, Mudiyettu functions as a communal harvest thanksgiving offered to the Mother Goddess.",
+     "It is an expression of social cohesion where the collective participation of village castes reinforces mutual obligations and shared identity.",
+     "Religiously, it is an enactment of cosmic balance where feminine power eradicates demonic arrogance that exploited loopholes in patriarchal boons.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Mudiyettu: A Folk Dance of Kerala (Vol. I) (https://archive.org/details/dni.ncaa.IGNCA-29-VHS)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The performance unfolds across temple courtyards without standard modern rehearsals, moving through a natural progression of dramatic entries starting with Shiva and Narada, moving to the demons Danavan and Darika, and culminating in Kali's appearance.",
+     "The actor taking the role of Bhadrakali undergoes spiritual transformation, experiencing ritual possession during the performance.",
+     "Watch for Muti wearing, Kuli's comic interlude."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (mXZ7JL1lXT4)",
+     "Captions name each signature move as it appears",
+     "Formation: Staged across the enclosed courtyard of a Bhagavati temple, using dynamic movement across consecrated space and ground drawings"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Music drives the entire narrative structure, opening with formulaic invocations, metered verses, and sung dialogues that recount the mythology.",
+     "The performance requires specialised vocalists and percussionists within the sixteen-member troupe.",
+     "Listen for the Drums with leather hides, Cymbals.",
+     "A dense, acoustic temple soundscape marked by resonating drums, sharp hand cymbals, and penetrating vocal verses chanted by traditional singers to invoke and contain divine possession."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Rhythmized invocation texts and driving battle percussion accompanying divine trance"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Mudiyettu is staged outdoors in Bhagavati kavus, the goddess temple courtyards, running from the early morning drawing of the sacred floor drawing kalam through midnight.",
+     "Costuming features regional variation: the Koratty style presents Kali with a bare torso shielded only by a breast-shaped plank, accompanied by a Kathakali-like crown and Kathi Veshas face paint for Darika.",
+     "Other schools, including Kunnayckal, Keezhillam, and Pazhoor, outfit Kali in full upper-body dress."
+    ],
+    "on_screen": [
+     "Image gallery: 3 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "The tradition is sustained by historical master performers and specific cultural troupes such as the Sree Bhadra Mudiyettu Sangham in Thrissur and the Kunjan Marar Mudiyettu Kalakendra in Ernakulam district, representing the hereditary lineages of the Marar and Kuruppu communities.",
+     "Distinct stylistic lineages exist along regional lines in central Kerala.",
+     "Transmission of Mudiyettu operates entirely outside formal dance academies, relying strictly on the Guru-Shishya Parampara where younger generations serve as apprentices to family elders during live village rituals."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Mudiyettu is influence of Kathakali: Mudiyettu predates Kathakali, but regional styles such as Koratty demonstrate visual exchanges in Darika's crown and face paint.",
+     "Mudiyettu is sibling of Koodiyattam: Both are ancient Kerala Sanskrit/temple theatrical forms inscribed by UNESCO on the Representative List.",
+     "Mudiyettu is variant of Theyyam: Shares the ritual embodiment and deity possession tradition of northern Kerala temple shrines.",
+     "Mudiyettu is sibling of Ayyappan Tiyatta: Shares the creation and ritual erasure of the floor kalam painting of the deity."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Mudiyettu is a consecrated Hindu temple ritual involving divine possession of the Kali performer, ritual fasting, and sacred powder kalam drawings. Performance of the central deity roles is restricted to traditional hereditary caste lineages within consecrated temple grounds."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "In the sacred groves of Kerala, an entire village unites to stage an all-night ritual dance where Brahma's cosmic loophole gives rise to Kali.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Rhythmized invocation texts and driving battle percussion accompanying divine trance",
+  "instruments": [
+   "Drums with leather hides",
+   "Cymbals"
+  ],
+  "vocal_style": "Chanted metered verses, sung mythic narrative poetry, and spoken character dialogues",
+  "musical_form": "Sequential mythic enactment starting with invocatory prayer, proceeding through narrative character songs to intense battle climaxes",
+  "mood": [
+   "sacred",
+   "furious",
+   "devotional",
+   "heroic",
+   "unsettling"
+  ],
+  "sound_description": "A dense, acoustic temple soundscape marked by resonating drums, sharp hand cymbals, and penetrating vocal verses chanted by traditional singers to invoke and contain divine possession.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Mudiyettu (India). Rhythm pattern: Rhythmized invocation texts and driving battle percussion accompanying divine trance. Instruments: Drums with leather hides, Cymbals. Vocal style: Chanted metered verses, sung mythic narrative poetry, and spoken character dialogues. Form: Sequential mythic enactment starting with invocatory prayer, proceeding through narrative character songs to intense battle climaxes. Mood: sacred, furious, devotional, heroic, unsettling. It should sound like this: A dense, acoustic temple soundscape marked by resonating drums, sharp hand cymbals, and penetrating vocal verses chanted by traditional singers to invoke and contain divine possession. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "mXZ7JL1lXT4",
+   "checked_by_vision_model": false,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Mudiyettu is staged outdoors in Bhagavati kavus, the goddess temple courtyards, running from the early morning drawing of the sacred floor drawing kalam through midnight. Costuming features regional variation: the Koratty style presents Kali with a bare torso shielded only by a breast-shaped plank, accompanied by a Kathakali-like crown and Kathi Veshas face paint for Darika. Other schools, including Kunnayckal, Keezhillam, and Pazhoor, outfit Kali in full upper-body dress. Towering headgear constructed from areca fronds and painted masks form the most religiously charged visual elements.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3A%E0%B4%AE%E0%B5%81%E0%B4%9F%E0%B4%BF%E0%B4%AF%E0%B5%87%E0%B4%B1%E0%B5%8D%E0%B4%B1%E0%B5%8D.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AKooli_Mudiyett_%E0%B4%95%E0%B5%82%E0%B4%B3%E0%B4%BF_%E0%B4%AE%E0%B5%81%E0%B4%9F%E0%B4%BF%E0%B4%AF%E0%B5%87%E0%B4%B1%E0%B5%8D%E0%B4%B1%E0%B5%8D.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AMudiyettu_at_Kezhoor_kavu_02-02-2013_2-04-33.JPG"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/%E0%B4%AE%E0%B5%81%E0%B4%9F%E0%B4%BF%E0%B4%AF%E0%B5%87%E0%B4%B1%E0%B5%8D%E0%B4%B1%E0%B5%8D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/%E0%B4%AE%E0%B5%81%E0%B4%9F%E0%B4%BF%E0%B4%AF%E0%B5%87%E0%B4%B1%E0%B5%8D%E0%B4%B1%E0%B5%8D.jpg/1280px-%E0%B4%AE%E0%B5%81%E0%B4%9F%E0%B4%BF%E0%B4%AF%E0%B5%87%E0%B4%B1%E0%B5%8D%E0%B4%B1%E0%B5%8D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Original uploaded by Fotokannan. / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%E0%B4%AE%E0%B5%81%E0%B4%9F%E0%B4%BF%E0%B4%AF%E0%B5%87%E0%B4%B1%E0%B5%8D%E0%B4%B1%E0%B5%8D.jpg",
+    "description": "മുടിയേറ്റ്"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Kooli_Mudiyett_%E0%B4%95%E0%B5%82%E0%B4%B3%E0%B4%BF_%E0%B4%AE%E0%B5%81%E0%B4%9F%E0%B4%BF%E0%B4%AF%E0%B5%87%E0%B4%B1%E0%B5%8D%E0%B4%B1%E0%B5%8D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Kooli_Mudiyett_%E0%B4%95%E0%B5%82%E0%B4%B3%E0%B4%BF_%E0%B4%AE%E0%B5%81%E0%B4%9F%E0%B4%BF%E0%B4%AF%E0%B5%87%E0%B4%B1%E0%B5%8D%E0%B4%B1%E0%B5%8D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Bobinson K B / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKooli_Mudiyett_%E0%B4%95%E0%B5%82%E0%B4%B3%E0%B4%BF_%E0%B4%AE%E0%B5%81%E0%B4%9F%E0%B4%BF%E0%B4%AF%E0%B5%87%E0%B4%B1%E0%B5%8D%E0%B4%B1%E0%B5%8D.jpg",
+    "description": "The character Kooli from Mudiyett"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Mudiyettu_at_Kezhoor_kavu_02-02-2013_2-04-33.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Mudiyettu_at_Kezhoor_kavu_02-02-2013_2-04-33.JPG/1280px-Mudiyettu_at_Kezhoor_kavu_02-02-2013_2-04-33.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "User:Sivavkm / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMudiyettu_at_Kezhoor_kavu_02-02-2013_2-04-33.JPG",
+    "description": ""
+   }
+  ],
+  "footage": [
+   {
+    "title": "Mudiyettu: A Folk Dance of Kerala (Vol. I)",
+    "url": "https://archive.org/details/dni.ncaa.IGNCA-29-VHS",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Mudiyettu: A Folk Dance of Kerala (Vol. I)",
+    "url": "https://archive.org/details/dni.ncaa.IGNCA-30-VHS",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Kalamezhuthum Pattum and Mudiyettu: Art Forms of Kerala",
+    "url": "https://archive.org/details/dni.ncaa.IGNCA-1981_C-VHS",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Documentation of Mudiyettu tradition in Kerala (Vol. IV)",
+    "url": "https://archive.org/details/dni.ncaa.IGNCA-1923-UM",
+    "year": 1999,
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Documentation of Mudiyettu tradition in Kerala (Vol. VII)",
+    "url": "https://archive.org/details/dni.ncaa.IGNCA-1926-UM",
+    "year": 1999,
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Documentation of Mudiyettu tradition (Vol. II)",
+    "url": "https://archive.org/details/dni.ncaa.IGNCA-1933-UM",
+    "year": 1998,
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "File:Mudiyettu.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Mudiyettu.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Darikan26 / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "motifs": [
+   "Vibrant multi-colored powder kalam drawing of Kali",
+   "Flickering coconut-oil torches held against the night",
+   "Towering areca-frond mudi headgear shaking during possession",
+   "Breast-shaped wooden plank of the Koratty style Kali"
+  ],
+  "costume_notes": "Mudiyettu is staged outdoors in Bhagavati kavus, the goddess temple courtyards, running from the early morning drawing of the sacred floor drawing kalam through midnight. Costuming features regional variation: the Koratty style presents Kali with a bare torso shielded only by a breast-shaped plank, accompanied by a Kathakali-like crown and Kathi Veshas face paint for Darika. Other schools, including Kunnayckal, Keezhillam, and Pazhoor, outfit Kali in full upper-body dress. Towering headgear constructed from areca fronds and painted masks form the most religiously charged visual elements.",
+  "setting_notes": "Staged annually between February and May after the summer harvest, Mudiyettu functions as a communal harvest thanksgiving offered to the Mother Goddess. It is an expression of social cohesion where the collective participation of village castes reinforces mutual obligations and shared identity. Religiously, it is an enactment of cosmic balance where feminine power eradicates demonic arrogance that exploited loopholes in patriarchal boons.",
+  "map": {
+   "country": "India",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "96 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 96,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "uno dos",
+   "deong-ttakki-deongtta-eolssu",
+   "one two three",
+   "satu dua tiga empat",
+   "patia",
+   "lua pati",
+   "le manu",
+   "turn to your right side",
+   "you have to smile",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "the hero video's vision check"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Mudiyettu",
+  "https://www.wikidata.org/wiki/Q1479611",
+  "https://es.wikipedia.org/wiki/Mudiyettu",
+  "https://fr.wikipedia.org/wiki/Mudiyettu",
+  "https://de.wikipedia.org/wiki/Mutiyettu",
+  "https://ich.unesco.org/en/RL/00345"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "64527c5d5fe8c12fd18ab86760c2141819a092ae9b0c72167394bf36fd06e257",
+ "hero_checked": "fail"
+}

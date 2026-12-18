@@ -44,16 +44,6 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Cotillion",
   "wikidata_qid": "Q2998594",
   "unesco": false,
-  "hero_video_youtube_id": "_LDMfMlMkCE",
-  "video_stack": [
-   {
-    "youtube_id": "_LDMfMlMkCE",
-    "role": "hero",
-    "title": "cotillion dance",
-    "channel": "mattlyn sacamil",
-    "hd": false
-   }
-  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -116,12 +106,24 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "pass",
-   "checked_at": "2026-12-17T17:40:57Z",
+   "verdict": "fail",
+   "checked_at": "2026-12-17T18:56:51Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "-P3BWBy7Wwo",
+    "title": "Can i have this dance/COTILLION DANCE TUTORIAL",
+    "channel": "JAHZ for Fun",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.25,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "quadrille",
    "english-country-dance"
@@ -351,12 +353,16 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 13,
   "of": 15,
   "missing": [
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
    }
   ],
   "via": {
@@ -487,11 +493,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 4,
+  "gaps": 5,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/cotillion-france.json"
  },
- "fingerprint": "74ac303abcf8bae0",
- "updated": "2026-12-17"
+ "fingerprint": "a6555e0ef67a89a4",
+ "updated": "2026-12-18"
 }

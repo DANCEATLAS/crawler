@@ -1,5 +1,5 @@
 {
-  "evaluated_on": "2026-12-17",
+  "evaluated_on": "2026-12-18",
   "profiles": {
     "atlas:aati-kalenja": {
       "gaps": {
@@ -337,7 +337,7 @@
       "region": "Kenya/Tanzania (Maasai)",
       "slug": "adumu"
     },
-    "atlas:aerial-dance": {
+    "atlas:adumu-kenya": {
       "gaps": {
         "platform": [
           "Validated voice/movement feedback and accessible controls",
@@ -345,8 +345,9 @@
           "Tested camera/split-screen delivery; AR remains an optional future adapter"
         ],
         "research": [
+          "music_structure: meter",
           "interaction: learning_units, feedback_rules, social_formats, prerequisites",
-          "Investigate: What are the specific safety certifications required for aerial dance rigging in different regions? Evidence needed: https://pt.wikipedia.org/wiki/Tecido_acrobático"
+          "Investigate: Are there specific vocal cues that signal the next dancer to enter the circle? Evidence needed: Field recordings of Eunoto ceremonies."
         ],
         "review": [
           "practitioner: current human review with evidence and scope",
@@ -361,8 +362,42 @@
           "Two musically reviewed choices with composition AND recording rights for intended uses"
         ],
         "video": [
+          "Timestamped movement and teaching evidence with observation limits",
           "Compare independent teachers/variants; preserve unique methods",
-          "Investigate: Are there standardized video demonstrations for the 'Kamikaze' drop to establish safety parameters? Evidence needed: https://it.wikipedia.org/wiki/Tessuti_aerei"
+          "Investigate: What is the exact maximum height reached by top practitioners? Evidence needed: https://artsandculture.google.com/story/adamu-the-maasai-moran-dance/6AVR3-7-O-3-Lg"
+        ]
+      },
+      "kind": "atlas",
+      "region": "Africa",
+      "slug": "adumu-kenya"
+    },
+    "atlas:aerial-dance": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "movement: footwork",
+          "music_structure: meter, rhythm_pattern",
+          "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+          "Investigate: What standard safety certifications govern aerial rigging across professional dance companies globally? Evidence needed: https://en.wikipedia.org/wiki/Aerial_dance"
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Compare independent teachers/variants; preserve unique methods"
         ]
       },
       "kind": "atlas",
@@ -467,6 +502,39 @@
       "region": "West Africa",
       "slug": "agbadza"
     },
+    "atlas:agbadza-ghana": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+          "Investigate: How do the 'historical songs' in the Hatsatsa section vary between the Ghanaian, Togolese, and Beninese Ewe communities? Evidence needed: https://fr.wikipedia.org/wiki/Agbadja"
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods",
+          "Investigate: What are the specific 'drumming language' cues used by the Sogo to signal the transition between the five movements? Evidence needed: https://en.wikipedia.org/wiki/Agbadza"
+        ]
+      },
+      "kind": "atlas",
+      "region": "Africa",
+      "slug": "agbadza-ghana"
+    },
     "atlas:agbekor": {
       "gaps": {
         "platform": [
@@ -499,6 +567,40 @@
       "kind": "atlas",
       "region": "West Africa",
       "slug": "agbekor"
+    },
+    "atlas:agbekor-ghana": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "movement: footwork, posture",
+          "interaction: feedback_rules, prerequisites",
+          "Investigate: What are the specific rhythmic patterns (drum language) for the 'calls' in the slow vs. fast sections? Evidence needed: https://en.wikipedia.org/wiki/Agbekor"
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods",
+          "Investigate: What are the specific physical movements associated with the 'call to turn'? Evidence needed: https://en.wikipedia.org/wiki/Agbekor"
+        ]
+      },
+      "kind": "atlas",
+      "region": "Africa",
+      "slug": "agbekor-ghana"
     },
     "atlas:agir-karadagi": {
       "gaps": {
@@ -1354,7 +1456,6 @@
           "Two musically reviewed choices with composition AND recording rights for intended uses"
         ],
         "video": [
-          "Timestamped movement and teaching evidence with observation limits",
           "Compare independent teachers/variants; preserve unique methods",
           "Investigate: Are there high-resolution video recordings demonstrating the complete set of Dubois' 1770 reconstructed 12 Allemande arm figures? Evidence needed: Reconstruction videos by historical dance group Révérences (Lyon, 1991)."
         ]
@@ -4731,6 +4832,38 @@
       "region": null,
       "slug": "basse-danse"
     },
+    "atlas:basse-danse-france": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "Investigate: How did regional execution of arm carriage differ between the Burgundian court style and the Italian bassadanza codified by Guglielmo Ebreo? Evidence needed: Consult iconographical treatises and full transcriptions of Guglielmo Ebreo da Pesaro's 'De pratica seu arte tripudii' and Cornazzano's treatise."
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods",
+          "Investigate: What is the exact mechanical execution of the vertical rising and falling ('alzando y bajando sus cuerpos') during the démarche and pas double? Evidence needed: Analyse high-resolution reconstructions by early dance specialists based on Antonius Arena and the Brussels manuscript."
+        ]
+      },
+      "kind": "atlas",
+      "region": "Europe",
+      "slug": "basse-danse-france"
+    },
     "atlas:baton-twirling": {
       "gaps": {
         "platform": [
@@ -5942,6 +6075,39 @@
       "region": "Caribbean",
       "slug": "biguine"
     },
+    "atlas:biguine-martinique": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+          "Investigate: What are the specific 'seven-tone scales' and rhythmic variations that distinguish biguine from early jazz? Evidence needed: https://fr.wikipedia.org/wiki/Biguine"
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods",
+          "Investigate: What are the specific footwork patterns of the 'biguine de salon' compared to the 'biguine de bal'? Evidence needed: https://fr.wikipedia.org/wiki/Biguine"
+        ]
+      },
+      "kind": "atlas",
+      "region": "Caribbean",
+      "slug": "biguine-martinique"
+    },
     "atlas:bigwala": {
       "gaps": {
         "platform": [
@@ -6885,6 +7051,41 @@
       "region": "West Africa",
       "slug": "borborbor"
     },
+    "atlas:borborbor-ghana": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "movement: footwork, posture, formation_and_space, what_to_avoid",
+          "music_structure: meter, rhythm_pattern, sound_description",
+          "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+          "Investigate: What instrumentation and rhythmic drum patterns accompany Borborbor performances? Evidence needed: Ethnomusicological transcription or recorded audio breakdown of Borborbor drumming ensembles."
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods",
+          "Investigate: What are the exact basic footwork counts, posture, and handkerchief motion patterns used in traditional Borborbor? Evidence needed: Field video analysis or practical instructional demonstration by an Ewe dance master."
+        ]
+      },
+      "kind": "atlas",
+      "region": "Africa",
+      "slug": "borborbor-ghana"
+    },
     "atlas:border-morris": {
       "gaps": {
         "platform": [
@@ -7613,6 +7814,38 @@
       "region": "Korea",
       "slug": "buchaechum"
     },
+    "atlas:buchaechum-korea": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "interaction: feedback_rules, prerequisites",
+          "Investigate: What specific jangdan rhythmic counts are used during the transition from the seated reveal to the standing tiptoe section? Evidence needed: Transcriptions of classical Kim Baek-bong dance notation or music scores."
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods"
+        ]
+      },
+      "kind": "atlas",
+      "region": "East Asia",
+      "slug": "buchaechum-korea"
+    },
     "atlas:buchimish": {
       "gaps": {
         "platform": [
@@ -7713,6 +7946,39 @@
       "kind": "atlas",
       "region": "Japan (imperial court)",
       "slug": "bugaku"
+    },
+    "atlas:bugaku-japan": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+          "Investigate: What are the specific names of the 'ancient instruction manuals' mentioned? Evidence needed: https://en.wikipedia.org/wiki/Bugaku"
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods",
+          "Investigate: What are the specific differences in footwork between Saho (Left) and Uho (Right) styles? Evidence needed: https://fr.wikipedia.org/wiki/Bugaku"
+        ]
+      },
+      "kind": "atlas",
+      "region": "East Asia",
+      "slug": "bugaku-japan"
     },
     "atlas:bugg": {
       "gaps": {
@@ -9351,6 +9617,39 @@
       "region": "Andes",
       "slug": "caporales"
     },
+    "atlas:caporales-bolivia": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+          "Investigate: What are the specific rhythmic counts for the 'macha' steps compared to the traditional male steps? Evidence needed: https://en.wikipedia.org/wiki/Caporales"
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods",
+          "Investigate: Are there specific variations in the 'zapateo' (footwork) patterns between the Paceño and Cochabambino styles? Evidence needed: https://es.wikipedia.org/wiki/Caporales"
+        ]
+      },
+      "kind": "atlas",
+      "region": "South America",
+      "slug": "caporales-bolivia"
+    },
     "atlas:carimbo": {
       "gaps": {
         "platform": [
@@ -10914,6 +11213,38 @@
       "kind": "atlas",
       "region": "South Asia",
       "slug": "chhau"
+    },
+    "atlas:chhau-dance-india": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods",
+          "Investigate: What specific visual footage exists documenting step-by-step training of uflis and topkas gaits? Evidence needed: Sangeet Natak Akademi archived instructional videos."
+        ]
+      },
+      "kind": "atlas",
+      "region": "South Asia",
+      "slug": "chhau-dance-india"
     },
     "atlas:chhayam": {
       "gaps": {
@@ -13846,6 +14177,39 @@
       "region": "Europe",
       "slug": "danish-folk-dance"
     },
+    "atlas:danmye-martinique": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "music_structure: meter",
+          "interaction: feedback_rules, prerequisites"
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods",
+          "Investigate: What specific footwork patterns distinguish the nine families of kicks (kout pié) in high-speed combat? Evidence needed: Frame-by-frame video analysis of master danmyétè demonstrations."
+        ]
+      },
+      "kind": "atlas",
+      "region": "Caribbean",
+      "slug": "danmye-martinique"
+    },
     "atlas:dansk-polka": {
       "gaps": {
         "platform": [
@@ -14478,6 +14842,40 @@
       "kind": "atlas",
       "region": "Europe",
       "slug": "daychovo-horo"
+    },
+    "atlas:dekhni-goa": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "music_structure: meter",
+          "interaction: feedback_rules, prerequisites",
+          "Investigate: What is the specific rhythmic meter (e.g., 4/4, 6/8) of the 'Western-style chorus songs' used in Dekhni? Evidence needed: https://en.wikipedia.org/wiki/Deknni"
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods",
+          "Investigate: What are the specific hand mudras used in Dekhni that distinguish it from pure Kathak or Bharatanatyam? Evidence needed: https://en.wikipedia.org/wiki/Deknni"
+        ]
+      },
+      "kind": "atlas",
+      "region": "South Asia",
+      "slug": "dekhni-goa"
     },
     "atlas:deodhani": {
       "gaps": {
@@ -15587,6 +15985,39 @@
       "region": "East Asia",
       "slug": "dragon-dance"
     },
+    "atlas:dragon-dance-china": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "music_structure: meter",
+          "interaction: feedback_rules, prerequisites",
+          "Investigate: What are the specific percussive rhythmic meters and tempos (BPM) used in traditional versus competitive dragon dance routines? Evidence needed: Transcriptions or audio analysis of regional Chinese dragon dance percussion suites."
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods"
+        ]
+      },
+      "kind": "atlas",
+      "region": "East Asia",
+      "slug": "dragon-dance-china"
+    },
     "atlas:drui": {
       "gaps": {
         "platform": [
@@ -16138,6 +16569,38 @@
       "region": "East Asia",
       "slug": "eisa-dance"
     },
+    "atlas:eisa-okinawa": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "interaction: feedback_rules, social_formats, prerequisites"
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods",
+          "Investigate: What are the exact step-and-strike counts for traditional Paarankuu Eisa vs Taiko Eisa? Evidence needed: Video analysis of traditional Uruma Paarankuu Eisa and Okinawa City Taiko Eisa performances."
+        ]
+      },
+      "kind": "atlas",
+      "region": "East Asia",
+      "slug": "eisa-okinawa"
+    },
     "atlas:ekikibi": {
       "gaps": {
         "platform": [
@@ -16600,6 +17063,39 @@
       "kind": "atlas",
       "region": "East Africa",
       "slug": "eskista"
+    },
+    "atlas:estampie-france": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+          "Investigate: Are there specific iconographic patterns in 13th-century miniatures that correlate with the 'ouvert' and 'clos' musical structures? Evidence needed: https://es.wikipedia.org/wiki/Estampie"
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods",
+          "Investigate: How do modern early music ensembles interpret the 'lively triple meter' in terms of physical tempo for dancers? Evidence needed: https://en.wikipedia.org/wiki/Estampie"
+        ]
+      },
+      "kind": "atlas",
+      "region": "Europe",
+      "slug": "estampie-france"
     },
     "atlas:estonian-folk-dance": {
       "gaps": {
@@ -17740,9 +18236,7 @@
         "rights": [
           "Two musically reviewed choices with composition AND recording rights for intended uses"
         ],
-        "video": [
-          "Compare independent teachers/variants; preserve unique methods"
-        ]
+        "video": []
       },
       "kind": "atlas",
       "region": "Europe",
@@ -18673,6 +19167,38 @@
       "region": "Korea",
       "slug": "ganggangsullae"
     },
+    "atlas:ganggangsullae-korea": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "interaction: feedback_rules, social_formats, prerequisites"
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods",
+          "Investigate: What are the precise spatial coordination details for performing the 'stomping roof tile' (giwa balbgi) vignette safely? Evidence needed: Instructional video demonstration from the South Korean Cultural Heritage Administration."
+        ]
+      },
+      "kind": "atlas",
+      "region": "East Asia",
+      "slug": "ganggangsullae-korea"
+    },
     "atlas:gangsta-walking": {
       "gaps": {
         "platform": [
@@ -19166,6 +19692,40 @@
       "kind": "atlas",
       "region": "Europe",
       "slug": "gay-gordons"
+    },
+    "atlas:gelede-benin": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "movement: what_to_avoid",
+          "music_structure: meter",
+          "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+          "Investigate: What are the specific footwork patterns used by the Arugi? Evidence needed: Ethnographic video documentation of Gelede performances."
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods"
+        ]
+      },
+      "kind": "atlas",
+      "region": "Africa",
+      "slug": "gelede-benin"
     },
     "atlas:gendang-beleq": {
       "gaps": {
@@ -19686,6 +20246,39 @@
       "kind": "atlas",
       "region": "North Africa",
       "slug": "gnawa"
+    },
+    "atlas:gnawa-morocco": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "movement: posture",
+          "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+          "Investigate: What are the specific, non-sacred footwork patterns that can be taught to beginners? Evidence needed: Ethnographic studies on Gnawa dance technique."
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods"
+        ]
+      },
+      "kind": "atlas",
+      "region": "Africa",
+      "slug": "gnawa-morocco"
     },
     "atlas:go-go-dancing": {
       "gaps": {
@@ -20995,10 +21588,8 @@
           "Tested camera/split-screen delivery; AR remains an optional future adapter"
         ],
         "research": [
-          "Cited identity, community/variant and living-status evidence",
-          "movement: footwork, posture, formation_and_space, what_to_avoid",
-          "music_structure: meter, rhythm_pattern, sound_description",
-          "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+          "movement: posture, what_to_avoid",
+          "Investigate: What are the exact traditional metronome markings or tempo ranges across the seven canonical rhythms (léwôz, kaladja, toumblak, padjanbèl, graj, woulé, mendé)? Evidence needed: Field musicology measurements from swaré léwôz audio recordings or Jean-Fred Castry's theoretical treatises."
         ],
         "review": [
           "practitioner: current human review with evidence and scope",
@@ -21014,7 +21605,8 @@
         ],
         "video": [
           "Timestamped movement and teaching evidence with observation limits",
-          "Compare independent teachers/variants; preserve unique methods"
+          "Compare independent teachers/variants; preserve unique methods",
+          "Investigate: What specific movement vocabulary characterizes the Techni'ka method documented by Léna Blou for teaching traditional Gwoka steps? Evidence needed: Review of Léna Blou's published research 'Techni' ka' (Editions Jasor, 2005)."
         ]
       },
       "kind": "atlas",
@@ -22866,9 +23458,10 @@
           "Tested camera/split-screen delivery; AR remains an optional future adapter"
         ],
         "research": [
-          "movement: footwork, posture, formation_and_space, what_to_avoid",
-          "music_structure: meter, rhythm_pattern, sound_description",
-          "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+          "movement: formation_and_space, what_to_avoid",
+          "music_structure: meter, rhythm_pattern",
+          "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+          "Investigate: Are there specific historical figures who were pivotal in the development of hula ʻauana as distinct from kahiko? Evidence needed: Biographical records of 19th-century Hawaiian dancers."
         ],
         "review": [
           "practitioner: current human review with evidence and scope",
@@ -24219,7 +24812,8 @@
         "research": [
           "movement: footwork, posture, formation_and_space, what_to_avoid",
           "music_structure: meter, rhythm_pattern, sound_description",
-          "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+          "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+          "Investigate: What are the specific technical differences between 'ballroom' and 'campstyle' Jamaican quadrille? Evidence needed: Ethnographic studies or dance manuals focusing on Jamaican folk traditions."
         ],
         "review": [
           "practitioner: current human review with evidence and scope",
@@ -26149,6 +26743,39 @@
       "region": "Kalimantan (Kenyah Dayak)",
       "slug": "kancet-papatai"
     },
+    "atlas:kancet-papatai-kalimantan": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "music_structure: meter",
+          "Investigate: What specific meter and tempo ranges are used by sapeh players when performing accompaniment for Sak Paku songs during Kancet Papatai? Evidence needed: Ethnomusicological recordings and transcription of sapeh lute performances for war dances."
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods",
+          "Investigate: What exact footwork patterns and step names characterize the nimble combat movements during Kancet Papatai performances? Evidence needed: Video analysis and documentary field recordings of traditional Dayak Kenyah dancers in East Kalimantan."
+        ]
+      },
+      "kind": "atlas",
+      "region": "Southeast Asia",
+      "slug": "kancet-papatai-kalimantan"
+    },
     "atlas:kandeka": {
       "gaps": {
         "platform": [
@@ -26157,10 +26784,8 @@
           "Tested camera/split-screen delivery; AR remains an optional future adapter"
         ],
         "research": [
-          "Cited identity, community/variant and living-status evidence",
-          "movement: footwork, posture, formation_and_space, what_to_avoid",
-          "music_structure: meter, rhythm_pattern, sound_description",
-          "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+          "interaction: feedback_rules, prerequisites",
+          "Investigate: Is kandeka currently practiced as a living martial tradition in the Kunene region of Angola today? Evidence needed: Fieldwork documentation or contemporary ethnographic surveys from southern Angola."
         ],
         "review": [
           "practitioner: current human review with evidence and scope",
@@ -28545,6 +29170,40 @@
       "region": "South Asia",
       "slug": "kolattam-ap"
     },
+    "atlas:kolattam-india": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "movement: footwork, posture, what_to_avoid",
+          "music_structure: meter",
+          "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+          "Investigate: What are the specific footwork patterns associated with the circular movement in Kolattam? Evidence needed: Ethnographic documentation of South Indian folk dance steps."
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods"
+        ]
+      },
+      "kind": "atlas",
+      "region": "South Asia",
+      "slug": "kolattam-india"
+    },
     "atlas:kolbasti": {
       "gaps": {
         "platform": [
@@ -28672,6 +29331,38 @@
       "kind": "atlas",
       "region": "Europe",
       "slug": "kolo-dance"
+    },
+    "atlas:kolomyika-ukraine": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "interaction: feedback_rules, prerequisites"
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods",
+          "Investigate: What are the precise footwork mechanics and names of the fundamental step motifs performed in traditional Hutsul village kolomyikas versus stage choreographies? Evidence needed: Labanotation transcriptions from Andriy Nahachewsky's doctoral thesis (1991)."
+        ]
+      },
+      "kind": "atlas",
+      "region": "Europe",
+      "slug": "kolomyika-ukraine"
     },
     "atlas:kompa": {
       "gaps": {
@@ -29446,6 +30137,40 @@
       "region": "South Asia",
       "slug": "kummattikali"
     },
+    "atlas:kummi-tamil-nadu": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "movement: footwork, posture, what_to_avoid",
+          "music_structure: meter",
+          "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+          "Investigate: What are the specific regional variations in the 'harvesting' movements mentioned? Evidence needed: Ethnographic studies of Tamil folk dance."
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods"
+        ]
+      },
+      "kind": "atlas",
+      "region": "South Asia",
+      "slug": "kummi-tamil-nadu"
+    },
     "atlas:kuratsa": {
       "gaps": {
         "platform": [
@@ -29579,6 +30304,39 @@
       "kind": "atlas",
       "region": "Central Asia",
       "slug": "kushtdepdi"
+    },
+    "atlas:kushtdepdi-turkmenistan": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "music_structure: meter",
+          "interaction: feedback_rules, prerequisites"
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods",
+          "Investigate: What is the precise tempo range (BPM) and dynamic acceleration during the circle dance step? Evidence needed: Analysis of video recordings from UNESCO field expeditions or Balkan Province performances."
+        ]
+      },
+      "kind": "atlas",
+      "region": "Central Asia",
+      "slug": "kushtdepdi-turkmenistan"
     },
     "atlas:kuthiyottam": {
       "gaps": {
@@ -30470,6 +31228,38 @@
       "region": "South Asia",
       "slug": "lavani"
     },
+    "atlas:lazgi-uzbekistan": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods",
+          "Investigate: What are the exact regional movement variations between Khiva lazgi and Surnay lazgi in performance practice? Evidence needed: Video documentation of traditional regional performers in Khorezm."
+        ]
+      },
+      "kind": "atlas",
+      "region": "Central Asia",
+      "slug": "lazgi-uzbekistan"
+    },
     "atlas:lean-back": {
       "gaps": {
         "platform": [
@@ -30842,10 +31632,9 @@
           "Tested camera/split-screen delivery; AR remains an optional future adapter"
         ],
         "research": [
-          "Cited identity, community/variant and living-status evidence",
-          "movement: footwork, posture, formation_and_space, what_to_avoid",
-          "music_structure: meter, rhythm_pattern, sound_description",
-          "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+          "movement: footwork, posture, what_to_avoid",
+          "interaction: learning_units, feedback_rules, prerequisites",
+          "Investigate: What specific bodily cues and footwork variations indicate the 'repriz' to the makè drummer? Evidence needed: Field documentation or technical dance treatises analyzing dancer-drummer communication in swaré léwoz (such as Léna Blou's Techni'ka)."
         ],
         "review": [
           "practitioner: current human review with evidence and scope",
@@ -34265,6 +35054,38 @@
       "region": "Africa",
       "slug": "mdundiko"
     },
+    "atlas:meetuupaki-tonga": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "interaction: feedback_rules, prerequisites",
+          "Investigate: What specific physical dimensions and weight are standard for contemporary paki paddles used in me'etu'upaki? Evidence needed: Field research or ethnographic documentation from Tongan cultural institutes."
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods"
+        ]
+      },
+      "kind": "atlas",
+      "region": "Oceania",
+      "slug": "meetuupaki-tonga"
+    },
     "atlas:mek-mulung": {
       "gaps": {
         "platform": [
@@ -36109,6 +36930,74 @@
       "region": "Southern Africa",
       "slug": "muchongoyo-dance"
     },
+    "atlas:muchongoyo-zimbabwe": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "movement: posture",
+          "music_structure: meter, rhythm_pattern",
+          "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+          "Investigate: What are the specific rhythmic patterns and drum beats used in Muchongoyo? Evidence needed: Ethnomusicological field recordings or instructional manuals."
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods"
+        ]
+      },
+      "kind": "atlas",
+      "region": "Africa",
+      "slug": "muchongoyo-zimbabwe"
+    },
+    "atlas:mudiyettu-india": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "movement: footwork, posture",
+          "music_structure: meter",
+          "interaction: learning_units, feedback_rules, prerequisites"
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review",
+          "Investigate: What permissions and sacred boundaries are established by the Marar and Kuruppu custodial lineages regarding interactive education and public dissemination of ritual elements? Evidence needed: Interviews and ritual protocols from custodial bodies such as Sree Bhadra Mudiyettu Sangham and Kunjan Marar Mudiyettu Kalakendra."
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods"
+        ]
+      },
+      "kind": "atlas",
+      "region": "South Asia",
+      "slug": "mudiyettu-india"
+    },
     "atlas:mugo": {
       "gaps": {
         "platform": [
@@ -36312,6 +37201,39 @@
       "kind": "atlas",
       "region": "South America",
       "slug": "muliza"
+    },
+    "atlas:muneira": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+          "Investigate: What are the specific choreographic differences between the Muiñeira de Chantada, Muiñeira de Lugo, and Asturian variants? Evidence needed: Ethnochoreological documentation analyzing step notation across specific Galician and Asturian municipalities."
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods",
+          "Investigate: What arm and upper-body gestures are traditionally held during the execution of puntos and paseos in regional muiñeira styles? Evidence needed: Instructional video recordings or choreographic archives from Galician folklore federations illustrating arm placements during puntos."
+        ]
+      },
+      "kind": "atlas",
+      "region": "Europe",
+      "slug": "muneira"
     },
     "atlas:murga": {
       "gaps": {
@@ -37290,10 +38212,10 @@
           "Tested camera/split-screen delivery; AR remains an optional future adapter"
         ],
         "research": [
-          "Cited identity, community/variant and living-status evidence",
-          "movement: footwork, posture, formation_and_space, what_to_avoid",
-          "music_structure: meter, rhythm_pattern, sound_description",
-          "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+          "movement: footwork, posture, formation_and_space",
+          "music_structure: meter, rhythm_pattern",
+          "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+          "Investigate: What are the specific names of the drums or instruments used in a traditional Niiko performance? Evidence needed: https://en.wikipedia.org/wiki/Niiko"
         ],
         "review": [
           "practitioner: current human review with evidence and scope",
@@ -37309,7 +38231,8 @@
         ],
         "video": [
           "Timestamped movement and teaching evidence with observation limits",
-          "Compare independent teachers/variants; preserve unique methods"
+          "Compare independent teachers/variants; preserve unique methods",
+          "Investigate: What are the specific footwork patterns that accompany the hip movements in Niiko? Evidence needed: https://en.wikipedia.org/wiki/Niiko"
         ]
       },
       "kind": "atlas",
@@ -37517,6 +38440,40 @@
       "kind": "atlas",
       "region": "Meghalaya (Khasi)",
       "slug": "nongkrem"
+    },
+    "atlas:nora-thailand": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "movement: footwork",
+          "music_structure: meter",
+          "interaction: learning_units, feedback_rules, prerequisites"
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods",
+          "Investigate: What are the specific footwork counts and weight shifts used during the narrative sections? Evidence needed: https://fr.wikipedia.org/wiki/Nora_(danse)"
+        ]
+      },
+      "kind": "atlas",
+      "region": "Southeast Asia",
+      "slug": "nora-thailand"
     },
     "atlas:nos-lowen": {
       "gaps": {
@@ -38451,6 +39408,40 @@
       "region": "South Asia",
       "slug": "ottan-thullal"
     },
+    "atlas:otuhaka-tonga": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "music_structure: meter",
+          "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+          "Investigate: What are the specific rhythmic patterns (meter) used by the tafua players? Evidence needed: https://en.wikipedia.org/wiki/%CA%BBotuhaka"
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods",
+          "Investigate: Are there archival recordings of the Lapaha version of the 'otuhaka to verify the specific 'prescribed' arm movements? Evidence needed: https://en.wikipedia.org/wiki/%CA%BBotuhaka"
+        ]
+      },
+      "kind": "atlas",
+      "region": "Oceania",
+      "slug": "otuhaka-tonga"
+    },
     "atlas:ougri": {
       "gaps": {
         "platform": [
@@ -38873,7 +39864,6 @@
           "Two musically reviewed choices with composition AND recording rights for intended uses"
         ],
         "video": [
-          "Timestamped movement and teaching evidence with observation limits",
           "Compare independent teachers/variants; preserve unique methods",
           "Investigate: What are the specific 'sprightly figures' mentioned in the text? Evidence needed: https://en.wikipedia.org/wiki/Pandanggo"
         ]
@@ -39563,6 +40553,39 @@
       "region": "Europe",
       "slug": "passamezzo"
     },
+    "atlas:passepied-france": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "movement: posture, what_to_avoid",
+          "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+          "Investigate: What are the specific, standardized steps for the modern Breton fest-noz version of the passepied? Evidence needed: Ethnographic dance manuals from Brittany."
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods"
+        ]
+      },
+      "kind": "atlas",
+      "region": "Europe",
+      "slug": "passepied-france"
+    },
     "atlas:passinho-do-jamal": {
       "gaps": {
         "platform": [
@@ -39776,7 +40799,6 @@
           "Two musically reviewed choices with composition AND recording rights for intended uses"
         ],
         "video": [
-          "Timestamped movement and teaching evidence with observation limits",
           "Compare independent teachers/variants; preserve unique methods",
           "Investigate: What are the specific rhythmic counts for the elephant-foot drum during the 'drinking water' sequence? Evidence needed: https://en.wikipedia.org/wiki/Peacock_dance"
         ]
@@ -42923,7 +43945,6 @@
           "Two musically reviewed choices with composition AND recording rights for intended uses"
         ],
         "video": [
-          "Timestamped movement and teaching evidence with observation limits",
           "Compare independent teachers/variants; preserve unique methods",
           "Investigate: What exact arm positions and hand grips are standard during the 'Reel of Three' travelling figure in Scottish Country Dancing? Evidence needed: Video analysis of Royal Scottish Country Dance Society instructional manuals or video demonstrations."
         ]
@@ -43981,6 +45002,40 @@
       "region": "West Africa",
       "slug": "sabar"
     },
+    "atlas:sabar-senegal": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "movement: footwork, posture, what_to_avoid",
+          "music_structure: meter",
+          "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+          "Investigate: What are the specific, named footwork patterns used in traditional Sabar dance? Evidence needed: Ethnographic dance manuals or instructional video series."
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods"
+        ]
+      },
+      "kind": "atlas",
+      "region": "Africa",
+      "slug": "sabar-senegal"
+    },
     "atlas:sadi-moma": {
       "gaps": {
         "platform": [
@@ -44409,6 +45464,38 @@
       "region": "Aceh (Gayo)",
       "slug": "saman"
     },
+    "atlas:saman-aceh-indonesia": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "interaction: feedback_rules, prerequisites"
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods",
+          "Investigate: What are the precise micro-timing breakdowns of the accelerating body percussion sequences performed by Gayo master dancers? Evidence needed: Multi-angle high-frame-rate video footage of traditional Gayo Saman masters in Gayo Lues."
+        ]
+      },
+      "kind": "atlas",
+      "region": "Southeast Asia",
+      "slug": "saman-aceh-indonesia"
+    },
     "atlas:samba": {
       "gaps": {
         "platform": [
@@ -44522,7 +45609,6 @@
           "Two musically reviewed choices with composition AND recording rights for intended uses"
         ],
         "video": [
-          "Timestamped movement and teaching evidence with observation limits",
           "Compare independent teachers/variants; preserve unique methods",
           "Investigate: What are the specific hand-clapping patterns for Samba Chula vs. Samba Corrido? Evidence needed: https://pt.wikipedia.org/wiki/Samba_de_roda"
         ]
@@ -45269,6 +46355,38 @@
       "region": "South Asia",
       "slug": "sattriya"
     },
+    "atlas:sattriya-india": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "Investigate: What are the exact pedagogical execution parameters, breath coordination, and movement transitions for each of the 64 individual Mati Akharas? Evidence needed: Review instructional manuals and curricula published by the Sangeet Natak Akademi Sattriya Kendra or authoritative Sattra gurus."
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods",
+          "Investigate: How do monastic sattra lineages (e.g., Uttar Kamalabari Sattra vs. Natun Kamalabari Sattra) differ in footwork angles and khol rhythmic cadences? Evidence needed: Multi-angle archival video captures of recognized sattra masters executing pure nritta suites."
+        ]
+      },
+      "kind": "atlas",
+      "region": "South Asia",
+      "slug": "sattriya-india"
+    },
     "atlas:saya": {
       "gaps": {
         "platform": [
@@ -45424,7 +46542,6 @@
           "Two musically reviewed choices with composition AND recording rights for intended uses"
         ],
         "video": [
-          "Timestamped movement and teaching evidence with observation limits",
           "Compare independent teachers/variants; preserve unique methods"
         ]
       },
@@ -46020,10 +47137,8 @@
           "Tested camera/split-screen delivery; AR remains an optional future adapter"
         ],
         "research": [
-          "Cited identity, community/variant and living-status evidence",
-          "movement: footwork, posture, formation_and_space, what_to_avoid",
-          "music_structure: meter, rhythm_pattern, sound_description",
-          "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+          "movement: what_to_avoid",
+          "music_structure: meter"
         ],
         "review": [
           "practitioner: current human review with evidence and scope",
@@ -46035,11 +47150,13 @@
           "Declare languages, audiences, session modes and territories covered by review"
         ],
         "rights": [
-          "Two musically reviewed choices with composition AND recording rights for intended uses"
+          "Two musically reviewed choices with composition AND recording rights for intended uses",
+          "Investigate: What communal permissions or kgotla protocols govern public demonstration and instruction of Setapa outside Kanye village? Evidence needed: Interviews with Bangwaketse community leadership, tribal authorities in Kanye, and Botswana Department of Arts and Culture guidelines."
         ],
         "video": [
           "Timestamped movement and teaching evidence with observation limits",
-          "Compare independent teachers/variants; preserve unique methods"
+          "Compare independent teachers/variants; preserve unique methods",
+          "Investigate: What are the exact rhythmic counts, step subdivisions, and posture angles used in Setapa sa dipitse versus Setapa sa go goga maoto? Evidence needed: Field video recordings and choreographic transcriptions of Bangwaketse troupes in Kanye performing all three variants."
         ]
       },
       "kind": "atlas",
@@ -48615,7 +49732,6 @@
           "Two musically reviewed choices with composition AND recording rights for intended uses"
         ],
         "video": [
-          "Compare independent teachers/variants; preserve unique methods",
           "Investigate: What exact foot placement and knee flexion distinguish the strathspey travelling step from the skip-change step? Evidence needed: Instructional video demonstration from accredited Royal Scottish Country Dance Society (RSCDS) tutors."
         ]
       },
@@ -49486,6 +50602,39 @@
       "region": "Korea",
       "slug": "talchum"
     },
+    "atlas:talchum-korea": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+          "Investigate: What are the specific 'jangdan' rhythmic patterns used for the Malttugi versus the Yangban characters? Evidence needed: https://en.wikipedia.org/wiki/Talchum"
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods",
+          "Investigate: Are there specific restricted rituals within the 'Jin-Ogwi' rite that should not be filmed for public instruction? Evidence needed: https://en.wikipedia.org/wiki/Talchum"
+        ]
+      },
+      "kind": "atlas",
+      "region": "East Asia",
+      "slug": "talchum-korea"
+    },
     "atlas:tambor-dance": {
       "gaps": {
         "platform": [
@@ -49553,6 +50702,37 @@
       "kind": "atlas",
       "region": "South America",
       "slug": "tambor-de-crioula"
+    },
+    "atlas:tamborito-panama": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "Investigate: What are the exact numerical tempo ranges (BPM) across regional Panamanian variants of Tamborito? Evidence needed: Ethnomusicological field recordings or formal sheet music analyses specifying exact metronome markings for Panamanian Tamborito variants."
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods"
+        ]
+      },
+      "kind": "atlas",
+      "region": "Central America",
+      "slug": "tamborito-panama"
     },
     "atlas:tambourin": {
       "gaps": {
@@ -50172,6 +51352,38 @@
       "region": "Europe",
       "slug": "tarantella"
     },
+    "atlas:tarantella-italy": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "interaction: feedback_rules, social_formats, prerequisites"
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods",
+          "Investigate: How do hand gestures and tambourine-holding techniques differ between Campanian tammurriata and Salento pizzica dancers in live performances? Evidence needed: Ethnochoreological video archives from southern Italian regional festivals."
+        ]
+      },
+      "kind": "atlas",
+      "region": "Europe",
+      "slug": "tarantella-italy"
+    },
     "atlas:taranto-flamenco-spain": {
       "gaps": {
         "platform": [
@@ -50373,6 +51585,39 @@
       "region": "Samoa",
       "slug": "taualuga"
     },
+    "atlas:tauolunga-tonga": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "music_structure: meter, rhythm_pattern",
+          "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+          "Investigate: What are the specific rhythmic patterns used in the tuʻulafale handclapping? Evidence needed: Musicological studies of Tongan hiva kakala."
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods"
+        ]
+      },
+      "kind": "atlas",
+      "region": "Oceania",
+      "slug": "tauolunga-tonga"
+    },
     "atlas:tautoga": {
       "gaps": {
         "platform": [
@@ -50439,6 +51684,39 @@
       "kind": "atlas",
       "region": "Kiribati",
       "slug": "te-buki"
+    },
+    "atlas:te-buki-kiribati": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "music_structure: meter",
+          "interaction: feedback_rules, prerequisites"
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods",
+          "Investigate: What is the exact cadence and footwork pattern accompanying the hip movements in Te Buki? Evidence needed: Video documentation or field recordings of authentic Te Buki performances in Butaritari or Makin."
+        ]
+      },
+      "kind": "atlas",
+      "region": "Oceania",
+      "slug": "te-buki-kiribati"
     },
     "atlas:te-kaimatoa": {
       "gaps": {
@@ -51029,6 +52307,41 @@
       "region": "South Asia",
       "slug": "theeyaattam"
     },
+    "atlas:therukoothu": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "movement: posture",
+          "music_structure: meter, rhythm_pattern",
+          "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+          "Investigate: What are the specific names and meanings of the face paint patterns used for different characters? Evidence needed: https://en.wikipedia.org/wiki/Koothu"
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods",
+          "Investigate: What are the specific rhythmic counts for the basic footwork in Kattaikkuttu? Evidence needed: https://en.wikipedia.org/wiki/Koothu"
+        ]
+      },
+      "kind": "atlas",
+      "region": "South Asia",
+      "slug": "therukoothu"
+    },
     "atlas:theyyam": {
       "gaps": {
         "platform": [
@@ -51062,6 +52375,38 @@
       "kind": "atlas",
       "region": "Kerala (North Malabar)",
       "slug": "theyyam"
+    },
+    "atlas:theyyam-india": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review",
+          "Investigate: Are non-hereditary community members permitted to study or demonstrate basic Theyyam footwork (Kalaasams) in an educational context? Evidence needed: Ethno-choreographic documentation from Kerala Kalamandalam or folklore research centers."
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods"
+        ]
+      },
+      "kind": "atlas",
+      "region": "South Asia",
+      "slug": "theyyam-india"
     },
     "atlas:theyyannam": {
       "gaps": {
@@ -54150,6 +55495,38 @@
       "region": "Africa",
       "slug": "volkspele"
     },
+    "atlas:volta-dance": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "interaction: feedback_rules"
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods",
+          "Investigate: What is the exact physical mechanics of the leader's thigh placement during the lift turn in historic reconstructions? Evidence needed: Video recording of specialized Renaissance dance historical reconstruction ensembles."
+        ]
+      },
+      "kind": "atlas",
+      "region": "Europe",
+      "slug": "volta-dance"
+    },
     "atlas:vranjanka": {
       "gaps": {
         "platform": [
@@ -54503,6 +55880,40 @@
       "kind": "atlas",
       "region": "North America",
       "slug": "watusi"
+    },
+    "atlas:wayang-wong": {
+      "gaps": {
+        "platform": [
+          "Validated voice/movement feedback and accessible controls",
+          "Human BDF consent/matching, moderation and measured session synchronization",
+          "Tested camera/split-screen delivery; AR remains an optional future adapter"
+        ],
+        "research": [
+          "movement: footwork, posture, formation_and_space, what_to_avoid",
+          "music_structure: meter, rhythm_pattern",
+          "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+          "Investigate: What are the specific pedagogical steps for teaching the 'Alus' or 'Gagah' movement styles to beginners? Evidence needed: Instructional manuals or dance conservatory curriculum documents."
+        ],
+        "review": [
+          "practitioner: current human review with evidence and scope",
+          "teaching: current human review with evidence and scope",
+          "learner_outcomes: current human review with evidence and scope",
+          "language: current human review with evidence and scope",
+          "rights: current human review with evidence and scope",
+          "social_accessibility: current human review with evidence and scope",
+          "Declare languages, audiences, session modes and territories covered by review"
+        ],
+        "rights": [
+          "Two musically reviewed choices with composition AND recording rights for intended uses"
+        ],
+        "video": [
+          "Timestamped movement and teaching evidence with observation limits",
+          "Compare independent teachers/variants; preserve unique methods"
+        ]
+      },
+      "kind": "atlas",
+      "region": "Southeast Asia",
+      "slug": "wayang-wong"
     },
     "atlas:weapon-dance": {
       "gaps": {

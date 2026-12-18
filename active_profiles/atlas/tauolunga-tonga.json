@@ -1,0 +1,156 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "complex head-eye coordination",
+          "prolonged standing in bent-knee position"
+        ],
+        "counts": "Simplified 4-count rhythm.",
+        "duration_minutes": "2-3 minutes.",
+        "game_version": "A 'follow the leader' game focusing on mimicking the hand and head movements."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "deep knee bends",
+          "large steps",
+          "balance-intensive movements"
+        ],
+        "counts": "Simplified to match the rhythm of the handclaps.",
+        "seated_version": "Perform hand and wrist gestures while seated, focusing on the teki and kalo head movements.",
+        "standing_version": "Perform with support for balance, omitting the taulalo knee bend.",
+        "tempo_and_range": "Reduced tempo to ensure comfort."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Rotational movements of hands and wrists; gestures interpret song lyrics.",
+      "difficulty": "beginner",
+      "footwork": "Small steps or turns; legs are generally still.",
+      "formation_and_space": "Solo or small group.",
+      "hips_and_torso": "No hip shaking; torso remains upright.",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "Upright, knees together and bent (taulalo).",
+      "signature_moves": [
+        {
+          "description": "A single-beat nod of the head.",
+          "name": "Teki"
+        },
+        {
+          "description": "A two-beat nod of the head.",
+          "name": "Kalo"
+        },
+        {
+          "description": "Standing position with knees together and bent.",
+          "name": "Taulalo"
+        }
+      ],
+      "tempo_feel": "Graceful and soft.",
+      "what_to_avoid": "Shaking the hips, glancing away from the audience (unless following hands), large steps."
+    },
+    "music_profile": {
+      "instruments": [
+        "handclaps"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "graceful",
+        "soft"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [
+        {
+          "artist": "Queen Sālote",
+          "title": "Manu ʻo Palataisi"
+        }
+      ],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "The music is characterized by the hiva kakala, a sweet song style, accompanied by the rhythmic handclapping of the tuʻulafale.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "hiva kakala (sweet song)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Stand with knees together and bent (taulalo).",
+        "Perform rotational wrist and hand movements (haka).",
+        "Execute a single-beat head nod (teki).",
+        "Execute a two-beat head nod (kalo)."
+      ],
+      "formation": "Solo or small group of up to 10.",
+      "level_notes": "Focus on upper body control and maintaining a smile.",
+      "rhythm": "Rhythmic handclapping (tuʻulafale)."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "807c4763ff6dd375836218d84f4a9471eec72948d0b3ed47ca4a63b4aeb47673",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic patterns used in the tuʻulafale handclapping? Evidence needed: Musicological studies of Tongan hiva kakala."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:tauolunga-tonga",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Tauolunga",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "a88c75adbbb25eae",
+      "next_evidence": "Musicological studies of Tongan hiva kakala.",
+      "question": "What are the specific rhythmic patterns used in the tuʻulafale handclapping?",
+      "source": "https://en.wikipedia.org/wiki/Tau%CA%BBolunga",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate musical accompaniment for learners."
+    }
+  ],
+  "research_file": "research_results/tauolunga-tonga.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "tauolunga-tonga",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tau%CA%BBolunga",
+    "https://www.wikidata.org/wiki/Q7688592"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

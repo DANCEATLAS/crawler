@@ -1,5 +1,5 @@
 # QC review queue
-_Generated 2026-12-17T19:43:39Z_
+_Generated 2026-12-18T19:25:32Z_
 
 | slug | gate | score | reasons | duplicate of |
 |---|---|---|---|---|
@@ -82,6 +82,7 @@ _Generated 2026-12-17T19:43:39Z_
 | bommalattam | reject | 9.7 | judge_score=9.7, not_a_dance, sacred |  |
 | chaupai-poetry | reject | 9.7 | profile_long_len, judge_score=9.7, not_a_dance, sacred |  |
 | royal-ballet-of-cambodia | reject | 9.7 | judge_score=9.7, not_a_dance, sacred |  |
+| taarab-tanzania | reject | 9.7 | judge_score=9.7, not_a_dance |  |
 | right-and-left-grand | reject | 9.65 | insight_concrete, sacred_handled, judge_score=9.65, doubts=1, not_a_dance, sacred |  |
 | grapevine | reject | 9.6 | country, sections_filled, judge_score=9.6, not_a_dance |  |
 | coaster-step | reject | 9.6 | insight_concrete, banned_phrasing, judge_score=9.6, not_a_dance |  |
@@ -302,7 +303,6 @@ _Generated 2026-12-17T19:43:39Z_
 | rusyns | reject | 8.65 | judge_score=8.65, not_a_dance, sacred |  |
 | sabaragamuwa-province-sri-lanka | reject | 8.65 | profile_long_len, sections_filled, judge_score=8.65, not_a_dance |  |
 | scotland | reject | 8.65 | profile_long_len, sections_filled, judge_score=8.65, not_a_dance |  |
-| sophisticated-swing | reject | 8.65 | judge_score=8.65, not_a_dance |  |
 
 ## Audit: possible duplicates kept live, need a human (1)
 

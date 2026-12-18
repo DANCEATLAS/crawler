@@ -1,8 +1,8 @@
 # Guerewol — episode pack
 
-*Status: withheld-chapters · built 2026-12-17 · judge 8.85 · 5/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-18 · judge 8.85 · 5/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** Documentary-focused ethnomusicologist emphasizing nomadic herder history, desert survival, and cultural traditions.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Saharan Beauty Pageant Where Women Judge Men
 NARRATION: This is Guerewol. Traditional to present.
-ON SCREEN: Hero video, first 10 seconds (XkrR2jy-9WU)
+ON SCREEN: Hero video, first 10 seconds (rnGSeUxQUeE)
 ON SCREEN: Title card: Guerewol · Niger · Traditional to present
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: Dancers perform lined up shoulder-to-shoulder, interlinking arms or s
 NARRATION: In the ruume, participants dance counter-clockwise in a circle while clapping and singing.
 NARRATION: During the yaake and geerewol, dancers maintain a slow, stomping rhythm, continuously swaying and rising onto their toes.
 NARRATION: Watch for Eye roll and tooth display, Toe-rise sway.
-ON SCREEN: Hero video full screen, 30–45 s (XkrR2jy-9WU)
+ON SCREEN: Hero video full screen, 30–45 s (rnGSeUxQUeE)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Straight line standing shoulder-to-shoulder facing female judges, or counter-clockwise circular movement.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -103,7 +103,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'XkrR2jy-9WU', 'checked_by_vision_model': False, 'title': None}
+Hero video: {'youtube_id': 'rnGSeUxQUeE', 'checked_by_vision_model': True, 'title': 'Guerewol Festival - Niger - September 2017'}
 Images: 2 licensed — Dan Lundberg / Wikimedia Commons / CC BY-SA 2.0 (CC BY-SA 2.0); Dan Lundberg / Wikimedia Commons / CC BY-SA 2.0 (CC BY-SA 2.0)
 Footage: MISSING
 Motifs: Intricate yellow and red facial cosmetics contrasting with dark skin., Tall white turban headwear adorned with white ostrich feathers., Lines of men rising on their toes under the Saharan sun., Kneeling female judges signaling selection with a slow arm sweep.
@@ -113,9 +113,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 95 tutorial(s) of the ritual-sacred family studied · videos studied: 95
+Source: 96 tutorial(s) of the ritual-sacred family studied · videos studied: 96
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; deong-ttakki-deongtta-eolssu; satu dua tiga empat; uno dos; one two three; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; dhalangu thakadhi thakatha thikithathom; thakka dhimmi thakka jonnu; keep those shoulders down
+Cues: 1-2-3; 1-2-3-4; uno dos; deong-ttakki-deongtta-eolssu; one two three; satu dua tiga empat; patia; lua pati; le manu; turn to your right side; you have to smile; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2
 
 Sources (6): https://en.wikipedia.org/wiki/Gu%C3%A9rewol; https://www.wikidata.org/wiki/Q1438621; https://es.wikipedia.org/wiki/Guerewol; https://fr.wikipedia.org/wiki/Guéréwol; https://pt.wikipedia.org/wiki/Guérewol; https://de.wikipedia.org/wiki/Guérewol

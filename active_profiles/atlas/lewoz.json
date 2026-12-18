@@ -1,13 +1,78 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Participants gather in a circle called the lawonn surrounding the musicians, where a lead singer directs call-and-response singing with the audience while individual dancers step into the open center to engage the makè drum.",
+          "source": "https://fr.wikipedia.org/wiki/Gwoka"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Circular formation (lawonn) enclosing a central open area where dancers enter individually to face the musicians.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Solo dancer in dialogue with the makè drummer.",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "Deliberate two-beat martial pulse with improvisational syncopation.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Boula drum",
+        "Makè drum",
+        "Ti-bwa",
+        "Chacha"
+      ],
+      "meter": "2-beat",
+      "mood_keywords": [
+        "combative",
+        "incantatory",
+        "intense",
+        "earthy",
+        "resilient"
+      ],
+      "musical_form": "Leader call-and-response over repeating rhythmic cycles with improvised makè phrases",
+      "reference_recordings": [],
+      "rhythm_pattern": "Rythme à 2 temps, marqué par 1 repriz",
+      "sound_description": "A dense, low-frequency pulse maintained in unison by two boula drums provides the two-beat framework. Over this foundation, dry wooden ti-bwa sticks and rustling chacha shakers provide high-frequency syncopation. A solo singer introduces the melodic theme in a raspy, guttural tone, matched by the crowd's vocal chorus, while the female-skin makè drum snaps with sharp, conversational accents.",
+      "tempo_bpm": "",
+      "vocal_style": "Guttural, nasal, rough solo voice with uplifting choral call-and-response"
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "Lawonn (circle) with solo dancer facing the makè drum",
+      "level_notes": "Improvisational dialogue; dancer must interpret drum phrases and cue the makè drummer directly.",
+      "rhythm": "Two-beat rhythm marked by one repriz"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "0ad889d3717138571bc85df25f1368a132e1bb12a26652819b273ee1dd836299",
+  "fingerprint": "19431e2ce9b04c6dd173f4b6eaf75aecf56070a0d0643567217a02e15116712a",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +80,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture, what_to_avoid",
+      "interaction: learning_units, feedback_rules, prerequisites",
+      "Investigate: What specific bodily cues and footwork variations indicate the 'repriz' to the makè drummer? Evidence needed: Field documentation or technical dance treatises analyzing dancer-drummer communication in swaré léwoz (such as Léna Blou's Techni'ka)."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +109,18 @@
   ],
   "music_options": [],
   "name": "Lewoz",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "ee5a8ada28c24b40",
+      "next_evidence": "Field documentation or technical dance treatises analyzing dancer-drummer communication in swaré léwoz (such as Léna Blou's Techni'ka).",
+      "question": "What specific bodily cues and footwork variations indicate the 'repriz' to the makè drummer?",
+      "source": "https://fr.wikipedia.org/wiki/Gwoka",
+      "status": "candidate_unreviewed",
+      "why_needed": "Interactive teaching and camera-based evaluation cannot instruct a dancer on how to signal or execute the rhythmic break without knowing the physical cues."
+    }
+  ],
+  "research_file": "research_results/lewoz.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +131,11 @@
   },
   "slug": "lewoz",
   "sources": [
-    "https://en.wikipedia.org/wiki/Lewoz",
-    "https://heritage.bnf.fr/france-ameriques/node/15252"
+    "https://en.wikipedia.org/wiki/Gwo_ka",
+    "https://www.wikidata.org/wiki/Q2915789",
+    "https://fr.wikipedia.org/wiki/Gwoka",
+    "https://es.wikipedia.org/wiki/Gwoka"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

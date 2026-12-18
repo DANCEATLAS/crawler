@@ -2,23 +2,23 @@
  "contract": "da_experience_v1",
  "what_this_is": "The scene the library exists for, line by line. For each line: how many of the dances on the starting line hold the data it needs (have, of), and how many of all the dances that may be taught (in_the_library). A line marked 'not made yet' waits for data nobody makes today. Made by rule every night.",
  "library": {
-  "listed": 1729,
-  "published": 1303,
-  "may_be_taught": 987,
-  "on_the_starting_line": 204
+  "listed": 1772,
+  "published": 1351,
+  "may_be_taught": 1022,
+  "on_the_starting_line": 208
  },
- "ready_dances": 204,
+ "ready_dances": 208,
  "lines": [
   {
    "id": "names_a_song",
    "part": "music",
    "the_mentor": "names a real recording of this dance's music",
    "have": 86,
-   "of": 204,
+   "of": 208,
    "state": "counted",
    "in_the_library": {
-    "have": 249,
-    "of": 987
+    "have": 252,
+    "of": 1022
    }
   },
   {
@@ -26,11 +26,11 @@
    "part": "music",
    "the_mentor": "has three recordings to choose from",
    "have": 24,
-   "of": 204,
+   "of": 208,
    "state": "counted",
    "in_the_library": {
     "have": 47,
-    "of": 987
+    "of": 1022
    }
   },
   {
@@ -38,11 +38,11 @@
    "part": "music",
    "the_mentor": "has five recordings, enough for a first playlist",
    "have": 17,
-   "of": 204,
+   "of": 208,
    "state": "counted",
    "in_the_library": {
     "have": 27,
-    "of": 987
+    "of": 1022
    }
   },
   {
@@ -50,11 +50,11 @@
    "part": "music",
    "the_mentor": "has ten songs of the style to explore",
    "have": 15,
-   "of": 204,
+   "of": 208,
    "state": "counted",
    "in_the_library": {
     "have": 22,
-    "of": 987
+    "of": 1022
    }
   },
   {
@@ -62,11 +62,11 @@
    "part": "music",
    "the_mentor": "names the performers who made the style",
    "have": 25,
-   "of": 204,
+   "of": 208,
    "state": "counted",
    "in_the_library": {
     "have": 39,
-    "of": 987
+    "of": 1022
    }
   },
   {
@@ -74,12 +74,12 @@
    "part": "music",
    "the_mentor": "opens that very recording on the person's own service",
    "have": 0,
-   "of": 204,
+   "of": 208,
    "state": "not made yet",
    "waits_for": "the recording's own address on each service; today the library holds a search address",
    "in_the_library": {
     "have": 0,
-    "of": 987
+    "of": 1022
    }
   },
   {
@@ -87,11 +87,11 @@
    "part": "music",
    "the_mentor": "plays a recording by itself, with no service in between",
    "have": 0,
-   "of": 204,
+   "of": 208,
    "state": "counted",
    "in_the_library": {
     "have": 0,
-    "of": 987
+    "of": 1022
    }
   },
   {
@@ -99,11 +99,11 @@
    "part": "music",
    "the_mentor": "knows how fast the dance's music is from two witnesses: its research and a measure of a real recording",
    "have": 10,
-   "of": 204,
+   "of": 208,
    "state": "counted",
    "in_the_library": {
     "have": 24,
-    "of": 987
+    "of": 1022
    }
   },
   {
@@ -111,11 +111,11 @@
    "part": "music",
    "the_mentor": "dances and counts on the beat of that recording",
    "have": 36,
-   "of": 204,
+   "of": 208,
    "state": "counted",
    "in_the_library": {
     "have": 83,
-    "of": 987
+    "of": 1022
    }
   },
   {
@@ -123,12 +123,12 @@
    "part": "music",
    "the_mentor": "knows which songs not to play to a child",
    "have": 0,
-   "of": 204,
+   "of": 208,
    "state": "not made yet",
    "waits_for": "the explicit mark of each recording",
    "in_the_library": {
     "have": 0,
-    "of": 987
+    "of": 1022
    }
   },
   {
@@ -136,12 +136,12 @@
    "part": "music",
    "the_mentor": "sends a playlist of the style",
    "have": 0,
-   "of": 204,
+   "of": 208,
    "state": "not made yet",
    "waits_for": "a playlist of the style on each service, made from recordings that were found",
    "in_the_library": {
     "have": 0,
-    "of": 987
+    "of": 1022
    }
   },
   {
@@ -149,11 +149,11 @@
    "part": "music",
    "the_mentor": "hands a maker of teaching music the style as data: which music it is, how fast and how it is counted, each held by two witnesses",
    "have": 4,
-   "of": 204,
+   "of": 208,
    "state": "counted",
    "in_the_library": {
     "have": 7,
-    "of": 987
+    "of": 1022
    }
   },
   {
@@ -161,48 +161,48 @@
    "part": "music",
    "the_mentor": "plays music made for the lesson, in the style's own way",
    "have": 0,
-   "of": 204,
+   "of": 208,
    "state": "not made yet",
    "waits_for": "music of our own, when a tool can make it faithfully from the style's own description",
    "in_the_library": {
     "have": 0,
-    "of": 987
+    "of": 1022
    }
   },
   {
    "id": "counted_steps",
    "part": "movement",
    "the_mentor": "teaches the basic step with its counts",
-   "have": 202,
-   "of": 204,
+   "have": 206,
+   "of": 208,
    "state": "counted",
    "in_the_library": {
-    "have": 498,
-    "of": 987
+    "have": 508,
+    "of": 1022
    }
   },
   {
    "id": "a_moment_to_show",
    "part": "movement",
    "the_mentor": "shows a moment of a real lesson, to the second",
-   "have": 196,
-   "of": 204,
+   "have": 200,
+   "of": 208,
    "state": "counted",
    "in_the_library": {
-    "have": 471,
-    "of": 987
+    "have": 482,
+    "of": 1022
    }
   },
   {
    "id": "a_lesson_map",
    "part": "movement",
    "the_mentor": "finds a named step inside a lesson",
-   "have": 40,
-   "of": 204,
+   "have": 42,
+   "of": 208,
    "state": "counted",
    "in_the_library": {
-    "have": 75,
-    "of": 987
+    "have": 79,
+    "of": 1022
    }
   },
   {
@@ -210,36 +210,36 @@
    "part": "movement",
    "the_mentor": "knows the step count by count: which foot, where, the weight",
    "have": 0,
-   "of": 204,
+   "of": 208,
    "state": "not made yet",
    "waits_for": "the step written as a score, count by count",
    "in_the_library": {
     "have": 0,
-    "of": 987
+    "of": 1022
    }
   },
   {
    "id": "counts_as_two_teachers_count",
    "part": "movement",
    "the_mentor": "counts the dance aloud the way two teachers who do not depend on each other count it",
-   "have": 58,
-   "of": 204,
+   "have": 59,
+   "of": 208,
    "state": "counted",
    "in_the_library": {
-    "have": 119,
-    "of": 987
+    "have": 121,
+    "of": 1022
    }
   },
   {
    "id": "shares_words_of_movement",
    "part": "movement",
    "the_mentor": "finds how teachers of other dances teach a turn, a kick, a heel: by the words its own teachers use",
-   "have": 86,
-   "of": 204,
+   "have": 88,
+   "of": 208,
    "state": "counted",
    "in_the_library": {
-    "have": 176,
-    "of": 987
+    "have": 180,
+    "of": 1022
    }
   },
   {
@@ -247,12 +247,12 @@
    "part": "movement",
    "the_mentor": "knows which movements this dance shares with the others",
    "have": 0,
-   "of": 204,
+   "of": 208,
    "state": "not made yet",
    "waits_for": "every step written in one shared vocabulary of movement, the same for all dances, by two readers; today only words are shared",
    "in_the_library": {
     "have": 0,
-    "of": 987
+    "of": 1022
    }
   },
   {
@@ -260,12 +260,12 @@
    "part": "movement",
    "the_mentor": "dances the step with a body of its own",
    "have": 0,
-   "of": 204,
+   "of": 208,
    "state": "not made yet",
    "waits_for": "movement as data, or footage that may be used as a reference",
    "in_the_library": {
     "have": 0,
-    "of": 987
+    "of": 1022
    }
   },
   {
@@ -273,48 +273,48 @@
    "part": "movement",
    "the_mentor": "sees what the learner does and says what to change",
    "have": 0,
-   "of": 204,
+   "of": 208,
    "state": "not made yet",
    "waits_for": "checkpoints a camera can see, tied to the counts",
    "in_the_library": {
     "have": 0,
-    "of": 987
+    "of": 1022
    }
   },
   {
    "id": "what_teachers_say",
    "part": "teaching",
    "the_mentor": "says what teachers say",
-   "have": 197,
-   "of": 204,
+   "have": 201,
+   "of": 208,
    "state": "counted",
    "in_the_library": {
-    "have": 471,
-    "of": 987
+    "have": 491,
+    "of": 1022
    }
   },
   {
    "id": "what_goes_wrong",
    "part": "teaching",
    "the_mentor": "knows what goes wrong",
-   "have": 145,
-   "of": 204,
+   "have": 148,
+   "of": 208,
    "state": "counted",
    "in_the_library": {
-    "have": 292,
-    "of": 987
+    "have": 307,
+    "of": 1022
    }
   },
   {
    "id": "what_learners_say",
    "part": "teaching",
    "the_mentor": "knows where learners of a lesson say they are stuck",
-   "have": 179,
-   "of": 204,
+   "have": 185,
+   "of": 208,
    "state": "counted",
    "in_the_library": {
-    "have": 437,
-    "of": 987
+    "have": 458,
+    "of": 1022
    }
   },
   {
@@ -322,12 +322,12 @@
    "part": "teaching",
    "the_mentor": "speaks over the music, a word on each count",
    "have": 0,
-   "of": 204,
+   "of": 208,
    "state": "not made yet",
    "waits_for": "what to say on each count of the step",
    "in_the_library": {
     "have": 0,
-    "of": 987
+    "of": 1022
    }
   },
   {
@@ -335,60 +335,60 @@
    "part": "teaching",
    "the_mentor": "says only what sources that do not depend on each other agree on",
    "have": 0,
-   "of": 204,
+   "of": 208,
    "state": "not made yet",
    "waits_for": "the cross-reference machine (the package)",
    "in_the_library": {
     "have": 0,
-    "of": 987
+    "of": 1022
    }
   },
   {
    "id": "where_it_belongs",
    "part": "world",
    "the_mentor": "tells where and when the dance is danced",
-   "have": 204,
-   "of": 204,
+   "have": 208,
+   "of": 208,
    "state": "counted",
    "in_the_library": {
-    "have": 978,
-    "of": 987
+    "have": 1010,
+    "of": 1022
    }
   },
   {
    "id": "on_the_map",
    "part": "world",
    "the_mentor": "puts the dance on the map",
-   "have": 38,
-   "of": 204,
+   "have": 39,
+   "of": 208,
    "state": "counted",
    "in_the_library": {
-    "have": 133,
-    "of": 987
+    "have": 137,
+    "of": 1022
    }
   },
   {
    "id": "three_pictures",
    "part": "world",
    "the_mentor": "shows three pictures it may show",
-   "have": 88,
-   "of": 204,
+   "have": 89,
+   "of": 208,
    "state": "counted",
    "in_the_library": {
-    "have": 301,
-    "of": 987
+    "have": 310,
+    "of": 1022
    }
   },
   {
    "id": "linked_to_the_world",
    "part": "world",
    "the_mentor": "is tied to its people, place and instruments as things of their own",
-   "have": 204,
-   "of": 204,
+   "have": 208,
+   "of": 208,
    "state": "counted",
    "in_the_library": {
-    "have": 987,
-    "of": 987
+    "have": 1022,
+    "of": 1022
    }
   },
   {
@@ -396,12 +396,12 @@
    "part": "world",
    "the_mentor": "teaches a few of the dance's own words and how they sound",
    "have": 0,
-   "of": 204,
+   "of": 208,
    "state": "not made yet",
    "waits_for": "a short glossary per dance, with the sound of each word",
    "in_the_library": {
     "have": 0,
-    "of": 987
+    "of": 1022
    }
   },
   {
@@ -409,12 +409,12 @@
    "part": "world",
    "the_mentor": "changes dress and place to the dance's own",
    "have": 0,
-   "of": 204,
+   "of": 208,
    "state": "not made yet",
    "waits_for": "dress and setting as data, not as a paragraph",
    "in_the_library": {
     "have": 0,
-    "of": 987
+    "of": 1022
    }
   },
   {
@@ -422,12 +422,12 @@
    "part": "world",
    "the_mentor": "knows what must not be done or said about this dance",
    "have": 0,
-   "of": 204,
+   "of": 208,
    "state": "not made yet",
    "waits_for": "notes of care from sources, per dance",
    "in_the_library": {
     "have": 0,
-    "of": 987
+    "of": 1022
    }
   },
   {
@@ -435,36 +435,36 @@
    "part": "people",
    "the_mentor": "offers a way to dance it seated that a teacher or a published source stands behind",
    "have": 0,
-   "of": 204,
+   "of": 208,
    "state": "not made yet",
    "waits_for": "lessons that teachers made for seated dancers (the lesson search never asked for one: none is held) or published guidance; what the profiles carry today is their writer's own proposal, checked against nothing",
    "in_the_library": {
     "have": 0,
-    "of": 987
+    "of": 1022
    }
   },
   {
    "id": "a_next_dance",
    "part": "people",
    "the_mentor": "leads to a next dance that is ready",
-   "have": 166,
-   "of": 204,
+   "have": 168,
+   "of": 208,
    "state": "counted",
    "in_the_library": {
-    "have": 703,
-    "of": 987
+    "have": 721,
+    "of": 1022
    }
   },
   {
    "id": "ten_things_to_offer",
    "part": "people",
    "the_mentor": "has ten small things to put before a person without being asked",
-   "have": 195,
-   "of": 204,
+   "have": 199,
+   "of": 208,
    "state": "counted",
    "in_the_library": {
-    "have": 695,
-    "of": 987
+    "have": 721,
+    "of": 1022
    }
   },
   {
@@ -472,12 +472,12 @@
    "part": "people",
    "the_mentor": "offers, waits, and does not repeat itself when nobody answers",
    "have": 0,
-   "of": 204,
+   "of": 208,
    "state": "not made yet",
    "waits_for": "the rules of an open microphone, written down and tried on a simulated learner",
    "in_the_library": {
     "have": 0,
-    "of": 987
+    "of": 1022
    }
   },
   {
@@ -485,12 +485,12 @@
    "part": "people",
    "the_mentor": "says where this dance is danced near the person",
    "have": 0,
-   "of": 204,
+   "of": 208,
    "state": "not made yet",
    "waits_for": "places to dance, by style, from open map data",
    "in_the_library": {
     "have": 0,
-    "of": 987
+    "of": 1022
    }
   },
   {
@@ -498,12 +498,12 @@
    "part": "people",
    "the_mentor": "remembers the person from one talk to the next",
    "have": 0,
-   "of": 204,
+   "of": 208,
    "state": "not made yet",
    "waits_for": "a learner's record, and a place to keep it",
    "in_the_library": {
     "have": 0,
-    "of": 987
+    "of": 1022
    }
   }
  ],
@@ -883,6 +883,20 @@
    "teaching_music_could_be_asked_for",
    "a_lesson_map",
    "on_the_map"
+  ],
+  "charme": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "ten_songs_to_discover",
+   "the_performers_of_the_style",
+   "may_play_it_itself",
+   "tempo_with_a_second_witness",
+   "knows_the_beat_of_the_song",
+   "teaching_music_could_be_asked_for",
+   "a_lesson_map",
+   "shares_words_of_movement",
+   "three_pictures"
   ],
   "chiapanecas": [
    "names_a_song",
@@ -1301,7 +1315,8 @@
    "teaching_music_could_be_asked_for",
    "counts_as_two_teachers_count",
    "shares_words_of_movement",
-   "three_pictures"
+   "three_pictures",
+   "a_next_dance"
   ],
   "gay-gordons": [
    "three_songs",
@@ -1516,7 +1531,6 @@
    "tempo_with_a_second_witness",
    "knows_the_beat_of_the_song",
    "teaching_music_could_be_asked_for",
-   "a_lesson_map",
    "counts_as_two_teachers_count",
    "shares_words_of_movement",
    "on_the_map"
@@ -1565,7 +1579,6 @@
    "counts_as_two_teachers_count",
    "shares_words_of_movement",
    "what_goes_wrong",
-   "what_learners_say",
    "on_the_map",
    "three_pictures"
   ],
@@ -1821,7 +1834,6 @@
    "teaching_music_could_be_asked_for",
    "a_lesson_map",
    "counts_as_two_teachers_count",
-   "what_learners_say",
    "on_the_map"
   ],
   "lambada": [
@@ -1959,7 +1971,6 @@
    "a_lesson_map",
    "counts_as_two_teachers_count",
    "shares_words_of_movement",
-   "what_learners_say",
    "three_pictures",
    "a_next_dance"
   ],
@@ -2173,7 +2184,6 @@
    "tempo_with_a_second_witness",
    "knows_the_beat_of_the_song",
    "teaching_music_could_be_asked_for",
-   "a_lesson_map",
    "counts_as_two_teachers_count",
    "shares_words_of_movement",
    "on_the_map",
@@ -2302,6 +2312,23 @@
    "on_the_map",
    "three_pictures"
   ],
+  "pandanggo": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "ten_songs_to_discover",
+   "the_performers_of_the_style",
+   "may_play_it_itself",
+   "tempo_with_a_second_witness",
+   "knows_the_beat_of_the_song",
+   "teaching_music_could_be_asked_for",
+   "a_lesson_map",
+   "counts_as_two_teachers_count",
+   "what_goes_wrong",
+   "what_learners_say",
+   "on_the_map",
+   "three_pictures"
+  ],
   "pangalay": [
    "names_a_song",
    "three_songs",
@@ -2356,6 +2383,23 @@
    "counts_as_two_teachers_count",
    "on_the_map",
    "three_pictures"
+  ],
+  "peacock-dance-china": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "ten_songs_to_discover",
+   "the_performers_of_the_style",
+   "may_play_it_itself",
+   "tempo_with_a_second_witness",
+   "knows_the_beat_of_the_song",
+   "teaching_music_could_be_asked_for",
+   "a_lesson_map",
+   "counts_as_two_teachers_count",
+   "shares_words_of_movement",
+   "what_learners_say",
+   "on_the_map",
+   "a_next_dance"
   ],
   "peruvian-waltz": [
    "three_songs",
@@ -2689,6 +2733,22 @@
    "counts_as_two_teachers_count",
    "shares_words_of_movement",
    "on_the_map"
+  ],
+  "schottische-bohemia": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "ten_songs_to_discover",
+   "the_performers_of_the_style",
+   "may_play_it_itself",
+   "tempo_with_a_second_witness",
+   "knows_the_beat_of_the_song",
+   "teaching_music_could_be_asked_for",
+   "a_lesson_map",
+   "counts_as_two_teachers_count",
+   "what_learners_say",
+   "on_the_map",
+   "three_pictures"
   ],
   "schuhplattler": [
    "names_a_song",
@@ -3131,7 +3191,6 @@
    "counts_as_two_teachers_count",
    "shares_words_of_movement",
    "what_goes_wrong",
-   "what_learners_say",
    "three_pictures"
   ],
   "turfing": [
@@ -3330,8 +3389,7 @@
    "teaching_music_could_be_asked_for",
    "a_lesson_map",
    "counts_as_two_teachers_count",
-   "shares_words_of_movement",
-   "what_learners_say"
+   "shares_words_of_movement"
   ],
   "zapateado-spain": [
    "five_songs_for_a_playlist",
@@ -3394,5 +3452,5 @@
    "three_pictures"
   ]
  },
- "updated": "2026-12-17"
+ "updated": "2026-12-18"
 }

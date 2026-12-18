@@ -1,6 +1,6 @@
 # Reel — episode pack
 
-*Status: draft · built 2026-12-17 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; the origins & history section; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; lineage; teaching steps written out
 
@@ -68,7 +68,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Travelling: Walk or skip along a figure-of-eight spatial path weaving between partners (8 bars).
 NARRATION: Setting: Face partner in place and execute rhythmic setting steps on the spot (8 bars).
-NARRATION: Count it: count the 2/2 or 4/4 simple metre bar out loud, then in pairs of bars.
+NARRATION: Count it: 1-2-3-4-5-6-7.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -96,7 +96,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 2/2 or 4/4 simple metre bar out loud, then in pairs of bars. The meter is 2/2 or 4/4 simple metre.
+NARRATION: Count: 1-2-3-4-5-6-7. The meter is 2/2 or 4/4 simple metre.
 NARRATION: Rhythm pattern: Continuous even eighth notes (quavers) with primary accents on beats 1 and 3.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -108,16 +108,16 @@ NARRATION: Step 1: Travelling: Walk or skip along a figure-of-eight spatial path
 NARRATION: Step 2: Setting: Face partner in place and execute rhythmic setting steps on the spot (8 bars).
 NARRATION: Footwork from the sources: Travelling steps weaving along a figure-of-eight loop, alternating with precise setting steps danced on the spot.
 NARRATION: Drill: Walk the figure-of-eight pathway solo at a slow tempo
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 2/2 or 4/4 simple metre bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Drill: Weave continuously in a group of three (Reel of Three) across 8 bars
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: count the 2/2 or 4/4 simple metre bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
@@ -137,7 +137,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the figure-of-eight weaving pathway using arm gestures and tap setting rhythms on the floor with alternate feet while seated. · For children: The Weaving Maze: children form groups of three and hold ribbons to trace a figure of eight around two cones, shouting 'Hooch!' on the transition. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 2/2 or 4/4 simple metre bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2-3-4-5-6-7.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 110 bpm
@@ -166,7 +166,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 2/2 or 4/4 simple metre bar out loud, then in pairs of bars. The meter is 2/2 or 4/4 simple metre.
+NARRATION: Count: 1-2-3-4-5-6-7. The meter is 2/2 or 4/4 simple metre.
 NARRATION: Rhythm pattern: Continuous even eighth notes (quavers) with primary accents on beats 1 and 3.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -177,10 +177,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Travelling: Walk or skip along a figure-of-eight spatial path weaving between partners (8 bars).
 NARRATION: Step 2: Setting: Face partner in place and execute rhythmic setting steps on the spot (8 bars).
 NARRATION: Drill: Execute basic setting steps on the spot for 8 bars
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 2/2 or 4/4 simple metre bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Reel of Three / Reel of Four: Continuous figure-of-eight weaving path danced simultaneously by three or four dancers over eight bars.
@@ -189,7 +189,7 @@ NARRATION: Drill: Transition smoothly from 8 bars of figure-of-eight travelling 
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the 2/2 or 4/4 simple metre bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -208,7 +208,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the figure-of-eight weaving pathway using arm gestures and tap setting rhythms on the floor with alternate feet while seated. · For children: The Weaving Maze: children form groups of three and hold ribbons to trace a figure of eight around two cones, shouting 'Hooch!' on the transition. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 2/2 or 4/4 simple metre bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2-3-4-5-6-7.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Two facing lines (men facing women) or sets of three or four dancers weaving in a figure of eight.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 110 bpm
@@ -237,7 +237,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 2/2 or 4/4 simple metre bar out loud, then in pairs of bars. The meter is 2/2 or 4/4 simple metre.
+NARRATION: Count: 1-2-3-4-5-6-7. The meter is 2/2 or 4/4 simple metre.
 NARRATION: Rhythm pattern: Continuous even eighth notes (quavers) with primary accents on beats 1 and 3.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -248,10 +248,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Travelling: Walk or skip along a figure-of-eight spatial path weaving between partners (8 bars).
 NARRATION: Step 2: Setting: Face partner in place and execute rhythmic setting steps on the spot (8 bars).
 NARRATION: Drill: Increase tempo up to 110-120 bpm while maintaining clear setting articulation
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 2/2 or 4/4 simple metre bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Reel of Three / Reel of Four: Continuous figure-of-eight weaving path danced simultaneously by three or four dancers over eight bars.
@@ -260,7 +260,7 @@ NARRATION: Drill: Incorporate traditional vocal shouts ('Hooch!') cleanly at fig
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the 2/2 or 4/4 simple metre bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -278,7 +278,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the figure-of-eight weaving pathway using arm gestures and tap setting rhythms on the floor with alternate feet while seated. · For children: The Weaving Maze: children form groups of three and hold ribbons to trace a figure of eight around two cones, shouting 'Hooch!' on the transition. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 2/2 or 4/4 simple metre bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2-3-4-5-6-7.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Two facing lines (men facing women) or sets of three or four dancers weaving in a figure of eight.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 110 bpm
@@ -316,9 +316,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 383 tutorial(s) of the folk-circle family studied · videos studied: 383
-Counting: count the 2/2 or 4/4 simple metre bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; remate; step kick step kick; hop back; golpe; 1 2 3 4 5 6; let's go; putar
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4-5-6-7
+Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 3
+Cues: keep those arms in tight; point that toe; heels together
 
 Sources (8): https://en.wikipedia.org/wiki/Reel_(dance); https://www.wikidata.org/wiki/Q118120; https://es.wikipedia.org/wiki/Reel; https://fr.wikipedia.org/wiki/Reel; https://de.wikipedia.org/wiki/Reel; https://it.wikipedia.org/wiki/Reel; https://archive.org/details/autossacramenta01candgoog; https://archive.org/details/evolutionlitera00mackgoog

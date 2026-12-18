@@ -1,12 +1,12 @@
 {
  "youtube_id": "NBKTN6c_MEQ",
- "slug": "basics-teaching-others",
- "dance": "Teaching someone else (basics)",
+ "slug": "waltz",
+ "dance": "Waltz",
  "title": "How To Waltz Dance For Beginners - Waltz Box Step",
  "teacher": "LearnToDance",
  "teacher_key": "learntodance",
- "teacher_score": 37.0,
- "analysed_at": "2026-11-24T00:29:45Z",
+ "teacher_score": 41.8,
+ "analysed_at": "2026-12-18T17:56:25Z",
  "url": "https://www.youtube.com/watch?v=NBKTN6c_MEQ",
  "comments_read": 60,
  "schema": 3,
@@ -17,57 +17,51 @@
   "human_verified": false
  },
  "method": {
-  "teacher_system": "The teacher demonstrates the box step from a back view to facilitate mirroring. He breaks down the steps for the man and woman separately, then combines them. Finally, he has the learners practice the full step with music.",
-  "signature": "The teacher explicitly turns his back to the camera to ensure the learners have the correct vantage point for mirroring.",
+  "teacher_system": "The teacher first explains the basic count of the waltz. He then breaks down the box step for the man and woman separately, using a back view to facilitate copying. Finally, he demonstrates the steps together with music to allow the learners to practice.",
+  "signature": "The teacher uses a back view for the entire demonstration, which allows the learner to copy the movements without having to mentally flip the image.",
   "screen": {
    "views": [
     "back"
    ],
-   "on_screen": [],
+   "on_screen": [
+    "captions"
+   ],
    "editing": []
   },
   "practices": [
    {
+    "tag": "counts_and_rhythm",
+    "t": "0:25",
+    "what": "The teacher explains the 1-2-3 count of the waltz."
+   },
+   {
     "tag": "mirror_view",
-    "t": "0:46",
-    "what": "The teacher turns his back to the camera so the learners can follow his movements directly."
+    "t": "0:44",
+    "what": "The teacher turns around to face away from the camera so the learners can copy his movements."
    },
    {
     "tag": "chunking",
-    "t": "0:56",
-    "what": "The teacher breaks down the box step into individual foot movements, counting aloud."
-   },
-   {
-    "tag": "repetition",
-    "t": "1:16",
-    "what": "The teacher repeats the box step sequence multiple times to reinforce the pattern."
+    "t": "0:58",
+    "what": "The teacher breaks down the box step into forward, side, and close movements."
    },
    {
     "tag": "layering",
-    "t": "1:57",
-    "what": "The teacher demonstrates the step with a partner to show how the two parts fit together."
+    "t": "2:36",
+    "what": "The teacher demonstrates the man's and woman's steps separately."
    },
    {
     "tag": "music_early",
     "t": "3:26",
-    "what": "The teacher has the learners practice the box step along with music."
+    "what": "The teacher and his partner dance the box step to music while counting aloud."
    }
   ],
-  "adaptations": [
-   {
-    "t": "2:36",
-    "difficulty": "The learners need to know their specific roles as man or woman.",
-    "adjustment": "The teacher separates the man's and woman's steps to clarify individual roles.",
-    "kind": "easier"
-   }
-  ],
+  "adaptations": [],
   "entry_points": [
-   "watch_first",
    "count_first"
   ],
   "pace": {
    "talk_vs_move": "balanced",
-   "seconds_before_first_movement": 56,
+   "seconds_before_first_movement": 46,
    "pieces_taught": 2
   },
   "mentor": {
@@ -103,43 +97,58 @@
   "learner_voice": {
    "struggles": [
     {
+     "theme": "Difficulty following instructors who move too fast",
+     "tag": "other",
+     "count": 1
+    },
+    {
      "theme": "Difficulty remembering which leg to bend",
      "tag": "other",
      "count": 1
+    },
+    {
+     "theme": "Lack of a dance partner",
+     "tag": "other",
+     "count": 4
     }
    ],
    "clicked": [
     {
      "theme": "The back view makes it easy to follow",
      "tag": "mirror_view",
-     "count": 3
+     "count": 2
     },
     {
-     "theme": "Counting aloud helps with the rhythm",
+     "theme": "Counting during practice is helpful",
      "tag": "counts_and_rhythm",
      "count": 1
     }
    ],
    "requests": [
     {
-     "theme": "Request for more waltz videos with this couple",
+     "theme": "More ballroom basics videos",
      "tag": "other",
      "count": 1
     }
    ],
    "meant": [
     {
-     "theme": "Learning to waltz for a special occasion or person",
+     "theme": "Feeling magical and romantic",
      "tag": "other",
-     "count": 15
+     "count": 3
+    },
+    {
+     "theme": "Connection to family memories",
+     "tag": "other",
+     "count": 2
     }
    ]
   },
-  "limits": "The video does not show the teacher's face while dancing, and the baggy pants make it difficult to see the leg movements clearly."
+  "limits": "The video does not show the teacher's face while demonstrating the steps, and the teacher's baggy pants make it difficult to see the leg movements clearly."
  },
  "kind": "lesson",
  "status": "ok",
- "attempts": 1,
+ "attempts": 2,
  "mentor_look": {
   "at": "2026-11-25T21:14:04Z",
   "attempts": 1,

@@ -2,7 +2,7 @@
  "slug": "tango",
  "version": 4,
  "fingerprint": "ee71b86cb56da138",
- "asked_at": "2026-12-17T19:40:51Z",
+ "asked_at": "2026-12-18T19:02:32Z",
  "human_verified": false,
  "read_against": [
   {
@@ -84,17 +84,69 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "Tango originated in the 1880s along the Río de la Plata between Argentina and Uruguay.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tango",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "UNESCO approved a joint proposal by Argentina and Uruguay to include tango in 2009.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tango",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Early tango in Buenos Aires and Montevideo was interpreted with violin, flute, and guitar.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Tango",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The military dictatorship limited tango dancing to domestic homes rather than public milongas.",
+   "stands_on": "https://it.wikipedia.org/wiki/Tango",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Jorge Lavelli and the Festival d'Automne gave Segovia the chance to show Tango Argentino at Théâtre du Châtelet.",
+   "stands_on": "https://it.wikipedia.org/wiki/Tango",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Tango choreography is built on four basic components: close embrace, walking, cut, and break.",
+   "stands_on": "https://es.wikipedia.org/wiki/Tango_(baile)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The typical tango orchestra is composed of bandoneons, strings, a piano, and a double bass.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Tango_(danse)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
   "offered": 5,
   "names_nothing": 0,
   "from_its_own_source": 2,
-  "not_in_the_source": 1
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 3,
+  "same": 0,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
  "refused": [
   {
@@ -102,9 +154,21 @@
    "source": "https://en.wikipedia.org/wiki/Tango",
    "quote": "Se caracteriza por el abrazo estrecho de la pareja, la caminata tanguera, el corte, la quebrada, y la cabalgata.",
    "why": "not in the source word for word"
+  },
+  {
+   "statement": 0,
+   "source": "https://pt.wikipedia.org/wiki/Tango",
+   "quote": "O tango nasceu nos subúrbios de Buenos Aires, na Argentina, no final do século XIX",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://it.wikipedia.org/wiki/Tango",
+   "quote": "Inizialmente il tango veniva eseguito da un trio formato da violino, chitarra e flauto.",
+   "why": "part"
   }
  ],
- "verdict": "one_reading",
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

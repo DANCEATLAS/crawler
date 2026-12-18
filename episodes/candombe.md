@@ -1,6 +1,6 @@
 # Candombe — episode pack
 
-*Status: draft · built 2026-12-12 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
@@ -329,7 +329,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 4
-Cues: manos arriba; cruzo; abro; bato para un lado; codo; palmas; hombros; hombros para un lado hombros para el otro; y giro para un lado y giro para el otro; un dos tres salto
+Cues: hombros para un lado hombros para el otro; y giro para un lado y giro para el otro; un dos tres salto; manos arriba; cruzo; abro; bato para un lado; codo; palmas; hombros
 Common mistakes the studied teachers name: me equivoqué / era al revés
 
 Sources (7): https://en.wikipedia.org/wiki/Candombe; https://www.wikidata.org/wiki/Q1033073; https://es.wikipedia.org/wiki/Candombe; https://fr.wikipedia.org/wiki/Candombe; https://pt.wikipedia.org/wiki/Candombe; https://de.wikipedia.org/wiki/Candombe; https://ich.unesco.org/en/RL/00182

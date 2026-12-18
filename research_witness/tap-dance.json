@@ -2,7 +2,7 @@
  "slug": "tap-dance",
  "version": 4,
  "fingerprint": "0d12ffdf3905d4f0",
- "asked_at": "2026-12-17T19:41:08Z",
+ "asked_at": "2026-12-18T19:02:42Z",
  "human_verified": false,
  "read_against": [
   {
@@ -74,20 +74,126 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of another dance",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "Tap dance originated from the fusion of Black American and Irish dance traditions.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tap_dance",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Claquettes",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Les claquettes (tap dance) sont un style de danse qui prend son origine au XIXe siècle aux États-Unis, issue de la fusion des danses percussives africaines, pratiquées par les esclaves afro-américains, et irlandaises (jig, reel), importées par les colons émigrants irlandais."
+    },
+    {
+     "source": "https://pt.wikipedia.org/wiki/Sapateado",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Nos EUA desenvolveu-se o chamado sapateado americano, introduzido no país por volta da primeira metade do século XIX, na fusão que uniu ritmos e danças dos escravos, que já possuíam um estilo de dança próprio baseado nos sons corporais, com os estilos de sapateado praticados pelos imigrantes irlandeses e colonizadores "
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The sound is produced by shoes equipped with metal taps on the heel and toe.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tap_dance",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Stepptanz",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Mit je zwei Metallplatten, die haltbarer sind als die zunächst benutzten Holzsohlen, vorne und hinten an den Schuhen angebracht, werden beim Tanzen rhythmische Klänge erzeugt"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "During the 17th to 19th centuries, it developed from the blending of the Central African djouba, the Irish jig, and the Welsh clog.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tap_dance",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Claqué",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El tap se origina a partir de la fusión de las danzas de zuecos de Irlanda, el norte de Inglaterra y Escocia, combinado con los bailes practicados por los afroamericanos, como la juba, entre el siglo XVII y el XVIII."
+    },
+    {
+     "source": "https://archive.org/details/The_New_York_Review_of_Books_February_25_2016",
+     "kind": "book",
+     "the_same_encyclopedia": false,
+     "quote": "The African drum dance began to merge with the hornpipe, the Irish jig, and the Lancashire clog on the way to America."
+    }
+   ]
+  },
+  {
+   "text": "There are two major versions of tap dance: rhythm jazz tap and Broadway tap.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tap_dance",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Claquettes",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Il existe deux grandes formes de claquettes : les claquettes rythmiques (ou jazz tap) et les claquettes de Broadway."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Tap dancing can be performed with music or without musical accompaniment as a cappella tap.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tap_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "National Tap Dance Day in the United States is celebrated on May 25.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tap_dance",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Claqué",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El 25 de mayo se festeja el Día Internacional del Tap."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
-  "offered": 8,
+  "offered": 9,
   "names_nothing": 0,
   "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 10,
+  "same": 5,
+  "otherwise": 2,
+  "part": 1,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "one_reading",
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Claquettes",
+   "quote": "Le nom de « claquettes » vient du son produit par des plaquettes de bois (en Irlande) ou de métal (en Amérique) fixés à la pointe et au talon des chaussures du danseur",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://fr.wikipedia.org/wiki/Claquettes",
+   "quote": "Les claquettes rythmiques, elles, mettent l’accent sur la musicalité et l'improvisation",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

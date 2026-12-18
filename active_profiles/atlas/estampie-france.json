@@ -1,0 +1,167 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex polyphonic listening",
+          "Extended stationary periods"
+        ],
+        "counts": "1-2-3, 1-2-3",
+        "duration_minutes": "15",
+        "game_version": "A 'Musical Statues' variant where children must freeze on the 'clos' ending and hop on the 'ouvert' ending."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Leaps",
+          "Vigorous stamping",
+          "Rapid pivots"
+        ],
+        "counts": "Simple 1-2-3 counts.",
+        "seated_version": "Focus on rhythmic hand-clapping or foot-tapping to the triple meter while seated.",
+        "standing_version": "Gentle weight shifts between feet instead of vigorous stamping or leaps.",
+        "tempo_and_range": "Reduce tempo by 20% to allow for balance during the irregular puncta."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "Involves stamping (stampen) and potentially one foot remaining stationary (stantipes).",
+      "formation_and_space": "Likely a couples dance performed in courtly halls.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Miniatures and paintings suggest the inclusion of vigorous leaps.",
+      "partnering": "Theorized as the first recorded instance of a couples dance.",
+      "posture": "Upright and courtly, reflecting the 'habits of courtesy' of the period.",
+      "signature_moves": [
+        {
+          "description": "Rhythmic striking of the floor, derived from the etymology 'stampen'.",
+          "name": "Stamping"
+        }
+      ],
+      "tempo_feel": "Lively and rhythmic, requiring concentration due to irregular section lengths.",
+      "what_to_avoid": "Avoid overly modern or fluid movements; the dance should feel rhythmic and structured by the puncta."
+    },
+    "music_profile": {
+      "instruments": [
+        "Vielle",
+        "Organ",
+        "Flute",
+        "Cittern"
+      ],
+      "meter": "3/4 or 6/8",
+      "mood_keywords": [
+        "lively",
+        "virtuosic",
+        "courtly",
+        "complex"
+      ],
+      "musical_form": "Succession of repeated puncta with ouvert and clos endings (aa, bb, cc...)",
+      "reference_recordings": [
+        {
+          "artist": "Alla Francesca",
+          "title": "Istampitta: Musiques de fête à la cour des Visconti"
+        }
+      ],
+      "rhythm_pattern": "Succession of repeated notes with varying puncta lengths",
+      "sound_description": "A monophonic or two-voice melody characterized by repeated sections. Each section (punctum) ends twice: first with an unresolved 'open' cadence and then with a 'closed' resolution. The sound is often dominated by the bowed strings of the vielle or the sharp tones of a medieval organ.",
+      "tempo_bpm": "120",
+      "vocal_style": "Monophonic or polyphonic, sometimes with a refrain (in vocal versions)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Maintain a courtly, upright posture",
+        "Execute rhythmic stamping (stampen) in time with the triple meter",
+        "Alternate between moving and stationary (stantipes) footwork",
+        "Repeat movements for each punctum, following the open/closed melodic cues",
+        "Incorporate small leaps as suggested by period miniatures"
+      ],
+      "formation": "Couples or small groups in a courtly setting",
+      "level_notes": "The music is described as 'complicated' and requires high concentration to follow the irregular puncta lengths.",
+      "rhythm": "Lively triple meter with rapid rhythmic values"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "87c94020081c299833c7e6d78789ad9a16487eaafead622b9bb491d32193e39d",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific iconographic patterns in 13th-century miniatures that correlate with the 'ouvert' and 'clos' musical structures? Evidence needed: https://es.wikipedia.org/wiki/Estampie"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How do modern early music ensembles interpret the 'lively triple meter' in terms of physical tempo for dancers? Evidence needed: https://en.wikipedia.org/wiki/Estampie"
+    ]
+  },
+  "id": "atlas:estampie-france",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Estampie",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "c6b4063d2e9567ea",
+      "next_evidence": "https://es.wikipedia.org/wiki/Estampie",
+      "question": "Are there specific iconographic patterns in 13th-century miniatures that correlate with the 'ouvert' and 'clos' musical structures?",
+      "source": "https://es.wikipedia.org/wiki/Estampie",
+      "status": "candidate_unreviewed",
+      "why_needed": "To determine if the musical endings corresponded to specific physical poses or directional changes."
+    },
+    {
+      "domain": "video",
+      "id": "5bf948d16057d6ab",
+      "next_evidence": "https://en.wikipedia.org/wiki/Estampie",
+      "question": "How do modern early music ensembles interpret the 'lively triple meter' in terms of physical tempo for dancers?",
+      "source": "https://en.wikipedia.org/wiki/Estampie",
+      "status": "candidate_unreviewed",
+      "why_needed": "To establish a usable BPM range for teaching that aligns with both musicality and physical feasibility."
+    }
+  ],
+  "research_file": "research_results/estampie-france.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "estampie-france",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estampie",
+    "https://www.wikidata.org/wiki/Q1369726",
+    "https://fr.wikipedia.org/wiki/Estampie",
+    "https://es.wikipedia.org/wiki/Estampie",
+    "https://pt.wikipedia.org/wiki/Estampida",
+    "https://de.wikipedia.org/wiki/Estampie"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

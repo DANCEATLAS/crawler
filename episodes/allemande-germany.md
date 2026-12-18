@@ -1,6 +1,6 @@
 # Allemande — episode pack
 
-*Status: draft · built 2026-12-17 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; the origins & history section; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; lineage
 
@@ -69,7 +69,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Step forward on the left foot (count 1)
 NARRATION: Step forward on the right foot (count 2)
-NARRATION: Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count it: 1-2-3-pause.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -98,7 +98,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 1-2-3-pause. The meter is 4/4.
 NARRATION: Rhythm pattern: One to three sixteenth-note upbeat leading into steady eighth-note walking motion.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -110,10 +110,10 @@ NARRATION: Step 1: Step forward on the left foot (count 1)
 NARRATION: Step 2: Step forward on the right foot (count 2)
 NARRATION: Footwork from the sources: Three smooth walking steps forward followed by a grève (lifting the free foot forward into the air).
 NARRATION: Drill: Counted walking steps 1-2-3
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-pause · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step forward on the left foot (count 3)
@@ -121,7 +121,7 @@ NARRATION: Step 4: Lift the right leg forward into the air without hopping (grè
 NARRATION: Drill: Single-leg balanced grève on count 4
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-pause · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -140,7 +140,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Seated dancers tap feet forward on counts 1, 2, and 3, then gently raise the lower leg on count 4. · For children: 'Partner Tag March': Dancers form pairs down a line; on a bell signal, the trailing couple marches to the front using step-step-step-kick. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 1-2-3-pause.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 90 bpm
@@ -170,7 +170,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 1-2-3-pause. The meter is 4/4.
 NARRATION: Rhythm pattern: One to three sixteenth-note upbeat leading into steady eighth-note walking motion.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -180,10 +180,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Repeat beginning on the right foot (counts 5-8)
 NARRATION: Drill: Forearm-to-forearm pivot turn
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-pause · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Grève: Lifting the free leg forward into the air cleanly on the fourth count without a hop.
@@ -192,7 +192,7 @@ NARRATION: Drill: Under-arm pass while keeping hands joined
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-pause · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -210,7 +210,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Seated dancers tap feet forward on counts 1, 2, and 3, then gently raise the lower leg on count 4. · For children: 'Partner Tag March': Dancers form pairs down a line; on a bell signal, the trailing couple marches to the front using step-step-step-kick. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 1-2-3-pause.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Column of couples moving down the hall; linear processional path with 18th-century partner turns.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 90 bpm
@@ -240,7 +240,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 1-2-3-pause. The meter is 4/4.
 NARRATION: Rhythm pattern: One to three sixteenth-note upbeat leading into steady eighth-note walking motion.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -251,10 +251,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Lift the right leg forward into the air without hopping (grève) (count 4)
 NARRATION: Step 2: Repeat beginning on the right foot (counts 5-8)
 NARRATION: Drill: Springing steps on counts 1-2-3
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-pause · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Grève: Lifting the free leg forward into the air cleanly on the fourth count without a hop.
@@ -263,7 +263,7 @@ NARRATION: Drill: Hop with raised leg lift on count 4
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-pause · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -281,7 +281,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Seated dancers tap feet forward on counts 1, 2, and 3, then gently raise the lower leg on count 4. · For children: 'Partner Tag March': Dancers form pairs down a line; on a bell signal, the trailing couple marches to the front using step-step-step-kick. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 1-2-3-pause.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Column of couples moving down the hall; linear processional path with 18th-century partner turns.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 90 bpm
@@ -319,9 +319,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 48 tutorial(s) of the ballroom-partner family studied · videos studied: 48
-Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: side close side; slow slow quick quick; 1 2 3; side step; side; 1-2-3; side together side; triple step; heel heel ball ball flat; side together; gentlemen left lady right; step point step point
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-pause
+Demonstration: views used by most teachers: front; tempo progression: slow
+Cues: left right left pause; right left right pause
 
 Sources (9): https://en.wikipedia.org/wiki/Allemande; https://www.wikidata.org/wiki/Q214305; https://de.wikipedia.org/wiki/Allemande; https://es.wikipedia.org/wiki/Alemanda; https://fr.wikipedia.org/wiki/Allemande_(danse); https://it.wikipedia.org/wiki/Allemanda; https://archive.org/details/choixdelivresan00olscgoog; https://archive.org/details/danceman219

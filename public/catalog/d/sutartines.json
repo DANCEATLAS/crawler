@@ -41,13 +41,20 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Folk_songs_of_Lithuania",
   "wikidata_qid": "Q988502",
   "unesco": true,
-  "hero_video_youtube_id": "8Ec99Ff3UgM",
+  "hero_video_youtube_id": "sF7J3OCwCH0",
   "video_stack": [
    {
-    "youtube_id": "8Ec99Ff3UgM",
+    "youtube_id": "sF7J3OCwCH0",
     "role": "hero",
-    "title": "UNESCO Sutartinės. Atostogoskaime.lt",
+    "title": "UNESCO Sutartinės. Countryside.lt",
     "channel": "Lietuvos kaimo turizmo Asociacija",
+    "hd": true
+   },
+   {
+    "youtube_id": "KUOIneneWw8",
+    "role": "rendition",
+    "title": "Saltysius. Lithuanian Folk song, SUtartine",
+    "channel": "San Diego Lietuvių Bendruomenė",
     "hd": true
    }
   ],
@@ -88,11 +95,13 @@
   ],
   "movie_ready": false,
   "tradition_status": "revived",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-17T17:41:41Z",
-   "soft_fail": []
+   "verdict": "pass",
+   "checked_at": "2026-12-18T17:42:44Z",
+   "soft_fail": [
+    "hd"
+   ]
   }
  },
  "profile": {
@@ -288,7 +297,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 9,
   "of": 15,
   "missing": [
    {
@@ -312,10 +321,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
@@ -325,11 +330,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 9,
+  "gaps": 8,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/sutartines.json"
  },
- "fingerprint": "442c762acef54563",
- "updated": "2026-12-17"
+ "fingerprint": "695386c339c5f53e",
+ "updated": "2026-12-18"
 }

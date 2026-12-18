@@ -1,0 +1,903 @@
+{
+ "slug": "chhau-dance-india",
+ "name": "Chhau",
+ "pack_version": "e2",
+ "built_at": "2026-12-18T18:52:56Z",
+ "researched_at": "2026-12-18T16:54:00Z",
+ "qc_score": 9.85,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A commanding guru grounded in traditional martial techniques and storytelling.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Chhau",
+   "Chhou",
+   "Chho",
+   "Chhaau",
+   "Chau"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Chhau",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Masks, Martial Might, and Mythic Battles",
+     "This is Chhau. Ancient origin; UNESCO 2010."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (Lxhn4vVeWLA)",
+     "Title card: Chhau · India · Ancient origin; UNESCO 2010"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Chhau originated from indigenous martial practices and regional folk traditions in Eastern India.",
+     "Etymologically, scholars link its name to the Sanskrit 'Chāya' (shadow or mask), 'Chadma' (disguise), or the Odia 'Chhauni' (military camp or armour).",
+     "Historically, its precursors included Paika and Natua martial dances, with female movement nuances adapted from Nachni dance."
+    ],
+    "on_screen": [
+     "Map: India · South Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Chhau is performed as a central feature of regional spring celebrations, notably the Chaitra Parva festival held around mid-March to mark the end of the old agricultural cycle and the start of the new one.",
+     "The Purulia style is also celebrated during the Sun festival.",
+     "While incorporating religious themes from Shaivism, Shaktism, and Vaishnavism, the performances function as inclusive community celebrations that bring together participants across social, ethnic, and economic strata.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Bharat Ek Khoj, Supplement 11 (https://archive.org/details/HindSwaraj-BEK-S11)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Chhau is danced by troupes of male performers in an open-air circular arena known as an akhada or asar.",
+     "The vocabulary combines mock combat techniques called khel, stylized animal and bird gaits called chalis and topkas, and domestic household chore movements called uflis.",
+     "Movements balance the energetic, masculine Tandava style with the graceful, fluid Lasya Bhava.",
+     "Watch for Khel, Chalis, Topkas."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (Lxhn4vVeWLA)",
+     "Captions name each signature move as it appears",
+     "Formation: Performed in an open circular arena (akhada or asar)."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The musical ensemble of Chhau is dominated by powerful drum rhythms and melodic reed wind instruments.",
+     "The principal melodic melody is played on reed pipes such as the mohuri and shehnai.",
+     "Listen for the mohuri, shehnai, dhol, dhumsa.",
+     "The pulse is rhythmic folk meter.",
+     "A high-decibel, dramatic sonic wall dominated by the deep, reverberating beats of the massive dhumsa kettle drum and driving dhol rhythms, crowned by the high-pitched piercing melodies of mohuri and shehnai reed pipes."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Driving drum rhythms punctuated by kettle drum strikes"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Costumes vary by regional subgenre.",
+     "Purulia and Seraikella styles utilize theatrical masks representing mythological characters, deities, or animals.",
+     "In Purulia, artisans of the Sutradhar community craft masks by layering soft paper and glue over clay moulds, finishing them with paints, clay features, and decorative shola (white sponge wood)."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Ashutosh Bhattacharyya (1909–1984), a Bengali folklorist and scholar, played a crucial historical role in documenting and introducing Purulia Chhau to international audiences beginning in the 1960s.",
+     "The regional royal families of Seraikela and Mayurbhanj historically acted as performers, choreographers, and patrons.",
+     "There are three primary recognized styles of Chhau: Seraikella Chhau from Jharkhand, developed under the Gajapati rule with symbolic masks and refined posture; Purulia Chhau from West Bengal, famous for dramatic full-face character masks and vigorous acrobatic battle scenes; and Mayurbhanj Chhau from Odisha, which is performed entirely without masks, relying on bare facial expressions alongside body gestures.",
+     "The transmission of Chhau dance, music, and mask-making was traditionally oral, passed down within traditional artist families and local village communities."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Chhau is influence of Nachni: Chhau borrowed female gaits and movements (Lasya Bhava) almost exclusively from Nachni dance.",
+     "Chhau is parent of Paika: Paika martial practices served as historical precursors to Chhau."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Khel (mock combat martial stances)",
+     "Chalis (stylized animal walking gaits)",
+     "Count it: count the rhythmic folk meter bar out loud, then in pairs of bars.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover Eastern India's Chhau dance—a high-energy fusion of martial combat, village folklore, and epic drama.",
+     "Sources: 8 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master foundational martial stances and basic chalis gaits.",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master foundational martial stances and basic chalis gaits..",
+      "Level: Beginner. Difficulty of the dance overall: advanced.",
+      "Your instructor: A commanding guru grounded in traditional martial techniques and storytelling."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, dynamic stance blending virile martial readiness (Tandava) with fluid bodily curves (Lasya).",
+      "Stylized mock combat gestures holding weapons or symbolic poses depicting mythological characters.",
+      "Highly active torso rotations supporting dramatic jumps, turns, and acrobatic combat maneuvers."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the rhythmic folk meter bar out loud, then in pairs of bars. The meter is rhythmic folk meter.",
+      "Rhythm pattern: Driving drum rhythms punctuated by kettle drum strikes.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Khel (mock combat martial stances)",
+      "Step 2: Chalis (stylized animal walking gaits)",
+      "Footwork from the sources: Extensive ground gaits, wide martial stances, leaps, and animal-like walking steps.",
+      "Drill: Wide combat stance holding posture."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the rhythmic folk meter bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Topkas (bird-inspired leaps and steps)",
+      "Step 4: Uflis (gestural steps based on domestic village chores)",
+      "Drill: Basic stylized walking steps (chalis)."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the rhythmic folk meter bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid modern superficial footwork; maintain authentic martial stances and specific stylized gaits."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated gestural practice focusing on chest, arm, and facial/head posture representation of epic characters. · For children: Animal gait imitation game practicing chalis and topkas (walking like lions, birds, and deer)."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated gestural practice focusing on chest, arm, and facial/head posture representation of epic characters.",
+      "For children: Animal gait imitation game practicing chalis and topkas (walking like lions, birds, and deer)."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the rhythmic folk meter bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master foundational martial stances and basic chalis gaits..",
+      "Chhau is performed as a central feature of regional spring celebrations, notably the Chaitra Parva festival held around mid-March to mark the end of the old agricultural cycle and the start of the new one.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Integrate bird gaits (topkas) and domestic chore gestures (uflis).",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Integrate bird gaits (topkas) and domestic chore gestures (uflis)..",
+      "Level: Intermediate. Difficulty of the dance overall: advanced.",
+      "Your instructor: A commanding guru grounded in traditional martial techniques and storytelling."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, dynamic stance blending virile martial readiness (Tandava) with fluid bodily curves (Lasya).",
+      "Stylized mock combat gestures holding weapons or symbolic poses depicting mythological characters.",
+      "Highly active torso rotations supporting dramatic jumps, turns, and acrobatic combat maneuvers."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the rhythmic folk meter bar out loud, then in pairs of bars. The meter is rhythmic folk meter.",
+      "Rhythm pattern: Driving drum rhythms punctuated by kettle drum strikes.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Khel (mock combat martial stances)",
+      "Step 2: Chalis (stylized animal walking gaits)",
+      "Drill: Topka leap transitions."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the rhythmic folk meter bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Topkas (bird-inspired leaps and steps)",
+      "Step 4: Uflis (gestural steps based on domestic village chores)",
+      "Khel: Mock combat techniques derived from traditional martial arts.",
+      "Chalis: Stylized gaits imitating animal movements.",
+      "Drill: Ufli gestural sequences."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the rhythmic folk meter bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid modern superficial footwork; maintain authentic martial stances and specific stylized gaits."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated gestural practice focusing on chest, arm, and facial/head posture representation of epic characters. · For children: Animal gait imitation game practicing chalis and topkas (walking like lions, birds, and deer)."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated gestural practice focusing on chest, arm, and facial/head posture representation of epic characters.",
+      "For children: Animal gait imitation game practicing chalis and topkas (walking like lions, birds, and deer)."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the rhythmic folk meter bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Performed in an open circular arena (akhada or asar)."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Integrate bird gaits (topkas) and domestic chore gestures (uflis)..",
+      "Ashutosh Bhattacharyya (1909–1984), a Bengali folklorist and scholar, played a crucial historical role in documenting and introducing Purulia Chhau to international audiences beginning in the 1960s.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Perform full mock-combat sequences (khel) while masked.",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Perform full mock-combat sequences (khel) while masked..",
+      "Level: Advanced. Difficulty of the dance overall: advanced.",
+      "Your instructor: A commanding guru grounded in traditional martial techniques and storytelling."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, dynamic stance blending virile martial readiness (Tandava) with fluid bodily curves (Lasya).",
+      "Stylized mock combat gestures holding weapons or symbolic poses depicting mythological characters.",
+      "Highly active torso rotations supporting dramatic jumps, turns, and acrobatic combat maneuvers."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the rhythmic folk meter bar out loud, then in pairs of bars. The meter is rhythmic folk meter.",
+      "Rhythm pattern: Driving drum rhythms punctuated by kettle drum strikes.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Topkas (bird-inspired leaps and steps)",
+      "Step 2: Uflis (gestural steps based on domestic village chores)",
+      "Drill: Masked spatial orientation drills."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the rhythmic folk meter bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Topkas: Stylized bird gaits and leaps.",
+      "Uflis: Movements modeled on the daily domestic chores of village housewives.",
+      "Drill: Full acrobatic combat sequence execution."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the rhythmic folk meter bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid modern superficial footwork; maintain authentic martial stances and specific stylized gaits."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated gestural practice focusing on chest, arm, and facial/head posture representation of epic characters. · For children: Animal gait imitation game practicing chalis and topkas (walking like lions, birds, and deer)."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated gestural practice focusing on chest, arm, and facial/head posture representation of epic characters.",
+      "For children: Animal gait imitation game practicing chalis and topkas (walking like lions, birds, and deer)."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the rhythmic folk meter bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Performed in an open circular arena (akhada or asar)."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Perform full mock-combat sequences (khel) while masked..",
+      "The transmission of Chhau dance, music, and mask-making was traditionally oral, passed down within traditional artist families and local village communities.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "rhythmic folk meter",
+  "rhythm_pattern": "Driving drum rhythms punctuated by kettle drum strikes",
+  "instruments": [
+   "mohuri",
+   "shehnai",
+   "dhol",
+   "dhumsa",
+   "kharka"
+  ],
+  "vocal_style": "Instrumental driven; spoken texts limited to brief introductions",
+  "musical_form": "Traditional folk melodies accompanying dramatic action scenes",
+  "mood": [
+   "heroic",
+   "festive",
+   "rhythmic",
+   "energetic"
+  ],
+  "sound_description": "A high-decibel, dramatic sonic wall dominated by the deep, reverberating beats of the massive dhumsa kettle drum and driving dhol rhythms, crowned by the high-pitched piercing melodies of mohuri and shehnai reed pipes.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Chhau (India). Meter rhythmic folk meter. Rhythm pattern: Driving drum rhythms punctuated by kettle drum strikes. Instruments: mohuri, shehnai, dhol, dhumsa, kharka. Vocal style: Instrumental driven; spoken texts limited to brief introductions. Form: Traditional folk melodies accompanying dramatic action scenes. Mood: heroic, festive, rhythmic, energetic. It should sound like this: A high-decibel, dramatic sonic wall dominated by the deep, reverberating beats of the massive dhumsa kettle drum and driving dhol rhythms, crowned by the high-pitched piercing melodies of mohuri and shehnai reed pipes. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "Lxhn4vVeWLA",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Costumes vary by regional subgenre. Purulia and Seraikella styles utilize theatrical masks representing mythological characters, deities, or animals. In Purulia, artisans of the Sutradhar community craft masks by layering soft paper and glue over clay moulds, finishing them with paints, clay features, and decorative shola (white sponge wood). Animals like lions are portrayed with full-body costumes matching the mask. Performances are set at night in open-air village spaces called akhada during regional festivals.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AChaumasksanddrums.png",
+    "https://commons.wikimedia.org/wiki/File%3AChhau_Nritya_%283%29.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AChhau_Nritya_%282%29.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Chaumasksanddrums.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Chaumasksanddrums.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "The original uploader was Dwaipayanc at English Wikipedia. / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChaumasksanddrums.png",
+    "description": "Author:  anirbanbiswas_c8\nDescription: Masks and drums used in Chau dance, in Purulia district, West Bengal, India.\n\nSource: https://www.flickr.com/photos/anirbanbiswas/165922877/"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Chhau_Nritya_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Chhau_Nritya_%283%29.jpg/1280px-Chhau_Nritya_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Suyash Dwivedi / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChhau_Nritya_%283%29.jpg",
+    "description": "Chhau Dance artists"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Chhau_Nritya_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Chhau_Nritya_%282%29.jpg/1280px-Chhau_Nritya_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Suyash Dwivedi / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChhau_Nritya_%282%29.jpg",
+    "description": "Chhau Dance artists"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Chhau_Nritya_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Chhau_Nritya_%281%29.jpg/1280px-Chhau_Nritya_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Suyash Dwivedi / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChhau_Nritya_%281%29.jpg",
+    "description": "Chhau dance artists"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Chhau_Nritya_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Chhau_Nritya_%285%29.jpg/1280px-Chhau_Nritya_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Suyash Dwivedi / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChhau_Nritya_%285%29.jpg",
+    "description": "Chhau Dance artists"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Chhau_Nritya_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Chhau_Nritya_%286%29.jpg/1280px-Chhau_Nritya_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Suyash Dwivedi / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChhau_Nritya_%286%29.jpg",
+    "description": "Chhau Dance artists"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Chhau_Nritya_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Chhau_Nritya_%284%29.jpg/1280px-Chhau_Nritya_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Suyash Dwivedi / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChhau_Nritya_%284%29.jpg",
+    "description": "Chhau Dance artists"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Chhau_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Chhau_dance.jpg/1280px-Chhau_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Digantatalukdar / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChhau_dance.jpg",
+    "description": "Artistes from Purulia district of West Bengal performs Chhau dance"
+   }
+  ],
+  "footage": [
+   {
+    "title": "Bharat Ek Khoj, Supplement 11",
+    "url": "https://archive.org/details/HindSwaraj-BEK-S11",
+    "year": 1988,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Vibrant hand-painted clay masks decorated with white shola",
+   "Dancers leaping in an open-air night akhada",
+   "Artisans applying layers of paper and clay to moulds",
+   "Musicians striking large dhumsa kettle drums"
+  ],
+  "costume_notes": "Costumes vary by regional subgenre. Purulia and Seraikella styles utilize theatrical masks representing mythological characters, deities, or animals. In Purulia, artisans of the Sutradhar community craft masks by layering soft paper and glue over clay moulds, finishing them with paints, clay features, and decorative shola (white sponge wood). Animals like lions are portrayed with full-body costumes matching the mask. Performances are set at night in open-air village spaces called akhada during regional festivals.",
+  "setting_notes": "Chhau is performed as a central feature of regional spring celebrations, notably the Chaitra Parva festival held around mid-March to mark the end of the old agricultural cycle and the start of the new one. The Purulia style is also celebrated during the Sun festival. While incorporating religious themes from Shaivism, Shaktism, and Vaishnavism, the performances function as inclusive community celebrations that bring together participants across social, ethnic, and economic strata.",
+  "map": {
+   "country": "India",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "96 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 96,
+  "counting": "count the rhythmic folk meter bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "uno dos",
+   "deong-ttakki-deongtta-eolssu",
+   "one two three",
+   "satu dua tiga empat",
+   "patia",
+   "lua pati",
+   "le manu",
+   "turn to your right side",
+   "you have to smile",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Chhau",
+  "https://www.wikidata.org/wiki/Q1071518",
+  "https://es.wikipedia.org/wiki/Danza_Chhau",
+  "https://fr.wikipedia.org/wiki/Chhau_(danse)",
+  "https://pt.wikipedia.org/wiki/Dança-a-Chhau",
+  "https://de.wikipedia.org/wiki/Chhau",
+  "https://ich.unesco.org/en/RL/00337",
+  "https://archive.org/details/celebrationoflif0000pani"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "d32363c3bfead8353e2f1b2be6bef0aea03aed17794b664b61a538d4232f3fa4",
+ "hero_checked": "pass"
+}

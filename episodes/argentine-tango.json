@@ -2,7 +2,7 @@
  "slug": "argentine-tango",
  "name": "Argentine Tango",
  "pack_version": "e2",
- "built_at": "2026-12-14T02:34:06Z",
+ "built_at": "2026-12-18T18:52:55Z",
  "researched_at": "2026-12-02T04:00:38Z",
  "qc_score": 9.55,
  "status": "draft",
@@ -805,7 +805,7 @@
   "counting": "1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, back, mirror",
+   "views used by most teachers: front, side, back",
    "tempo progression: slow → full",
    "repetitions per step: about 2"
   ],
@@ -824,6 +824,36 @@
    "full_demo"
   ],
   "steps_as_taught": [
+   {
+    "name": "forward",
+    "counts": "1",
+    "description": "step forward with right foot; torso moves forward on axis",
+    "t": "0:46"
+   },
+   {
+    "name": "back 1",
+    "counts": "3",
+    "description": "step back with right foot; torso stays upright",
+    "t": "0:49"
+   },
+   {
+    "name": "back 2",
+    "counts": "4",
+    "description": "step back with left foot; torso stays upright",
+    "t": "0:50"
+   },
+   {
+    "name": "back",
+    "counts": "6",
+    "description": "step back; weight transfers back",
+    "t": "0:54"
+   },
+   {
+    "name": "close",
+    "counts": "8",
+    "description": "close feet together; weight is settled",
+    "t": "0:56"
+   },
    {
     "name": "Salida",
     "counts": "8",
@@ -848,32 +878,6 @@
     "name": "Lunge, Ocho to Gancho",
     "counts": "",
     "description": "Lunge leading to ochos and a hook"
-   },
-   {
-    "name": "Molinete CCW",
-    "counts": "",
-    "description": "Counter-clockwise windmill footwork"
-   },
-   {
-    "name": "Molinete CCW with Giro",
-    "counts": "",
-    "description": "Counter-clockwise windmill with spin"
-   },
-   {
-    "name": "Molinete CW",
-    "counts": "",
-    "description": "Clockwise windmill footwork"
-   },
-   {
-    "name": "Couple's Molinete CW",
-    "counts": "",
-    "description": "Couple windmill in clockwise rotation"
-   },
-   {
-    "name": "forward",
-    "counts": "1",
-    "description": "step forward with right foot; torso moves forward on axis",
-    "t": "0:46"
    }
   ]
  },
@@ -891,6 +895,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "74ecb70576a6cb7d11c461ba8ac460454af486b4c7a1f92b9ada7228e636bcc6",
+ "input_fingerprint": "8929b67128ea9610cb73c11cded456917b1fc38a0391089bb72388c08920500f",
  "hero_checked": "pass"
 }

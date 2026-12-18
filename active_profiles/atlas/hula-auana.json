@@ -1,25 +1,81 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex footwork"
+        ],
+        "counts": "Simplified 4-count steps.",
+        "duration_minutes": "15",
+        "game_version": "Focus on hand gestures representing animals and nature."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "Deep knee bends"
+        ],
+        "counts": "Simplified counts.",
+        "seated_version": "Perform the dance using the noho (seated) style.",
+        "standing_version": "Supportive standing with reduced range of motion.",
+        "tempo_and_range": "Reduced tempo."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Fluid gestures representing nature (swaying trees, ocean waves) and emotions (yearning, fondness).",
+      "difficulty": "beginner",
+      "footwork": "Uses a library of steps including kāholo, kaʻo, kāwelu, hela, ʻuwehe, and ʻami.",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Standing and sitting levels.",
+      "partnering": "not described in sources",
+      "posture": "Standing (luna) or sitting (noho).",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Guitar",
+        "ʻUkulele",
+        "Double bass",
+        "Steel guitar"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "Melodic",
+        "Storytelling",
+        "Harmonious"
+      ],
+      "musical_form": "Strophic text format.",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "A melodic, Western-influenced sound featuring acoustic stringed instruments and vocal harmonies.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Lead voice in a major scale with occasional harmony."
+    },
     "teaching": {
       "basic_steps": [
-        "Kāholo (Side-to-side traveling step)",
-        "Kaʻo (Swaying of the hips)",
-        "Hela (One foot is placed forward at an angle)",
-        "ʻUwehe (Heels are lifted and knees pushed forward)",
-        "ʻAmi (Rotation of the hips)",
-        "Hand gestures (Narrative movements representing nature or emotion)"
+        "Kāholo",
+        "Kaʻo",
+        "Kāwelu",
+        "Hela",
+        "ʻUwehe",
+        "ʻAmi"
       ],
-      "formation": "Standing (luna) or sitting (noho)",
-      "level_notes": "Beginners focus on lower body stability and basic steps (kāholo, hela) before learning the complex hand-eye coordination required for storytelling.",
-      "rhythm": "Strophic musical structure with uniform beats per line"
+      "formation": "Standing (luna) or sitting (noho).",
+      "level_notes": "Requires mastery of hand gestures and basic footwork.",
+      "rhythm": "not described in sources"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "20bae1fe6617746b87467aafb0fa3998a72ca4675dec823a0cc63ddcf3393c25",
+  "fingerprint": "b1d6de72d84a91eb295e3d6724a383586fe583f0a47bb610d483ee35b6ef7d1a",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -27,9 +83,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: formation_and_space, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific historical figures who were pivotal in the development of hula ʻauana as distinct from kahiko? Evidence needed: Biographical records of 19th-century Hawaiian dancers."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -53,7 +110,17 @@
   ],
   "music_options": [],
   "name": "Hula ʻauana",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "98b0344525d96cd1",
+      "next_evidence": "Biographical records of 19th-century Hawaiian dancers.",
+      "question": "Are there specific historical figures who were pivotal in the development of hula ʻauana as distinct from kahiko?",
+      "source": "https://en.wikipedia.org/wiki/Hula",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide a more detailed history section."
+    }
+  ],
   "research_file": "research_results/hula-auana.json",
   "runtime_active": false,
   "scope": {
@@ -68,7 +135,9 @@
     "https://en.wikipedia.org/wiki/Hula",
     "https://www.wikidata.org/wiki/Q866636",
     "https://es.wikipedia.org/wiki/Hula_(danza)",
-    "https://fr.wikipedia.org/wiki/Hula"
+    "https://fr.wikipedia.org/wiki/Hula",
+    "https://pt.wikipedia.org/wiki/Hula",
+    "https://de.wikipedia.org/wiki/Hula_(Tanz)"
   ],
   "state": "teaching_withheld",
   "video_evidence": [

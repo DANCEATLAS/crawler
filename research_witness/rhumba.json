@@ -2,7 +2,7 @@
  "slug": "rhumba",
  "version": 4,
  "fingerprint": "e7af082ec0e3ae35",
- "asked_at": "2026-12-17T19:39:07Z",
+ "asked_at": "2026-12-18T18:57:09Z",
  "human_verified": false,
  "read_against": [
   {
@@ -62,20 +62,144 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "Rhumba, also known as ballroom rumba, is a genre of ballroom music and dance that appeared in the East Coast of the United States during the 1930s.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ballroom_rumba",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Rumba_(danse_de_salon)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La Rhumba, aussi connue sous le nom de rumba de salon, est un genre de musique et de danse de salon qui est apparu sur la côte Est des États-Unis dans les années 1930."
+    },
+    {
+     "source": "https://pt.wikipedia.org/wiki/Rumba",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Rumba, também conhecida como rumba de salão ou rumba americana, é um gênero de música e dança de salão que surgiu na Costa Leste dos Estados Unidos durante a década de 1930."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Don Azpiazú and his Havana Casino Orchestra recorded 'El manisero' in New York City in May 1930, which became the first Latin song to sell 1 million copies in the United States.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ballroom_rumba",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "American style rhumba is taught in a box step, known for its slow-quick-quick pattern danced on the 1, 3, and 4 beats of 4-beat music.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ballroom_rumba",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Rumba_de_salón",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La rumba de estilo americano se enseña en una caja, conocida por su patrón lento-rápido-rápido bailado en 1, 3 y 4 tiempos de música de 4 tiempos."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "International style rhumba was developed in Europe by Monsieur Pierre after he compared the established American style with contemporary Cuban dancers.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ballroom_rumba",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Rumba_de_salón",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La rumba de estilo internacional fue desarrollada en Europa por Monsieur Pierre después de comparar el estilo estadounidense establecido con los bailarines cubanos contemporáneos."
+    },
+    {
+     "source": "https://fr.wikipedia.org/wiki/Rumba_(danse_de_salon)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La rumba de style international a été développée en Europe par Monsieur Pierre après avoir comparé le style américain établi avec les danseurs cubains contemporains."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The international ballroom rhumba is a slower dance of about 120 beats per minute which corresponds to the Cuban bolero-son.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ballroom_rumba",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Rumba_de_salón",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La rumba del salón internacional es una danza más lenta de aproximadamente 120 compases por minuto, que corresponde, tanto en música como en danza, a lo que los cubanos de una generación anterior llamaron bolero-son."
+    },
+    {
+     "source": "https://fr.wikipedia.org/wiki/Rumba_(danse_de_salon)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La rumba de salon (style international) est une danse plus lente, rythmée à environ 120 battements par minute, qui correspond, tant sur le plan musical que chorégraphique, à ce que les Cubains d’une génération antérieure appelaient le « bolero-son »."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "All social dances in Cuba involve a hip-sway over the standing leg, more pronounced in the slow ballroom rumba.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ballroom_rumba",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Rumba_de_salón",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Todas las danzas sociales en Cuba implican un balanceo de la cadera sobre la pierna de pie y, aunque esto apenas se nota en la salsa rápida, es más pronunciada en la rumba del salón de baile lento."
+    },
+    {
+     "source": "https://fr.wikipedia.org/wiki/Rumba_(danse_de_salon)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Toutes les danses sociales à Cuba impliquent un déhanchement au-dessus de la jambe d'appui ; bien que ce mouvement soit à peine perceptible dans une salsa rapide, il est plus marqué dans la rumba de salon, plus lente."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
   "offered": 14,
   "names_nothing": 0,
   "from_its_own_source": 1,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 14,
+  "same": 9,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "one_reading",
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Rumba_de_salón",
+   "quote": "la historia de la rumba como una forma específica de la música de salón se remonta a mayo de 1930, cuando Don Azpiazu y su Havana Casino Orchestra grabó su canción «El manisero» («The Peanut Vendor») en la ciudad de Nueva York.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Rumba_(danse_de_salon)",
+   "quote": "l'histoire de la rumba en tant que genre spécifique de musique de danse remonte à mai 1930, lorsque Don Azpiazú et son Havana Casino Orchestra ont enregistré le morceau « El manisero » (The Peanut Vendor) à New York.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://archive.org/details/ERIC_ED146720",
+   "quote": "Instead of listing connts 1,2,3,4, steps havi ^been^juarked slow (counts 1 and 2), quick (count 3), qu^v,.. (count 4).",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

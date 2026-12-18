@@ -1,0 +1,868 @@
+{
+ "slug": "agbadza-ghana",
+ "name": "Agbadza",
+ "pack_version": "e2",
+ "built_at": "2026-12-18T18:52:55Z",
+ "researched_at": "2026-12-18T17:15:04Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An Ewe elder or master drummer who emphasizes the connection between the rhythm and the history of the people.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Agbadza",
+   "agbadja",
+   "Atrikpui"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Agbadza",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Dance of the Warrior's Peace",
+     "This is Agbadza. 1920s (recreational form)."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (z-0_WiARq7c)",
+     "Title card: Agbadza · Ghana · 1920s (recreational form)"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Agbadza evolved from Atrikpui, an ancient war dance used by the Ewe people to train warriors and celebrate their return from battle.",
+     "During the 1920s, a period of peace encouraged the Ewe to transform these martial songs and movements into a recreational form for entertainment.",
+     "Historically, the songs associated with this tradition documented the Ewe's migration, their struggles against oppression, and their eventual settlement in the Volta Region and Southern Togo."
+    ],
+    "on_screen": [
+     "Map: Ghana · Africa",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Originally tied to ancestral cults and war preparation, Agbadza is now a recreational dance for joyful occasions and a funerary rite.",
+     "It is unique among Ewe dances for its inclusivity, as it is not restricted by age, gender, or religious affiliation.",
+     "It functions as a primary cultural emblem for the Ewe people.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: WELEGABO AFLAO GBADZA (https://archive.org/details/welegabo-aflao-gbadza)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is performed in a 'dooplé' position with knees flexed.",
+     "Dancers use their arms, partially folded over the chest, to execute movements starting from the shoulders and shoulder blades, mimicking a bird's wings.",
+     "While the upper body performs these contractions, the feet strike the ground alternately.",
+     "Watch for Chicken Motion."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (z-0_WiARq7c)",
+     "Captions name each signature move as it appears",
+     "Formation: Open participation; dancers often face the drum ensemble."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The ensemble is led by the Sogo drum, which uses 'drumming language' to direct the dancers and other instruments.",
+     "The Gankogui (double bell) or Atoke (iron banana-shaped bell) provides the essential timeline.",
+     "Listen for the Gankogui (double bell), Atoke (banana bell), Sogo (lead drum), Kidi (response drum).",
+     "The pulse is 12/8 (compound quadruple).",
+     "A dense polyrhythmic texture anchored by a metallic bell timeline. The lead drum (Sogo) provides 'speech' cues that change the rhythmic density, while the Axatse rattle adds a high-frequency percussive layer."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Rhythm Agbadja — Immortal Adze",
+     "Waveform or rhythm-pattern graphic: Recurring bell timeline played on Gankogui or Atoke."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Dancers typically wear traditional African clothing, specifically the pagne (wrapper).",
+     "The dance is performed in open communal spaces during festivals like Hogbetsotso, as well as at funerals, weddings, and parties.",
+     "It serves as a visual and auditory marker of Ewe identity in Ghana, Togo, and Benin."
+    ],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "In Benin, the dance has been popularized by artists such as Gbessi Zolawadji and Gnonnas Pedro.",
+     "These artists helped transition the rhythm from a purely traditional context to a broader popular music audience.",
+     "While the core movements remain consistent, the dance is found across the Volta Region of Ghana, the Maritime Region of Togo, and the Mono and Couffo departments of Benin.",
+     "Agbadza is a direct descendant of Atrikpui."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Agbadza is parent of Atrikpui: The original war dance from which Agbadza evolved.",
+     "Agbadza is sibling of Atsiagbekor: Another Ewe dance with martial origins."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Assume the dooplé position with knees flexed and torso slightly forward.",
+     "Position arms partially folded near the chest to prepare for wing-like movements.",
+     "Count it: count the 12/8 (compound quadruple) bar out loud, then in pairs of bars.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how the Ewe people turned the rhythms of war into a universal celebration of life and identity.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the dooplé stance and the bell rhythm.",
+   "level": "Basics",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the dooplé stance and the bell rhythm..",
+      "Level: Basics. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An Ewe elder or master drummer who emphasizes the connection between the rhythm and the history of the people."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Dooplé (knees flexed), arms partially repliés (folded) on the chest.",
+      "Bird-like motions; movements starting from the shoulders and omoplates (shoulder blades).",
+      "Torso remains grounded while the upper back and shoulders drive the rhythm."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the 12/8 (compound quadruple) bar out loud, then in pairs of bars. The meter is 12/8 (compound quadruple).",
+      "Rhythm pattern: Recurring bell timeline played on Gankogui or Atoke..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Assume the dooplé position with knees flexed and torso slightly forward.",
+      "Step 2: Position arms partially folded near the chest to prepare for wing-like movements.",
+      "Footwork from the sources: Feet strike the ground alternately (battent tour à tour la terre).",
+      "Drill: Bounce in place with flexed knees to the Gankogui beat."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 12/8 (compound quadruple) bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Initiate a rhythmic contraction of the shoulder blades and shoulders.",
+      "Step 4: Alternate foot strikes against the ground in time with the bell's timeline.",
+      "Drill: Clap the bell timeline while maintaining the bounce."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 12/8 (compound quadruple) bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Alternate foot strikes on the ground without losing the rhythm."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid standing with straight legs; the dooplé (flexed knee) position is essential for the correct rhythmic bounce."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform shoulder contractions and arm movements while seated; tap feet on the floor to the bell rhythm. · For children: The 'Chicken Game': children mimic different birds using the Agbadza shoulder rhythm."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform shoulder contractions and arm movements while seated; tap feet on the floor to the bell rhythm.",
+      "For children: The 'Chicken Game': children mimic different birds using the Agbadza shoulder rhythm."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the 12/8 (compound quadruple) bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the dooplé stance and the bell rhythm..",
+      "Originally tied to ancestral cults and war preparation, Agbadza is now a recreational dance for joyful occasions and a funerary rite.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Incorporate the shoulder contractions.",
+   "level": "The Wings",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Incorporate the shoulder contractions..",
+      "Level: The Wings. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An Ewe elder or master drummer who emphasizes the connection between the rhythm and the history of the people."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Dooplé (knees flexed), arms partially repliés (folded) on the chest.",
+      "Bird-like motions; movements starting from the shoulders and omoplates (shoulder blades).",
+      "Torso remains grounded while the upper back and shoulders drive the rhythm."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the 12/8 (compound quadruple) bar out loud, then in pairs of bars. The meter is 12/8 (compound quadruple).",
+      "Rhythm pattern: Recurring bell timeline played on Gankogui or Atoke..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Increase the intensity of shoulder movements as the Sogo drum signals a faster tempo.",
+      "Drill: Isolate shoulder blade movements while keeping arms relaxed."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 12/8 (compound quadruple) bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Chicken Motion: Rhythmic contraction of the shoulder blades mimicking bird wings.",
+      "Drill: Fold arms partially and sync shoulder 'flaps' with the foot strikes."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 12/8 (compound quadruple) bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Practice the transition from slow to fast shoulder movements."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid standing with straight legs; the dooplé (flexed knee) position is essential for the correct rhythmic bounce."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform shoulder contractions and arm movements while seated; tap feet on the floor to the bell rhythm. · For children: The 'Chicken Game': children mimic different birds using the Agbadza shoulder rhythm."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform shoulder contractions and arm movements while seated; tap feet on the floor to the bell rhythm.",
+      "For children: The 'Chicken Game': children mimic different birds using the Agbadza shoulder rhythm."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the 12/8 (compound quadruple) bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Open participation; dancers often face the drum ensemble."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Incorporate the shoulder contractions..",
+      "In Benin, the dance has been popularized by artists such as Gbessi Zolawadji and Gnonnas Pedro.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Respond to the Sogo drum cues.",
+   "level": "The Conversation",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Respond to the Sogo drum cues..",
+      "Level: The Conversation. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An Ewe elder or master drummer who emphasizes the connection between the rhythm and the history of the people."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Dooplé (knees flexed), arms partially repliés (folded) on the chest.",
+      "Bird-like motions; movements starting from the shoulders and omoplates (shoulder blades).",
+      "Torso remains grounded while the upper back and shoulders drive the rhythm."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the 12/8 (compound quadruple) bar out loud, then in pairs of bars. The meter is 12/8 (compound quadruple).",
+      "Rhythm pattern: Recurring bell timeline played on Gankogui or Atoke..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Alternate foot strikes against the ground in time with the bell's timeline.",
+      "Step 2: Increase the intensity of shoulder movements as the Sogo drum signals a faster tempo.",
+      "Drill: Listen for the Sogo's signal to start the Vutsortsor."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 12/8 (compound quadruple) bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Chicken Motion: Rhythmic contraction of the shoulder blades mimicking bird wings.",
+      "Drill: Increase energy and range of motion when the drum intensity rises."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 12/8 (compound quadruple) bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Maintain the 'chicken' motion during the high-speed finale."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid standing with straight legs; the dooplé (flexed knee) position is essential for the correct rhythmic bounce."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform shoulder contractions and arm movements while seated; tap feet on the floor to the bell rhythm. · For children: The 'Chicken Game': children mimic different birds using the Agbadza shoulder rhythm."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform shoulder contractions and arm movements while seated; tap feet on the floor to the bell rhythm.",
+      "For children: The 'Chicken Game': children mimic different birds using the Agbadza shoulder rhythm."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the 12/8 (compound quadruple) bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Open participation; dancers often face the drum ensemble."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Respond to the Sogo drum cues..",
+      "Agbadza is a direct descendant of Atrikpui.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "12/8 (compound quadruple)",
+  "rhythm_pattern": "Recurring bell timeline played on Gankogui or Atoke.",
+  "instruments": [
+   "Gankogui (double bell)",
+   "Atoke (banana bell)",
+   "Sogo (lead drum)",
+   "Kidi (response drum)",
+   "Kagan (support drum)",
+   "Axatse (beaded rattle)",
+   "Handclaps"
+  ],
+  "vocal_style": "Call and response; historical and social themes.",
+  "musical_form": "Five sections: Banyinyi, Vutsortsor, Adzo, Hatsatsa, Vutsortsor.",
+  "mood": [
+   "energetic",
+   "joyful",
+   "communal",
+   "rhythmic",
+   "vigorous"
+  ],
+  "sound_description": "A dense polyrhythmic texture anchored by a metallic bell timeline. The lead drum (Sogo) provides 'speech' cues that change the rhythmic density, while the Axatse rattle adds a high-frequency percussive layer.",
+  "listen_before_composing": [
+   "Rhythm Agbadja — Immortal Adze"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Agbadza (Ghana). Meter 12/8 (compound quadruple). Rhythm pattern: Recurring bell timeline played on Gankogui or Atoke.. Instruments: Gankogui (double bell), Atoke (banana bell), Sogo (lead drum), Kidi (response drum), Kagan (support drum), Axatse (beaded rattle), Handclaps. Vocal style: Call and response; historical and social themes.. Form: Five sections: Banyinyi, Vutsortsor, Adzo, Hatsatsa, Vutsortsor.. Mood: energetic, joyful, communal, rhythmic, vigorous. It should sound like this: A dense polyrhythmic texture anchored by a metallic bell timeline. The lead drum (Sogo) provides 'speech' cues that change the rhythmic density, while the Axatse rattle adds a high-frequency percussive layer. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "z-0_WiARq7c",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Dancers typically wear traditional African clothing, specifically the pagne (wrapper). The dance is performed in open communal spaces during festivals like Hogbetsotso, as well as at funerals, weddings, and parties. It serves as a visual and auditory marker of Ewe identity in Ghana, Togo, and Benin.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AAgba.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AAGBBA.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Agba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Agba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "JY midey / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAgba.jpg",
+    "description": "This is an image of Cultural Fashion or Adornment from"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/AGBBA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/09/AGBBA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "JY midey / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAGBBA.jpg",
+    "description": "This is an image of Cultural Fashion or Adornment from"
+   }
+  ],
+  "footage": [
+   {
+    "title": "WELEGABO AFLAO GBADZA",
+    "url": "https://archive.org/details/welegabo-aflao-gbadza",
+    "year": 2022,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "File:African Rhythm - Agbadja.mpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/African_Rhythm_-_Agbadja.mpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Komavo / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Danse Agbadja avec à Cotonou au Bénin avec Gessi Zolawadji.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Danse_Agbadja_avec_%C3%A0_Cotonou_au_B%C3%A9nin_avec_Gessi_Zolawadji.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC0",
+    "attribution": "Adoscam / Wikimedia Commons / CC0"
+   }
+  ],
+  "motifs": [
+   "The Gankogui bell being struck",
+   "Shoulder blades moving in slow motion",
+   "Dust rising from feet striking the earth",
+   "Brightly colored pagne fabrics"
+  ],
+  "costume_notes": "Dancers typically wear traditional African clothing, specifically the pagne (wrapper). The dance is performed in open communal spaces during festivals like Hogbetsotso, as well as at funerals, weddings, and parties. It serves as a visual and auditory marker of Ewe identity in Ghana, Togo, and Benin.",
+  "setting_notes": "Originally tied to ancestral cults and war preparation, Agbadza is now a recreational dance for joyful occasions and a funerary rite. It is unique among Ewe dances for its inclusivity, as it is not restricted by age, gender, or religious affiliation. It functions as a primary cultural emblem for the Ewe people.",
+  "map": {
+   "country": "Ghana",
+   "region": "Africa",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "391 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 391,
+  "counting": "count the 12/8 (compound quadruple) bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "hop back",
+   "remate",
+   "let's go",
+   "putar",
+   "golpe",
+   "1 2 3 4 5 6",
+   "step kick step kick"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "licensed images (3 needed)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Agbadza",
+  "https://www.wikidata.org/wiki/Q30632442",
+  "https://fr.wikipedia.org/wiki/Agbadja"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "80132218d9932629b1de6eed33d3a93b5e56c31ec9b10ae95a420afa609ec470",
+ "hero_checked": "pass"
+}

@@ -1,6 +1,6 @@
 # Peacock Dance (Dai) — episode pack
 
-*Status: draft · built 2026-12-17 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage
 
@@ -79,7 +79,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Assume the 'three-bends' posture by flexing the knees and tilting the torso.
 NARRATION: Step forward with a slight bounce, mimicking a bird's gait.
-NARRATION: Count it: .
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +108,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3-4-5-6-7-8.
 NARRATION: Rhythm pattern: Rhythmic pulse dictated by the elephant-foot drum..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -121,9 +121,10 @@ NARRATION: Step 1: Assume the 'three-bends' posture by flexing the knees and til
 NARRATION: Step 2: Step forward with a slight bounce, mimicking a bird's gait.
 NARRATION: Footwork from the sources: Mimetic bird-like walking and stepping.
 NARRATION: Drill: Practice the knee flexion and waist tilt.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Articulate the fingers to form a 'peacock head' shape.
@@ -131,6 +132,7 @@ NARRATION: Step 4: Rotate the wrists to simulate the movement of a bird's neck.
 NARRATION: Drill: Coordinate elbow bends with the lower body.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -143,13 +145,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff posture; the 'three-bends' must remain fluid.
+NARRATION: Teachers of this dance warn against: the teacher corrects the posture of the back and the position of the arms
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the finger and wrist articulations while seated, focusing on the 'peacock head' gestures. · For children: A 'follow the leader' game where children mimic different bird behaviors (drinking, bathing, flying).
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the finger and wrist articulations while seated, focusing on the 'peacock head' gestures. · For children: A 'follow the leader' game where children mimic different bird behaviors (drinking, bathing, flying). (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -180,7 +183,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3-4-5-6-7-8.
 NARRATION: Rhythm pattern: Rhythmic pulse dictated by the elephant-foot drum..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -191,9 +194,10 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: If using a frame, lean forward to spread the 'tail' feathers.
 NARRATION: Drill: Isolate finger movements to create the 'peacock head'.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Three-bends: A posture where the body is curved at the knees, waist, and elbows.
@@ -202,6 +206,7 @@ NARRATION: Drill: Practice wrist rotations to mimic neck movement.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -214,13 +219,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff posture; the 'three-bends' must remain fluid.
+NARRATION: Teachers of this dance warn against: the teacher corrects the posture of the back and the position of the arms
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the finger and wrist articulations while seated, focusing on the 'peacock head' gestures. · For children: A 'follow the leader' game where children mimic different bird behaviors (drinking, bathing, flying).
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the finger and wrist articulations while seated, focusing on the 'peacock head' gestures. · For children: A 'follow the leader' game where children mimic different bird behaviors (drinking, bathing, flying). (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Open-air performance, often in a circle or square.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -251,7 +257,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3-4-5-6-7-8.
 NARRATION: Rhythm pattern: Rhythmic pulse dictated by the elephant-foot drum..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -263,9 +269,10 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Rotate the wrists to simulate the movement of a bird's neck.
 NARRATION: Step 2: If using a frame, lean forward to spread the 'tail' feathers.
 NARRATION: Drill: Simulate the weight of the tail frame with weighted vests.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Three-bends: A posture where the body is curved at the knees, waist, and elbows.
@@ -274,6 +281,7 @@ NARRATION: Drill: Practice the 'feather spreading' lean.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -286,13 +294,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff posture; the 'three-bends' must remain fluid.
+NARRATION: Teachers of this dance warn against: the teacher corrects the posture of the back and the position of the arms
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the finger and wrist articulations while seated, focusing on the 'peacock head' gestures. · For children: A 'follow the leader' game where children mimic different bird behaviors (drinking, bathing, flying).
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the finger and wrist articulations while seated, focusing on the 'peacock head' gestures. · For children: A 'follow the leader' game where children mimic different bird behaviors (drinking, bathing, flying). (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Open-air performance, often in a circle or square.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -329,9 +338,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 383 tutorial(s) of the folk-circle family studied · videos studied: 383
-Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; remate; step kick step kick; hop back; golpe; 1 2 3 4 5 6; let's go; putar
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4-5-6-7-8
+Demonstration: views used by most teachers: front, side; tempo progression: slow; repetitions per step: about 2
+Cues: tangan seperti ini; kaki naik ke atas; kepala lihat ke atas
+Common mistakes the studied teachers name: the teacher corrects the posture of the back and the position of the arms
 
 Sources (2): https://en.wikipedia.org/wiki/Peacock_dance; https://www.wikidata.org/wiki/Q18207270

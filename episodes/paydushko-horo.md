@@ -1,8 +1,8 @@
 # Paydushko Horo — episode pack
 
-*Status: draft · built 2026-12-17 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the music & instruments section; the costume & setting section; notable figures; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the music & instruments section; the costume & setting section; notable figures; two or more connections; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A village elder or folk ensemble leader who emphasizes the rhythmic 'bounce' over rigid precision.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Rhythm of the Limp
 NARRATION: This is Paydushko Horo. Traditional folk.
-ON SCREEN: Hero video, first 10 seconds (0_ao2g8jfQs)
+ON SCREEN: Hero video, first 10 seconds (0KUs1f1oaGc)
 ON SCREEN: Title card: Paydushko Horo · Bulgaria · Traditional folk
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: Dancers form a line, facing left and holding hands.
 NARRATION: The sequence starts with four lift-steps moving to the right.
 NARRATION: This is followed by the signature move: crossing the right foot in front of the left and transferring weight while moving the left foot to the right, repeated four times.
 NARRATION: Watch for Limping Cross.
-ON SCREEN: Hero video full screen, 30–45 s (0_ao2g8jfQs)
+ON SCREEN: Hero video full screen, 30–45 s (0KUs1f1oaGc)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Line dance, moving right, then left, then backwards.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -74,7 +74,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Four lift-steps moving to the right
 NARRATION: Cross right foot in front of left
-NARRATION: Count it: 1-2 / 2-2 / 3-2 / 4-2 / 5-2.
+NARRATION: Count it: 1-2.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -101,7 +101,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2 / 2-2 / 3-2 / 4-2 / 5-2. The meter is 5/8.
+NARRATION: Count: 1-2. The meter is 5/8.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -116,7 +116,7 @@ NARRATION: Drill: Clapping the 2+3 rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2 / 2-2 / 3-2 / 4-2 / 5-2 · repetitions: 3
+COUNTS: 1-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Transfer weight to right foot
@@ -124,7 +124,7 @@ NARRATION: Step 4: Move left foot to the right
 NARRATION: Drill: Basic lift-steps in place to the 5/8 beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2 / 2-2 / 3-2 / 4-2 / 5-2 · repetitions: 3
+COUNTS: 1-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -142,7 +142,7 @@ OPTIONS: Seated or supported option: Perform the crossing steps with feet while 
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2 / 2-2 / 3-2 / 4-2 / 5-2.
+NARRATION: Count-in: 1-2.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -171,7 +171,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2 / 2-2 / 3-2 / 4-2 / 5-2. The meter is 5/8.
+NARRATION: Count: 1-2. The meter is 5/8.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -185,7 +185,7 @@ NARRATION: Drill: Four lift-steps moving right
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2 / 2-2 / 3-2 / 4-2 / 5-2 · repetitions: 3
+COUNTS: 1-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Limping Cross: Crossing the right foot in front of the left and transferring weight while moving the left foot to the right.
@@ -193,7 +193,7 @@ NARRATION: Drill: The front-cross and weight transfer sequence
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2 / 2-2 / 3-2 / 4-2 / 5-2 · repetitions: 3
+COUNTS: 1-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -211,7 +211,7 @@ OPTIONS: Seated or supported option: Perform the crossing steps with feet while 
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2 / 2-2 / 3-2 / 4-2 / 5-2.
+NARRATION: Count-in: 1-2.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Line dance, moving right, then left, then backwards.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -239,7 +239,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2 / 2-2 / 3-2 / 4-2 / 5-2. The meter is 5/8.
+NARRATION: Count: 1-2. The meter is 5/8.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -253,7 +253,7 @@ NARRATION: Drill: Combining right travel, left cross, and backward lifts
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2 / 2-2 / 3-2 / 4-2 / 5-2 · repetitions: 3
+COUNTS: 1-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Limping Cross: Crossing the right foot in front of the left and transferring weight while moving the left foot to the right.
@@ -261,7 +261,7 @@ NARRATION: Drill: Adding scissor-step variations to the backward movement
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2 / 2-2 / 3-2 / 4-2 / 5-2 · repetitions: 3
+COUNTS: 1-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -279,7 +279,7 @@ OPTIONS: Seated or supported option: Perform the crossing steps with feet while 
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2 / 2-2 / 3-2 / 4-2 / 5-2.
+NARRATION: Count-in: 1-2.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Line dance, moving right, then left, then backwards.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -306,7 +306,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': '0_ao2g8jfQs', 'checked_by_vision_model': False, 'title': None}
+Hero video: {'youtube_id': '0KUs1f1oaGc', 'checked_by_vision_model': True, 'title': '05  Пайдушко хоро урок'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Close-up of feet crossing in the 2+3 rhythm, The long, winding line of dancers holding hands, The swaying 'drunken' motion of the group
@@ -317,7 +317,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: 1-2 / 2-2 / 3-2 / 4-2 / 5-2
+Counting: 1-2
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
 Cues: 1-2; -
 

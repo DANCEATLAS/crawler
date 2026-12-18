@@ -1,0 +1,838 @@
+{
+ "slug": "gwoka",
+ "name": "Gwoka",
+ "pack_version": "e2",
+ "built_at": "2026-12-18T18:52:56Z",
+ "researched_at": "2026-12-18T15:55:41Z",
+ "qc_score": 9.85,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An experienced practitioner from a Guadeloupean drumming and dance collective who explains the historical significance of the rhythms with authority and clarity.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Gwoka",
+   "Gwo ka",
+   "Gwo-ka",
+   "Tambour ka"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Gwoka",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Drum That Answers Your Feet",
+     "This is Gwoka. 17th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (p1PSgAjqXEU)",
+     "Title card: Gwoka · Guadeloupe · 17th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Gwoka emerged in the seventeenth century during the transatlantic slave trade on the plantation estates of Guadeloupe.",
+     "It developed through a creolization process that blended West African musical and kinetic heritages with surrounding European colonial realities.",
+     "Under the Code Noir, drum use was officially prohibited, prompting enslaved workers to sustain rhythms through bouladjèl—a vocal technique mimicking drums—and secretly build instruments from recycled wooden barrels used for cured meat or wine."
+    ],
+    "on_screen": [
+     "Map: Guadeloupe · Caribbean",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Gwoka historically accompanied agricultural field tasks such as sugar cane cutting and was celebrated on alternate Saturday paydays during plantation eras.",
+     "It forms an essential component of nocturnal swaré léwôz, community wakes, and pre-Lenten carnival parades.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Gwoka is danced within a circular gathering known as the lawonn.",
+     "Participants and spectators form the ring, clapping and answering the lead singer's call.",
+     "Dancers enter the center one at a time to perform facing the percussionists.",
+     "Watch for Toumblak belly movement, Padjanbèl cane cut, Woulé mimicry."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (p1PSgAjqXEU)",
+     "Captions name each signature move as it appears",
+     "Formation: Solo improvisation inside the lawonn (circular open space) positioned directly opposite the percussionists"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The musical foundation of Gwoka rests on a family of hand drums called ka, traditionally built from recycled meat or wine kegs (bouko) and goat skins (po a kabrit)—male skin for the boula and female skin for the solo makè—held taut by metal hoops (sèk), wooden pegs (klé), and ropes (zoban).",
+     "The ensemble requires at least two boula drums to lay down the repetitive central rhythm, and one makè to improvise phrases responding to the dancer and singer.",
+     "Listen for the Boula (large bass ka drum), Makè (lead solo ka drum), Ti-bwa (wooden sticks), Chacha (shaken calabash rattle).",
+     "The pulse is 2/4, 3/4, and 4/4 depending on the rhythm.",
+     "A driving, interlocking percussion ensemble dominated by the deep, repetitive ostinato of boula hand drums and the dry clicks of ti-bwa sticks on wood. Over this steady bed, the makè drum cuts through with sharp, dynamic slaps and medium tones that track the soloist's actions, joined by responsive choral refrains sung in Creole."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Message Ka — William Flessel",
+     "Waveform or rhythm-pattern graphic: Seven primary rhythmic figures: léwôz (2 beats with repriz), kaladja (slow 2 beats), toumblak (fast 2 beats), padjanbèl (3/4 meter), woulé (3 beats), graj (4 beats), and menndé (4 beats)"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Gwoka is traditionally performed outdoors or in open communal spaces during nocturnal gatherings called swaré léwôz, as well as at kout’tanbou sessions, carnival parades, and funeral wakes (véyé and the ninth-day veneré).",
+     "In the traditional lawonn, the performance requires no ornate staging; performers and audience members form a circular ring on the open ground."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Significant cultural figures include traditionalist drumming master Marcel Lollia (known as Vélo), Antoine Sopta, Christian Aigle, François Mauléon (Carnot), and Henri Délos, all deeply associated with the swaré léwôz tradition of Nord Basse-Terre.",
+     "Félix Cotellon, a lawyer and nationalist activist, established the Festival de Gwoka Sentann in 1988 and spearheaded cultural preservation efforts.",
+     "The core traditional heartland of swaré léwôz gatherings is Nord Basse-Terre, encompassing communities such as Sainte-Rose, Lamentin, and Baie-Mahault, historical centers of sugar cane cultivation.",
+     "Gwoka traces its ancestral roots to the drum traditions and songs of West African populations brought through the Gulf of Guinea and Congo regions to Guadeloupe."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Gwoka is sibling of Bèlè: Martinican drum and dance tradition sharing Afro-Caribbean roots, keg drumming, and responsorial singing.",
+     "Gwoka is sibling of Bomba: Puerto Rican musical and dance genre featuring spontaneous physical dialogue between the dancer and the lead drum.",
+     "Gwoka is sibling of Rumba: Afro-Cuban secular drumming, vocal, and dance tradition sharing West African communal circle formats."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Enter the lawonn circle facing the drum ensemble",
+     "Engage the rhythmic ostinato maintained by the boula drums",
+     "Count it: 1-2, 1-2 (two beats a bar; practice pulse only).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Step inside the nocturnal lawonn circle of Guadeloupe, where a dancer's spontaneous movements dictate the strikes of the lead makè drum.",
+     "Sources: 5 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Internalize the basic boula ostinato and respond to choral refrains within the circle.",
+   "level": "Level 1: The Pulse",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Internalize the basic boula ostinato and respond to choral refrains within the circle..",
+      "Level: Level 1: The Pulse. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced practitioner from a Guadeloupean drumming and dance collective who explains the historical significance of the rhythms with authority and clarity."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Pelvic and abdominal movements characteristic of the toumblak fertility and love dance"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4, 3/4, and 4/4 depending on the rhythm.",
+      "Rhythm pattern: Seven primary rhythmic figures: léwôz (2 beats with repriz), kaladja (slow 2 beats), toumblak (fast 2 beats), padjanbèl (3/4 meter), woulé (3 beats), graj (4 beats), and menndé (4 beats).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Enter the lawonn circle facing the drum ensemble",
+      "Step 2: Engage the rhythmic ostinato maintained by the boula drums",
+      "Footwork from the sources: Rhythm-specific foot patterns matching the seven traditional figures, including cane-cutting mimetic steps in padjanbèl, fluid swaying in woulé, and rapid stepping in toumblak, directly punctuated by the makè drum",
+      "Drill: Clap on the syncopated accents of the responsorial chorus"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Execute improvisational footwork, torso accents, or pelvic movements reflecting the selected rhythm",
+      "Step 4: Signal cues and pauses directly to the makè drummer to draw matching sonic phrases",
+      "Drill: Practice stepping in time with the 4-beat graj rhythm"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Step into the edge of the circle and acknowledge the percussionists"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Perform the syncopated upper-body sways and hand-clapping choruses from a sturdy chair, tapping feet to the 4-beat graj or 3-beat woulé rhythm. · For children: Mirror the drummer: children step into the circle one at a time and freeze or jump, seeing if the drummer can hit the drum at the exact split-second they move."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the syncopated upper-body sways and hand-clapping choruses from a sturdy chair, tapping feet to the 4-beat graj or 3-beat woulé rhythm.",
+      "For children: Mirror the drummer: children step into the circle one at a time and freeze or jump, seeing if the drummer can hit the drum at the exact split-second they move."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Internalize the basic boula ostinato and respond to choral refrains within the circle..",
+      "Gwoka historically accompanied agricultural field tasks such as sugar cane cutting and was celebrated on alternate Saturday paydays during plantation eras.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Differentiate movement textures across the seven core rhythms.",
+   "level": "Level 2: The Rhythmic Shift",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Differentiate movement textures across the seven core rhythms..",
+      "Level: Level 2: The Rhythmic Shift. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced practitioner from a Guadeloupean drumming and dance collective who explains the historical significance of the rhythms with authority and clarity."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Pelvic and abdominal movements characteristic of the toumblak fertility and love dance"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4, 3/4, and 4/4 depending on the rhythm.",
+      "Rhythm pattern: Seven primary rhythmic figures: léwôz (2 beats with repriz), kaladja (slow 2 beats), toumblak (fast 2 beats), padjanbèl (3/4 meter), woulé (3 beats), graj (4 beats), and menndé (4 beats).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Enter the lawonn circle facing the drum ensemble",
+      "Step 2: Engage the rhythmic ostinato maintained by the boula drums",
+      "Drill: Execute the slow stepping patterns of kaladja"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Execute improvisational footwork, torso accents, or pelvic movements reflecting the selected rhythm",
+      "Step 4: Signal cues and pauses directly to the makè drummer to draw matching sonic phrases",
+      "Toumblak belly movement: Fertility and love dance movements engaging the hips and abdomen",
+      "Padjanbèl cane cut: Mimetic agricultural footwork reflecting the motion of harvesting sugar cane",
+      "Drill: Perform the faster pelvic articulation required for toumblak"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Execute the mimetic stepping actions of padjanbèl"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Perform the syncopated upper-body sways and hand-clapping choruses from a sturdy chair, tapping feet to the 4-beat graj or 3-beat woulé rhythm. · For children: Mirror the drummer: children step into the circle one at a time and freeze or jump, seeing if the drummer can hit the drum at the exact split-second they move."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the syncopated upper-body sways and hand-clapping choruses from a sturdy chair, tapping feet to the 4-beat graj or 3-beat woulé rhythm.",
+      "For children: Mirror the drummer: children step into the circle one at a time and freeze or jump, seeing if the drummer can hit the drum at the exact split-second they move."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Solo improvisation inside the lawonn (circular open space) positioned directly opposite the percussionists"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Differentiate movement textures across the seven core rhythms..",
+      "Significant cultural figures include traditionalist drumming master Marcel Lollia (known as Vélo), Antoine Sopta, Christian Aigle, François Mauléon (Carnot), and Henri Délos, all deeply associated with the swaré léwôz tradition of Nord Basse-Terre.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Engage in spontaneous improvisational call-and-response with the makè drummer.",
+   "level": "Level 3: Drum Dialogue",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Engage in spontaneous improvisational call-and-response with the makè drummer..",
+      "Level: Level 3: Drum Dialogue. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced practitioner from a Guadeloupean drumming and dance collective who explains the historical significance of the rhythms with authority and clarity."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Pelvic and abdominal movements characteristic of the toumblak fertility and love dance"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4, 3/4, and 4/4 depending on the rhythm.",
+      "Rhythm pattern: Seven primary rhythmic figures: léwôz (2 beats with repriz), kaladja (slow 2 beats), toumblak (fast 2 beats), padjanbèl (3/4 meter), woulé (3 beats), graj (4 beats), and menndé (4 beats).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Execute improvisational footwork, torso accents, or pelvic movements reflecting the selected rhythm",
+      "Step 2: Signal cues and pauses directly to the makè drummer to draw matching sonic phrases",
+      "Drill: Perform sudden accents with the feet to elicit an immediate slap from the makè"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Woulé mimicry: Creole waltz stepping mimicking European ballroom dancing",
+      "Drill: Vary cadence and pause cleanly to test the drummer's responsiveness"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Complete a full improvisational sequence inside the lawonn and exit gracefully"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Perform the syncopated upper-body sways and hand-clapping choruses from a sturdy chair, tapping feet to the 4-beat graj or 3-beat woulé rhythm. · For children: Mirror the drummer: children step into the circle one at a time and freeze or jump, seeing if the drummer can hit the drum at the exact split-second they move."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the syncopated upper-body sways and hand-clapping choruses from a sturdy chair, tapping feet to the 4-beat graj or 3-beat woulé rhythm.",
+      "For children: Mirror the drummer: children step into the circle one at a time and freeze or jump, seeing if the drummer can hit the drum at the exact split-second they move."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Solo improvisation inside the lawonn (circular open space) positioned directly opposite the percussionists"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Engage in spontaneous improvisational call-and-response with the makè drummer..",
+      "Gwoka traces its ancestral roots to the drum traditions and songs of West African populations brought through the Gulf of Guinea and Congo regions to Guadeloupe.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "2/4, 3/4, and 4/4 depending on the rhythm",
+  "rhythm_pattern": "Seven primary rhythmic figures: léwôz (2 beats with repriz), kaladja (slow 2 beats), toumblak (fast 2 beats), padjanbèl (3/4 meter), woulé (3 beats), graj (4 beats), and menndé (4 beats)",
+  "instruments": [
+   "Boula (large bass ka drum)",
+   "Makè (lead solo ka drum)",
+   "Ti-bwa (wooden sticks)",
+   "Chacha (shaken calabash rattle)"
+  ],
+  "vocal_style": "Responsorial call-and-response singing in Guadeloupean Creole; vocal timbres range from guttural, nasal, and rough to bright and smooth, historically accompanied by bouladjèl vocal percussion",
+  "musical_form": "Repetitive ostinato played by boula and ti-bwa with soloist lead singer and chorus responses, overlayed by spontaneous improvisations from the makè drum",
+  "mood": [
+   "resilient",
+   "dialogic",
+   "percussive",
+   "grounded",
+   "defiant"
+  ],
+  "sound_description": "A driving, interlocking percussion ensemble dominated by the deep, repetitive ostinato of boula hand drums and the dry clicks of ti-bwa sticks on wood. Over this steady bed, the makè drum cuts through with sharp, dynamic slaps and medium tones that track the soloist's actions, joined by responsive choral refrains sung in Creole.",
+  "listen_before_composing": [
+   "Message Ka — William Flessel"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Gwoka (Guadeloupe). Meter 2/4, 3/4, and 4/4 depending on the rhythm. Rhythm pattern: Seven primary rhythmic figures: léwôz (2 beats with repriz), kaladja (slow 2 beats), toumblak (fast 2 beats), padjanbèl (3/4 meter), woulé (3 beats), graj (4 beats), and menndé (4 beats). Instruments: Boula (large bass ka drum), Makè (lead solo ka drum), Ti-bwa (wooden sticks), Chacha (shaken calabash rattle). Vocal style: Responsorial call-and-response singing in Guadeloupean Creole; vocal timbres range from guttural, nasal, and rough to bright and smooth, historically accompanied by bouladjèl vocal percussion. Form: Repetitive ostinato played by boula and ti-bwa with soloist lead singer and chorus responses, overlayed by spontaneous improvisations from the makè drum. Mood: resilient, dialogic, percussive, grounded, defiant. It should sound like this: A driving, interlocking percussion ensemble dominated by the deep, repetitive ostinato of boula hand drums and the dry clicks of ti-bwa sticks on wood. Over this steady bed, the makè drum cuts through with sharp, dynamic slaps and medium tones that track the soloist's actions, joined by responsive choral refrains sung in Creole. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "p1PSgAjqXEU",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Gwoka is traditionally performed outdoors or in open communal spaces during nocturnal gatherings called swaré léwôz, as well as at kout’tanbou sessions, carnival parades, and funeral wakes (véyé and the ninth-day veneré). In the traditional lawonn, the performance requires no ornate staging; performers and audience members form a circular ring on the open ground. While historic agricultural workers danced in daily rural attire, contemporary participants wear everyday festive or comfortable attire suited for vigorous improvisational movement inside the circle.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ABalafon_Jamie.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Balafon_Jamie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/80/Balafon_Jamie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Jamie Price / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABalafon_Jamie.jpg",
+    "description": "And more love."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "The tight wooden slats and tension ropes of the bouko keg drum",
+   "The soles of a dancer's feet striking the ground in front of the seated makè player",
+   "The circular boundary of clapping spectators in the nocturnal lawonn"
+  ],
+  "costume_notes": "Gwoka is traditionally performed outdoors or in open communal spaces during nocturnal gatherings called swaré léwôz, as well as at kout’tanbou sessions, carnival parades, and funeral wakes (véyé and the ninth-day veneré). In the traditional lawonn, the performance requires no ornate staging; performers and audience members form a circular ring on the open ground. While historic agricultural workers danced in daily rural attire, contemporary participants wear everyday festive or comfortable attire suited for vigorous improvisational movement inside the circle.",
+  "setting_notes": "Gwoka historically accompanied agricultural field tasks such as sugar cane cutting and was celebrated on alternate Saturday paydays during plantation eras. It forms an essential component of nocturnal swaré léwôz, community wakes, and pre-Lenten carnival parades. More than festive entertainment, Gwoka represents historical resilience, anti-colonial protest, and cultural pride, articulating themes of agricultural labor, spiritual incantation, satirical imitation of the ruling class, and the emotional struggles of romantic life.",
+  "map": {
+   "country": "Guadeloupe",
+   "region": "Caribbean",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "72 tutorial(s) of the african-diaspora family studied",
+  "videos_studied": 72,
+  "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "rock step",
+   "1-2-3-4",
+   "triple step",
+   "have fun",
+   "bend your knees",
+   "flexin de rodillas",
+   "movimiento de cadera",
+   "lado lado",
+   "pasitos pasitos",
+   "press and then a step",
+   "opposite arm drives the upper body movement"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "music_practice",
+   "follow_along",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "what to avoid / common mistakes"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Gwo_ka",
+  "https://www.wikidata.org/wiki/Q2915789",
+  "https://fr.wikipedia.org/wiki/Gwoka",
+  "https://es.wikipedia.org/wiki/Gwoka",
+  "https://ich.unesco.org/en/RL/00991"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "14e1b4f52d06f4186f20b3e95345993d5097b7d2ef07900c3041a9d428e616d5",
+ "hero_checked": "pass"
+}

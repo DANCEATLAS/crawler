@@ -1,13 +1,125 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Overly prolonged standing sessions without active roles",
+          "Complex rhythmic notation before physical familiarity"
+        ],
+        "counts": "Simple 2-beat and 4-beat repetitions.",
+        "duration_minutes": "20",
+        "game_version": "Mirror the drummer: children step into the circle one at a time and freeze or jump, seeing if the drummer can hit the drum at the exact split-second they move."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid explosive stomping",
+          "Quick pivots",
+          "High-velocity pelvic accents"
+        ],
+        "counts": "Count in steady 2-beat or 4-beat phrases (1-2 or 1-2-3-4).",
+        "seated_version": "Perform the syncopated upper-body sways and hand-clapping choruses from a sturdy chair, tapping feet to the 4-beat graj or 3-beat woulé rhythm.",
+        "standing_version": "Execute gentle weight shifts and mimetic arm gestures facing a partner or drum, keeping movements grounded without sudden changes of direction.",
+        "tempo_and_range": "Maintain a moderate, unhurried tempo such as kaladja or graj, avoiding abrupt rapid accelerations."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Dancers must perform facing the drums rather than turned away, as the makè drummer must visually follow the dancer's steps.",
+          "source": "https://ich.unesco.org/en/RL/00991"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Enter the lawonn circle and align stepping patterns to the boula rhythm, establishing visual contact with the makè drummer.",
+          "source": "https://fr.wikipedia.org/wiki/Gwoka"
+        },
+        {
+          "description": "Perform improvisational footwork accents designed to provoke matching rhythmic phrases from the makè drummer.",
+          "source": "https://fr.wikipedia.org/wiki/Gwoka"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Ability to sustain rhythmic stepping and respond dynamically to live drum cues.",
+          "source": "https://fr.wikipedia.org/wiki/Gwoka"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Open circle (lawonn) where solo dancers take turns in the center while the surrounding public claps, sings responses, and frames the space.",
+          "source": "https://ich.unesco.org/en/RL/00991"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "Rhythm-specific foot patterns matching the seven traditional figures, including cane-cutting mimetic steps in padjanbèl, fluid swaying in woulé, and rapid stepping in toumblak, directly punctuated by the makè drum",
+      "formation_and_space": "Solo improvisation inside the lawonn (circular open space) positioned directly opposite the percussionists",
+      "hips_and_torso": "Pelvic and abdominal movements characteristic of the toumblak fertility and love dance",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Solo performance in dialogue with the makè drummer, or stick combat partnering in the mayol variant",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Fertility and love dance movements engaging the hips and abdomen",
+          "name": "Toumblak belly movement"
+        },
+        {
+          "description": "Mimetic agricultural footwork reflecting the motion of harvesting sugar cane",
+          "name": "Padjanbèl cane cut"
+        },
+        {
+          "description": "Creole waltz stepping mimicking European ballroom dancing",
+          "name": "Woulé mimicry"
+        }
+      ],
+      "tempo_feel": "Varies by rhythm: slow and restrained in kaladja, syncopated and martial in léwôz, rapid and propulsive in toumblak",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Boula (large bass ka drum)",
+        "Makè (lead solo ka drum)",
+        "Ti-bwa (wooden sticks)",
+        "Chacha (shaken calabash rattle)"
+      ],
+      "meter": "2/4, 3/4, and 4/4 depending on the rhythm",
+      "mood_keywords": [
+        "resilient",
+        "dialogic",
+        "percussive",
+        "grounded",
+        "defiant"
+      ],
+      "musical_form": "Repetitive ostinato played by boula and ti-bwa with soloist lead singer and chorus responses, overlayed by spontaneous improvisations from the makè drum",
+      "reference_recordings": [
+        {
+          "artist": "William Flessel",
+          "title": "Message Ka"
+        }
+      ],
+      "rhythm_pattern": "Seven primary rhythmic figures: léwôz (2 beats with repriz), kaladja (slow 2 beats), toumblak (fast 2 beats), padjanbèl (3/4 meter), woulé (3 beats), graj (4 beats), and menndé (4 beats)",
+      "sound_description": "A driving, interlocking percussion ensemble dominated by the deep, repetitive ostinato of boula hand drums and the dry clicks of ti-bwa sticks on wood. Over this steady bed, the makè drum cuts through with sharp, dynamic slaps and medium tones that track the soloist's actions, joined by responsive choral refrains sung in Creole.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Responsorial call-and-response singing in Guadeloupean Creole; vocal timbres range from guttural, nasal, and rough to bright and smooth, historically accompanied by bouladjèl vocal percussion"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Enter the lawonn circle facing the drum ensemble",
+        "Engage the rhythmic ostinato maintained by the boula drums",
+        "Execute improvisational footwork, torso accents, or pelvic movements reflecting the selected rhythm",
+        "Signal cues and pauses directly to the makè drummer to draw matching sonic phrases"
+      ],
+      "formation": "Lawonn (open participatory circle with soloists entering the center)",
+      "level_notes": "Beginners enter the lawonn to establish call-and-response timing with the singer and the boula beat before engaging in direct improvisational dialogue with the makè.",
+      "rhythm": "Polyrhythmic, organized across seven core rhythms including 2-beat, 3-beat (3/4), and 4-beat meters"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "762ce9c23e4983fb080ca46fbd1f68826552198698b7c65312b99d807b3714c8",
+  "fingerprint": "ccedc7d5c4a4a75bcf912f7950e8a56a01b48f248d03ffeb5fcc84e1d8e69724",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +127,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: posture, what_to_avoid",
+      "Investigate: What are the exact traditional metronome markings or tempo ranges across the seven canonical rhythms (léwôz, kaladja, toumblak, padjanbèl, graj, woulé, mendé)? Evidence needed: Field musicology measurements from swaré léwôz audio recordings or Jean-Fred Castry's theoretical treatises."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +144,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific movement vocabulary characterizes the Techni'ka method documented by Léna Blou for teaching traditional Gwoka steps? Evidence needed: Review of Léna Blou's published research 'Techni' ka' (Editions Jasor, 2005)."
     ]
   },
   "id": "atlas:gwoka",
@@ -45,8 +156,27 @@
   ],
   "music_options": [],
   "name": "Gwoka",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "218c5930c99d3464",
+      "next_evidence": "Review of Léna Blou's published research 'Techni' ka' (Editions Jasor, 2005).",
+      "question": "What specific movement vocabulary characterizes the Techni'ka method documented by Léna Blou for teaching traditional Gwoka steps?",
+      "source": "https://en.wikipedia.org/wiki/Gwo_ka",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement profile details like posture and arms are not detailed in the general textual entries, leaving pedagogical drill mechanics partial."
+    },
+    {
+      "domain": "research",
+      "id": "9fd57670c6d8f70b",
+      "next_evidence": "Field musicology measurements from swaré léwôz audio recordings or Jean-Fred Castry's theoretical treatises.",
+      "question": "What are the exact traditional metronome markings or tempo ranges across the seven canonical rhythms (léwôz, kaladja, toumblak, padjanbèl, graj, woulé, mendé)?",
+      "source": "https://fr.wikipedia.org/wiki/Gwoka",
+      "status": "candidate_unreviewed",
+      "why_needed": "Numeric BPM values are absent from current texts, preventing accurate tempo parameter configuration for interactive software."
+    }
+  ],
+  "research_file": "research_results/gwoka.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,10 +187,12 @@
   },
   "slug": "gwoka",
   "sources": [
-    "https://ich.unesco.org/en/decisions/9.COM/10.17",
     "https://en.wikipedia.org/wiki/Gwo_ka",
-    "https://www.tandfonline.com/doi/abs/10.1080/13527258.2015.1028959"
+    "https://www.wikidata.org/wiki/Q2915789",
+    "https://fr.wikipedia.org/wiki/Gwoka",
+    "https://es.wikipedia.org/wiki/Gwoka",
+    "https://ich.unesco.org/en/RL/00991"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

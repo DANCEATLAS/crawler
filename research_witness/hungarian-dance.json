@@ -1,0 +1,139 @@
+{
+ "slug": "hungarian-dance",
+ "version": 4,
+ "fingerprint": "b8aea340b1961717",
+ "asked_at": "2026-12-18T19:20:51Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Hungarian_folk_dance",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Danse_hongroise",
+   "kind": "encyclopedia",
+   "chars": 2146
+  },
+  {
+   "url": "https://archive.org/details/artplayerpianoa00grewgoog",
+   "kind": "book",
+   "chars": 4359
+  },
+  {
+   "url": "https://doi.org/10.46819/TN.2.2.31-44",
+   "kind": "study",
+   "chars": 705,
+   "index": "doaj",
+   "title": "Translation Dilemmas at the Hungarian Dance University"
+  },
+  {
+   "url": "https://doi.org/10.46819/TN.4.1.41-53",
+   "kind": "study",
+   "chars": 1262,
+   "index": "doaj",
+   "title": "Corrective Training for the First Years of Classical Ballet at the Hungarian Dance University"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Hungarian dance is divided into two historical strata: medieval and 18th-19th century.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hungarian_folk_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Hungarian troops were found to be superior in rhythmic timekeeping compared to other nationalities.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hungarian_folk_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The earliest mention of Hungarian dance dates to a 926 raid on an abbey.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hungarian_folk_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Verbunk originated from military recruiting practices.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hungarian_folk_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Legényes is a highly complex male solo dance with many motifs.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hungarian_folk_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Táncház movement emerged in the 1970s to revitalize the tradition.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hungarian_folk_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dance rhymes are shouted verses that allow for free expression.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hungarian_folk_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The tradition status is living, maintained by the Táncház movement.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hungarian_folk_dance",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 3,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 3,
+  "same": 0,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Danse_hongroise",
+   "quote": "Historiquement, deux types de danses coexistent dans le répertoire : les danses de type ancien ... les danses de style nouveau",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 3,
+   "source": "https://fr.wikipedia.org/wiki/Danse_hongroise",
+   "quote": "le verbunk (danse de recrutement d'hommes), apparu à la fin du XVIIIe siècle",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://fr.wikipedia.org/wiki/Danse_hongroise",
+   "quote": "les danses de garçons (legényes et ses variantes régionales, comme sűrű tempó, ritka tempó, pontozó, etc.)",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 2,
+  "hal": 0,
+  "eric": 0
+ }
+}

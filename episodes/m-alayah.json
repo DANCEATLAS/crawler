@@ -2,7 +2,7 @@
  "slug": "m-alayah",
  "name": "M'alayah",
  "pack_version": "e2",
- "built_at": "2026-12-17T19:25:49Z",
+ "built_at": "2026-12-18T18:52:57Z",
  "researched_at": "2026-11-26T19:32:36Z",
  "qc_score": 9.6,
  "status": "draft",
@@ -66,7 +66,7 @@
      "This is M'alayah. Contemporary/Traditional."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (FTcztieVUIk)",
      "Title card: M'alayah · Oman, United Arab Emirates · Contemporary/Traditional"
     ],
     "music": "theme (30 s)"
@@ -112,7 +112,7 @@
      "Watch for Hip Vibration."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (FTcztieVUIk)",
      "Captions name each signature move as it appears",
      "Formation: Social gatherings and weddings"
     ],
@@ -717,7 +717,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "FTcztieVUIk",
+   "checked_by_vision_model": false,
+   "title": "مع فرقة المالود  - دور معلاية 😍🔥 ( حفلة الورقاء ) "
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -752,8 +756,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "383 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 383,
+  "source": "391 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 391,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -763,17 +767,17 @@
   ],
   "cues": [
    "1-2-3-4",
-   "1-2-3",
    "1-2-3-4-5-6-7-8",
+   "1-2-3",
    "1 2 3 4",
    "5-6-7-8",
-   "remate",
-   "step kick step kick",
    "hop back",
+   "remate",
+   "let's go",
+   "putar",
    "golpe",
    "1 2 3 4 5 6",
-   "let's go",
-   "putar"
+   "step kick step kick"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -792,7 +796,7 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
+  "the hero video's vision check",
   "licensed images (3 needed)",
   "licensed reference footage",
   "notable figures",
@@ -805,6 +809,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "121a9cfbc290a76eb857850b86f3c05f10701223338a6aa3c90f6544a6cd7aca",
- "hero_checked": null
+ "input_fingerprint": "761345b7ef881ff0588d3b4cf4e27d423c64f859dccfd89992116fed2fd39a4d",
+ "hero_checked": "fail"
 }

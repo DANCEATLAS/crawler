@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "schottische-bohemia",
  "name": "Schottische",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "CZ"
@@ -280,28 +280,220 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "Country Dancing with Anita Williams: The Cowboy Schottische",
+    "url": "https://archive.org/details/country-dancing-with-anita-williams-the-cowboy-schottische-1993-dance-vhs",
+    "year": 1993,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Anita Williams leads an instructional country dance video focusing on the Cowboy Schottische. Dancers perform the steps in a studio set branded as Cabin Fever, demonstrating partner and group formations in Western attire.",
+    "source": "archive"
+   },
+   {
+    "title": "Rocksteady Rondalla performs \"Chotis\" at Philippines Cultural Day 2019, University of Southern California Pacific Asia Museum",
+    "url": "https://archive.org/details/calauem_000806",
+    "year": 2019,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Please visit the California Revealed website to see the most complete and up-to-date version of this object: https://repository.californiarevealed.org/node/403125 . Rocksteady Rondalla, directed by Marlo Campos, performs the piece “Chotis” at Philippines Cultural Day University of Southern Californi",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-17T16:51:53Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   }
-  ]
+  "via": {
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "JHWQUEEEcLQ",
+   "url": "https://www.youtube.com/watch?v=JHWQUEEEcLQ",
+   "title": "\"Sweetheart Schottische\" v2 Lesson / Demo",
+   "channel": "DJ COWBOY JAMES",
+   "analysed_on": "2026-12-18",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "5-6-7-8",
+   "parts": [
+    {
+     "t": "0:10",
+     "seconds": 10,
+     "segment": "intro",
+     "note": "The teacher introduces herself and her partner, Emily."
+    },
+    {
+     "t": "0:30",
+     "seconds": 30,
+     "segment": "context",
+     "note": "The teacher explains the sweetheart position."
+    },
+    {
+     "t": "1:05",
+     "seconds": 65,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the grapevine step."
+    },
+    {
+     "t": "1:12",
+     "seconds": 72,
+     "segment": "breakdown",
+     "note": "The teacher explains the lady's turn and the gentleman's grapevine."
+    },
+    {
+     "t": "1:50",
+     "seconds": 110,
+     "segment": "breakdown",
+     "note": "The teacher explains the forward walking steps and the lady's turn."
+    },
+    {
+     "t": "2:27",
+     "seconds": 147,
+     "segment": "breakdown",
+     "note": "The teacher explains the scuff steps."
+    },
+    {
+     "t": "2:40",
+     "seconds": 160,
+     "segment": "breakdown",
+     "note": "The teacher explains the backward walking steps and the scuff."
+    },
+    {
+     "t": "2:53",
+     "seconds": 173,
+     "segment": "breakdown",
+     "note": "The teacher explains the rock and touch."
+    },
+    {
+     "t": "3:15",
+     "seconds": 195,
+     "segment": "full_demo",
+     "note": "The teacher and her partner demonstrate the full dance."
+    },
+    {
+     "t": "4:18",
+     "seconds": 258,
+     "segment": "music_practice",
+     "note": "The teacher and her partner dance to music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "grapevine",
+     "counts": "5-6-7-8",
+     "description": "A lateral step sequence moving to the side."
+    },
+    {
+     "name": "scuff",
+     "counts": "1-2-3-4",
+     "description": "A forward or backward step followed by a scuffing motion."
+    },
+    {
+     "name": "rock and touch",
+     "counts": "5-6-7-8",
+     "description": "A rocking motion followed by a touch."
+    }
+   ],
+   "cues": [
+    "left behind left touch",
+    "right left right touch",
+    "walk two three scuff",
+    "step scuff step scuff",
+    "back two three scuff",
+    "rock touch"
+   ],
+   "images": [
+    "grapevine",
+    "sweetheart position"
+   ],
+   "common_mistakes": [
+    "pulling back too hard on the lady's arm",
+    "crowding the dance floor"
+   ],
+   "safety": [
+    "keep the lady as far to the outside as possible to avoid scuff kicks"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions while demonstrating with a partner. She maintains a friendly and encouraging tone throughout the lesson.",
+   "distinctive_method": "The teacher uses a partner to demonstrate the steps, which helps to show how the leader and follower interact.",
+   "what_works": [
+    "The teacher breaks down the steps clearly and provides separate instructions for the leader and the follower."
+   ],
+   "what_hinders": [
+    "The video is filmed from a single angle, which can make it difficult to see the footwork clearly."
+   ],
+   "evidence": [
+    {
+     "start_s": 10,
+     "end_s": 20,
+     "topic": "teaching",
+     "observation": "The teacher introduces herself and her partner, Emily, and explains their roles.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 30,
+     "end_s": 40,
+     "topic": "movement",
+     "observation": "The teacher and her partner demonstrate the sweetheart position.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 105,
+     "end_s": 115,
+     "topic": "movement",
+     "observation": "The teacher and her partner demonstrate the grapevine step.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 130,
+     "end_s": 140,
+     "topic": "movement",
+     "observation": "The teacher and her partner demonstrate the lady's turn and the gentleman's grapevine.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 220,
+     "end_s": 230,
+     "topic": "movement",
+     "observation": "The teacher and her partner demonstrate the scuff steps.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 315,
+     "end_s": 325,
+     "topic": "movement",
+     "observation": "The teacher and her partner demonstrate the full dance.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -311,6 +503,6 @@
   "polished": false,
   "file": "episodes/schottische-bohemia.json"
  },
- "fingerprint": "b9d3702ce627e41a",
- "updated": "2026-12-17"
+ "fingerprint": "233fe0c54b488b5d",
+ "updated": "2026-12-18"
 }

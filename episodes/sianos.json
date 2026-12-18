@@ -2,7 +2,7 @@
  "slug": "sianos",
  "name": "Sianos",
  "pack_version": "e2",
- "built_at": "2026-12-17T19:25:49Z",
+ "built_at": "2026-12-18T18:52:57Z",
  "researched_at": "2026-11-20T18:28:38Z",
  "qc_score": 9.2,
  "status": "draft",
@@ -66,7 +66,7 @@
      "This is Sianos."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (4cQERs1EYpw)",
      "Title card: Sianos · Greece · not described in sources"
     ],
     "music": "theme (30 s)"
@@ -108,7 +108,7 @@
      "Men initiate the line, with women joining later."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (4cQERs1EYpw)",
      "Signature moves — MISSING",
      "Formation: Open line or chain; men start the dance, women join later; leader and end dancer must be male."
     ],
@@ -702,7 +702,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "4cQERs1EYpw",
+   "checked_by_vision_model": false,
+   "title": "Σιανός τραγουδιστός Κω (Παραπονούμαι του Θεού) & σούστα"
+  },
   "wardrobe": {
    "policy": "neutral dress: the sources do not describe the costume yet",
    "dress_the_narrator": false,
@@ -737,8 +741,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "383 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 383,
+  "source": "391 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 391,
   "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -748,17 +752,17 @@
   ],
   "cues": [
    "1-2-3-4",
-   "1-2-3",
    "1-2-3-4-5-6-7-8",
+   "1-2-3",
    "1 2 3 4",
    "5-6-7-8",
-   "remate",
-   "step kick step kick",
    "hop back",
+   "remate",
+   "let's go",
+   "putar",
    "golpe",
    "1 2 3 4 5 6",
-   "let's go",
-   "putar"
+   "step kick step kick"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -777,7 +781,7 @@
   "tempo (bpm)",
   "instruments",
   "a verified recording to listen to",
-  "a hero video",
+  "the hero video's vision check",
   "licensed images (3 needed)",
   "licensed reference footage",
   "signature moves",
@@ -793,6 +797,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "a4f822983e47a73af496879c1b3f65c9b53786e69ccc0b6cd2031be184df8630",
- "hero_checked": null
+ "input_fingerprint": "982924e7176b812384b98398162a8a6c29c4c3a2cbf394cd3aa76cebb38f2315",
+ "hero_checked": "fail"
 }

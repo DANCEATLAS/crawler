@@ -1,0 +1,139 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Swirling movements; playing krakeb",
+      "difficulty": "advanced",
+      "footwork": "Specific footsteps associated with each of the seven mluk spirits",
+      "formation_and_space": "Group (zriba) formation",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "A swirling acrobatic dance performed by musicians to consecrate the space.",
+          "name": "Aâda"
+        },
+        {
+          "description": "Ecstatic trance dance performed by participants.",
+          "name": "Jedba"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "Do not attempt to replicate the trance state or ritual movements outside of the appropriate cultural and spiritual context."
+    },
+    "music_profile": {
+      "instruments": [
+        "guembri (hajhuj/sintir)",
+        "qraqeb (krakeb)",
+        "tbel"
+      ],
+      "meter": "Interplay between triple and duple meters",
+      "mood_keywords": [
+        "hypnotic",
+        "trance-inducing",
+        "devotional"
+      ],
+      "musical_form": "Suites of chants invoking spirits (mluk)",
+      "reference_recordings": [
+        {
+          "artist": "Abdellah El Gourd and Randy Weston",
+          "title": "The Splendid Master Gnawa Musicians of Morocco"
+        }
+      ],
+      "rhythm_pattern": "Continuous rhythmic patterns using krakeb and tbel",
+      "sound_description": "A hypnotic, percussive sound driven by the metallic clatter of iron castanets and the throbbing, bass-heavy drone of the three-stringed guembri. The music is characterized by long, repetitive call-and-response chants that build in intensity to facilitate trance.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Call-response refrains"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Swirling acrobatic movement (aâda)",
+        "Rhythmic footwork corresponding to specific mluk spirits",
+        "Ecstatic trance-based movement (jedba)"
+      ],
+      "formation": "Group (zriba) led by a maâlem and moqadma.",
+      "level_notes": "Technique not described in sources.",
+      "rhythm": "Interplay between triple and duple meters."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "e527e31813155f4c1ca0c280365071dce8d74eee8cb6de94baf7478673f9de50",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: posture",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific, non-sacred footwork patterns that can be taught to beginners? Evidence needed: Ethnographic studies on Gnawa dance technique."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:gnawa-morocco",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Gnawa",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "b26bb252b5fbb64b",
+      "next_evidence": "Ethnographic studies on Gnawa dance technique.",
+      "question": "What are the specific, non-sacred footwork patterns that can be taught to beginners?",
+      "source": "https://en.wikipedia.org/wiki/Gnawa_music",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide actionable movement instruction without violating the sacred nature of the trance ritual."
+    }
+  ],
+  "research_file": "research_results/gnawa-morocco.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "gnawa-morocco",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gnawa_music",
+    "https://www.wikidata.org/wiki/Q2000173",
+    "https://es.wikipedia.org/wiki/Música_gnawa",
+    "https://fr.wikipedia.org/wiki/Musique_gnaoua",
+    "https://it.wikipedia.org/wiki/Musica_gnawa",
+    "https://ich.unesco.org/en/RL/01170"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

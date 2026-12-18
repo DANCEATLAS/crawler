@@ -1,0 +1,151 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "Circle formation",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Dancer enters the circle to perform explosive, athletic steps in response to the lead drummer.",
+          "name": "Improvisational entry"
+        }
+      ],
+      "tempo_feel": "High-energy and fast",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Nder",
+        "Mbeung-mbeung",
+        "Lambe",
+        "Gorong",
+        "Xiin",
+        "Galan (stick)"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "Energetic",
+        "Festive",
+        "Communicative"
+      ],
+      "musical_form": "Ensemble percussion",
+      "reference_recordings": [
+        {
+          "artist": "Roderic Knight",
+          "title": "African Percussion: Sabar wolof, Dance Drumming of Senegal"
+        }
+      ],
+      "rhythm_pattern": "Polyrhythmic, based on specific drum roles (nder, mbeung-mbeung)",
+      "sound_description": "A high-energy percussion ensemble featuring sharp, rapid strikes on goatskin membranes using one hand and a tamarind stick, creating a complex, layered rhythmic texture.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Enter the circle",
+        "Respond to the lead drummer's rhythmic cue",
+        "Execute high-energy, improvisational footwork"
+      ],
+      "formation": "Circle",
+      "level_notes": "Requires high physical intensity and ability to improvise to drum cues.",
+      "rhythm": "Complex polyrhythms played on goatskin drums"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "de9f83641358ee1cb281eb0d261c8e0049138d9171cc1617ad88de3e088e2718",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific, named footwork patterns used in traditional Sabar dance? Evidence needed: Ethnographic dance manuals or instructional video series."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:sabar-senegal",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Sabar",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "5c885c90a55d88fb",
+      "next_evidence": "Ethnographic dance manuals or instructional video series.",
+      "question": "What are the specific, named footwork patterns used in traditional Sabar dance?",
+      "source": "https://fr.wikipedia.org/wiki/Sabar",
+      "status": "candidate_unreviewed",
+      "why_needed": "To create a standardized teaching curriculum for the platform."
+    }
+  ],
+  "research_file": "research_results/sabar-senegal.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "sabar-senegal",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sabar",
+    "https://www.wikidata.org/wiki/Q747604",
+    "https://fr.wikipedia.org/wiki/Sabar",
+    "https://es.wikipedia.org/wiki/Sabar",
+    "https://de.wikipedia.org/wiki/Sabar_(Trommel)",
+    "https://it.wikipedia.org/wiki/Sabar"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

@@ -59,6 +59,18 @@
    "do_not_fit": 37,
    "the_owner_said": 155,
    "day": "2026-12-17"
+  },
+  {
+   "lines": 1215,
+   "by_hand": 529,
+   "by_the_machine": 1,
+   "questions": 555,
+   "questions_by_the_machine": 51,
+   "ties": 1000,
+   "hold": 12,
+   "do_not_fit": 37,
+   "the_owner_said": 155,
+   "day": "2026-12-18"
   }
  ],
  "states": {
@@ -314,7 +326,7 @@
   "F.watch.why_people_stay": "partial",
   "F.watch.teaching_with_devices": "partial",
   "F.watch.children_and_devices": "partial",
-  "F.watch.natural_behaviour_with_a_person": "nothing",
+  "F.watch.natural_behaviour_with_a_person": "partial",
   "F.watch.machines_that_befriend": "nothing",
   "F.watch.what_dancing_does": "nothing",
   "A5": "partial",
@@ -711,7 +723,7 @@
   "N.stage.qc": "nightly",
   "N.stage.hero_qc": "partial",
   "N.stage.build": "nightly",
-  "N.stage.teaching": "partial",
+  "N.stage.teaching": "nightly",
   "N.stage.pedagogy": "partial",
   "N.stage.footage": "nightly",
   "N.stage.pictures": "nightly",
@@ -1080,7 +1092,7 @@
   "X.chair.older_beginner": "partial",
   "X.chair.wheelchair_dancer": "partial",
   "X.chair.deaf_learner": "partial",
-  "X.chair.blind_learner": "nothing",
+  "X.chair.blind_learner": "partial",
   "X.chair.keeper_of_a_tradition": "nothing",
   "X.chair.musician_of_the_style": "nothing",
   "X.chair.ethnomusicologist": "nothing",
@@ -1179,7 +1191,7 @@
   "T3.7": "nothing",
   "T3.8": "unknown",
   "X15.16": "paper",
-  "N.stage.craft": "partial",
+  "N.stage.craft": "nightly",
   "T.hole.J25": "gap",
   "L.months.12": "gap",
   "N.open.42": "gap",
@@ -1247,17 +1259,17 @@
   "T.topic.bonds_with_one_side_only": "partial",
   "T.topic.answering_to_another_person": "partial",
   "T.topic.dancing_together_and_pain": "partial",
-  "T.topic.dance_and_troubles_of_the_mind": "nothing",
-  "T.topic.dance_and_sleep": "nothing",
-  "T.topic.dance_and_how_a_person_sees_themselves": "nothing",
+  "T.topic.dance_and_troubles_of_the_mind": "partial",
+  "T.topic.dance_and_sleep": "partial",
+  "T.topic.dance_and_how_a_person_sees_themselves": "partial",
   "T.topic.what_keeps_people_from_dancing": "nothing",
   "T.topic.a_first_step_for_a_person_who_does_not_move": "nothing",
   "T.topic.moving_in_a_heavy_body": "nothing",
   "T.topic.speaking_without_pressure": "nothing",
   "T.topic.one_habit_opens_the_door_to_others": "nothing",
-  "T.topic.dance_and_the_muscles": "nothing",
-  "T.topic.dance_and_the_brain": "nothing",
-  "T.topic.dance_and_good_mood": "nothing",
+  "T.topic.dance_and_the_muscles": "partial",
+  "T.topic.dance_and_the_brain": "partial",
+  "T.topic.dance_and_good_mood": "partial",
   "T.topic.dancing_and_feeling_less_alone": "nothing",
   "T.topic.moving_in_place_of_a_screen_that_holds": "partial",
   "T.topic.a_passion_that_is_good_and_one_that_holds": "partial",
@@ -1275,7 +1287,8 @@
   "N.hole.J32": "gap",
   "N.hole.J33": "gap",
   "N.open.49": "gap",
-  "N.open.50": "gap"
+  "N.open.50": "gap",
+  "P5.m1": "unknown"
  },
  "moved": [
   {
@@ -3902,6 +3915,83 @@
    "how": "better",
    "from": "nothing",
    "to": "partial"
+  },
+  {
+   "day": "2026-12-18",
+   "id": "F.watch.natural_behaviour_with_a_person",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-18",
+   "id": "N.stage.teaching",
+   "how": "better",
+   "from": "partial",
+   "to": "nightly"
+  },
+  {
+   "day": "2026-12-18",
+   "id": "X.chair.blind_learner",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-18",
+   "id": "N.stage.craft",
+   "how": "better",
+   "from": "partial",
+   "to": "nightly"
+  },
+  {
+   "day": "2026-12-18",
+   "id": "T.topic.dance_and_troubles_of_the_mind",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-18",
+   "id": "T.topic.dance_and_sleep",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-18",
+   "id": "T.topic.dance_and_how_a_person_sees_themselves",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-18",
+   "id": "T.topic.dance_and_the_muscles",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-18",
+   "id": "T.topic.dance_and_the_brain",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-18",
+   "id": "T.topic.dance_and_good_mood",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-18",
+   "id": "P5.m1",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
   }
  ]
 }

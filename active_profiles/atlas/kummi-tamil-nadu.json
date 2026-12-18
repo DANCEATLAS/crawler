@@ -1,0 +1,139 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Rhythmic hand-clapping.",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "Circle formation; men may form an outer circle.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Dancers imitate various harvesting activities.",
+          "name": "Harvesting imitation"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Voice",
+        "Hands",
+        "Drums (in some variants)"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "communal",
+        "rhythmic",
+        "festive"
+      ],
+      "musical_form": "Kummi songs.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Rhythmic hand-clapping.",
+      "sound_description": "The sound is defined by the percussive, synchronized clapping of the dancers' hands combined with vocal call-and-response singing.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Call-and-response; one lead singer with group participation."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Form a circle with other participants.",
+        "Clap hands in a rhythmic pattern to maintain time.",
+        "Follow the lead singer's song with collective singing."
+      ],
+      "formation": "Circle.",
+      "level_notes": "not described in sources",
+      "rhythm": "Rhythmic clapping to keep time."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "f7c027a65fc9d32865bf7672a0db0f47b984d149b72feb2ff759de67c30748df",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific regional variations in the 'harvesting' movements mentioned? Evidence needed: Ethnographic studies of Tamil folk dance."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:kummi-tamil-nadu",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Kummi",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "695009329eb9388e",
+      "next_evidence": "Ethnographic studies of Tamil folk dance.",
+      "question": "What are the specific regional variations in the 'harvesting' movements mentioned?",
+      "source": "https://en.wikipedia.org/wiki/Kummi",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide a more detailed movement profile for practitioners."
+    }
+  ],
+  "research_file": "research_results/kummi-tamil-nadu.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "kummi-tamil-nadu",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kummi",
+    "https://www.wikidata.org/wiki/Q3534322"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

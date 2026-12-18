@@ -44,7 +44,6 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Contradanza",
   "wikidata_qid": "Q1775526",
   "unesco": false,
-  "hero_video_youtube_id": "1AYZeGBTvRk",
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -79,12 +78,24 @@
   ],
   "movie_ready": false,
   "tradition_status": "revived",
-  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "pass",
-   "checked_at": "2026-11-07T17:41:18Z",
+   "verdict": "fail",
+   "checked_at": "2026-12-17T19:00:39Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "z0i7gLECbhw",
+    "title": "LAS ORIHUELA - TUTORIAL CONTRADANZA",
+    "channel": "Las Orihuela",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "mambo",
    "cha-cha-cha",
@@ -317,7 +328,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -335,6 +346,10 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
    }
   ],
   "via": {
@@ -500,11 +515,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 8,
+  "gaps": 9,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/contradanza.json"
  },
- "fingerprint": "9e74db594c794883",
- "updated": "2026-12-17"
+ "fingerprint": "6029e62fe0480e34",
+ "updated": "2026-12-18"
 }

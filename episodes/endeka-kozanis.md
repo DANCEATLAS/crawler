@@ -1,8 +1,8 @@
 # Endeka Kozanis — episode pack
 
-*Status: draft · built 2026-12-17 · judge 9.55 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-18 · judge 9.55 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; notable figures; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A local historian and dancer from Western Macedonia who emphasizes the cultural weight of the 11:00 PM tradition.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Dance of the 11th Hour
 NARRATION: This is Endeka Kozanis. Ottoman Times (up to 1912).
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (Qa4wJL5x62Q)
 ON SCREEN: Title card: Endeka Kozanis · Greece · Ottoman Times (up to 1912)
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: It is an 'antikristos' style dance, meaning 'face to face'.
 NARRATION: It is performed by two people, usually a man and a woman, who move in relation to each other rather than in a circle.
 NARRATION: The choreography consists of exactly eleven steps, which gives the dance its name.
 NARRATION: Watch for The Eleven Steps.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (Qa4wJL5x62Q)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Duo style, face-to-face
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -309,7 +309,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The dance is traditionally performed in the city of Kozani during local celebrations and festivals. Historically, it was the concluding piece of social gatherings in public or semi-public spaces before the nightly curfew.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'Qa4wJL5x62Q', 'checked_by_vision_model': True, 'title': "Dance tutorial ''Enteka'' from Greece"}
 Images: 0 licensed
 Footage: MISSING
 Motifs: A clock face approaching 11, Two dancers in silhouette facing each other, The stone streets of Kozani
@@ -319,9 +319,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 383 tutorial(s) of the folk-circle family studied · videos studied: 383
+Source: 391 tutorial(s) of the folk-circle family studied · videos studied: 391
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 1 2 3 4; 5-6-7-8; remate; step kick step kick; hop back; golpe; 1 2 3 4 5 6; let's go; putar
+Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; remate; let's go; putar; golpe; 1 2 3 4 5 6; step kick step kick
 
 Sources (2): https://en.wikipedia.org/wiki/Makedonikos_antikristos; https://www.wikidata.org/wiki/Q16950252

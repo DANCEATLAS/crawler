@@ -1,0 +1,121 @@
+{
+ "slug": "barn-dance",
+ "version": 4,
+ "fingerprint": "4fe44c201851a7be",
+ "asked_at": "2026-12-18T19:15:16Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Barn_dance",
+   "kind": "encyclopedia",
+   "chars": 2409
+  },
+  {
+   "url": "https://archive.org/details/motorking00frana",
+   "kind": "book",
+   "chars": 975
+  },
+  {
+   "url": "https://archive.org/details/papapleasebuyme00mill",
+   "kind": "book",
+   "chars": 956
+  },
+  {
+   "url": "https://doi.org/10.18737/M7FS41",
+   "kind": "study",
+   "chars": 895,
+   "index": "doaj",
+   "title": "The Tennessee Jamboree: Local Radio, the Barn Dance, and Cultural Life in Appalachian East Tennessee"
+  },
+  {
+   "url": "https://doi.org/10.7916/cm.v0i91.5200",
+   "kind": "study",
+   "chars": 2327,
+   "index": "doaj",
+   "title": "Pamela Fox. Natural Acts: Gender, Race, and Rusticity in Country Music"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "A barn dance involves traditional or folk music and dancing, often held in a suitable building rather than a literal barn.",
+   "stands_on": "https://en.wikipedia.org/wiki/Barn_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "These community events are designed for people who do not normally dance, guided by a caller using easy steps.",
+   "stands_on": "https://en.wikipedia.org/wiki/Barn_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In Ireland, barn dances were popular social events until the 1950s and were danced to 4/4 rhythms.",
+   "stands_on": "https://en.wikipedia.org/wiki/Barn_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Chicago radio station WLS developed the barn dance radio format, which helped spark American country music.",
+   "stands_on": "https://en.wikipedia.org/wiki/Barn_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The National Barn Dance premiered on April 19, 1924, hosted by George D. Hay.",
+   "stands_on": "https://en.wikipedia.org/wiki/Barn_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "A barn dance can feature multiple styles including square dancing, contra dancing, and English country dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Barn_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "George D. Hay moved to Nashville to launch the WSM Barn Dance, which became the Grand Ole Opry.",
+   "stands_on": "https://en.wikipedia.org/wiki/Barn_dance",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 3,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 0,
+  "otherwise": 0,
+  "part": 0,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 3,
+   "source": "https://doi.org/10.18737/M7FS41",
+   "quote": "the Tennessee Jamboree radio program was modeled on earlier, nationally popular programs like Nashville's Grand Ole Opry and Chicago's National Barn Dance.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 2,
+  "hal": 0,
+  "eric": 0
+ }
+}

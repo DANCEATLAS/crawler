@@ -1,13 +1,109 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Face slaps",
+          "Use of wooden sticks or hard objects",
+          "Closed-fist punches"
+        ],
+        "counts": "not described in sources",
+        "duration_minutes": "10",
+        "game_version": "Circle Tag: Children form a ring, clap and sing, while two central players attempt to gently tap open palms without contacting faces."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid torso twisting",
+          "Physical contact or full-force slaps",
+          "Sudden lunges"
+        ],
+        "counts": "not described in sources",
+        "seated_version": "Perform the outer-circle hand clapping and call-and-response singing while seated, practicing raised-palm guard positions.",
+        "standing_version": "Execute gentle open-hand defense gestures and light torso dodges without footwork dynamic impacts.",
+        "tempo_and_range": "Maintain a steady, slow clapping tempo with limited arm extension."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Perform the challenge entry by stepping into the circle and raising open hands above the head.",
+          "source": "https://en.wikipedia.org/wiki/Kandeka"
+        },
+        {
+          "description": "Perform the defensive guard entry using dance-like footwork and palms-forward arm positioning.",
+          "source": "https://en.wikipedia.org/wiki/Kandeka"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Outer circle of community members providing hand clapping and vocal response while two central fighters duel.",
+          "source": "https://en.wikipedia.org/wiki/Kandeka"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Open hands raised above the head to challenge, or held forward with open palms to guard and deliver face or body slaps.",
+      "difficulty": "intermediate",
+      "footwork": "Dance-like movements used to step into the ring and position oneself opposite an opponent.",
+      "formation_and_space": "Large outer ring of community members around a central open combat space.",
+      "hips_and_torso": "Agile dodging and torso twisting to evade strikes.",
+      "levels_and_jumps": "Upright movement with dynamic evasive shifts.",
+      "partnering": "Pairs of dueling combatants engaged in mutual offense and defense.",
+      "posture": "Upright, alert stance with hands raised above the head or held palms-forward in a guard position.",
+      "signature_moves": [
+        {
+          "description": "Stepping into the central circle while raising both open hands above the head.",
+          "name": "Challenge entry"
+        },
+        {
+          "description": "Entering the ring with dance-like footwork and raising open hands with palms forward.",
+          "name": "Guard entry"
+        },
+        {
+          "description": "Delivering open-handed slaps targeting the face or body while employing dodges and parries to defend.",
+          "name": "Slap-and-parry exchange"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "Striking with closed fists or using unapproved weapons during ritual slap-boxing matches."
+    },
+    "music_profile": {
+      "instruments": [
+        "Hand clapping",
+        "Vocal call-and-response"
+      ],
+      "meter": "steady pulse",
+      "mood_keywords": [
+        "ritual",
+        "competitive",
+        "energetic",
+        "communal"
+      ],
+      "musical_form": "Call-and-response structure driven by audience clapping.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Hand clapping maintaining a continuous steady rhythm behind call-and-response vocals.",
+      "sound_description": "The musical environment is created entirely by human voices and body percussion. An outer circle of onlookers establishes a steady, driving hand-clapped rhythm while an individual fighter sings out a call line, answered immediately by the full chorus of the surrounding crowd.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Solo leader initiating verses with a full-circle choral response."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Outer circle forms and establishes steady hand-clapping.",
+        "Lead participant initiates call-and-response singing.",
+        "Challenger steps into the center of the ring, raising open hands above the head.",
+        "Responder enters with dance-like movement, raising open hands palms-forward to assume a guard position.",
+        "Combatants exchange open-palm slaps aimed at the face or body while using parries and dodges."
+      ],
+      "formation": "Large ring (circle) with outer community members and inner dual combatants.",
+      "level_notes": "Requires strong upper-body defense, spatial awareness within a ring, and defensive parrying skills.",
+      "rhythm": "Steady hand-clapped meter accompanying call-and-response vocals."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "0183a9a08ae750f1f54842ff82d1c2de2a2370ae1e120e8a46bf674d704188fe",
+  "fingerprint": "314a4a996dd6e71837a7eebd6af253064333b532397193ed3d3e36b7b3e71dc4",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +111,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: feedback_rules, prerequisites",
+      "Investigate: Is kandeka currently practiced as a living martial tradition in the Kunene region of Angola today? Evidence needed: Fieldwork documentation or contemporary ethnographic surveys from southern Angola."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +139,18 @@
   ],
   "music_options": [],
   "name": "Kandeka",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "9dc14ea3aa25e374",
+      "next_evidence": "Fieldwork documentation or contemporary ethnographic surveys from southern Angola.",
+      "question": "Is kandeka currently practiced as a living martial tradition in the Kunene region of Angola today?",
+      "source": "https://en.wikipedia.org/wiki/Kandeka",
+      "status": "candidate_unreviewed",
+      "why_needed": "The provided sources document historical accounts from the 1840s, 1850s, and 2008 scholarship but do not state whether active communities practice it present-day."
+    }
+  ],
+  "research_file": "research_results/kandeka.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +162,7 @@
   "slug": "kandeka",
   "sources": [
     "https://en.wikipedia.org/wiki/Kandeka",
-    "http://cap-ang.blogspot.com/2009/10/capoeira-kandeka-de-angola.html"
+    "https://www.wikidata.org/wiki/Q122973540"
   ],
   "state": "researching",
   "video_evidence": []

@@ -1,0 +1,172 @@
+{
+ "slug": "charme",
+ "version": 4,
+ "fingerprint": "6666150f1c1811c7",
+ "asked_at": "2026-12-18T18:54:28Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Charme_(dance)",
+   "kind": "encyclopedia",
+   "chars": 978
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Charme_(música)",
+   "kind": "encyclopedia",
+   "chars": 5976
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Charme",
+   "kind": "encyclopedia",
+   "chars": 627
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Charme_(musique)",
+   "kind": "encyclopedia",
+   "chars": 1756
+  },
+  {
+   "url": "https://archive.org/details/LBT_1990071301",
+   "kind": "book",
+   "chars": 2167
+  },
+  {
+   "url": "https://archive.org/details/ashma",
+   "kind": "book",
+   "chars": 1080
+  },
+  {
+   "url": "https://doi.org/10.4000/rg.1834",
+   "kind": "study",
+   "chars": 1129,
+   "index": "doaj",
+   "title": "Des mirages de Bénarès au miroir de Kāśī"
+  },
+  {
+   "url": "https://hal.science/hal-02156147v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal",
+   "title": "Chansons et musiques traditionnelles des îles anglo-normandes / Traditional music and songs of the Channel Islands"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ928864",
+   "kind": "study",
+   "chars": 1599,
+   "index": "eric",
+   "title": "&quot;Merci a tous et a toutes de votre propagande, si pleine de charme et de sourires&quot;: On Tour with the Socialist Travelling Colony &quot;Gentse Volkskinderen&quot; (1898-1915)"
+  },
+  {
+   "url": "http://www.redalyc.org/articulo.oa?id=19502203",
+   "kind": "study",
+   "chars": 1146,
+   "index": "doaj",
+   "title": "Os bailes de charme: espaços de elaboração de identidades juvenis"
+  },
+  {
+   "url": "https://shs.hal.science/halshs-02912748v1",
+   "kind": "study",
+   "chars": 999,
+   "index": "hal",
+   "title": "Le magazine américain Vanity Fair (1913-1936) : vitrine de la modernité française"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The term charme was created by DJ Corello in Rio de Janeiro on March 8, 1980.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Charme_(música)",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Charme_(musique)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le terme « charme » est inventé par DJ Corello le 8 mars 1980 à Rio de Janeiro."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Baile Charme events feature black music, primarily contemporary R&B and swingbeat.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Charme_(música)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Charme",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El charme es un tipo de estilo musical y baile donde se toca música negra, principalmente R&B contemporánea y swingbeat"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers perform synchronized group choreography known as passinhos.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Charme_(música)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Charme",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "donde los bailarines ejecutan juntos coreografías sincronizadas (encanto) los pasos de baile híbrido brasileño-estadounidense, llamados passinhos."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 2013, the baile charme was declared a cultural asset of immaterial nature by the city of Rio de Janeiro.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Charme_(música)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The space in Madureira is located beneath the Viaduto Negrão de Lima.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Charme_(música)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The term charme is used to describe both the parties and the musical styles played.",
+   "stands_on": "https://en.wikipedia.org/wiki/Charme_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 3,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 3,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 5,
+   "source": "https://pt.wikipedia.org/wiki/Charme_(música)",
+   "quote": "Baile Charme é um tipo de festa onde se toca música negra",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 10,
+  "hal": 7,
+  "eric": 1
+ }
+}
