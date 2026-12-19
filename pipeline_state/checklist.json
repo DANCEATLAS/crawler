@@ -4715,7 +4715,7 @@
    "added": "2026-12-13",
    "examined": "2026-12-19",
    "not_understood": [
-    "19 December: a model of another maker is asked every night for criticism (X8.4.1). The readers themselves are unchanged (X8.4.3)."
+    "19 December: a model of another maker was to be asked every night for criticism; the service it was built on had been retired (X8.4.1, J37). Nothing changed here."
    ]
   },
   {
@@ -14337,7 +14337,8 @@
    "text": "A new instrument for every question: each message was answered by building a stage, and what the stage gave back was read only when a browser was open",
    "state": "partial",
    "not_understood": [
-    "38 stages run every night. On 14 December nine of the eleven automations measured gave little for what they spent, and each had reported no error for weeks (rule 17)."
+    "38 stages run every night. On 14 December nine of the eleven automations measured gave little for what they spent, and each had reported no error for weeks (rule 17).",
+    "19 December: an instrument was built on a service that no longer existed (J37). The search that would have shown it was made after the build, and a line that said so had been read before it and not followed."
    ],
    "with": [
     "A16",
@@ -14345,7 +14346,7 @@
     "N1"
    ],
    "added": "2026-12-14",
-   "examined": "2026-12-14",
+   "examined": "2026-12-19",
    "shown_by": "pipeline_state/returns.json"
   },
   {
@@ -15986,24 +15987,27 @@
     "X1.6",
     "A11"
    ],
-   "shown_by": "pipeline_state/places.json, written by a session on 19 December: 75 places in 15 kinds; 19 read by the night, 17 free to read and not read, 6 waiting for a step of the owner's, 20 closed, 13 never asked. pipeline/test_places.py refuses a map that contradicts itself (a place read by no stage; a closed place with no reason)",
+   "shown_by": "pipeline_state/places.json, written by a session on 19 December: 75 places in 15 kinds; 19 read by the night, 17 free to read and not read, 6 waiting for a step of the owner's, 20 closed, 13 never asked. pipeline/test_places.py refuses a map that contradicts itself (a place read by no stage; a closed place with no reason); atlas_daily 137, 19 December: the stage ran on the service and wrote public/catalog/places.json",
    "added": "2026-12-19",
    "examined": "2026-12-19"
   },
   {
    "id": "A19.1",
    "parent": "A19",
-   "state": "paper",
+   "state": "partial",
    "text": "The open places that have an address are asked every night whether they answer the night's machines, and what came back is written beside the place",
    "not_understood": [
     "Ten places have an address to ask. A place that answers a person's browser may refuse a machine in a data centre: the largest open index of scholarship did, on 17 December.",
-    "A place that answers is a door that opens. It is not a place that is read."
+    "A place that answers is a door that opens. It is not a place that is read.",
+    "The five that answered are the first to be wired in (A19.3). Two of them hold what the library lacks most: steps written down for dances no lesson was filmed of, and old accounts free of rights.",
+    "The address that answered 'gone' was written from general knowledge: one of 54 states nobody had checked (A19.2)."
    ],
    "with": [
     "A19"
    ],
    "added": "2026-12-19",
-   "examined": "2026-12-19"
+   "examined": "2026-12-19",
+   "shown_by": "atlas_daily 137, 19 December: ten open places asked once each. Five answered the night's machine: old encyclopedias already transcribed, the Library of Congress's dance instruction manuals of 1490 to 1920, a museum of performance's catalogue, a database of traditional tunes, and the index of publishers' records. Five did not: two refused (HTTP 403), one said too many requests (429), one said its address is gone (410), one did not answer in 25 seconds (pipeline_state/places_asked.json). Run once, by hand"
   },
   {
    "id": "A19.2",
@@ -16039,7 +16043,7 @@
   {
    "id": "A19.4",
    "parent": "A19",
-   "state": "paper",
+   "state": "partial",
    "text": "The road from crumbs to the agent is counted every night in four links (the places, the taking, the one body, to the agent) and stands at the top of the page every session reads",
    "not_understood": [
     "The four links are the owner's of 19 December: every source commanded; the way to take the information out of each known; all of it in one body of evidence; and from it quickly to the agent.",
@@ -16051,7 +16055,8 @@
     "L7"
    ],
    "added": "2026-12-19",
-   "examined": "2026-12-19"
+   "examined": "2026-12-19",
+   "shown_by": "atlas_daily 137, 19 December: the road and the walls stand at the top of VISION_AND_LIST.md on main (77,647 characters) and in OUTSIDE_BRIEF.md. Run once, by hand"
   },
   {
    "id": "A19.5",
@@ -16157,11 +16162,12 @@
   {
    "id": "X8.4.1",
    "parent": "X8.4",
-   "state": "paper",
+   "state": "nothing",
    "text": "A model of another maker is asked every night where the work misses, the makers by turns; what it names is kept as a candidate with who named it",
    "not_understood": [
-    "Through the repository's own service, with the run's own token: no account, no key, no money (pipeline/outside.py; pipeline_state/spending_policy.json, 'outside_minds'). Whether the service answers a run of this repository is known only after a first run.",
-    "The mind from outside criticises. It does not yet check: the second reader of the night's own readings is still of the night's own maker (X8.4.3)."
+    "Built on 19 December to ask through the repository's own service (GitHub Models) with the run's own token. The first run (atlas_daily 137) showed the service gone: every model 'answered' within a second with a plain 'OK'. GitHub had retired it on 30 July 2026 (J37). Switched off the same day (pipeline_state/spending_policy.json, 'outside_minds'); the permission and the token were taken out of the workflow.",
+    "What is left: the code, its tests, and the rule that what a mind from outside names is a candidate. What it needs: a service of another maker with free use, whose account and key are the owner's step. Which service is free on the day has to be read on that day, with a search for whether it still exists.",
+    "Until then the only minds from outside are the ones the owner carries the brief to (X8.4.2)."
    ],
    "with": [
     "X6",
@@ -16178,7 +16184,8 @@
    "text": "The owner carries one brief to other AI platforms and brings their answers back; a session judges each thing named into the list",
    "not_understood": [
     "The brief is written by the machine every night from its own files (OUTSIDE_BRIEF.md), so that every AI reads the same: what is looked for, where it stands, the walls, the map, and six questions. Put to him on 19 December (Q9).",
-    "The largest models of other makers search the web themselves: they can name places and work the night cannot find. Their answers are candidates."
+    "The largest models of other makers search the web themselves: they can name places and work the night cannot find. Their answers are candidates.",
+    "OUTSIDE_BRIEF.md was written on the service on 19 December (atlas_daily 137; 21,400 characters): https://github.com/DANCEATLAS/crawler/blob/main/OUTSIDE_BRIEF.md. Since the nightly question has no service to ask (X8.4.1), this is the only way a mind from outside sees the work."
    ],
    "with": [
     "X15.15",
@@ -16298,6 +16305,15 @@
    ],
    "added": "2026-12-19",
    "examined": "2026-12-19"
+  },
+  {
+   "id": "N.hole.J37",
+   "parent": "X1",
+   "bound": {
+    "kind": "hole",
+    "ref": "J37"
+   },
+   "added": "2026-12-19"
   }
  ],
  "how_it_grows_by_itself": [
