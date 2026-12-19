@@ -8,7 +8,7 @@
   "Add what follows from: the red team's candidates, the watch, anything the owner has said since, anything read in a first real run, a forecast that came due.",
   "Write it in pipeline_state/checklist.json: new lines with the day they were added, and the day on every line gone over. Publish it; the night rebuilds CHECKLIST.md.",
   "Answer the owner with the picture, in this order: what does not work, the weakest domain first; what does not work together; what I do not understand; where I recommend looking, and why. Not what was done.",
-  "Since 19 December 2026 (the owner: 'I do not infer from it the next stage for me, the next mission'): the answer is one he can steer by, and short. It says the road from crumbs to the agent in its four links as counted that night (public/catalog/places.json; the top of VISION_AND_LIST.md), the wall that holds the weakest link and whose it is to move, and his next mission as separate numbered options with what each costs. What was done is not the answer (rule 14 of the ledger).",
+  "Since 19 December 2026 (the owner: 'I do not infer from it the next stage for me, the next mission'): the answer is one he can steer by, and short. It says the road from crumbs to the agent in its four links as counted that night (public/catalog/places.json; the top of VISION_AND_LIST.md), the wall that holds the weakest link and whose it is to move, and his next action: one, or none. A request to him has three parts (the same day, 13:30; O5.2; rule 7 of the ledger): first why it cannot be done without him; then the action prepared, its first screen opened by the sender, the page opened and the spot marked; then one step. Never a menu of options. What was done is not the answer (rule 14).",
   "No apology. A mistake is entered as a line with what it showed.",
   "The assumption to work from: what the assistant does not understand is what will bring the project down.",
   "Before answering, run the watch of platforms by search (rule 16 of the ledger): write each reading against the lines L1.1.1 to L1.1.11 with where it comes from and its day, score any forecast whose event is found, and say whether it is time to call the owner to try.",
@@ -2507,6 +2507,34 @@
     "X13",
     "R5.3"
    ]
+  },
+  {
+   "id": "W166",
+   "on": "2026-12-19",
+   "lines": [
+    "O5",
+    "O5.2"
+   ],
+   "says": "Every action asked of him: first it is said that the assistant cannot do it without him"
+  },
+  {
+   "id": "W167",
+   "on": "2026-12-19",
+   "lines": [
+    "O5.2",
+    "O5.1"
+   ],
+   "says": "Then the action is brought to its most focused state, and he is given the step for how to do it, so that he gets through it easily and at once"
+  },
+  {
+   "id": "W168",
+   "on": "2026-12-19",
+   "lines": [
+    "O5.2",
+    "O5.3",
+    "X15.23"
+   ],
+   "says": "Everything is prepared first: the page to be opened, what he is to do, the spot marked on the page, whatever can direct him to the action. He has said this many times and asks that it be put into the mechanism"
   }
  ],
  "items": [
@@ -9195,16 +9223,17 @@
    "id": "O5",
    "parent": "O",
    "text": "The owner's part: told in the chat, in Hebrew, large and short; one step at a time; no documents; asked only when the work cannot go on without him",
-   "state": "kept",
+   "state": "partial",
    "not_understood": [
     "He said on 13 December that the answers still read as a show of work done. The form of an answer is itself not solved.",
-    "17 December, 17:33: a window opened for him in the assistant's own group of tabs was not seen by him, and the step waited forty minutes. A window opened for him is not in front of him. From that message a step that needs a window is given in the chat with its address as well."
+    "17 December, 17:33: a window opened for him in the assistant's own group of tabs was not seen by him, and the step waited forty minutes. A window opened for him is not in front of him. From that message a step that needs a window is given in the chat with its address as well.",
+    "19 December: not kept. The answer of that day ended in three options at once, with two addresses and a block to copy; no page was opened and nothing was marked; one address had not been opened by the sender and led to a sign-in page in his browser. He said the form again and asked that it be put into the mechanism (O5.2, J38)."
    ],
    "with": [
     "X10"
    ],
    "added": "2026-12-13",
-   "examined": "2026-12-17"
+   "examined": "2026-12-19"
   },
   {
    "id": "O11",
@@ -16092,11 +16121,12 @@
    "id": "O5.1",
    "parent": "O5",
    "state": "paper",
-   "text": "An answer to the owner is one he can steer by: the road in its four links, the wall with whose it is to move, and his next mission as separate options with what each costs",
+   "text": "An answer to the owner is one he can steer by: the road in its four links, the wall with whose it is to move, and his next action: one, prepared, or none",
    "not_understood": [
     "The owner, 19 December: 'I do not infer from it the next stage for me, the next mission.'",
     "Rule 14 of the ledger was amended on 19 December. The answer of 17 December was a picture of what does not work, as the rule then asked, and he could not steer by it.",
-    "Whether the new form lets him steer is his to say."
+    "Whether the new form lets him steer is his to say.",
+    "19 December, 13:30: the first form of this line ended in 'separate options with what each costs'. Three options at once were too much for him to act on: the next action is one, prepared as O5.2 says."
    ],
    "with": [
     "X15.14",
@@ -16312,6 +16342,66 @@
    "bound": {
     "kind": "hole",
     "ref": "J37"
+   },
+   "added": "2026-12-19"
+  },
+  {
+   "id": "O5.2",
+   "parent": "O5",
+   "state": "paper",
+   "text": "A request to the owner is one action in three parts: first why it cannot be done without him; then the action prepared (the page opened, the spot marked, what he will see); then one step, and the word to write back",
+   "not_understood": [
+    "His words of 19 December, 13:30. He had said it since 17 November ('open windows i am supposed to work - highlight where i am needed - always make the next step clear - whatever u can do - do then ask me'); it stood as rule 7 of the ledger and as O5, marked 'kept', while the answer of 19 December broke it (J38).",
+    "Before a request is sent, the sender opens the action's first screen itself. On 19 December the address given for a connection was opened only afterwards: in his browser it showed a sign-in page.",
+    "A choice that is his alone is put as one prepared action with what it costs in one line; he can say no. A menu is not put before him: three options at once were too much to act on.",
+    "A request that cannot be prepared to this form is not sent: it waits, and the line says what it waits for."
+   ],
+   "with": [
+    "X15.14",
+    "N9"
+   ],
+   "added": "2026-12-19",
+   "examined": "2026-12-19"
+  },
+  {
+   "id": "O5.3",
+   "parent": "O5",
+   "state": "partial",
+   "text": "Where the assistant can open a page for the owner and mark the spot: on a page of his browser, yes; on the pages of the assistant's own platform it can look and cannot mark; in his other apps it sees nothing",
+   "not_understood": [
+    "Seeing his other apps asks for permissions in the computer's own settings, several steps of his: not asked of him.",
+    "A page the assistant opens in its own group of tabs is not in front of him (17 December). What reaches him for certain is what is in the chat: a picture of the page with the spot marked, and the address beside it."
+   ],
+   "with": [
+    "O5.2",
+    "N9"
+   ],
+   "shown_by": "tried on 19 December: an address of the assistant's platform opened in his browser as a sign-in page, and a mark could not be run on it; the computer's list of apps said that seeing the screen is not set up",
+   "added": "2026-12-19",
+   "examined": "2026-12-19"
+  },
+  {
+   "id": "X15.23",
+   "parent": "X15",
+   "state": "paper",
+   "text": "A rule stands as 'kept' while it is broken: how the owner is asked was written on 17 November and marked kept, and the answer of 19 December put three options before him at once",
+   "not_understood": [
+    "Nothing checks a rule about the form of an answer: the tests read files, and an answer is not a file. The only check was his own message.",
+    "The other rules marked 'kept' (32 on the list) were not gone over for the same."
+   ],
+   "with": [
+    "X15.21",
+    "X15.3"
+   ],
+   "added": "2026-12-19",
+   "examined": "2026-12-19"
+  },
+  {
+   "id": "N.hole.J38",
+   "parent": "X1",
+   "bound": {
+    "kind": "hole",
+    "ref": "J38"
    },
    "added": "2026-12-19"
   }
@@ -17106,6 +17196,18 @@
     "W163",
     "W164",
     "W165"
+   ],
+   "compared_on": "2026-12-19"
+  },
+  {
+   "n": 155,
+   "on": "2026-12-19",
+   "kind": "says",
+   "gist": "13:30. The instructions of the last answer (three options at once, two addresses, a block to copy) were hard for him to act on; 'but fine'. The form of every request from now on, said many times before and to be put into the mechanism: first say that it cannot be done without him; then bring the action to its most focused state and give him the step; prepare everything: the page to open, what he is to do, the spot marked on the page",
+   "carried_by": [
+    "W166",
+    "W167",
+    "W168"
    ],
    "compared_on": "2026-12-19"
   }
